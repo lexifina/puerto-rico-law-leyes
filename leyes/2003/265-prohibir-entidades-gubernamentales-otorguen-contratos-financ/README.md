@@ -1,6 +1,6 @@
-# Ley Núm. 265 de 3 de septiembre de 2003: Para prohibir que entidades gubernamentales otorguen contratos de financiamiento, contratos de arrendamiento, contratos de arrendamiento financiero o cualquier otro tipo de contrato sobre bienes muebles cubierto por esta Ley sin obtener la aprobación previa del Banco Gubernamental de Fomento para Pu
+# Ley Núm. 265 de 3 de septiembre de 2003: Ley para Reglamentar Ciertos Contratos Gubernamentales de Financiamiento
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003265.htm>
-- Date: 2003-09-03 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 265 de 3 de septiembre de 2003"; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250625062909 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/265-2003.pdf>
+- Date: 2003-09-03 (fecha de aprobación: "Ley Núm. 265 de 3 de septiembre de 2003"; en vigor el 3 de septiembre de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
