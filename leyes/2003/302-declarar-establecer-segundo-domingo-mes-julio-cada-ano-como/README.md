@@ -1,6 +1,6 @@
-# Ley Núm. 302 de 13 de diciembre de 2003: Para declarar y establecer el segundo domingo del mes de julio de cada año como el "Día de Reflexión sobre la Moral y la Familia".
+# Ley Núm. 302 de 13 de diciembre de 2003: Día de Reflexión sobre la Moral y la Familia
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003302.htm>
-- Date: 2003-12-13 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ………………………….. Presidente de la Cámara"; aprobada el 2003-12-13; en vigor el 13 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231001145858 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/302-2003.pdf>
+- Date: 2003-12-13 (fecha de aprobación: "Ley Núm. 302 de 13 de diciembre de 2003"; en vigor el 13 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
