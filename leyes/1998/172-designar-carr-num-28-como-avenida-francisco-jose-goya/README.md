@@ -1,6 +1,6 @@
-# Ley Núm. 172 de 24 de julio de 1998: Para designar la Carr. Núm. 28 como "Avenida Francisco José de Goya"
+# Ley Núm. 172 de 24 de julio de 1998: Avenida Francisco José de Goya
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98172.htm>
-- Date: 1998-07-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-07-24; en vigor el 24 de julio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250705043715 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/172-1998.pdf>
+- Date: 1998-07-24 (fecha de aprobación: "Ley Núm. 172 de 24 de julio de 1998"; en vigor el 24 de julio de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
