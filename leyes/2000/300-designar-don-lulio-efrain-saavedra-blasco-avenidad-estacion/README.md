@@ -1,6 +1,6 @@
-# Ley Núm. 300 de 2 de septiembre de 2000: Para designar “don Lulio Efraín Saavedra Blasco” la Avenidad Estación en Isabela
+# Ley Núm. 300 de 2 de septiembre de 2000: Avenida Don Lulio Efraín Saavedra Blasco
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000300.htm>
-- Date: 2000-09-02 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-09-02; en vigor el 2 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250417221435 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/300-2000.pdf>
+- Date: 2000-09-02 (fecha de aprobación: "Ley Núm. 300 de 2 de septiembre de 2000"; en vigor el 2 de septiembre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
