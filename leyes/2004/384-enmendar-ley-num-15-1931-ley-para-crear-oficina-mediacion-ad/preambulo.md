@@ -1,0 +1,25 @@
+# Título y exposición de motivos
+
+Ley Núm. 384 de 17 de septiembre de 2004
+
+Para enmendar la Sección 18 de la Ley Núm. 15 de 14 de abril 1931, según enmendada; a los fines de "crear la Oficina de Mediación y Adjudicación del Departamento del Trabajo", establecer la jurisdicción y competencia de dicha oficina, asignar fondos para su organización y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Departamento del Trabajo y Recursos Humanos es la agencia con la misión de establecer y administrar la política pública sobre la legislación protectora de los trabajadores y las trabajadoras y de los programas dirigidos a la formación, adiestramiento y capacitación de los recursos humanos; y de la promoción de la paz laboral con el objetivo de armonizar la justicia social y económica con la eficiencia en la producción.
+
+El Departamento del Trabajo, desde su creación, hace 73 años, ha participado activamente en el desarrollo del derecho laboral en Puerto Rico y ha tenido un papel protagónico armonizando controversias obrero-patronales y propulsando la paz laboral. Esta generación de sus funcionarios y funcionarias son custodios de ese legado histórico y artífices de los cambios para beneficio de las familias puertorriqueñas.
+
+La autosuficiencia y autoestima que produce el empleo, para el trabajador, la trabajadora y su familia, se menoscaba gravemente cuando la justicia es tardía ante reclamos legítimos.
+
+El Departamento del Trabajo adjudica beneficios de seguros bajo la Ley Núm. 74 de 21 de junio de 1956, según enmendada, conocida como Ley de Seguro por Desempleo, Ley Núm. 139 de 26 de junio de 1968, según enmendada, conocida como Ley de Beneficios por Incapacidad Temporal, y Ley Núm. 428 de 15 de mayo de 1950, según enmendada, conocida como Ley de Seguro Social Choferil. Además, el Departamento adjudica disputas mediante la interpretación de los convenios colectivos. Sin embargo, no adjudica otros conflictos obrero-patronales que surgen al amparo de la legislación protectora del trabajo, con relación a despidos, salarios, vacaciones, licencias por enfermedad, bono y otros beneficios y términos y condiciones del empleo. En el año fiscal 2002-2003 el Negociado de Normas del Trabajo recibió ocho mil trescientos doce (8,312) reclamaciones y resolvió en ese mismo período ocho mil quinientos setenta y tres (8,573) reclamaciones. En dos mil ciento veintidós (2,122) reclamaciones [de éstas la mitad, (50%), correspondiente a salarios, vacaciones, licencia por enfermedad y bono], se encontró violaciones a las leyes y no fueron pagadas, por lo que se refirieron al Negociado de Asuntos Legales para litigio en los Tribunales. Esta situación agrava el cúmulo de reclamaciones ante los tribunales. El Negociado de Asuntos Legales interviene en la actualidad (nov. 2003) en 5320 casos activos y presentó en los Tribunales mil setecientos noventa y siete querellas (1797. Las partes en conflicto se ven en la obligación de esperar años en muchas ocasiones para obtener una determinación judicial e invertir valiosos recursos para que se resuelvan las controversias.
+
+Resulta imperativo que nuestro ordenamiento jurídico laboral resuelva los reclamos de nuestros trabajadores de manera ágil, eficiente y consistente. Es por ello, que se hace necesario facultar al Secretario del Trabajo a establecer procedimientos adjudicativos para ventilar y resolver ciertas reclamaciones de los trabajadores de conformidad con los procedimientos de adjudicación administrativa que provee la Ley Núm. 170 de 1988 conocida como Ley Procedimiento Administrativo u Uniforme.
+
+El ordenamiento jurídico de Puerto Rico ha considerado la legislación laboral como una de protección social.
+
+El desarrollo económico del país y la agilidad que requieren las transacciones comerciales, apuntan a la búsqueda de foros alternos especializados que puedan mediar y resolver rápidamente los conflictos obrero-patronales dentro de mecanismos institucionales que mantengan la estabilidad operacional en los negocios.
+
+Los beneficios de esta legislación son evidentes: se alivia la carga de los recursos legales del Departamento del Trabajo que hoy se utilizan en el litigio ante los tribunales de casos rutinarios de menor cuantía, y se provee la oportunidad de dedicar estos recursos a la gestión de atender con mayor efectividad y agresividad en todas las bases y niveles del litigio judicial los casos complejos y de mayor trascendencia jurídica en el campo de la legislación laboral tales como los casos de discrimen en el empleo por diversas causas, el hostigamiento sexual, la protección de los derechos de los obreros con impedimentos, etc. Simultáneamente, se reduce y alivia sustancialmente el calendario de casos en los Tribunales que pueden ser considerados en procedimientos administrativos cuasi judiciales en el propio Departamento del Trabajo donde de ordinario se inician las querellas obrero-patronales. El obrero a su vez, tendrá la oportunidad de obtener decisiones y justicia rápida en sus reclamos y los patronos reducirán sus costos y gastos de litigación administrativa y judicial.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
