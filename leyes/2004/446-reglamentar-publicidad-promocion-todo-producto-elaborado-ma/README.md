@@ -1,6 +1,6 @@
-# Ley Núm. 446 de 23 de septiembre de 2004: Ley para Reglamentar la Publicidad y Promoción de todo Producto Elaborado con "Ma huang", el guaraná o kola, el picolinato de cromio y la cáscara sagrada que vienen en productos para perder peso, para despertar el apetito sexual o para desarrollar músculos"
+# Ley Núm. 446 de 23 de septiembre de 2004: Ma huang
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004446.htm>
-- Date: 2004-09-23 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 446 de 23 de septiembre de 2004"; en vigor el 23 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220104052720 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/446-2004.pdf>
+- Date: 2004-09-23 (fecha de aprobación: "Ley Núm. 446 de 23 de septiembre de 2004"; en vigor el 23 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
