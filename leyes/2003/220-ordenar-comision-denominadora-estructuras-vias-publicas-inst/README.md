@@ -1,6 +1,6 @@
-# Ley Núm. 220 de 28 de agosto de 2003: Para ordenar a la Comisión Denominadora de Estructuras y Vías Públicas del Instituto de Cultura Puertorriqueña denomine la Escuela del Barrio Calabazas Arriba de Yabucoa con el nombre del distinguido profesor yabucoeño "Doroteo Peña Mora" en reconocimiento a sus valiosos esfuerzos para mejorar la ca
+# Ley Núm. 220 de 28 de agosto de 2003: Escuela Doroteo Peña Mora
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003220.htm>
-- Date: 2003-08-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-08-28; en vigor el 28 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250702133914 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/220-2003.pdf>
+- Date: 2003-08-28 (fecha de aprobación: "Ley Núm. 220 de 28 de agosto de 2003"; en vigor el 28 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
