@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 450 de 23 de septiembre de 2004
+
+Para enmendar la Regla 44 de las Reglas de Evidencia de 1979, según enmendadas, sobre credibilidad e impugnación de testigos, a los fines de modificar la redacción del inciso (B) para eliminar la confusión que se establece cuando se utiliza como sinónimo la credibilidad y la veracidad o mendacidad; enmendar el inciso (B)(4) para adoptar la doctrina vigente; enmendar el inciso (B)(5) para que haga referencia a la Regla 47; enmendar el inciso (B)(6) para hacer referencia a las Reglas 45 y 46 que regulan la presentación de prueba sobre el carácter o conducta del testigo en cuanto a veracidad o mendacidad; y, se añade un inciso (7) a los fines de incorporar la impugnación por contradicción.
+
+EXPOSICIÓN DE MOTIVOS
+
+En nuestra jurisdicción, el Derecho Probatorio establece las normas para la presentación, rechazo, admisión, evaluación y suficiencia de la evidencia que presentan las partes en un proceso judicial, con el fin de descubrir la verdad y hacer adjudicaciones Justas, rápidas y económicas. El Derecho de la Prueba tiene el objetivo de garantizar la confiabilidad de la prueba presentada, excluir prueba que no tiene valor probatorio o que viola principios constitucionales; proteger los derechos de las partes, especialmente los derechos de los acusados, evitar que se confunda al jurado o que se utilice el criterio ajeno a la justicia para decidir los casos; y, dirigir el poder de los jueces al establecer las guías para la evaluación del valor probatorio en la evidencia. En fin, son las reglas que determinan cuál es la prueba que debe llegar al juzgador de los hechos, sea el juez o el jurado, y que pretenden garantizar la justicia en los procedimientos judiciales. Véase, Emmanuelli; R.; Prontuario de Derecho Probatorio de Puerto Rico, Publicaciones FDEMFI, 1994.
+
+La Regla 44 establece quien puede impugnar y cuáles son los medios de impugnación. La impugnación de los testigos es uno de los mecanismos más eficaces para el descubrimiento de la verdad y es un corolario del contrainterrogatorio. La prueba de impugnación sólo sirve a los fines de menoscabar la credibilidad del testigo. No se puede utilizar como evidencia sustantiva.
+
+La Asamblea Legislativa estima prudente y necesario aprobar la presente Ley de manera que se enmiende la Regla 44 de las Reglas de Evidencia de 1979, según enmendadas, sobre credibilidad e impugnación de testigos, a los fines de modificar la redacción del inciso (B) para eliminar la confusión que se establece cuando se utiliza como sinónimo la credibilidad y la veracidad o mendacidad; enmendar el inciso (B) (4) para adoptar la doctrina del caso Pueblo v. Figueroa Gómez, 113 D.P.R. 138 (1982); enmendar el inciso (B)(5) para que haga referencia a la Regla 47; enmendar el inciso (B)(6) para hacer referencia a las Reglas 45 y 46 que regulan la presentación de prueba sobre el carácter o conducta del testigo en cuanto a veracidad o mendacidad; y, se añade un inciso (7) a los fines de incorporar la impugnación por contradicción.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
