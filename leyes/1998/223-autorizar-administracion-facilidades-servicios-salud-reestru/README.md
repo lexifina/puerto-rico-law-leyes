@@ -1,6 +1,6 @@
-# Ley Núm. 223 de 9 de agosto de 1998: Para autorizar a la Administración de Facilidades y Servicios de Salud a reestructurar y refinanciar el balance de las líneas de crédito
+# Ley Núm. 223 de 9 de agosto de 1998: Ley para la Reestructuración y Refinanciamiento de la Deuda de AFASS
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98223.htm>
-- Date: 1998-08-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-08-09; en vigor el 9 de agosto de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250417210550 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/223-1998.pdf>
+- Date: 1998-08-09 (fecha de aprobación: "Ley Núm. 223 de 9 de agosto de 1998"; en vigor el 9 de agosto de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
