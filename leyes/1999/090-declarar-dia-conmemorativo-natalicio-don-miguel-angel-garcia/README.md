@@ -1,6 +1,6 @@
-# Ley Núm. 90 de 9 de marzo de 1999: Para Declarar Día Conmemorativo del Natalicio de Don Miguel Angel García Méndez
+# Ley Núm. 90 de 9 de marzo de 1999: Día Conmemorativo del Natalicio de Don Miguel Ángel García Méndez
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99090.htm>
-- Date: 1999-03-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-03-09; en vigor el 9 de marzo de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220925153201 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/90-1999.pdf>
+- Date: 1999-03-09 (fecha de aprobación: "Ley Núm. 90 de 9 de marzo de 1999"; en vigor el 9 de marzo de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
