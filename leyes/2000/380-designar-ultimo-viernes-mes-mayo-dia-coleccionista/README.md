@@ -1,6 +1,6 @@
-# Ley Núm. 380 de 6 de septiembre de 2000: Para designar el último viernes del mes de mayo el día del Coleccionista
+# Ley Núm. 380 de 6 de septiembre de 2000: DIA DEL COLECCIONISTA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000380.htm>
-- Date: 2000-09-06 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2000-09-06; en vigor el 6 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250422130812 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/380-2000.pdf>
+- Date: 2000-09-06 (fecha de aprobación: "Ley Núm. 380 de 6 de septiembre de 2000"; en vigor el 6 de septiembre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
