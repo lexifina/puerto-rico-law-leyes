@@ -1,6 +1,6 @@
-# Ley Núm. 213 de 28 de agosto de 2003: Para establecer un Centro de Estudios y Documentación sobre la Educación Superior Puertorriqueña, adscrito al Consejo de Educación Superior de Puerto Rico.
+# Ley Núm. 213 de 28 de agosto de 2003: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003213.htm>
-- Date: 2003-08-28 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación."; aprobada el 2003-08-28; en vigor el 28 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104252 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/213-2003.pdf>
+- Date: 2003-08-28 (fecha de aprobación: "Ley Núm. 213 de 28 de Agosto de 2003"; en vigor el 28 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
