@@ -1,6 +1,6 @@
-# Ley Núm. 143 de 15 de junio de 2003: Ley para Identificar y Actualizar la Información de las Estructuras que Tengan
+# Ley Núm. 143 de 15 de junio de 2003: Para ordenar al Instituto de Cultura Puertorriqueña a identificar y actualizar la información de las estructuras enclavadas en la 'zona urbana y en otros terrenos del Municipio de Morovis que tengan un valor arqueológico, histórico y cultural como parte del patrimonio cultural de este Municipio.
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607142834 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/143-2003.pdf>
-- Date: 2003-06-15 (fecha de aprobación: "Ley Núm. 143 de 15 de junio de 2003"; en vigor el 15 de junio de 2003)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003143.htm>
+- Date: 2003-07-01 (cláusula de vigencia: "Esta Ley comenzará a regir a partir del 1 de julio de 2003. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; en vigor el 1 de julio de 2003)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 4
