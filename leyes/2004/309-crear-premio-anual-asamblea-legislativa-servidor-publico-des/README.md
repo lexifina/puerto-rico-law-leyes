@@ -1,6 +1,6 @@
-# Ley Núm. 309 de 15 de septiembre de 2004: Ley para crear el Premio Anual de la Asamblea Legislativa al Servidor/a Público Destacado/a en el Campo de la Protección y el Bienestar de las Personas con Impedimentos
+# Ley Núm. 309 de 15 de septiembre de 2004: Ley del “Premio Anual de la Asamblea Legislativa al Servidor/a Público Destacado/a en
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004309.htm>
-- Date: 2004-09-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-09-15; en vigor el 15 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231001110910 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/309-2004.pdf>
+- Date: 2004-09-15 (fecha de aprobación: "Ley Núm. 309 de 15 de septiembre de 2004"; en vigor el 15 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
