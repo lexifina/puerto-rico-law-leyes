@@ -4,4 +4,10 @@ Presidente de la Cámara
 
 Presidente del Senado
 
-Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores.
+DEPARTAMENTO DE ESTADO
+CERTIFICO: Que es copia fiel y exacta del original
+aprobado y firmado por la Gobernadora del Estado Libre
+Asociado de Puerto Rico.
+A la fecha de:
+
+Secretaria Auxiliar
