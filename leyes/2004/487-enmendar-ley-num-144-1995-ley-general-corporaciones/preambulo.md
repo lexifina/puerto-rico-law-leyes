@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 487 de 23 de septiembre de 2004
+
+Para enmendar la Ley Núm. 144 de 10 de agosto de 1995, según enmendada, conocida como “Ley General de Corporaciones", con el propósito de añadir los nuevos Capítulo XIX, XX, y XXI que dispondrán sobre la creación y las normas aplicables a las "compañías de responsabilidad limitada"; y otros extremos relacionados.
+
+EXPOSICION DE MOTIVOS
+
+Pertenecemos a un sistema global económico donde la rigorosa competencia nos obliga a modernizar nuestras leyes de comercio y adoptar aquellas leyes que otorguen a los ciudadanos del Estado Libre Asociado de Puerto Rico (ELA), al igual que a inversionistas extranjeros, la mayor flexibilidad para levantar capital y poder mantenernos competitivos a nivel mundial. La formación de capital local y la atracción del inversionista del exterior es una función de las organizaciones empresariales, como, por ejemplo, la corporación y las sociedades. Sin embargo, la dinámica de la entidad empresarial va cambiando a través de los tiempos. La evolución de las corporaciones y las sociedades, incluyendo la sociedad de responsabilidad limitada, son productos del desarrollo económico y social y de la necesidad de maximizar los recursos. La más reciente de estas entidades es la compañía de responsabilidad limitada. Al adoptar esta ley autorizando la creación de las compañías de responsabilidad limitada, se facilita la creación de nuevas entidades y se convierte al ELA en un lugar más atractivo para el establecimiento de negocios, lo que ayuda a promover nuestro desarrollo económico.
+
+La compañía de responsabilidad limitada goza de un respaldo mundial por sus ventajas organizacionales. A nivel mundial, la compañía de responsabilidad limitada es una entidad adoptada por muchas empresas y es reconocida en varios países. Los cincuenta estados de los Estados Unidos, así como las Islas Vírgenes, han creado legislación, adoptando las compañías de responsabilidad limitada con el fin de promover sus respectivas economías. Autorizar la creación de este tipo de entidad en el Estado Libre Asociado de Puerto Rico proveerá un atractivo adicional a los existentes para aquellas personas o empresas que se interesen en hacer negocios en Puerto Rico. Se trata de una alternativa más para hacer negocios en nuestra Isla. La flexibilidad de la entidad reduce los gastos administrativos y convierte a la empresa que la utiliza en una más competitiva.
+
+Por todo lo antes expuesto, esta Asamblea Legislativa considera que esta legislación permitirá que el ELA mantenga un mejor nivel competitivo con los diferentes estados de los Estados Unidos, y, al igual, con las diferentes economías del mundo. Esta medida también pondrá al ELA en la vanguardia de las leyes de entidades empresariales, promoverá la inversión del exterior en Puerto Rico, dará a empresas puertorriqueñas más flexibilidad en su organización, y propiciará así el desarrollo industrial y económico del Estado Libre Asociado de Puerto Rico.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
