@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 325 de 29 de diciembre de 2003
+
+Para declarar el mes de mayo, de cada año, como el "Mes de las Personas de Edad Avanzada" en el Estado Libre Asociado de Puerto Rico; establecer que la Oficina para los Asuntos de ]a Vejez, el Departamento de Educación, el Departamento de Salud, el Programa de Gerontología de la Escuela Graduada de Salud Pública del Recinto de Ciencias Médicas de la Universidad de Puerto Rico, y el Departamento de la Familia, entre otros organismos públicos y municipales, realizarán actividades encaminadas a cumplir con los propósitos de esta Ley.
+
+EXPOSICION DE MOTIVOS
+
+Las personas de edad avanzada han dado el todo por el todo para levantar la sociedad en la que hoy vivimos. Son ellos los que ayer forjaron nuestro presente a costa de sacrificios, desvelos, trabajo, inclusive en tiempos de enfermedad.
+
+Actualmente, en Puerto Rico, el 30 de abril de cada año se le rinde homenaje a "la vejez" puertorriqueña. (Véase, en la Ley Núm. 3 de 24 de abril de 1962 y en la Resolución Conjunta Núm. 22 de 30 de abril de 1970). Sin embargo, es de nuestro conocimiento que la Oficina para los Asuntos de la Vejez, durante todo el mes de mayo, de cada año, celebran una serie de actividades de reconocimiento y orientación en beneficio de las personas de edad avanzada.
+
+Como vemos, "fácticamente" hablando, el día 30 de abril de cada año marca el inicio de una serie de actividades a favor de las personas de edad avanzada y de la ciudadanía en general, que se extiende durante todo el mes de mayo siguiente.
+
+Por tanto, esta Asamblea Legislativa entiende meritorio el que se establezca en el mes de mayo, de cada año, el "Mes de las Personas de Edad Avanzada", fomentándose la participación del sector público y privado en las distintas actividades que se organicen y se realicen en honor de las personas de edad avanzada en nuestra Isla.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
