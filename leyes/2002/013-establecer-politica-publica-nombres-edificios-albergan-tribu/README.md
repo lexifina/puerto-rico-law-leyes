@@ -1,6 +1,6 @@
-# Ley Núm. 13 de 5 de enero de 2002: Para establecer la política pública a los nombres de los edificios que albergan al Tribunal General
+# Ley Núm. 13 de 5 de enero de 2002: Ley de los Nombres de los Edificios del Tribunal General de Justicia del Estado
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002013.htm>
-- Date: 2002-01-05 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2002-01-05; en vigor el 5 de enero de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250419061654 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/13-2002.pdf>
+- Date: 2002-01-05 (fecha de aprobación: "Ley Núm. 13 de 5 de enero de 2002"; en vigor el 5 de enero de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
