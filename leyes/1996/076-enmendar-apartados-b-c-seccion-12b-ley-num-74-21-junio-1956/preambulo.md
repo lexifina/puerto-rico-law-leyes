@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+(P. de la C. 1000)
+(Reconsiderado)
+
+LEY
+
+Para enmendar los apartados (a), (b) y (c) de la Sección 12B de la Ley Núm. 74 de 21 de junio de 1956, según enmendada, conocida como "Ley de Seguridad de Empleo de Puerto Rico", con el propósito de incluir a las personas de edad avanzada en el programa de adiestramiento y trabajo establecido mediante el Fondo para el Fomento de Oportunidades de Trabajo creado por esta ley; proveer para la concesión de incentivos a patronos que ofrezcan adiestramiento y trabajo a la población de edad avanzada.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 74 de 21 de junio de 1956, según enmendada, conocida como "Ley de Seguridad de Empleo de Puerto Rico" se creó con el propósito de promover la seguridad de empleo y proveer el pago de compensación a personas desempleadas mediante la acumulación de fondos de reserva. Esta Ley ha sufrido un número considerable de enmiendas para atemperarla a las necesidades surgidas desde su aprobación. Una de las leyes enmendatorias de la Ley Núm. 74, supra, es la Ley Núm. 52 de 9 de agosto de 1991, mediante la cual se creó un fondo especial para ayudar a combatir el desempleo en nuestro país mediante la creación de un programa para generar nuevas oportunidades de empleo. Posteriormente, la Ley Núm. 93 de 17 de noviembre de 1993, realizó enmiendas a la Ley Núm. 74, dirigidas a liberalizar el uso del "Fondo para el Fomento de Oportunidades de Trabajo", hacia la protección de empleos existentes.
+
+La Asamblea Legislativa está consciente del problema de desempleo existente en el grupo de personas de edad avanzada. Garantizar la autonomía de la vejez forma parte de la acción previsora del Estado. La Ley Núm. 121 de 12 de julio de 1986 establece la política pública y la Carta de Derechos de las Personas de Edad Avanzada en Puerto Rico. Asimismo, la Oficina para los Asuntos de la Vejez, adscrita a la Oficina el Gobernador, fue creada con el propósito, entre otros, de planificar y coordinar con las diversas agencias públicas y entidades privadas los programas y servicios relacionados con las personas de edad avanzada para asegurar la implantación de la política pública de una manera integral.
+Según el censo de 1990, la población total de Puerto Rico era de 3,522,037 habitantes, de los cuales 465,736 eran personas de 60 años de edad o más, esto representa que el 13% de nuestra población estaba compuesta por personas de edad avanzada.
+
+Consideramos necesario disponer expresamente que las personas de edad avanzada estarán incluidas dentro del programa de oportunidades de trabajo, creado mediante el Fondo Especial de la Ley de Seguridad de Empleo de Puerto Rico. Según expresara el Juez Asociado del Tribunal Supremo de los Estados Unidos, Hon. Thurgood Marshall, en opinión emitida en el caso Vance v. Bradley, 440 U. S. 93, 112-124 (1979) respecto a la constitucionalidad del retiro mandatorio: "cuando se afecta críticamente las oportunidades de un individuo para procurarse el sustento o la autoestima y dignidad personales, como ocurre al implantarse el retiro obligatorio a determinada edad máxima, lo judicial-a manera de un criterio intermedio entre el de racionalidad y el de examen escrito-debe escudriñar cuidadosamente las desventajas o privaciones que acarrea para las personas de mayor edad, rechazar las generalizaciones estereotipadas respecto al efecto desgastador de la edad y requerir que exista una fundamentación empírica sustancial cuando se pretenda establecer legislativamente una relación entre la edad y la idoneidad para el trabajo".
+
+La Asamblea Legislativa estima necesario que el uso del Fondo para el Fomento de Oportunidades de Trabajo incluya oportunidades de capacitación o adiestramiento para las personas de edad avanzada que así lo requieran. Es necesario, además, disponer para la concesión de incentivos a los patronos que ofrezcan trabajo y adiestramiento a la población de edad avanzada. La aprobación de esta medida será de gran beneficio para estas personas que confrontan una serie de cambios en los patrones sociales y económicos debido, principalmente, a las nuevas tendencias y los avances de la tecnología.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
