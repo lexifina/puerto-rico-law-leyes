@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 195 DE 18 DE AGOSTO DE 2002
+
+Para enmendar los incisos (B), (C), (D) y (E) del párrafo (2) del apartado (bb) de la Sección 1023; enmendar el párrafo (6) del apartado (a) y los párrafos (3) y (6) del apartado (b) de la Sección 1169 de la Ley Núm. 120 de 31 de octubre de 1994, según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 1994”, a los fines de aumentar la cantidad máxima permitida como deducción a una Cuenta de Retiro Individual (IRA) y permitir que toda persona natural se beneficie de dicha deducción hasta la edad de setenta y cinco (75) años.
+
+EXPOSICION DE MOTIVOS
+
+Las cuentas de retiro individual, conocidas comúnmente como IRA (“Individual Retirement Accounts”), son uno de los mejores instrumentos financieros que hay disponibles para aquellos ciudadanos que quieran de un modo seguro y versátil prepararse para la transición a una vida de ingresos anuales fijos durante el transcurso de su retiro. Para este fin la Ley Núm. 120 de 31 de octubre de 1994, según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 1994”, estableció las cuentas de retiro individual, con el objetivo de fomentar el ahorro en nuestra ciudadanía y asegurarles una fuente de ingresos adicionales a las personas para ayudarles a sobrellevar el costo de vida, luego de que se acojan a un merecido retiro.
+
+El “Código de Rentas Internas de Puerto Rico de 1994” permite que cualquier persona que reciba ingresos o que esté casada puede establecer una cuenta de retiro individual. Para fines de impuestos, la cantidad que contribuye a éstos anualmente es un crédito que reduce los ingresos tributables en su planilla. Del año 1998 la contribución máxima permitida en adelante es de $3,000 por persona o de $6,000 por pareja por año.
+
+Las cuentas IRA son una pieza adicional en el proceso de planificación financiera de los residentes de Puerto Rico. La importancia de dichas cuentas de retiro ha quedado plasmado en el crecimiento registrado durante los pasados cinco años. De acuerdo a la Oficina del Comisionado de Instituciones Financieras, el total de las cuentas de retiro individual (IRA) en el sistema financiero de Puerto Rico ha aumentado, de $934.5 millones en 1996 a $1,731.5 millones en 2000, representando una tasa de crecimiento de aproximadamente 85 por ciento.
+
+Las cuentas de retiro individual no son meramente una manera de fomentar el ahorro privado en nuestra economía. Las mismas también ofrecen a los residentes en Puerto Rico una alternativa personal de seguridad social, además de proveer una fuente de formación de capital financiero para varios de los organismos o entidades bancarias que demostrasen, a satisfacción del Secretario de Hacienda, que el modo mediante el cual administrarían el fideicomiso sería consistente con los requisitos de lo dispuesto en el Código de Rentas Internas de Puerto Rico de 1994. En la medida que se estimule el ahorro privado entre los ciudadanos se impactaría positivamente los niveles de inversión interna y por consiguiente, un mayor crecimiento en el ingreso nacional.
+
+Como parte de la política fiscal y cambios a leyes contributivas para hacer justicia a nuestro ciudadanos, esta pieza legislativa pretende brindar reconocimiento y permitir a las personas que sintiéndose aptas y teniendo las capacidades y los deseos quieran aportar a un sistema de retiro. Además, la medida presenta una propuesta encaminada a aliviar la responsabilidad contributiva de nuestros ciudadanos, aumentando la deducción por cuentas de retiro individual de $3,000 a $5,000 por contribuyente y de $6,000 a $10,000 por pareja. También hace justicia al extenderse a la edad de setenta y cinco (75) años el período hasta el cual un ciudadano se puede beneficiar de esta disposición. Con esta propuesta, se desea dar un respiro contributivo, a la vez que fomenta el ahorro para usos futuros.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
