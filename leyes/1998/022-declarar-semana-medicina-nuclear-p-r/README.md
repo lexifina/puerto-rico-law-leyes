@@ -1,6 +1,6 @@
-# Ley Núm. 22 de 10 de enero de 1998: Declarar Semana de la Medicina Nuclear en P.R
+# Ley Núm. 22 de 10 de enero de 1998: Semana de la Medicina Nuclear
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/lex98022.htm>
-- Date: 1998-01-10 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-01-10; en vigor el 10 de enero de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423203926 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/22-1998.pdf>
+- Date: 1998-01-10 (fecha de aprobación: "Ley Núm. 22 de 10 de enero de 1998"; en vigor el 10 de enero de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
