@@ -1,6 +1,6 @@
-# Ley Núm. 89 de 3 de agosto de 2001: Para disponer que el Instituto de Cultura declare monumentos históricos estructuras que daten antes del 1920
+# Ley Núm. 89 de 3 de agosto de 2001: Ley para Declarar Monumentos Históricos las Estructuras de la Zona Urbana
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001089.htm>
-- Date: 2001-08-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-08-03; en vigor el 3 de agosto de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 2
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210510193345 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/89-2001.pdf>
+- Date: 2001-08-03 (fecha de aprobación: "Ley Núm. 89 de 3 de agosto de 2001"; en vigor el 3 de agosto de 2001)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 3
