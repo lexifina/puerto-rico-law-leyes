@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 234 de 27 de Septiembre de 2002)
+
+Para designar el 1 de julio de cada año como el "Día Nacional de la Conciencia y Reflexión Ambiental en Puerto Rico", en reconocimiento a la creación de la Junta de Calidad Ambiental como agencia pionera en América en el control y reglamentación de la contaminación y la degradación ambiental; encomendar a la Junta de Calidad Ambiental, a las agencias estatales y a los gobiernos municipales funciones relacionadas con esta Ley y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Junta de Calidad Ambiental de Puerto Rico fue la primera agencia nacional reguladora para el control de la contaminación y degradación ambiental, creada por país alguno de América. Este hecho histórico fue posible mediante la aprobación de la Ley Núm. 9 de 18 de junio de 1970, mejor conocida como "Ley Sobre Política Pública Ambiental", que dió origen a la JCA el 1 de julio de 1970. Cinco meses después de este acontecimiento, el 2 de diciembre de 1970, nació la Agencia de Protección Ambiental Federal. Dicha agencia estadounidense fue establecida mediante la radicación y posterior aprobación por el Congreso del Plan de Reorganización Núm. 3 de 9 de julio de 1970. En otras palabras, Puerto Rico fue el primer país de América en crear una dependencia gubernamental nacional para el control de la contaminación y la degradación del ambiente. Más aún, el Programa de las Naciones Unidas del Medio Ambiente (PNUMA), que posee oficinas regionales a través de todo el mundo, fue creado también con posterioridad a la JCA el 5 de junio de 1972.
+
+De acuerdo con la información disponible, parece ser que el único país del mundo que creó una entidad gubernamental para el control de la contaminación ambiental con anterioridad a Puerto Rico fue Suecia cuando establecieron, en el año 1967, la Agencia Sueca de Protección Ambiental. Esta iniciativa visionaria de nuestro país no puede pasar inadvertida ya que tal acción nos puso en un lugar privilegiado de la protección y conservación ambiental a nivel internacional. En el pasado hemos cometido errores al no establecer una agenda ambiental clara, así como en la fiscalización de las leyes y reglamentos vigentes para la protección de nuestros recursos naturales. En el camino es probable que se cometan también otros errores. Pero es innegable el hecho que nuestra Isla del Encanto dió un paso de avanzada el 1 de julio de 1970 que hay que recordar y celebrar. Esto nos va a brindar la oportunidad como pueblo, cada año, de llevar a cabo una profunda reflexión en tomo a nuestras acciones individuales y colectivas con respecto al ambiente.
+
+Esta actividad anual nos ayudará a identificar y modificar hábitos ambientales y a adoptar estilos de vida y de consumo cónsonos con la conservación del entorno ambiental. Sin lugar a dudas, esta celebración contribuirá a que le rindamos la conciencia y reflexión necesaria a nuestros recursos naturales y ambientales, y a lograr un balance adecuado entre la conservación de nuestros recursos naturales y el desarrollo económico del terruño borincano.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
