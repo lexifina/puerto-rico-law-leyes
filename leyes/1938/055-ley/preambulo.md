@@ -1,0 +1,7 @@
+# Título y exposición de motivos
+
+[No. 55]
+
+DEPARTAMENTO DE JUSTICIA DE PUERTO RIGO, EN La OFICINA DEL PROCURADOR GENERAL; CREANDO EL CARGO DE VIGILANTE EN DICHA BIBLIOTECA, Y PARA OTROS FINES.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
