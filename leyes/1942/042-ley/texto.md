@@ -1,0 +1,5 @@
+[No. 42] AN ACT TO AMEND SECTION 72 OF THE CIVIL CODE OF PUERTO RICO, 1930 EDITION, AND FOR OTHER PURPOSES. Be it enacted by the Legislature of Puerto Rico: Section 1.—Section 72 of the Civil Code of Puerto Rico, 1930 edition, is hereby amended to read as follows: "Section 72.—On petition of an interested party, the district courts, for just cause, may waive the fourth degree of consanguinity; Provided, That when cousins germane have lived in concubinage and there are children as a result of such union, any minister, priest or judge, required to do so, may celebrate the marriage, without dispensation, and he shall notify the corresponding district court, by affidavit, of the facts in the case, to the end that it may be entered in the minutes of the court as if the latter had granted such dispensation."
+
+LAWS OF PUERTO RICO
+
+現けば Section 2.—All laws or parts of laws in conflict herewith are hereby repealed. Section 3.—This Act shall take effect ninety days after its approval. Approved, April 22, 1942.
