@@ -1,6 +1,6 @@
-# Ley Núm. 176 de 16 de agosto de 2002: Para crear el Comité Interagencial de Tránsito y disponer que el Secretario coordinará, presidirá y tendrá a su cargo el Comité para establecer las reglas o reglamentos necesarios
+# Ley Núm. 176 de 16 de agosto de 2002: Ley del Comité Interagencial de Tránsito a Cargo del DTOP
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002176.htm>
-- Date: 2002-08-16 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 176 DE 16 DE AGOSTO DE 2002"; en vigor el 16 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092934 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DTOP/176-2002.pdf>
+- Date: 2002-08-16 (fecha de aprobación: "Ley Núm. 176 de 16 de agosto de 2002"; en vigor el 16 de agosto de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
