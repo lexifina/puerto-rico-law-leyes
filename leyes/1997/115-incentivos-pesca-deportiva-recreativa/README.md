@@ -1,6 +1,6 @@
-# Ley Núm. 115 de 6 de septiembre de 1997: Ley de incentivos de la pesca deportiva y recreativa
+# Ley Núm. 115 de 6 de septiembre de 1997: Ley para la Promoción y el Desarrollo de la Pesca Deportiva y Recreacional de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97115.htm>
-- Date: 1997-09-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1997-09-06; en vigor el 6 de septiembre de 1997)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103720 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/RecrDe/115-1997.pdf>
+- Date: 1997-09-06 (fecha de aprobación: "Ley Núm. 115 de 6 de septiembre de 1997"; en vigor el 6 de septiembre de 1997)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
