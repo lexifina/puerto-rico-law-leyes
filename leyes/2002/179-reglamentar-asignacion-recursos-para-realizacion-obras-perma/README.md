@@ -1,6 +1,6 @@
-# Ley Núm. 179 de 16 de agosto de 2002: Ley para Reglamentar la Asignación de Recursos para la Realización de Obras Permanentes (Barril) y la Adquisición de Equipo, Compra de Materiales y Otras Actividades de Interés Social (Barrilito)
+# Ley Núm. 179 de 16 de agosto de 2002: Ley para Reglamentar la Asignación de Recursos para la Realización de Obras
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002179.htm>
-- Date: 2002-08-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y aplicará a las resoluciones conjuntas que se radiquen a partir de la vigencia de ésta. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enm"; aprobada el 2002-08-16; en vigor el 16 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 13
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092847 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/179-2002.pdf>
+- Date: 2004-01-13 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 52 de 13 de Enero de 2004; fecha de aprobación de esa última enmienda (13 de enero de 2004); ley original aprobada el 16 de agosto de 2002; en vigor el 13 de enero de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 14
