@@ -1,6 +1,6 @@
-# Ley Núm. 257 de 26 de agosto de 1998: Para Declarar El Mes de Julio "Mes Del Artesano Puertorriqueño"
+# Ley Núm. 257 de 26 de agosto de 1998: Mes del Artesano Puertorriqueño
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98257.htm>
-- Date: 1998-08-26 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 1998-08-26; en vigor el 26 de agosto de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220110142402 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/257-1998.pdf>
+- Date: 1998-08-26 (fecha de aprobación: "Ley Núm. 257 de 26 de agosto de 1998"; en vigor el 26 de agosto de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
