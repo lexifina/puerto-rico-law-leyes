@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+LEY NUM. 211 DE 29 DE AGOSTO DE 2002
+
+Para enmendar los Artículos 22, 24, 25, 27, 28 y 32 de la Ley Núm. 342 de 16 de diciembre de 1999, conocida como “Ley Para el Amparo a Menores en el Siglo XXI”, a los fines de incluir la representación expresa de los municipios como parte de las estructuras y entidades administrativas que se disponen para atender la problemática del maltrato a menores en dicha ley; así como para establecer un “Programa de Orientación Televisado contra el Maltrato de Menores”.
+
+EXPOSICION DE MOTIVOS
+
+El Estado Libre Asociado de Puerto Rico, como parte de su deber ministerial, ha reestructurado y enmendado en varias ocasiones el marco legal aplicable para prevenir y erradicar el maltrato físico, sicológico y mental contra nuestros niños y jóvenes. Lamentablemente, la divulgación pública de noticias y eventos relacionados al maltrato de los niños y jóvenes señalan que hace falta una mayor coordinación y cooperación entre todas las entidades gubernamentales para lograr dichos propósitos.
+
+Precisamente, con la aprobación de la Ley Núm. 342 de 16 de diciembre de 1999, conocida como “Ley para el Amparo a Menores en el Siglo XXI”, se pretendió reenfocar y establecer una nueva política pública que incluyera el aporte de los ciudadanos, el sector privado y las agencias concernidas para la atención de este asunto. Sin embargo, en muchas de las estructuras administrativas que se establecieron para ayudar al Departamento de la Familia en su inmensa labor se omitió la participación y cooperación de importancia que los municipios del país podrían aportar en esta área.
+
+Al día de hoy, entendemos necesario y prudente el otorgar esa participación a nuestros municipios ya que ellos pueden identificar y detectar situaciones en las comunidades que puedan representar posibles casos de maltrato a niños o jóvenes. Los municipios, al estar en contacto directo con las comunidades y los ciudadanos, pueden alertar y referir aquellas situaciones para que sean atendidas de manera eficaz por el Departamento de la Familia.
+
+Dentro de las áreas que reglamenta la Ley Núm. 342, antes señalada, y que es necesario enmendar para incluir a los municipios o sus representantes figura el Artículo 22 para hacer mandatorio que en los municipios se le confiera prioridad a las situaciones que envuelvan Maltrato de Menores y por consiguiente se produzca la debida coordinación de esfuerzos para la prestación de servicios relacionados. Los Artículos 24 y 25 de dicha Ley, que disponen la composición de la Junta Asesora de Ciudadanos para el Amparo a Menores y sobre la Junta Revisora de Planes de Emergencia, también deben incluir la participación directa de los municipios. De igual manera, los Artículos 27 y 28 deben enmendarse para que se incluya una consulta previa a los municipios antes de adoptar el Plan Regional para Servicios de Protección por el Departamento de la Familia, así como que dicho Departamento remita a los municipios el Informe Anual sobre la prevención y tratamiento de las situaciones de maltrato, que según se dispone sólo es obligación circular a la Gobernadora y a la Asamblea Legislativa.
+
+Por otro lado, el Artículo 32 de la Ley Núm. 342, supra, debe enmendarse para obligar al Departamento de la Familia el implementar un “Programa de Orientación y Educación Televisado” dirigido a concientizar, solidarizar y capacitar a la ciudadanía para detectar y combatir los casos de maltrato o negligencia contra nuestros niños y jóvenes. Esta herramienta educacional pública integrará y buscará la cooperación de los sectores privados, comunitarios y profesionales multidisciplinarios, así como exhortará a los medios de comunicación privados y comerciales para que se integren a dicho esfuerzo como un servicio público.
+
+Con las enmiendas propuestas complementaríamos la disponibilidad de los recursos disponibles para ser verdaderamente efectivos y eficientemente coordinados en aras del bienestar de nuestra juventud que tanto necesita de este tipo de apoyo. Las familias, las comunidades y toda la sociedad exigen que busquemos nuevas avenidas para atender esta problemática que tanto nos afecta. En los albores del nuevo siglo se hace necesario este esfuerzo.
+
+Hacia tal fin se dirige la presente medida como vehículo legislativo adecuado a los fines de enmendar la Ley Núm. 342 de 16 de diciembre de 1999, conocida como “Ley para el Amparo a Menores en el Siglo XXI”, con el propósito de incluir expresamente a los municipios en la estructuras administrativas que la misma provee y el establecer un “Programa de Orientación Pública Televisada”.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
