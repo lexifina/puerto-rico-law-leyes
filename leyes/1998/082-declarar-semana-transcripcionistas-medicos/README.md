@@ -1,6 +1,6 @@
-# Ley Núm. 82 de 11 de junio de 1998: Declarar la Semana de los Transcripcionistas Médicos
+# Ley Núm. 82 de 11 de junio de 1998: Semana de los Transcripcionistas Médicos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98082.htm>
-- Date: 1998-06-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-06-11; en vigor el 11 de junio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230328084559 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/82-1998.pdf>
+- Date: 1998-06-11 (fecha de aprobación: "Ley Núm. 82 de 11 de junio de 1998"; en vigor el 11 de junio de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
