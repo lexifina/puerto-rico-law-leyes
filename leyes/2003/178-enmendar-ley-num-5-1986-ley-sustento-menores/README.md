@@ -1,6 +1,6 @@
-# Ley Núm. 178 de 1 de agosto de 2003: Para enmendar la Ley Núm. 5 de 1986: Ley de Sustento de Menores
+# Ley Núm. 178 de 1 de agosto de 2003: (P. del S. 2295)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003178.htm>
-- Date: 2003-08-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su probación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-08-01; en vigor el 1 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210627000653 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0178-2003.pdf>
+- Date: 2003-08-01 (fecha de aprobación: "LEY NUM. 178 1 DE AGOSTO DE 2003"; en vigor el 1 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 35
