@@ -2,4 +2,7 @@
 
 Presidente de la Cámara
 
-Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores.
+DEPARTAMENTO DE ESTADO
+Certifico: Que es copia fiel y exacta del original
+aprobación y firmado por la Gobernadora del Estado
+Libre Asociado de Puerto Rico.
