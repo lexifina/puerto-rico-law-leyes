@@ -1,6 +1,6 @@
-# Ley Núm. 69 de 11 de agosto de 1997: Enmienda a la Ley de Alquileres Razonables
+# Ley Núm. 69 de 11 de agosto de 1997: (P. de la C. 254)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97069.htm>
-- Date: 1997-08-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1997-08-11; en vigor el 11 de agosto de 1997)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240511061348 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0069-1997.pdf>
+- Date: 1997-08-11 (fecha de aprobación: "LEY 69 11 DE AGOSTO DE 1997"; en vigor el 11 de agosto de 1997)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
