@@ -1,6 +1,6 @@
-# Ley Núm. 193 de 21 de agosto de 2003: Para crear el Inventario de Estructuras y Propiedades Públicas y Privadas en Desuso
+# Ley Núm. 193 de 21 de agosto de 2003: Ley para Crear el Inventario de Estructuras y Propiedades Públicas y Privadas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003193.htm>
-- Date: 2003-08-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2003-08-21; en vigor el 21 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151638 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DTOP/193-2003.pdf>
+- Date: 2003-08-21 (fecha de aprobación: "Ley Núm. 193 de 21 de agosto de 2003"; en vigor el 21 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
