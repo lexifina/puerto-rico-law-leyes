@@ -1,6 +1,6 @@
-# Ley Núm. 422 de 22 de septiembre de 2004: Ley para declarar el último miércoles del mes de abril, de cada año como el "Día de Reconocimiento de los Esfuerzos de Prevención e Intervención del Maltrato de Menores por los Grupos y Organizaciones Privadas, Profesionales y de Base Comunitaria"
+# Ley Núm. 422 de 22 de septiembre de 2004: Ley del “Día de Reconocimiento de los Esfuerzos de Prevención e Intervención
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004422.htm>
-- Date: 2004-09-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-09-22; en vigor el 22 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220104133139 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/422-2004.pdf>
+- Date: 2004-09-22 (fecha de aprobación: "Ley Núm. 422 de 22 de septiembre de 2004"; en vigor el 22 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
