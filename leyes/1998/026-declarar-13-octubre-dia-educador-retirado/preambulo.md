@@ -1,21 +1,43 @@
 # Título y exposición de motivos
 
-LEY NUM. 26 DEL 10 DE ENERO DE 1998
+Ley del “Día del Educador Retirado”
 
-Para declarar el 13 de octubre de cada año como el "Día del Educador Retirado".
+Ley Núm. 26 de 10 de enero de 1998
 
-EXPOSICION DE MOTIVOS
+Para declarar el 13 de octubre de cada año como el “Día del Educador Retirado”.
 
-A través de toda la historia se ha observado que la educación es uno de los hechos más constantes de la vida humana, cuya característica esencial es distinguir al hombre de los demás seres del universo. Mediante la educación se descubre y aprende la historia del hombre y su mundo, con el fin de desarrollar en el ser humano una afinidad con el deseo de la perfección continua. El sistema educativo tiene como función principal, desarrollar el potencial del ser humano en sus múltiples dimensiones sociales, morales, intelectuales y vocacionales. Reiteradamente se ha expresado que la escuela y el hogar son los cimientos fundamentales de la sociedad, por lo que es imprescindible destacar la figura del educador en el proceso educativo.
+EXPOSICIÓN DE MOTIVOS
 
-El escenario principal en todo proceso educativo es la escuela. En este escenario existen dos figuras protagonistas: el alumno y el maestro. El maestro es el educador, es la persona que, por tener fe en la importancia a la tarea a que se dedica, compromete su vida a su profesión. El educador tiene entre sus manos una magna empresa: esculpir los espíritus de los hombres y mujeres del mañana.
+A través de toda la historia se ha observado que la educación es uno de los hechos más
+constantes de la vida humana, cuya característica esencial es distinguir al hombre de los demás
+seres del universo. Mediante la educación se descubre y aprende la historia del hombre y su mundo,
+con el fin de desarrollar en el ser humano una afinidad con el deseo de la perfección continua. El
+sistema educativo tiene como función principal, desarrollar el potencial del ser humano en sus
+múltiples dimensiones sociales, morales, intelectuales y vocacionales. Reiteradamente se ha
+expresado que la escuela y el hogar son los cimientos fundamentales de la sociedad, por lo que es
+imprescindible destacar la figura del educador en el proceso educativo.
 
-El educador genuino ha de consagrarse en cuerpo y alma a la tarea de forjar individuos capaces de orientar su inteligencia y sentimientos por los senderos de la justicia y la verdad.
+El escenario principal en todo proceso educativo es la escuela. En este escenario existen dos
+figuras protagonistas: el alumno y el maestro. El maestro es el educador, es la persona que, por
+tener fe en la importancia a la tarea a que se dedica, compromete su vida a su profesión. El educador
+tiene entre sus manos una magna empresa: esculpir los espíritus de los hombres y mujeres del
+mañana.
 
-Para Eugenio María de Hostos la función más importante de los seres humanos es la del maestro. La docencia para él, reclama una vocación firme, y un sentido del deber más profundo que el de las demás profesiones humanas. Cada clase que brinda es una obra de creación en la que revela su inteligencia, su sensibilidad, su cultura, su vitalidad física y moral.
+El educador genuino ha de consagrarse en cuerpo y alma a la tarea de forjar individuos capaces
+de orientar su inteligencia y sentimientos por los senderos de la justicia y la verdad.
 
-Los educadores retirados merecen el reconocimiento del Pueblo de Puerto Rico, por toda la vida dedicada al magisterio, que por su trascendencia, es una de las profesiones más importantes. En las manos de estos educadores estuvo la noble tarea de formar conciencias democráticas, hombres que aman la libertad, el bien y el respeto a la dignidad de sus semejantes.
+Para Eugenio María de Hostos la función más importante de los seres humanos es la del
+maestro. La docencia para él, reclama una vocación firme, y un sentido del deber más profundo
+que el de las demás profesiones humanas. Cada clase que brinda es una obra de creación en la que
+revela su inteligencia, su sensibilidad, su cultura, su vitalidad física y moral.
 
-El Senado de Puerto Rico desea reconocer la ingente labor realizada por los educadores que hoy están retirados. Sus manos fueron las forjadoras de nuestras conciencias para que hoy, seamos hombres y mujeres amantes de la verdad como único fin en la vida.
+Los educadores retirados merecen el reconocimiento del Pueblo de Puerto Rico, por toda la
+vida dedicada al magisterio, que por su trascendencia, es una de las profesiones más importantes.
+En las manos de estos educadores estuvo la noble tarea de formar conciencias democráticas,
+hombres que aman la libertad, el bien y el respeto a la dignidad de sus semejantes.
+
+El Senado de Puerto Rico desea reconocer la ingente labor realizada por los educadores que
+hoy están retirados. Sus manos fueron las forjadoras de nuestras conciencias para que hoy, seamos
+hombres y mujeres amantes de la verdad como único fin en la vida.
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
