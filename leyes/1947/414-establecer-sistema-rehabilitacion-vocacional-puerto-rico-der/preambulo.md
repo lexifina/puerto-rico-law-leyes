@@ -1,0 +1,7 @@
+# Título y exposición de motivos
+
+[Núm. 414] [Aprobada en 13 de mayo de 1947]
+
+PARA ESTABLECER UN SISTEMA DE REHABILITACION VOCACIONAL EN PUERTO RICO, DEROGAR LA LEY Núm. 27 APROBADA EL 235 DE ABRIL DE 1931, SEGUN HA SIDO ENMENDADA POSTERIORMENTE, Y PARA OTROS FINES.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
