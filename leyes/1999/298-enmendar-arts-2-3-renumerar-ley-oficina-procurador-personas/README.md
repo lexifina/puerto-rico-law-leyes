@@ -1,6 +1,6 @@
-# Ley Núm. 298 de 30 de agosto de 1999: Para enmendar los arts. 2 y 3 y renumerar otros de la Ley de la Oficina de Procurador de las Personas con Impedimentos
+# Ley Núm. 298 de 30 de agosto de 1999: (P. de la C. 2339)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99298.htm>
-- Date: 1999-08-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-08-30; en vigor el 30 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220120004325 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0298-1999.pdf>
+- Date: 1999-08-30 (fecha de aprobación: "LEY 298 30 DE AGOSTO DE 1999"; en vigor el 30 de agosto de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
