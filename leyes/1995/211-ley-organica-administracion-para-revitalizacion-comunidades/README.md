@@ -1,6 +1,6 @@
-# Ley Núm. 211 de 30 de septiembre de 1995: Para crear la Administración para la Revitalización de las Comunidades, adscrita al Departamento de la Vivienda; definir funciones, facultades y deberes; transferirle funciones, poderes y facultades, fondos, propiedades y personal de las dependencias del Departamento transferidas en esta Ley; y dero
+# Ley Núm. 211 de 30 de septiembre de 1995: Ley Orgánica de la Administración para la Revitalización de las Comunidades
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{2C015906-951C-4C21-940A-3502FBDB1DAE}.doc>
-- Date: 1995-09-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ................................... Presidente del Senado ..................................... Presidente de la Cámara ----------------------- 1"; aprobada el 1995-09-30; en vigor el 30 de septiembre de 1995)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104456 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DeCom/211-1995.pdf>
+- Date: 1999-12-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 344 de 17 de diciembre de 1999; fecha de aprobación de esa última enmienda (17 de diciembre de 1999); ley original aprobada el 30 de septiembre de 1995; en vigor el 17 de diciembre de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 15
