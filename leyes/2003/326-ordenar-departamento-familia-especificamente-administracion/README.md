@@ -1,6 +1,6 @@
-# Ley Núm. 326 de 29 de diciembre de 2003: Para ordenar al Departamento de la Familia, específicamente a la Administración de Familias y Niños (ADFAN), a que, como parte del Programa de Servicios Sociales a Personas de Edad Avanzada y Adultos Incapacitados, diseñe, planifique, coordine, promueva y divulgue un programa de apoyo, orientación y
+# Ley Núm. 326 de 29 de diciembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003326.htm>
-- Date: 2003-12-29 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 326 de 29 de diciembre de 2003"; en vigor el 29 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210614134830 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0326-2003.pdf>
+- Date: 2003-12-29 (fecha de aprobación: "LEY NUM.: 326 APROBADA: 29 DE DICIEMBRE DE 2003"; en vigor el 29 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 5
