@@ -1,6 +1,6 @@
-# Ley Núm. 61 de 10 de mayo de 2002: Ley para Crear las Areas de Recuperación de Material Reciclable en los Complejos de Viviendas
+# Ley Núm. 61 de 10 de mayo de 2002: Ley para Crear las Áreas de Recuperación de Material Reciclable en los
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002061.htm>
-- Date: 2002-05-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2002-05-10; en vigor el 10 de mayo de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220802035853 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/61-2002.pdf>
+- Date: 2002-05-10 (fecha de aprobación: "Ley Núm. 61 de 10 de mayo de 2002"; en vigor el 10 de mayo de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
