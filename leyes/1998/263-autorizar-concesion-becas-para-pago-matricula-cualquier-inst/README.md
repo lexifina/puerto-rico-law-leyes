@@ -1,6 +1,6 @@
-# Ley Núm. 263 de 3 de septiembre de 1998: Para autorizar la concesión de becas para el pago de matrícula en cualquier institución pública de educación superior de Puerto Rico, al cónyuge supérstite, mientras permanezca en estado de viudez; a los hijos menores de veintiún (21) años de edad e hijos mayores hasta veinticinco (25) años de edad,
+# Ley Núm. 263 de 3 de septiembre de 1998: Ley de Becas para el Pago de Matrícula a Cónyuge Supérstites e Hijos Menores
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98263.htm>
-- Date: 1998-09-03 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 263 de 3 de septiembre de 1998"; en vigor el 3 de septiembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514131451 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Polic%C3%ADa/263-1998/263-1998.pdf>
+- Date: 2004-03-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 89 de 29 de Marzo de 2004; fecha de aprobación de esa última enmienda (29 de marzo de 2004); ley original aprobada el 3 de septiembre de 1998; en vigor el 29 de marzo de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
