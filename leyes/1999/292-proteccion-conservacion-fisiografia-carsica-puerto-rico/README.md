@@ -1,6 +1,6 @@
 # Ley Núm. 292 de 21 de agosto de 1999: Ley para la Protección y Conservación de la Fisiografía Cársica de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99292.htm>
-- Date: 1999-08-21 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 1999-08-21; en vigor el 21 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602122017 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/292-1999.pdf>
+- Date: 1999-08-21 (fecha de aprobación: "Ley Núm. 292 de 21 de agosto de 1999"; en vigor el 21 de agosto de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
