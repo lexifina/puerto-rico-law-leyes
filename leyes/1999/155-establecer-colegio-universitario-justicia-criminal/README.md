@@ -1,6 +1,6 @@
-# Ley Núm. 155 de 17 de julio de 1999: Para establecer el COLEGIO UNIVERSITARIO JUSTICIA CRIMINAL
+# Ley Núm. 155 de 17 de julio de 1999: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99155.htm>
-- Date: 1999-07-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-07-17; en vigor el 17 de julio de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606052436 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/155-1999.pdf>
+- Date: 2000-09-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 321 de 2 de Septiembre de 2000; fecha de aprobación de esa última enmienda (2 de septiembre de 2000); ley original aprobada el 17 de julio de 1999; en vigor el 2 de septiembre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
