@@ -1,0 +1,16 @@
+# Título y exposición de motivos
+
+LEY 45
+22 DE MAYO DE 1996
+
+Para enmendar el título corto, Sección 1 y las Secciones 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17 y 18 de la Ley Núm. 19 de 12 de mayo de 1977, según enmendada, conocida como "Ley de la Guardia Municipal", para que se conozca como "Ley de la Policía Municipal", a fin de concederle a los Guardias Municipales la misma autoridad y facultad como agente del orden público que tiene la Policía Estatal, determinar el procedimiento a seguir para que sean certificados por el Superintendente; determinar mediante Reglamento las obligaciones, responsabilidades, facultades y conducta de los miembros del Cuerpo; y para enmendar el inciso (d) del Artículo 2.004, de la Ley Núm. 81 de 30 de agosto de 1991, a fin de concederle a los Alcaldes la facultad de organizar y sostener un Cuerpo de Policías Municipales.
+
+EXPOSICION DE MOTIVOS
+
+Una de las preocupaciones más apremiantes de los puertorriqueños es la alta incidencia criminal que se ha venido registrando en los últimos años. Fue debido a este ritmo ascendente en la incidencia criminal que el 12 de mayo de 1977, a través de la Ley Núm. 19, se autorizó a los municipios a crear los cuerpos denominados Guardia Municipal.
+
+La Guardia Municipal se establece como un cuerpo de vigilancia y protección pública para velar por la obediencia a las ordenanzas y reglamentos promulgados por el municipio. Como parte de sus funciones comparten la responsabilidad con la Policía Estatal de poner en vigor las disposiciones sobre estacionamiento ilegal de vehículos y dirección de tránsito; prevención, descubrimiento y persecusión de los delitos que se cometan en su presencia, dentro de los límites jurisdiccionales del municipio o fuera de éstos en los casos en que se inicia una intervención en el municipio de su jurisdicción.
+
+Las facultades conferidas a los miembros de la Guardia Municipal con la Ley Núm. 19, limita la capacidad y autoridad de dichos funcionarios para proteger la vida y la seguridad pública. Tales limitaciones constituyen un instrumento que retrasa y en muchos casos impide que los Tribunales de Puerto Rico impartan justicia. Esto sucede, especialmente, en los casos en que un miembro de la Guardia Municipal interviene como único oficial en la comisión de un delito, o cuando por otras circunstancias obtiene o recibe información que le lleva a descubrir la comisión de un delito. La evidencia que en estos casos obtiene el guardia municipal no se considera evidencia suficiente para iniciar los procesos legales de rigor. Es la situación anteriormente planteada, junto a la incrementación acelerada de la criminalidad en la Isla y la necesidad de más recursos para hacerle frente a esta situación, que la Asamblea Legislativa de Puerto Rico ha determinado concederle a los Guardias Municipales la misma autoridad y facultad como agente del orden público que tiene la Policía Estatal, mediante certificación del Superintendente de la Policía y los requisitos que se disponen en la presente Ley, con el objetivo de contar con un recurso adicional para implantar estrategias de largo alcance contra la criminalidad.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
