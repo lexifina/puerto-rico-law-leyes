@@ -1,0 +1,26 @@
+# Título y exposición de motivos
+
+(R. C. del S. 744)
+
+RESOLUCION CONJUNTA 327
+29 DE JUNIO DE 1994
+
+Para asignar al Municipio de Arecibo la cantidad de ciento veinticinco mil (125,000) dólares del Fondo de Mejoras Públicas para que se transfiera al Observatorio de Arecibo como aportación para el financiamiento de la construcción de un centro educacional y de visitantes en las facilidades del Observatorio; y para autorizar el pareo de los fondos asignados.
+
+EXPOSICION DE MOTIVOS
+
+El radar-radio telescopio más grande del mundo se encuentra en el Observatorio de Arecibo, localizado en el Barrio Esperanza de ese municipio. Este instrumento fue inaugurado en el año 1963 y mejorado substancialmente en el 1974. Actualmente se esta comenzando un nuevo proyecto de gran envergadura que aumentará dramáticamente la capacidad del instrumento, asegurando su primacía por muchos años. Esta obra es financiada por la Administración Nacional de Aeronáutica y del Espacio (NASA) y por la Fundación Nacional de Ciencias.
+
+El Observatorio es la facilidad principal del Centro Nacional de Astronomía y Física Ionosférica (NAIC), que es operado por la Universidad de Cornell mediante contrato con la Fundación Nacional de Ciencias. La función principal del Observatorio es promover la investigación científica en los campos de la Astronomía y la Física Atmosférica. Opera en forma contínua, las veinticuatro (24) horas del día cada día del año, proveyendo tiempo de telescopio y apoyo logístico a científicos de todas partes del mundo. Más de doscientos (200) científicos de Estados Unidos, Puerto Rico y otros países de todos los continentes hacen uso del Observatorio cada año. Un programa de verano atrae aproximadamente una docena de los más brillantes estudiantes universitarios de toda la Nación, para tres (3) meses de entrenamiento científico. Varios científicos puertorriqueños dieron los primeros pasos de sus carreras en el Observatorio. Los científicos R. Hulse y J. Taylor fueron galardonados con el Premio Nobel de Física para el año 1993 por los descubrimientos astronómicos realizados y llevados a cabo en su totalidad en el Observatorio de Arecibo.
+
+El radio-radar telescopio más grande del mundo, por sus enormes dimensiones e impresionantes resultados científicos, así como la belleza natural del área que lo rodea, han convertido el Observatorio de Arecibo en un atractivo turístico que da nombre y prestigio a Puerto Rico. Cerca de sesenta mil (60,000) personas lo visitan anualmente y gran parte de éstas son estudiantes de escuelas primarias y secundarias de la Isla. La escasez de facilidades adecuadas para atender los visitantes impide que éstos disfruten de una mejor experiencia agradable e informativa. La situación es más penosa cuando se trata de estudiantes, ya que se pierde una oportunidad única para inspirar y educar.
+
+Para atender esta situación, ya se están desarrollando los planes para la construcción de un centro educacional y de visitantes que permitirá una efectiva transferencia de información al público, satisfaciendo en el proceso objetivos educativos. La visita, además de agradable, estimulará reacciones positivas hacia el significado y los objetivos de la ciencia y la ingeniería, factores muy importantes en los esfuerzos que se deben realizar para reclutar jóvenes a estas carreras universitarias. El centro permitirá la iniciativa de un programa de adiestramiento para maestros de ciencias de las escuelas de la Isla, sirviendo como recurso educativo para profesores y estudiantes.
+
+Los diseños de la nueva facilidad ya están preparados. Esta se compone de nuevos edificios que contendrán un auditorio con capacidad para unas ciento veinte (120) personas, un área de exhibiciones científicas y técnicas, un kiosco de ventas y áreas de servicio y descanso. Un sendero conducirá a una plataforma de observación a unos cuarenta (40) metros sobre la orilla del gran reflector, desde la cual se podrá apreciar de cerca el telescopio.
+
+Exhibiciones permanentes en las áreas de astronomía, física atmosférica, computación e ingeniería, presentarán a los visitantes los conceptos básicos relacionados con estas disciplinas. Exhibiciones temporarias tratarán temas de actualidad. En el auditorio se presentarán programas cuyo tema básico será la exploración del Universo. El hecho de que las diferentes exhibiciones serán preparadas en consulta con especialistas en educación pública y diseño de exhibiciones, garantizará la más alta calidad del ofrecimiento.
+
+El centro educacional y de visitantes se construirá a un costo de 1.3 millones de dólares. La aportación generosa de distintas entidades permitirá sufragar este proyecto casi en su totalidad. Sin embargo, todavía se necesitan ciento veinticinco mil (125,000) dólares para completar el financiamiento para la construcción de las facilidades. Esta Asamblea Legislativa considera que un proyecto de esta envergadura redundará en grandes beneficios para el pueblo de Puerto Rico, para la educación de nuestros ciudadanos y para la industria turística del país. Debido al interés público que reviste la realización de esta obra, es necesario proveer los recursos para completar el financiamiento para la construcción del centro educacional y de visitantes en el Observatorio de Arecibo.
+
+Resuélvese por la Asamblea Legislativa de Puerto Rico:
