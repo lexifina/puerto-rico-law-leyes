@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 107 de 10 de abril de 2003
+
+Para crear la Ley para la Administración de Exámenes de Reválida en el Estado Libre Asociado de Puerto Rico, e imponer unos parámetros mínimos a ser cumplidos por las Juntas Examinadoras, adscritas a la Rama Ejecutiva, durante el proceso de notificación y administración de exámenes de reválida, y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Tribunal Supremo de Puerto Rico ha resuelto que la potestad del Estado para regular y controlar el ejercicio de las profesiones es reconocida universalmente. Hoy no se discute. Se cimienta en principios elementales de salud y bienestar general. Román v. Trib. Exam. de Médicos, 116 D.P.R. 71, (1985). Entre sus elementos esenciales la reglamentación cubre el aspecto de los requisitos para la admisión al ejercicio de la profesión. En nuestra democracia, se afirmó en Infante v. Junta de Médicos de P.R., 43 D.P.R. 325, 330 (1932) "toda persona tiene derecho a ejercer la medicina, la abogacía o cualquier profesión o negocio que crea conveniente, pero no como un derecho absoluto, sino como mera licencia subordinada a los requisitos y condiciones que razonablemente imponga la legislatura en el ejercicio del poder regulador (police power) que tiene para beneficio de la comunidad”.
+
+Hace setenta (70) años, el Honorable Tribunal Supremo de Puerto Rico hizo su pronunciamiento en el caso de Infante, supra. Desde entonces se advirtió a la legislatura de la necesidad de imponer requisitos y condiciones razonables al proceso de otorgamiento de licencias para practicar ciertas profesiones en Puerto Rico. Debido a que al día de hoy tal legislación no se ha presentado, es el deber de esta Asamblea Legislativa regular el asunto imponiendo ciertos parámetros mínimos, a los organismos que administran los exámenes de admisión al ejercicio de algunas profesiones en Puerto Rico, para beneficio de la comunidad y para salvaguardar los derechos constitucionales al disfrute de la vida, la libertad y la propiedad, y a que todo trabajador pueda escoger libremente su ocupación.
+
+Según ha resuelto nuestro más alto foro judicial, el Estado tiene amplia discreción para controlar y regular las profesiones con el propósito de proteger la salud y el bienestar público. Pueblo v. Villafañe Fabín, CR‑93‑108 (10‑10‑95). Esta facultad no versa sobre el poder para privar a un ciudadano de su ocupación u oficio, sino sobre la potestad del Estado para regular esas ocupaciones que están revestidas de un eminente interés público. Román v. Trib. Exam. De Médicos, supra.
+
+Para lidiar con situaciones que pudieran ser injustas contra aspirantes a la práctica de ciertas profesiones para las que se requiere aprobar reválidas administradas por la Rama Ejecutiva de Puerto Rico, es menester legislar e imponer unos parámetros mínimos a ser cumplidos por las Juntas Examinadoras durante el proceso de notificación y administración de exámenes de reválida. La presente Ley exige notificar al aspirante el contenido, horario, naturaleza, diseño, propósito, idioma, valor, metodología de preparación y las normas de administración de los exámenes de reválida con dos meses de anticipación. Estos requisitos promoverán un proceso de validación profesional justo y equitativo cumpliendo con el interés apremiante del Estado de regular ciertas profesiones y el derecho de los individuos a aspirar al ejercicio digno de una profesión.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
