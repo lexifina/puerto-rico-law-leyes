@@ -1,6 +1,6 @@
-# Ley Núm. 399 de 9 de septiembre de 2000: Ley del Centro Municipal de Resolución de Conflictos en el Municipio de San Juan
+# Ley Núm. 399 de 9 de septiembre de 2000: Ley para crear el Centro Municipal de Resolución de Conflictos
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529182358 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/399-2000.pdf>
-- Date: 2000-09-09 (fecha de aprobación: "Ley Núm. 399 de 9 de septiembre de 2000"; en vigor el 9 de septiembre de 2000)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000399.htm>
+- Date: 2001-01-01 (cláusula de vigencia: "Esta Ley entrará en vigor el 1ro de enero de 2001."; en vigor el 1 de enero de 2001)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 8
