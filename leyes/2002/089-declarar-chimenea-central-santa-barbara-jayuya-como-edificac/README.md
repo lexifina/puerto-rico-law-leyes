@@ -1,6 +1,6 @@
-# Ley Núm. 89 de 22 de junio de 2002: Para declarar la Chimenea “Central Santa Bárbara” en Jayuya como edificación de valor histórico
+# Ley Núm. 89 de 22 de junio de 2002: Ley para Declarar Edificación de Valor Histórico la Chimenea de la “Central
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002089.htm>
-- Date: 2002-06-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2002-06-22; en vigor el 22 de junio de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20221202125945 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/89-2002.pdf>
+- Date: 2002-06-22 (fecha de aprobación: "Ley Núm. 89 de 22 de junio de 2002"; en vigor el 22 de junio de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
