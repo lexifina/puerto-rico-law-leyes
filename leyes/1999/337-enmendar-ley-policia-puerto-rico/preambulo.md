@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY 337 DEL 10 DE DICIEMBRE DE 1999
+
+Para enmendar el Artículo 10 de la Ley Núm. 53 de 10 de junio de 1996, según enmendada, conocida como “Ley de la Policía de Puerto Rico de 1996”, a los fines de autorizar a los miembros de la Policía de Puerto Rico, a utilizar su arma de reglamento cuando previa la autorización del Superintendente, en su tiempo libre, se dedican a otras tareas, oficios o profesiones en la empresa privada; y para adicionar un inciso (g) al Artículo 6 de la Ley Núm. 104 de 29 de junio de 1955, según enmendada, conocida como “Ley de Reclamaciones y Demandas contra el Estado”, a los fines de excluir de las Reclamaciones y acciones negligentes o culposas de agentes de la Policía mientras se desempeñan en labores no oficiales.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 53 de 10 de junio de 1996, según enmendada, conocida como “Ley de la Policía de Puerto Rico de 1996”, le otorga amplias facultades al Superintendente de la Policía, para el buen funcionamiento de la misma; siempre y cuando no estén en conflicto con las demás disposiciones de dicha Ley.
+
+Entre otras cosas, la Ley Núm. 53, supra, dispone que los miembros de la Policía conservarán su condición como tales en todo momento y en cualquer sitio en que se encontraren dentro de la jurisdicción del Estado Libre Asociado de Puerto Rico, aún cuando estuvieren francos de servicio. A tales efectos se dispone que éstos tendrán todos los deberes y atribuciones que en virtud de esa Ley se imponen a los miembros de la Policía. No obstante, se autoriza a los miembros de la Policía, sujeto a la previa aprobación del Superintendente, a dedicarse en su tiempo libre a otras tareas, oficios y profesiones que podrán ejercer fuera de su jornada legal de trabajo, el máximo de horas que podrán trabajar y aquellas otras condiciones necesarias.
+
+En el ejercicio de la facultad conferida por el inciso (f) del Artículo 10 de la Ley de la Policía se adoptó el Reglamento para Autorizar el Empleo de los Miembros de la Policía fuera de la Jornada Legal. En el Artículo 8 (6) de dicho Reglamento se establecen unas normas para la denegación del permiso por parte del Superintendente . Entre éstas se incluye el que se negará la autorización cuando sea requisito para desempeñar el trabajo; el uso de equipo, materiales, uniforme y otros recursos de la Policía en beneficio del patrono o empresa que emplea al agente. El arma de fuego asignada a los miembros de la Fuerza se considera equipo de la Policía por lo que no podría ser utilizada en labores no oficiales, esto según memorial sometido por la Policía de Puerto Rico a la Comisión de Gobierno de la Cámara de Representantes el 18 de noviembre de 1998, con relación al P. de la C. 704.
+
+Resulta un contrasentido el que por un lado la Ley disponga que los miembros de la Policía conservarán su condición como tales en todo momento y en cualquier sitio dentro de la jurisdicción de Puerto Rico aún cuando estuvieren francos de servicio y por otro se les niegue la utilización de su arma de reglamento cuando desempeñan labores no oficiales. Entendemos que se cumple con un fin público legítimo el permitir a estos miembros de la Policía utilizar su arma de reglamento en todo momento, aún cuando se desempeñan en labores no oficiales lo que armoniza perfectamente con el espíritu y la letra de la Ley Núm. 53, supra.
+
+Debe quedar claramente establecido en la Ley, también, que se excluyen de las reclamaciones y acciones contra el Estado Libre Asociado, autorizadas por la Ley Núm. 104 de 29 de junio de 1955, según enmendada y conocida como “Ley de Reclamaciones y Demandas contra el Estado”, aquellas que surjan como consecuencia de acciones negligentes o culposas por parte de agentes mientras se desempeñan en labores no oficiales.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
