@@ -1,6 +1,6 @@
-# Ley Núm. 246 de 3 de septiembre de 2003: Para enmendar la Regla 51 de las de Procedimiento Criminal de 1963, a los fines de establecer un término para diligenciar las órdenes de arresto.
+# Ley Núm. 246 de 3 de septiembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003246.htm>
-- Date: 2003-09-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2003-09-03; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210617125256 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0246-2003.pdf>
+- Date: 2003-09-03 (fecha de aprobación: "LEY NUM.: 246 APROBADA: 3 DE SEPTIEMBRE DE 2003"; en vigor el 3 de septiembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 2
