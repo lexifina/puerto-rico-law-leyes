@@ -1,0 +1,9 @@
+# Título y exposición de motivos
+
+[Núm. 441] [Aprobada en 14 de mayo de 1947]
+
+- LEY
+
+PARA ENTENDER QUE EN CASO DE VENTA ie e O r b ROR CUA. - UE HUBIEREN SIDO EXPROPIADOS , ARO CON MOTIVOS DE UTILIDAD PUBLICA, SE DARA LA PRETO PARA LA ADQUISICION DE 1.08 MISMOS A LOS DUEÑOS: A QUIENES - RON EXPROPIADOS, Y PARA OTROS FINES.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
