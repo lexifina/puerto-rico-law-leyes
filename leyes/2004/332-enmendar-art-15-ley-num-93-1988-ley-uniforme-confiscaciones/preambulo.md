@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+Ley Núm. 332 de 16 de septiembre de 2004.
+
+Para enmendar el inciso (e) del Artículo 15 de la Ley Núm. 93 de 13 de julio de 1988, según enmendada, conocida como "Ley Uniforme de Confiscaciones de 1988"; y enmendar los Artículos 4-A y 21-A de la Ley Núm. 8 de 5 de agosto de 1987, según enmendada, conocida como Ley para la Protección de la Propiedad Vehicular; a fin de incluir a la Corporación de Empresas de Adiestramiento y Trabajo como receptora de aquellos vehículos de motor de carga que luego de ser confiscados, resulten ilegales al ser alterados o eliminados sus números de serie o de identificación y sean reidentificados con un número de identificación de reemplazo.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 47 de 6 de agosto de 1991, según enmendada, conocida como "Ley de la Corporación de Empresas de Adiestramiento y Trabajo", se aprobó con el propósito de ampliar las oportunidades de empleo y reeducación de la clientela del sistema correccional y de justicia juvenil, así como de cualquier menor transgresor o ex convicto que esté en la libre comunidad o bajo cualquiera de los Programas de Sentencia Suspendida, Libertad Bajo Palabra, Libertad Supervisada, Tratamiento de Rehabilitación o Reeducación o en un programa de desvío. Además, la propia Ley reconoce que los Programas de Empleo y Adiestramiento constituyen uno de los más valiosos instrumentos de tratamiento, en el proceso de rehabilitación moral y social de los confinados. Asimismo, la presente Administración se comprometió a organizar y dirigir a la Corporación para multiplicar su capacidad de mercadeo y así proveer oportunidades de empleo productivo para confinados y ex-confinados.
+
+Sin embargo, en estos momentos esta entidad carece de los medios de transportación necesarios para manejar los materiales que se utilizan en la elaboración de sus productos y para transportar estos últimos a su punto final de venta. Dicha situación provoca una disminución obligatoria de las labores que se llevan a cabo en sus talleres, lo que limita las oportunidades de empleo productivo para confinados Y ex-confinados. Por tal razón, la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico enmienda la "Ley Uniforme de Confiscaciones de 1988” y la "Ley para la Protección de la Propiedad Vehicular", para incluir a la Corporación de Empresas de Adiestramiento y Trabajo como receptora de aquellos vehículos de carga que luego de ser confiscados, resulten ilegales al ser alterados o eliminados sus números de serie o de identificación y sean reidentificados con un número de identificación de reemplazo para que te sean útiles para el desarrollo de sus actividades y propósitos.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
