@@ -1,0 +1,7 @@
+# Título y exposición de motivos
+
+[No. 14]
+
+PARA ENMENDAR EL ARTICULO 164 DEL CODIGO CIVIL DE PUERTO RICO, SEGUN HA SIDO SUBSIGUIENTEMENTE ENMENDADO, Y PARA OTROS FINES. Decrétase por la Asamblea Legislativa de Puerto Rico: Sección 1.—El artículo 164 del Código Civil de Puerto Rico, aprobado en primero de marzo de 1902 según ha sido subsiguientemente enmendado, quede redactado y rija como sigue:
+
+“Artículo 164.—(Según quedó enmendado por la Ley No. 95, aprobada en :15 de mayo de 1931, pág. 577, 579.)—Disuelto por cualquier causa el vínculo matrimonial, el padre o la madre que pasare o hubiere pasado a segundas nupcias, perderá la patria potestad sobre sus hijos mientras duren estas nupcias. Igualmente perderá la patria potestad el padre o madre que hubiere obtenido sentencia de divorcio a su favor si voluntariamente abandonase sus hijos habidos en dicho matrimonio por un período mayor de un (1) año. La acción para decretar la pérdida de dicha patria potestad se promoverá en juicio declarativo ante la Corte de Distrito del Distrito en que residan el menor o menores, previa demanda hecha por alguna de las personas llamadas -a ejercer la tutela legítima, y siempre que el tribunal, después de oír la prueba que corresponda, lo estime conveniente para beneficio del menor o menores; Disponiéndose, que el padre o madre, si lo hubiere, privado ya de la patria potestad, podrá también pedir que se nombre el tutor correspondiente.”
