@@ -1,6 +1,6 @@
-# Ley Núm. 240 de 29 de septiembre de 2002: Para establecer como política pública del ELA , que la enseñanza de Braille será fundamental en la Instrucción de niños ciegos o parcialmente ciegos
+# Ley Núm. 240 de 29 de septiembre de 2002: Ley para Garantizar el Derecho de Alfabetización de los Niños Ciegos en las
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002240.htm>
-- Date: 2002-09-29 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 240 de 29 de septiembre de 2002"; en vigor el 29 de septiembre de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231010021740 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/240-2002.pdf>
+- Date: 2002-09-29 (fecha de aprobación: "Ley Núm. 240 de 29 de septiembre de 2002"; en vigor el 29 de septiembre de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
