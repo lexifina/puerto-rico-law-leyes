@@ -1,6 +1,6 @@
-# Ley Núm. 10 de 19 de enero de 1995: Para establecer la política pública para el manejo de los desperdicios peligrosos en Puerto Rico; crear el "Programa Estatal de Asistencia Técnica para el Manejo de los Desperdicios Peligrosos"; desarrollar guías para la elaboración de un plan de reducción de desperdicios peligrosos; y para asignar 
+# Ley Núm. 10 de 19 de enero de 1995: Ley para el Fomento de la Reducción de los Desperdicios Peligrosos en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{040F2C13-FDF6-4062-B0F8-504901AB1C32}.doc>
-- Date: 1995-01-19 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado ----------------------- 10"; aprobada el 1995-01-19; en vigor el 19 de enero de 1995)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220819123214 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/10-1995.pdf>
+- Date: 1999-05-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 119 de 21 de mayo de 1999; fecha de aprobación de esa última enmienda (21 de mayo de 1999); ley original aprobada el 19 de enero de 1995; en vigor el 21 de mayo de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
