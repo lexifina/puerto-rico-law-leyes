@@ -1,6 +1,6 @@
-# Ley Núm. 267 de 3 de septiembre de 2003: Para enmendar el Artículo 9 de la Ley Núm. 113 de 11 de agosto de 1996, conocida como la "Ley de la Comisión Especial Conjunta Sobre Donativos Legislativos", a los fines de aumentar su presupuesto operacional a seiscientos mil (600,000) dólares.
+# Ley Núm. 267 de 3 de septiembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003267.htm>
-- Date: 2003-09-03 (fecha de aprobación en el encabezado de la ley: "Ley Núm.267 de 3 de Septiembre de 2003"; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210616103012 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0267-2003.pdf>
+- Date: 2003-09-03 (fecha de aprobación: "LEY NUM.: 267 APROBADA: 3 DE SEPTIEMBRE DE 2003"; en vigor el 3 de septiembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 2
