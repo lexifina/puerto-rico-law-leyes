@@ -1,6 +1,6 @@
-# Ley Núm. 275 de 18 de agosto de 1999: Para declarar valor histórico la Central Coloso en Aguada
+# Ley Núm. 275 de 18 de agosto de 1999: Ley para Declarar Recurso de Valor Histórico la Central Coloso en Aguada
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99275.htm>
-- Date: 1999-08-18 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 1999-08-18; en vigor el 18 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250625062448 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/275-1999.pdf>
+- Date: 1999-08-18 (fecha de aprobación: "Ley Núm. 275 de 18 de agosto de 1999"; en vigor el 18 de agosto de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
