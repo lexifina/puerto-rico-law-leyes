@@ -1,6 +1,6 @@
-# Ley Núm. 65 de 4 de enero de 2003: Para enmendar el Artículo 3, inciso (e) de la Ley Núm. 119 de 2001: Departamento de Recreación y Deportes
+# Ley Núm. 65 de 4 de enero de 2003: (P.de la C. 2113) 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003065.htm>
-- Date: 2003-01-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-01-04; en vigor el 4 de enero de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220901055606 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0065-2003.pdf>
+- Date: 2003-01-04 (fecha de aprobación: "LEY NUM.: 65 APROBADA: 4 DE ENERO DE 2003"; en vigor el 4 de enero de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 2
