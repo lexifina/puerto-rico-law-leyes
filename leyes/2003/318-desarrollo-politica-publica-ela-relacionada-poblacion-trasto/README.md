@@ -1,6 +1,6 @@
-# Ley Núm. 318 de 28 de diciembre de 2003: Ley para el Desarrollo de la Política Pública del ELA relacionada con la Población con Trastornos de la Condición de Autismo
+# Ley Núm. 318 de 28 de diciembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003318.htm>
-- Date: 2003-12-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-12-28; en vigor el 28 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210614134933 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0318-2003.pdf>
+- Date: 2003-12-28 (fecha de aprobación: "LEY NUM.: 318 APROBADA: 28 DE DICIEMBRE DE 2003"; en vigor el 28 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
+- Units: 11
