@@ -1,6 +1,6 @@
-# Ley Núm. 261 de 3 de septiembre de 2003: Para enmendar el Artículo 4 de la Ley Núm. 97 de 19 de junio de 1953, que establece el remedio de triple daño por venta de productos a sobreprecio, a los fines de aumentar la cantidad a ser adjudicada en concepto de daños.
+# Ley Núm. 261 de 3 de septiembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003261.htm>
-- Date: 2003-09-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-09-03; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210616134800 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0261-2003.pdf>
+- Date: 2003-09-03 (fecha de aprobación: "LEY NUM.: 261 APROBADA: 3 DE SEPTIEMBRE DE 2003"; en vigor el 3 de septiembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 2
