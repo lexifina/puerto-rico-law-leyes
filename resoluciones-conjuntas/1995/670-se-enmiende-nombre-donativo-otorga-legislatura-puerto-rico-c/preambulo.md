@@ -1,0 +1,20 @@
+# Título y exposición de motivos
+
+(R. C. del S. 1367)
+
+RESOLUCION CONJUNTA 670
+7 DE DICIEMBRE DE 1995
+
+Para que se enmiende el nombre del donativo que otorga la Legislatura de Puerto Rico al Consejo de Enfermedades Renales Permanentes de Puerto Rico, consignado en la Resolución Conjunta Núm. 5 de 25 de abril de 1984; conocido como "Donativo de Ciclosporina" para medicamentos a pacientes de trasplante renal, a "Donativo para Inmunosupresores Especiales"; para enmendar la Sección 3 de la R. C. Núm. 5 de 25 de abril de 1984, a fin de incluir el donativo dentro del presupuesto del Departamento de Salud.
+
+EXPOSICION DE MOTIVOS
+
+La Resolución Conjunta Núm. 5 de 25 de abril de 1984, provee la asignación de fondos del Consejo de Enfermedades Renales Permanentes para sufragar el costo del tratamiento y aplicación de Ciclosporina a los pacientes de trasplante de riñón operados en Puerto Rico que no podían costear este medicamento, y a pacientes con domicilio en Puerto Rico que recibieron trasplante de riñón en Estados Unidos cuando el medicamento estaba en etapa experimental.
+Este donativo ha sido recurrente durante los últimos once (11) años y ha permitido llevar a cabo con éxito el trasplante renal en Puerto Rico. Los resultados de trasplante con la terapia moderna de Ciclosporina mejoraron grandemente hasta el punto de que con su uso entre 1985 y 1994, la sobrevida a cinco (5) años de pacientes que reciben un riñón de un familiar es de noventa y dos (92) por ciento y el del injerto es de ochenta (80) por ciento, mientras que la sobrevida del paciente que recibe riñón cadavérico a cinco (5) años es de ochenta y seis (86) por ciento y del injerto es de sesenta (60) por ciento. Estos resultados comparan favorablemente con los del promedio de los Centros de Trasplante en Estados Unidos y en Europa.
+Sin embargo, durante los últimos años se ha experimentado con nuevas drogas, más poderosas y seguras que la Ciclosporina, y que en algunos pacientes en específico vienen a sustituirla. Con la aplicación de estos nuevos medicamentos no sólo se disminuye la frecuencia de los rechazos, sino que disminuye el uso de otros medicamentos y se disminuyen las complicaciones de hipertensión, y el costo global de los mismos.
+Uno de estos medicamentos, el ProGraft ha sido aprobado para trasplante de hígado en los Estados Unidos y está siendo utilizado para el manejo de rechazo en pacientes que rechazan en presencia de la Ciclosporina A. El costo de este medicamento al igual que el de la Ciclosporina es alto, pero es cubierto durante el primer año y después de la aprobación de la Ley Federal "Omnibus Budget Reconciliation Act (OBRA)" de 1993, aprobada por el Congreso de los Estados Unidos el 6 de agosto de 1993 y comenzando en enero de 1995, será extendido a tres (3) años. Sin embargo, a los tres (3) años la cubierta termina y es aquí donde ha sido de gran beneficio el donativo de Ciclosporina en el pasado, ya que entra a cubrir a los pacientes puertorriqueños que no pueden pagar el medicamento.
+Mediante esta medida y al cambiar el nombre del donativo se proveen los fondos necesarios para sufragar el costo de la aplicación de esta nueva droga y otras en el futuro a los pacientes renales que no pueden afrontar el gasto y que no estén en Ciclosporina.
+Se enfatiza que el impacto económico sobre el presente donativo será cero (0) ya que el ProGraft o cualquier otro medicamento especial que se desarrolle para mejorar los resultados del paciente de trasplante renal, se utilizará en sustitución de la Ciclosporina, así que ya está contabilizado dentro del Programa Renal de Puerto Rico.
+Este cambio en nombre permitirá que estos recursos estén disponibles para todos los pacientes, atemperados a los avances científicos modernos. Producirá incalculables beneficios y es esencial en término de la recuperación de los pacientes y su pronta reincorporación a una vida productiva. Así mismo, disminuirá los costos directos e indirectos de las operaciones de trasplante en Puerto Rico y reducirá el tiempo de hospitalización primaria y secundaria a complicaciones.
+
+Resuélvese por la Asamblea Legislativa de Puerto Rico:
