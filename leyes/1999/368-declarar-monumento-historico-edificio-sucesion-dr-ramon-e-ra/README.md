@@ -1,6 +1,6 @@
-# Ley Núm. 368 de 31 de diciembre de 1999: Para declarar monumento histórico el edificio de la Sucesión del Dr. Ramón E. Ramírez Quiles
+# Ley Núm. 368 de 31 de diciembre de 1999: Antigua Clínica Ramírez Quiles
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99368.htm>
-- Date: 1999-12-31 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-12-31; en vigor el 31 de diciembre de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230927023038 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/368-1999.pdf>
+- Date: 1999-12-31 (fecha de aprobación: "Ley Núm. 368 de 31 de diciembre de 1999"; en vigor el 31 de diciembre de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
