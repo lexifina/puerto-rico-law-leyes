@@ -1,6 +1,6 @@
-# Ley Núm. 248 de 3 de septiembre de 2003: Para enmendar la Ley Núm. 42 de 5 de agosto de 1989, conocida como "Ley de Política Preferencial para las compras en el Gobierno de Puerto Rico", a fin de añadir una nueva responsabilidad a la Junta de Política Preferencial.
+# Ley Núm. 248 de 3 de septiembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003248.htm>
-- Date: 2003-09-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente del Senado Presidente del Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-09-03; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210617090504 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0248-2003.pdf>
+- Date: 2003-09-03 (fecha de aprobación: "LEY NUM.: 248 APROBADA: 3 DE SEPTIEMBRE DE 2003"; en vigor el 3 de septiembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 4
