@@ -1,6 +1,6 @@
-# Ley Núm. 23 de 5 de enero de 2002: Para declarar y establecer la tercera semana del mes de abril de cada año como la “Semana de la Protección a los Derechos Humanos”
+# Ley Núm. 23 de 5 de enero de 2002: Semana de la Protección a los Derechos Humanos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002023.htm>
-- Date: 2002-01-05 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2002-01-05; en vigor el 5 de enero de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231011172750 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/23-2002.pdf>
+- Date: 2002-01-05 (fecha de aprobación: "Ley Núm. 23 de 5 de enero de 2002"; en vigor el 5 de enero de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
