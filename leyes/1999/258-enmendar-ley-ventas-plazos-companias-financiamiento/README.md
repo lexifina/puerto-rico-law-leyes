@@ -1,6 +1,6 @@
-# Ley Núm. 258 de 15 de agosto de 1999: Para enmendar la Ley de Ventas a Plazos y Compañías de Financiamiento
+# Ley Núm. 258 de 15 de agosto de 1999: (P. de la C. 2508)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99258.htm>
-- Date: 1999-08-15 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 258 DEL 15 DE AGOSTO DE 1999"; en vigor el 15 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210616200251 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0258-1999.pdf>
+- Date: 1999-08-15 (fecha de aprobación: "LEY 258 15 DE AGOSTO DE 1999"; en vigor el 15 de agosto de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
