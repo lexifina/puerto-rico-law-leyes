@@ -1,6 +1,6 @@
-# Ley Núm. 110 de 10 de julio de 1998: Designar el Día de la Vacunación en Puerto Rico
+# Ley Núm. 110 de 10 de julio de 1998: Ley del Día de la Vacunación en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98110.htm>
-- Date: 1998-07-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-07-10; en vigor el 10 de julio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231209 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/110-1998.pdf>
+- Date: 1998-07-10 (fecha de aprobación: "Ley Núm. 110 del 10 de julio de 1998"; en vigor el 10 de julio de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
