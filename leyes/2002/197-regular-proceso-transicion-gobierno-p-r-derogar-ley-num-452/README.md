@@ -1,6 +1,6 @@
-# Ley Núm. 197 de 18 de agosto de 2002: Ley para Regular el Proceso de Transición del Gobierno de P.R. y derogar la Ley Núm. 452 del 2000
+# Ley Núm. 197 de 18 de agosto de 2002: Ley del Proceso de la Transición del Gobierno
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002197.htm>
-- Date: 2002-08-18 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 197 DE 18 DE AGOSTO DE 2002"; en vigor el 18 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514131614 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Elecciones/197-2002/197-2002.pdf>
+- Date: 2004-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 201 de 5 de Agosto de 2004; fecha de aprobación de esa última enmienda (5 de agosto de 2004); ley original aprobada el 18 de agosto de 2002; en vigor el 5 de agosto de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 25
