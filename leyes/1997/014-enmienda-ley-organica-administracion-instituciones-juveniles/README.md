@@ -1,0 +1,6 @@
+# Ley Núm. 14 de 3 de junio de 1997: Enmienda a la Ley Orgánica de Administración de Instituciones Juveniles
+
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97014.htm>
+- Date: 1997-06-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1997-06-03; en vigor el 3 de junio de 1997)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 3
