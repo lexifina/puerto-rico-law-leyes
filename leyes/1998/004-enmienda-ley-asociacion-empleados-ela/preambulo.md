@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 4 DEL 4 DE ENERO DE 1998
+
+Para enmendar el inciso (a) de la Sección 7 de la Ley Núm. 133 de 28 de junio de 1966, según enmendada, conocida como la "Ley de la Asociación de Empleados del Estado Libre Asociado de Puerto Rico", a fin de que la referida Asociación pueda otorgar préstamos hipotecarios a los asociados, empleados y socios acogidos pensionados, de conformidad con las tasas prevalecientes en el mercado secundario de hipotecas.
+
+EXPOSICION DE MOTIVOS
+
+La Asociación de Empleados del Estado Libre Asociado de Puerto Rico es una entidad creada por Ley para fines de interés público. La misma es custodia de los intereses de los servidores públicos que por mandato estatutario aportan el tres por ciento (3%) de su salario mensual a dicha institución. La Asociación tiene el deber ministerial de proteger los intereses de sus asociados y administrar e invertir los fondos depositados por éstos en forma segura, adecuada y rentable.
+
+La Sección 7(a) de la Ley 133 de 14 de junio de 1967, según enmendada, establece los poderes y las facultades de la Junta de Directores de la Asociación y, entre otras cosas, faculta a dicha entidad a conceder préstamos personales e hipotecarios a una tasa de interés no mayor de 7% anual. La imposición de una tasa máxima fija de 7% impone a la Asociación una camisa de fuerza que no es cónsona con las realidades del mercado hipotecario actual. De hecho, esta tasa máxima estatutaria limita la posibilidad de que la Asociación invierta fondos de sus Asociados en activos rentables que aseguren la solvencia y crecimiento estable de la institución.
+
+La tasa máxima fija estatutaria del mercado hipotecario secundario es inadecuada. Los movimientos de este mercado, el cual es reglamentado y supervisado, definen las tasas de interés a que se originan las hipotecas en nuestro mercado. Además, las entidades que se dedican a este mercado, algunas de las cuales son entidades gubernamentales o cuasi gubernamentales, han definido parámetros estándard para la originación, el "underwriting" y la otorgación de préstamos hipotecarios, así como para la compraventa y administración de las carteras de préstamos. Entre estas entidades podemos mencionar la Administración de Veteranos (VA), la Federal Housing Administration (FHA), la Federal National Mortgage Association (FANNIE MAE), el Government National Mortgage Association (GINNIE MAE) y la Federal Home Loan Mortgage Corporation (FREDDIE MAC). A nivel local podemos mencionar al Departamento de la Vivienda, al Banco de la Vivienda, al Banco Gubernamental de Fomento y a la Puerto Rico Housing Finance Corporation. La intervención de estas entidades a través de sus distintos programas provee suficientes salvaguardas para el funcionamiento adecuado de la actividad hipotecaria de la Asociación, haciendo innecesaria (e incluso contraproducente) el establecimiento de una tasa máxima de interés en la Ley 133.
+
+La operación de la división hipotecaria de la Asociación de Empleados del Estado Libre Asociado bajo los términos y condiciones del mercado secundario de hipotecas requiere que se elimine la fijación estatutaria de la tasa máxima de interés. Al propulsar esta medida, la Asamblea Legislativa reconoce una vez más alto interés público que reviste a la Asociación de Empleados del Estado Libre Asociado permitiendo que participe en el mercado hipotecario libre de una restricción ajena a dicho mercado.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
