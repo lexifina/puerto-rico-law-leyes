@@ -1,6 +1,6 @@
-# Ley Núm. 33 de 19 de enero de 1998: Declarar el día 2 de julio, "Día del Periodista Deportivo"
+# Ley Núm. 33 de 19 de enero de 1998: Día del Periodista Deportivo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/lex98033.htm>
-- Date: 1998-01-19 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-01-19; en vigor el 19 de enero de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230929101919 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/33-1998.pdf>
+- Date: 1998-01-19 (fecha de aprobación: "Ley Núm. 33 de 19 de enero de 1998"; en vigor el 19 de enero de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
