@@ -1,0 +1,6 @@
+# Ley Núm. 19 de 8 de mayo de 1973: Ley de Abonos de Puerto Rico
+
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151728 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/19-1973/19-1973.pdf>
+- Date: 2001-08-04 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 90 de 4 de Agosto de 2001; fecha de aprobación de esa última enmienda (4 de agosto de 2001); ley original aprobada el 8 de mayo de 1973; en vigor el 4 de agosto de 2001)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 19
