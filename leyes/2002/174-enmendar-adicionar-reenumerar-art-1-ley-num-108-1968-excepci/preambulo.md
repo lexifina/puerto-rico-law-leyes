@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 174 DE 16 DE AGOSTO DE 2002
+
+Para enmendar el Artículo 1 de la Ley Núm. 108 de 21 de junio de 1968, según enmendada, en su inciso (a); adicionar un nuevo inciso(b); y reenumerar el inciso (b) como inciso (c); a los fines de disponer como excepción la eliminación de las convicciones por delitos menos graves y grave, salvo las excepciones dispuestas por ley, por un término menor al establecido a discreción del tribunal, en casos meritorios cuando la solicitud sea radicada por un convicto a quien el Secretario del Departamento y Rehabilitación (DCR), le haya expedido una carta de referencia.
+
+EXPOSICION DE MOTIVOS
+
+El Artículo VI, Sección 19 de nuestra Constitución declara como política pública del Estado Libre Asociado de Puerto Rico, "reglamentar las instituciones correccionales para que sirvan a sus propósitos en forma efectiva y propender, dentro de los recursos disponibles, al tratamiento adecuado de los miembros de la población correccional para hacer posible su rehabilitación moral y social". En Puerto Rico existe la necesidad de darle prioridad al tratamiento diferenciado e individualizado de las personas que entran en contacto con esta fase del sistema de justicia criminal.
+
+Se reconoce que el elemento coercitivo, aunque necesario a la seguridad social, no contribuye a la rehabilitación de manera estable, requiriéndose de la acción correccional mecanismos que propendan a la internalización por parte del convicto de las normas y valores sociales y a la participación activa, consciente y responsable de los procesos sociales.
+
+Aunque bien es cierto que la rehabilitación es un proceso que sólo puede darse con la determinación voluntaria del individuo, también es necesario que le brindemos a la población correccional las herramientas requeridas para desarrollar sus destrezas y capacidades.
+
+El Artículo 1 de la Ley Núm. 108 de 21 de junio de 1968, según enmendada, establece el término de tiempo que una persona convicta de un delito grave o menos grave tiene que esperar para solicitar que se elimine dicha convicción de su expediente de antecedentes penales. Con el fin de intensificar el objetivo fundamental de propiciar la rehabilitación de la población correccional, entendemos necesario ampliar el alcance de la eliminación de antecedentes penales, para que en aquellos casos meritorios a solicitud del miembro de la población correccional, el tribunal discrecionalmente pueda conceder la misma en un término menor al establecido.
+
+Al presente la Ley permite la eliminación de las convicciones por delitos menos grave del expediente de antecedentes penales luego de transcurridos tres (3) años desde la última convicción y diez (10) años desde la última convicción en el caso de los delitos graves, salvo las excepciones dispuestas por ley. Con esta pieza legislativa se introduce como excepción un nuevo concepto, permitiendo que el miembro de la población correccional a quien el Secretario del Departamento de Corrección y Rehabilitación (DCR) le haya expedido una carta de referencia pueda solicitar la eliminación de las convicciones en casos meritorios en un término de un (1) año en los casos de delitos menos graves y de cinco (5) años en los delitos graves, desde la última convicción, siempre que se haya cumplido con la sentencia impuesta, salvo las excepciones dispuestas por ley. En estas últimas circunstancias la eliminación de los antecedentes será a discreción del tribunal, de acuerdo con la evaluación del expediente social y criminal del miembro de la población correccional y basado en informes que acrediten su rehabilitación. El ministerio público podrá allanarse a la petición, en cuyo caso no sería necesario celebrar vista, u oponerse a solicitar la celebración de la misma.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
