@@ -1,6 +1,6 @@
 # Ley Núm. 385 de 17 de septiembre de 2004: Ley Especial para el Desarrollo del Poblado Planas de Isabela
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004385.htm>
-- Date: 2004-09-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-09-17; en vigor el 17 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430204035 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/385-2004.pdf>
+- Date: 2004-09-17 (fecha de aprobación: "Ley Núm. 385 de 17 de septiembre de 2004"; en vigor el 17 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
