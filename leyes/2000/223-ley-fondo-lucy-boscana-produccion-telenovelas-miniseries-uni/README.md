@@ -1,6 +1,6 @@
-# Ley Núm. 223 de 29 de agosto de 2000: Para crear el Programa de Producción de Telenovelas, Miniseries o Unitarios en la Corporación de Puerto Rico para la Difusión Pública; establecer una asignación especial recurrente de un millón (1,000,000) de dólares anuales, de fondos no comprometidos del Tesoro Estatal, para ser asignados a la Cor
+# Ley Núm. 223 de 29 de agosto de 2000: Ley del Fondo Lucy Boscana de Producción de Telenovelas, Miniseries y Unitarios
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{886D53F9-4811-4590-8265-F66BB5E99C55}.doc>
-- Date: 2000-08-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2000-08-29; en vigor el 29 de agosto de 2000)
-- Text layer: PDF text layer (publisher)
-- Units: 8
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250425214039 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/223-2000.pdf>
+- Date: 2002-08-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 122 de 8 de Agosto de 2002; fecha de aprobación de esa última enmienda (8 de agosto de 2002); ley original aprobada el 29 de agosto de 2000; en vigor el 8 de agosto de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 9
