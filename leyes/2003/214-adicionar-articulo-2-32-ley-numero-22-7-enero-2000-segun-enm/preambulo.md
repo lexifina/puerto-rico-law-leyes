@@ -1,0 +1,37 @@
+# Título y exposición de motivos
+
+Ley Núm. 214 de 28 de agosto de 2003
+
+Para adicionar el Artículo 2.32 A, a la Ley Número 22 de 7 de enero de 2000, según enmendada, conocida como la "Ley de Vehículos y Tránsito" para crear por ley el Programa de Tablillas Personalizadas para fortalecer la educación tecnológica en el Departamento de Educación, enmendar el Artículo 2.33 de la Ley Número 22, supra, y disponer fondos recurrentes.
+
+EXPOSICION DE MOTIVOS
+
+La Ley de Vehículos y Tránsito de Puerto Rico, Ley Núm. 22 del 7 de enero de 2000, provee para la producción de tablillas oficiales que se utilizan en la parte trasera de los vehículos de motor, así como de tablillas personalizadas que pueden ser diseñadas a discreción de los ciudadanos para uso en la parte delantera. Ambos tipos se preparan a solicitud de los interesados y son de uso voluntario. En la actualidad las mismas se fabrican en los Estados Unidos.
+
+Esta medida propone establecer un consorcio y un acuerdo de colaboración entre cuatro agencias gubernamentales y dos entidades privadas para poner en marcha la fabricación en Puerto Rico de tablillas personalizadas para los vehículos de motor que están autorizados a transitar por las vías públicas del país, comenzando con la fabricación de tablillas personalizadas La medida busca conjugar beneficios múltiples en una estrategia concertada y coherente. La ley permitirá la integración de esfuerzos para capacitar y adiestrar población penal, que constituiría la fuerza de trabajo primordial del proyecto. Ello contribuirá a mejorar las destrezas y capacidades técnicas y empresariales de la población confinada, lo que les será de utilidad al dejar la institución en cualquier escenario del mercado de trabajo en Puerto Rico o el extranjero. Por otro lado, se desarrollaría una actividad productiva que permitirá a Puerto Rico sustituir importaciones, aportar a la generación de ingreso nacional y contribuir al crecimiento económico.
+
+El peritaje de las instituciones participantes del consorcio permitirá implantar un proceso educativo y de adiestramiento técnico para confinados, que conllevará la certificación de su aprendizaje en diversas facetas del proceso productivo, tales como: diseño, planificabión, manufactura, empaque, contabilidad, inventario, control de calidad, supervisión y destrezas administrativas y gerenciales. De esa manera los participantes del programa podrán tener una experiencia laboral calibrada y certificada que les ayudará en el proceso de rehacer sus vidas en la libre comunidad.
+
+Cuatro agencias gubernamentales colaborarán en esta iniciativa. Primeramente, el Departamento de Corrección y Rehabilitación, que seleccionará los reclusos con las capacidades, la disponibilidad y que sean merecedores de participar en el programa, proveerá las facilidades fisicas para los talleres de producción, y asignará el personal de custodia necesario.
+
+El Departamento de Educación, en colaboración con el Departamento del Trabajo y Recursos Humanos, diseñará el programa de adiestramiento en armonía con las destrezas necesarias para el trabajo de acuerdo a las recomendaciones que haga la Asociación de Industriales de Puerto Rico.
+
+El Departamento del Trabajo y Recursos Humanos otorgará un Certificado de Destrezas en cada una de las disciplinas en que se adiestrará a la población penal participante.
+
+Finalmente, el Departamento de Transportación y Obras Públicas tendrá la responsabilidad de vender las tablillas, y creará una cuenta especial en la cual se depositarán los ingresos generados. Los recursos que se depositen en dicha cuenta especial se transferirán periódicamente al Departamento de Educación de Puerto Rico para apoyar los programas de educación tecnológica.
+
+Por el sector privado participarán en el consorcio las empresas privadas que tengan la capacidad y sean aprobadas por el Secretario de Educación. Estas ayudarán a identificar las estrategias necesarias, la tecnología a utilizarse y proveerán asesoramiento y peritaje en todas las fases del proyecto.
+
+Para financiár el inicio de este proyecto, se podrán solicitar fondos disponibles a través del Workforce Investment Act que custodia el Consejo de Desarrollo Ocupacional y Recursos Humanos, agencias adscritas al Departamento del Trabajo y Recursos Humanos. Estos fondos se encuentran disponibles y se pueden utilizar para el adiestramiento y re-adiestramiento de confinados, entre otras poblaciones.
+
+El consorcio preparará la propuesta para solicitar los fondos requeridos para la realización del programa previsto. Esta asignación se destinará a costos de maquinaria y adiestramiento a los confinados, así como a los gastos administrativos del proyecto, incluyendo el personal que será empleado en el programa, la transportación, comidas y oficiales custodios, facilidades, equipo, y materi ales de oficina, maquinaria y los componentes de manufactura y empaque de las tablillas.
+
+En la actualidad existe un "Reglamento para establecer todo lo relativo al diseño, características, uso, detalle físico, exhibición, ubicación, expedición, renovación, cancelación, duplicado de las tablillas y cantidad a utilizarse por los diferentes vehículos, así como el pago correspondiente" (Reglamento 6275) que fuera aprobado el 2 de enero del 2001 por el Secretario del Departamento de Transportación y Obras Públicas. En esta medida se dispone que el Departamento de Transportación asignará a una cuenta especial del Departamento de Educación parte de los foAdos obtenidos por concepto de la venta de las tablillas personalizadas, con el propósito de fortalecer la educación tecnológica en nuestra juventud. Una vez se haya desarrollado plenamente la fase de fabricar y distribuir las tablillas personalizadas podrá evaluarse la posibilidad, viabilidad y rentabilidad de fabricar todas las tablillas para la circulación de vehículos de motor en Puerto Rico.
+
+De esta manera, la aportación de cada ciudadano mediante la adquisición de sus tablillas servirá de estímulo para la implantación de programas que adelantarán la educación tecnológica en todo Puerto Rico. Mediante el programa se mejorarán también las expectativas de reinserción en la sociedad de nuestros confinados, eliminando el ocio, y se contribuirá al crecimiento económico del país.
+
+Es importante mencionar que esta medida legislativa promoverá la utilización de la doble tablilla. Diversos estudios realizados en Estados Unidos y Europa revelan que el uso de la doble tablilla redunda en una mayor seguridad en las carreteras por dos aspectos primordiales. En el primero de los casos, las tablillas delanteras, por virtud de su material retroreflectivo aumenta la visibilidad de vehículos en dirección contraria en horas de la noche. En el segundo de los casos, actualmente, los vehículos hurtados que se estacionan de frente a las vías de rodaje no pueden ser identificables por la policía. El vehículo hurtado con tablilla delantera podrá ser identificable sin importar la forma en que esté estacionado.
+
+Esta Asamblea Legislativa entiende que, este proyecto genera beneficios múltiples a la sociedad puertorriqueña. La Policía de Puerto Rico, el Departamento de Transportación y Obras Públicas, el Departamento de Educación, el Departamento de Corrección y Rehabilitación, los confinados y sus familias, y todos los puertorriqueños, verán resultados positivos del mismo.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
