@@ -1,6 +1,6 @@
-# Ley Núm. 54 de 11 de abril de 2002: Para designar la primera semana de mayo de cada año como la “Semana de Vida Independiente”
+# Ley Núm. 54 de 11 de abril de 2002: Semana de Vida Independiente
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002054.htm>
-- Date: 2002-04-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2002-04-11; en vigor el 11 de abril de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20211206144854 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/54-2002.pdf>
+- Date: 2002-04-11 (fecha de aprobación: "Ley Núm. 54 de 11 de abril de 2002"; en vigor el 11 de abril de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
