@@ -1,6 +1,6 @@
-# Ley Núm. 270 de 19 de noviembre de 2002: Para declarar la segunda semana de septiembre Conmemorativa de los Policías y bomberos caídos en el cumplimiento del deber en P.R
+# Ley Núm. 270 de 19 de noviembre de 2002: Ley de la “Semana Conmemorativa de los Policías y Bomberos Caídos en el
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002270.htm>
-- Date: 2002-11-19 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2002-11-19; en vigor el 19 de noviembre de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230922051541 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/270-2002.pdf>
+- Date: 2002-11-19 (fecha de aprobación: "Ley Núm. 270 de 19 de noviembre de 2002"; en vigor el 19 de noviembre de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
