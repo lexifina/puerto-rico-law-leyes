@@ -1,6 +1,6 @@
-# Ley Núm. 107 de 28 de agosto de 1997: Ordenar al Dpto. de Transportación y Obras Públicas enmienden los reglamentos para licencia de conducir y otras
+# Ley Núm. 107 de 28 de agosto de 1997: Ley de las Licencias y Certificados en Ambos Idiomas Oficiales
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97107.htm>
-- Date: 1997-08-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1997-08-28; en vigor el 28 de agosto de 1997)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231329 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/107-1997.pdf>
+- Date: 1997-08-28 (fecha de aprobación: "Ley 107 del 28 de agosto de 1997"; en vigor el 28 de agosto de 1997)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
