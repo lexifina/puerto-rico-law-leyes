@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 353 DEL 2 DE SEPTIEMBRE DE 2000
+
+Para enmendar el inciso 10 del Artículo 2, de la Ley Núm. 138 de 18 de julio de 1998, según enmendada, conocida como “Ley para Regular los Negocios de Casas de Empeño” a los fines de aclarar la definición de préstamo sobre prenda e incluir en la misma la venta con pacto de retro como un préstamo sobre prenda en aquellos casos en que para redimir el bien mueble vendido, se requiera el pago de una suma previa determinada en exceso al precio de venta original y se establezca un período determinado para que el vendedor pueda usar su derecho a recuperar la cosa vendida, presumiéndose que este tipo de negocio es un empeño y que la cantidad cobrada en exceso del precio de venta original serán los intereses pactados y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Oficina del Comisionado de Instituciones Financieras, creada en virtud de la Ley Núm. 4 de 11 de octubre de 1985, según enmendada, posee facultades de fiscalización, supervisión y reglamentación sobre las instituciones financieras que operan o hacen negocios en Puerto Rico. Bajo las leyes que la Oficina del Comisionado de Instituciones Financieras administra se encuentra la Ley Núm. 138 de 18 de julio de 1998, según enmendada, conocida como “Ley para Regular los Negocios de Casas de Empeño”, la cual regula a toda persona que se dedique al negocio de casa de empeño.
+
+Esta Ley, además de regular el otorgamiento de licencias y su revocación, establecer los requisitos, normas, deberes, restricciones y penalidades que aplican a aquellas instituciones o individuos cuyo negocio sea la casa de empeño, define este tipo de negocio.
+
+Recientemente, está ocurriendo una modalidad de otorgar préstamos sobre bienes muebles, como por ejemplo, pero sin limitarse a, automóviles, donde el prestatario le entrega al prestamista el bien, pactando un precio determinado y donde se le otorga al prestatario el derecho a recuperar dicho bien, en un período establecido y pagando una cantidad determinada de dinero mayor al precio de venta original. Sin embargo, a diferencia del contrato de empeño, donde solo la posesión pasa al prestamista, en este caso además pasa la titularidad, ya que se exige el traspaso del bien a nombre del prestamista. Esta práctica ha cobrado auge en los últimos meses, proliferando los anuncios ofreciendo este tipo de servicios, que en esencia es un empeño. Actualmente, bajo la Ley Núm. 138, supra, esta práctica no está definida como un préstamo sobre prenda, ya que a diferencia del empeño, se exige el traspaso de la titularidad, pretendiendo así burlar la aplicación de la Ley Núm. 138, supra. Es necesario que se efectúen enmiendas a fin de definir esta práctica como un préstamo sobre prenda. La medida pretende definir este tipo de negocio como un empeño y tendrá un efecto preventivo para que en el futuro personas inescrupulosas no se aprovechen de las necesidades económicas de algunas personas, haciéndolas víctimas del engaño y el fraude.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
