@@ -1,6 +1,6 @@
-# Ley Núm. 165 de 22 de julio de 2003: Para enmendar y derogar áreas de la secciones 1011, 1023, 1025, 1040 y 1051 del Código de Rentas Internas de 1994
+# Ley Núm. 165 de 22 de julio de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003165.htm>
-- Date: 2003-07-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, excepto por las disposiciones del Artículo 4 que comenzarán a regir para los años contributivos comenzados después del 31 de diciembre de 2003. Presidente de la Cámara Presiden"; aprobada el 2003-07-22; en vigor el 22 de julio de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210629082429 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0165-2003.pdf>
+- Date: 2003-07-22 (fecha de aprobación: "LEY NUM.: 165 APROBADA: 22 DE JULIO DE 2003"; en vigor el 22 de julio de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 6
