@@ -1,6 +1,6 @@
-# Ley Núm. 106 de 30 de junio de 1998: Ordenar Cierre de la Oficina para la Liquidación de las Cuentas de CRUV
+# Ley Núm. 106 de 30 de junio de 1998: Ley para Ordenar el Cierre de la Oficina Para la Liquidación de las Cuentas de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98106.htm>
-- Date: 1998-06-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-06-30; en vigor el 30 de junio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220126125155 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/106-1998.pdf>
+- Date: 2001-08-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 106 de 16 de agosto de 2001; fecha de aprobación de esa última enmienda (16 de agosto de 2001); ley original aprobada el 30 de junio de 1998; en vigor el 16 de agosto de 2001)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
