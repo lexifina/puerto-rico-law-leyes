@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+(P. de la C. 1863)
+(Conferencia)
+
+LEY 223
+30 DE NOVIEMBRE DE 1995
+
+Para enmendar las Secciones 1001, 1011, 1013, 1014, 1016, 1018, 1019, 1022, 1023, 1024, 1025, 1026, 1028, 1039, 1041, 1042, 1046, 1049, 1051, 1053, 1056, 1059, 1101, 1102, 1112, 1114, 1115, 1118, 1119, 1120, 1121, 1123, 1124, 1126, 1131, 1141, 1142, 1143, 1144, 1145, 1147, 1149, 1150, 1157, 1159, 1162, 1165, 1169, 1187, 1207, 1221, 1224, 1225, 1231, 1234, 1311, 1330, 1335, 1336, 1346, 1347, 1348, 1354, 1358, 1361, 1390, 1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1405, 1409, 1411, 2001, 2005, 2010, 2011, 2014, 2015, 2017, 2024, 2030, 2031, 2032, 2038, 2041, 2050, 2051, 2052, 2054, 2056, 2062, 2063, 2080, 2084, 3002, 3004, 3033, 3052, 3053, 3055, 3056, 3058, 3101, 3104, 3106, 3107, 3202, 3314, 3411, 3432, 3434, 5002, 5003, 6001, 6002, 6003, 6005, 6006, 6011, 6020, 6021, 6030, 6031, 6043, 6049, 6050, 6051, 6053, 6054, 6056, 6058, 6062, 6063, 6064, 6068, 6069, 6071, 6072, 6073, 6074, 6096, 6099, 6102, 6110, 6111, 6127, 6140, 6150, 6152, 6158, 6162, 6163, 6165, 6167, 6170, 6171, 6172, 6173, 6174, 6176, 6182, 6183, 6193, 6210, 6212, 6213, 6220 y 6222, y añadir las Secciones 1040A y 2004A a la Ley Núm. 120 de 31 de octubre de 1994 que crea el Código de Rentas Internas de Puerto Rico, a los fines de corregir errores técnicos y omisiones, y aclarar definiciones.
+
+Exposición de Motivos
+
+La estrategia fiscal de la presente Administración propone la ampliación de la base contributiva para lograr una mayor equidad, simplificar la estructura contributiva, fomentar un clima de confianza en el sistema impositivo, introducir medidas que alienten el desarrollo de capital local y desalentar las actividades ilegales y la evasión contributiva, mediante mejor fiscalización y la adopción de medidas específicas, para hacer que se respeten las leyes contributivas.
+
+Ha sido la intención de la Administración del Hon. Pedro Rosselló y el interés de la Asamblea Legislativa, reducir la carga contributiva para los individuos y para las corporaciones. Se ha querido atender el reclamo de la clase media en el justo pago de sus contribuciones, así como incentivar y estimular la economía y productividad del sector privado en la Isla. Es necesario simplificar el sistema impositivo, tanto en su administración, como en la consolidación de las leyes contributivas. Se ha considerado pertinente proteger los derechos de los contribuyentes y garantizarles un trato justo y efectivo. Con urgencia debe reducirse la cantidad de evasiones contributivas y es necesario ampliar la base contributiva para beneficio de todo el pueblo. La consecución de estos objetivos fundamenta el contenido del Código de Rentas Internas de Puerto Rico de 1994, creado mediante la Ley Núm. 120 de 31 de octubre de 1994. El mismo pretende integrar en un sólo documento toda la legislación contributiva con el propósito de simplificar y facilitar el manejo de leyes, y de uniformar las disposiciones administrativas.
+
+Durante lo meses de septiembre y octubre de 1994, la Asamblea Legislativa estuvo estudiando el proyecto de Reforma Contributiva. El mismo estuvo sujeto a un intenso escrutinio en el que intervinieron tanto legisladores, como asesores de la Cámara de Representantes, del Senado y del Departamento de Hacienda, entre otros. Como resultado de este intenso análisis, el proyecto fue finalmente aprobado con sobre ochocientas (800) enmiendas, tanto técnicas como de contenido. Sin embargo, en el proceso de estudio efectuado luego de la aprobación del Código y del mismo haber sido firmado por el Gobernador y convertido en Ley, se han identificado ciertos errores técnicos u omisiones simples. Se ha considerado necesario llevar a cabo la identificación de todos los errores técnicos contenidos en el Código de Rentas Internas de Puerto Rico de 1994, con el propósito de enmendar dicha Ley, para corregir los mismos.
+
+Con el propósito de refinar el contenido de la Ley Núm. 120 del 31 de octubre de 1994, corregir todos aquellos errores de tipo técnico, además de aclarar definiciones u omisiones involuntarias, es que se propone mediante esta legislación, el bloque de enmiendas técnicas al Código de Rentas Internas de Puerto Rico.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
