@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 36 DE 19 DE FEBRERO DE 2002
+
+Para nombrar el Cayo Cardona, localizado al sur de la Playa de Ponce y al oeste de Punta Carenero, como “Cayo Sor Isolina Ferré;” y disponer que la Junta de Planificación y el Municipio de Ponce tomen las medidas necesarias para el cumplimiento de esta Ley.
+
+EXPOSICION DE MOTIVOS
+
+Gracias a todos los años de servicio misionero en las comunidades necesitadas, el nombre de Sister Isolina Ferré es conocido en todo Puerto Rico. Sister Isolina, desde muy niña soñó con dedicar su vida al trabajo misionero. Sus años de labor misionera la llevaron a servir al pobre y al necesitado en muchos lugares de Puerto Rico y de los Estados Unidos. Estuvo varios años trabajando en la región minera de carbón en las montañas de Apalachia, con los portugueses inmigrantes en las Islas Cabo Verde en Cape God, y con la comunidad puertorriqueña de Brooklyn.
+
+Después de muchos años de servicio, regresó a Puerto Rico, y al regresar a su ciudad natal fue a vivir a la Playa de Ponce. Allí descubrió una ciudad en caos. La Playa tenía la mayor tasa de delincuencia en la ciudad, alta tasa de desertores escolares, desempleo y extrema pobreza. En el 1969, junto a un grupo de voluntarios y misioneras fundó un amplio proyecto de multiservicios basado en la comunidad conocido como Juventud y Comunidad Alerta, programa que se fue extendiendo hasta convertirse en lo que conocemos como Centros Sor Isolina Ferré. Estos centros localizados en la Playa y Tuque de Ponce, el Centro de Salud Independiente y los Centros de Guayama y Caimito, son reconocidos como ejemplos de acción comunitaria. Los Centros a través de talleres enseñan destrezas para empleos de fotografía, serigrafía, cerámica, cosmetología, tapicería, costura y jardinería, entre otros. Creó programas para niños impedidos y sus familiares, para jóvenes desertores del hogar, jóvenes embarazadas y envejecientes, siempre enfatizando en el desarrollo de la persona en su plenitud, promoviendo el respeto y la dignidad de la persona dentro de la comunidad.
+
+Sister Isolina ha dejado una huella indeleble en la historia de nuestro pueblo y su obra ha trascendido llegando al corazón de las personas necesitadas y en especial los residentes de la Playa de Ponce quienes vieron en la mano amiga de este gran ser humano la esperanza de un mejor mañana. Al sur de Ponce y justamente al oeste del poblado de la Playa de Ponce se encuentra el Cayo Cardona. El Cayo Cardona, conocido así por más de dos siglos, ha sido de gran importancia para el Puerto de Ponce, ya que en 1889 se construyó allí el faro para guiar los barcos hacia el Puerto. La configuración de este, con su faro de luz, es precisamente el símbolo gráfico con el que Sister Isolina inició la proeza de revitalizar la entonces muy marginada comunidad Playa de Ponce. Por todo lo antes expuesto, designar a este Cayo con el nombre Cayo Sor Isolina Ferré, constituye un reconocimiento y homenaje de gratitud, amor y admiración por la encomiable labor y dedicación de esta ilustre puertorriqueña.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
