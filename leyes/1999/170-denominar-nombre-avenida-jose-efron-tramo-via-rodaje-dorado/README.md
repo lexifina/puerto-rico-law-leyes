@@ -1,6 +1,6 @@
-# Ley Núm. 170 de 29 de julio de 1999: Para denominar con el nombre de “Avenida José Efrón” al tramo de vía de rodaje en Dorado
+# Ley Núm. 170 de 29 de julio de 1999: Avenida José Efrón
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99170.htm>
-- Date: 1999-07-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-07-29; en vigor el 29 de julio de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423013046 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/170-1999.pdf>
+- Date: 1999-07-29 (fecha de aprobación: "Ley Núm. 170 de 29 de julio de 1999"; en vigor el 29 de julio de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
