@@ -1,6 +1,6 @@
-# Ley Núm. 304 de 16 de diciembre de 2003: Para enmendar el inciso (a) del Artículo 3, y enmendar el Artículo 6 de la Ley Núm. 33 de 27 de junio de 1985, para aumentar el termino que tiene un abonado o usuario de la Autoridad de Energía Eléctrica y la Autoridad de Acueductos y Alcantarillados, de quince (15) a treinta (30) días para pagar u 
+# Ley Núm. 304 de 16 de diciembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003304.htm>
-- Date: 2003-12-16 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 304 de 16 de diciembre de 2003"; en vigor el 16 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210614200532 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0304-2003.pdf>
+- Date: 2003-12-16 (fecha de aprobación: "LEY NUM.: 304 APROBADA: 16 DE DICIEMBRE DE 2003"; en vigor el 16 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 3
