@@ -1,23 +1,71 @@
 # Título y exposición de motivos
 
-LEY NUM. 315 DEL 2 DE SEPTIEMBRE DE 2000
+Ley para Designar el “Complejo Don Antonio R. Barceló”, Antigua Escuela de Medicina
+Tropical de la UPR en el Sector Puerta de Tierra de San Juan
 
-Para disponer que el Complejo de la Antigua Escuela de Medicina Tropical de la Universidad de Puerto Rico, localizado en el sector Puerta de Tierra de la Ciudad de San Juan, sea designado con el nombre de "Don Antonio R. Barceló".
+Ley Núm. 315 de 2 de septiembre de 2000
 
-EXPOSICION DE MOTIVOS
+Para disponer que el Complejo de la Antigua Escuela de Medicina Tropical de la Universidad
+de Puerto Rico, localizado en el sector Puerta de Tierra de la Ciudad de San Juan, sea
+designado con el nombre de "Don Antonio R. Barceló".
 
-El Complejo de la Antigua Escuela de Medicina Tropical de la Universidad de Puerto Rico, localizado en el sector Puerta de Tierra de la Ciudad de San Juan, está integrado por varios edificios, entre los cuales figuran el antiguo Hospital, la Escuela de Medicina Tropical, el Laboratorio, la Biblioteca y otras estructuras que fueron desarrolladas con posterioridad a la construcción del Complejo original. En 1924 finalizó la construcción de uno de los edificios más importantes del Complejo, la Escuela de Medicina Tropical, la cual se estableció como un componente de la Universidad de Puerto Rico con la ayuda y bajo el auspicio de la Universidad de Columbia en Nueva York. En 1937 finalizaron los esfuerzos de expansión del Complejo, con la construcción de la parte del Complejo que albergó el Hospital.
+EXPOSICIÓN DE MOTIVOS
 
-El Complejo de la Antigua Escuela de Medicina Tropical es propiedad de la Universidad de Puerto Rico y está considerado uno de los conjuntos arquitectónicos de mayor relevancia en la Ciudad Capital. Al igual que el Capitolio de Puerto Rico, el Complejo fue diseñado por el reconocido arquitecto Rafael Carmoega Morales, siguiendo el estilo neoclásico del Renacimiento. Esta magnífica estructura ha sido catalogada monumento histórico en Puerto Rico y se encuentra en la lista del Registro Nacional de Lugares Históricos del Departamento del Interior de los Estados Unidos de América. Al presente, dicho Complejo se halla en proceso de ser restablecido a su esplendor original, mediante un ambicioso programa de restauración sufragado por la Asamblea Legislativa, que utiliza parte de las facilidades del mismo para albergar diversas oficinas y dependencias.
+El Complejo de la Antigua Escuela de Medicina Tropical de la Universidad de Puerto Rico,
+localizado en el sector Puerta de Tierra de la Ciudad de San Juan, está integrado por varios
+edificios, entre los cuales figuran el antiguo Hospital, la Escuela de Medicina Tropical, el
+Laboratorio, la Biblioteca y otras estructuras que fueron desarrolladas con posterioridad a la
+construcción del Complejo original. En 1924 finalizó la construcción de uno de los edificios más
+importantes del Complejo, la Escuela de Medicina Tropical, la cual se estableció como un
+componente de la Universidad de Puerto Rico con la ayuda y bajo el auspicio de la Universidad
+de Columbia en Nueva York. En 1937 finalizaron los esfuerzos de expansión del Complejo, con
+la construcción de la parte del Complejo que albergó el Hospital.
 
-La construcción del Complejo fue la culminación de muchos años de esfuerzos por dotar a Puerto Rico de facilidades adecuadas para investigaciones científicas en el campo de la medicina tropical. En esta lucha vital por beneficiar a la sociedad puertorriqueña con los adelantos médicos de la época se destacó Don Antonio R. Barceló.
+El Complejo de la Antigua Escuela de Medicina Tropical es propiedad de la Universidad de
+Puerto Rico y está considerado uno de los conjuntos arquitectónicos de mayor relevancia en la
+Ciudad Capital. Al igual que el Capitolio de Puerto Rico, el Complejo fue diseñado por el
+reconocido arquitecto Rafael Carmoega Morales, siguiendo el estilo neoclásico del Renacimiento.
+Esta magnífica estructura ha sido catalogada monumento histórico en Puerto Rico y se encuentra
+en la lista del Registro Nacional de Lugares Históricos del Departamento del Interior de los Estados
+Unidos de América. Al presente, dicho Complejo se halla en proceso de ser restablecido a su
+esplendor original, mediante un ambicioso programa de restauración sufragado por la Asamblea
+Legislativa, que utiliza parte de las facilidades del mismo para albergar diversas oficinas y
+dependencias.
 
-A través de su larga y fructífera carrera, Don Antonio R. Barceló Martínez se distinguió como abogado, orador, político, hombre de estado y periodista. Nació en Fajardo el día 15 de abril de 1868 y falleció en San Juan el 15 de octubre de 1938. Aunque quedó huérfano a muy temprana edad y poseía escasos recursos económicos, cursó estudios en el Seminario Conciliar de San Juan, gracias a la ayuda del presbítero Pedro María Barrios. Posteriormente se graduó de abogado y a la llegada del Ejército de los Estados Unidos a Puerto Rico, durante la Guerra Hispanoamericana, ocupaba el cargo de juez municipal en su pueblo natal.
+La construcción del Complejo fue la culminación de muchos años de esfuerzos por dotar a
+Puerto Rico de facilidades adecuadas para investigaciones científicas en el campo de la medicina
+tropical. En esta lucha vital por beneficiar a la sociedad puertorriqueña con los adelantos médicos
+de la época se destacó Don Antonio R. Barceló.
 
-En 1899, junto a Luis Muñoz Rivera y otros distinguidos puertorriqueños, fundó el Partido Federal, que aspiraba a que la Isla se convirtiera en un Estado de la Unión, luego de pasar por un período como entidad política autónoma con carácter transitorio. Posteriormente militó en la Unión de Puerto Rico. En representación de este último fue electo delegado a la Cámara por el Distrito de Humacao en 1906, llegando a presidir dicha colectividad en 1912. En 1914 fue designado miembro del Consejo Ejecutivo, que entonces funcionaba como Cámara Alta legislativa, por el Presidente Woodrow Wilson. De 1917 hasta su muerte en 1938 fue miembro del Senado de Puerto Rico, del cual fue el primer Presidente, ocupando dicho cargo entre los años 1917 y 1930.
+A través de su larga y fructífera carrera, Don Antonio R. Barceló Martínez se distinguió como
+abogado, orador, político, hombre de estado y periodista. Nació en Fajardo el día 15 de abril de
+1868 y falleció en San Juan el 15 de octubre de 1938. Aunque quedó huérfano a muy temprana
+edad y poseía escasos recursos económicos, cursó estudios en el Seminario Conciliar de San Juan,
+gracias a la ayuda del presbítero Pedro María Barrios. Posteriormente se graduó de abogado y a la
+llegada del Ejército de los Estados Unidos a Puerto Rico, durante la Guerra Hispanoamericana,
+ocupaba el cargo de juez municipal en su pueblo natal.
 
-Entre las muchas causas que ocuparon su valioso tiempo, Don Antonio R. Barceló luchó por el establecimiento de una Escuela de Medicina Tropical en Puerto Rico, lo cual finalmente se logró al aprobarse la Resolución Conjunta Núm. 3 de 23 de junio de 1924. A través de dicha medida se estableció la Escuela de Medicina Tropical como un componente de la Universidad de Puerto Rico, con la ayuda y bajo los auspicios de la Universidad de Columbia en Nueva York. Como parte de dicha medida, se autorizó también la construcción del Complejo en la localización indicada.
+En 1899, junto a Luis Muñoz Rivera y otros distinguidos puertorriqueños, fundó el Partido
+Federal, que aspiraba a que la Isla se convirtiera en un Estado de la Unión, luego de pasar por un
 
-Por su visión y liderato, manifestados en su insistencia en el establecimiento de la Escuela de Medicina Tropical de la Universidad de Puerto Rico, así como su rol protagónico en la construcción del Complejo que alberga dicha Escuela, Don Antonio R. Barceló es merecedor de que su memoria sea perpetuada con la designación de dicho Complejo con el nombre de "Don Antonio R. Barceló".
+período como entidad política autónoma con carácter transitorio. Posteriormente militó en la Unión
+de Puerto Rico. En representación de este último fue electo delegado a la Cámara por el Distrito
+de Humacao en 1906, llegando a presidir dicha colectividad en 1912. En 1914 fue designado
+miembro del Consejo Ejecutivo, que entonces funcionaba como Cámara Alta legislativa, por el
+Presidente Woodrow Wilson. De 1917 hasta su muerte en 1938 fue miembro del Senado de Puerto
+Rico, del cual fue el primer Presidente, ocupando dicho cargo entre los años 1917 y 1930.
 
-DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Entre las muchas causas que ocuparon su valioso tiempo, Don Antonio R. Barceló luchó por
+el establecimiento de una Escuela de Medicina Tropical en Puerto Rico, lo cual finalmente se logró
+al aprobarse la Resolución Conjunta Núm. 3 de 23 de junio de 1924. A través de dicha medida se
+estableció la Escuela de Medicina Tropical como un componente de la Universidad de Puerto Rico,
+con la ayuda y bajo los auspicios de la Universidad de Columbia en Nueva York. Como parte de
+dicha medida, se autorizó también la construcción del Complejo en la localización indicada.
+
+Por su visión y liderato, manifestados en su insistencia en el establecimiento de la Escuela de
+Medicina Tropical de la Universidad de Puerto Rico, así como su rol protagónico en la
+construcción del Complejo que alberga dicha Escuela, Don Antonio R. Barceló es merecedor de
+que su memoria sea perpetuada con la designación de dicho Complejo con el nombre de "Don
+Antonio R. Barceló".
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
