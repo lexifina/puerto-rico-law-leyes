@@ -1,0 +1,11 @@
+[NúM. 62] [Aprobada en 17 de abril de 1952]
+
+PARA ENMENDAR EL ARTICULO 298 DEL CODIGO POLITICO DE PUERTO RICO, SEGUN EL MISMO JUERA ULTIMAMENTE ENMENDADO POR LA LEY 133 DE 27 DE ABRIL DE 1950.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
+
+Sección 1.—Por la presente se enmienda el artículo 298 del Código Político de Puerto Rico, según el mismo fuera últimamente enmendado por la Ley 133 de abril 27 de 1950, de manera que en adelante lea como sigue:
+
+“Artículo 298.—Que todos los bienes raíces serán tasados en el municipio en que estuvieren ubicados, para imponerles contribución, a nombre de la persona que fuere dueño de los mismos o que estuviere en posesión de ellos el día primero de enero. En caso de que la propiedad esté inscrita en el Registro de la Propiedad, el Tesorero tasará la propiedad a nombre de la persona a cuyo nombre aparece ésta inscrita en el Registro de la Propiedad a la fecha de tasación, a menos que el Tesorero tuviere conocimiento de que dicha persona no es el verdadero dueño, en cuyo caso el Tesorero hará la tasación a nombre del verdadero dueño; Disponiéndose, que si luego de haber el Tesorero preparado y notificado un recibo al dueño de registro se descubre que el verdadero dueño de tal propiedad a la fecha de tasación, fuese una persona o entidad distinta, el Tesorero queda por la presente autorizado para cancelar el recibo equivocado, hacer una nueva tasación y preparar un nuevo recibo a nombre de su verdadero dueño. No se hará deducción por concepto de ninguna deuda garantizada con una hipoteca, censo, venta con pacto de retro, contrato u otra obligación con que estuviere gravada dicha propiedad inmueble; excepto en el caso de que la referida hipoteca, censo, venta con pacto de retro, contrato u obligación dada en garantía de alguna deuda contra la propiedad, hubieran sido otorgados con posterioridad al 31 de enero de 1901, y anterioridad a la aprobación de la Ley de marzo 10, 1904, correspondiendo la obligación de satisfacer las contribuciones subre los mismos al acreedor hipotecario o tenedor de dicha hipoteca, censo, venta con pacto de retro, contrato u otra obligación, los cuales, en tal caso, se seguirán considerando y tratando como un interés en la propiedad afectada por ellos, quedando el tenedor o censualista sujeto al pago de
+
+Approved, April 17, 1952.
