@@ -1,6 +1,6 @@
-# Ley Núm. 129 de 9 de agosto de 1995: Para proclamar el 15 de octubre de cada año como el "Día del Bastón Blanco" y orientar a la ciudadanía para que reconozca el derecho de toda persona ciega o no vidente en la participación plena y total de la vida social y económica de Puerto Rico.
+# Ley Núm. 129 de 9 de agosto de 1995: Día del Bastón Blanco
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{8DA6BAB8-05A0-4BDC-975F-360F9E2CDAD4}.doc>
-- Date: 1995-08-09 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación. .................................. Presidente del Senado ................................ Presidente de la Cámara ----------------------- 2"; aprobada el 1995-08-09; en vigor el 9 de agosto de 1995)
-- Text layer: PDF text layer (publisher)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260116075724 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/129-1995.pdf>
+- Date: 1999-08-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 280 de 21 de agosto de 1999; fecha de aprobación de esa última enmienda (21 de agosto de 1999); ley original aprobada el 9 de agosto de 1995; en vigor el 21 de agosto de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
