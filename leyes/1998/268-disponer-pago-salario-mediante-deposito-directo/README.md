@@ -1,6 +1,6 @@
-# Ley Núm. 268 de 11 de septiembre de 1998: Para disponer el Pago de salario mediante depósito directo
+# Ley Núm. 268 de 15 de septiembre de 1998: Ley del Depósito Directo de Salarios para Empleados y Funcionarios del Gobierno
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98268.htm>
-- Date: 1998-09-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-09-11; en vigor el 11 de septiembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514132755 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Sueldos/268-1998/268-1998.pdf>
+- Date: 1998-09-15 (fecha de aprobación: "Ley Núm. 268 de 15 de septiembre de 1998"; en vigor el 15 de septiembre de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
