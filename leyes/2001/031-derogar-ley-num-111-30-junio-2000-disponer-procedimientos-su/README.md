@@ -1,6 +1,6 @@
-# Ley Núm. 31 de 21 de mayo de 2001: Para derogar la Ley Núm. 111 de 30 de junio de 2000; disponer que los procedimientos de subastas y los trámites relativos a éstas se conducirán conforme a los procedimientos establecidos antes de la aprobación de dicha ley; y ordenar que se realice un análisis amplio que identifique métodos y sistem
+# Ley Núm. 31 de 21 de mayo de 2001: (P. de la C. 412)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2001/lex2001031.htm>
-- Date: 2001-05-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-05-21; en vigor el 21 de mayo de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119232924 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0031-2001.pdf>
+- Date: 2001-05-21 (fecha de aprobación: "LEY NUM. 31 21 DE MAYO DE 2001"; en vigor el 21 de mayo de 2001)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
