@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+(P. de la C. 3792)
+
+LEY NUM. 87
+27 DE MARZO DE 2004
+
+Para enmendar el subinciso 4 del inciso (c) del Artículo 401 de la Ley Núm. 60 de 18 de junio de 1963, según enmendada, conocida como la “Ley Uniforme de Valores”, a los fines de excluir de la definición de corredor-traficante la oferta y venta a individuos para la inversión de fondos depositados en una cuenta de retiro individual, una cuenta de retiro individual no deducible o una cuenta de aportación educativa; para autorizar a la oficina del Comisionado de Instituciones Financieras de Puerto Rico a eximir a los bancos, instituciones de ahorros y las compañías de fideicomiso con facultades bancarias del requisito de registro como corredor-traficante hasta el 12 de noviembre de 2004 o hasta la fecha que disponga la Comisión Federal de Valores e Intercambios; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 60 de 18 de junio de 1963, según enmendada, conocida como “Ley Uniforme de Valores” (en adelante, la “Ley Uniforme de Valores”), se adoptó del “Uniform Securities Act of 1956”, modelo de ley redactado por el “National Conference of Commissioners of Uniform State Laws”. De tiempo en tiempo nuestra “Ley Uniforme de Valores” ha sido enmendada para actualizarla y atemperarla a los cambios y desarrollos tanto en el mercado de valores como en el marco legal aplicable.
+
+El 12 de noviembre de 1999, el Presidente de los Estados Unidos de América firmó la ley conocida como “Financial Modernization Act of 1999”, titulada oficialmente como la “Gramm-Leach-Bliley Act of 1999” (en adelante, la “Ley GLB”). La Ley GLB eliminó múltiples barreras federales y estatales que anteriormente impedían la afiliación entre las instituciones bancarias y entidades dedicadas al negocio de valores, al negocio de seguros y otras actividades financieras.
+
+En lo que respecta al negocio de valores, la Ley GLB introduce el concepto de “reglamentación funcional” (“functional regulation”, según utilizado en la Ley GLB) y dispone que los reglamentadores federales y estatales del negocio de valores continuarán la reglamentación funcional de dichos negocios independientemente de la naturaleza legal del ente que lleva a cabo tales actividades. A tono con el concepto de reglamentación funcional, la Ley GLB deroga las exenciones que hasta entonces excluían a los bancos de las definiciones de las categorías estatutarias de “corredor”, “traficante” y “asesor de inversiones”, sujetos a la reglamentación de las diferentes leyes de valores federales. Las mencionadas exenciones han sido sustituidas por una lista limitada de actividades que le serán permitidas a los bancos sin que se entienda que éstos fungen como “corredores”, “traficantes” o “asesores de inversiones”, sujetos a los requisitos de inscripción y otras disposiciones de las leyes de valores que de otro modo les aplicarían.
+
+La Ley GLB dispuso que las antedichas enmiendas a las definiciones de las categorías estatutarias de “corredor”, “traficante” y “asesor de inversiones” tendrían efectividad el 12 de mayo de 2001. Posteriormente, la exención de los bancos bajo la definición de “corredor” (no obstante la efectividad de las enmiendas de la Ley GLB) ha sido extendida mediante órdenes emitidas por la Securities and Exchange Commission (en adelante, la “SEC”). La última orden emitida por la SEC el 8 de abril de 2003 extiende la efectividad de la exención de los bancos de la definición del término “corredor” hasta el 12 de noviembre de 2004.
+
+En vista de lo anterior, la Asamblea Legislativa mediante la Ley Núm. 422 de 19 de octubre de 2000 (la “Ley Núm. 422”) enmendó el Artículo 401 de la “Ley Uniforme de Valores” con el fin de atemperar nuestro ordenamiento jurídico a las disposiciones de la Ley GLB. Al igual que la Ley GLB, la Ley Núm. 422 dispuso que las enmiendas a las definiciones de las categorías estatutarias de “corredor-traficante” y “asesor de inversiones” tendrían efectividad el 12 de mayo de 2001.
+
+No obstante las enmiendas adoptadas mediante la Ley Núm. 422, la Asamblea Legislativa considera que es necesario que se enmiende nuevamente el Artículo 401 de la “Ley Uniforme de Valores” para que el ordenamiento jurídico del Estado Libre Asociado de Puerto Rico se atempere a las disposiciones de la Ley GLB. Además, la Asamblea Legislativa considera que para lograr este propósito es necesario darle la autoridad a la Oficina del Comisionado de Instituciones Financieras de Puerto Rico (la “Oficina del Comisionado”) para que la definición de la categoría estatutaria de “corredor-traficante” bajo la “Ley Uniforme de Valores” no se haga efectiva hasta el 12 de noviembre de 2004, ó hasta la fecha que disponga la Comisión Federal de Valores e Intercambio, en caso de que ésta extienda este término o disponga otro término.
+
+Asimismo, la Asamblea Legislativa reconoce que existen ciertas particularidades en el
+mercado bancario en Puerto Rico con respecto a la oferta y venta a individuos por los bancos de productos de inversión para la inversión de fondos depositados por estos individuos en cuentas de retiro individual (deducibles y no deducibles) y cuentas de aportación educativa, y que por lo tanto se requiere que se añada esta actividad a las actividades que le serán permitidas a los bancos sin que se entienda que éstos fungen como “corredores-traficantes” bajo la “Ley Uniforme de Valores”.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
