@@ -1,6 +1,6 @@
-# Ley Núm. 165 de 24 de julio de 1999: Para ordenar la construcción de edificios de apartamentos residenciales. (ARPE)
+# Ley Núm. 165 de 24 de julio de 1999: Ley de las Llaves de Paso para el Servicio de Agua en el Interior de los Apartamentos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99165.htm>
-- Date: 1999-07-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-07-24; en vigor el 24 de julio de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250419052509 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/165-1999.pdf>
+- Date: 1999-07-24 (fecha de aprobación: "Ley Núm. 165 de 24 de julio de 1999"; en vigor el 24 de julio de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
