@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 256 DEL 26 DE AGOSTO DE 1998
+
+Deroga la ley 13, 1923 y Crea Ley de la Junta Examinadora de Operadores de Máquinas Cinematográficas
+
+Para derogar la Ley Núm. 13 de 3 de julio de 1923, según enmendada, que regula el ejercicio de la profesión de operadores de Máquinas Cinematográficas y crea la Junta Examinadora de Operadores de Máquinas Cinematográficas.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 13 de 3 de julio de 1923, según enmendada, crea y regula el ejercicio de la profesión de Operadores de Máquinas Cinematográficas. Asimismo, crea la Junta Examinadora de Operadores de Máquinas Cinematográficas.
+
+A pesar de que parte de los miembros de la Junta Examinadora fueron nombrados durante el año 1995, luego de estar inactiva dicha Junta desde el año 1992, la realidad es que la misma para todos los efectos prácticos está inoperante debido a que los cambios tecnológicos de la industria han hecho inaplicable e innecesaria la ley.
+
+Es política pública del Gobierno de Puerto Rico la eliminación de cargos, comisiones, juntas y organismos inoperantes o cuyos fines se han consumado. Esta medida es otro paso dirigido a la consecución de esta política pública.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
