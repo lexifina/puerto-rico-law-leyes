@@ -1,6 +1,6 @@
-# Ley Núm. 178 de 2 de septiembre de 1996: Para establecer la ley que ratifica el "Acuerdo Interestatal de Asistencia para el Manejo de Emergencias y Desastres" (The Emergency Management Assistance Compact).
+# Ley Núm. 178 de 2 de septiembre de 1996: <english>
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{18A247D0-FD6B-42EC-BB2B-DE59502CAB1A}.doc>
-- Date: 1996-09-02 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------- 3"; aprobada el 1996-09-02; en vigor el 2 de septiembre de 1996)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092905 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/178-1996.pdf>
+- Date: 1997-08-20 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 95 de 20 de agosto de 1997; fecha de aprobación de esa última enmienda (20 de agosto de 1997); ley original aprobada el 2 de septiembre de 1996; en vigor el 20 de agosto de 1997)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 16
