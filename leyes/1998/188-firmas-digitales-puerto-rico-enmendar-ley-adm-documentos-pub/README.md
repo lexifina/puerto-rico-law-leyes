@@ -1,6 +1,6 @@
-# Ley Núm. 188 de 7 de agosto de 1998: Ley de Firmas Digitales de Puerto Rico, enmendar la Ley de la Adm. de Documentos Públicos y el Código Penal de 1974
+# Ley Núm. 188 de 7 de agosto de 1998: Ley de Firmas Digitales de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98188.htm>
-- Date: 1998-08-07 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-08-07; en vigor el 7 de agosto de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250216073931 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/188-1998.pdf>
+- Date: 1999-10-18 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 317 de 18 de octubre de 1999; fecha de aprobación de esa última enmienda (18 de octubre de 1999); ley original aprobada el 7 de agosto de 1998; en vigor el 18 de octubre de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 32
