@@ -1,6 +1,6 @@
-# Ley Núm. 134 de 11 de julio de 1998: Concede dos (2) horas laborales a los empleados públicos para visitar la escuela de sus hijos
+# Ley Núm. 134 de 11 de julio de 1998: Ley de la Licencia a los Empleados Públicos para Visitar las Escuelas de sus Hijos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98134.htm>
-- Date: 1998-07-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-07-11; en vigor el 11 de julio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607195755 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Humanos/134-1998.pdf>
+- Date: 1998-07-11 (fecha de aprobación: "Ley Núm. 134 de 11 de julio de 1998"; en vigor el 11 de julio de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
