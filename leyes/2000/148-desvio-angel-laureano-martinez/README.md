@@ -1,6 +1,6 @@
-# Ley Núm. 148 de 11 de agosto de 2000: Para designar el tramo que conecta el Expreso José de Diego y la carretera 147 de Morovis, conocido como “El Nuevo Desvío de Morovis”, con el nombre de Angel A. Laureano Martínez.
+# Ley Núm. 148 de 11 de agosto de 2000: Desvío Ángel A. Laureano Martínez
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{DB30DAB2-1A77-42CE-9857-A3E6E381F623}.doc>
-- Date: 2000-08-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2000-08-11; en vigor el 11 de agosto de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250425121506 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/148-2000.pdf>
+- Date: 2000-12-22 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 435 de 22 de diciembre de 2000; fecha de aprobación de esa última enmienda (22 de diciembre de 2000); ley original aprobada el 11 de agosto de 2000; en vigor el 22 de diciembre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
