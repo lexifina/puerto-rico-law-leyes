@@ -1,27 +1,51 @@
 # Título y exposición de motivos
 
-LEY NUM. 262 DEL 17 DE AGOSTO DE 1999
+Ley del “Día de la Conmemoración de la Obra Artística Musical del Compositor
+Roberto Cole”
 
-Para declarar y disponer la conmemoración, el 7 de septiembre de cada año, en el Estado Libre Asociado de Puerto Rico, de la obra artística musical del compositor Roberto Cole.
+Ley Núm. 262 de 17 de agosto de 1999
 
-EXPOSICION DE MOTIVOS
+Para declarar y disponer la conmemoración, el 7 de septiembre de cada año, en el Estado Libre
+Asociado de Puerto Rico, de la obra artística musical del compositor Roberto Cole.
 
-Roberto Lafayette Cole Vázquez, conocido artísticamente como Roberto Cole, nace en Mayagüez, Puerto Rico, el 7 de septiembre de 1915 y muere el 8 de marzo de 1983, en Houston, Texas.
+EXPOSICIÓN DE MOTIVOS
 
-Hijo del señor Frank Cole y de la señora Belisa Vázquez, recibe su educación elemental y secundaria en su ciudad natal.
+Roberto Lafayette Cole Vázquez, conocido artísticamente como Roberto Cole, nace en
+Mayagüez, Puerto Rico, el 7 de septiembre de 1915 y muere el 8 de marzo de 1983, en Houston,
+Texas.
 
-Respecto a su educación musical, su propia madre le enseña cuatro y guitarra. Asimismo, recibe lecciones de los maestros José Antonio Gaudier y Alfredo Romero. Se casa con la señora Carmen Sánchez, con quien procrea tres hijos.
+Hijo del señor Frank Cole y de la señora Belisa Vázquez, recibe su educación elemental y
+secundaria en su ciudad natal.
 
-Ejerce la profesión de músico y también, se desempeña en el arte de la fotografía, ocupando durante muchos años el cargo de director del Departamento de Fotografía de la Compañía de Fomento Económico.
+Respecto a su educación musical, su propia madre le enseña cuatro y guitarra. Asimismo,
+recibe lecciones de los maestros José Antonio Gaudier y Alfredo Romero. Se casa con la señora
+Carmen Sánchez, con quien procrea tres hijos.
 
-Es merecedor en 1966 de un premio en el Festival de la Canción Puertorriqueña, auspiciado por el Instituto de Cultura Puertorriqueña.
+Ejerce la profesión de músico y también, se desempeña en el arte de la fotografía, ocupando
+durante muchos años el cargo de director del Departamento de Fotografía de la Compañía de
+Fomento Económico.
 
-Su disposición y talento musical en la composición comienza desde temprana edad. Ingresa en la Orquesta de Frank Madera como contrabajista. A los 16 años ya llevaba a cabo arreglos orquestales. Posteriormente, forma parte de otras orquestas en Mayagüez y en el año 1934, se integra como contrabajista y arreglista de la Orquesta de Rafael Muñoz.
+Es merecedor en 1966 de un premio en el Festival de la Canción Puertorriqueña, auspiciado
+por el Instituto de Cultura Puertorriqueña.
 
-En 1930 aparece su primer bolero "Sigue tu camino", para continuar la manifestación de su creación musical con "Lirio Blanco", "Romance del campesino", "Olvídame", "Penumbra", "Mensajes", "Tarde gris", "Lo nuestro es amor", "A Mayagüez", "Querida mía", "Será mejor", "Mi sufrimiento","Ven óyeme", "Mi loca fantasía", "En luna llena" y "Lamento del Campesino", entre otras composiciones.
+Su disposición y talento musical en la composición comienza desde temprana edad. Ingresa en
+la Orquesta de Frank Madera como contrabajista. A los 16 años ya llevaba a cabo arreglos
+orquestales. Posteriormente, forma parte de otras orquestas en Mayagüez y en el año 1934, se
+integra como contrabajista y arreglista de la Orquesta de Rafael Muñoz.
 
-Roberto Cole describe su estilo musical en términos de que la melodía y la letra deben contener un mensaje fácil de captar por el público. Su fiel cumplimiento con este principio artístico, así como su exaltación del sentimiento puertorriqueño, convierten a Roberto Cole en otro de nuestros compositores que trasciende el tiempo y las costas de nuestros país, para orgullo del pueblo de Puerto Rico.
+En 1930 aparece su primer bolero “Sigue tu camino”, para continuar la manifestación de su
+creación musical con “Lirio Blanco”, “Romance del campesino”, “Olvídame”, “Penumbra”,
+“Mensajes” “Tarde gris”, “Lo nuestro es amor”, “A Mayagüez”, “Querida mía”, “Será mejor”,
+“Mi sufrimiento”, “Ven óyeme”, “Mi loca fantasía”, “En luna llena” y “Lamento del Campesino”,
+entre otras composiciones.
 
-Por tanto, se aprueba esta Ley en justo homenaje al compositor Roberto Cole mediante la recordación de su obra artística musical.
+Roberto Cole describe su estilo musical en términos de que la melodía y la letra deben contener
+un mensaje fácil de captar por el público. Su fiel cumplimiento con este principio artístico, así
+como su exaltación del sentimiento puertorriqueño, convierten a Roberto Cole en otro de nuestros
+compositores que trasciende el tiempo y las costas de nuestros país, para orgullo del pueblo de
+Puerto Rico.
+
+Por tanto, se aprueba esta Ley en justo homenaje al compositor Roberto Cole mediante la
+recordación de su obra artística musical.
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
