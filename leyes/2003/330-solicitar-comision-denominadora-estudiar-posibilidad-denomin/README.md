@@ -1,6 +1,6 @@
-# Ley Núm. 330 de 29 de diciembre de 2003: Solicitar a la Comisión Denominadora estudiar la posibilidad de denominar como Marcelino Rodríguez Díaz, el Nuevo Parque de Bombas del Municipio de Orocovis
+# Ley Núm. 330 de 29 de diciembre de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003330.htm>
-- Date: 2003-12-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-12-29; en vigor el 29 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 2
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210614134735 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0330-2003.pdf>
+- Date: 2003-12-29 (fecha de aprobación: "LEY NUM.: 330 APROBADA 29 DE DICIEMBRE DE 2003"; en vigor el 29 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
+- Units: 3
