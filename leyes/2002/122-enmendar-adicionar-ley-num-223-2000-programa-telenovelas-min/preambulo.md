@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 122 DE 8 DE AGOSTO DE 2002
+
+Para enmendar el Título; adicionar un nuevo Artículo 1; enmendar y renumerar el Artículo 1 como Artículo 2; y renumerar los Artículos 2, 3, 4, 5, 6, 7 y 8 como Artículos 3, 4, 5, 6, 7, 8 y 9, respectivamente, de la Ley Núm. 223 del 29 de agosto de 2000, que crea el Programa de Producción de Telenovelas, Miniseries o Unitarios, en la Corporación de Puerto Rico para la Difusión Pública, a los fines de titularla “Ley del Fondo Lucy Boscana de Telenovelas, Miniseries y Unitarios” .
+
+EXPOSICION DE MOTIVOS
+
+La vida de Lucy Boscana es la expresión más apasionada de lo que fue su gran vocación, el teatro. Su personalidad única, como artista del escenario; fina, expresiva, dramática, quedó plasmada permanentemente en nuestro quehacer teatral. Su amor y entrega al arte, al teatro y a la clase artística, refleja la belleza que destiló su vida. Es por ello que la clase artística y todo Puerto Rico la ha llamado, “La Primera Dama del Teatro Puertorriqueño”.
+
+Hija de la ciudad de Mayagüez, desde temprana edad mostró pasión por las artes. Se destacó como pianista, compositora y especialmente como actriz, manifestando su arte en las veladas escolares. Estudió idiomas y teatro en el Oberlin College en Ohio de Estados Unidos, donde se graduó con altos honores. Al retornar a su Patria se entregó a la actuación donde logró triunfos resonantes en numerosas novelas radiales y televisivas que llegaron a Latinoamérica, Centroamérica, Estado Unidos y numerosos países europeos. Sus actuaciones interpretando los más importantes personajes femeninos de las obras de nuestros más reconocidos dramaturgos, entre ellos, René Marqués y Francisco Arriví, son memorables. Por su interpretación del dramático personaje de Doña Gabriela en la obra La Carreta de René Marqués, obtuvo un triunfo resonante en Puerto Rico y en Off Broadway en Nueva York. Su genio teatral la llevó a hacer teatro en Buenos Aires, Argentina, Estados Unidos y a otros países de América Latina. Interpretó, además, importantes personajes en la cinematografía puertorriqueña y del extranjero.
+
+El amor por el teatro, por sus hermanos actores y por su pueblo la llevó a luchar por la creación de organizaciones de teatro que ofrecieran taller a nuestros actores y que a su vez, llevaran ese gran arte a todos los contornos del país. Ese gran amor, fue la fuerza que la trajo a esta Asamblea Legislativa a gestionar la creación de un programa teatral en la Corporación de Puerto Rico para la Difusión Pública. Quiso desde el mismo, fomentar la creación teatral, que sirviera de taller para los artistas y actores de teatro y que fomentara la afición por el mismo en todo el país. Así nació el Programa de Producción de Telenovelas, Miniseries o Unitarios en la Corporación de Puerto Rico para la Difusión Pública, que originalmente se nutría con asignaciones especiales que se concedían discrecionalmente mediante Resoluciones Conjuntas en los años de 1996 al 1999 y que luego fue establecido con carácter permanente por la Ley 223 de 29 de agosto de 2000.
+
+Para reconocer las grandes aportaciones de Lucy Boscana a la cultura puertorriqueña y en especial al arte teatral, así como su importante lucha por la aprobación de esta Ley, esta Asamblea Legislativa denomina el programa dramático contenido en ella, como Fondo “Lucy Boscana” de Producción de Telenovelas, Miniseries y Unitarios de la Corporación de Puerto Rico para la Difusión Pública.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
