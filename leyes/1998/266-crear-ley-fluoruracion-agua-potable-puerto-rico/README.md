@@ -1,6 +1,6 @@
-# Ley Núm. 266 de 11 de septiembre de 1998: Para crear la Ley de Fluoruración del Agua Potable en Puerto Rico
+# Ley Núm. 266 de 11 de septiembre de 1998: Ley de Fluoruración de las Aguas Potables en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/lex98266.htm>
-- Date: 1998-09-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 1998-09-11; en vigor el 11 de septiembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231005202121 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/266-1998.pdf>
+- Date: 1998-09-11 (fecha de aprobación: "Ley Núm. 266 de 11 de septiembre de 1998"; en vigor el 11 de septiembre de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
