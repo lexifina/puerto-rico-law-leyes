@@ -1,11 +1,11 @@
 # Título y exposición de motivos
 
-LEY NUM. 94 DEL 24 DE JUNIO DE 1998
+(P. del S. 1185)
 
-Para enmendar el Artículo 2; derogar el Artículo 3; enmendar el Artículo 4 y renumerarlo como Artículo 3; adicionar un nuevo Artículo 4; derogar el Artículo 5; renumerar el Artículo 6 como Artículo 5; enmendar el Artículo 7 y renumerarlo como Artículo 6; derogar los Artículos 7-A y 8; enmendar el Artículo 9 y renumerarlo como Artículo 7; enmendar el Artículo 9-A y renumerarlo como Artículo 8; añadir un Artículo 9; enmendar los Artículos 11 y 12 y renumerarlos como Artículos 10 y 11; derogar los Artículos 13 y 14; renumerar el Artículo 15 como Artículo 12; derogar el Artículo 16; renumerar los Artículos 17, 18, 19, 20, 21 y 23 como Artículos 13, 14, 15, 16, 17 y 18, respectivamente; enmendar el Artículo 24 y renumerarlo como Artículo 19; añadir un nuevo Artículo 20; y renumerar los Artículos 25, 26, 27 y 28 como Artículos 21, 22, 23 y 24, respectivamente, de la Ley Núm. 25 de 6 de mayo de 1974, según enmendada, conocida como la "Ley de la Autoridad de Teléfonos de Puerto Rico", a fin de armonizar las disposiciones de la misma a la nueva función limitada de la Autoridad de Teléfonos de Puerto Rico luego de la venta o traspaso de las acciones de sus subsidiarias.
+LEY 94
+24 DE JUNIO DE 1998
 
-EXPOSICION DE MOTIVOS
-
-Con la venta de acciones y transferencia a la empresa privada del control operacional de la Puerto Rico Telephone Company o su sucesora, en adelante "PRTC", la Autoridad de Teléfonos de Puerto Rico, en adelante la "Autoridad", cesará su función actual de operador del sistema de telecomunicaciones, por lo que las funciones remanentes de la Autoridad se reducirán significativamente. La Asamblea Legislativa considera que, debido al rol que tiene el Banco Gubernamental de Fomento para Puerto Rico como agente fiscal y garantizador de ciertas obligaciones de la Autoridad relacionadas con la venta de acciones de la PRTC, las funciones de la Autoridad pueden llevarse a cabo bajo la supervisión del Presidente del Banco. Esta medida enmienda la Ley Núm. 25 de 6 de mayo de 1974, según enmendada, conocida como la "Ley de la Autoridad de Teléfonos de Puero Rico" con el propósito de adscribir la misma al Banco y armonizar los poderes y el funcionamiento de la Autoridad con sus nuevas funciones y estructura.
-
-Decretáse por la Asamblea Legislativa de Puerto Rico:
+Para enmendar el Artículo 2; derogar el Artículo 3; enmendar el Artículo 4 y renumerarlo como
+Artículo 3; adicionar un nuevo Artículo 4; derogar el Artículo 5; renumerar el Artículo 6
+como Artículo 5; enmendar el Artículo 7 y renumerarlo como Artículo 6; derogar los
+Artículos 7-A y 8; enmendar el Artículo 9 y renumerarlo como Artículo 7; enmendar el
