@@ -1,6 +1,6 @@
-# Ley Núm. 43 de 10 de enero de 1999: Denominar la carretera del desvío norte del municipio de San Sebastián
+# Ley Núm. 43 de 10 de enero de 1999: Carretera Juan Evangelista (Nito) Cortés Rodríguez
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99043.htm>
-- Date: 1999-01-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-01-10; en vigor el 10 de enero de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230923021911 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/43-1999.pdf>
+- Date: 1999-01-10 (fecha de aprobación: "Ley Núm. 43 de 10 de enero de 1999"; en vigor el 10 de enero de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
