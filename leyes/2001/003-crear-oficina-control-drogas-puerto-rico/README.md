@@ -1,6 +1,6 @@
-# Ley Núm. 3 de 13 de marzo de 2001: Ley para crear la Oficina de Control de Drogas de Puerto Rico
+# Ley Núm. 3 de 13 de marzo de 2001: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2001/lex2001003.htm>
-- Date: 2001-03-13 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-03-13; en vigor el 13 de marzo de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602055428 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/3-2001.pdf>
+- Date: 2004-08-03 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 184 de 3 de agosto de 2004; fecha de aprobación de esa última enmienda (3 de agosto de 2004); ley original aprobada el 13 de marzo de 2001; en vigor el 3 de agosto de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
