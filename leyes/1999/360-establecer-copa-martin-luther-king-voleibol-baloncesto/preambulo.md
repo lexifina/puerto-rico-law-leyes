@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+LEY 360 DEL 24 DE DICIEMBRE DE 1999
+
+Para establecer la "Copa Martin Luther King" de Voleibol y Baloncesto a celebrarse todos los años en la ciudad de Naranjito, autorizando al Comité Organizador a recibir y aceptar donaciones de fuentes públicas, privadas y federales, para la realización de dicho evento.
+
+EXPOSICION DE MOTIVOS
+
+El Reverendo Martin Luther King fue una de las figuras más influyentes en el mundo durante el siglo 20. Dedicó gran parte de su vida a luchar por los derechos civiles de todas las minorías en los Estados Unidos. Entre sus muchos logros está el ser merecedor del Premio Nobel de la Paz en 1964.
+
+El Reverendo Luther King, pronunció su frase… "I have a dream", "Yo abrigo o tengo un sueño", en la cual quiso señalar a su generación y las futuras generaciones de afro norte americanos, que él tenía la esperanza de que pronto ambos grupos: negros y blancos, resolverían pacíficamente las diferencias que les dividían relacionadas con los derechos civiles, bajo la democracia en igualdad de convivencia en toda la Nación Americana.
+
+Lamentablemente, fue asesinado durante una marcha pacífica, cuando exponía sus puntos de vista a miles de compatriotas, quedando interrumpida su labor tan necesaria. Desde entonces, la doctrina de resistencia pacífica ha hecho avances y mejoras para los negros en Estados Unidos y en otros países que han internalizado su filosofía.
+
+Este Reverendo, ocupa un alto sitial entre las personas que han hecho la mayor contribución al adelanto de la paz en el siglo 20, próximo a terminar.
+
+El Reverendo King profesaba la lucha pacífica en oposición a la violencia. Al instituir el premio la "Copa Martin Luther King", estamos rindiendo homenaje póstumo en forma permanente, a un ser excepcional y al participar de dicho evento, nuestros jóvenes conocerán más de la vida de este ser humano, cuyo ejemplo debe imitarse. Se irá desarrollando en sus conciencias, la idea de que la violencia engendra gran parte de los males que hacen daño a nuestra sociedad. Es por medio del diálogo y la convivencia pacífica que se obtienen logros distinguidos.
+
+De esta forma, se unen dos aspectos fundamentales en la formación de nuestros jóvenes, asegurando el futuro de nuestro país: el deporte, es piedra angular de nuestra sociedad y el mensaje de “no violencia”, que sólo en la franqueza y sinceridad del diálogo, cosecha los mejores frutos, para mejorar la calidad de vida.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
