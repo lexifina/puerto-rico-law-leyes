@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+[No. 19]
+
+PARA ENMENDAR EL TITULO Y LAS SECCIONES 3(a) Y 5(a) DE LA “LEY ESTABLECIENDO LA EXPROPIACION FORZOSA DE LA PROPIEDAD PARTI- CULAR PARA LOS FINES Y BAJO LAS CONDICIONES EXPRESADAS EN LA MISMA”, APROBADA EN 12 DE MARZO DE 1903, SEGUN HA SIDO ENMEN- DADA POR LA LEY DE 12 DE MARZO DE 1908, POR LA LEY NUM, 44 DE 6 DE MARZO DE 1925, POR LA LEY NUM. 2 DE 1 DE ABRIL DE 1941, POR LA LEY NUM, 22.DE 21 DE NOVIEMBRE DE 1941 Y POR LA LEY NUM. 22 DE 9 DE ABRIL DE 1942, Y PARA ADICIONAR LA SECCION 5(5) A DICHA LEY, Y PARA OTROS FINES.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico: Artículo 1.—El título de la “Ley estableciendo la expropiación forzosa de la propiedad particular para los fines y bajo las condi-
+
+ciones expresadas en la misma”, aprobada en 12 de marzo de 1903, según ha sido posteriormente enmendada, queda por la presente enmendado para que se lea como sigue:
+
+“TEY
+
+Estableciendo la expropiación forzosa de la propiedad particular y la expropiación forzosa del uso, el usufructo, el arrendamiento y cualquier derecho o interés en la propiedad particular para los fines y bajo las condiciones expresadas en la misma, incluyendo la expropiación para planes de reconstrucción económica en beneficio general del pueblo de Puerto Rico, para la redistribución o fraccionamiento de tierras concentradas en latifundios, para el establecimiento de centrales o factorías públicas, para planes de siembra de productos alimenticios en casos de necesidad pública o emergencia, y para cualquier otro propósito de utilidad pública ; autorizando a instar procedimiento de expropiación forzosa a El Pueblo de Puerto Rico o Gobierno Insular, al Gobierno de Estados Unidos de América, a través de El Pueblo de Puerto Rico, y a cualquier junta, autoridad, comisión, consejo u organismo creado por la Asamblea Legislativa de Puerto Rico como agencia o instrumentalidad de El Pueblo de Puerto Rico; determinando el prosedimiento para la adquisición y entrega material de los bienes o derechos en los mismos objeto de la expropiación; comprometiendo la buena fe de El Pueblo de Puerto Rico para el pago total de cualquier diferencia que hubiere entre la cantidad depositada en la corte por El Pueblo de Puerto Rico o Gobierno Tnsular o la agencia o instrumentalidad del mismo que hubiere requerido o instado la expropiación, como justa compensación por la propiedad o los derechos en la misma objeto de tal procedimiento y la suma fijada por la corte cuando ésta fuere mayor, y asignando las cantidades necesarias de cualesquiera fondos existentes en la Tesorería Insular no destinados a otras atenciones para pagar tales diferencias, y para otros fines.”
