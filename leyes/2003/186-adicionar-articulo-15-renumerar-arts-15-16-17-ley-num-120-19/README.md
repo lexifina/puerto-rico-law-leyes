@@ -1,6 +1,6 @@
-# Ley Núm. 186 de 16 de agosto de 2003: Para adicionar un artículo 15 y renumerar los Arts. 15, 16 y 17 de la Ley Núm. 120 de 1973: Ley para Regular el Negociado de Áreas de Estacionamiento Público de Vehículos de motor
+# Ley Núm. 186 de 16 de agosto de 2003: 14ta ASAMBLEA LEGISLATIVA
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003186.htm>
-- Date: 2003-08-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-08-16; en vigor el 16 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210625230148 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0186-2003.pdf>
+- Date: 2003-08-16 (fecha de aprobación: "LEY NUM.: 186 APROBADA: 16 DE AGOSTO DE 2003"; en vigor el 16 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
 - Units: 4
