@@ -1,6 +1,6 @@
-# Ley Núm. 315 de 28 de diciembre de 2003: Para crear el Premio Actitud Dorada a ser otorgado a empresas privadas
+# Ley Núm. 315 de 28 de diciembre de 2003: Premio Actitud Dorada
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003315.htm>
-- Date: 2003-12-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-12-28; en vigor el 28 de diciembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220108032347 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/315-2003.pdf>
+- Date: 2003-12-28 (fecha de aprobación: "Ley Núm. 315 de 28 de diciembre de 2003"; en vigor el 28 de diciembre de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
