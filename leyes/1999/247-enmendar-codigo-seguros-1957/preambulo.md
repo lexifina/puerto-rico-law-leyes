@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 247 DEL 15 DE AGOSTO DE 1999
+
+Para enmendar el inciso (6) del Artículo 41.020; y el Artículo 41.050 del Capítulo 41 de la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida como el "Código de Seguros de Puerto Rico", a fin de autorizar a los naturópatas y doctores en naturopatía a participar del programa de seguro de responsabilidad médico-hospitalaria y el Sindicato de Aseguradores creado en ese capítulo de dicha Ley, y disponer un plazo para que el Sindicato de Aseguradores implante las medidas necesarias para permitir a los naturópatas y doctores en naturopatía solicitar dicho seguro.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 4 de 30 de diciembre de 1986, según enmendada, creó un nuevo Capítulo 41 del Código de Seguros de Puerto Rico, el cual estableció un programa de seguro de responsabilidad médico-hospitalaria para los profesionales de la salud en Puerto Rico, y un Sindicato de Aseguradores para garantizar la disponibilidad de dicho seguro. La estructura creada se conoce comúnmente como “SIMED”.
+
+La Asamblea Legislativa aprobó el 30 de diciembre de 1997, la Ley Núm. 211 la cual reguló a los naturópatas y la Ley Núm. 208 la cual reguló por su parte a los doctores en naturopatía. Ambas leyes dispusieron como uno de los requisitos para obtener la licencia de naturópata y de doctor en naturopatía en Puerto Rico presentar evidencia de que se ha obtenido y mantenido vigente un seguro de responsabilidad profesional (impericia) con un límite de $100,000 por incidente y un agregado de $300,000 por año. Este seguro deberá ser emitido por un asegurador debidamente autorizado a contratar negocios en Puerto Rico. Aunque los casos de verdadera impericia afectan una fracción ínfima de la profesión, en la actualidad no hay disponibilidad del seguro de impericia profesional para los practicantes de la naturopatía y los doctores en naturopatía en Puerto Rico.
+
+Dado que el ejercicio de la práctica de la naturopatía ha sido debidamente reglamentado, y el mismo requiere de forma obligatoria que el profesional mantenga en vigor una cubierta de responsabilidad profesional por impericia, la cual no está disponible por ningún asegurador debidamente autorizado a contratar negocios en Puerto Rico en este momento; es necesario que se permita participar dentro del seguro de responsabilidad profesional médico-hospitalaria, creado en el Capítulo 41 del Código de Seguros de Puerto Rico, a los naturópatas y doctores en naturopatía.
+
+Esta autorización se extiende a los naturópatas y doctores en naturopatía debidamente autorizados a ejercer en Puerto Rico conforme a las Leyes 208 y 211 de 30 de diciembre de 1997. Ambas Leyes definen la naturopatía como la práctica natural probiótica separada de la medicina que mira al cuerpo humano como un todo y propugna la alimentación integral y el estilo de vida como factores primordiales en la prevención de enfermedades, cuya curación puede lograrse facilitando los recursos recuperativos y regenerativos del cuerpo, sin la utilización de fármacos u otras sustancias controladas de uso médico y sin procedimientos quirúrgicos o invasivos, donde sólo se utilizan sustancias de origen natural. La naturopatía se trata de una práctica para el complemento de la salud y no de un sustituto de la medicina. La Ley Núm. 208, supra, que regula la práctica de los doctores en naturopatía y la medicina naturopática define ésta como el sistema de cuidado practicado por un doctor en naturopatía para la prevención, diagnóstico y tratamiento de condiciones de salud humana mediante el uso de medicina natural, terapias y educación al paciente con el fin de mantener y estimular el sistema intrínseco de autosanación de cada individuo.
+
+Por lo tanto, es justo que los beneficios y derechos impuestos para la seguridad del profesional y del paciente apliquen también al naturópata y al doctor en naturopatía.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
