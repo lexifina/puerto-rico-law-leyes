@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+(P. de la C. 2479)
+
+LEY
+
+Para reglamentar el proceso de privatización de las instalaciones de salud gubernamentales a tono con la Reforma de Salud; enmendar los incisos (p) y (v) del Artículo 5 y el Artículo 8 de la Ley Núm. 26 de 13 de noviembre de 1975, según enmendada; derogar las Secciones 1 a 19 de la Ley Núm. 103 de 12 de julio de 1985, según enmendada, conocida como "Ley para Reglamentar la Contratación entre el Gobierno e Intereses Privados para la Administración y Operación de Facilidades de Salud Gubernamentales", así como la reglamentación promulgada al amparo de la misma y adicionar el inciso (c) al Artículo 1 de la Ley Núm. 12 de 10 de diciembre de 1975, según enmendada.
+
+EXPOSICION DE MOTIVOS
+
+Desde la creación del Departamento de Salud en 1912, la política pública de la salud en Puerto Rico giró en torno al concepto de que es el gobierno quien tiene la responsabilidad de prestar directamente los servicios de salud, correspondiéndole, por lo tanto, la atención del sector médico-indigente.
+
+A partir de la aprobación de la Ley Núm. 11 de 23 de junio de 1976, conocida como "Ley de Reforma Integral de los Servicios de Salud de Puerto Rico", el Gobierno de Puerto Rico ha experimentado con varios modelos de contratación para transferir a intereses privados la administración y operación de las instalaciones de salud gubernamentales. Dichos experimentos o "planes piloto", a pesar de que resolvieron algunos de los problemas operacionales e institucionales de las instalaciones de salud, no tuvieron éxito en resolver el problema principal que motivó su implantación; a saber, la existencia de dos clases de medicina: una para quienes tengan seguro de salud o capacidad de pago, y otra para los médico-indigentes, siendo la última, en términos generales, la menos adecuada.
+
+Con posterioridad a la implantación del modelo conocido como "conversión a hospitales de comunidad", se aprobó la Ley Núm. 103 de 12 de julio de 1985, según enmendada, conocida como "Ley para Reglamentar la Contratación entre el Gobierno e Intereses Privados para la Administración y Operación de Facilidades de Salud Gubernamentales". Dicho estatuto, aprobado luego de implantado el modelo, no logró resolver los problemas en la prestación de servicios de salud. Mientras tanto, continuó el discrimen contra el sector de la población considerado médico-indigente.
+
+Ante esa situación, y con el propósito de corregir dicha desigualdad, el Gobierno de Puerto Rico implantó una reforma de los servicios de salud. Como primer paso, se aprobó la Ley Núm. 72 de 7 de septiembre de 1993, según enmendada, conocida como "Ley de la Administración de Seguros de Salud de Puerto Rico". En dicha ley se expresa, de manera inequívoca, la política pública que la origina y sirve de marco a dicha reforma de salud, señalando que la Administración gestionará, negociará y contratará planes de seguros de salud que permitan obtener para sus asegurados, particularmente los médico-indigentes, servicios médico-hospitalarios de calidad.
+
+Según se ha ido implantando la Ley Núm. 72, antes citada, en las distintas áreas y regiones de salud de Puerto Rico, han ido desapareciendo los médico-indigentes, pues cada vez más ciudadanos cuentan con un amplio seguro de salud costeado por el gobierno como parte de su responsabilidad hacia los ciudadanos de escasos recursos. Lo expuesto tiene dos consecuencias básicas. En primer lugar, permite al Gobierno abandonar su función tradicional de proveedor de servicios, sobre todo para el sector médico-indigente de la población, para convertirse en agente fiscalizador, evaluador y regulador de los sistemas de salud y asumir el papel de promotor de la salud y procurador del paciente. De otra parte, le permite arrendar o de otro modo transferir a entidades privadas las instalaciones de salud pública que hasta ahora han venido operando, para que estas entidades las operen como una empresa privada, sujeto a las leyes del mercado y la libre competencia. Esto último, unido al plan de seguro médico-hospitalario provisto por ASES, logrará eventualmente una cubierta de servicios de salud equitativa para toda la población de Puerto Rico, independientemente de su condición socio-económica. De éste modo, se brindará acceso por igual a todos los servicios y facilidades de salud existentes.
+
+La Ley Núm. 103, antes citada, estatuto vigente que reglamenta la contratación entre el Gobierno y los intereses privados, fue concebida en un marco conceptual diferente. A tal efecto, muchas de sus disposiciones contradicen la nueva política pública gubernamental, según expresada anteriormente, e inclusive han sido obstáculos en su implantación.
+
+Por tanto, resulta imperativo crear un marco estatutario adecuado para el desarrollo estable de la Ley Núm. 72, antes citada. Este debe estar a tono con la política pública que la pauta, salvaguardando los intereses gubernamentales en las instalaciones que ceda en arrendamiento u otra forma, a entidades privadas a tenor con esta iniciativa.
+
+Adviértase que la política pública del Gobierno de Puerto Rico consiste en reconocer que la salud del Pueblo tiene prioridad y garantizar el acceso y continuidad de los servicios de salud preventiva, curativa y de rehabilitación de la mayor calidad, fundamentado en el seguro provisto por ASES y en el concepto de cuidado de salud dirigido.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
