@@ -1,6 +1,6 @@
-# Ley Núm. 35 de 19 de enero de 2000: Para facultar a las Agencias Públicas a crear una Unidad Interagencial Especializada, disponer su organización, poderes, deberes, funciones, reglamentación, composición, administración operacional, para establecer y resolver acuerdos, recibir aportaciones y recursos de fuentes públicas, federales, y
+# Ley Núm. 35 de 19 de enero de 2000: Unidad Interagencial Especializada
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{2A5EAABA-A0EA-4814-BF60-E15641AADD27}.doc>
-- Date: 2000-04-18 (cláusula de vigencia: "Esta Ley comenzará a regir a los noventa (90) días después de su aprobación."; aprobada el 2000-01-19 + 90 días; en vigor el 18 de abril de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230928132218 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/35-2000.pdf>
+- Date: 2003-03-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 82 de 10 de marzo de 2003; fecha de aprobación de esa última enmienda (10 de marzo de 2003); ley original aprobada el 19 de enero de 2000; en vigor el 10 de marzo de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
