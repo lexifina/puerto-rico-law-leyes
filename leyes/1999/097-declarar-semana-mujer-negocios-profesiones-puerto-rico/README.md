@@ -1,6 +1,6 @@
-# Ley Núm. 97 de 20 de marzo de 1999: Para declarar la Semana de la Mujer de Negocios y Profesiones de Puerto Rico
+# Ley Núm. 97 de 20 de marzo de 1999: Semana de la Mujer de Negocios y Profesiones de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99097.htm>
-- Date: 1999-03-20 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-03-20; en vigor el 20 de marzo de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220707023408 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/97-1999.pdf>
+- Date: 1999-03-20 (fecha de aprobación: "Ley Núm. 97 de 20 de marzo de 1999"; en vigor el 20 de marzo de 1999)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
