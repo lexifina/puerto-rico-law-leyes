@@ -1,6 +1,6 @@
-# Ley Núm. 275 de 12 de diciembre de 2002: Para ordenar a toda entidad pública o privada que reciban fondos públicos enmiendes sus Reglamentos a fin de precisar que toda persona autista será considerada como persona con impedimentos
+# Ley Núm. 275 de 12 de diciembre de 2002: Ley Sobre los Servicios de Amas de Llaves para Personas Autistas las Cuales
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002275.htm>
-- Date: 2002-12-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2002-12-12; en vigor el 12 de diciembre de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231004114859 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/275-2002.pdf>
+- Date: 2002-12-12 (fecha de aprobación: "Ley Núm. 275 de 12 de diciembre de 2002"; en vigor el 12 de diciembre de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
