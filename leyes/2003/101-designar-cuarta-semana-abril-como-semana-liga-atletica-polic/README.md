@@ -1,6 +1,6 @@
-# Ley Núm. 101 de 27 de marzo de 2003: Para designar la cuarta semana de abril como la “Semana de la Liga Atlética Policíaca”
+# Ley Núm. 101 de 27 de marzo de 2003: Semana de la Liga Atlética Policíaca
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003101.htm>
-- Date: 2003-03-27 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobaci6n. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-03-27; en vigor el 27 de marzo de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220127010400 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/101-2003.pdf>
+- Date: 2004-09-23 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 449 de 23 de septiembre de 2004; fecha de aprobación de esa última enmienda (23 de septiembre de 2004); ley original aprobada el 27 de marzo de 2003; en vigor el 23 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
