@@ -1,6 +1,6 @@
-# Ley Núm. 277 de 20 de noviembre de 1998: Para designar "El Desvío" de Barranquitas con el nombre de Avenida José Zayas Green
+# Ley Núm. 277 de 20 de noviembre de 1998: Avenida José Zayas Green
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/lex98277.htm>
-- Date: 1998-11-20 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 1998-11-20; en vigor el 20 de noviembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231004052521 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/277-1998.pdf>
+- Date: 1998-11-20 (fecha de aprobación: "Ley Núm. 277 de 20 de noviembre de 1998"; en vigor el 20 de noviembre de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
