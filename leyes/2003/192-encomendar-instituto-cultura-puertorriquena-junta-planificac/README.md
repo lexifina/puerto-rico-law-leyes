@@ -1,6 +1,6 @@
-# Ley Núm. 192 de 21 de agosto de 2003: Para encomendar al Instituto de Cultura Puertorriqueña y a la Junta de Planificación estudiar la posibilidad de declarar monumento histórico la Central Juncos
+# Ley Núm. 192 de 21 de agosto de 2003: Ley para Estudiar la Posibilidad de Declarar Monumento Histórico la Central Juncos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003192.htm>
-- Date: 2003-08-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-08-21; en vigor el 21 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250705042218 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/192-2003.pdf>
+- Date: 2003-08-21 (fecha de aprobación: "Ley Núm. 192 de 21 de agosto de 2003"; en vigor el 21 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
