@@ -1,0 +1,3 @@
+(P. del S. 287) [NÚM. 41] [Aprobada en 8 de junio de 1953]
+
+Para enmendar el Inciso (h) del Artículo 291 del Código Político de Puerto Rico. Decrétase por la Asamblea Legislativa de Puerto Rico: Sección 1.—Por la presente se enmienda el inciso (h) del Artículo 291 del Código Político de Puerto Rico, para que lea como sigue: "(h) Los frutos por cosechar y productos de la tierra que sean precisamente propiedad del productor y mientras estén en poder de éste; el ganado vacuno y los silos que se usen en las ganaderías exclusivamente para fermentar forraje." Sección 2.—Toda ley o parte de ley que se oponga a la presente queda por ésta derogada. Sección 3.—Esta ley empezará a regir el primero de julio de 1953. Aprobada en 8 de junio de 1953.
