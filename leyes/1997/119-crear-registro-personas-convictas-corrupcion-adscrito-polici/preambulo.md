@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY 119 DEL 7 DE SEPTIEMBRE DE 1997 CREAR UN REGISTRO DE PERSONAS CONVICTAS POR CORRUPCION ADSCRITO A LA POLICIA.
+
+Para crear un Registro de Personas Convictas por Corrupción adscrito a la Policía de Puerto Rico; y ordenar al Departamento de Justicia la notificación de toda sentencia por delito que por su naturaleza constituya acto de corrupción bajo la Ley Núm. 50 de 5 de agosto de 1993, a la Policía de Puerto Rico; y ordenar a la Policía de Puerto Rico informar al Departamento de Justicia de toda sentencia por delitos que por su naturaleza constituyen actos de corrupción en su modalidad de menos grave bajo la Ley Núm. 50 de 5 de agosto de 1993.
+
+EXPOSICION DE MOTIVOS
+
+La política pública vigente en el Gobierno de Puerto Rico, en lo relativo al personal del servicio público, según declarada en el Artículo 2, Sección 2.1 de la Ley Núm. 5 del 14 de octubre de 1975, según enmendada, conocida como "Ley de Personal del Servicio Público", está fundamentada en el principio de mérito. Con esta norma se pretende que sean los más aptos e idóneos los que puedan ingresar al servicio público y contribuir con su trabajo al desarrollo, bienestar y progreso del Estado.
+
+Actualmente uno de los grandes problemas que enfrenta el logro de tan loable propósito, es la corrupción en el desempeño de la función pública. Con el fin de erradicar dicho problema en el Gobierno de Puerto Rico, fue aprobada la Ley Núm. 50 de 5 de agosto de 1993. Esta Ley prohíbe a toda persona convicta por alguno de los delitos allí enumerados y que, por su naturaleza, constituyen actos de corrupción, aspirar u ocupar cargo electivo alguno u ocupar cargos o puestos en el servicio público por el término que dispone la Ley. Enmendó además, la Ley Núm. 5, supra, para excluir del procedimiento de habilitación para ocupar puestos públicos a aquellas personas convictas por tales delitos. Por último, esta Ley provee además para que constituya delito menos grave el que una persona ofrezca o provea información falsa respecto a la convicción por cualquiera de los delitos allí especificados.
+
+Aunque la implantación de la Ley Núm. 50, antes citada, ha sido fructífera, la Asamblea Legislativa de Puerto Rico entiende necesaria la aprobación de nueva legislación para complementar y asegurar su mayor efectividad. Con la presente medida se pretende evitar que aquellos convictos por corrupción puedan reingresar al servicio público antes de los términos dispuestos en la Ley Núm. 50, antes citada. Mediante la creación de un Registro de Personas Convictas por Corrupción, adscrito a la Policía de Puerto Rico, se dará a conocer a todas las Agencias de Gobierno una relación de las sentencias condenatorias de personas convictas por algún delito de corrupción y que por esta razón se encuentran inhabilitadas para ingresar o reingresar al servicio público u ocupar un cargo electivo en el Gobierno de Puerto Rico antes de los términos dispuestos en la Ley Núm. 50, supra.
+
+La aprobación de esta medida es un esfuerzo adicional del Gobierno de Puerto Rico para ayudar a erradicar totalmente la corrupción gubernamental. Es una manera de reafirmar el compromiso de alcanzar la prestación de servicios públicos que propendan y aseguren el continuo desarrollo económico y social de Puerto Rico; fomentando la vocación del servicio público y la integridad moral y honestidad de los que en él laboran.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
