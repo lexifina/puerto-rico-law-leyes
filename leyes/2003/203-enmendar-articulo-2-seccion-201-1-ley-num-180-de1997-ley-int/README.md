@@ -1,6 +1,6 @@
-# Ley Núm. 203 de 28 de agosto de 2003: Para enmendar el Artículo 2, Sección 201 (1) de la Ley Núm. 180 de1997: Ley Interestatal Uniforme de Alimentos entre Parientes
+# Ley Núm. 203 de 28 de agosto de 2003: Ley Interestatal Uniforme de Alimentos entre Parientes
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003203.htm>
-- Date: 2003-08-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2003-08-28; en vigor el 28 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 2
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210624180203 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0203-2003.pdf>
+- Date: 2003-08-28 (fecha de aprobación: "LEY NUM.: 203 APROBADA: 28 DE AGOSTO DE 2003"; en vigor el 28 de agosto de 2003)
+- Text layer: PDF text layer (publisher) of the signed original
+- Units: full text (no article headings found)
