@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 125 DEL 14 DE JULIO DE 1998
+
+Para enmendar el inciso (7) del Artículo 6; el Artículo 8; y adicionar un segundo párrafo al inciso (7) y enmendar los incisos (1) y (8) del Artículo 11 de la Ley Núm. 172 de 31 de agosto de 1996, conocida como "Ley para el Manejo Adecuado de Aceite Usado en Puerto Rico", a fin de extender el período en que los compradores de aceite lubricante al detal puedan llevar su aceite usado a cualquier centro de recolección autorizado y aumentar a su vez el período de tiempo para recobrar el depósito; eliminar que el Departamento de Hacienda pueda dar crédito por los costos de transportación y disposición del aceite usado; asignar fondos y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La disposición inadecuada de aceite usado resulta una amenaza de primer orden a la salud y el ambiente, causando contaminación de aguas superficiales y subterráneas, del terreno y el subsuelo.
+
+En Puerto Rico, resulta de especial interés procurar el manejo adecuado del aceite usado. A tales efectos, la Asamblea Legislativa aprobó la Ley Núm. 172 de 31 de agosto de 1996, conocida como "Ley para el Manejo Adecuado de Aceite Usado en Puerto Rico". La misma establece estándares de protección al ambiente y mecanismos que faciliten y hagan costo-efectivo el manejo adecuado de los aceites usados.
+
+No obstante, existe una preocupación del público, detallistas de aceite y dueños de estaciones de servicio sobre la dificultad que se presenta en el reembolso del Depósito de Protección Ambiental ya que el tiempo propuesto no es suficiente ni compatible con el cambio de aceite el cual por lo general es cada tres (3) meses. Por otro lado, una vez adquirida la experiencia desde la aprobación de la ley se han observado dificultades en su implantación, las cuales pueden ser atendidas para hacer la misma más efectiva. La Ley Núm. 172, antes citada, en su Artículo 8, dispone que la persona que compre aceite lubricante tendrá un término de treinta (30) días para llevar su aceite usado a un centro de recolección, a fin de que en un término de noventa (90) días reclame el reembolso del depósito. Esto conlleva problemas para el recobro del depósito. Uno de los problemas es que cuando una persona compra aceite para rellenar las reservas de su vehículo no recibe aceite usado. No es hasta que cambie el aceite de su vehículo que poseerá aceite usado para llevar a un centro de recolección que acredite el recibo para poder reclamar la devolución del depósito. El término de treinta (30) días hace difícil obtener el depósito pues por lo general las personas cambian el aceite a sus vehículos cada tres (3) meses. En virtud de lo anterior, se amplía de treinta (30) a noventa (90) días el término para que la persona que compre aceite lubricante al detal entregue su aceite usado a un centro de recolección para que se certifique su recibo para recibir el reembolso del depósito, asi mismo se aumenta a ciento veinte (120) días el término para la devolución del depósito una vez certificado el recibo del aceite usado.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
