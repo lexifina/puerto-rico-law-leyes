@@ -1,6 +1,6 @@
-# Ley Núm. 341 de 31 de diciembre de 1998: Ley para eximir las Producciones de Puerto Rico del Pago de derechos en zona marítima terrestre
+# Ley Núm. 341 de 31 de diciembre de 1998: Ley para Eximir del Pago de Derechos por la Utilización de las Playas a las Producciones
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98341.htm>
-- Date: 1998-12-31 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-12-31; en vigor el 31 de diciembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015900 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/341-1998.pdf>
+- Date: 1998-12-31 (fecha de aprobación: "Ley Núm. 341 de 31 de diciembre de 1998"; en vigor el 31 de diciembre de 1998)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
