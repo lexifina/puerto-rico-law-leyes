@@ -1,6 +1,6 @@
-# Ley Núm. 417 de 10 de octubre de 2000: Para adoptar el Convenio Interestatal para la Ubicación de Menores
+# Ley Núm. 417 de 10 de octubre de 2000: Ley para Adoptar el Convenio Interestatal para la Ubicación de Menores
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000417.htm>
-- Date: 2000-10-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-10-10; en vigor el 10 de octubre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529153022 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/417-2000.pdf>
+- Date: 2000-10-10 (fecha de aprobación: "Ley Núm. 417 de 10 de octubre de 2000"; en vigor el 10 de octubre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
