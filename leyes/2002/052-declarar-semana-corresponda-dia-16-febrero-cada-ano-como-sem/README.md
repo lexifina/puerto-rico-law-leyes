@@ -1,6 +1,6 @@
-# Ley Núm. 52 de 11 de abril de 2002: Para declarar la semana que corresponda al día 16 de febrero, de cada año, como la “Semana de la Poesía Puertorriqueña y de la Poetisa y del Poeta Puertorriqueño”
+# Ley Núm. 52 de 11 de abril de 2002: Semana de la Poesía Puertorriqueña y de la Poetisa y el Poeta Puertorriqueño
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002052.htm>
-- Date: 2002-04-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2002-04-11; en vigor el 11 de abril de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20211206141833 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/52-2002.pdf>
+- Date: 2002-04-11 (fecha de aprobación: "Ley Núm. 52 de 11 de abril de 2002"; en vigor el 11 de abril de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 4
