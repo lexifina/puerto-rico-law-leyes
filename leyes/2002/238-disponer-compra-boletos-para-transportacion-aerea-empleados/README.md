@@ -1,6 +1,6 @@
-# Ley Núm. 238 de 28 de septiembre de 2002: Para disponer que la compra de boletos para la transportación aérea de los empleados públicos en viaje oficial desde Puerto Rico, deberá hacerse en una agencia en Puerto Rico
+# Ley Núm. 238 de 28 de septiembre de 2002: Ley sobre la Compra de Boletos de Transportación Aérea de los Empleados
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002238.htm>
-- Date: 2002-09-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2002-09-28; en vigor el 28 de septiembre de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231010112056 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/238-2002.pdf>
+- Date: 2002-09-28 (fecha de aprobación: "Ley Núm. 238 de 28 de septiembre de 2002"; en vigor el 28 de septiembre de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
