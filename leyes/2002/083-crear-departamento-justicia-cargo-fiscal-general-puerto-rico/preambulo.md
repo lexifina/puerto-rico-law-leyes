@@ -1,13 +1,28 @@
 # Título y exposición de motivos
 
-LEY NUM. 83 DE 18 DE JUNIO DE 2002
+Ley de la Oficina del Fiscal General de Puerto Rico adscrita al Departamento de
+Justicia
 
-Para crear en el Departamento de Justicia el cargo de Fiscal General de Puerto Rico y Fiscales Especiales Generales, establecer el término de sus nombramientos, precisar sus deberes, prerrogativas y jerarquía de los cargos, asignar dos millones (2,000,000) de dólares para la creación de estos cargos, los gastos de organización y funcionamiento inicial de la Oficina del Fiscal General de Puerto Rico que se crea por esta Ley y proveer las disposiciones para su funcionamiento en años subsiguientes.
+Ley Núm. 83 de 18 de junio de 2002
 
-EXPOSICION DE MOTIVOS
+Para crear en el Departamento de Justicia el cargo de Fiscal General de Puerto Rico y Fiscales
+Especiales Generales, establecer el término de sus nombramientos, precisar sus deberes,
+prerrogativas y jerarquía de los cargos, asignar dos millones (2,000,000) de dólares para la
+creación de estos cargos, los gastos de organización y funcionamiento inicial de la Oficina
+del Fiscal General de Puerto Rico que se crea por esta Ley y proveer las disposiciones para
+su funcionamiento en años subsiguientes.
 
-Con el propósito de dotar a Puerto Rico de una Fiscalía General estructurada de la manera más eficaz dentro de los actuales parámetros de organización gubernamental provistos por la Constitución del Estado Libre Asociado de Puerto Rico, la Asamblea Legislativa, ha considerado conveniente al interés público crear el cargo de Fiscal General de Puerto Rico, quien tendrá la responsabilidad de investigar y procesar los casos de naturaleza penal, así como investigar y procesar aquellos asuntos de naturaleza civil o administrativa necesarios para imponer responsabilidad total al sujeto de la investigación o proceso penal.
+EXPOSICIÓN DE MOTIVOS
 
-Esta Ley, además, crea los puestos de Fiscales Especiales Generales, cuyas funciones establece.
+Con el propósito de dotar a Puerto Rico de una Fiscalía General estructurada de la manera más
+eficaz dentro de los actuales parámetros de organización gubernamental provistos por la
+Constitución del Estado Libre Asociado de Puerto Rico, la Asamblea Legislativa, ha considerado
+conveniente al interés público crear el cargo de Fiscal General de Puerto Rico, quien tendrá la
+responsabilidad de investigar y procesar los casos de naturaleza penal, así como investigar y
+procesar aquellos asuntos de naturaleza civil o administrativa necesarios para imponer
+responsabilidad total al sujeto de la investigación o proceso penal.
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Esta Ley, además, crea los puestos de Fiscales Especiales Generales, cuyas funciones
+establece.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
