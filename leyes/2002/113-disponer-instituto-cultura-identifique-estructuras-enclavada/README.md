@@ -1,6 +1,6 @@
-# Ley Núm. 113 de 8 de agosto de 2002: Para disponer que el Instituto de Cultura identifique las estructuras enclavadas en Cayey
+# Ley Núm. 113 de 8 de agosto de 2002: Ley para Identificar las Estructuras a Ser Preservadas como Legado Histórico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002113.htm>
-- Date: 2002-08-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores a esta."; aprobada el 2002-08-08; en vigor el 8 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103850 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/113-2002.pdf>
+- Date: 2002-08-08 (fecha de aprobación: "Ley Núm. 113 de 8 de agosto de 2002"; en vigor el 8 de agosto de 2002)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
