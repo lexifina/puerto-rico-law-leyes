@@ -1,6 +1,6 @@
-# Ley Núm. 359 de 16 de septiembre de 2004: Ley Núm. 459 Ley para enmendar la Ley Núm. 166 de 1968: Derecho a reclamar la exención contributiva por concepto de la pensión recibida deberá someter con su planilla de contribución de ingresos
+# Ley Núm. 359 de 16 de septiembre de 2004: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004359.htm>
-- Date: 2004-09-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y tendrá efecto prospectivo."; aprobada el 2004-09-16; en vigor el 16 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015756 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derogadas/359-2004.pdf>
+- Date: 2004-09-16 (fecha de aprobación: "Ley Núm. 359 de 16 de septiembre de 2004"; en vigor el 16 de septiembre de 2004)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 31
