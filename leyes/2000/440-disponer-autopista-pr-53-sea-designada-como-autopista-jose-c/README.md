@@ -1,6 +1,6 @@
-# Ley Núm. 440 de 22 de diciembre de 2000: Para disponer que la Autopista PR-53 sea designada como “Autopista José Celso Barbosa”
+# Ley Núm. 440 de 22 de diciembre de 2000: Autopista José Celso Barbosa
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000440.htm>
-- Date: 2000-12-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-12-22; en vigor el 22 de diciembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220104073205 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/440-2000.pdf>
+- Date: 2000-12-22 (fecha de aprobación: "Ley Núm. 440 de 22 de diciembre de 2000"; en vigor el 22 de diciembre de 2000)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
