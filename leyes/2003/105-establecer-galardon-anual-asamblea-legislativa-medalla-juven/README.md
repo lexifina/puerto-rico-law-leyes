@@ -1,6 +1,6 @@
-# Ley Núm. 105 de 10 de abril de 2003: Para establecer un galardón anual en la Asamblea Legislativa “Medalla a la Juventud Rafael Hernández Colón”
+# Ley Núm. 105 de 10 de abril de 2003: Medalla a la Juventud Rafael Hernández Colón
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003105.htm>
-- Date: 2003-04-10 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2003-04-10; en vigor el 10 de abril de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220126140320 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/105-2003.pdf>
+- Date: 2005-05-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 8 de 16 de mayo de 2005; fecha de aprobación de esa última enmienda (16 de mayo de 2005); ley original aprobada el 10 de abril de 2003; en vigor el 16 de mayo de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
