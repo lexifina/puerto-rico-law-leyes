@@ -1,0 +1,10 @@
+# Título y exposición de motivos
+
+(R. C. de la C. 472)
+
+RESOLUCION CONJUNTA NUM. 27
+16 DE JUNIO DE 2005
+
+Para reasignar al Municipio de Bayamón, la cantidad de setecientos setenta y ocho dólares con noventa y siete centavos (778.97), originalmente asignados en el Apartado 1, Inciso bb, por la cantidad de cincuenta centavos (0.50) y en el Inciso dd, por la cantidad de tres dólares con cincuenta y seis centavos (3.56) del Distrito Núm. 8 mediante la Resolución Conjunta Núm. 354 de 14 de agosto de 1997; en el Apartado 1, Inciso 1, por la cantidad de doce dólares con ochenta y seis centavos (12.86) y en el Inciso t, por la cantidad de treinta y dos (32) dólares del Distrito Núm. 8, mediante la Resolución Conjunta Núm. 505 de 27 de agosto de 1998; en el Apartado 1, Inciso d, por la cantidad de ciento cuarenta y siete (147) dólares en el Inciso w, por la cantidad de sesenta y cuatro centavos (0.64) y en el Inciso y, por la cantidad de ciento sesenta (160) dólares, del Distrito Núm. 8 mediante la Resolución Conjunta Núm. 555 de 21 de agosto de 1999, en el Apartado A, Inciso 12, del Distrito Núm. 8 por la cantidad de ciento once dólares con cincuenta y cinco centavos (111.55), mediante la Resolución Conjunta Núm. 606 de 2 de septiembre de 2000; la cantidad de diez dólares con ochenta y seis centavos (10.86) mediante la Resolución Conjunta Núm. 283 de 17 de agosto de 2001; y en el Apartado A, Inciso 3 del Distrito Núm. 8 por la cantidad de trescientos (300) dólares, mediante la Resolución Conjunta Núm. 875 de 11 de septiembre de 2002; para transferir a la Sra. Daniela Cuilan Báez, Núm. de Seguro Social xxx-xx-xxxxy teléfono (787) 798-9543 ó (787) 390-1811, para sufragar los gastos de tratamiento de la condición Epilepsia Mioclónica de su nieto el niño Joshua Nieves Ledesma, Núm. de Seguro Social xxx-xx-xxxx, dirección: Calle 8 #9, Buzón 1649, Parcelas Juan Sánchez de dicho Municipio; y para autorizar el pareo de los fondos reasignados.
+
+RESUELVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
