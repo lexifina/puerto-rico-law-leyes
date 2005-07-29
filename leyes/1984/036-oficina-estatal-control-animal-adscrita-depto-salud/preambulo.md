@@ -5,7 +5,7 @@ Ley de la Oficina Estatal de Control Animal Adscrita al Depto. de Salud
 Ley Núm. 36 de 30 de Mayo de 1984, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 242 de 30 de Agosto de 2000
+Ley Núm. 242 de 30 de Agosto de 2000 [Enmendada por la Ley 37-2005]
 
 Ley Núm. 427 de 22 de Septiembre de 2004)
 
