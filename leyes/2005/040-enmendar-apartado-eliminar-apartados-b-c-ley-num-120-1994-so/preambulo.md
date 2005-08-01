@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 40 de 1 de agosto de 2005
+
+Para enmendar el apartado (a), eliminar los apartados (b), (c), (d), (e) y (g), enmendar el apartado (f) y redesignarlo como apartado (b) de la Sección 1014; enmendar el párrafo (29) del apartado (b) de la Sección 1022; enmendar el párrafo (2) del apartado (c) de la Sección 1121; y enmendar el párrafo (1) del apartado (g) de la Sección 1147 de la Ley Núm. 120 de 31 de octubre de 1994, según enmendada, conocida como "Código de Rentas Internas de Puerto Rico de 1994", a fin de uniformar las tasas contributivas impuestas sobre ganancias de capital a largo plazo.
+
+EXPOSICION DE MOTIVOS
+
+Desde el 1987 las leyes contributivas de Puerto Rico disponían, en el caso de individuos, sucesiones y fideicomisos, de una tasa especial de contribución sobre la ganancia neta de capital a largo plazo de veinte (20) por ciento. Cuando se aprobó el Código de Rentas Internas de Puerto Rico de 1994, según enmendado, (en adelante, el "Código"), se mantuvo esta tasa.
+
+La Ley Núm. 24 de 11 de abril de 2001 enmendó varias disposiciones del Código para reducir la tasa contributiva impuesta sobre la ganancia neta de capital a largo plazo derivada de la venta o permuta de propiedad localizada en Puerto Rico de un veinte (20) por ciento a un diez (10) por ciento en el caso de individuos, sucesiones y fideicomisos y de un veinticinco (25) por ciento a un doce punto cinco (12.5) por ciento en el caso de corporaciones y sociedades. Por otro lado, la Ley Núm. 226 de 22 de agosto de 2004 redujo en un cincuenta (50) por ciento en las tasas especiales aplicables a ganancias netas de capital a largo plazo en el caso de transacciones con activos de capital realizadas durante el período comprendido entre el 1 de julio de 2004 al 30 de junio de 2005. Ambas medidas fueron adoptadas con el propósito manifiesto de promover la inversión en Puerto Rico y el desarrollo de los mercados de capital en la Isla.
+
+Es evidente que las disposiciones de ley antes descritas no han cumplido con su propósito a cabalidad, mientras que han beneficiado a un grupo de contribuyentes que han podido realizar transacciones para beneficiarse de las tasas reducidas. La carga impositiva en Puerto Rico recae mayormente sobre el trabajador asalariado. No obstante, el trabajador asalariado no se ha beneficiado de estas medidas. Hay que tener en cuenta que la mayor inversión que realiza el trabajador asalariado es en su residencia. Pero la tributación sobre la ganancia que pudiera realizar en la venta o permuta de su residencia ya podía ser pospuesta por el contribuyente, en la mayoría de los casos, al comprar otra residencia, bajo otras disposiciones del Código. La oportunidad de tributar la ganancia de capital a tasas tan bajas como cinco (5) por ciento solo pudo ser aprovechada por contribuyentes que han acumulado riquezas en propiedades e inversiones y para quienes, una vez mas, se abrió la ventana de oportunidad para no cargar con su parte proporcional de la carga impositiva de Puerto Rico.
+
+Luego de un análisis minucioso, se ha determinado eliminar las tasas reducidas y uniformar la tasa de ganancia de capital a largo plazo, tanto para los individuos como para las corporaciones, en un doce punto cinco por c lento (12.5 %) para individuos y un veinte (20) por ciento para corporaciones.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
