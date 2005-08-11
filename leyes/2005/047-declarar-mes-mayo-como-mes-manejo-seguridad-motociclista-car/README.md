@@ -1,6 +1,6 @@
-# Ley Núm. 47 de 11 de agosto de 2005: Ley para declarar el mes de mayo como "Mes del Manejo y Seguridad del Motociclista en las Carreteras"
+# Ley Núm. 47 de 11 de agosto de 2005: Mes del Manejo y Seguridad del Motociclista en las Carreteras
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005047.htm>
-- Date: 2005-08-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-08-11; en vigor el 11 de agosto de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220804032024 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/47-2005.pdf>
+- Date: 2005-08-11 (fecha de aprobación: "Ley Núm. 47 de 11 de agosto de 2005"; en vigor el 11 de agosto de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
