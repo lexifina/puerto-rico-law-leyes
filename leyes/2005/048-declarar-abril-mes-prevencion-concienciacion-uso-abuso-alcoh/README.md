@@ -1,6 +1,6 @@
-# Ley Núm. 48 de 12 de agosto de 2005: Ley para declarar abril el “Mes de la Prevención y Concienciación en el uso y abuso del Alcohol”
+# Ley Núm. 48 de 12 de agosto de 2005: Mes de la Prevención y Concienciación en el Uso y Abuso del Alcohol
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005048.htm>
-- Date: 2005-08-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-08-12; en vigor el 12 de agosto de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 4
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220103040202 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/48-2005.pdf>
+- Date: 2005-08-12 (fecha de aprobación: "Ley Núm. 48 de 12 de agosto de 2005"; en vigor el 12 de agosto de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 5
