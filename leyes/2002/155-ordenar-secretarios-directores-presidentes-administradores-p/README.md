@@ -1,6 +1,6 @@
-# Ley Núm. 155 de 10 de agosto de 2002: Para ordenar a los Secretarios, Directores, Presidentes y Administradores públicos del ELA a designar espacios para la lactancia en las áreas de trabajo
+# Ley Núm. 155 de 10 de agosto de 2002: Ley para Designar Espacios para la Lactancia en las Entidades Públicas del
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002155.htm>
-- Date: 2002-08-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores a esta."; aprobada el 2002-08-10; en vigor el 10 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507012053 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Humanos/155-2002/155-2002.pdf>
+- Date: 2005-08-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 65 de 24 de Agosto de 2005; fecha de aprobación de esa última enmienda (24 de agosto de 2005); ley original aprobada el 10 de agosto de 2002; en vigor el 24 de agosto de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
