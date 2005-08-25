@@ -1,6 +1,6 @@
-# Ley Núm. 69 de 25 de agosto de 2005: Ley para ordenar a toda agencia, corporación pública y cualquier otra instrumentalidad a publicar y actualizar las páginas de internet, las estadísticas e índices oficiales
+# Ley Núm. 69 de 25 de agosto de 2005: Ley para Ordenar a toda Agencia del Gobierno de Puerto Rico la Publicación y
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005069.htm>
-- Date: 2005-08-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-08-25; en vigor el 25 de agosto de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 3
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220120073603 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Estad%C3%ADsticas/69-2005.pdf>
+- Date: 2005-08-25 (fecha de aprobación: "Ley Núm. 69 de 25 de agosto de 2005"; en vigor el 25 de agosto de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 2
