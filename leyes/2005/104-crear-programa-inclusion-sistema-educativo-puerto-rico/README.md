@@ -1,6 +1,6 @@
-# Ley Núm. 104 de 26 de agosto de 2005: Ley para crear el "Programa de Inclusión del Sistema Educativo de Puerto Rico"
+# Ley Núm. 104 de 26 de agosto de 2005: Programa de Inclusión del Sistema Educativo de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005104.htm>
-- Date: 2005-08-26 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2005-08-26; en vigor el 26 de agosto de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210821212251 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Educaci%C3%B3n%20(K-12)/104-2005.pdf>
+- Date: 2005-08-26 (fecha de aprobación: "Ley Núm. 104 de 26 de agosto de 2005"; en vigor el 26 de agosto de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
