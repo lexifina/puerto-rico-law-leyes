@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+Ley Núm. 84 de 26 de agosto de 2005
+
+Para facultar a la Autoridad de Carreteras y Transportación de Puerto Rico para ubicar en los expresos, avenidas, calles o vías públicas principales, pizarras o vallas publicitarias electrónicas destinadas para la difusión de información sobre la desaparición de menores en caso de la activación de un Alerta Amber (“America's Missing: Broadcast Emergency Response”) tales como el vehículo utilizado y la dirección en que transitaba el vehículo, entre otros, o para la emisión de información de alerta o emergencia del "Emergency Broadcast System", en caso de emergencias meteorológicas o información relevante sobre las condiciones de las carreteras; enmendar los Artículos 3, 4 y 4(A) de la Ley Núm. 74 del 23 de junio de 1965, según enmendada, conocida como la "Ley de la Autoridad de Carreteras y Transportación de Puerto Rico"; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+En el ámbito nacional, todos los años ocurren 114,600 tentativas de secuestros de menores por Personas que no son familiares de éstos; 74% de los menores asesinados por personas que no son familiares de éstos son asesinados dentro de las primeras 3 horas después de su secuestro; y típicamente, existe una tardanza de 2 horas en reportar inicialmente la desaparición de un menor. El Departamento de Justicia federal ha reportado que en casi todos los casos en que predadores sexuales secuestran a menores, las víctimas son asesinadas: el 44% es asesinado dentro de la primera hora, el 74% dentro de las primeras 3 horas y menos del 1 % un día después. El 40% de las víctimas muere antes de que su desaparición sea reportada.
+
+En 1996, Amber Hagerman, de 9 años, fue secuestrada mientras jugaba cerca de su hogar en Arlington, Texas. Posteriormente, fue encontrada muerta. Como respuesta a esa tragedia, la Asociación de Gerentes de Emisoras de Radio de Texas (ARMS, por sus siglas en inglés), creó el sistema "AMBER ALERT" ("America's Missing: Broadcast Emergency Response"), con la colaboración de las autoridades locales de seguridad pública, con el propósito de recuperar a menores que se sospeche hayan sido secuestrados y están en peligro de muerte o de daño físico serio.
+
+En esencia, el plan "Alerta Amber", trata de la colaboración voluntaria de los medios de comunicación y las autoridades de seguridad pública, para activar boletines urgentes en casos de
+
+secuestros de menores. Cuando el Plan es activado, las autoridades utilizan el sistema de alerta de emergencia ("Emergency Alert System (EAS), antes conocido como el "Emergency Broadcast System", el mismo concepto utilizado para alertar sobre emergencias meteorológicas), para distribuir rápidamente a través de las estaciones de radio y televisión y otros medios de comunicación participantes, información crítica sobre la desaparición.
+
+Por ejemplo, un mensaje es enviado a través de la radio con toda la información pertinente, tal como la descripción de la víctima y del sospechoso del secuestro, el vehículo utilizado y la dirección en que transitaba el vehículo, entre otros (el nombre del menor es transmitido únicamente cuando se cuenta con la autorización de sus padres o tutor). El mensaje es repetido cada 15 minutos por las primeras 2 horas y cada media hora durante las 3 horas siguientes. La meta primordial del plan es galvanizar instantáneamente a toda la comunidad, para que asista en la búsqueda del menor.
+
+La implantación nacional del "Amber Alert" ha ayudado a recuperar a mas de una docena de niños y en Puerto Rico se ha utilizado efectivamente en algunos casos. Además, este programa envía contundentemente el mensaje de que no se tolerarán crímenes contra los menores de edad y que la Policía de Puerto Rico Y las municipales, los medios de comunicación y la comunidad trabajan juntos para rescatar a los niños secuestrados y arrestar a sus victimarios.
+
+De establecerse en los expresos, avenidas, calles o vías públicas principales, pizarras o vallas publicitarias electrónicas, los mensajes sobre un Alerta Amber podrían ser emitidos, logrando una difusión más abarcadora y eficiente. Dichas pizarras o vallas publicitarias electrónicas podrían utilizarse también en casos de emergencias meteorológicas.
+
+Entendemos que es parte de nuestra responsabilidad ministerial evaluar y adoptar toda aquella propuesta dirigida al bienestar de lo! ciudadanos, especialmente cuando se trata de nuestros menores de edad. Por ello, entendemos prudente establecer en los expresos, avenidas, calles o vías públicas principales, pizarras o vallas publicitarias electrónicas destinadas para la difusión de información sobre la desaparición de menores en caso de la activación de un Alerta Amber (America's Missing: Broadcast Emergency Response), tales como el vehículo utilizado y la dirección en que transitaba el vehículo, entre otros, o para la emisión de información de alerta o emergencia del Emergeney Broadcast System, en caso de emergencias meteorológicas. También se permite la colocación de información relevante sobre la condiciones de las carreteras.
+
+Mediante esta ley, facultamos a la Autoridad de Carreteras y Transportación de Puerto Rico para ubicar dichas pizarras o vallas publicitarias electrónicas en los expresos, avenidas, calles o vías públicas principales. Para ello, tomamos conocimiento de la disponibilidad de fondos federales en diversos programas del Gobierno de los Estados Unidos, incluyendo del recién creado Departament of Homeland Security.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
