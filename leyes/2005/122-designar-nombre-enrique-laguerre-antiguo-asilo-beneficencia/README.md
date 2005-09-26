@@ -1,6 +1,6 @@
-# Ley Núm. 122 de 26 de septiembre de 2005: Ley para designar con el nombre de "Enrique A. Laguerre" el Antiguo Asilo de Beneficencia, Actual sede del Instituto de Cultura Puertorriqueña
+# Ley Núm. 122 de 26 de septiembre de 2005: Edificio Enrique A. Laguerre
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005122.htm>
-- Date: 2005-09-26 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-09-26; en vigor el 26 de septiembre de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250422131111 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/122-2005.pdf>
+- Date: 2005-09-26 (fecha de aprobación: "Ley Núm. 122 de 26 de septiembre de 2005"; en vigor el 26 de septiembre de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
