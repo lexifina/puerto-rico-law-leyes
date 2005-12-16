@@ -1,6 +1,6 @@
-# Ley Núm. 156 de 16 de diciembre de 2005: Ley para establecer como política pública una distribución de los recursos dispuestos en los presupuestos para la contratación de medio de difusión pública
+# Ley Núm. 156 de 16 de diciembre de 2005: Ley para la Distribución Equitativa de los Presupuestos para la Contratación de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2005/lexl2005156.htm>
-- Date: 2005-12-16 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 156 de 16 de diciembre de 2005"; en vigor el 16 de diciembre de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260117011116 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/156-2005.pdf>
+- Date: 2005-12-16 (fecha de aprobación: "Ley Núm. 156 de 16 de diciembre de 2005"; en vigor el 16 de diciembre de 2005)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
