@@ -1,6 +1,6 @@
-# Ley Núm. 40 de 27 de enero de 2006: Para la Comisión Denominadora de Estructuras y Vías Publicas, nomine el Parque Triangular en Ponce como Graciela Rivera
+# Ley Núm. 40 de 27 de enero de 2006: Parque Triangular Graciela Rivera
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006040.htm>
-- Date: 2006-01-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-01-27; en vigor el 27 de enero de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230925104548 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/40-2006.pdf>
+- Date: 2006-01-27 (fecha de aprobación: "Ley Núm. 40 de 27 de enero de 2006"; en vigor el 27 de enero de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
