@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 54 DE 31 DE ENERO DE 2006
+
+Para enmendar el Artículo 3, añadir un nuevo Artículo 4 y redenominar el actual Artículo 4 como Artículo 5 a la Ley Núm. 131 de 15 de septiembre de 2001, que declara el tercer miércoles del mes de octubre de cada año el día del cooperativismo juvenil, a los fines de especificar que la Administración de Fomento Cooperativo será la agencia encargada de la celebración de las actividades que se realicen en virtud de esta Ley; para asignar fondos; y para otros fines relacionados.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 131 de 15 de septiembre de 2001 se promulga a los fines de declarar el tercer miércoles del mes de octubre de cada año como el día del cooperativismo juvenil. Según reza en su Exposición de Motivos “nuestros niños y adolescentes reclaman acciones legislativas que le den realidad a sus aspiraciones cooperativas en las aulas o planteles escolares. El cooperativismo más que una modalidad de ofrecer y obtener servicio en beneficio de un grupo, es una necesidad. Nuestra sociedad utiliza el movimiento cooperativista para fomentar sus metas y generar empleos. El sistema educativo es el escenario ideal para viabilizar el desarrollo del cooperativismo en nuestros niños. Los niños deben tener la oportunidad de conocer la belleza conceptual que envuelve al cooperativismo; de modo que puedan ver al cooperativismo como un instrumento de desarrollo para trabajar en equipo y para lograr un beneficio en común.”
+
+De lo anterior emana la importancia de que nuestros niños y adolescentes cuenten con su día del cooperativismo juvenil. Sin embargo, para lograr lo anterior sólo dispone que “las agencias del Gobierno de Puerto Rico, especialmente el Departamento de Educación, presentarán su cooperación y apoyo en la promoción y celebración de las actividades que se realicen en virtud de esta Ley.” De lo ahí contenido no se desprende que alguna agencia queda obligada a realizar actividades o celebraciones que propendan a la divulgación de tan importante día, afectando adversamente el propósito de la misma.
+
+La actual Asamblea Legislativa de Puerto Rico entiende que es imperativo establecerle la responsabilidad de dicha encomienda a la Administración de Fomento Cooperativo. La misma funciona como órgano administrativo de promoción de fomento y del desarrollo cooperativo en Puerto Rico. Por otra parte, su Administrador tiene la encomienda de adoptar todas aquellas medidas y desarrollar todos aquellos programas que sean necesarios y convenientes para asegurar el continuo éxito del Movimiento Cooperativo en todas sus fases, incluyendo, pero sin limitarse a, la concesión de ayuda económica a manera de incentivo, para promover el desarrollo de empresas cooperativas. Entendiendo las funciones inherentes de la Administración de Fomento Cooperativa se sobreentiende que es la más capacitada para encargarse de todas aquellas actividades propias del día del cooperativismo juvenil sin tener que incurrir en exorbitantes sumas de dinero para así hacerlo.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
