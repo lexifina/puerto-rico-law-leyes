@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 64 DE 17 DE FEBRERO DE 2006
+
+Para añadir un inciso 12 al Artículo 13.9 de la Ley Núm. 184 de 3 de agosto de 2004, conocida como “Ley para la Administración de los Recursos Humanos en el Servicio Público”, a los fines de facultar a la Comisión Apelativa del Sistema de Administración de Recursos Humanos a conceder indemnizaciones por daños y perjuicios e imponer multas administrativas en todo tipo de discrimen que sea probado por los empleados que acuden ante este foro, sin menoscabo de los derechos de los servidores públicos de recurrir al foro judicial para el reclamo de daños y perjuicios cuando no lo reclamen ante la Comisión Apelativa.
+
+EXPOSICION DE MOTIVOS
+
+Cuando las agencias administrativas ejercen su poder adjudicativo realizan funciones análogas a las que realizan los tribunales. Entre los remedios judiciales más importantes está la concesión de indemnizaciones monetarias para compensar los daños y perjuicios sufridos. Sin embargo, no existe disposición alguna de la Constitución del Estado Libre Asociado de Puerto Rico o de la de Estados Unidos que establezca que solamente los tribunales tienen jurisdicción para conceder indemnizaciones monetarias. Existe legislación en la cual se ha delegado a las agencias del poder de otorgar compensación por daños.
+
+La Ley para la Administración de los Recursos Humanos en el Servicio Público dispone que dentro de la política pública del Gobierno de Puerto Rico en lo relativo a la Administración de los Recursos Humanos de las agencias cubiertas por dicha Ley está el reafirmar el mérito como el principio que regirá el Servicio Público, de modo que sean los más aptos los que sirvan al Gobierno; y que todo empleado sea seleccionado, adiestrado, ascendido, tratado y retenido en su empleo en consideración al mérito y capacidad, sin discrimen conforme a las Leyes aplicables. Sin embargo, la Ley para la Administración de los Recursos Humanos en el Servicio Público no faculta a la Comisión Apelativa del Sistema de Administración de Recursos Humanos a conceder indemnizaciones económicas por los daños y perjuicios sufridos por los servidores públicos de Puerto Rico, ni tampoco le faculta para imponer multas administrativas en casos de discrimen político como medida disuasiva.
+
+Esta Asamblea Legislativa declara que es meritorio facultar, expresamente, a la Comisión Apelativa del Sistema de Administración de Recursos Humanos a conceder indemnizaciones por daños y perjuicios e imponer multas administrativas en casos de discrimen político. Al conferirle expresamente esta facultad se adelantan los intereses de su ley habilitadora y se ofrece al empleado un remedio rápido, efectivo y sencillo, sin tener que compelerlos a recurrir a los tribunales, viéndose obligados a sufragar los altos costos que un litigio conlleva. Además, se establece como una medida disuasiva para evitar el discrimen político en las agencias cubiertas por dicha Ley.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
