@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+LEY NUM. 62 DE 17 DE FEBRERO DE 2006
+
+Para enmendar los Artículos 2, 3 y 6 de la Ley Núm. 296 de 1 de septiembre de 2000, según enmendada, conocida como “Ley de Conservación de la Salud de Niños y Adolescentes de Puerto Rico”, a los fines de incluir la definición de Profesional de la salud visual, y agregar un profesional de la salud visual como parte del panel evaluador.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 296 de 1 de septiembre de 2000, según enmendada, conocida como “Ley de Conservación de la Salud de Niños y Adolescentes de Puerto Rico”, ha establecido como política pública del Estado Libre Asociado de Puerto Rico proveer a los niños y adolescentes la atención, el cuidado, la protección y las oportunidades de vida que permitan desarrollar al máximo su potencial. La aprobación de dicha Ley, y su posterior enmienda en virtud de la Ley Núm. 162 de 12 de diciembre de 2001, son el mejor ejemplo de acciones afirmativas del gobierno en respaldo y reconocimiento de la referida política pública.
+
+La salud de los ojos y la atención y el cuidado de la vista son, indudablemente, elementos importantes que intervendrán en el desarrollo del potencial de los niños. Entidades salubristas como la Asociación Americana de Salud Pública (APHA), han reconocido la importancia de que los infantes y niños preescolares reciban exámenes completos de la vista.
+
+Una de las principales razones que amerita que un niño mantenga una buena visión durante sus años escolares, es el efecto directo que puede tener la visión en el aprendizaje de éstos. Investigaciones han sugerido que sobre el ochenta y cinco (85) por ciento del aprendizaje de un niño se da a través del sentido de la vista. La aprobación de estas leyes constituye un primer paso en el reconocimiento de la importancia del sentido de la visión en el proceso de aprendizaje del niño.
+
+Una visión deficiente puede tener el efecto de un aprendizaje deficiente y finalmente un adulto con las probabilidades de éxito reducidas. Estudios realizados por la Escuela de Optometría de la Universidad Interamericana de Puerto Rico demuestran que en la población de jóvenes recluidos en instituciones penales juveniles el sesenta y cuatro (64) por ciento tenían problemas preceptúales visuales severos, treinta y tres (33) tenían problemas de coordinación de movimientos oculares y el cuarenta y cuatro (44) por ciento tenía algún tipo de disfunción de aprendizaje.
+
+La Ley Núm. 296, antes mencionada, establece que la atención al cuidado de la visión en los niños será mediante pruebas de cernimiento visual. Este elemento de cernimiento, sin embargo, es inconsistente con los objetivos deseados en la misma legislación. Una prueba de cernimiento visual es insuficiente para detectar una considerable cantidad de las anomalías oculares que pudieran afectar a los niños. La mayoría de las condiciones visuales y oculares en infantes y preescolares no son obvias, y pasan inadvertidas en exámenes de cernimiento. De hecho, una prueba de cernimiento visual es tan limitada que ni siquiera conduce a un diagnóstico de la condición visual del niño. Esta limitación en las pruebas de cernimiento se debe, entre otras razones, a lo especializado que resulta ser el sentido de la vista y su gran variedad de posibles afecciones. Un ejemplo de una condición visual indetectable por una prueba de cernimiento es la hipermetropía. Un niño con esa condición presenta, generalmente, agudezas visuales normales a distancia (20/20). Por lo tanto, un niño hipermétrope aprobaría fácilmente cualquier prueba de cernimiento. Peor aún, de todas las condiciones refractivas que pueden afectar a los niños, la hipermetropía se presenta en cerca de un veinte (20) por ciento, siendo la de mayor frecuencia o prevalencia.
+
+Otro aspecto importante a considerarse en estas pruebas de cernimiento es su adecuacidad para detectar y separar los verdaderos casos positivos de los casos negativos. De hecho, las pruebas de cernimiento pudieran ser tan inconsistentes que una gran cantidad de niños sin condiciones visuales reales (falsos positivos) pudieran dar positivos a éstas o por otro lado, un número significativo de niños con problemas visuales reales (falsos negativos) no serían detectados ni diagnosticados; mucho menos recibirían la atención correspondiente de un cuidado de la salud visual óptimo.
+
+La Asociación Americana de Salud Pública (APHA), que representa la asociación salubrista más numerosa del mundo, ha establecido como política institucional, recomendar que los niños reciban un examen de la vista completo, no más tarde de los cuatro (4) años de edad.
+
+Una prueba de cernimiento visual nunca podrá producir un diagnóstico definitivo. En caso de que un niño no pase la prueba, éste tendrá que ser referido a los profesionales de la visión, (optómetras u oftalmólogos) para que produzcan un diagnóstico final de la condición visual y un tratamiento oportuno.
+
+Los profesionales de la salud visual/ocular entrenados, capacitados y autorizados a realizar exámenes diagnósticos comprensivos de la vista en nuestros niños son los optómetras y oftalmólogos. Estos profesionales son apoyados, a su vez, por la Asociación Americana de Optometría y la Academia Americana de Oftalmología, respectivamente. Por lo tanto, la inclusión y participación de estos profesionales es esencial para determinar el funcionamiento visual, según establecido en el Artículo 2.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
