@@ -1,6 +1,6 @@
-# Ley Núm. 49 de 4 de enero de 2003: Ley para establecer la política Pública sobre la prevención de inundaciones y conservación de ríos y quebradas
+# Ley Núm. 49 de 4 de enero de 2003: Ley para Establecer la Política Pública sobre la Prevención de Inundaciones,
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003049.htm>
-- Date: 2003-01-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-01-04; en vigor el 4 de enero de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528184926 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Naturales/49-2003.pdf>
+- Date: 2006-05-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 83 de 5 de mayo de 2006; fecha de aprobación de esa última enmienda (5 de mayo de 2006); ley original aprobada el 4 de enero de 2003; en vigor el 5 de mayo de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
