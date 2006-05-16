@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+LEY NUM. 97 DE 16 DE MAYO DE 2006
+
+Para enmendar los Artículos 1, 2, 3, 4, 5, 6, 6(a), 7, 8, 10, 11, 15 y 18, añadir un Artículo 6(b) y un Artículo 15(a) a la Ley Núm. 56 de 19 de junio de 1958, según enmendada, conocida como la Ley de la Autoridad de Edificios Públicos, enmendar el Artículo 1 y 2, además de añadir un Artículo 7 a la Ley Núm. 25 de 17 de mayo de 1963, según enmendada, a los fines de actualizar las facultades y poderes de dicha entidad pública ante la realidad económica del Puerto Rico del Siglo XXI.
+
+EXPOSICION DE MOTIVOS
+
+En 1958, la Ley Núm. 56 de 19 de junio, según enmendada, creó una corporación pública e instrumentalidad gubernamental con personalidad jurídica con el propósito de que esta entidad fuera responsable de preparar planos y diseños de edificios y, a su vez y según estimara necesario y deseable, proveer facilidades de alojamiento para ciertas Facilidades de Salud y Bienestar Social, oficinas, cuarteles, tribunales, almacenes, talleres y cualesquiera otras facilidades físicas relacionadas con servicios gubernamentales. En la actualidad, el cumplimiento de dicho mandato legislativo se ha visto limitado debido a que las facultades y poderes otorgados a la Autoridad para llevar a cabo sus deberes se ha mantenido sustancialmente inalterada desde su creación. Específicamente y quizás de mayor preocupación, las limitaciones impuestas a la Autoridad en cuanto a su habilidad de contratar con entidades públicas exclusivamente y de la manera en que se pueden financiar sus desarrollos han creado una situación donde el estado fiscal de la Autoridad se encuentra en estado precario dado a la situación financiera del Gobierno Central y cómo eso afecta la cantidad de la renta que las distintas dependencias de éste pagan a la Autoridad.
+
+Tomando esto en consideración, esta Ley persigue que se le permita a la Autoridad aprovechar todas las alternativas de desarrollo y financiamiento disponibles en la economía dinámica del Puerto Rico del siglo XXI. La presente propuesta incorpora a la Ley Orgánica de la Autoridad todas las herramientas necesarias para que el cumplimiento de sus propósitos se dé de la manera más eficiente, coordinada y acertada posible. Estas herramientas disminuirán la presente posición de la Autoridad de depender casi exclusivamente de fondos e ingresos de carácter público, a su vez ampliando sus alternativas de financiamiento, pero siempre teniendo como horizonte el fin público de asistir a los distintos departamentos, agencias, instrumentalidades, autoridades, corporaciones públicas y municipios del Estado Libre Asociado de Puerto Rico a llevar a cabo sus encomiendas gubernamentales.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
