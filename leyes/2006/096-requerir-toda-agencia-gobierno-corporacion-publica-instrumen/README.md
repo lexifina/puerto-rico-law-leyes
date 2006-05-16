@@ -1,6 +1,6 @@
-# Ley Núm. 96 de 16 de mayo de 2006: Para requerir a toda agencia de gobierno, corporación pública, instrumentalidad, agencia de publicidad, estación de televisión, estación de radio, periódico, cine y compañía fílmica que paute, produzca, publique, transmita o difunda una pauta en prensa, radio o televisión o a través de cualquier otr
+# Ley Núm. 96 de 16 de mayo de 2006: Ley para Requerir que en los Anuncios Publicitarios de Juegos de Azar se
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006096.htm>
-- Date: 2006-05-16 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 96 de 16 de mayo de 2006"; en vigor el 16 de mayo de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210804200538 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Loter%C3%ADa%20y%20Juegos%20de%20Azar/96-2006.pdf>
+- Date: 2006-05-16 (fecha de aprobación: "Ley Núm. 96 de 16 de mayo de 2006"; en vigor el 16 de mayo de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
