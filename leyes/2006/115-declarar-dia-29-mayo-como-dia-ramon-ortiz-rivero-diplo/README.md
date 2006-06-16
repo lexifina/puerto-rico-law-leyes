@@ -1,6 +1,6 @@
-# Ley Núm. 115 de 16 de junio de 2006: Ley para declarar el día 29 de mayo como el día de Ramón Ortiz del Rivero (Diplo)
+# Ley Núm. 115 de 16 de junio de 2006: Día de Ramón Ortiz del Rivero (Diplo)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006115.htm>
-- Date: 2006-06-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-06-16; en vigor el 16 de junio de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240812075859 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/115-2006.pdf>
+- Date: 2006-06-16 (fecha de aprobación: "Ley Núm. 115 de 16 de junio de 2006"; en vigor el 16 de junio de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
