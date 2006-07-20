@@ -1,6 +1,6 @@
-# Ley Núm. 129 de 20 de julio de 2006: Ley para declarar el mes de mayo de cada año como "El Mes de la Promoción de la Salud Renal y Prevención de las Enfermedades Renales"
+# Ley Núm. 129 de 20 de julio de 2006: Ley del “Mes de la Promoción de la Salud Renal y Prevención de las
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006129.htm>
-- Date: 2006-07-20 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-07-20; en vigor el 20 de julio de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430204700 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/129-2006.pdf>
+- Date: 2006-07-20 (fecha de aprobación: "Ley Núm. 129 de 20 de julio de 2006"; en vigor el 20 de julio de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
