@@ -1,6 +1,6 @@
 # Ley Núm. 201 de 21 de septiembre de 2006: Ley para el Traslado Internacional de Confinados Extranjeros
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006201.htm>
-- Date: 2006-09-21 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2006-09-21; en vigor el 21 de septiembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151437 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/201-2006.pdf>
+- Date: 2006-09-21 (fecha de aprobación: "Ley Núm. 201 de 21 de septiembre de 2006"; en vigor el 21 de septiembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
