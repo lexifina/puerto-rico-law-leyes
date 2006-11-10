@@ -1,6 +1,6 @@
-# Ley Núm. 243 de 10 de noviembre de 2006: Ley para disponer la política pública sobre el uso del Número de Seguro Social como verificación de identificación y la protección de su confidencialidad
+# Ley Núm. 243 de 10 de noviembre de 2006: Ley para Disponer la Política Pública sobre el Uso del Número de Seguro Social
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006243.htm>
-- Date: 2006-11-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, sujeto a lo dispuesto en el Artículo 7 en cuanto al período para desarrollar planes de implantación. Advertencia: Deroga la Ley Núm. 28 de 10 de enero de 1998, según enmendada."; aprobada el 2006-11-10; en vigor el 10 de noviembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603011209 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/243-2006.pdf>
+- Date: 2006-11-10 (fecha de aprobación: "Ley Núm. 243 del 10 de noviembre de 2006"; en vigor el 10 de noviembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
