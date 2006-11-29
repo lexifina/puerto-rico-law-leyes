@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 250 DE 29 DE NOVIEMBRE DE 2006
+
+Para añadir la Sección 1012D a la Ley Núm. 120 de 31 de octubre de 1994, según enmendada, conocida como el “Código de Rentas Internas de Puerto Rico de 1994”, a los fines de disponer una tasa especial de cinco (5) por ciento a las distribuciones provenientes de planes de compensación diferida y planes gubernamentales efectuadas durante el periodo del 15 de noviembre al 31 de diciembre de 2006 y para proveer una tasa especial de cinco (5) por ciento al balance acumulado y no distribuido sobre el cual el participante o beneficiario de dichos planes elija pagar por adelantado dicha contribución dentro del mismo periodo.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 87 de 13 de mayo de 2006 (“Ley Núm. 87”) enmendó la Sección 1165 de la Ley Núm. 120 de 31 de octubre de 1994, según enmendada, conocida como el “Código de Rentas Internas de Puerto Rico de 1994” (“Código”) para conceder, durante el período comprendido entre el 16 de mayo al 15 de noviembre de 2006, una tasa especial de cinco (5) por ciento a las distribuciones debido a separación de servicio de fideicomisos de empleados exentos bajo dicha sección. La “Ley Núm. 87” también proveyó, durante el mismo período, para pagar por adelantado dicha contribución especial sobre cantidades acumuladas y no distribuidas en tales fideicomisos.
+
+Las disposiciones de la “Ley Núm. 87” se limitan a los fideicomisos que forman parte de un plan de un patrono de bonificación en acciones, de pensiones o de participación en ganancias para beneficio exclusivo de sus empleados o los beneficiarios de éstos que cumplen con las disposiciones de la Sección 1165 del Código y que han obtenido una determinación favorable del Departamento de Hacienda (Departamento) en cuanto a su exención (comúnmente conocidos como planes cualificados).
+
+No obstante lo anterior, existen otros fideicomisos y acuerdos de compensación diferida establecidos por patronos que proveen beneficios de retiro a empleados a los cuales no se les extendió la concesión de la tasa especial de cinco (5) por ciento dispuesta en la “Ley Núm. 87”. A diferencia de los fideicomisos de empleados exentos bajo la Sección 1165 del Código, estos otros fideicomisos y acuerdos, comúnmente conocidos como planes no cualificados, proveen beneficios a cierto grupo de empleados clave o a un solo individuo. Los mismos no requieren que se establezca un fideicomiso para depositar los fondos y, como regla general, los activos están disponibles a los acreedores del patrono en caso de insolvencia (“unfunded”). El empleado solo tiene la promesa de un pago futuro por su patrono a tenor de los términos establecidos en el acuerdo de compensación diferida. El diferimiento de la compensación por servicios se permite bajo las doctrinas de recibo implícito y beneficio económico. Por lo tanto, el control que ejerce el empleado para recibir dicha compensación tiene que estar sujeto a limitaciones o restricciones sustanciales de modo que el diferimiento sea válido.
+
+Por otro lado, el beneficio de la tasa especial provista en la “Ley Núm. 87” tampoco se extendió a los planes en los cuales participan los empleados públicos. Estos incluyen el Sistema de Retiro de los Empleados del Gobierno del Estado Libre Asociado de Puerto Rico, el Sistema de Retiro para Maestros, el Sistema de Retiro de la Universidad de Puerto Rico y el Sistema de Retiro de los Empleados de la Autoridad de Energía Eléctrica.
+
+Mediante la enmienda aquí presentada se le extiende a los participantes o beneficiarios de acuerdos de compensación diferida, comúnmente conocidos como planes no cualificados, y a los participantes y beneficiarios de los planes gubernamentales, los mismos beneficios otorgados por la “Ley Núm. 87” a los participantes y beneficiarios de fideicomisos de empleados exentos bajo la Sección 1165 del Código.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
