@@ -1,6 +1,6 @@
-# Ley Núm. 272 de 21 de diciembre de 2006: Ley para autorizar el uso gratuito o por el precio ajustado de las instalaciones recreativas o deportivas pertenecientes del ELA
+# Ley Núm. 272 de 21 de diciembre de 2006: Programa de Juventud y Clubes 4-H
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006272.htm>
-- Date: 2006-12-21 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2006-12-21; en vigor el 21 de diciembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231004182253 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/272-2006.pdf>
+- Date: 2006-12-21 (fecha de aprobación: "Ley Núm. 272 de 21 de diciembre de 2006"; en vigor el 21 de diciembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
