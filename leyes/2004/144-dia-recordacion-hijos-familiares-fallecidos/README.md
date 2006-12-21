@@ -1,6 +1,6 @@
-# Ley Núm. 144 de 11 de junio de 2004: Para establecer que el segundo domingo de diciembre de cada año se celebre el “Día de Recordación de los Hijos y Familiares Fallecidos en Actos de Violencia”.
+# Ley Núm. 144 de 11 de junio de 2004: Día de la Recordación de los Hijos y Familiares Fallecidos
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{E86331AE-0897-4D17-8CCE-45AE688D6147}.doc>
-- Date: 2004-06-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-06-11; en vigor el 11 de junio de 2004)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250419043510 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/144-2004.pdf>
+- Date: 2006-12-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 274 de 21 de diciembre de 2006; fecha de aprobación de esa última enmienda (21 de diciembre de 2006); ley original aprobada el 11 de junio de 2004; en vigor el 21 de diciembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
