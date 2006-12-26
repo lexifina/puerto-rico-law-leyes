@@ -1,6 +1,6 @@
-# Ley Núm. 11 de 11 de abril de 2001: Para crear la Oficina y el cargo de Procurador del Paciente Beneficiario de la Reforma de Salud: Vea Ley 194 de 2000
+# Ley Núm. 11 de 11 de abril de 2001: Ley Orgánica de la Oficina del Procurador del Paciente Beneficiario de la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2001/lex2001011.htm>
-- Date: 2001-04-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2001-04-11; en vigor el 11 de abril de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231052 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/11-2001.pdf>
+- Date: 2006-12-26 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 305 de 26 de Diciembre de 2006; fecha de aprobación de esa última enmienda (26 de diciembre de 2006); ley original aprobada el 11 de abril de 2001; en vigor el 26 de diciembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 15
