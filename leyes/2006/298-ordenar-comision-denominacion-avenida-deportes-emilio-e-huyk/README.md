@@ -1,6 +1,6 @@
-# Ley Núm. 298 de 26 de diciembre de 2006: Ley para ordenar a la Comisión la denominación de la Avenida de los Deportes Emilio E. Huyke Colón la actual vía pública conocida como Expreso Conector Río Hondo (PR-5)
+# Ley Núm. 298 de 26 de diciembre de 2006: Avenida de los Deportes Emilio E. Huyke Colón
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006298.htm>
-- Date: 2006-12-26 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-12-26; en vigor el 26 de diciembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250419055944 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/298-2006.pdf>
+- Date: 2006-12-26 (fecha de aprobación: "Ley Núm. 298 de 26 de diciembre de 2006"; en vigor el 26 de diciembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
