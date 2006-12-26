@@ -1,6 +1,6 @@
-# Ley Núm. 281 de 27 de septiembre de 2003: Ley para la Administración del Servicio de Jurado de Puerto Rico y derogar las Reglas Núm. 96 a la 108 de Procedimiento Criminal
+# Ley Núm. 281 de 27 de septiembre de 2003: Ley para la Administración del Servicio de Jurado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003281.htm>
-- Date: 2004-03-25 (cláusula de vigencia: "Esta Ley entrará en vigor a los ciento ochenta (180) días de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-09-27 + 180 días; en vigor el 25 de marzo de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602205108 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Justicia/281-2003.pdf>
+- Date: 2006-12-26 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 300 de 26 de diciembre de 2006; fecha de aprobación de esa última enmienda (26 de diciembre de 2006); ley original aprobada el 27 de septiembre de 2003; en vigor el 26 de diciembre de 2006)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
