@@ -1,6 +1,6 @@
-# Ley Núm. 43 de 28 de julio de 1994: Para prohibir la reproducción, transferencia, copia, impreso, rotulación, publicidad y venta, sin la autorización del dueño, de grabaciones de sonido impresas antes del 15 de febrero de 1972, de grabaciones actuaciones en vivo y de grabaciones que no estén rotuladas con el verdadero nombre y la dire
+# Ley Núm. 43 de 28 de julio de 1994: Ley para Prohibir la Copia, Publicidad y Venta sin el Consentimiento del Dueño
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{667598A1-DDF4-459A-8B28-AC6BBCCB3C04}.doc>
-- Date: 1994-07-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ........................... Presidente del Senado .............................. Presidente de la Cámara ----------------------- 6"; aprobada el 1994-07-28; en vigor el 28 de julio de 1994)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529093311 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/43-1994.pdf>
+- Date: 2007-02-20 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 12 de 20 de febrero de 2007; fecha de aprobación de esa última enmienda (20 de febrero de 2007); ley original aprobada el 28 de julio de 1994; en vigor el 20 de febrero de 2007)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
