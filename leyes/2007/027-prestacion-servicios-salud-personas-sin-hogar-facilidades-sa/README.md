@@ -1,6 +1,6 @@
-# Ley Núm. 27 de 23 de marzo de 2007: Ley Para la Prestación de Servicios de Salud a Personas sin Hogar en las Facilidades de Salud
+# Ley Núm. 27 de 23 de marzo de 2007: Ley Para la Prestación de Servicios de Salud a Personas sin Hogar en las
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007027.htm>
-- Date: 2007-03-23 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2007-03-23; en vigor el 23 de marzo de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602224853 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20sin%20Hogar/27-2007.pdf>
+- Date: 2007-03-23 (fecha de aprobación: "Ley Núm. 27 de 23 de Marzo de 2007"; en vigor el 23 de marzo de 2007)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
