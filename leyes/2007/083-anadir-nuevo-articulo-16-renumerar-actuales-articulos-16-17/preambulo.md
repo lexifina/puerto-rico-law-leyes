@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+Ley Núm. 83 de 30 de julio de 2007.
+
+Para añadir un nuevo Artículo 16; renumerar los actuales Artículos 16, 17, 18, 19, 20, 21 y 22 como Artículos 17, 18, 19, 20, 21, 22 y 23, respectivamente, de la Ley Núm. 203 de 7 de agosto de 2004, mejor conocida como la “Ley de la Oficina del Procurador(a) de las Personas de Edad Avanzada”; a fin de establecer los deberes y responsabilidades de las agencias gubernamentales y las entidades privadas con la referida Oficina; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 203 de 7 de agosto de 2004, conocida como “Ley de la Oficina del Procurador(a) de las Personas de Edad Avanzada”, establece, como política pública del Estado Libre Asociado de Puerto Rico, el propiciar, de manera integral, la atención hacia las necesidades de la población de las personas de edad avanzada, en los renglones de bienestar social, seguridad económica, vivienda, recreación y acceso a los servicios de salud. La Procuraduría de las Personas de Edad Avanzada es la entidad dispuesta por Ley para fiscalizar la implementación y el cumplimiento de esta política pública, propiciar la participación de este sector en la vida política, social, económica, cultural y civil de la sociedad y proveer los remedios y las acciones correctivas que correspondan ante acciones u omisiones que lesionen los derechos de las personas de edad avanzada.
+
+Según las proyecciones realizadas por el Negociado del Censo para el año 2000, los cambios experimentados por la sociedad puertorriqueña dentro de su estructura de edad, sugieren el envejecimiento de su población y un consistente incremento en su esperanza de vida, producto de estilos de vida más saludables, mejores accesos a servicios médico-hospitalarios y mayores controles de enfermedades infecciosas, entre otros. Según el Censo, el grupo de personas de sesenta y cinco (65) años o más, el cual alcanzaba los 425,137 habitantes, se encontraban mayormente ubicados en zonas urbanas, producto de la necesidad de acceso a los servicios primarios de transportación y salud, mientras que sus ingresos económicos, si alguno, le ubicaban en un 44% en condiciones de pobreza. Según las proyecciones poblacionales realizadas por la Junta de Planificación de Puerto Rico para el año 2010, la proporción de la población de más de sesenta (60) años aumentará al 17%, mientras que la proporción de la población de menos de diecinueve (19) años se reducirá al 30.8%, comparado con 36.4% en el 1990. En este aspecto, se anticipa que, para el año 2025, las personas de sesenta (60) años o más alcanzarán 952,450, lo que representará un 23% de la población total.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
