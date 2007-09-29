@@ -1,6 +1,6 @@
-# Ley Núm. 136 de 29 de septiembre de 2007: Ley para declarar la segunda semana del mes de mayo como la “Semana para la Concienciación de la Enfermedad ALS”, conocida como el Mal de Lou Gehrig
+# Ley Núm. 136 de 29 de septiembre de 2007: Semana para la Concienciación de la Enfermedad ALS
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007136.htm>
-- Date: 2007-09-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2007-09-29; en vigor el 29 de septiembre de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423204621 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/136-2007.pdf>
+- Date: 2007-09-29 (fecha de aprobación: "Ley Núm. 136 de 29 de septiembre de 2007"; en vigor el 29 de septiembre de 2007)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
