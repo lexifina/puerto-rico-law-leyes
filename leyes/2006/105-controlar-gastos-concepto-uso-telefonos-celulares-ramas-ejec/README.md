@@ -1,6 +1,6 @@
-# Ley Núm. 105 de 25 de mayo de 2006: Ley para controlar los gastos por concepto de uso de teléfonos celulares en las Ramas Ejecutiva, Legislativa y Judicial del Gobierno del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 105 de 25 de mayo de 2006: Ley para Controlar los Gastos por Concepto de Uso de Teléfonos Celulares en
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006105.htm>
-- Date: 2006-07-01 (cláusula de vigencia: "Esta Ley comenzará a regir el 1ro de julio de 2006."; en vigor el 1 de julio de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507013447 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Presupuesto/105-2006/105-2006.pdf>
+- Date: 2007-10-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 139 de 1 de Octubre de 2007; fecha de aprobación de esa última enmienda (1 de octubre de 2007); ley original aprobada el 25 de mayo de 2006; en vigor el 1 de octubre de 2007)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
