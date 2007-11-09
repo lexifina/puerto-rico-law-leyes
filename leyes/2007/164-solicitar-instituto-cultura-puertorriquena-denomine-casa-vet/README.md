@@ -1,6 +1,6 @@
-# Ley Núm. 164 de 9 de noviembre de 2007: Para solicitar al Instituto de Cultura Puertorriqueña que denomine La Casa del Veterano del Municipio de Juana Díaz, con el nombre de don Roberto González Vázquez
+# Ley Núm. 164 de 9 de noviembre de 2007: Casa del Veterano Roberto González Vázquez
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007164.htm>
-- Date: 2007-11-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2007-11-09; en vigor el 9 de noviembre de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423202551 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/164-2007.pdf>
+- Date: 2007-11-09 (fecha de aprobación: "Ley Núm. 164 de 9 de noviembre de 2007"; en vigor el 9 de noviembre de 2007)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
