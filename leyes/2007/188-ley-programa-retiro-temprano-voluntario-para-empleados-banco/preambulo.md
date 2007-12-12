@@ -1,0 +1,11 @@
+# Título y exposición de motivos
+
+Ley Núm. 188 de 12 de diciembre de 2007
+
+Para establecer un Programa de Retiro Temprano Voluntario para los empleados del Banco Gubernamental de Fomento para Puerto Rico, y para su afiliada, la Autoridad para el Financiamiento de la Infraestructura de Puerto Rico y su subsidiaria, la Autoridad para el Financiamiento de la Vivienda de Puerto Rico; disponer los requisitos mínimos de edad y años de servicio para cualificar para este Programa; fijar el por ciento mínimo de retribución promedio a utilizarse en el cómputo de la pensión; proveer para el pago del costo actuarial del Programa de Retiro; fijar el tiempo que tiene el empleado para acogerse al Programa de Retiro; disponer los incentivos especiales que se otorgarán para los que se acojan a este Programa; y para otros fines relacionados al Programa.
+
+EXPOSICION DE MOTIVOS
+
+El Gobierno del Estado Libre Asociado, durante los últimos años, ha sufrido una serie de problemas fiscales y económicos. Actualmente, la cantidad excesiva del gasto gubernamental, no sólo afecta la eficiencia operacional de nuestro Gobierno, sino que constituye uno de los factores limitantes para el crecimiento y desarrollo económico de Puerto Rico. Esta situación tiene serias repercusiones sobre la competitividad, ya que afecta el flujo de inversión externa e induce a una baja productividad en la economía. Ante este panorama, el Gobierno y la Asamblea Legislativa, en conjunto, han elaborado medidas dirigidas a atender efectivamente los problemas fiscales y a controlar el crecimiento desmedido del gasto público. Los programas de retiro temprano pueden ser medidas efectivas que contribuyan a reducir el gigantismo gubernamental y por ende, el gasto público a la vez que propicia la eficiencia, el ahorro público y la productividad en la economía. Desde la perspectiva de la sociedad, el retiro temprano constituye un instrumento efectivo para que aquellos empleados que se retiran puedan servir a la comunidad de diversas formas como: trabajo comunitario, participación en organizaciones cívicas y del llamado tercer sector, explorar nuevas oportunidades de desarrollo profesional, humano, consultoría, desarrollo de negocio, entre otras.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
