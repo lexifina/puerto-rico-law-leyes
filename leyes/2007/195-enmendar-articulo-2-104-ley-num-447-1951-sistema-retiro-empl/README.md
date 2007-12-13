@@ -1,0 +1,6 @@
+# Ley Núm. 195 de 13 de diciembre de 2007: Para enmendar el Artículo 2-104 (a) de la Ley Núm. 447 de 1951: Sistema de Retiro de los Empleados del ELA
+
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007195.htm>
+- Date: 2007-12-13 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2007-12-13; en vigor el 13 de diciembre de 2007)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 2
