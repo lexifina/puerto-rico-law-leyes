@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 213 de 26 de diciembre de 2007
+
+Para enmendar los Artículos 1, 3 y 6 de la Ley Núm. 17 de 17 de abril de 1931, según enmendada; a los fines de atemperar el sistema de pago mediante depósito directo a la realidad laboral de Puerto Rico.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 17 de 17 de abril de 1931 disponía que los salarios de obreros o empleados se pagarían utilizando moneda legal de los Estados Unidos de América, o sea, en efectivo, a intervalos que no excedieran de una (1) semana, y no permitía ninguna otra forma de pago. La referida Ley Núm. 17, supra, fue enmendada por la Ley Núm. 74 de 1ro de mayo de 1995, la cual atemperó la manera de efectuar el pago, ofreciendo alternativas al patrono. Estas alternativas establecieron, como opción al pago en efectivo, los cheques y los sistemas de pago mediante depósito directo o transferencia electrónica.
+
+Posteriormente, en 1998, la Asamblea Legislativa reconoció el problema del costo y gasto de tiempo para el cambio de cheques en que incurrían los empleados públicos. Por esto, se aprobó la Ley 268 de 11 de septiembre de ese año, la cual estableció la obligación para las agencias del Estado Libre Asociado de Puerto Rico de ofrecer un sistema de pago directo para aquellos empleados que comenzaran a trabajar después del 1 de julio de 1998, a menos que los empleados prefiriesen recibir el pago mediante cheque. Entendemos que mantener a los empleados de las empresas privadas en desventaja al no recibir los beneficios del pago directo es injusto. También entendemos que la mayoría de las empresas con gran número de empleados se beneficiarán con la implementación de un sistema electrónico que les asista en el control de la asistencia y el pago de nómina.
+
+Esta Asamblea Legislativa también ha observado cómo durante los últimos años el número de personas que realizan sus pagos de servicios gubernamentales y otras transacciones bancarias por vía electrónica y por teléfono ha aumentado sostenida y significativamente. Son muchas las ventajas que las nuevas tecnologías ofrecen a obreros y empleados con relación al cobro y uso de sus salarios. Por esta razón, esta Asamblea Legislativa estableció en la Ley Núm. 103 de 25 de mayo de 2006, conocida como “Ley para la Reforma Fiscal del Gobierno del Estado Libre Asociado de Puerto Rico de 2006”, que la política pública del Estado Libre Asociado de Puerto Rico sería el incentivar el uso de tecnología y estableció que el Departamento de Hacienda podrá establecer un mecanismo de tarjetas electrónicas para cumplir con la Ley Núm. 268 de 11 de septiembre de 1998. Además reconocimos el ahorro, agilidad y eficiencia que traen los sistemas electrónicos y el beneficio que estas tecnologías representan para el ahorro en los gastos de impresión de cheques de nómina.
+
+Conforme a todo lo antes expresado, esta Asamblea Legislativa entiende necesario incluir como método aceptado del pago de salarios para todo tipo de empleado, tanto del sector público como privado, la transferencia de salarios a tarjetas de nómina según dispuesto en esta medida. De esta manera lograremos que todas las leyes y enmiendas hechas a éstas en años recientes armonicen con lo establecido en esta medida, tanto para el pago de nómina desembolsado por el Departamento de Hacienda como para el pago desembolsado para estos propósitos por patronos privados.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
