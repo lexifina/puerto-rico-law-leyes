@@ -1,6 +1,6 @@
-# Ley Núm. 35 de 24 de abril de 2007: Ley de Aumentos de Pensiones y enmendar la Ley Núm. 447 de 1961: Ley de Retiro de Empleados Publicos
+# Ley Núm. 35 de 24 de abril de 2007: Ley para Aumentar en un Tres (3%) por Ciento Todas las Pensiones Concedidas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007035.htm>
-- Date: 2007-04-24 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 35 de 24 de abril de 2007"; en vigor el 24 de abril de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 3
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220806114353 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/35-2007.pdf>
+- Date: 2008-02-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 7 de 15 de febrero de 2008; fecha de aprobación de esa última enmienda (15 de febrero de 2008); ley original aprobada el 24 de abril de 2007; en vigor el 15 de febrero de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 7
