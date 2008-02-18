@@ -1,6 +1,6 @@
-# Ley Núm. 12 de 18 de febrero de 2008: Ley de Política Pública en el Area de Seguridad Portuaria de Puerto Rico
+# Ley Núm. 12 de 18 de febrero de 2008: Ley para Establecer la Política Pública en el Area de la Seguridad Portuaria
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008012.htm>
-- Date: 2008-02-18 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2008-02-18; en vigor el 18 de febrero de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612041650 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/SP/12-2008.pdf>
+- Date: 2008-02-18 (fecha de aprobación: "Ley Núm. 12 de 18 de febrero de 2008"; en vigor el 18 de febrero de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
