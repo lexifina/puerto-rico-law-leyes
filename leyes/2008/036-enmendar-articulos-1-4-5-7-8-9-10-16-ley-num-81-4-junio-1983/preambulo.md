@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 36 de 2 de abril de 2008.
+
+Para enmendar los Artículos 1, 4, 5, 7, 8, 9, 10 y 16 de la Ley Núm. 81 de 4 de junio de 1983, según enmendada, mejor conocida como “Ley para la Prevención y Tratamiento de Enfermedades de Transmisión Sexual”, a los fines de incluir a los profesionales y representantes de la salud, certificados por el Departamento de la Salud y/o los Centros para el Control y Prevención de Enfermedades (CDC, por sus siglas en inglés), para la intervención en Consejería Preventiva para el VIH, entre las personas relevadas de responsabilidad civil al trabajar con asuntos de enfermedades o infecciones de transmisión sexual en Puerto Rico.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 81 de 4 de junio de 1983, establece todo lo relacionado con la Prevención de las Enfermedades o Infecciones de Transmisión Sexual en Puerto Rico. Dicho estatuto instituye un relevo de responsabilidad civil al médico que examine y ofrezca tratamiento, y al técnico en epidemiología que cita, investiga, orienta y notifica tanto a los pacientes positivos de una Enfermedad de Transmisión Sexual (ETS) o una Infección de Transmisión Sexual (ITS), como a sus parejas sexuales o de intercambio de equipo de drogas inyectables, incluyendo a los menores de 21 años o discapacitados mentales. Las intervenciones se realizan con personas que padecen o se sospecha que padecen de alguna enfermedad o infección de transmisión sexual, sin el requisito del consentimiento previo de los padres o tutores legales. Las Enfermedades o Infecciones de Transmisión Sexual (ETS/ITS), incluyendo la Infección por el Virus de Inmunodeficiencia Humana (VIH), han sufrido un aumento alarmante en los últimos tiempos, tanto en Puerto Rico como en el mundo entero. Una de las poblaciones más afectadas en Puerto Rico son los jóvenes menores de 21 años de edad, a pesar de que están siendo atendidos en el aspecto de control y prevención de las ETS/ITS o VIH.
+
+Es importante enmendar la Ley Núm. 81 de 4 de junio de 1983, a los efectos de que se incluyan a otros profesionales o representantes de la salud para intervenir con los menores de 21 años y discapacitados mentales en el manejo de las ETS/ITS/VIH, atemperando esta Ley a las necesidades actuales. Este Proyecto de Ley propone, que sean relevados de responsabilidad los profesionales o representantes de la salud que ofrecen servicios de Consejería Preventiva o de toma de muestra para la detección de ETS/ITS y VIH, tanto en clínica como en escenarios de alcance comunitario. Estos profesionales o representantes de la salud son certificados por el Departamento de Salud o los Centros para el Control y Prevención de Enfermedades para ofrecer Consejería Preventiva para el VIH.
+
+Por tal razón, esta Asamblea Legislativa entiende necesario aprobar legislación a los efectos de que se provea control y prevención adecuada para las Enfermedades o Infecciones de Transmisión Sexual y el Virus de Inmunodeficiencia Humana en protección de la salud de todo Puerto Rico.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
