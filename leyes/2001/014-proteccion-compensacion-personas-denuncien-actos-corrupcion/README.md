@@ -1,6 +1,6 @@
-# Ley Núm. 14 de 11 de abril de 2001: Ley de Protección y Compensación a personas que denuncien actos de corrupción contra fondos y propiedad pública
+# Ley Núm. 14 de 11 de abril de 2001: Ley de Protección y Compensación a Personas que Denuncien Actos de Corrupción
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2001/lex2001014.htm>
-- Date: 2001-04-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2001-04-11; en vigor el 11 de abril de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260505205501 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/14-2001.pdf>
+- Date: 2008-04-14 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 39 de 14 de Abril de 2008; fecha de aprobación de esa última enmienda (14 de abril de 2008); ley original aprobada el 11 de abril de 2001; en vigor el 14 de abril de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
