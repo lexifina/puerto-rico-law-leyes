@@ -1,6 +1,6 @@
-# Ley Núm. 48 de 29 de abril de 2008: Ley de la Beca al Joven Bilingüe de la Cámara de Representante de P.R
+# Ley Núm. 48 de 29 de abril de 2008: Beca al Joven Bilingüe
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008048.htm>
-- Date: 2008-04-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2008-04-29; en vigor el 29 de abril de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924112408 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/48-2008.pdf>
+- Date: 2008-04-29 (fecha de aprobación: "Ley Núm. 48 de 29 de abril de 2008"; en vigor el 29 de abril de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
