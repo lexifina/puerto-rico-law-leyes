@@ -1,6 +1,6 @@
-# Ley Núm. 35 de 28 de junio de 1994: Para disponer que en todo hospital, público o privado, donde haya una sala de emergencia, salas de urgencia o de estabilización se preste atención médica a toda persona que esté sufriendo una condición de emergencia médica y a toda mujer que esté de parto, independientemente de que dichas personas p
+# Ley Núm. 35 de 28 de junio de 1994: Ley de los Derechos y Garantías de Asistencia en Hospitales en Casos de
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/6140/035S0180.doc/{C27E2E6E-A372-4FCB-9A4E-58055CB83210}.doc>
-- Date: 1994-06-28 (fecha de aprobación en el prontuario de leyes de SUTRA (06/28/1994); en vigor el 28 de junio de 1994)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015817 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Salud/35-1994/35-1994.pdf>
+- Date: 2008-05-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 62 de 15 de Mayo de 2008; fecha de aprobación de esa última enmienda (15 de mayo de 2008); ley original aprobada el 28 de junio de 1994; en vigor el 15 de mayo de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
