@@ -1,6 +1,6 @@
-# Ley Núm. 283 de 27 de septiembre de 2003: Ley para el Establecimiento de Centros de Cuido Diurno para Niños de Edad Pre-Escolar en todo Complejo de Vivienda Pública de nueva construcción que forme parte de la Administración de Vivienda Pública, en donde se utilicen Fondos Públicos, sean Estatales y/o Federales
+# Ley Núm. 283 de 27 de septiembre de 2003: Ley para el Establecimiento de Centros de Cuidado Diurno para Niños de Edad
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003283.htm>
-- Date: 2004-07-01 (cláusula de vigencia: "Esta Ley entrará en vigor a partir del 1 de julio de 2004. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; en vigor el 1 de julio de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602183959 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cuido/283-2003.pdf>
+- Date: 2008-05-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 25 de 19 de mayo de 2008; fecha de aprobación de esa última enmienda (19 de mayo de 2008); ley original aprobada el 27 de septiembre de 2003; en vigor el 19 de mayo de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
