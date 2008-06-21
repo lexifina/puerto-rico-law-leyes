@@ -1,6 +1,6 @@
-# Ley Núm. 76 de 25 de agosto de 2005: Ley del Fondo Especial de Incentivos de Barcos Cruceros en Puerto Rico
+# Ley Núm. 76 de 25 de agosto de 2005: Ley del Fondo Especial de Incentivos de Barcos Cruceros
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005076.htm>
-- Date: 2005-08-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, pero su implantación entrará en vigor el primero (lro.) de julio de 2005."; aprobada el 2005-08-25; en vigor el 25 de agosto de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230907051551 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/76-2005.pdf>
+- Date: 2008-06-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 99 de 21 de junio de 2008; fecha de aprobación de esa última enmienda (21 de junio de 2008); ley original aprobada el 25 de agosto de 2005; en vigor el 21 de junio de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
