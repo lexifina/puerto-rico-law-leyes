@@ -1,6 +1,6 @@
-# Ley Núm. 31 de 5 de abril de 2007: Ley para establecer que en todo anuncio de automóviles nuevos se incluirá en un tamaño no menor de una cuarta (1/4) parte, en proporción a la prominencia del nombre o precio del modelo, el rendimiento de millas por galón
+# Ley Núm. 31 de 5 de abril de 2007: Ley para la Publicación del Rendimiento de Millas por Galón en Todo Anuncio
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007031.htm>
-- Date: 2007-04-05 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 31 DE 5 DE ABRIL DE 2007"; en vigor el 5 de abril de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231001055441 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/31-2007.pdf>
+- Date: 2008-07-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 119 de 17 de julio de 2008; fecha de aprobación de esa última enmienda (17 de julio de 2008); ley original aprobada el 5 de abril de 2007; en vigor el 17 de julio de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
