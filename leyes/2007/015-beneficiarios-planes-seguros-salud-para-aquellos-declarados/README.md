@@ -1,6 +1,6 @@
-# Ley Núm. 15 de 27 de febrero de 2007: Ley de Beneficiarios en los Planes de Seguros de Salud para aquellos declarados incapaces cuya custodia, patria potestad o tutela haya sido concedida a los abuelos u otros familiares participantes
+# Ley Núm. 15 de 27 de febrero de 2007: Ley para Incluir como Beneficiarios de una Póliza Familiar de Seguros de Salud
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2007/lexl2007015.htm>
-- Date: 2007-02-27 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 15 DE 27 DE FEBRERO DE 2007"; en vigor el 27 de febrero de 2007)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606220703 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/15-2007.pdf>
+- Date: 2008-07-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 116 de 17 de julio de 2008; fecha de aprobación de esa última enmienda (17 de julio de 2008); ley original aprobada el 27 de febrero de 2007; en vigor el 17 de julio de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
