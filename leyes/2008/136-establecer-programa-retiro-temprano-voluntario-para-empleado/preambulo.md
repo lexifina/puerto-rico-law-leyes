@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 136 de 29 de julio de 2008
+
+Para establecer un Programa de Retiro Temprano Voluntario para los empleados del Departamento del Trabajo y Recursos Humanos; disponer los requisitos de edad y años de servicio necesarios para cualificar para este Programa; fijar el por ciento mínimo a utilizarse en el cómputo de la pensión de retiro; proveer para el pago del costo actuarial que asumirá el Departamento del Trabajo y Recursos Humanos; establecer el período de tiempo que tienen los empleados interesados para ejercer su decisión de acogerse al Programa de Retiro Voluntario Temprano; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Departamento del Trabajo y Recursos Humanos se creó mediante la Ley Núm. 15 de 14 de abril de 1931, según enmendada, conocida como “Ley Orgánica del Departamento del Trabajo”. El 25 de julio de 1952, al aprobarse la Constitución del Estado Libre Asociado de Puerto Rico, se reafirmó la existencia del Departamento del Trabajo. Mediante la Ley Núm. 100 de 23 de junio de 1977, se le re-denominó como el Departamento del Trabajo y Recursos Humanos, en adelante “el Departamento”. El Departamento es la agencia gubernamental con la encomienda de promover el bienestar de la clase trabajadora y las mejores condiciones de vida y trabajo, mediante el cumplimiento de la legislación protectora del trabajo y el mantenimiento de la paz laboral, a la vez que contribuye a combatir el desempleo, así como el discrimen en el empleo, y procura el desarrollo y la utilización óptima de los recursos humanos.
+
+Con una visión inspirada en el reconocimiento de la aportación a la gestión pública de sus empleados, en el año 2006 se suscribió el primer convenio colectivo en la historia del Departamento. Dicho Convenio Colectivo ha sido un modelo e instrumento facilitador para promover la política pública del Gobierno del Estado Libre Asociado de Puerto Rico en su esfuerzo de fomentar la productividad en el servicio público. A tono con esta visión, el Departamento propone adoptar un Programa de Retiro Temprano Voluntario para sus empleados que hayan prestado servicios al Gobierno del Estado Libre Asociado de Puerto Rico, por veinte (20) años o más.
+
+El Nuevo Modelo de Desarrollo Económico propone un sector gubernamental ágil, eficiente y, sobre todo, facilitador del desarrollo económico y social de Puerto Rico. Los programas de retiro temprano voluntario no sólo han demostrado ofrecer una excelente oportunidad para mejorar la eficiencia operacional en las agencias, sino que constituyen una medida para ayudar a aliviar la situación fiscal que enfrenta el Gobierno del Estado Libre Asociado de Puerto Rico. Asimismo, presentan una excelente alternativa de promover el desarrollo económico de los empleados que decidan acogerse a los mismos. Mediante este programa de retiro temprano voluntario, el Departamento se propone contribuir al desarrollo de una sociedad productiva y competitiva frente a los retos del mercado laboral del siglo XXI.
+
+Los empleados del Departamento que cumplan con todos los requisitos para cualificar para este beneficio, podrán retirarse digna y voluntariamente, y disfrutar de una pensión equivalente al setenta y cinco (75%) por ciento de su salario mensual.
+
+La implantación del Programa de Retiro Temprano Voluntario para los Empleados del Departamento aquí autorizado, se hará en estricto cumplimiento con todas las leyes aplicables, el convenio colectivo vigente y con el debido respeto al Principio de Mérito, así como con las disposiciones legales que prohíben el discrimen político, el discrimen por edad, y en atención a los derechos adquiridos, por legislación o reglamentación vigente, de los servidores públicos que trabajan en dicha entidad.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
