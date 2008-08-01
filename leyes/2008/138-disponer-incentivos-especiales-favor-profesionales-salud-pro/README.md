@@ -1,6 +1,6 @@
-# Ley Núm. 138 de 1 de agosto de 2008: Para disponer incentivos especiales a favor de los profesionales de la salud que proveen servicio público gratuito a las escuelas públicas
+# Ley Núm. 138 de 1 de agosto de 2008: Ley para Establecer el Programa de Incentivos para el Servicio Voluntario de los
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008138.htm>
-- Date: 2008-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2008-08-01; en vigor el 1 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607195638 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/138-2008.pdf>
+- Date: 2008-08-01 (fecha de aprobación: "Ley Núm. 138 de 1 de agosto de 2008"; en vigor el 1 de agosto de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
