@@ -1,6 +1,6 @@
-# Ley Núm. 140 de 9 de agosto de 2002: Para adoptar la Ley de Carta de Derechos del Ciudadano Ante la Obscenidad y la Pornografía Infantil
+# Ley Núm. 140 de 9 de agosto de 2002: Carta de Derechos del Ciudadano Ante la Obscenidad y la Pornografía Infantil
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002140.htm>
-- Date: 2002-08-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después su aprobación a los únicos efectos del Artículo 10 de la misma, y sus restantes disposiciones comenzarán a regir el 1ro de enero de 2003. Nota Importante: Esta ley es copia de la ley original cua"; aprobada el 2002-08-09; en vigor el 9 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607171721 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cartas%20de%20Derechos/140-2002.pdf>
+- Date: 2008-08-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 140 de 1 de agosto de 2008; fecha de aprobación de esa última enmienda (1 de agosto de 2008); ley original aprobada el 9 de agosto de 2002; en vigor el 1 de agosto de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
