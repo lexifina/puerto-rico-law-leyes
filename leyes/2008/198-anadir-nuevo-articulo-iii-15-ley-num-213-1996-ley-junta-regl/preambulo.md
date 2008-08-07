@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 198 DE 7 DE AGOSTO DE 2008
+
+Para añadir un nuevo Artículo III-15 a la Ley Núm. 213 de 12 de septiembre de 1996, según enmendada, a los fines de disponer que las compañías de telecomunicaciones o televisión por cable mantendrán una política de protección a la intimidad y la confidencialidad de información de sus usuarios y que no podrán exigir a un cliente que presente su tarjeta de Seguro Social original, ni que deje en posesión de la empresa una copia de la misma, como condición de procesar una transacción o solicitud de servicios, salvo en los casos que la ley así lo obligue expresamente; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Número de Seguro Social del ciudadano es una pieza de información que se usa con frecuencia en formas que no fueron previstas al crearse dicho programa. El Número de Seguro Social es, en su origen y propósito, un número de cuenta de contribuyente, diseñado para fines de transacciones del propio Seguro Social, transacciones contributivas y transacciones de beneficios laborales. Sin embargo, nunca fue diseñado como un número de identificación universal ni un número de cédula del ciudadano. No obstante, se hace uso frecuente del mismo como verificación de identidad, precisamente por poder hacerse referencia a listas de contribuyentes o de nóminas.
+
+Las leyes federales autorizan una serie de usos específicos del Número de Seguro Social, mas sin embargo está claramente establecido en la ley que el que se permita requerir el número para propósitos de verificar la identidad de una persona, no obstante, no significa que la tarjeta de seguro social, como tal, constituye una pieza de identificación exigible en ningún caso que no involucre la contratación para empleo.
+
+La Administración de Seguro Social, la Comisión Federal de Comercio y otras entidades gubernamentales y de la industria recomiendan a todas las empresas o agencias que usan o recogen números de seguro social a que no desplieguen dicho número de manera que esté a la vista casual del público y lo mantengan como dato confidencial para uso interno de referencia, tomando medidas de seguridad de información en todo momento; y que se considere ofrecer a la clientela números de identificación, caso o empleado distintos si no se involucran transacciones contributivas. No obstante, muchas entidades públicas y privadas no han acogido estas recomendaciones y continúan utilizando el número de Seguro Social como una forma de identificación cotidiana. Incluso, exigen al ciudadano que presente la tarjeta de seguro social o que deje una copia de la misma con su solicitud de servicios. Dado que para cualquier verificación de crédito se requiere sólo el número, el efecto es simplemente imponer al cliente que haga un trámite adicional y provea un documento que en su propia faz declara que no constituye una identificación legal
+
+Esta situación ha sido enfrentada por varios ciudadanos en su trato con empresas de telecomunicaciones o televisión por cable. Es absolutamente innecesario para que una de estas entidades procese una solicitud, tener una copia de la tarjeta, si tiene el número. Dado que en efecto la Ley de la Junta Reglamentadora de Telecomunicaciones no incluye un Artículo expresamente obligando a ofrecer una protección a la privacidad de los clientes, la Asamblea Legislativa de Puerto Rico estima prudente y necesario que se controle esta práctica.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
