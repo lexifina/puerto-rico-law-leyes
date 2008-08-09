@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 207 DE 9 DE AGOSTO DE 2008
+
+Para crear un fondo especial, denominado “Fondo Especial de la Junta de Relaciones del Trabajo de Puerto Rico”, bajo el Departamento de Hacienda y administrado por el Presidente de la Junta de Relaciones del Trabajo, a nutrirse del producto de las ventas de material informativo y adiestramientos, y de las multas administrativas por violaciones a la Ley Núm. 130 de 8 de mayo de 1945, según enmendada, conocida como “Ley de Relaciones del Trabajo de Puerto Rico”, con el propósito de sufragar los gastos operacionales y de funcionamiento de la Junta.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 130 de 8 de mayo de 1945, según enmendada, conocida como “Ley de Relaciones del Trabajo de Puerto Rico”, establece la política pública del Gobierno del Estado Libre Asociado de Puerto Rico de eliminar las causas de ciertas disputas obreras, fomentando las prácticas y procedimientos de la negociación colectiva y estableciendo una Junta de Relaciones del Trabajo que implante esa política de manera adecuada, eficaz e imparcial. Es la Junta de Relaciones del Trabajo la responsable de velar por el desarrollo de esa política, a la vez que garantiza y salvaguarda la paz industrial en nuestra sociedad en el ámbito de las relaciones obrero-patronales de las corporaciones públicas y el sector privado.
+
+Es sumamente importante que los ciudadanos estén informados de los objetivos de la Ley de Relaciones del Trabajo de Puerto Rico, por lo que la propia Ley dispone en su Artículo 4, la publicación de material informativo y adiestramientos dirigidos al público en general. Mediante la venta de estas publicaciones y los adiestramientos, impartidos al sector trabajador, se generan unos ingresos que muy bien pueden dirigirse a la promoción de los derechos de los empleados y patronos. Además, el Artículo 13 de la referida Ley Núm. 130 establece penalidades por incumplimiento de sus disposiciones, por lo que dichos recaudos pueden utilizarse para los propósitos antes expresados.
+
+La Junta de Relaciones del Trabajo, en aras de cumplir con sus deberes y funciones, incurre en gastos operacionales de naturaleza extraordinaria como lo son los gastos de modernización, mantenimiento de los sistemas de información y de base de datos, la contratación de servicios profesionales técnicos, de consultoría y de auditoría, o sea, todo aquello que asegura un efectivo trámite de expedientes, resolución de los casos e información acertada al ciudadano y a las agencias gubernamentales concernientes al manejo y situación de los mismos. Estos gastos son por concepto de servicios que presta la Junta a las instrumentalidades corporativas que poseen bienes pertenecientes al Estado Libre Asociado de Puerto Rico.
+
+Por tanto, esta Asamblea Legislativa entiende meritorio que se establezca un “Fondo Especial de la Junta de Relaciones del Trabajo de Puerto Rico”, bajo el Departamento de Hacienda y administrado por el Presidente de la Junta de Relaciones del Trabajo, a nutrirse del producto de las ventas de material informativo y adiestramientos y de las multas administrativas por violaciones a la Ley Núm. 130 de 8 de mayo de 1945, según enmendada, conocida como “Ley de Relaciones del Trabajo de Puerto Rico”, con el propósito de sufragar los gastos operacionales y de funcionamiento de la Junta.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
