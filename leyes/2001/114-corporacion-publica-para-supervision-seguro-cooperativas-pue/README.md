@@ -1,6 +1,6 @@
-# Ley Núm. 114 de 17 de agosto de 2001: Ley de la Corporación Pública para la Supervisión y Seguro de Cooperativas de Puerto Rico
+# Ley Núm. 114 de 17 de agosto de 2001: Ley de la Corporación Pública para la Supervisión y Seguro de Cooperativas de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001114.htm>
-- Date: 2001-08-17 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2001-08-17; en vigor el 17 de agosto de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 42
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507021316 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/114-2001/114-2001.pdf>
+- Date: 2008-08-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 247 de 10 de agosto de 2008; fecha de aprobación de esa última enmienda (10 de agosto de 2008); ley original aprobada el 17 de agosto de 2001; en vigor el 10 de agosto de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 43
