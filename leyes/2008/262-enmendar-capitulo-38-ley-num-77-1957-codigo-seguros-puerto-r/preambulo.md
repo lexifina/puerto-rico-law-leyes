@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 262 DE 13 DE AGOSTO DE 2008
+
+Para enmendar el Capítulo 38 de la Ley Núm. 77 de 19 de agosto de 1957, mejor conocida como el “Código de Seguros de Puerto Rico”, el cual comprende las disposiciones que rigen a la Asociación de Garantías de Seguros Misceláneos de Puerto Rico (la “Asociación”), con el propósito de establecer claramente el límite de responsabilidad de la Asociación con respecto a las reclamaciones cubiertas por ésta y, para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Capítulo 38 del Código de Seguros de Puerto Rico (el “Código de Seguros”) comprende las disposiciones que rigen a la Asociación de Garantía de Seguros Misceláneos de Puerto Rico (la “Asociación”). El mismo fue incorporado al Código de Seguros mediante la adopción de la Ley Núm. 134 de 23 de julio de 1974. Posteriormente, dicho Capítulo fue derogado adoptándose uno nuevo, mediante la aprobación de la Ley Núm. 72 de 17 de agosto de 1991. En la adopción de ambas leyes sirvió como base la Ley Modelo que a esos efectos había aprobado la Asociación Nacional de Comisionados de Seguros (“NAIC”, por sus siglas en inglés).
+
+El propósito del Capítulo 38 es disponer de un mecanismo para el pago de reclamaciones cubiertas bajo determinadas pólizas de seguro con el fin de evitar excesivas dilaciones en el pago, evitar pérdidas financieras a los reclamantes o tenedores de pólizas como resultado de la insolvencia de un asegurador, ayudar a detectar y prevenir la insolvencia de aseguradores, y establecer una asociación que distribuya el costo de esta protección entre los aseguradores mediante la imposición de derramas. Como parte del mecanismo allí dispuesto, el Capítulo 38 define lo que es una reclamación cubierta y establece el límite de la obligación de la Asociación con respecto a dichas reclamaciones.
+
+No obstante lo dispuesto en el Capítulo 38 del Código de Seguros sobre la obligación de la Asociación en cuanto al pago de reclamaciones, la redacción del Artículo 38.080 no es clara en cuanto al alcance de dicha obligación. Así lo dispuso el Tribunal Supremo de Puerto Rico al resolver el caso de Montañez López y otros v. Universidad de Puerto Rico y otros, 2002 TSPR 33.
+
+Basados en lo anteriormente expuesto, esta Asamblea Legislativa entiende que es necesario enmendar el Capítulo 38 del Código de Seguros para establecer claramente el límite de responsabilidad de la Asociación con respecto a las reclamaciones cubiertas por ésta. Así también con esta enmienda se coloca a los asegurados y reclamantes de Puerto Rico en similares condiciones a los reclamantes y asegurados de otras jurisdicciones con respecto a un mismo asegurador en liquidación. Además, al aclararse el alcance de la obligación de la Asociación contribuye a aumentar la confianza del público en la industria de seguros. Ello así, ya que al conocerse que existe una entidad que cubrirá en gran parte las reclamaciones de los aseguradores insolventes, el público continuará auspiciando la industria de seguros mediante la compra de productos de seguros para proteger sus bienes y su familia.
+
+Por último, esta Asamblea Legislativa entiende necesario que se elimine la discreción que actualmente provee la Ley a la Junta de Directores de la Asociación para que ésta haga recomendaciones al Comisionado de Seguros dirigidas a detectar y prevenir insolvencias de aseguradores. Consideramos pues, que dicha Junta de Directores, cuyos miembros son todos parte de la industria de seguros, deben tener la obligación de participar activamente en la búsqueda de mecanismos para la detección temprana de condiciones en un asegurador que pudieran dar margen a su insolvencia. En la medida en que se eviten más insolvencias de aseguradores más confianza tendrá el público consumidor de seguros en todos los componentes de la industria de seguros lo que redundará en beneficio del crecimiento de dicha industria.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
