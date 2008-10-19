@@ -1,6 +1,6 @@
-# Ley Núm. 227 de 9 de agosto de 2008: Ley Para designar el área natural Punta Cucharas del Municipio de Ponce como área de Reserva Natural del ELA
+# Ley Núm. 227 de 19 de octubre de 2008: Ley de la Reserva Natural de Punta Las Cucharas en el Municipio de Ponce
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008227.htm>
-- Date: 2008-08-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2008-08-09; en vigor el 9 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603122918 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/PatriNatural/227-2008.pdf>
+- Date: 2008-10-19 (fecha de aprobación: "Ley Núm. 227 de 19 de octubre de 2008"; en vigor el 19 de octubre de 2008)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
