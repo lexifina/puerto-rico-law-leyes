@@ -1,6 +1,6 @@
-# Ley Núm. 152 de 10 de agosto de 2002: Para establecer que será deber ministerial del Gobernador velar por que en las tres ramas de gobierno, se utilice el nombre oficial de Estado Libre Asociado de Puerto Rico
+# Ley Núm. 152 de 10 de agosto de 2002: Estado Libre Asociado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002152.htm>
-- Date: 2002-08-10 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores a esta."; aprobada el 2002-08-10; en vigor el 10 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606192449 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/152-2002.pdf>
+- Date: 2009-05-06 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 16 de 6 de mayo de 2009; fecha de aprobación de esa última enmienda (6 de mayo de 2009); ley original aprobada el 10 de agosto de 2002; en vigor el 6 de mayo de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
