@@ -1,6 +1,6 @@
-# Ley Núm. 250 de 15 de agosto de 1999: Para instituir el Programa “Adopte una Playa”
+# Ley Núm. 250 de 15 de agosto de 1999: Adopte una Playa
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99250.htm>
-- Date: 1999-08-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-08-15; en vigor el 15 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225344 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/250-1999.pdf>
+- Date: 2009-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 34 de 1 de julio de 2009; fecha de aprobación de esa última enmienda (1 de julio de 2009); ley original aprobada el 15 de agosto de 1999; en vigor el 1 de julio de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
