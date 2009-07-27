@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+Ley Núm. 44 de 27 de julio de 2009
+
+Para añadir un párrafo al Artículo 16 y al Artículo 17 de la Ley Núm. 116 de 22 de junio de 1974, según enmendada, conocida como la “Ley Orgánica de la Administración de Corrección” a los fines de disponer en lo referente a la bonificación por buena conducta, trabajo y estudios de confinados con sentencias de noventa y nueve (99) años.
+
+EXPOSICION DE MOTIVOS
+
+La Sección 19 del Artículo VI de la Constitución del Estado Libre Asociado de Puerto Rico declara como política publica la necesidad de darle prioridad al tratamiento diferenciado e individualizado de las personas que entran en el sistema correccional, para maximizar la probabilidad de rehabilitación y viabilizar su pronta reintegración al núcleo familiar y a la comunidad, como un ciudadano productivo y respetuoso de la ley. Para cumplir con dicho propósito es que fue creada, en el 1974, la Administración de Corrección.
+
+El sistema correccional puertorriqueño ha adoptado conceptos penológicos que ayudan a los procesos de rehabilitación del delincuente, entre ellos: los programas tradicionales de libertad bajo palabra y bonificación por buena conducta, trabajo y estudio, programas innovadores como la supervisión electrónica, los programas de desvío, y otras alternativas a la pena privativa de la libertad.
+
+La bonificación por buena conducta, trabajo y estudios ha sido un componente fundamental en el desarrollo de los sistemas penales en Puerto Rico, los Estados Unidos de América y otras partes del mundo. La bonificación ha sido reglamentada por la Administración de Corrección, quien estableció los parámetros para la concesión de este importante privilegio en la vida institucional correccional. Se concede a aquellos confinados que trabajan en los talleres, en los programas de artesanía, y en brigadas de mantenimiento en la libre comunidad, los que logran metas educativas y reciben terapias contra la adicción y el alcohol, para los que laboran en programas agrícolas, para los que participan de “Aprendiendo a Vivir sin Violencia”; y para aquéllos que participan en los programas de supervisión electrónica.
+
+Los confinados que conocen las ventajas que ofrece la bonificación se transforman positivamente y comienzan un proceso de cambios de actitudes que los ayuda a mantener su mente ocupada, les brinda esperanza y los mantiene enfocados en lograr metas y objetivos alcanzables.
+
+La Ley Núm. 27 de 20 de julio de 1989, enmendó la Ley de la Administración de Corrección, para excluir taxativamente a los confinados sentenciados a pena de reclusión de noventa y nueve (99) años de los beneficios de las bonificaciones. Sin embargo, la Administración de Corrección no le está computando las bonificaciones a un grupo de confinados con sentencias de noventa y nueve (99) años dictadas antes de la aprobación de la enmienda de 1989. Un grupo de estos confinados se encuentran en un limbo jurídico, ya que reclaman el derecho a recibir esta bonificación, fundamentando su reclamo en la Constitución del Estado Libre Asociado de Puerto Rico, la cual en su Sección 12 del Artículo 2, dispone que no se aprobarán leyes ex post facto y en los principios penales vigentes en Puerto Rico, que disponen que las leyes penales no tendrán efecto retroactivo, salvo en cuanto favorezcan a la persona imputada de delito.
+
+El número de confinados afectados por esta legislación es relativamente pequeño. Sin embargo, el no adjudicar la referida bonificación afecta notablemente la vida de estos seres humanos. Hay que señalar que los tribunales se han expresado favorablemente a favor de los confinados a los cuales no se le ha adjudicado la bonificación, pero la Administración de Corrección mantiene una política pública, de no conceder estas bonificaciones, ignorando los problemas constitucionales y legales que presentan dicha postura.
+
+Esta Asamblea Legislativa tiene el deber y la responsabilidad de evitar que se cometan injusticias, especialmente si se trata de un grupo de seres humanos, que si bien es cierto que han cometido faltas, a través del tiempo en reclusión han logrado cambiar de manera positiva y contundente, siendo modelos de rehabilitación que han sido reconocidos, tanto por sus custodios como por el personal correccional. Por tal razón, por la presente se enmienda la ley que creó la Administración de Corrección para clarificar este aspecto. La otorgación de la bonificación no será una automática y será concedida cumpliendo con los criterios de evaluación que establezca la Administración de Corrección.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
