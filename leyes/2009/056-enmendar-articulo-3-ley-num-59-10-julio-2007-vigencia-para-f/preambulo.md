@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NÚM. 56 DE 4 DE AGOSTO DE 2009
+
+Para enmendar el Artículo 3 de la Ley Núm. 59 de 10 de julio de 2007, según enmendada a los fines de realizar enmiendas técnicas con respecto a la efectividad del pago que por virtud de las disposiciones de dicha ley correspondían a la Rama Judicial para el Año Fiscal 2007-2008, que no fueron asignadas mediante las Resoluciones Conjuntas del Presupuesto de ese año fiscal.
+
+EXPOSICION DE MOTIVOS
+
+Mediante la aprobación de la Ley Núm. 59 de 10 de julio de 2007 se reconoció que los ingresos derivados de los recaudos del Impuesto Sobre Ventas y Uso, salvo las porciones de dicho impuesto destinadas a los municipios, debían considerarse dentro de la base a la que se aplica la fórmula reconocida por Ley para el cómputo del presupuesto de la Rama Judicial.
+
+Posteriormente, se enmendó dicha Ley con el propósito de disponer el pago a partir de los Años Fiscales 2008-2009, 2009-2010, 2010-2011 y 2011-2012, de los ingresos dejados de recibir. Esta Ley dispuso que inicialmente se haría una asignación por la cantidad de tres millones doscientos mil (3,200,000) dólares en el año fiscal 2008-2009, los cuales provendrían de emisiones de bonos de la Autoridad para el Financiamiento de la Infraestructura y los restantes nueve millones doscientos cuarenta y cinco mil cuatrocientos cuarenta (9,245,440) dólares, se consignarían en partes iguales, a razón de tres millones, ochenta y un mil, ochocientos trece (3,081,813) dólares anuales, en el presupuesto de los Años Fiscales 2009-2010, 2010-2011 y 2011-2012.
+
+Esta pieza legislativa propone una enmienda técnica a los fines de aclarar que los restantes nueve millones doscientos cuarenta y cinco mil cuatrocientos cuarenta (9,245,440) dólares correspondientes a los años fiscales 2009-2010, 2010-2011 y 2011-2012, serán pospuestos y se consignarían en partes iguales, a razón de tres millones, ochenta y un mil, ochocientos trece (3,081,813) dólares anuales, en el presupuesto de los Años Fiscales 2012-2013, 2013-2014 y 2014-2015.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
