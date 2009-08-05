@@ -1,6 +1,6 @@
-# Ley Núm. 143 de 1 de agosto de 2008: Ley del Buen Samaritano de los colaboradores en una construcción afectada por un desastre natural
+# Ley Núm. 143 de 1 de agosto de 2008: Ley del Buen Samaritano de los Colaboradores en una Construcción Afectada
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008143.htm>
-- Date: 2008-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2008-08-01; en vigor el 1 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430201609 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/143-2008.pdf>
+- Date: 2009-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 61 de 5 de agosto de 2009; fecha de aprobación de esa última enmienda (5 de agosto de 2009); ley original aprobada el 1 de agosto de 2008; en vigor el 5 de agosto de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
