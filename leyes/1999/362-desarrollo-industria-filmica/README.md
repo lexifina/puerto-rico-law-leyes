@@ -1,6 +1,6 @@
 # Ley Núm. 362 de 24 de diciembre de 1999: Ley para el Desarrollo de la Industria Fílmica
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99362.htm>
-- Date: 1999-12-24 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación y se mantendrá un vigor por un término de diez (10) años. No obstante, las imposiciones contributivas y licencias provistas por esta Ley permanecerán en vigor durante el término e"; aprobada el 1999-12-24; en vigor el 24 de diciembre de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015716 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/362-1999.pdf>
+- Date: 2009-08-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 81 de 19 de Agosto de 2009; fecha de aprobación de esa última enmienda (19 de agosto de 2009); ley original aprobada el 24 de diciembre de 1999; en vigor el 19 de agosto de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 26
