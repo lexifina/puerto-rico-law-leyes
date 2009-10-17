@@ -1,6 +1,6 @@
-# Ley Núm. 284 de 15 de septiembre de 2004: Para crear la “Ley del Corredor Industrial del Norte”, a los fines de crear la política pública del Estado Libre Asociado de Puerto Rico, para el desarrollo industrial de la región norte de Puerto Rico, definir los municipios participantes, crear una Corporación Especial de Desarrollo.
+# Ley Núm. 284 de 15 de septiembre de 2004: Ley del Corredor Industrial del Norte
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{A5F04F26-ABD8-444A-B899-6B60598F749D}.doc>
-- Date: 2004-09-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-09-15; en vigor el 15 de septiembre de 2004)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231003194140 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/284-2004.pdf>
+- Date: 2009-10-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 122 de 17 de octubre de 2009; fecha de aprobación de esa última enmienda (17 de octubre de 2009); ley original aprobada el 15 de septiembre de 2004; en vigor el 17 de octubre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
