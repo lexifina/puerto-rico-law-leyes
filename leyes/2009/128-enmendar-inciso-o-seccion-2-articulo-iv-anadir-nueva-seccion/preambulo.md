@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 128 DE 20 DE OCTUBRE DE 2009
+
+Para enmendar el inciso (o) de la Sección 2, Artículo IV y añadir una nueva Sección 2 al Artículo VII de la Ley Núm. 72 de 7 de septiembre de 1993, según enmendada, conocida como la “Ley de la Administración de Seguros de Salud de Puerto Rico”, a los fines de requerir que todo asegurador que contrate con la Administración de Seguros de Salud de Puerto Rico (ASES), remita mensualmente a dicha corporación pública un informe que incluya datos estadísticos detallados recopilados por el asegurador.
+
+EXPOSICION DE MOTIVOS
+
+Con la aprobación de la Ley Núm. 72 de 7 de septiembre de 1993, conocida como “Ley de la Administración de Seguros de Salud de Puerto Rico” (ASES), el Estado Libre Asociado de Puerto Rico privatizó los servicios de salud mediante el pago de una prima a un asegurador. Al interponer a los aseguradores como mediadores entre los proveedores de servicios de salud y los pacientes, se trastocó la relación médico-paciente reforzando la necesidad de fiscalizar a las aseguradoras, a fin de garantizar un sistema de “cuidado dirigido” eficiente y viable económicamente. Para asegurar un rol fiscalizador la Ley Núm. 72, supra, dispuso que la ASES “ordenará a aseguradores y proveedores que suministren la información que la Administración estime necesaria para darle seguimiento al firme cumplimiento de esta Ley, documentar los servicios prestados en programas categóricos subvencionados por el gobierno federal que hayan sido delegados, y documentar la relación de sus asegurados, reclamaciones de pagos, e informes estadísticos y financieros pertinentes”. La recopilación de la data estadística y actuarial conforme al artículo antes citado permite la evaluación eficiente del sistema de salud público y la formulación responsable de un plan de salud poblacional a largo plazo.
+
+A pesar de la importancia de la información estadística sobre el perfil de los pacientes médico-indigentes, la Ley Núm. 72, supra, no contiene una definición precisa de los informes estadísticos a ser presentados por las aseguradoras a la ASES.
+
+Al presente Puerto Rico carece de una base de datos estadísticos sobre la salud de sus ciudadanos. Es menester garantizar en manos del gobierno y la ciudadanía aquella información que contribuya a proponer política pública responsable, se hace necesario exigir a las aseguradoras e instituciones hospitalarias, que sometan a la Administración de Seguros de Salud de Puerto Rico los datos estadísticos certeros y periódicos, recopilados mediante su participación en la “Reforma de Salud” del gobierno.
+
+Proveer para el mejoramiento de los servicios que se les brindan a los ciudadanos es parte del quehacer diario del Departamento de Salud. Sin una base estadística real y efectiva este Departamento se encuentra en la difícil situación de establecer política pública en cuanto a la salud de nuestra ciudadanía sin un conocimiento apoyado por estadísticas confiables. La presente medida persigue establecer unos indicadores mínimos a ser exigidos por la Administración de Seguros de Salud de Puerto Rico como parte de los informes estadísticos que las compañías aseguradoras deberán proveer a dicha agencia gubernamental.
+
+Entre los indicadores más importantes se encuentran los datos estadísticos en relación a la vacunación de niños y adolescentes, enfermedades sexualmente transmitidas, cuidado pre y postnatal, todo tipo de cáncer, salud mental, adicción a drogas, nicotina y alcohol, hipertensión, diabetes y asma, entre otros. Además es necesario el obtener datos estadísticos sobre la medicación en Puerto Rico, el acceso a centros de cuidado preventivo, ambulatorio y primario, y la razón de las visitas de pacientes a estos centros de cuidado, entre otros datos.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO
