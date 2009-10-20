@@ -1,6 +1,6 @@
-# Ley Núm. 129 de 20 de octubre de 2009: Ley para reafirma la política pública al efecto de que los terrenos conocidos como “Finca San Patricio” y “Monte San Patricio”, ubicados en el Sector Caparra Heights, del Barrio Gobernador Piñero del Municipio de San Juan
+# Ley Núm. 129 de 20 de octubre de 2009: Ley del Bosque San Patricio
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009129.htm>
-- Date: 2009-10-20 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2009-10-20; en vigor el 20 de octubre de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250419060057 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/129-2009.pdf>
+- Date: 2009-10-20 (fecha de aprobación: "Ley Núm. 129 de 20 de octubre de 2009"; en vigor el 20 de octubre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
