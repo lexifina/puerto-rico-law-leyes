@@ -1,6 +1,6 @@
-# Ley Núm. 174 de 16 de diciembre de 2009: Ley de la Unidad Especializada del Impuesto de Ventas y Uso y del Cobro de Deudas Pendientes en el Departamento de Hacienda
+# Ley Núm. 174 de 16 de diciembre de 2009: Ley de la Unidad Especializada del Impuesto de Ventas y Uso y del Cobro de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009174.htm>
-- Date: 2009-12-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2009-12-16; en vigor el 16 de diciembre de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507021534 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Contribuciones/174-2009/174-2009.pdf>
+- Date: 2009-12-16 (fecha de aprobación: "Ley Núm. 174 de 16 de diciembre de 2009"; en vigor el 16 de diciembre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
