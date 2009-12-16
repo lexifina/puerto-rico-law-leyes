@@ -1,0 +1,45 @@
+# Título y exposición de motivos
+
+LEY núM. 170 DE 16 DE DICIEMBRE DE 2009
+
+Para enmendar los Artículos 3, 5, 8 y 16 de la Ley Núm. 10 de 18 de junio de 1970, según enmendada, conocida como la “Ley de la Compañía de Turismo de Puerto Rico”, a los fines de cambiar la estructura y composición de la Junta de Directores de la Compañía de Turismo, permitirle a la Compañía de Turismo requerirle a sus hospederías endosadas que suministren información estadística necesaria y reglamentar, investigar, intervenir e imponer multas en toda actividad relacionada al turismo náutico, flexibilizar la promoción de adiestramiento a nuestros ciudadanos mediante escuelas hoteleras y de turismo a nivel vocacional y/o especializado, flexibilizar los procesos de vistas públicas en los procesos de reglamentación, reenumerar sus artículos correctamente, aclarar disposiciones; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La industria del turismo es una de las actividades económicas más grandes del mundo. Los adelantos en los métodos de transporte y en las comunicaciones han estimulado y facilitado el que las personas puedan viajar y conocer otros países y las atracciones que ofrecen. Cada país, en mayor o menor grado, compite por atraer al turista en lo que se ha convertido en una verdadera competencia global.
+
+La industria turística es muy dinámica y está en constante evolución. Para competir efectivamente, los países necesitan estar a la vanguardia del cambio, hacer un esfuerzo continuo por desarrollar y mejorar su producto y proveer un clima de inversión que atraiga el capital necesario para crear y mantener una industria fuerte y estable. Para tener éxito en esta competencia global es necesario contar con los organismos gubernamentales con las facultades y poderes necesarios para abrir el mercado y enfrentar los retos que conlleva ser un destino turístico de clase mundial.
+
+Puerto Rico fue uno de los primeros destinos en el Caribe en reconocer el potencial del turismo como motor de desarrollo económico. Por ende, se creó la Compañía de Turismo de Puerto Rico para principios de la década de los setentas, mediante la Ley Núm. 10 de 18 de junio de 1970, según enmendada, como una agencia especializada y dedicada a la misión de fomentar el turismo.
+
+En sus comienzos, la Compañía de Turismo fungía como una agencia de mercadeo y promoción de Puerto Rico como destino turístico. La responsabilidad por el desarrollo de instalaciones turísticas permaneció en la Compañía de Fomento Industrial e inclusive los incentivos turísticos formaban parte de las leyes de incentivos industriales.
+
+Esta división de responsabilidades y falta de visión integrada resultó en una etapa de poco crecimiento de la industria, en el cierre de varios hoteles y el abandono de la Isla por parte de grandes cadenas hoteleras mientras que otros destinos en el Caribe, México y Centroamérica experimentaban tasas de crecimiento saludables en sus industrias turísticas.
+
+La política pública del Gobierno de Puerto Rico comenzó a cambiar, en la medida en que el Estado iba reconociendo la importancia del turismo como fuente de empleos en diversos sectores de la economía. Es entonces que se le transfieren las actividades y activos turísticos de la Compañía de Fomento Industrial a la Compañía de Turismo y, además, se le encomendó la tarea de promover el desarrollo de instalaciones turísticas con miras a convertir a Puerto Rico en un destino competitivo a nivel mundial.
+
+En 1993, se aprobó la Ley de Desarrollo Turístico que provee poderosos incentivos a la inversión y operación de actividades turísticas en Puerto Rico. Además, se creó el Fondo para el Desarrollo del Turismo, bajo la sombrilla del Banco Gubernamental de Fomento para Puerto Rico, para de esa manera facilitar el financiamiento del desarrollo de instalaciones turísticas. De igual forma, se aprobó la Ley de Multipropiedad y Clubes Vacacionales, creando el marco legal para el desarrollo de este segmento tan importante de la industria.
+
+Todas estas medidas eran de vanguardia y la envidia de otros destinos competidores que trataron sin éxito de copiar el modelo de Puerto Rico.
+
+Desde ese entonces, la industria turística ha seguido su evolución a pasos acelerados. A partir del 1993, se han creado productos y conceptos nuevos. El mercado se ha segmentado al punto en que hay sectores altamente especializados tales, como el segmento de la salud o "wellness", los “resorts" urbanos, el ecoturismo, el agroturismo, deportivo, los espectáculos y las convenciones, entre otros. Ha habido consolidación de grandes compañías hoteleras y también se ha desatado una ola de marcas nuevas buscando capturar segmentos particulares. Además, se han creado compañías hoteleras nuevas, particularmente en el mercado de lujo o cinco estrellas, que buscan atraer al mercado afluente.
+
+Finalmente, gracias a los programas de incentivos y financiamiento, se desarrollaron múltiples instalaciones turísticas en la Isla y las grandes cadenas hoteleras volvieron a ver a Puerto Rico como un destino de inversión atractivo, invirtiendo billones de dólares en instalaciones turísticas y sus complementos. El resultado de todo esto es una industria en pleno crecimiento a nivel internacional.
+
+Por consiguiente, para competir efectivamente, Puerto Rico necesita dotar a la Compañía de Turismo con las facultades y poderes necesarios para cumplir cabalmente con su misión de ser la promotora de la industria turística en todas sus vertientes y modalidades. Esto requiere que sus procesos y toma de decisiones institucionales sean ágiles y eficientes, proveyendo certeza en su desempeño y gestión.
+
+La Junta de Directores de la Compañía es responsable de aprobar su política pública, programas e inversiones y delegar en el Director Ejecutivo la tarea de implantar las directrices y decisiones de la misma. La composición de la Junta ha ido cambiando al punto en que cuenta con once (11) miembros que tienen que cumplir con ciertas calificaciones sumamente específicas y rígidas.
+
+El resultado es una Junta numerosa compuesta por personas que vienen de la propia industria, pero que en ocasiones pueden tener conflictos de interés. Además, se ha dado la situación de falta de quórum, lo que demora la toma de decisiones y crea incertidumbre en la industria. Puerto Rico no se puede dar el lujo de perder inversión, mercado y empleos por asuntos procesales de fácil solución. Es por ello, que resulta imperativo adaptar la composición y funcionamiento de la Junta de Directores a los nuevos retos que enfrenta la Compañía, para de esa manera garantizar que los procesos sean ágiles, transparentes y coordinados con la política pública y visión del Estado.
+
+Por tanto, esta medida pretende enmendar la Ley de la Compañía de Turismo, para disponer que la Junta se compondrá de siete (7) miembros, incluyendo al Secretario de Desarrollo, como Presidente de la Junta de Directores, y seis (6) ciudadanos particulares nombrados por el Gobernador con el consejo y consentimiento del Senado.
+
+De igual forma, este proyecto de ley busca enmendar el Artículo 8 de la Ley, antes señalada, para atemperar el proceso de vistas públicas a lo establecido en la Ley de Procedimiento Administrativo Uniforme de Puerto Rico, Ley Núm. 170 de 12 de agosto de 1988, según enmendada, y a la práctica común de las agencias e instrumentalidades del Gobierno de Puerto Rico.
+
+Además, la medida busca enmendar el Artículo 6 de la Ley, para así estimular el desarrollo de establecimientos de escuelas hoteleras y de turismo, vocacionales y/o especializadas, que se dediquen a promover el adiestramiento y readiestramiento de los recursos humanos en la industria turística de Puerto Rico. Esta enmienda es a fin con la política pública de esta Administración de mejorar la calidad de los servicios que ofrecemos y de crear conciencia sobre la importancia de la actividad turística en la Isla.
+
+Por otra parte, este proyecto de ley otorga a la Compañía la potestad de reglamentar el nuevo sector, conocido como “turismo náutico”, así como también de establecer parámetros de calidad para los ofrecimientos de este tipo de actividad turística a nuestros visitantes y los servicios a proveerse a las embarcaciones de turismo náutico, las cuales incluyen a los mega yates. Con esto se busca establecer unos parámetros de calidad que garanticen a los visitantes, navegantes y dueños de embarcaciones, una experiencia de calidad y consistencia que ayudará a posicionar a Puerto Rico entre los destinos idóneos para las actividades de turismo náutico. Ciertamente, Puerto Rico es un destino ideal por sus características y localización en el Caribe y, por tanto, debe participar y competir con nuestras islas vecinas en este sector del turismo que se encuentra en constante crecimiento.
+
+Aprobada esta medida y firmada por el Gobernador, se habrá logrado poner a la Compañía de Turismo en posición de enfrentar con éxito el gran reto de desarrollar la industria del turismo para beneficio de todos los puertorriqueños.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
