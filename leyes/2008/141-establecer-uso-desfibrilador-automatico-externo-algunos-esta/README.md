@@ -1,6 +1,6 @@
-# Ley Núm. 141 de 1 de agosto de 2008: Ley para establecer el uso del Desfibrilador Automático Externo en algunos establecimientos privados que atienden al público
+# Ley Núm. 141 de 1 de agosto de 2008: Ley del Desfibrilador Automático Externo en Establecimientos Privados que
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008141.htm>
-- Date: 2008-08-01 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 141 de 1 de agosto de 2008"; en vigor el 1 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260430194327 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/141-2008.pdf>
+- Date: 2009-12-23 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 196 de 23 de diciembre de 2009; fecha de aprobación de esa última enmienda (23 de diciembre de 2009); ley original aprobada el 1 de agosto de 2008; en vigor el 23 de diciembre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
