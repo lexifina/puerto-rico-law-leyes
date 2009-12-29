@@ -1,6 +1,6 @@
-# Ley Núm. 203 de 29 de diciembre de 2009: Ley para crear la Ruta Artesanal de Puerto Rico
+# Ley Núm. 203 de 29 de diciembre de 2009: Ruta Artesanal de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009203.htm>
-- Date: 2009-12-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2009-12-29; en vigor el 29 de diciembre de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507015912 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/203-2009/203-2009.pdf>
+- Date: 2009-12-29 (fecha de aprobación: "Ley Núm. 203 de 29 de diciembre de 2009"; en vigor el 29 de diciembre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
