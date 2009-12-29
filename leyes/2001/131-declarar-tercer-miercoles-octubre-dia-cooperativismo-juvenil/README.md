@@ -1,6 +1,6 @@
-# Ley Núm. 131 de 15 de septiembre de 2001: Declarar el tercer Miércoles de octubre día del Cooperativismo Juvenil
+# Ley Núm. 131 de 15 de septiembre de 2001: Día del Cooperativismo Juvenil
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001131.htm>
-- Date: 2001-09-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-09-15; en vigor el 15 de septiembre de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 4
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608022624 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/131-2001.pdf>
+- Date: 2009-12-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 204 de 29 de diciembre de 2009; fecha de aprobación de esa última enmienda (29 de diciembre de 2009); ley original aprobada el 15 de septiembre de 2001; en vigor el 29 de diciembre de 2009)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
