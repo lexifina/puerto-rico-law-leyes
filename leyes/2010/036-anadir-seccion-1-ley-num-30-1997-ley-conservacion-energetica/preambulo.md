@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 36 DE 26 DE MARZO DE 2010
+
+Para añadir la Sección 1-A a la Ley Núm. 30 de 2 de julio de 1997, conocida como “Ley de Conservación Energética”, con el propósito de establecer como política pública preferencial, la adquisición por toda agencia, dependencia, organismo, oficina, instrumentalidad y municipios del Estado Libre Asociado de Puerto Rico, de vehículos híbridos o que funcionan con métodos alternos a combustibles fósiles, tales como electricidad, energía solar, hidrógeno y gasolina de forma combinada.
+
+EXPOSICION DE MOTIVOS
+
+La Constitución del Estado Libre Asociado de Puerto Rico establece en su Artículo VI Sección 19, que será política pública del gobierno la más eficaz conservación de sus recursos naturales, así como el mayor desarrollo y aprovechamiento de los mismos para el beneficio general de la comunidad. Cumpliendo con este mandato constitucional, la Ley Núm. 30 de 2 de julio de 1997, ordenó al Departamento de Recursos Naturales y Ambientales y a la Administración de Servicios Generales, que revisaran la reglamentación vigente de conservación de energía, para establecer una política preferencial de compra de equipos y enseres de alta eficiencia energética, aplicable a toda las dependencias del gobierno. Después de más de una década de su vigencia, esta Asamblea Legislativa considera necesario implantar guías específicas en relación a la adquisición de vehículos por parte del gobierno, a fin de cumplir con uno de los objetivos fundamentales de esa Ley.
+
+Las dependencias del gobierno de Puerto Rico y sus municipios, periódicamente adquieren una cantidad importante de vehículos de motor para uso oficial. Ante esa realidad, la Asamblea Legislativa de Puerto Rico considera necesario adoptar una política pública firme, de preferencia a las compras de vehículos híbridos o aquellos que funcionan con métodos alternos a combustibles fósiles, tales como electricidad, energía solar, hidrógeno y gasolina de forma combinada.
+
+Se denomina coche híbrido o vehículo eléctrico híbrido, a un vehículo en el cual la energía eléctrica que lo impulsa proviene de baterías y, alternativamente, de un motor de combustión interna que mueve un generador. En el diseño de un automóvil híbrido, el motor térmico es la fuente de energía que se utiliza como última opción, y se dispone un sistema electrónico para determinar qué motor usar y cuándo hacerlo.
+
+En el caso de vehículos híbridos gasolina-eléctricos, cuando el motor de combustión interna funciona, lo hace con su máxima eficiencia. Si se genera más energía de la necesaria, el motor eléctrico se usa como generador y carga las baterías del sistema. En otras situaciones, funciona sólo el motor eléctrico, alimentándose de la energía guardada en la batería. En algunos de éstos es posible recuperar la energía cinética al frenar, convirtiéndola en energía eléctrica. La combinación de un motor de combustión operando siempre a su máxima eficiencia, y la recuperación de energía del frenado, hace que estos vehículos alcancen mejores rendimientos que los vehículos convencionales.
+
+Esta Asamblea Legislativa considera que es preciso adoptar estrategias que redunden en una preservación de nuestros recursos naturales y económicos. Mediante la adopción de la política de compra preferencial que se establece en esta Ley, el gobierno estará contribuyendo activamente a mejorar nuestro ambiente, a la vez que promueve el ahorro en la compra de gasolina y otros suministros, cuyos costos son mucho más altos para vehículos tradicionales. De este modo, contribuimos al bienestar general de ésta y futuras generaciones, preservando los encantos naturales que distinguen a nuestra Isla y aumentando la calidad de vida de sus habitantes.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
