@@ -1,6 +1,6 @@
-# Ley Núm. 37 de 26 de marzo de 2010: Para establecer el mes de febrero de cada año como el Mes para la Prevención de Quemaduras y Niños Quemados
+# Ley Núm. 37 de 26 de marzo de 2010: Mes para la Prevención de Quemaduras y Niños Quemados
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010037.htm>
-- Date: 2010-03-26 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Notas al calce [1] Departamento de Salud de Puerto Rico, División Madres, Niños y Adolescentes, 2005. Las Lesiones No Intencionales: Epidemia Contemporánea. Puerto Rico 2005, p"; aprobada el 2010-03-26; en vigor el 26 de marzo de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220805093424 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/37-2010.pdf>
+- Date: 2010-03-26 (fecha de aprobación: "Ley Núm. 37 de 26 de marzo de 2010"; en vigor el 26 de marzo de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
