@@ -1,6 +1,6 @@
-# Ley Núm. 53 de 15 de mayo de 2010: Para designar con el nombre del “Dr. Pedro Rosselló González” el nuevo Centro de Convenciones de Puerto Rico
+# Ley Núm. 53 de 15 de mayo de 2010: Dr. Pedro Rosselló González
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010053.htm>
-- Date: 2010-05-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2010-05-15; en vigor el 15 de mayo de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924122038 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/53-2010.pdf>
+- Date: 2010-05-15 (fecha de aprobación: "Ley Núm. 53 de 15 de mayo de 2010"; en vigor el 15 de mayo de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
