@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 59 de 6 de junio de 2010: Para reasignar al Departamento de Recreación y Deportes la cantidad de dos mil seiscientos cuarenta y cuatro dólares con ochenta y nueve centavos (2,644.89), originalmente asignados en la Resolución Conjunta Número 251, del 17 de agosto de 2001, para realizar obras y mejoras permanentes según se det
+# Resolución Conjunta Núm. 59 de 6 de junio de 2010: Para reasignar al Departamento de Recreación y Deportes la cantidad de dos mil
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/40747/RCC0708.doc/{5F4B5DF9-E6D0-41AF-8230-927FB3459214}.doc>
-- Date: 2010-06-06 (evento de aprobación en SUTRA, medida RCC0708 (sutra.oslpr.org/medidas/40747): "Res. Conj. 59-2010 Fecha: 06/06/2010"; en vigor el 6 de junio de 2010)
-- Text layer: Word: texto enrolado de la medida RCC0708 (documento del evento "Se dispone que sea enrolado", 04/30/2010, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210813060207 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0059-2010.pdf>
+- Date: 2010-06-06 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCC0708 (sutra.oslpr.org/medidas/40747): "Res. Conj. 59-2010 Fecha: 06/06/2010"; en vigor el 6 de junio de 2010; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCC0708) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 5
