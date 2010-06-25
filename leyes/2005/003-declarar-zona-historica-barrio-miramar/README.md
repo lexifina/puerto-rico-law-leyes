@@ -1,6 +1,6 @@
-# Ley Núm. 3 de 15 de marzo de 2005: Ley para declarar zona histórica el Barrio de Miramar
+# Ley Núm. 3 de 15 de marzo de 2005: Ley de la Zona Histórica de Miramar
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005003.htm>
-- Date: 2005-03-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 2005-03-15; en vigor el 15 de marzo de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230930154533 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/3-2005.pdf>
+- Date: 2010-06-25 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 69 de 25 de junio de 2010; fecha de aprobación de esa última enmienda (25 de junio de 2010); ley original aprobada el 15 de marzo de 2005; en vigor el 25 de junio de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
