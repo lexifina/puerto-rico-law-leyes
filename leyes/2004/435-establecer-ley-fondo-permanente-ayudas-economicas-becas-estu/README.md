@@ -1,6 +1,6 @@
-# Ley Núm. 435 de 22 de septiembre de 2004: Ley para establecer la Ley del "Fondo Permanente de Ayudas Económicas y Becas a Estudiantes Postsecundarios"
+# Ley Núm. 435 de 22 de septiembre de 2004: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004435.htm>
-- Date: 2004-09-22 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 435 de 22 de septiembre de 2004"; en vigor el 22 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119180340 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Educaci%C3%B3n%20Superior/435-2004.pdf>
+- Date: 2010-07-26 (texto compilado por OGP con las enmiendas incorporadas hasta Plan de Reorganización Núm. 1 de 26 de Julio de 2010; fecha de aprobación de esa última enmienda (26 de julio de 2010); ley original aprobada el 22 de septiembre de 2004; en vigor el 26 de julio de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
