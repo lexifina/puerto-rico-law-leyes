@@ -1,6 +1,6 @@
-# Ley Núm. 186 de 1 de septiembre de 2006: Ley para prohibir el uso del número de Seguro Social como identificación rutinaria en instituciones educativas públicas y privadas desde el nivel elemental hasta el postgraduado
+# Ley Núm. 186 de 1 de septiembre de 2006: Ley para Prohibir el Uso del Número de Seguro Social como Identificación
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006186.htm>
-- Date: 2006-09-01 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 186 DE 1 DE SEPTIEMBRE DE 2006"; en vigor el 1 de septiembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604220645 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/186-2006.pdf>
+- Date: 2010-07-26 (texto compilado por OGP con las enmiendas incorporadas hasta Plan de Reorganización Núm. 1 de 26 de Julio de 2010; fecha de aprobación de esa última enmienda (26 de julio de 2010); ley original aprobada el 1 de septiembre de 2006; en vigor el 26 de julio de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
