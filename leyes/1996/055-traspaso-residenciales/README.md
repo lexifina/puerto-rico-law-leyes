@@ -1,6 +1,6 @@
-# Ley Núm. 55 de 20 de junio de 1996: Para establecer la Ley de Título de Propiedad en los Residenciales Públicos; autorizar la constitución de condominios, la transferencia de títulos, el establecimiento de programas de financiamiento, el establecimiento de mecanismos de mantenimiento de condominios, el establecimiento de un Consejo de
+# Ley Núm. 55 de 20 de junio de 1996: Ley de Traspaso de los Residenciales
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{445583B3-F222-4D10-9808-A735752DF553}.doc>
-- Date: 1996-06-20 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ----------------------- 3"; aprobada el 1996-06-20; en vigor el 20 de junio de 1996)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230918050748 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/55-1996.pdf>
+- Date: 2010-07-28 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 100 de 28 de julio de 2010; fecha de aprobación de esa última enmienda (28 de julio de 2010); ley original aprobada el 20 de junio de 1996; en vigor el 28 de julio de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
