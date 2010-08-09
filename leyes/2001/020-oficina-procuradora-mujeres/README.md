@@ -1,6 +1,6 @@
 # Ley Núm. 20 de 11 de abril de 2001: Ley de la Oficina de la Procuradora de las Mujeres
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2001/lex2001020.htm>
-- Date: 2001-04-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-04-11; en vigor el 11 de abril de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220213145330 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Violencia%20Dom%C3%A9stica/20-2001.pdf>
+- Date: 2010-08-09 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 124 de 9 de agosto de 2010; fecha de aprobación de esa última enmienda (9 de agosto de 2010); ley original aprobada el 11 de abril de 2001; en vigor el 9 de agosto de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 26
