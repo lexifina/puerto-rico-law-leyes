@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 124 DE 9 DE AGOSTO DE 2010
+
+Para enmendar el Artículo 4, 14 y 23 de la Núm. 20 de 11 de abril de 2001, según enmendada, conocida como “Ley de la Oficina de la Procuradora de las Mujeres”, con el propósito de excluir dicha Oficina de la aplicación de la Ley Núm. 164 de 23 de julio de 1974, según enmendada, conocida como “Ley de la Administración de Servicios Generales”; para actualizar la referencia en torno al estatuto vigente que rige la administración de los recursos humanos del gobierno; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 20 de 11 de abril de 2001, según enmendada, garantiza el pleno desarrollo y respeto de los derechos humanos de las mujeres y el ejercicio y disfrute de sus libertades fundamentales. Para fiscalizar el cumplimiento con esta política pública por las agencias gubernamentales y entidades privadas, dicha Ley crea el cargo y la Oficina de la Procuradora de las Mujeres, como una entidad jurídica independiente y separada de cualquier otro organismo o entidad pública. También establece que dicha Oficina esté dotada de funciones educativas, investigativas, fiscalizadoras, de reglamentación y cuasi judiciales, a fin de asegurar la más efectiva promoción del respeto por los derechos de las mujeres y del cumplimiento de las políticas públicas existentes.
+
+Para ejercer esas funciones, la Ley Núm. 20, antes citada, confiere a la Procuradora de las Mujeres, suficiente autonomía y amplias facultades para determinar la organización interna de la Oficina, y para establecer los sistemas necesarios para su adecuado funcionamiento y operación. A esos fines, la Procuradora tiene la responsabilidad de planificar, organizar y dirigir todos los asuntos y operaciones relacionadas con los recursos humanos, contratación de servicios, asignación presupuestaria, adquisición, uso y control de equipo, materiales y propiedad, reproducción de documentos y demás asuntos, transacciones y decisiones relativas al manejo y gobierno interno de la Oficina.
+
+Con el propósito de reforzar la autonomía sobre la administración y funcionamiento operacional de la Oficina de la Procuradora de las Mujeres, esta Asamblea Legislativa considera oportuno facultarla a establecer procesos ágiles y efectivos para la adquisición de bienes y servicios. Además, en estos tiempos donde cada vez más la mujer resulta víctima de violencia doméstica, es necesario legislar para garantizarle a esta Oficina los fondos necesarios para seguir educando sin menoscabo de sus finanzas. De esta manera podrán llevar a cabo los planes y programas proyectados por el bien de la mujer puertorriqueña. A estos fines, mediante esta Ley se le excluye de la aplicación de la Ley Núm. 164 de 23 de julio de 1974, según enmendada, conocida como “Ley de la Administración de Servicios Generales”, de manera que se pueda garantizar un trámite administrativo expedito que facilite la prestación de los servicios esenciales a las mujeres. En el ejercicio de esta facultad, la Procuradora adoptará los reglamentos necesarios que se ajusten a las más sanas prácticas de administración pública, incorporando mecanismos para garantizar el manejo de los fondos públicos conforme a los criterios rectores establecidos en la Sección 9 del Artículo VI de la Constitución del Estado Libre Asociado de Puerto Rico.
+
+Esta Ley también tiene el propósito de actualizar la referencia en torno al estatuto vigente que rige la administración de los recursos humanos del gobierno.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
