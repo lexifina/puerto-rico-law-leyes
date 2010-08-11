@@ -1,6 +1,6 @@
-# Ley Núm. 148 de 3 de agosto de 2008: Ley para transferir la competencia de la planificación y regulación de la transportación colectiva provista por los vehículos públicos y por los taxis no turísticos, de la Comisión de Servicio Público al Departamento de Transportación y Obras Públicas
+# Ley Núm. 148 de 3 de agosto de 2008: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008148.htm>
-- Date: 2008-08-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2008-08-03; en vigor el 3 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220901045444 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/148-2008.pdf>
+- Date: 2010-08-11 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 125 de 11 de agosto de 2010; fecha de aprobación de esa última enmienda (11 de agosto de 2010); ley original aprobada el 3 de agosto de 2008; en vigor el 11 de agosto de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 9
