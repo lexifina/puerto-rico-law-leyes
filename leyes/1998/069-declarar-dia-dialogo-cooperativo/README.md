@@ -1,6 +1,6 @@
-# Ley Núm. 69 de 28 de abril de 1998: Declarar el "Día de Diálogo Cooperativo"
+# Ley Núm. 69 de 28 de abril de 1998: Día de Diálogo Cooperativo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98069.HTM>
-- Date: 1999-01-01 (cláusula de vigencia: "Esta Ley entrará en vigor el 1 de enero de 1999. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; en vigor el 1 de enero de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 3
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210526165648 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/69-1998.pdf>
+- Date: 2010-09-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 137 de 21 de septiembre de 2010; fecha de aprobación de esa última enmienda (21 de septiembre de 2010); ley original aprobada el 28 de abril de 1998; en vigor el 21 de septiembre de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 5
