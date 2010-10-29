@@ -1,6 +1,6 @@
-# Ley Núm. 159 de 29 de octubre de 2010: Para establecer el mes de septiembre como el Mes de la Conciencia y el Conocimiento sobre la Leucemia, Linfoma y el Mieloma
+# Ley Núm. 159 de 29 de octubre de 2010: Ley del “Mes de la Conciencia y el Conocimiento sobre la Leucemia, Linfoma y
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010159.htm>
-- Date: 2010-10-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2010-10-29; en vigor el 29 de octubre de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230922055646 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/159-2010.pdf>
+- Date: 2010-10-29 (fecha de aprobación: "Ley Núm. 159 de 29 de octubre de 2010"; en vigor el 29 de octubre de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
