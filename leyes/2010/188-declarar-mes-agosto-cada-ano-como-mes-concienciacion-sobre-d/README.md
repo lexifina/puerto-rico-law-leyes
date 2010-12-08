@@ -1,6 +1,6 @@
-# Ley Núm. 188 de 8 de diciembre de 2010: Para declarar el mes de agosto de cada año como el “Mes de la Concienciación sobre la Distrofia Muscular en Puerto Rico”
+# Ley Núm. 188 de 8 de diciembre de 2010: Mes de la Concienciación sobre la Distrofia Muscular en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010188.htm>
-- Date: 2010-12-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2010-12-08; en vigor el 8 de diciembre de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250428225206 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/188-2010.pdf>
+- Date: 2010-12-08 (fecha de aprobación: "Ley Núm. 188 de 8 de diciembre de 2010"; en vigor el 8 de diciembre de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
