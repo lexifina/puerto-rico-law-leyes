@@ -1,6 +1,6 @@
-# Ley Núm. 214 de 21 de diciembre de 2010: Ley del Programa de Reforestación Puerto Rico Verde
+# Ley Núm. 214 de 21 de diciembre de 2010: Programa de Reforestación Puerto Rico Verde
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010214.htm>
-- Date: 2010-12-21 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 214 DE 21 DE DICIEMBRE DE 2010"; en vigor el 21 de diciembre de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104232 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Ambientales/214-2010.pdf>
+- Date: 2010-12-21 (fecha de aprobación: "Ley Núm. 214 de 21 de diciembre de 2010"; en vigor el 21 de diciembre de 2010)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
