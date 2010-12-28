@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 220 DE 28 DE DICIEMBRE DE 2010
+
+Para enmendar los Artículos 9.040, 9.060, 9.061, 9.070, 9.140, 9.14, 9.160, 9.170 y 9.200, 9.420 y derogar el Artículo 9.390 de la Ley Núm. 77 de 19 de junio de 1957, según enmendada, mejor conocida como “Código de Seguros de Puerto Rico”, a los fines de aclarar que un agente general puede ostentar, a su vez, licencia de representante autorizado; eliminar la incompatibilidad entre la licencia de productor y la licencia de consultor de seguros, estableciendo una prohibición para que una persona no pueda recibir compensación como productor y como consultor con relación a un mismo seguro; aclarar la aplicación de esta disposición a la licencia de apoderado; incorporar la excepción de riesgos comerciales interestatales; incorporar la excepción establecida en la Sección 13(D) del “Producer Licensing Model Act” promulgado por la Asociación Nacional de Comisionados de Seguros; particularizar la prohibición que impide que los funcionarios o empleados del Gobierno de Estados Unidos o de Puerto Rico puedan obtener una licencia de agente general, productor, representante autorizado, solicitador, ajustador o consultor de seguros; disponer que las renovaciones de licencias serán cada dos (2) años; establecer nuevas categorías de licencias limitadas y otorgarle al Comisionado de Seguros la facultad de establecer otras categorías de licencias limitadas; corregir un error de numeración y uniformar los requisitos necesarios para obtener una licencia de productor; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+El Capítulo 9 del Código de Seguros de Puerto Rico, se adoptó mediante la aprobación de la Ley Núm. 10 de 19 de enero de 2006 (la “Ley 10”). El propósito primordial de la adopción de un nuevo Capítulo 9 fue atemperar los principios y normas vigentes hasta esa fecha a los parámetros establecidos por la legislación modelo promulgada por la Asociación Nacional de Comisionados de Seguros (NAIC, por sus siglas en inglés), conocida como “Producer Licensing Model Act”. Con ello, se perseguía que Puerto Rico formara parte del grupo de jurisdicciones estatales que guardan uniformidad en lo referente al proceso de licenciamiento de productores, y así potenciar el desarrollo de la intermediación en Puerto Rico.
+
+A pesar del esfuerzo realizado en aquella ocasión, la Ley Núm. 10 no logró totalmente su objetivo. El Capítulo 9, tal como fue aprobado, no cumplió con los parámetros necesarios para conformarse a la legislación modelo que promulgó la NAIC y así obtener la acreditación de dicho organismo. Esta uniformidad permite que Puerto Rico y sus residentes se beneficien de la reciprocidad con otras jurisdicciones.
+
+La presente medida pretende subsanar las incongruencias entre los requisitos exigidos en Puerto Rico y aquellos requisitos exigidos en otras jurisdicciones estatales que han adoptado el “Producer Licensing Model Act”. De esta manera, Puerto Rico se equipara, compite y provee las mismas oportunidades de crecimiento en la intermediación de seguros que ofrecen las demás jurisdicciones que ostentan la acreditación de uniformidad.
+
+Finalmente, muchas de las enmiendas que introduce esta medida representan oportunidades de crecimiento, incentivan la creación de empleos y reactivan una intermediación vigorosa en la industria de seguros, lo cual repercute directamente en el bienestar económico de Puerto Rico.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
