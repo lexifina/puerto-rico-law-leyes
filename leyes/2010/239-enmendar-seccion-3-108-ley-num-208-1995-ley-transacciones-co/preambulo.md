@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 239 de 30 de diciembre de 2010
+
+Para enmendar la Sección 3-108 de la Ley Núm. 208 de 17 de agosto de 1995, conocida como “Ley de Transacciones Comerciales”, y añadir un Artículo 6.03-A a la Ley Núm. 255 del 28 de octubre de 2002 conocida como “Ley de Sociedades Cooperativas de Ahorro y Crédito”, a los fines de establecer que los acreedores o los bancos y las cooperativas que reciban pagos de sus clientes en días sábado, domingo o feriado, fecharán y tomarán como día de recibo del pago el día en que la transacción haya sido efectuada en la sucursal; prohibir la imposición de cargos por mora en dichos casos; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+Actualmente, los clientes de las instituciones financieras y las cooperativas autorizadas a operar en Puerto Rico se enfrentan diariamente a un sinnúmero de procesos operacionales de las instituciones financieras y las cooperativas que desconocen. Por tal motivo, en muchas ocasiones le son impuestos cargos por mora, aún cuando entienden haber realizado sus pagos a tiempo. Este es el caso de los pagos realizados durante los fines de semana y días feriados. Habiendo sucursales operando en esos días, éstas reciben pagos como de costumbre y, si el pago efectuado en un día sábado, vencía el siguiente domingo, aun cuando el cliente lo está realizando a tiempo, el mismo es ponchado con fecha del próximo día laboral, entiéndase lunes o martes, si el lunes fuese feriado. Además, el cliente viene, entonces, obligado a pagar el correspondiente cargo por concepto de mora.
+
+Los cargos por mora impuestos por las instituciones financieras y las cooperativas en Puerto Rico cada vez son más altos y pueden llegar a alcanzar los cientos de dólares por un solo atraso de un día. Una vez sumada esta cantidad al monto del pago a efectuarse, el siguiente mes, la cantidad se ve aumentada considerablemente y el cliente pudiera verse imposibilitado de cumplir con su obligación ante la institución.
+
+Dicha práctica resulta altamente injusta e improcedente ya que, en efecto, el pago se está realizando de forma oportuna. Peor aún, el hecho de que la evidencia que entrega la institución al cliente para constatar que el pago fue efectuado esté ponchada con una fecha posterior al día en el que el cliente se personó a la institución, resulta en una incongruencia jurídica. Estamos hablando de un documento oficial que establece un dato absolutamente falso. Establece que la persona llevó a cabo una transacción, por ejemplo, un lunes cuando, en efecto, dicha transacción fue efectuada, personalmente en la sucursal, el sábado anterior.
+
+Además, esta medida es cónsona con la Ley Pública 111-24 del 22 de mayo de 2009 (PL 111-24), conocida como la “Credit Card Accountability, Responsability and Disclosure Act of 2009” (CARD Act). Esta Ley introduce una serie de enmiendas al “Truth in Lending Act”, para proteccion del consumidor contra prácticas inapropiadas de instituciones bancarias con relación a las tarjetas de crédito. En la Sección 106 de la PL 111-24, se enmienda la Sección 127 del “Truth in Lending Act” (15 U.S.C. 1637), a los fines de prohibir que cuando una fecha límite para pago caiga en una fecha en que la institución no recibe pagos, tales como fines de semana y días feriados, se le acredite al consumidor como pago tardío.
+
+Esta Asamblea Legislativa entiende necesario brindar certeza a los clientes de instituciones financieras y cooperativas de que las transacciones que llevan a cabo en las mismas se realizan de una manera administrativamente justa. Igualmente, entiende que las instituciones no deben manipular aspectos técnicos de las transacciones con el fin de lograr un subterfugio para la imposición y el cobro de cargo por mora.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
