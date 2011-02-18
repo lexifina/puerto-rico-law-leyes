@@ -1,6 +1,6 @@
-# Ley Núm. 18 de 18 de febrero de 2011: Para declarar la segunda semana del mes de noviembre de cada año como la “Semana de Puerto Rico Muévete”
+# Ley Núm. 18 de 18 de febrero de 2011: Semana de Puerto Rico Muévete
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011018.htm>
-- Date: 2011-02-18 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2011-02-18; en vigor el 18 de febrero de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430194623 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/18-2011.pdf>
+- Date: 2011-02-18 (fecha de aprobación: "Ley Núm. 18 de 18 de febrero de 2011"; en vigor el 18 de febrero de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
