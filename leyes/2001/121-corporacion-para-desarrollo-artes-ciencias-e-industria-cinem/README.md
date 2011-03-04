@@ -1,6 +1,6 @@
-# Ley Núm. 121 de 17 de agosto de 2001: Ley de la Corporación para el Desarrollo de las Artes, Ciencias e Industria Cinematográfica de Puerto Rico: Enmienda el Código de Rentas Internas y Ley 120 del 1999
+# Ley Núm. 121 de 17 de agosto de 2001: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001121.htm>
-- Date: 2001-08-17 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2001-08-17; en vigor el 17 de agosto de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612041822 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/121-2001.pdf>
+- Date: 2011-03-04 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 27 de 4 de Marzo de 2011; fecha de aprobación de esa última enmienda (4 de marzo de 2011); ley original aprobada el 17 de agosto de 2001; en vigor el 4 de marzo de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
