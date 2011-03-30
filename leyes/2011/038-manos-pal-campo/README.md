@@ -1,6 +1,6 @@
-# Ley Núm. 38 de 30 de marzo de 2011: Ley de “Manos Pal’ Campo”
+# Ley Núm. 38 de 30 de marzo de 2011: Manos Pa’l Campo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011038.htm>
-- Date: 2011-03-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-03-30; en vigor el 30 de marzo de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507010132 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/38-2011/38-2011.pdf>
+- Date: 2011-03-30 (fecha de aprobación: "Ley Núm. 38 de 30 de Marzo de 2011"; en vigor el 30 de marzo de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
