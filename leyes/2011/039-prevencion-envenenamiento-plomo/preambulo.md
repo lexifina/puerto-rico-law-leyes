@@ -1,0 +1,25 @@
+# Título y exposición de motivos
+
+LEY NUM. 39 DE 30 DE MARZO DE 2011
+
+Para establecer la Ley para la Prevención de Envenenamiento por Plomo; ordenar al Departamento de Salud a realizar una campaña de prevención que incluya, pero no se limite a, dar a conocer los factores de riesgo y el cuadro de signos y síntomas tempranos asociados a la intoxicación por plomo; establecer deberes y responsabilidades; imponer sanciones por incumplimiento; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El plomo es un metal altamente tóxico que causa envenenamiento por inhalación o ingestión. Son varios los productos de consumo que contienen plomo y ponen en riesgo la salud de los consumidores. La pintura vieja es uno de esos productos, por lo que quien posee o vive en una casa construida antes del año 1978 podría estar expuesto a este tóxico.
+
+En el año 1978, la Comisión de Seguridad de Productos de Consumo (CPSC, por sus siglas en inglés) prohibió la fabricación de pintura con base de plomo. Esta medida fue tomada como resultado de estudios alarmantes que mostraron que la pintura con base de plomo causa daños graves e irreversibles al cuerpo humano.
+
+El envenenamiento por plomo en la infancia es una enfermedad seria que puede ocurrir cuando un niño ingiere un producto que contiene plomo o inhala polvo con plomo. La causa más común de este tipo de intoxicación es la ingestión de polvo de pintura a base de plomo deteriorada o desgastada presente en sus hogares. La exposición y el envenenamiento por plomo, aun en bajos niveles, deteriora el sistema auditivo, puede afectar al cerebro y el sistema nervioso y ha sido relacionado con problemas de aprendizaje, entre otras condiciones serias. El plomo afecta especialmente a los niños de seis años de edad o menos, debido a que sus cuerpos están en pleno desarrollo.
+
+En el año 1992, el Congreso aprobó la Ley sobre la Reducción de Riesgos Provocados por la Pintura con Base de Plomo en Residencias (Residential Lead Based Paint Hazard Reduction Act). Esta Ley propone establecer un sistema a nivel federal y estatal que provea el esquema para la certificación de los individuos que realizan actividades de mitigación. Además, establece un sistema de acreditación para las instituciones que ofrecen los cursos necesarios para la certificación.
+
+La Agencia de Protección Ambiental de los Estados Unidos (EPA, por sus siglas en inglés) desarrolló un folleto informativo que debe ser proporcionado a los consumidores por los contratistas de renovación y remodelación antes de empezar los trabajos que alteren las superficies pintadas en cualquier casa o estructura construida antes del año 1978. Este folleto es el resultado de la Regla Informativa del Plomo Previa a la Renovación (Lead PRE, por sus siglas en inglés), la cual tiene la finalidad de aumentar la conciencia del consumidor y del contratista de la necesidad de observar prácticas laborales seguras al trabajar con plomo.
+
+A nivel local, el Artículo 9 de la Ley Núm. 416 de 22 de septiembre de 2004, según enmendada, conocida como “Ley sobre Política Pública Ambiental”, establece un Programa para el manejo y control de la remoción de pinturas con base de plomo. Dicho Artículo faculta a la Junta de Calidad Ambiental a adoptar, promulgar, enmendar y derogar la reglamentación que sea necesaria para la certificación y licenciatura de las personas dedicadas a la actividad de remoción de pintura con base de plomo y los mecanismos de acreditación de aquellas instituciones públicas o privadas que se propongan adiestrar personal involucrado en este campo. Como cuestión de hecho, en el año 2003, la Junta de Calidad Ambiental promulgó el Reglamento para el Control de Actividades de Mitigación de Pintura con Base de Plomo al amparo de la autoridad que le fuere conferida por la derogada Ley Núm. 9 de 18 de junio de 1970, según enmendada, conocida como “Ley Sobre Política Pública Ambiental”.
+
+La única manera de saber si una persona está intoxicada con plomo es haciéndose un examen de sangre, debido a que a menudo no existen síntomas indicando el envenenamiento hasta que el cuerpo no ha almacenado una cantidad elevada. Algunos médicos recomiendan que a todo niño menor de seis (6) años se le realice una prueba de sangre para detectar la presencia de plomo, al menos una vez al año. La EPA y el Center for Disease Control (CDC, por sus siglas en inglés) son organismos gubernamentales que han establecido directrices para medir el plomo en la infancia y ambos insisten que los niños menores de seis (6) años se sometan a exámenes para detectar su presencia anualmente. Es sabido que en casos leves, el tratamiento consiste en encontrar la fuente de plomo y eliminarla para que el cuerpo no ingiera más plomo.
+
+Ante este cuadro, esta Asamblea Legislativa considera necesario y meritorio aprobar legislación que prevenga el envenenamiento por plomo en la niñez a través de una campaña de prevención que incluya, pero no se limite a, dar a conocer los factores de riesgo y el cuadro de signos y síntomas tempranos asociados a la intoxicación por plomo.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
