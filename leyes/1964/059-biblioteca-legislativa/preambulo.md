@@ -1,13 +1,15 @@
 # Título y exposición de motivos
 
-Ley de la Biblioteca Legislativa
+Ley de la “Biblioteca Legislativa Tomás Bonilla Feliciano”
 
 Ley Núm. 59 de 19 de junio de 1964, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 78 de 6 de junio de 1968
 Ley Núm. 8 de 27 de mayo de 1981
-Ley Núm. 58 de 10 de julio de 2007)
+Ley Núm. 58 de 10 de julio de 2007
+
+Ley Núm. 41 de 30 de marzo de 2011)
 
 Para crear, dentro de la Oficina de Servicios Legislativos, la Biblioteca Legislativa; disponer
 su organización y funcionamiento; y proveer para la asignación de los fondos necesarios a
