@@ -1,6 +1,6 @@
-# Ley Núm. 50 de 8 de abril de 2011: Para ordenar a las corporaciones públicas que utilicen los servicios de asesoramiento, adiestramiento y mediación que ofrece la Oficina de Recursos Humanos del Estado Libre Asociado de Puerto Rico (ORHELA)
+# Ley Núm. 50 de 8 de abril de 2011: Ley para Ordenar a las Corporaciones Públicas que Utilicen los Servicios de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011050.htm>
-- Date: 2011-04-08 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2011-04-08; en vigor el 8 de abril de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528164446 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/50-2011.pdf>
+- Date: 2011-04-08 (fecha de aprobación: "Ley Núm. 50 de 8 de abril de 2011"; en vigor el 8 de abril de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
