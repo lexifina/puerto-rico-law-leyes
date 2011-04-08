@@ -1,6 +1,6 @@
-# Ley Núm. 49 de 8 de abril de 2011: Ley de Política Pública del Gobierno de Puerto Rico para el Control Comprensivo de Cáncer en Puerto Rico
+# Ley Núm. 49 de 8 de abril de 2011: Ley de Política Pública del Gobierno de Puerto Rico para el Control
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011049.htm>
-- Date: 2011-04-08 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2011-04-08; en vigor el 8 de abril de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528184912 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Salud/49-2011.pdf>
+- Date: 2011-04-08 (fecha de aprobación: "Ley Núm. 49 de 8 de abril de 2011"; en vigor el 8 de abril de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
