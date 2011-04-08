@@ -1,6 +1,6 @@
-# Ley Núm. 57 de 8 de abril de 2011: Para enmendar el Artículo 2 y añadir a l Artículo 27; enmendar los incisos (e) y (f) del Artículo 28; enmendar los Artículos 30 y 36; y enmendar el inciso B del Artículo 39 de la Ley Núm. 139 de 2008; Ley de la Junta de Licenciamiento y Disciplina Médica
+# Ley Núm. 57 de 8 de abril de 2011: (P. del S. 1854)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011057.htm>
-- Date: 2011-04-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-04-08; en vigor el 8 de abril de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220120041652 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0057-2011.pdf>
+- Date: 2011-04-08 (fecha de aprobación: "LEY NUM. 57 8 DE ABRIL DE 2011"; en vigor el 8 de abril de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
