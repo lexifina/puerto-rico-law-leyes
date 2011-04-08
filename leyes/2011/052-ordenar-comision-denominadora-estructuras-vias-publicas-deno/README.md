@@ -1,6 +1,6 @@
-# Ley Núm. 52 de 8 de abril de 2011: Para ordenar a la Comisión Denominadora de Estructuras y Vías Públicas a denominar al Palacio de Recreación y Deportes de Mayagüez con el nombre de Germán Vélez Ramírez, “Wilkins”
+# Ley Núm. 52 de 8 de abril de 2011: Palacio de Recreación y Deportes Germán Vélez Ramírez ‘Wilkins’
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011052.htm>
-- Date: 2011-04-08 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2011-04-08; en vigor el 8 de abril de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230919043134 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/52-2011.pdf>
+- Date: 2011-04-08 (fecha de aprobación: "Ley Núm. 52 de 8 de abril de 2011"; en vigor el 8 de abril de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
