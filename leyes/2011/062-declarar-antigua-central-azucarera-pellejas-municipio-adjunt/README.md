@@ -1,6 +1,6 @@
-# Ley Núm. 62 de 14 de abril de 2011: Para declarar la antigua Central Azucarera Pellejas en el Municipio de Adjuntas, lugar de valor histórico
+# Ley Núm. 62 de 14 de abril de 2011: Ley para Declarar Lugar de Valor Histórico la “Antigua Central Azucarera
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011062.htm>
-- Date: 2011-04-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-04-14; en vigor el 14 de abril de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423020630 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/62-2011.pdf>
+- Date: 2011-04-14 (fecha de aprobación: "Ley Núm. 62 de 14 de abril de 2011"; en vigor el 14 de abril de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
