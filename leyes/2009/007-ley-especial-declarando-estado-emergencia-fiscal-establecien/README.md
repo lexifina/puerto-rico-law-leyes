@@ -1,6 +1,6 @@
-# Ley Núm. 7 de 9 de marzo de 2009: Ley Especial Declarando Estado de Emergencia Fiscal y Estableciendo Plan Integral de Estabilización Fiscal para Salvar el Crédito de Puerto Rico
+# Ley Núm. 7 de 9 de marzo de 2009: Ley Especial Declarando Estado de Emergencia Fiscal y Estableciendo Plan
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009007.htm>
-- Date: 2009-03-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación; disponiéndose que las disposiciones del Artículo 4 serán efectivas para años contributivos comenzados después del 31 de diciembre de 2008; las disposiciones relativas a los subtí"; aprobada el 2009-03-09; en vigor el 9 de marzo de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210522173213 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Presupuesto/7-2009/7-2009.pdf>
+- Date: 2011-05-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 73 de 17 de mayo de 2011; fecha de aprobación de esa última enmienda (17 de mayo de 2011); ley original aprobada el 9 de marzo de 2009; en vigor el 17 de mayo de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 71
