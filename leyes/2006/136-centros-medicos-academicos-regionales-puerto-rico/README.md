@@ -1,6 +1,6 @@
-# Ley Núm. 136 de 27 de julio de 2006: Ley de Centros Médicos Académicos Regionales de Puerto Rico
+# Ley Núm. 136 de 27 de julio de 2006: Ley de los Centros Médicos Académicos Regionales de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006136.htm>
-- Date: 2006-07-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-07-27; en vigor el 27 de julio de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607195705 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Medicos/136-2006.pdf>
+- Date: 2011-06-27 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 103 de 27 de junio de 2011; fecha de aprobación de esa última enmienda (27 de junio de 2011); ley original aprobada el 27 de julio de 2006; en vigor el 27 de junio de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
