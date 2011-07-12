@@ -1,6 +1,6 @@
-# Ley Núm. 122 de 12 de julio de 2011: Para declarar el mes de octubre como el “Mes de la Orientación y Conciencia Sísmica en Puerto Rico”
+# Ley Núm. 122 de 12 de julio de 2011: Mes de la Orientación y Conciencia Sísmica en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011122.htm>
-- Date: 2011-07-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2011-07-12; en vigor el 12 de julio de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608141623 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/122-2011.pdf>
+- Date: 2011-07-12 (fecha de aprobación: "Ley Núm. 122 de 12 de julio de 2011"; en vigor el 12 de julio de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
