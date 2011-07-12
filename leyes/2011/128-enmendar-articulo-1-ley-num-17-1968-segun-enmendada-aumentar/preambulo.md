@@ -1,0 +1,29 @@
+# Título y exposición de motivos
+
+Ley Núm. 128 de 12 de julio de 2011
+
+Para enmendar el Artículo 1 de la Ley Núm. 17 de 11 de abril de 1968, según enmendada, a los fines de aumentar el límite de la garantía del Gobierno de Puerto Rico de tres mil trescientos veinticinco millones de dólares ($3,325,000,000) a cuatro mil trescientos veinticinco millones de dólares ($4,325,000,000) para bonos a ser emitidos o en circulación por la Autoridad de Edificios Públicos; para enmendar el Artículo 6, inciso (a) de la Ley Núm. 56 de 19 de junio de 1958, según enmendada; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Autoridad de Edificios Públicos (la “AEP”) es una corporación pública e instrumentalidad del Gobierno de Puerto Rico creada mediante la Ley Núm. 56 de 19 de junio de 1958, según enmendada ( “Ley Núm. 56”), para proveer, entre otras cosas, planta física para oficinas gubernamentales, escuelas, facilidades de salud y bienestar social, cuarteles, la judicatura, instituciones penales y cualesquiera otras estructuras físicas relacionadas con servicios gubernamentales.
+
+Por virtud de la Ley Número 17 de 11 de abril de 1968, según enmendada (la “Ley Núm. 17”), se dispuso que el Gobierno de Puerto Rico garantizaría el pago del principal e intereses de los bonos emitidos por la AEP y especificados por ésta para cualquiera de sus propósitos autorizados por ley. La limitación en cuantía de dicha garantía ha sido modificada de tiempo en tiempo.
+
+La AEP es dueña y opera alrededor de 430 de las 1,523 escuelas públicas en Puerto Rico. En la actualidad las escuelas públicas están considerablemente necesitadas de remodelación y modernización a su infraestructura. Esta Administración ha identificado programas disponibles bajo la Ley de Reinversión y Estímulo Económico Federal, Ley “ARRA”, por sus siglas en inglés (American Recovery and Reinvestment Act), que permitirían atender la situación y adelantar la agenda de este Gobierno.
+
+Como parte de los distintos programas bajo la Ley ARRA, el Gobierno Federal ha hecho asignaciones de más de 800 millones de dólares para la emisión de Qualified School Construction Bonds (los “QSCBs”) para los años 2009 y 2010, además de varias cantidades adicionales para la emisión de otros tipos de bonos, incluyendo bonos de créditos contributivos federales (tax credit bonds) bajo la Sección 54A del Código de Rentas Internas Federal de 1986 (Internal Revenue Code of 1986), según enmendado. Los QSCBs proveen la ventaja de un crédito contributivo federal sobre el interés devengado por los bonistas o el reembolso al emisor de parte del interés pagado sobre los bonos. El producto de la venta de los QSCBs tiene que ser utilizado para la adquisición de terrenos para la construcción de nuevas escuelas y/o para la reparación, rehabilitación, equipamiento y modernización de las escuelas públicas existentes.
+
+La Autoridad para las Alianzas Público-Privadas de Puerto Rico (la “AAPP”) y el Banco Gubernamental de Fomento para Puerto Rico (el “BGF”) han estado trabajando estrechamente con la AEP para llevar a cabo una emisión de bonos por esta última entidad gubernamental que permita utilizar a capacidad los QSCBs asignados u otros de los créditos contributivos federales para tomar ventaja de los beneficios disponibles bajo la Ley ARRA.
+
+La emisión de QSCBs a través de la AEP, con la cooperación del BGF y la AAPP, daría paso a la inversión simultánea en infraestructura más grande en la historia de las escuelas públicas en Puerto Rico. El plan de mejoras contemplado y a ser financiado primordialmente con la emisión de los QSCBs incluiría la construcción de cinco (5) nuevas escuelas y la reconstrucción, expansión y modernización de sobre 95 escuelas adicionales a través de los 78 municipios de la Isla. Esta inversión impulsará de manera significativa la actividad económica, estimulando la creación de aproximadamente 14,404 empleos directos, indirectos e inducidos.
+
+Para garantizar el acceso efectivo al mercado capital, a través de los QSCBs u otros bonos de créditos contributivos federales, que logre obtener los mayores beneficios disponibles, y para permitir que el BGF continúe apoyando a la AEP mediante financiamientos interinos en anticipación a los QSCBs, resultó necesario aumentar la garantía del Gobierno de Puerto Rico a los bonos emitidos o en circulación en $1,000 millones. Por ello, el pasado 26 de julio de 2010 se aprobó la Ley Número 95 de 26 de julio de 2010 (“Ley Núm. 95”).
+
+El aumento en la garantía bajo la Ley Núm. 95 busca respaldar el costo total estimado de los QSCBs asignados al Gobierno de Puerto Rico de parte del Gobierno Federal para los años 2009 y 2010, y para otros bonos, incluyendo de créditos contributivos federales, que estén disponibles a la AEP. Esto proveería los mecanismos e instrumentos de financiamiento necesarios para impulsar los QSCBs y otros bonos, incluyendo bonos de créditos contributivos federales.
+
+No obstante lo anterior, la Ley Núm. 95 erróneamente en su título hizo referencia al Artículo 6(a) de la Ley Núm. 56 y no al Artículo 1 de la Ley Núm. 17. El texto utilizado para aumentar la cantidad garantizada por el Gobierno de Puerto Rico está en la Ley Núm. 17 y no en la Ley Núm. 56. Por otra parte, el Art. 6(a) de la Ley Núm. 56 va dirigido al proceso de emisión de bonos de la AEP y no a la cantidad garantizada por el Gobierno.
+
+La Ley Núm. 97 de 16 mayo de 2006 (“Ley Núm. 97”) contiene el mismo error al mencionar en su título la Ley Núm. 56 a pesar de que se quería enmendar la Ley Núm. 17. Estos errores no reflejan la intención clara de la Asamblea Legislativa, por lo que es necesario formalizar las enmiendas a la Ley Núm. 17 con sus respectivos títulos y reafirmar el texto original del Artículo 6(a).
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
