@@ -1,6 +1,6 @@
-# Ley Núm. 134 de 12 de julio de 2011: Ley para ordenar a la Oficina de Gerencia y Presupuesto de Puerto Rico a consignar anualmente en el Presupuesto de Funcionamiento del Gobierno de Puerto Rico una partida de un millón doscientos ochenta mil (1,280,000) dólares bajo la custodia de la Oficina del Comisionado de Asuntos Municipales
+# Ley Núm. 134 de 12 de julio de 2011: Ley de la Asignación Anual a la Asociación y la Federación de Alcaldes
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011134.htm>
-- Date: 2011-07-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente de ser aprobada."; aprobada el 2011-07-12; en vigor el 12 de julio de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260108142747 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/134-2011.pdf>
+- Date: 2011-07-12 (fecha de aprobación: "Ley Núm. 134 de 12 de Julio de 2011"; en vigor el 12 de julio de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
