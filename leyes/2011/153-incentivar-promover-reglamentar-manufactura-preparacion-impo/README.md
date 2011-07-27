@@ -1,6 +1,6 @@
-# Ley Núm. 153 de 27 de julio de 2011: Ley para incentivar, promover y reglamentar la manufactura, preparación, importación, distribución, almacenaje, venta y despacho de biodiesel en Puerto Rico
+# Ley Núm. 153 de 27 de julio de 2011: Ley para Incentivar, Promover y Reglamentar la Manufactura, Preparación, Importación,
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011153.htm>
-- Date: 2011-07-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-07-27; en vigor el 27 de julio de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606134950 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/153-2011.pdf>
+- Date: 2011-07-27 (fecha de aprobación: "Ley Núm. 153 de 27 de julio de 2011"; en vigor el 27 de julio de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
