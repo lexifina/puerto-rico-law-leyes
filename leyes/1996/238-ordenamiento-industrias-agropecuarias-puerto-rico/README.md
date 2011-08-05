@@ -1,6 +1,6 @@
-# Ley Núm. 238 de 18 de septiembre de 1996: Para crear la Oficina para el Ordenamiento de las Industrias Agropecuarias de Puerto Rico, adscrita al Departamento de Agricultura, a fin de propiciar la interacción de sus componentes para estimular su desarrollo; crear sus fondos de desarrollo; establecer su sistema operacional; nombrar un Ordenad
+# Ley Núm. 238 de 18 de septiembre de 1996: Ley para el Ordenamiento de las Industrias Agropecuarias de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{DEB4C28B-DCE3-4B5D-BC2B-22EDDAE1B7B6}.doc>
-- Date: 1997-01-01 (cláusula de vigencia: "Esta Ley comenzará a regir el 1ro. de enero de 1997. ----------------------- 8"; en vigor el 1 de enero de 1997)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507014109 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/238-1996/238-1996.pdf>
+- Date: 2011-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 169 de 5 de agosto de 2011; fecha de aprobación de esa última enmienda (5 de agosto de 2011); ley original aprobada el 18 de septiembre de 1996; en vigor el 5 de agosto de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 15
