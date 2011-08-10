@@ -1,6 +1,6 @@
-# Ley Núm. 170 de 8 de agosto de 2011: Ley para Establecer los Códigos Protocolares Universal para la Atención de Emergencias en las Facilidades de Salud Públicas y Privadas
+# Ley Núm. 170 de 10 de agosto de 2011: Ley para Establecer los Códigos Protocolares Universal para la Atención de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011170.htm>
-- Date: 2011-08-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación únicamente a los efectos de que el Departamento de Salud adopte y establezca el reglamento de los Códigos Protocolares; sus restantes disposiciones entrarán en vigor sesenta (60)"; aprobada el 2011-08-08; en vigor el 8 de agosto de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605212504 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/170-2011.pdf>
+- Date: 2011-08-10 (fecha de aprobación: "Ley Núm. 170 del 10 de agosto de 2011"; en vigor el 10 de agosto de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
