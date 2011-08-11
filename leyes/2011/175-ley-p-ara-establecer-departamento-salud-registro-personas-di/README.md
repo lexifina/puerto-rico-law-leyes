@@ -1,6 +1,6 @@
-# Ley Núm. 175 de 11 de agosto de 2011: Ley p ara establecer en el Departamento de Salud un Registro de las personas con Diabetes Mellitus
+# Ley Núm. 175 de 11 de agosto de 2011: Ley del Registro de Personas con Diabetes Mellitus
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011175.htm>
-- Date: 2011-08-11 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 175 DE 11 DE AGOSTO DE 2011"; en vigor el 11 de agosto de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092951 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Diabetes/175-2011.pdf>
+- Date: 2011-08-11 (fecha de aprobación: "Ley Núm. 175 de 11 de agosto de 2011"; en vigor el 11 de agosto de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
