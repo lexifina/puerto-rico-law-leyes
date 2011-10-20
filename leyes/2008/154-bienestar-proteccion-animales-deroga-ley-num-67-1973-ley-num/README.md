@@ -1,6 +1,6 @@
-# Ley Núm. 154 de 4 de agosto de 2008: Ley para el Bienestar y la Protección de los Animales: Deroga Ley Núm. 67 de 1973 y ley Núm. 107 de 1993
+# Ley Núm. 154 de 4 de agosto de 2008: Ley para el Bienestar y la Protección de los Animales
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008154.htm>
-- Date: 2008-08-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Artículo 23.-Se derogan las leyes: A tenor con lo anterior, y en consonancia con lo antes expresado, derogamos la Ley Número 67 de 31 de mayo de 1973, según enmendada, (5 L.P.R"; aprobada el 2008-08-04; en vigor el 4 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507010219 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Justicia/154-2008/154-2008.pdf>
+- Date: 2011-10-20 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 208 de 20 de Octubre de 2011; fecha de aprobación de esa última enmienda (20 de octubre de 2011); ley original aprobada el 4 de agosto de 2008; en vigor el 20 de octubre de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 25
