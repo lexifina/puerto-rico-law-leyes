@@ -1,6 +1,6 @@
-# Ley Núm. 84 de 18 de junio de 2002: Código de Etica para Contratistas, Suplidores, y Solicitantes de Incentivos Económicos de las Agencias Ejecutivas del E.L.A
+# Ley Núm. 84 de 18 de junio de 2002: <english>
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002084.htm>
-- Date: 2002-06-18 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, para que se notifique a todas las agencias e instrumentalidades del Gobierno el texto final aprobado en este proyecto para que tomen providencia las distintas agencias gubernamen"; aprobada el 2002-06-18; en vigor el 18 de junio de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514140732 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/C%C3%B3digos/84-2002/84-2002.pdf>
+- Date: 2011-12-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 255 de 16 de Diciembre de 2011; fecha de aprobación de esa última enmienda (16 de diciembre de 2011); ley original aprobada el 18 de junio de 2002; en vigor el 16 de diciembre de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
