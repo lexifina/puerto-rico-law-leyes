@@ -1,22 +1,29 @@
 # Título y exposición de motivos
 
-(P. del S. 1871)
+“Carta de Derechos y Responsabilidades del Paciente”
 
-LEY 194
-25 DE AGOSTO DE 2000
+Ley Núm. 194 de 25 de agosto de 2000, según enmendada
 
-Para establecer la "Carta de Derechos y Responsabilidades del Paciente"; disponer los derechos y responsabilidades de los pacientes y usuarios de servicios de salud médico-hospitalarios en Puerto Rico, así como de los proveedores de tales servicios y sus aseguradores; definir términos; fijar procedimientos de solución de querellas; imponer penalidades; y para otros fines relacionados.
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 148 de 9 de Agosto de 2002
 
-EXPOSICION DE MOTIVOS
+Ley Núm. 309 de 25 de Diciembre de 2002
+Ley Núm. 499 de 29 de septiembre de 2004
 
-Uno de los principales objetivos del Gobierno de Puerto Rico en años recientes ha sido lograr que todos los ciudadanos tengan acceso adecuado a servicios y facilidades de salud médico-hospitalarias de calidad, de acuerdo con sus necesidades e irrespectivamente de su condición socioeconómica y capacidad de pago. Esta importante meta social, que en gran medida representa el cumplimiento de un compromiso latente en la Constitución de Puerto Rico, surge del convencimiento, demostrado por la experiencia acumulada de varias décadas, de que el acceso adecuado a servicios de salud de calidad es un componente esencial en cualquier definición válida del concepto de calidad de vida, así como un derecho humano fundamental.
+Ley Núm. 150 de 8 de Agosto de 2006
+Ley Núm. 9 de 12 de Febrero de 2007
+Ley Núm. 127 de 27 de Septiembre de 2007
+Ley Núm. 210 de 14 de Diciembre de 2007
+Ley Núm. 96 de 19 de Junio de 2008
+Ley Núm.176 de 16 de Diciembre de 2009
+Ley Núm. 114 de 30 de Julio de 2010
+Ley Núm. 161 de 1 de Noviembre de 2010
+Ley Núm. 269 de 20 de Diciembre de 2011)
 
-Para cumplir con ese compromiso vital con el pueblo de Puerto Rico se han aprobado en años recientes numerosas leyes y se han implantado numerosas medidas administrativas y actuaciones ejecutivas encaminadas a hacer realidad el sueño de proveer a cada familia puertorriqueña de un acceso adecuado a servicios médicos de calidad, sin consideración alguna a su condición socioeconómica. Esta importante meta es ya realidad en gran medida, gracias a la aprobación de la Ley Núm. 72 de 7 de septiembre de 1993, conocida como "Ley de la Administración de Seguros de Salud de Puerto Rico". Sin embargo, para proteger la salud de nuestro pueblo no es suficiente asegurar la disponibilidad y acceso a servicios de calidad, también es necesario que los usuarios de servicios de salud conozcan sus derechos y responsabilidades y tengan disponible toda la información necesaria para tomar sus propias decisiones.
-
-Los cambios recientes en la industria de servicios de salud médico-hospitalarios también abonan a la búsqueda de medios para asegurar que los usuarios y consumidores de tales servicios tengan toda la información pertinente a su disposición a la hora de seleccionar los servicios de salud médico-hospitalarios que utilizarán. El énfasis cada día mayor en el control y reducción de costos en el cuidado de la salud, la limitación de beneficios y alternativas de tratamiento en numerosos programas y planes, el enfoque preventivo en el cuidado de la salud y la proliferación de planes y programas de cuidado dirigido (managed care) y de organizaciones de cuidado preventivo de la salud (health maintenance organizations o HMO's por sus siglas en inglés) hacen aún más importante el garantizar el libre flujo de información completa, fidedigna y veraz a los usuarios y consumidores de los servicios de salud. Es importante que los usuarios y consumidores de tales servicios estén conscientes no sólo de sus derechos sino también de sus responsabilidades, tanto económicas como de cualquier otra clase, bajo las distintas alternativas de servicios de salud y tratamiento que tienen a su disposición. En última instancia, se trata de dos caras de la misma moneda, es decir, de procurar que la población que utiliza tales servicios lo haga con plena conciencia de sus derechos y deberes, de sus prerrogativas y responsabilidades, bajo las alternativas disponibles.
-
-La promulgación de esta Ley contribuirá visiblemente a la formación de un público mejor informado, más consciente, más responsable y seguramente más saludable, lo cual tendrá el efecto de promover una utilización más eficiente de los recursos disponibles en esta importante área y redundará a largo plazo en considerable provecho para el pueblo de Puerto Rico. Se trata, a fin de cuentas, de un componente adicional en la reforma de salud y de una herramienta más en la búsqueda constante de alternativas y soluciones a los problemas de salud de nuestro pueblo, sobre todo del sector menos aventajado económicamente.
-
-Por último, la inclusión de penalidades a proveedores y aseguradores de servicios de salud médico-hospitalarios por incumplir con ciertos requisitos de esta Ley, incluyendo no divulgar la totalidad de la información requerida por esta Ley o divulgar intencionalmente o a sabiendas información falsa, asegura que los consumidores tendrán la información que necesitan y requieren para tomar las decisiones que atañen uno de los aspectos más importantes en la vida de todo ser humano: las decisiones relativas a la salud propia y de los seres queridos.
+Para establecer la “Carta de Derechos y Responsabilidades del Paciente”; disponer los
+derechos y responsabilidades de los pacientes y usuarios de servicios de salud médico-
+hospitalarios en Puerto Rico, así como de los proveedores de tales servicios y sus
+aseguradores; definir términos; fijar procedimientos de solución de querellas; imponer
+penalidades; y para otros fines relacionados.
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
