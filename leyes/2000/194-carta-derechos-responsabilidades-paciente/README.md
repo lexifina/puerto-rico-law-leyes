@@ -1,6 +1,6 @@
-# Ley Núm. 194 de 25 de agosto de 2000: Para establecer la "Carta de Derechos y Responsabilidades del Paciente"; disponer los derechos y responsabilidades de los pacientes y usuarios de servicios de salud médico-hospitalarios en Puerto Rico, así como de los proveedores de tales servicios y sus aseguradores; definir términos; fijar procedi
+# Ley Núm. 194 de 25 de agosto de 2000: Carta de Derechos y Responsabilidades del Paciente
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{7963CC2B-91D3-43FA-937E-7ED92CDB05DE}.doc>
-- Date: 2000-08-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente luego de su aprobación, pero será de aplicación, en cuanto a planes de cuidado de salud o renovaciones de éstos, a aquéllos que cobren vigencia a partir de dicha aprobación. ----------------------- 2"; aprobada el 2000-08-25; en vigor el 25 de agosto de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514132841 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/194-2000/194-2000.pdf>
+- Date: 2011-12-20 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 269 de 20 de Diciembre de 2011; fecha de aprobación de esa última enmienda (20 de diciembre de 2011); ley original aprobada el 25 de agosto de 2000; en vigor el 20 de diciembre de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 22
