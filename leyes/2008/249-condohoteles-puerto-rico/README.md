@@ -1,6 +1,6 @@
 # Ley Núm. 249 de 12 de agosto de 2008: Ley de Condohoteles de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008249.htm>
-- Date: 2008-08-12 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 249 DE 12 DE AGOSTO DE 2008"; en vigor el 12 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 47
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225347 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/249-2008.pdf>
+- Date: 2011-12-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 278 de 24 de diciembre de 2011; fecha de aprobación de esa última enmienda (24 de diciembre de 2011); ley original aprobada el 12 de agosto de 2008; en vigor el 24 de diciembre de 2011)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 49
