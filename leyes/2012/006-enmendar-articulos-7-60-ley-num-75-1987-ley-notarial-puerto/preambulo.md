@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 6 DE 4 DE ENERO DE 2012
+
+Para enmendar los Artículos 7 y 60 de la Ley Núm. 75 de 2 de julio de 1987, según enmendada, conocida como “Ley Notarial de Puerto Rico”, a los fines de añadir que la fianza requerida para el ejercicio del notariado responderá preferentemente por las cantidades que dejara de abonar el notario por concepto de la estampilla de la Sociedad para Asistencia Legal.
+
+EXPOSICION DE MOTIVOS
+
+La Ley Núm. 75 de 2 de julio de 1987, según enmendada, conocida como “Ley Notarial de Puerto Rico”, (en adelante Ley Núm. 75) fue adoptada a los fines de actualizar y establecer disposiciones sobre varios aspectos de la práctica notarial, para que el notario desempeñe su profesión con integridad, competencia y la destreza jurídica necesaria, observando diligencia, cuidado y ética al ejercer su notariado.
+
+El Artículo 59 de la Ley Núm. 75, supra, exige que todo notario registre los testimonios en que intervenga de la manera y bajo los requisitos establecidos en el Reglamento Notarial. Para mantener constancia de la actividad notarial, el Artículo 12 de dicha Ley, dispone que los notarios remitan a la Oficina de Inspección de Notarías de Puerto Rico un índice sobre sus actividades notariales, no más tarde del décimo día calendario del mes siguiente al mes informado, en el que harán constar respecto a las escrituras matrices y los testimonios por ellos autorizados en el mes precedente, los números de orden de éstos, los nombres de los comparecientes, la fecha, el objeto del instrumento o del testimonio, la cuantía de cada instrumento y el nombre de los testigos, de haber comparecido alguno, entre otros requerimientos.
+
+Por disposición de la Ley Núm. 47 de 4 de junio de 1982, según enmendada, (en adelante “Ley Núm. 47”) los notarios vienen obligados a adherir una estampilla de la Sociedad para Asistencia Legal en su Registro de Testimonios. El notario deberá adherir el sello al margen de la nota correspondiente a cada testimonio o affidávit incluida en su registro y cancelará el mismo con su sello notarial o con una marca clara y visible. Los fondos que allegan a la Sociedad para Asistencia Legal por concepto de la Ley Núm. 47, supra, representan una partida sustancial de su limitado presupuesto. Sabido es que la Sociedad es una institución sin fines de lucro dedicada, por espacio de cincuenta y cinco (55) años, a ofrecer servicios de representación legal gratuita a personas indigentes. Los abogados de la Sociedad, quienes componen menos del uno por ciento (1 %) de los abogados activos en Puerto Rico, atienden aproximadamente el cuarenta al cuarenta y cinco por ciento (40-45%) de los casos de delitos graves en nuestra jurisdicción y prácticamente la totalidad de los casos relacionados a menores y en las Salas Especializadas de Drug Courts. Ofrecen, además, representación a nivel apelativo, en la Junta de Libertad Bajo Palabra, para la presentación de remedios post-convicción y ofrecen su asesoramiento legal a este Foro Legislativo.
+
+Sin duda alguna, la Sociedad para Asistencia Legal auxilia al Estado en su deber de garantizar el derecho constitucional a asistencia de abogado. Considerando la importante y excelente labor realizada por los defensores legales de la Sociedad, resulta imprescindible que esta Asamblea Legislativa establezca las medidas necesarias para asegurar que su estabilidad financiera no quede afectada por atrasos en la cancelación de sellos requerida en virtud de la Ley Núm. 47.
+
+A tales efectos, esta Asamblea Legislativa entiende necesario enmendar la Ley Núm. 75 para añadir que la fianza requerida para el ejercicio del notariado responderá preferentemente por las cantidades que dejara de abonar el notario por concepto de la estampilla de la Sociedad para Asistencia Legal­.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
