@@ -1,6 +1,6 @@
-# Ley Núm. 10 de 5 de enero de 2012: Ley de Arbitraje Comercial Internacional en Puerto Rico
+# Ley Núm. 10 de 10 de enero de 2012: Ley de Arbitraje Comercial Internacional en Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613062058 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/10-2012.pdf>
-- Date: 2012-01-05 (fecha de aprobación: "Ley Núm. 10 de 5 de enero de 2012"; en vigor el 5 de enero de 2012)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012010.htm>
+- Date: 2012-01-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2012-01-10; en vigor el 10 de enero de 2012)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: full text (no article headings found)
