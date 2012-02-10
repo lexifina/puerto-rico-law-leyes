@@ -1,6 +1,6 @@
 # Ley Núm. 14 de 11 de enero de 2012: Ley del Consejo para el Manejo, Prevención y Asesoramiento en Seguridad
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607171558 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/SP/14-2012.pdf>
-- Date: 2012-01-11 (fecha de aprobación: "Ley Núm. 14 de 11 de enero de 2012"; en vigor el 11 de enero de 2012)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012014.htm>
+- Date: 2012-02-10 (cláusula de vigencia: "Esta Ley comenzará a regir a los treinta (30) días después de su aprobación."; aprobada el 2012-01-11 + 30 días; en vigor el 10 de febrero de 2012)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 9
