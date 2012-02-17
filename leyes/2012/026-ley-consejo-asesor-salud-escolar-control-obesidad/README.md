@@ -1,6 +1,6 @@
-# Ley Núm. 26 de 18 de enero de 2012: Ley del Consejo Asesor de Salud Escolar y Control de Obesidad
+# Ley Núm. 26 de 18 de enero de 2012: Ley del Consejo Asesor de la Salud Escolar y Control de Obesidad
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231006040841 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/26-2012.pdf>
-- Date: 2012-01-18 (fecha de aprobación: "Ley Núm. 26 de 18 de enero de 2012"; en vigor el 18 de enero de 2012)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012026.htm>
+- Date: 2012-02-17 (cláusula de vigencia: "Esta Ley comenzará a regir a los treinta (30) días después de su aprobación."; aprobada el 2012-01-18 + 30 días; en vigor el 17 de febrero de 2012)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 8
