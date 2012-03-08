@@ -1,6 +1,6 @@
-# Ley Núm. 182 de 27 de diciembre de 2001: Para autorizar la participación artística, con preferencia, de los estudiantes de las Escuelas Especializadas en Bellas Artes, Artes Visuales, Teatro, Baile y Comunicaciones de Puerto Rico en las actividades de las agencias
+# Ley Núm. 182 de 27 de diciembre de 2001: Ley de la Participación Artística de Estudiantes de las Escuelas Especializadas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001182.htm>
-- Date: 2001-12-27 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 182 DEL 27 DE DICIEMBRE DE 2001"; en vigor el 27 de diciembre de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250705042829 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/182-2001.pdf>
+- Date: 2012-03-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 52 de 8 de marzo de 2012; fecha de aprobación de esa última enmienda (8 de marzo de 2012); ley original aprobada el 27 de diciembre de 2001; en vigor el 8 de marzo de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
