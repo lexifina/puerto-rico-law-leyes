@@ -1,6 +1,6 @@
-# Ley Núm. 8 de 6 de enero de 1999: Para declarar la Semana del Trovador Puertorriqueño
+# Ley Núm. 8 de 6 de enero de 1999: Semana del Trovador Puertorriqueño y la Trovadora Puertorriqueña
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99008.htm>
-- Date: 1999-01-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-01-06; en vigor el 6 de enero de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924112652 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/8-1999.pdf>
+- Date: 2012-03-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 56 de 15 de marzo de 2012; fecha de aprobación de esa última enmienda (15 de marzo de 2012); ley original aprobada el 6 de enero de 1999; en vigor el 15 de marzo de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
