@@ -1,6 +1,6 @@
-# Ley Núm. 66 de 27 de abril de 2012: Para proclamar el mes de septiembre como el “Mes de la Paz en Puerto Rico”
+# Ley Núm. 66 de 27 de abril de 2012: Mes de la Paz en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012066.htm>
-- Date: 2012-04-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2012-04-27; en vigor el 27 de abril de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220801120744 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/66-2012.pdf>
+- Date: 2012-04-27 (fecha de aprobación: "Ley Núm. 66 de 27 de abril de 2012"; en vigor el 27 de abril de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
