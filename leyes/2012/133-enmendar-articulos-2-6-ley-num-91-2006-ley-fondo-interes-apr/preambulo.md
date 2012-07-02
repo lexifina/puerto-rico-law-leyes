@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+Ley Núm. 133 de 2 de julio de 2012
+
+Para enmendar los Artículos 2 y 6 de la Ley 91-2006, según enmendada, conocida como “Ley del Fondo de Interés Apremiante”, a los fines de añadir que se podrán utilizar los dineros recibidos de emisiones de bonos o a través de otros mecanismos de financiamiento para pagar o financiar gastos operacionales del Gobierno de Puerto Rico correspondientes al Año Fiscal 2012-13; disponer que el Fondo de Estímulo Económico de Puerto Rico, también conocido como el Fondo de Estabilización, podrá nutrirse del producto de emisiones de la Corporación para el Fondo de Interés Apremiante de Puerto Rico y de cualesquiera otros fondos que allí se depositen; disponer que los fondos depositados en el Fondo de Estímulo Económico de Puerto Rico podrán utilizarse para todos los propósitos enumerados en el Artículo 2 de la Ley 91-2006, según enmendada; y para otros propósitos.
+
+EXPOSICION DE MOTIVOS
+
+Durante este cuatrienio, el Gobierno de Puerto Rico ha implantado medidas urgentes para obtener recursos adicionales y reducir gastos operacionales para atender la peor crisis fiscal de su historia. Estas medidas permitieron que el Gobierno de Puerto Rico enfrentara y redujera un déficit presupuestario que ascendió a aproximadamente $3,300 millones dejado por la pasada administración. Aunque el Gobierno de Puerto Rico ha tomado las medidas necesarias para enfrentar esta crisis fiscal y los resultados de dichas medidas han sido positivos, la situación fiscal de Puerto Rico requiere que se adopten nuevas medidas para allegar fondos adicionales al Fondo General y proveer tiempo adicional para que las medidas implantadas cumplan su cometido.
+
+Para cumplir con dicho propósito, esta medida añade un propósito adicional para el cual se podrán utilizar los dineros allegados por la Corporación para el Fondo de Interés Apremiante de Puerto Rico (COFINA). Por ende, esta medida dispone que COFINA podrá utilizar los dineros allegados de emisiones de bonos y mediante otros mecanismos de financiamiento para pagar o financiar gastos operacionales del Gobierno de Puerto Rico correspondientes al Año Fiscal 2012-2013. Asimismo, en ánimo de proveerle flexibilidad adicional al Gobierno en sus esfuerzos de lidiar con la crisis fiscal y la reducción del déficit presupuestario heredado, esta medida amplía la fuente de fondos que podrán depositarse en el Fondo de Estímulo Económico para Puerto Rico, también conocido como el Fondo de Estabilización, y los usos autorizados para dichos fondos.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
