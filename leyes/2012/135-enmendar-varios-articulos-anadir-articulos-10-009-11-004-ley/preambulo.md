@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 135 de 3 de julio de 2012
+
+Para enmendar los Artículos 1.001, 2.002, 2.004, 3.003, 3.005, 3.007, 3.008, 3.015, 6.001, 6.004, 6.005, 6.007, 6.008, 6.010, 7.000, 7.001, 7.003, 7.004, 7.013, 8.000, 8.002, 8.003, 8.005, 8.006, 8.009, 8.011, 10.001, 10.002, 10.004, añadir los Artículos 10.009 y 11.004, enmendar y reenumerar el Artículo 11.004 como el Artículo 11.005, enmendar y reenumerar el Artículo 11.005 como el Artículo 11.006 de la Ley 222-2011, mejor conocida como “Ley para la Fiscalización del Financiamiento de Campañas Políticas en Puerto Rico”, a los fines de realizar enmiendas técnicas, aclarar definiciones, requisitos y procedimientos; autorizar a la Oficina del Contralor Electoral a contratar directamente con los planes de seguros de servicios de salud a nombre de y para beneficio de sus empleados y funcionarios; permitir al personal de la Oficina del Contralor Electoral que sea participante del Sistema de Retiro del Gobierno la opción de permanecer en el mismo o seleccionar algún otro programa de retiro privado; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La Ley 222-2011, mejor conocida como “Ley para la Fiscalización del Financiamiento de Campañas Políticas en Puerto Rico” fue aprobada el 18 de noviembre de 2011. Esta Ley establece la Oficina del Contralor Electoral con autonomía administrativa, legal y presupuestaria, separada de la Comisión Estatal de Elecciones. Asimismo, crea la figura del Contralor Electoral, autoridad nominadora y oficial ejecutivo de la Oficina del Contralor Electoral. Es a éste a quien la Ley 222-2011 le delega la fiscalización del financiamiento de las campañas políticas en Puerto Rico.
+
+Con este estatuto, Puerto Rico se convirtió en una de las primeras jurisdicciones de los Estados Unidos en atemperar su legislación electoral al caso Citizens United v. Federal Election Commision, 558 U.S. 50, 2010, decisión del Tribunal Supremo de los Estados Unidos que invalidó las limitaciones legales que prohibían a las corporaciones realizar gastos con fines electorales utilizando sus propios fondos. La Ley 222-2011, en cumplimiento con lo anterior, crea las figuras del comité de fondos segregados y del comité de gastos independientes, y le impone requisitos de registro e informes. Con lo anterior se salvaguardan la libertad de expresión de las corporaciones, pero se le provee al electorado información sobre la identidad y la fuente de los recursos utilizados para los mensajes políticos que intentan influenciarlo.
+
+Por ser la Ley 222-2011, una legislación de vanguardia, la cual, aunque mantiene elementos de la antigua Ley Electoral, contiene figuras de nueva creación, es en su aplicación que se hace aparente la necesidad de atemperarla en ambas facetas a la nueva realidad. De esta forma se evita que en la aplicación textual de la Ley la misma se convierta inoperante ante la gran gama de situaciones que rodean el proceso de campañas políticas en Puerto Rico. Habiendo sido puesta en funciones la Ley y la estructura creada por ella, se debe adaptar para aclarar lenguaje, definiciones, requisitos y procedimientos y corregir redacción, de modo que se cumpla la intención legislativa original.
+
+Por todo lo anterior, esta Asamblea Legislativa entiende necesario enmendar la Ley 222-2011, mejor conocida como “Ley para la Fiscalización del Financiamiento de Campañas Políticas en Puerto Rico”, para adaptarla a la realidad de las campañas políticas en Puerto Rico.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
