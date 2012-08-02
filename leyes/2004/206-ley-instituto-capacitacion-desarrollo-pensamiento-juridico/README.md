@@ -1,6 +1,6 @@
-# Ley Núm. 206 de 9 de agosto de 2004: Para crear el Instituto de Capacitación y Desarrollo del Pensamiento Jurídico adscrito al Departamento de Justicia; disponer sobre su organización y funcionamiento; establecer sus facultades y deberes; y asignar fondos para llevar a cabo los propósitos de la Ley.
+# Ley Núm. 206 de 9 de agosto de 2004: Ley del Instituto de Capacitación y Desarrollo del Pensamiento Jurídico del
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{89F12FE7-89FD-4CEB-BF32-45B2770973EB}.doc>
-- Date: 2004-08-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-08-09; en vigor el 9 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 11
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604125103 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/206-2004.pdf>
+- Date: 2012-08-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 147 de 2 de Agosto de 2012; fecha de aprobación de esa última enmienda (2 de agosto de 2012); ley original aprobada el 9 de agosto de 2004; en vigor el 2 de agosto de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 12
