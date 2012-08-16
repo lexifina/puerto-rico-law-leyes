@@ -1,6 +1,6 @@
-# Ley Núm. 214 de 14 de octubre de 1995: Para reglamentar el negocio de "intermediación financiera" como corredor de préstamos hipotecarios sobre bienes inmuebles, prestamista, agente, planificador, consultor o asesor financiero y corredor o intermediario de otros préstamos y financiamientos y para establecer penalidades.
+# Ley Núm. 214 de 14 de octubre de 1995: Ley para Reglamentar el Negocio de Intermediación Financiera
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{6F4D3D2A-393A-4D65-BF86-C6F2F41CCEF8}.doc>
-- Date: 1995-10-14 (fecha de aprobación: "LEY 214 14 DE OCTUBRE DE 1995"; en vigor el 14 de octubre de 1995)
-- Text layer: PDF text layer (publisher)
-- Units: 19
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104237 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/214-1995.pdf>
+- Date: 2012-08-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 179 de 16 de agosto de 2012; fecha de aprobación de esa última enmienda (16 de agosto de 2012); ley original aprobada el 14 de octubre de 1995; en vigor el 16 de agosto de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 18
