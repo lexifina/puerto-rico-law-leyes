@@ -1,6 +1,6 @@
-# Ley Núm. 296 de 25 de diciembre de 2002: Ley de Donaciones Anatómicas de Puerto R
+# Ley Núm. 296 de 25 de diciembre de 2002: Ley de Donaciones y Transplantes de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002296.htm>
-- Date: 2002-12-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2002-12-25; en vigor el 25 de diciembre de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: full text (no article headings found)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220108192919 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/296-2002.pdf>
+- Date: 2012-08-25 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 210 de 25 de agosto de 2012; fecha de aprobación de esa última enmienda (25 de agosto de 2012); ley original aprobada el 25 de diciembre de 2002; en vigor el 25 de agosto de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 31
