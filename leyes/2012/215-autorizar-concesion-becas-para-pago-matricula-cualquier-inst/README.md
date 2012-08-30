@@ -1,6 +1,6 @@
-# Ley Núm. 215 de 30 de agosto de 2012: Para autorizar la concesión de becas para el pago de matrícula en cualquier institución educativa debidamente acreditada, de parientes que sean miembros del Cuerpo de Bomberos de Puerto Rico o miembros del Negociado de Investigaciones Especiales (N.I.E.), adscritos al Departamento de Justicia
+# Ley Núm. 215 de 30 de agosto de 2012: Ley de Becas para Parientes del Cuerpo de Bomberos o del NIE Fallecidos en el
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012215.htm>
-- Date: 2012-08-30 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 215 de 30 de agosto de 2012"; en vigor el 30 de agosto de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604061940 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/215-2012.pdf>
+- Date: 2012-08-30 (fecha de aprobación: "Ley Núm. 215 de 30 de agosto de 2012"; en vigor el 30 de agosto de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
