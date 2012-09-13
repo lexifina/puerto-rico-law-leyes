@@ -1,6 +1,6 @@
-# Ley Núm. 19 de 22 de febrero de 2011: Ley del Registro Interactivo de Propiedades Públicas con Oportunidad de Desarrollo Económico o Conservación y Protección
+# Ley Núm. 19 de 22 de febrero de 2011: Ley del Registro Interactivo de Propiedades Públicas con Oportunidad de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011019.htm>
-- Date: 2011-02-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-02-22; en vigor el 22 de febrero de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151712 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Registros/19-2011/19-2011.pdf>
+- Date: 2012-09-13 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 226 de 13 de Septiembre de 2012; fecha de aprobación de esa última enmienda (13 de septiembre de 2012); ley original aprobada el 22 de febrero de 2011; en vigor el 13 de septiembre de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
