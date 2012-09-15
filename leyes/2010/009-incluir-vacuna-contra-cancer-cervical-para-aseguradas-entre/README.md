@@ -1,6 +1,6 @@
-# Ley Núm. 9 de 20 de enero de 2010: Ley para incluir la vacuna contra el cáncer cervical para aseguradas entre las edades de once (11) a dieciocho (18) años de edad en los seguros y planes de salud
+# Ley Núm. 9 de 20 de enero de 2010: Ley para Incluir en los Planes de Seguros de Salud la Vacuna Contra el Cáncer
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010009.htm>
-- Date: 2010-01-20 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 9 DE 20 DE ENERO DE 2010"; en vigor el 20 de enero de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210506143107 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/9-2010.pdf>
+- Date: 2012-09-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 255 de 15 de septiembre de 2012; fecha de aprobación de esa última enmienda (15 de septiembre de 2012); ley original aprobada el 20 de enero de 2010; en vigor el 15 de septiembre de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
