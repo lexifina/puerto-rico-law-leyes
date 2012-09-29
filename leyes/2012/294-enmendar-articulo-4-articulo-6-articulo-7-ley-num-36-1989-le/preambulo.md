@@ -1,0 +1,33 @@
+# Título y exposición de motivos
+
+LEY NUM. 294 DE 29 DE SEPTIEMBRE DE 2012
+
+Para enmendar el Artículo 4, el Artículo 6, y el Artículo 7 de la Ley Núm. 36 de 28 de julio de 1989, según enmendada, conocida como “Ley de Dinero y Otros Bienes Líquidos Abandonados o No Reclamados”, a fin de aclarar la aplicabilidad de la misma a las entidades bancarias internacionales, modificar la información contenida en el “Aviso de Dinero y Otros Bienes Líquidos No Reclamados en Poder de (nombre [de] la institución financiera o tenedor)”; disponer que copia del Aviso requerido sea publicado en la página de Internet de la institución financiera o tenedor de bienes abandonados; armonizar el pago de intereses en el reintegro de dichas cantidades con la Ley 42-2012; y para otros fines.
+
+EXPOSICION DE MOTIVOS
+
+La presente Ley tiene como propósito enmendar la Ley Núm. 36 de 28 de julio de 1989, según enmendada, conocida como “Ley de Dinero y Otros Bienes Líquidos Abandonados o No Reclamados” (en adelante, “Ley Núm. 36”) con el fin de aclarar su aplicabilidad a las entidades bancarias internacionales licenciadas bajo la Ley Núm. 52 de 11 de agosto de 1989, según enmendada, conocida como “Ley del Centro Bancario Internacional” (en adelante, “Ley Núm. 52”), modificar la información contenida en el “Aviso de Dinero y Otros Bienes Líquidos No Reclamados en Poder de (nombre [de] la institución financiera o tenedor)”, disponer que copia del Aviso requerido sea publicado en la página de Internet de la institución financiera o tenedor de bienes abandonados, y armonizar el pago de intereses en el reintegro de dichas cantidades con la Ley 42-2012.
+
+Actualmente, las entidades bancarias internacionales establecidas bajo la Ley Núm. 52 tienen la facultad de ofrecer y efectuar una amplia gama de servicios financieros y no financieros a través de todo el mundo, incluyendo los Estados Unidos, siempre y cuando éstas no realicen transacciones de negocios con residentes de Puerto Rico. La excepción a lo anterior son aquellos negocios efectuados por las entidades bancarias internacionales con los bancos pertenecientes al Gobierno de Puerto Rico o con otras entidades bancarias internacionales.
+
+Las entidades bancarias internacionales licenciadas bajo la Ley Núm. 52 se encuentran dentro de lo que la Ley Núm. 36 define como institución financiera. Ahora bien, cuando la Ley Núm. 36 hace mención a la obligación que tienen las instituciones financieras o los tenedores de dineros y otros bienes líquidos abandonados de informar y remitir los mismos a la Oficina del Comisionado de Instituciones Financieras (OCIF), lo limita a aquellos bienes pertenecientes a personas cuya última dirección conocida sea en Puerto Rico.
+
+Según fuera mencionado anteriormente, las entidades bancarias internacionales están impedidas de realizar negocios con residentes de Puerto Rico, por lo que, aún cuando éstas están incluidas dentro de lo que la Ley Núm. 36 define como “institución financiera”, las mismas actualmente no remiten a la OCIF los dineros o bienes líquidos abandonados en su poder por éstos no ser bienes pertenecientes a personas cuya última dirección conocida es en Puerto Rico.
+
+Por entender que redunda en beneficio del interés público y de los clientes de dichas entidades bancarias internacionales el que se remitan los bienes abandonados a la OCIF, esta Asamblea Legislativa propone la presente enmienda. Esto, teniendo en mente que contrario a lo que sucedería si las entidades bancarias internacionales se quedaran con dichos bienes imponiéndoles cargos por servicio hasta consumirlos en su totalidad, bajo la Ley Núm. 36 el término para reclamar dichos bienes no prescribe.
+
+De otro lado, actualmente todo tenedor de bienes abandonados o no reclamados tiene la obligación de publicar un Aviso en el periódico que debe contener, entre otras cosas, el nombre, la última dirección conocida y la cantidad de dinero u otros bienes líquidos a que tengan derecho dichas personas, sean naturales o jurídicas.
+
+Esta Asamblea Legislativa reconoce que la publicación en un periódico de circulación general de la cantidad de dinero existente en la cuenta abandonada o no reclamada, así como la última dirección conocida de un ciudadano, violenta el derecho a la privacidad de éstos, protegido y garantizado por el Artículo II, Sección 8 de la Constitución de Puerto Rico.
+
+Por su parte, el Tribunal Supremo de Puerto Rico ha interpretado el derecho a la intimidad como uno de los derechos de la personalidad, de índole innato y privado, inherente al hombre. Según sustentado por jurisprudencia estatal y federal, el derecho de intimidad en la información personal tiene varias modalidades: (1) adquisición de esta información por el Gobierno, (2) retención prolongada por el Gobierno de la información adquirida, (3) divulgación de esa información a terceros o a otras agencias del Gobierno, sin el previo consentimiento del ciudadano afectado y (4) acceso del ciudadano a su información personal recopilada por el Gobierno sobre su persona. El derecho puertorriqueño reconoce que existe una expectativa de intimidad sobre la información que las instituciones financieras poseen sobre sus clientes que sólo puede ser renunciada de manera patente, inequívoca y específica.
+
+Por otro lado, han surgido varias solicitudes en la OCIF de personas que, al conocer dicha información, interesan actuar como intermediarios contactando a los ciudadanos con la aparente intención de cobrarles comisiones por radicar la reclamación ante la OCIF. Mediante esta Ley se pretende proteger la privacidad de los ciudadanos sobre la divulgación de esta información.
+
+Con el propósito de proteger el derecho a la intimidad y propiedad de la ciudadanía, esta Asamblea Legislativa entiende que es necesario enmendar la Ley Núm. 36 para atemperarla a las realidades sociales del Puerto Rico actual, y eliminar del Aviso Público que circule en los periódicos la cantidad de dinero existente en la cuenta abandonada o no reclamada, así como la última dirección conocida de las personas según se requiere actualmente.
+
+De igual forma, y para atemperar dicho articulado con los avances tecnológicos del Siglo XXI, se propone enmendar dicho Artículo para que el Aviso publicado en el periódico de circulación general también sea publicado a través de la página de Internet de la institución financiera o tenedor.
+
+Por último, con el fin de armonizar el pago de los intereses que la OCIF está autorizada a entregar bajo la Ley Núm. 36 con las disposiciones de la Ley 42-2012, se enmienda el Artículo 7 de la Ley Núm. 36.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
