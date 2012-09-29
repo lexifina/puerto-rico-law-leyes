@@ -1,6 +1,6 @@
-# Ley Núm. 291 de 29 de septiembre de 2012: Para declarar al Fideicomiso Ballets de San Juan, como patrimonio cultural del pueblo de Puerto Rico
+# Ley Núm. 291 de 29 de septiembre de 2012: Ley para Declarar el Fideicomiso de Ballets de San Juan como Patrimonio Cultural
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012291.htm>
-- Date: 2012-09-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2012-09-29; en vigor el 29 de septiembre de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602142725 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/291-2012.pdf>
+- Date: 2012-09-29 (fecha de aprobación: "Ley Núm. 291 de 29 de septiembre de 2012"; en vigor el 29 de septiembre de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
