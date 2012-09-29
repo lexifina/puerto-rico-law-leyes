@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 285 DE 29 DE SEPTIEMBRE DE 2012
+
+Para enmendar la Ley 119-2001, según enmendada, conocida como la “Ley del Fondo y la Junta para el Desarrollo del Atleta Puertorriqueño de Alto Rendimiento a Tiempo Completo”, a los fines de crear un nuevo Artículo (3) de Política Pública, reenumerar el Artículo (3) existente como Artículo (4), crear dos nuevos Artículos (5) y (6) para añadir los derechos y deberes de todo atleta que utilice el Fondo y para reenumerar los actuales Artículos (4), (5), (6), (7), (8) y (9) como los Artículos (7), (8), (9), (10), (11) y (12).
+
+EXPOSICION DE MOTIVOS
+
+El deporte es una de las manifestaciones sociales más importantes por su carácter masivo y su fuerza movilizadora, ejerciendo de este modo, una gran influencia en nuestra vida cotidiana. Los valores que difunde el deporte y que se plasman en su práctica, constituyen un aporte sustancial en la etapa formativa y de desarrollo de cada ser humano. Más aún, cuando vemos el deporte como un mecanismo de representación de nuestros colores patrios, el mismo se vuelve parte fundamental de nuestro ser, haciéndonos partícipes del mismo. Sin embargo, la mayoría de nosotros tiene un rol de espectador en cada deporte, siendo nuestros atletas de alto rendimiento a tiempo completo los que sudan y luchan los triunfos atléticos de Puerto Rico.
+
+A estos fines, el Gobierno de Puerto Rico ha reconocido la importancia del deporte en el país, en su rol de unir a los puertorriqueños y en afirmar el sentido de superación y unidad que esto representa. De igual modo, se han reconocido los sacrificios y vicisitudes por las que pasan nuestros atletas, sus Federaciones y el Comité Olímpico de Puerto Rico para poder entrenarse adecuadamente para sus compromisos deportivos dentro y fuera de la Isla. Es por esta razón, que se creó la Ley Núm. 119 de 17 de agosto de 2001, conocida como la “Ley del Fondo y la Junta para el Desarrollo del Atleta Puertorriqueño de Alto Rendimiento a Tiempo Completo”. En la misma, se desarrollan estrategias de apoyo a los atletas y deportes de conjunta con capacidad y aptitud para la competencia olímpica, paralímpica e internacional. Esta Ley está dirigida primordialmente a la creación de un fondo que estará designado a financiar el entrenamiento de un grupo selecto de atletas y deportes de conjunta proveyéndoles los medios técnicos, científicos y económicos necesarios para su preparación deportiva.
+
+No obstante, la Ley Núm. 119, supra, carece de una política pública que esboce la intención del Gobierno de Puerto Rico con respecto al atleta puertorriqueño de alto rendimiento a tiempo completo, no los derechos y deberes de los mismos. Es por todo lo anterior, que se hace necesario enmendar la Ley Núm. 119, supra, para continuar garantizándole a cada atleta poder contar con entrenamientos de mejor calidad y mejores garantías por parte del gobierno. La Asamblea Legislativa de Puerto Rico tiene un interés apremiante en mejorar el desempeño de nuestros atletas y entiende, que la aprobación de esta medida contribuye significativamente a ese objetivo.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
