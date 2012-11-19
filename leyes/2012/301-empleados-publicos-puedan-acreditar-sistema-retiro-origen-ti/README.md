@@ -1,6 +1,6 @@
-# Ley Núm. 301 de 9 de noviembre de 2012: Ley para los empleados públicos puedan acreditar en el Sistema de Retiro de origen el tiempo servido por un participante de cualquier Sistema de Retiro que se acoge a licencia sin sueldo para prestar servicios como empleado de confianza
+# Ley Núm. 301 de 19 de noviembre de 2012: Ley para Disponer sobre la Acreditación en el Sistema de Retiro del Tiempo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012301.htm>
-- Date: 2012-11-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2012-11-09; en vigor el 9 de noviembre de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602121836 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Retiro/301-2012.pdf>
+- Date: 2012-11-19 (fecha de aprobación: "Ley Núm. 301 de 19 de noviembre de 2012"; en vigor el 19 de noviembre de 2012)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
