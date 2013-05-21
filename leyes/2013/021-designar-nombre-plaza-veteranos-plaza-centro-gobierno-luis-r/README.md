@@ -1,6 +1,6 @@
-# Ley Núm. 21 de 21 de mayo de 2013: Para designar con el nombre de “Plaza de los Veteranos”, la plaza del Centro de Gobierno “Luis Rivera Arroyo”, de Yabucoa
+# Ley Núm. 21 de 21 de mayo de 2013: Plaza de los Veteranos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013021.htm>
-- Date: 2013-05-21 (cláusula de vigencia: "Esta ley empezará a regir inmediatamente después de su aprobación."; aprobada el 2013-05-21; en vigor el 21 de mayo de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104341 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/21-2013.pdf>
+- Date: 2013-05-21 (fecha de aprobación: "Ley Núm. 21 de 21 de mayo de 2013"; en vigor el 21 de mayo de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
