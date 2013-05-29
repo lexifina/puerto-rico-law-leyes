@@ -1,6 +1,6 @@
-# Ley Núm. 45 de 25 de febrero de 1998: Para crea la "Ley de Relaciones del Trabajo para el Servicio Público de Puerto Rico"
+# Ley Núm. 45 de 25 de febrero de 1998: Ley de Relaciones del Trabajo para el Servicio Público de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/lex98045.htm>
-- Date: 1998-02-25 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-02-25; en vigor el 25 de febrero de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507013605 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Trabajo/45-1998/45-1998.pdf>
+- Date: 2013-05-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 22 de 29 de Mayo de 2013; fecha de aprobación de esa última enmienda (29 de mayo de 2013); ley original aprobada el 25 de febrero de 1998; en vigor el 29 de mayo de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 18
