@@ -1,6 +1,6 @@
-# Ley Núm. 183 de 29 de julio de 1998: Establecer Oficina de Compensación a Víctimas de Delito, adscrita al Departamento de Justicia, enmnedar Código Penal y otras leyes penales
+# Ley Núm. 183 de 29 de julio de 1998: Ley de Compensación y Servicios a las Víctimas y Testigos de Delito
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98183.htm>
-- Date: 1998-09-27 (cláusula de vigencia: "Esta Ley comenzará a regir a los sesenta (60) días después de su aprobación. La imposición de la pena especial establecida por el Artículo 49-C del Código Penal del Estado Libre Asociado Puerto Rico comenzará a regir treinta (30) días después de"; aprobada el 1998-07-29 + 60 días; en vigor el 27 de septiembre de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 19
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605050131 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Testigos/183-1998.pdf>
+- Date: 2013-06-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 43 de 30 de Junio de 2013; fecha de aprobación de esa última enmienda (30 de junio de 2013); ley original aprobada el 29 de julio de 1998; en vigor el 30 de junio de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 18
