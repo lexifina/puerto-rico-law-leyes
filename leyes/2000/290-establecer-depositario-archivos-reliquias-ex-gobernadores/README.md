@@ -1,6 +1,6 @@
-# Ley Núm. 290 de 1 de septiembre de 2000: Para establecer el “Depositario de Archivos y Reliquias de Ex-Gobernadores y Ex-Primeras Damas de Puerto Rico”, a fin de preservar y mantener disponibles los materiales históricos pertenecientes a los ex-gobernadores y ex-primeras damas; autorizar a recibir donaciones de entidades públicas, privadas
+# Ley Núm. 290 de 1 de septiembre de 2000: Ley para Establecer el “Depositario de Archivos y Reliquias de Ex-Gobernadores
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{AB596414-52CA-4868-9250-48522C82EA28}.doc>
-- Date: 2000-09-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-09-01; en vigor el 1 de septiembre de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602142728 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/290-2000.pdf>
+- Date: 2013-06-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 41 de 30 de junio de 2013; fecha de aprobación de esa última enmienda (30 de junio de 2013); ley original aprobada el 1 de septiembre de 2000; en vigor el 30 de junio de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
