@@ -1,6 +1,6 @@
-# Ley Núm. 66 de 22 de julio de 2013: Para prohibir la otorgación de bonos por concepto de productividad o análogos en todas las Agencias, Corporaciones e Instrumentalidades Públicas del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 66 de 22 de julio de 2013: Ley para Prohibir la Otorgación de Bonos de Productividad en el Gobierno del
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013066.htm>
-- Date: 2013-07-22 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2013-07-22; en vigor el 22 de julio de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210527003247 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Bonificaciones/66-2013.pdf>
+- Date: 2013-07-22 (fecha de aprobación: "Ley Núm. 66 de 22 de julio de 2013"; en vigor el 22 de julio de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
