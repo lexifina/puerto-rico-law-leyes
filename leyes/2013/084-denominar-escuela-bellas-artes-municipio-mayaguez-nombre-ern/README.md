@@ -1,6 +1,6 @@
-# Ley Núm. 84 de 24 de julio de 2013: Para denominar la Escuela de Bellas Artes del Municipio de Mayagüez, con el nombre de "Ernesto Ramos Antonini"
+# Ley Núm. 84 de 24 de julio de 2013: Ernesto Ramos Antonini
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013084.htm>
-- Date: 2013-07-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2013-07-24; en vigor el 24 de julio de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924130304 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/84-2013.pdf>
+- Date: 2013-07-24 (fecha de aprobación: "Ley Núm. 84 de 24 de julio de 2013"; en vigor el 24 de julio de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
