@@ -1,6 +1,6 @@
-# Ley Núm. 78 de 14 de agosto de 1997: Reglamentar las pruebas de sustancias controladas en los empleos públicos
+# Ley Núm. 78 de 14 de agosto de 1997: Ley para Reglamentar las Pruebas para la Detección de Sustancias
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97078.htm>
-- Date: 1997-08-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. No obstante, a los efectos del funcionamiento e implantación de sus disposiciones, dentro de los ciento ochenta (180) días de su aprobación: a) Toda Agencia y Agencia de Segurid"; aprobada el 1997-08-14; en vigor el 14 de agosto de 1997)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210512104817 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Humanos/78-1997/78-1997.pdf>
+- Date: 2013-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 91 de 30 de Julio de 2013; fecha de aprobación de esa última enmienda (30 de julio de 2013); ley original aprobada el 14 de agosto de 1997; en vigor el 30 de julio de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 25
