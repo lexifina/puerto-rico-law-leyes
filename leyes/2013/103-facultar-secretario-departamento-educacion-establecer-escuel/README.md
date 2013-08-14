@@ -1,6 +1,6 @@
-# Ley Núm. 103 de 14 de agosto de 2013: Ley para facultar al Secretario del Departamento de Educación y establecer la Escuela de Bellas Artes y Música de la Montaña
+# Ley Núm. 103 de 14 de agosto de 2013: Ley de la Escuela de Bellas Artes y Música de la Montaña Luis Muñoz Rivera en Utuado
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013103.htm>
-- Date: 2013-08-14 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 103 DE 14 DE AGOSTO DE 2013"; en vigor el 14 de agosto de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 11
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613061950 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/103-2013.pdf>
+- Date: 2013-08-14 (fecha de aprobación: "Ley Núm. 103 de 14 de agosto de 2013"; en vigor el 14 de agosto de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 10
