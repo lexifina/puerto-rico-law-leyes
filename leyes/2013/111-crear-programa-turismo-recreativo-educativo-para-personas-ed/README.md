@@ -1,6 +1,6 @@
-# Ley Núm. 111 de 23 de septiembre de 2013: Ley para crear el Programa de Turismo Recreativo y Educativo para Personas de Edad Avanzada en la Compañía de Turismo de Puerto Rico
+# Ley Núm. 111 de 23 de septiembre de 2013: Ley del Programa de Turismo Recreativo y Educativo para Personas de Edad Avanzada
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013111.htm>
-- Date: 2013-09-23 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2013-09-23; en vigor el 23 de septiembre de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507002503 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/111-2013/111-2013.pdf>
+- Date: 2013-09-23 (fecha de aprobación: "Ley Núm. 111 de 23 de Septiembre de 2013"; en vigor el 23 de septiembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
