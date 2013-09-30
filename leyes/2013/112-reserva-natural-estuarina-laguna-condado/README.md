@@ -1,6 +1,6 @@
 # Ley Núm. 112 de 30 de septiembre de 2013: Ley de la Reserva Natural Estuarina de la Laguna del Condado
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013112.htm>
-- Date: 2013-09-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2013-09-30; en vigor el 30 de septiembre de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612151325 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/PatriNatural/112-2013.pdf>
+- Date: 2013-09-30 (fecha de aprobación: "Ley Núm. 112 de 30 de septiembre de 2013"; en vigor el 30 de septiembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
