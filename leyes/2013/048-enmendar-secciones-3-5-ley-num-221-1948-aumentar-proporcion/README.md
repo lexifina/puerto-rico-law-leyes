@@ -1,6 +1,6 @@
-# Ley Núm. 48 de 30 de junio de 2013: Para enmendar las Secciones 3 y 5 de la Ley Núm. 221 de 1948; a los fines de aumentar la proporción de máquinas en los casinos
+# Ley Núm. 48 de 30 de junio de 2013: Ley para Establecer una Aportación Especial por Servicios Profesionales y
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013048.htm>
-- Date: 2013-06-30 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2013-06-30; en vigor el 30 de junio de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528185031 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Contratos/48-2013.pdf>
+- Date: 2013-10-14 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 117 de 14 de octubre de 2013, Art. 41; fecha de aprobación de esa última enmienda (14 de octubre de 2013); ley original aprobada el 30 de junio de 2013; en vigor el 14 de octubre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
