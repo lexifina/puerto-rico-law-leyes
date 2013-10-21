@@ -1,6 +1,6 @@
-# Ley Núm. 178 de 21 de diciembre de 2001: Para establecer por Ley las normas de limitación para la participación de ciertos funcionarios del Gobierno del Estado Libre Asociado de Puerto Rico en actividades político-partidistas
+# Ley Núm. 178 de 21 de diciembre de 2001: Ley para Prohibir a los Secretarios del Depto. de Educación, Depto. de Justicia,
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001178.htm>
-- Date: 2001-12-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-12-21; en vigor el 21 de diciembre de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514144100 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Etica/178-2001/178-2001.pdf>
+- Date: 2013-10-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 121 de 21 de octubre de 2013; fecha de aprobación de esa última enmienda (21 de octubre de 2013); ley original aprobada el 21 de diciembre de 2001; en vigor el 21 de octubre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
