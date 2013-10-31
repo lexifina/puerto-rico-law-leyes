@@ -1,6 +1,6 @@
-# Ley Núm. 126 de 13 de agosto de 2013: Ley sobre el Protocolo de Servicios Interagenciales para las Personas de Edad
+# Ley Núm. 126 de 31 de octubre de 2013: Ley sobre el Protocolo de Servicios Interagenciales para las Personas de Edad Avanzada de Puerto Rico que viven en Condiciones Infrahumanas
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608050823 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20de%20Edad%20Avanzada/126-2013.pdf>
-- Date: 2013-08-13 (fecha de aprobación: "Ley Núm. 126 de 13 de agosto de 2013"; en vigor el 13 de agosto de 2013)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013126.htm>
+- Date: 2013-10-31 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2013-10-31; en vigor el 31 de octubre de 2013)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 14
