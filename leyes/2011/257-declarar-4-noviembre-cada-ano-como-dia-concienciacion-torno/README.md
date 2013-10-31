@@ -1,6 +1,6 @@
-# Ley Núm. 257 de 16 de diciembre de 2011: Para declarar el 4 de noviembre de cada año como el “Día de la Concienciación en torno a la Protección del Manatí”
+# Ley Núm. 257 de 16 de diciembre de 2011: Día de la Conservación del Manatí Caribeño en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011257.htm>
-- Date: 2011-12-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2011-12-16; en vigor el 16 de diciembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 4
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231007044104 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/257-2011.pdf>
+- Date: 2013-10-31 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 127 de 31 de octubre de 2013; fecha de aprobación de esa última enmienda (31 de octubre de 2013); ley original aprobada el 16 de diciembre de 2011; en vigor el 31 de octubre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 5
