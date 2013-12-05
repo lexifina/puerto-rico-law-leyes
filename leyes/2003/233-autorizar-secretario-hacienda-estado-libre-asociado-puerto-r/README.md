@@ -1,6 +1,6 @@
-# Ley Núm. 233 de 2 de septiembre de 2003: Para autorizar al Secretario de Hacienda del Estado Libre Asociado de Puerto Rico a imponer cargos por servicio por aquellas gestiones y transacciones de cobro que éste realiza a nombre de agencias, dependencias, entidades corporativas y otras entidades jurídicas
+# Ley Núm. 233 de 2 de septiembre de 2003: Ley para Autorizar al Secretario de Hacienda a Imponer Cargos por Servicio por
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003233.htm>
-- Date: 2003-09-02 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presiden te del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-09-02; en vigor el 2 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603055407 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/233-2003.pdf>
+- Date: 2013-12-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 143 de 5 de diciembre de 2013; fecha de aprobación de esa última enmienda (5 de diciembre de 2013); ley original aprobada el 2 de septiembre de 2003; en vigor el 5 de diciembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
