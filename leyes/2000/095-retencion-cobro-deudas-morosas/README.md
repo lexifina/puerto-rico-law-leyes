@@ -1,6 +1,6 @@
-# Ley Núm. 95 de 8 de junio de 2000: Para autorizar al Secretario de Hacienda a retener el 7 ½ % de los cobros que efectúen los empleados del Departamento de Hacienda para concederles bonos de productividad; para autorizarle además a establecer un plan para contratar servicios para el cobro de dicha deuda mediante el pago de una comisi
+# Ley Núm. 95 de 8 de junio de 2000: Ley para la Retención del Cobro de Deudas Morosas
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{2B2893BF-D493-4A62-9E24-BA6C491C95AC}.doc>
-- Date: 2000-06-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-06-08; en vigor el 8 de junio de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210506075816 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/95-2000.pdf>
+- Date: 2013-12-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 143 de 5 de diciembre de 2013; fecha de aprobación de esa última enmienda (5 de diciembre de 2013); ley original aprobada el 8 de junio de 2000; en vigor el 5 de diciembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 18
