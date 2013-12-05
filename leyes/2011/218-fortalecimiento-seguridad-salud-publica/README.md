@@ -1,6 +1,6 @@
 # Ley Núm. 218 de 7 de noviembre de 2011: Ley para el Fortalecimiento de la Seguridad y Salud Pública
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011218.htm>
-- Date: 2011-11-07 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-11-07; en vigor el 7 de noviembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 13
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604020318 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Contribuciones/218-2011.pdf>
+- Date: 2013-12-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 143 de 5 de diciembre de 2013; fecha de aprobación de esa última enmienda (5 de diciembre de 2013); ley original aprobada el 7 de noviembre de 2011; en vigor el 5 de diciembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 14
