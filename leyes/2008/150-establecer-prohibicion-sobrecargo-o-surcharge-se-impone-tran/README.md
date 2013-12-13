@@ -1,6 +1,6 @@
-# Ley Núm. 150 de 4 de agosto de 2008: Ley para establecer la prohibición al sobrecargo o “surcharge” que se impone en las transacciones de venta o arrendamiento a aquel consumidor que elige utilizar una tarjeta de crédito
+# Ley Núm. 150 de 4 de agosto de 2008: Ley para Prohibir la Imposición de un Cargo Adicional por Utilizar una Tarjeta
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008150.htm>
-- Date: 2008-08-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente a partir de la fecha de su aprobación."; aprobada el 2008-08-04; en vigor el 4 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607060515 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/150-2008.pdf>
+- Date: 2013-12-13 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 152 de 13 de Diciembre de 2013; fecha de aprobación de esa última enmienda (13 de diciembre de 2013); ley original aprobada el 4 de agosto de 2008; en vigor el 13 de diciembre de 2013)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 4
