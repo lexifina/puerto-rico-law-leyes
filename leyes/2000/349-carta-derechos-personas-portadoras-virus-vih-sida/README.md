@@ -1,6 +1,6 @@
-# Ley Núm. 349 de 2 de septiembre de 2000: Carta de Derechos de las Personas Portadoras del Virus VIH/SIDA
+# Ley Núm. 349 de 2 de septiembre de 2000: Carta de Derechos de las Personas Portadoras del Virus VIH/SIDA en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000349.htm>
-- Date: 2000-09-02 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-09-02; en vigor el 2 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015827 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cartas%20de%20Derechos/349-2000/349-2000.pdf>
+- Date: 2014-01-03 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 9 de 3 de Enero de 2014; fecha de aprobación de esa última enmienda (3 de enero de 2014); ley original aprobada el 2 de septiembre de 2000; en vigor el 3 de enero de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
