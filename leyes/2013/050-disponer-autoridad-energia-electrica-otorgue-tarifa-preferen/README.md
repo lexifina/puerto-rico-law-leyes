@@ -1,6 +1,6 @@
-# Ley Núm. 50 de 1 de julio de 2013: Para disponer que la Autoridad de Energía Eléctrica otorgue una tarifa preferencial por el consumo de energía eléctrica a la Autoridad de Acueductos y Alcantarillados
+# Ley Núm. 50 de 1 de julio de 2013: Ley de la Tarifa Preferencial por el Consumo de Energía Eléctrica a la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013050.htm>
-- Date: 2013-07-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2013-07-01; en vigor el 1 de julio de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528164443 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Tarifas/50-2013.pdf>
+- Date: 2014-01-03 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 13 de 3 de Enero de 2014; fecha de aprobación de esa última enmienda (3 de enero de 2014); ley original aprobada el 1 de julio de 2013; en vigor el 3 de enero de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
