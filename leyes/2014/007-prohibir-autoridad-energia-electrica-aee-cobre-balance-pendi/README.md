@@ -1,6 +1,6 @@
-# Ley Núm. 7 de 3 de enero de 2014: Para prohibir que la Autoridad de Energía Eléctrica (AEE) cobre un balance pendiente de pago por concepto de suministro de energía de un cliente a un nuevo cliente
+# Ley Núm. 7 de 3 de enero de 2014: Ley para Prohibir a la AEE el Cobro de un Balance Pendiente de Pago por
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014007.htm>
-- Date: 2014-01-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-01-03; en vigor el 3 de enero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210925154127 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/7-2014.pdf>
+- Date: 2014-01-03 (fecha de aprobación: "Ley Núm. 7 de 3 de enero de 2014"; en vigor el 3 de enero de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
