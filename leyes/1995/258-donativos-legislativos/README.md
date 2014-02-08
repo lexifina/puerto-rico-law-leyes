@@ -1,6 +1,6 @@
-# Ley Núm. 258 de 29 de diciembre de 1995: Para establecer los requisitos, normas y procedimientos para otorgar donativos legislativos a entidades semipúblicas y privadas sin fines pecuniarios que cumplan o realicen una función o actividad pública reconocida; disponer lo relativo a la evaluación y consideración de las solicitudes de tales do
+# Ley Núm. 258 de 29 de diciembre de 1995: Ley de Donativos Legislativos
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{8318305D-3DC8-4D2D-A42E-23669523C13A}.doc>
-- Date: 1995-12-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ----------------------- 24"; aprobada el 1995-12-29; en vigor el 29 de diciembre de 1995)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225214 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Donaciones/258-1995.pdf>
+- Date: 2014-02-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 22 de 8 de Febrero de 2014; fecha de aprobación de esa última enmienda (8 de febrero de 2014); ley original aprobada el 29 de diciembre de 1995; en vigor el 8 de febrero de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 22
