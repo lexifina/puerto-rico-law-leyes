@@ -1,6 +1,6 @@
-# Ley Núm. 29 de 19 de febrero de 2014: Para declarar Zona Histórica el área urbana en el entorno inmediato de la Universidad del Sagrado Corazón en el Bo. Santurce de San Juan
+# Ley Núm. 29 de 19 de febrero de 2014: Ley de la Zona Histórica del Sagrado Corazón
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014029.htm>
-- Date: 2014-02-19 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-02-19; en vigor el 19 de febrero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231003060850 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/29-2014.pdf>
+- Date: 2014-02-19 (fecha de aprobación: "Ley Núm. 29 de 19 de febrero de 2014"; en vigor el 19 de febrero de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
