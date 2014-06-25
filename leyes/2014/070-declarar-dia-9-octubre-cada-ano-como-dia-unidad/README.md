@@ -1,6 +1,6 @@
-# Ley Núm. 70 de 25 de junio de 2014: Para declarar el día 9 de octubre de cada año como el “ Día de la Unidad”
+# Ley Núm. 70 de 25 de junio de 2014: Día de la Unidad
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014070.htm>
-- Date: 2014-06-25 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-06-25; en vigor el 25 de junio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210526130404 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Hostigamiento/70-2014/70-2014.pdf>
+- Date: 2014-06-25 (fecha de aprobación: "Ley Núm. 70 de 25 de Junio de 2014"; en vigor el 25 de junio de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
