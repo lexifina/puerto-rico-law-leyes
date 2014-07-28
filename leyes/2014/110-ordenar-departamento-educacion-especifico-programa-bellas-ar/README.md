@@ -1,6 +1,6 @@
-# Ley Núm. 110 de 28 de julio de 2014: Ley para ordenar al Departamento de Educación, en específico, al Programa de Bellas Artes (danza, artes visuales, teatro y música) que incluya una Unidad de Arte Musical Puertorriqueña en su currículo de música
+# Ley Núm. 110 de 28 de julio de 2014: Ley para Incluir una Unidad de Arte Musical Puertorriqueño en el Currículo Escolar
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014110.htm>
-- Date: 2014-07-28 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-07-28; en vigor el 28 de julio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220126071744 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/110-2014.pdf>
+- Date: 2014-07-28 (fecha de aprobación: "Ley Núm. 110 de 28 de julio de 2014"; en vigor el 28 de julio de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
