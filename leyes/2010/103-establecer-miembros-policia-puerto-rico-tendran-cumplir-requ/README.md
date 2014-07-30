@@ -1,6 +1,6 @@
-# Ley Núm. 103 de 29 de julio de 2010: Ley para establecer que los miembros de la Policía de Puerto Rico tendrán que cumplir con un requisito mínimo de doce (12) horas anuales de educación continua
+# Ley Núm. 103 de 29 de julio de 2010: Ley para la Educación Continua de los Miembros de la Policía de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010103.htm>
-- Date: 2010-07-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2010-07-29; en vigor el 29 de julio de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514134440 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Polic%C3%ADa/103-2010/103-2010.pdf>
+- Date: 2014-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 112 de 30 de Julio de 2014; fecha de aprobación de esa última enmienda (30 de julio de 2014); ley original aprobada el 29 de julio de 2010; en vigor el 30 de julio de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
