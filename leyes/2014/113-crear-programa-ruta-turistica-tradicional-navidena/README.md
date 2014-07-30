@@ -1,6 +1,6 @@
-# Ley Núm. 113 de 30 de julio de 2014: Ley para crear el Programa Ruta Turística Tradicional Navideña
+# Ley Núm. 113 de 30 de julio de 2014: Programa Ruta Turística Tradicional Navideña
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014113.htm>
-- Date: 2014-07-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente a partir de su aprobación."; aprobada el 2014-07-30; en vigor el 30 de julio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103827 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/113-2014/113-2014.pdf>
+- Date: 2014-07-30 (fecha de aprobación: "Ley Núm. 113 de 30 de Julio de 2014"; en vigor el 30 de julio de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
