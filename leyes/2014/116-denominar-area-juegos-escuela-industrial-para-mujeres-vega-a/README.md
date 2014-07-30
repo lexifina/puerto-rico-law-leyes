@@ -1,6 +1,6 @@
-# Ley Núm. 116 de 30 de julio de 2014: Para denominar área de juegos en Escuela Industrial para Mujeres de Vega Alta, como Espacio Sandra Zaiter
+# Ley Núm. 116 de 30 de julio de 2014: Espacio de Juegos para Niños y Niñas Sandra Zaiter
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014116.htm>
-- Date: 2014-07-30 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-07-30; en vigor el 30 de julio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240812105602 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/116-2014.pdf>
+- Date: 2014-07-30 (fecha de aprobación: "Ley Núm. 116 de 30 de julio de 2014"; en vigor el 30 de julio de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
