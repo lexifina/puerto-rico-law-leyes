@@ -1,6 +1,6 @@
-# Ley Núm. 131 de 6 de agosto de 2014: Ley del Plan Estratégico Integral Agrícola de Puerto Rico
+# Ley Núm. 131 de 6 de agosto de 2014: Se mantiene en esta Biblioteca Virtual de OGP únicamente para propósitos de archivo.
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014131.htm>
-- Date: 2014-08-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-08-06; en vigor el 6 de agosto de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608022612 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/131-2014/131-2014.pdf>
+- Date: 2014-08-06 (fecha de aprobación: "Ley Núm. 131 de 6 de agosto de 2014"; en vigor el 6 de agosto de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
