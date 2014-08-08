@@ -1,6 +1,6 @@
-# Ley Núm. 97 de 10 de junio de 2000: Para transferir la Administración de Rehabilitación Vocacional del Departamento de la Familia al Departamento del Trabajo y Recursos Humanos; derogar el inciso (e) del Artículo 5; y el Artículo 9; y se renumeran los Artículos 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 y 20 como Artículos 9, 10, 11, 12, 
+# Ley Núm. 97 de 10 de junio de 2000: Ley de Rehabilitación Vocacional de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{0038590A-B974-4840-A84A-4DB8CBD66971}.doc>
-- Date: 2000-06-10 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-06-10; en vigor el 10 de junio de 2000)
-- Text layer: PDF text layer (publisher)
-- Units: 19
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210506044007 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20con%20Impedimentos/97-2000.pdf>
+- Date: 2014-08-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 139 de 8 de Agosto de 2014; fecha de aprobación de esa última enmienda (8 de agosto de 2014); ley original aprobada el 10 de junio de 2000; en vigor el 8 de agosto de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 16
