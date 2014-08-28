@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 147 de 28 de agosto de 2014
+
+Para enmendar las Secciones 2, 3, 4; derogar la Sección 5; enmendar y reenumerar las Secciones 6, 7, 8, 9, 11, 12, 13, 16, 17 y 19; reenumerar las Secciones 10, 14, 15, 18, 21, 22 y 23 como 9, 13, 14, 17, 19, 20 y 21, respectivamente, de la Ley Núm. 293 de 15 de mayo de 1945, según enmendada; a los fines de permitir la práctica de movilidad temporera para contadores públicos autorizados de otras jurisdicciones y países que permiten acuerdos de movilidad; para enmendar los Artículos 2, 3, 4, 10 y 11A y derogar los Artículos 14 y 15 de la Ley Núm. 75 del 31 de mayo de 1973, según enmendada, a los fines de eliminar disposiciones transitorias que ya no son vigentes y atemperar la Ley a las disposiciones de la Ley Núm. 293 de 15 de mayo de 1945, según enmendada; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El Instituto Americano de Contadores Públicos Autorizados (AICPA, por sus siglas en inglés) y la Asociación Nacional de Juntas de Contabilidad Estatales (NASBA, por sus siglas en inglés) promueven la adopción de legislación que facilite la movilidad de los Contadores Públicos Autorizados dentro de los estados y territorios de los Estados Unidos de América. El término “movilidad”, según definido en el portal de NASBA, se refiere a una práctica que generalmente permite a un Contador Público Autorizado de un estado considerado “sustancialmente equivalente” a practicar fuera de su lugar principal de trabajo sin la necesidad de obtener una licencia nueva. AICPA y NASBA también promueven acuerdos de reconocimiento mutuo (“Mutual Recognition Agreements”) con otros países incluyendo, al presente, México, Canadá, Irlanda, Hong Kong, Australia y Nueva Zelanda.
+
+Actualmente, cuarenta y nueve (49) estados de los Estados Unidos de América y el Distrito de Columbia han adoptado legislación que permite la práctica de movilidad para Contadores Públicos Autorizados con licencia de otras jurisdicciones consideradas como sustancialmente equivalentes. Previo a la aprobación de la Ley 236-2012, Puerto Rico cumplía solamente con dos de los tres atributos requeridos para que las licencias fueran consideradas sustancialmente equivalentes. Por lo tanto, la referida Ley 236-2012 enmendó la Ley Núm. 293 de 15 de mayo de 1945, según enmendada, mejor conocida como “Ley de Contabilidad Pública de 1945”, a los fines de implementar el requisito de experiencia profesional para la solicitud de la licencia de Contador Público Autorizado. Esto ha permitido que Puerto Rico sea considerado sustancialmente equivalente a las otras jurisdicciones de los Estados Unidos de América, lo cual nos permite participar también en los acuerdos de reconocimiento mutuo con otros países.
+
+Ante esta oportunidad, y para promover el desarrollo económico de Puerto Rico, es necesario que nuestros Contadores Públicos Autorizados puedan proveer servicios a sus clientes en la expansión de sus operaciones fuera de Puerto Rico y que éstos también puedan desarrollar sus prácticas fuera de la Isla.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
