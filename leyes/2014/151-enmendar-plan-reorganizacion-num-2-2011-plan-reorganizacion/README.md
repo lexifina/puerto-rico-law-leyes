@@ -1,6 +1,6 @@
-# Ley Núm. 151 de 6 de septiembre de 2014: Para enmendar el Plan de Reorganización Núm. 2 de 2011, Plan de Reorganización del Departamento de Corrección y Rehabilitación de 2011
+# Ley Núm. 151 de 6 de septiembre de 2014: Ley para Establecer el Programa de Servicios con Antelación al Juicio y el Programa de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014151.htm>
-- Date: 2014-09-06 (cláusula de vigencia: "Esta ley entrará en vigor inmediatamente a partir de su aprobación."; aprobada el 2014-09-06; en vigor el 6 de septiembre de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 20
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119192442 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Correcci%C3%B3n/151-2014.pdf>
+- Date: 2014-09-06 (fecha de aprobación: "Ley Núm. 151 de 6 de septiembre de 2014"; en vigor el 6 de septiembre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 26
