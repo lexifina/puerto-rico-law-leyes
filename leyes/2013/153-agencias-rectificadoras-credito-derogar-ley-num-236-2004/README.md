@@ -1,6 +1,6 @@
-# Ley Núm. 153 de 15 de diciembre de 2013: Ley de Agencias Rectificadoras de Crédito y derogar Ley Núm. 236 de 2004
+# Ley Núm. 153 de 15 de diciembre de 2013: Ley de Agencias Rectificadoras de Crédito
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013153.htm>
-- Date: 2013-12-15 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 153 de 15 de diciembre de 2013"; en vigor el 15 de diciembre de 2013)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 15
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606134947 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/153-2013.pdf>
+- Date: 2014-09-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 170 de 29 de septiembre de 2014; fecha de aprobación de esa última enmienda (29 de septiembre de 2014); ley original aprobada el 15 de diciembre de 2013; en vigor el 29 de septiembre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 35
