@@ -1,6 +1,6 @@
-# Ley Núm. 173 de 13 de octubre de 2014: Para crear la “Ley para Fomentar las Industrias Creativas”; disponer la política pública del Estado Libre Asociado de Puerto Rico para estimular y promover las industrias creativas; establecer las funciones de la Compañía de Comercio y Exportación con respecto a las industrias creativas; crear el Co
+# Ley Núm. 173 de 13 de octubre de 2014: Ley para Fomentar las Industrias Creativas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014173.htm>
-- Date: 2014-10-13 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-10-13; en vigor el 13 de octubre de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605135152 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Empleos/173-2014/173-2014.pdf>
+- Date: 2014-10-13 (fecha de aprobación: "Ley Núm. 173 de 13 de octubre de 2014"; en vigor el 13 de octubre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 22
