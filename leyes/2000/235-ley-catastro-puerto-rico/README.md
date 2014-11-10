@@ -1,6 +1,6 @@
-# Ley Núm. 235 de 30 de agosto de 2000: Para crear la Ley sobre el Catastro Multifinalitario y Multidisciplinario de Puerto Rico, bajo la autoridad y responsabilidad del Centro de Recaudación de Ingresos Municipales (CRIM).
+# Ley Núm. 235 de 30 de agosto de 2000: Ley del Catastro de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{2019845B-FCB7-41AB-99DF-FC6452636F73}.doc>
-- Date: 2000-08-30 (fecha de aprobación: "LEY 235 30 DE AGOSTO DE 2000"; en vigor el 30 de agosto de 2000)
-- Text layer: PDF text layer (publisher)
-- Units: 18
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603055347 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Terrenos/235-2000.pdf>
+- Date: 2014-11-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 184 de 10 de noviembre de 2014; fecha de aprobación de esa última enmienda (10 de noviembre de 2014); ley original aprobada el 30 de agosto de 2000; en vigor el 10 de noviembre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 19
