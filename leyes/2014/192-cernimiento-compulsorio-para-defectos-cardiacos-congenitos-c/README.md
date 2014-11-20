@@ -1,6 +1,6 @@
-# Ley Núm. 192 de 20 de noviembre de 2014: Ley para el cernimiento compulsorio para defectos cardíacos congénitos críticos mediante la oximetría de pulso
+# Ley Núm. 192 de 20 de noviembre de 2014: Ley para el Cernimiento Compulsorio para Defectos Cardíacos Congénitos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014192.htm>
-- Date: 2014-11-20 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-11-20; en vigor el 20 de noviembre de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151648 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/192-2014.pdf>
+- Date: 2014-11-20 (fecha de aprobación: "Ley Núm. 192 de 20 de noviembre de 2014"; en vigor el 20 de noviembre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
