@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 226 de 17 de diciembre de 2014
+
+Para añadir una nueva Sección 2 al Artículo 29 de la Ley 355-1999, según enmendada, también conocida como “Ley Uniforme de Rótulos y Anuncios de 1999”, a los fines de facultar a la Compañía de Turismo de Puerto Rico (“CTPR”) a solicitar ante el Tribunal de Primera Instancia la paralización de una obra de construcción o remoción de un rótulo, anuncio o tableros de anuncios (“billboards”), cuando se evidencie que el permiso fue obtenido en violación a las leyes o reglamentos aplicables, o cuando fue obtenido legítimamente pero existe evidencia de incumplimiento a leyes y reglamentos durante su ejecución u operación.
+
+EXPOSICIÓN DE MOTIVOS
+
+Durante los últimos años en Puerto Rico han proliferado los rótulos comerciales, conocidos como “billboards” edificados e instalados ilegalmente. Las vías públicas del País se encuentran inundadas de rótulos cuya ubicación no cumple con la Ley 355-1999, según enmendada, también conocida como la “Ley Uniforme de Rótulos de 1999”, debido a que se obvió el trámite de permisos antes requerido bajo la pasada Oficina del Inspector General de Permisos o el Municipio correspondiente. En otras ocasiones, se inician los trámites de permisos pero los procedimientos nunca llegan a concluirse o se obtienen los permisos mediante la presentación de información falsa o parcial ante las entidades gubernamentales. El resultado ha sido un grave problema de contaminación visual que afecta a todo Puerto Rico, incluyendo zonas de alto valor turístico e histórico cuya estética debe ser preservada con especial rigurosidad debido a que las mismas constituyen atractivos turísticos y por ende, son motor de nuestra economía.
+
+Además de los problemas estéticos que causan una mala impresión en los turistas, la contaminación visual causada por rótulos ilegales ahuyenta inversiones y desalienta la repoblación de nuestros centros urbanos. La contaminación visual también ocasiona pérdida de valor en las propiedades y desalienta el mejoramiento estético del entorno. Cuando estos rótulos o “billboards” son de tipo electrónico y se instalan en zonas turísticas o residenciales la contaminación lumínica tiene un efecto negativo para quienes se hospedan en los hoteles de Puerto Rico y para los residentes del vecindario.
+
+Esta Asamblea Legislativa se reafirma en la política pública de incentivar nuestra industria del turismo y entiende que la instalación de estos rótulos o “billboards” en las zonas turísticas o históricas del País tienen un efecto negativo. En aras de tomar las medidas necesarias y adecuadas para proteger las zonas turística de la contaminación visual es necesario otorgar legitimidad a la Compañía de Turismo de Puerto Rico (“CTPR”) y proveerle las herramientas necesarias para paralizar y cuestionar permisos que fueron obtenidos ilegalmente o en violación a las leyes y reglamentos aplicables en el caso de rótulos ubicados o a ubicarse en zonas de interés turístico o zonas antiguas e históricas.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
