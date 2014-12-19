@@ -1,6 +1,6 @@
-# Ley Núm. 11 de 11 de marzo de 2009: Ley de programas de adiestramiento y educación encaminados a garantizar igual paga por igual trabajo a las mujeres
+# Ley Núm. 11 de 11 de marzo de 2009: Ley de los Programas de Adiestramiento y Educación Encaminados a
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009011.htm>
-- Date: 2009-03-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2009-03-11; en vigor el 11 de marzo de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231048 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Trabajo/11-2009/11-2009.pdf>
+- Date: 2014-12-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 230 de 19 de Diciembre de 2014; fecha de aprobación de esa última enmienda (19 de diciembre de 2014); ley original aprobada el 11 de marzo de 2009; en vigor el 19 de diciembre de 2014)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
