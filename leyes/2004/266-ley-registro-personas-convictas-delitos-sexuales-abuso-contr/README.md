@@ -1,6 +1,6 @@
-# Ley Núm. 266 de 9 de septiembre de 2004: Para crear un Registro de Personas Convictas por Delitos Sexuales y Abuso Contra Menores; establecer quiénes serán registrados en el mismo, sus deberes y obligaciones y los de los organismos gubernamentales concernidos; disponer sobre la declaración del delincuente sexual peligroso; proveer sobre la
+# Ley Núm. 266 de 9 de septiembre de 2004: Ley del Registro de Personas Convictas por Delitos Sexuales y Abuso Contra Menores
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{CB72FB7A-9038-4B80-9761-3CB45F1F4C04}.doc>
-- Date: 2004-12-08 (cláusula de vigencia: "Esta Ley comenzará a regir a los noventa (90) días de su aprobación."; aprobada el 2004-09-09 + 90 días; en vigor el 8 de diciembre de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 17
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225011 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Justicia/266-2004/266-2004.pdf>
+- Date: 2015-02-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 5 de 2 de Febrero de 2015; fecha de aprobación de esa última enmienda (2 de febrero de 2015); ley original aprobada el 9 de septiembre de 2004; en vigor el 2 de febrero de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 16
