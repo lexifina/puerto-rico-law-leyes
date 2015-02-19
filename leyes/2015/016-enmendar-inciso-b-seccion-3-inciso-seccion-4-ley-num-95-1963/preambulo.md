@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 16 de 19 de febrero de 2015
+
+Para enmendar el inciso (b) de la Sección 3, y el inciso (a) de la Sección 4 de la Ley Núm. 95 de 29 de junio de 1963, según enmendada, conocida como “Ley de Beneficios de Salud para Empleados Públicos”, con el fin de autorizar al Superintendente de la Policía de Puerto Rico en conjunto con las organizaciones de trabajadores bona fides adscritas a la Policía de Puerto Rico, a gestionar la negociación y contratación de planes de seguros de servicios de salud para los empleados y funcionarios de la uniformada, que voluntariamente decidan acogerse a un seguro médico de salud provisto por una aseguradora privada.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley Núm. 95 de 29 de junio de 1963 establece el plan de beneficios médicos y de hospitalización para los empleados del Estado Libre Asociado de Puerto Rico, una iniciativa responsable que por los pasados cincuenta años miles de nuestros servidores públicos hayan accedido un seguro médico privado de salud. Esta Ley establece que la Administración de Seguros de Salud de Puerto Rico será la entidad encargada de gestionar con las aseguradoras la contratación de los diferentes seguros médicos para los empleados de las diversas agencias de gobierno de la Rama Ejecutiva, en aras de establecer una estructura centralizada de gestión para obtener las mejores condiciones en los contratos de seguros médicos de salud.
+
+Inicialmente, el referido estatuto únicamente excluía a los empleados y funcionarios adscritos a la Universidad de Puerto Rico y a las corporaciones públicas. Mas, la Decimocuarta Asamblea Legislativa aprobó la Ley 324-2003 para ampliar las excepciones aplicables a este estatuto e incluir a los empleados de la Rama Judicial, dentro de las entidades autorizadas a contratar un seguro de salud, sin sujeción a las negociaciones realizadas por el Gobierno Central.
+
+Posteriormente, en virtud de la Ley 11-2010, se incluyó a los miembros de la Asamblea Legislativa dentro del alcance de la referida excepción, mediante la autorización a los Presidentes de ambos Cuerpos Legislativos, para contratar directamente un plan de seguro médico para sus empleados. Finalmente, se aprobaron las leyes 276-2011 y 280-2012 para excluir a los empleados de la Oficina del Contralor y del Procurador del Ciudadano, respectivamente, de la negociación que anualmente realiza el Gobierno.
+
+De esta manera, los funcionarios y empleados adscritos a dichas instituciones pueden beneficiarse de cubiertas más competitivas, producto de una negociación directa con las aseguradoras contratantes, fundado en el principio de negociación colectiva exclusiva y basada en el perfil socio-demográfico de sus empleados, como un atractivo para acceder a este derecho estatutario. Por esta razón, esta Asamblea Legislativa considera impostergable ampliar esta normativa e incluir a los miembros de la uniformada, para que puedan negociar y contratar directamente con los planes de seguros de servicios de salud, para beneficio de los funcionarios y empleados adscritos a esta Agencia. De esta forma, el Superintendente de la Policía podrá negociar unas cubiertas más atractivas, a un costo inferior, un atractivo que promoverá mejores servicios médico-hospitalarios para nuestros policías, los profesionales responsables de garantizar la seguridad de nuestros ciudadanos.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
