@@ -1,6 +1,6 @@
-# Ley Núm. 66 de 12 de mayo de 2015: Para declarar la tercera semana del mes de abril de cada año como la “Semana de la Prevención del Síndrome del Bebé Sacudido”
+# Ley Núm. 66 de 12 de mayo de 2015: Semana de la Prevención del Síndrome del Bebé Sacudido
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015066.htm>
-- Date: 2015-05-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-05-12; en vigor el 12 de mayo de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220731205629 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/66-2015.pdf>
+- Date: 2015-05-12 (fecha de aprobación: "Ley Núm. 66 de 12 de mayo de 2015"; en vigor el 12 de mayo de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
