@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+LEY NUM. 77 DE 1 DE JUNIO DE 2015
+
+Para enmendar el Artículo 1, crear un Capítulo 1, enmendar el Artículo 2 y reenumerarlo como Artículo 1.1, reenumerar el Artículo 3 como Artículo 1.2, enmendar los Artículos 4, 5, 6 y 7, y reenumerar como Artículos 1.3, 1.4, 1.5 y 1.6, respectivamente, reenumerar los Artículos 8, 9 y 10 como Artículos 1.7, 1.8 y 1.9, respectivamente, enmendar los Artículos 11, 12 y 13 y reenumerarlos como Artículos 1.10, 1.11 y 1.12, respectivamente, reenumerar el Artículo 14 como Artículo 1.13, enmendar el Artículo 15 y reenumerarlo como Artículo 1.14, para que formen parte del Capítulo 1, crear un Capítulo 2, reenumerar los Artículos 16 y 17, como Artículos 3 y 4, respectivamente, enmendar el Artículo 18, y reenumerarlo como Artículo 5, reenumerar el Artículo 19 como Artículo 6, enmendar el Artículo 20 y reenumerarlo como Artículo 7 y reenumerar el Artículo 21, como Artículo 8 de la Ley 140-2001, según enmendada, conocida como “Ley de Créditos Contributivos por Inversión en la Nueva Construcción o Rehabilitación de Vivienda para Alquiler a Familias de Ingresos Bajos o Moderados”, con el propósito de hacer extensiva la concesión de los créditos por toda inversión en la adquisición, construcción o rehabilitación de vivienda asequible para alquiler a las personas de edad avanzada; y para otros propósitos.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 140-2001, según enmendada, fue creada con el propósito de darle un impulso a la oferta de viviendas de interés social destinada a alquiler para Familias de Ingresos Bajos o Moderados mediante la concesión de créditos contributivos por inversión en la nueva construcción o rehabilitación de vivienda.
+
+Ahora bien, es una realidad que Puerto Rico envejece cada vez más. La población puertorriqueña cada vez tiene más personas de edad avanzada y las necesidades para este grupo siguen latentes y sin atenderse de manera eficaz. Según los resultados del Censo del 2010, Puerto Rico tiene unos 3.7 millones de habitantes, de los cuales cerca de 1.2 millones tienen 50 años o más. Es decir, el treinta y tres (33%) por ciento de la población total del País se encuentra bajo la categoría de Persona de Edad Avanzada.
+
+Pese a que la población en Puerto Rico se redujo por unas 82,821 personas en el Censo del 2010 al comparar con el Censo del 2000, hubo un incremento en la población de edad avanzada. En el 2020 se proyecta que habrá alrededor de 983,130 personas con 65 años o más en el País y en 36 años, la población entre 75 a 85 años en Puerto Rico se habrá triplicado.
+
+Teniendo presente dichas proyecciones y reconociendo que uno de los problemas principales que aqueja a la población de personas de edad avanzada que continúa en aumento es la falta de vivienda adecuada, es menester de esta Asamblea Legislativa atender y llevar a cabo toda acción necesaria para atender dichas necesidades.
+
+Existe una necesidad urgente de desarrollar y proveer viviendas asequibles para nuestros envejecientes. El inventario actual de viviendas no permite ofrecer las oportunidades de adquirirlas, por lo que con la aprobación de éstos incentivos contributivos finalmente esta Asamblea Legislativa atiende una de las principales problemáticas, que es la falta de vivienda para la población de mayor crecimiento. Esta pieza legislativa hace justicia a dicha población, pues mediante ella se le podrán ofrecer alternativas viables.
+
+Asimismo, esta medida proporciona incentivos contributivos para alentar el desarrollo de viviendas para personas de edad avanzada, limitando a su vez el riesgo financiero del Estado Libre Asociado al ofrecer incentivos contributivos específicos y cuantificables a partir del comienzo de un proyecto aprobado y así evitar el ofrecimiento de garantías basadas en el desempeño operativo futuro de cualquier proyecto o garantías de préstamos a estos proyectos cuando no son cuantificables al inicio del mismo. Las enmiendas contenidas en esta legislación tendrán el efecto de ampliar la concesión de créditos contributivos por toda inversión en la adquisición, construcción o rehabilitación de vivienda asequible para alquiler a las Personas de Edad Avanzada.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
