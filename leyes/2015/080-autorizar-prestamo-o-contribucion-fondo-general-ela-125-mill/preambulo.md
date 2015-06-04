@@ -1,17 +1,31 @@
 # Título y exposición de motivos
 
+Ley para Autorizar a la Compañía de Turismo, la Compañía de Fomento Industrial,
+el Depto. de Desarrollo Económico y Comercio, la Corporación del Fondo del
+
+Seguro del Estado y el Banco de Desarrollo Económico, para que Concedan en el
+Agregado un Préstamo y/o una Contribución al Fondo General
+
 Ley Núm. 80 de 4 de junio de 2015
 
-Para autorizar a la Compañía de Turismo, la Compañía de Fomento Industrial, el Departamento de Desarrollo Económico y Comercio, la Corporación del Fondo del Seguro del Estado y el Banco de Desarrollo Económico, para que concedan en el agregado un préstamo y/o una contribución al Fondo General del Gobierno del Estado Libre Asociado de Puerto Rico de ciento veinticinco millones de dólares ($125,000,000), conforme acordado con el Director de la Oficina de Gerencia y Presupuesto; autorizar al Secretario de Hacienda a tomar los préstamos aquí establecidos; para establecer, en caso de que el negocio jurídico sea un préstamo, un plan de amortización conforme a los términos y condiciones acordados entre las entidades gubernamentales que proveen los préstamos, la Oficina de Gerencia y Presupuesto y el Secretario de Hacienda, disponiéndose que si el negocio jurídico acordado es una contribución al Fondo General, no se generará deuda alguna; proveer para el pago de los préstamos mediante asignaciones legislativas que sean cónsonas con los recursos disponibles; para autorizar a las entidades gubernamentales mencionadas en el Artículo 1, al Departamento de Hacienda y a la Oficina de Gerencia y Presupuesto a llevar a cabo todas las acciones necesarias para dar efecto a lo dispuesto en esta Ley, incluyendo la otorgación de cualquier documento si fuere necesario; proveer la fuente de repago de cualquier préstamo tomado durante el año fiscal 2014-2015 al amparo del Artículo 11 de la Ley 164-2001, según enmendada, y disponer el restablecimiento del margen prestatario; y para otros fines.
+Para autorizar a la Compañía de Turismo, la Compañía de Fomento Industrial, el Departamento
+de Desarrollo Económico y Comercio, la Corporación del Fondo del Seguro del Estado y
+el Banco de Desarrollo Económico, para que concedan en el agregado un préstamo y/o una
+contribución al Fondo General del Gobierno del Estado Libre Asociado de Puerto Rico de
+ciento veinticinco millones de dólares ($125,000,000), conforme acordado con el Director
+de la Oficina de Gerencia y Presupuesto; autorizar al Secretario de Hacienda a tomar los
+préstamos aquí establecidos; para establecer, en caso de que el negocio jurídico sea un
+préstamo, un plan de amortización conforme a los términos y condiciones acordados entre
+las entidades gubernamentales que proveen los préstamos, la Oficina de Gerencia y
+Presupuesto y el Secretario de Hacienda, disponiéndose que si el negocio jurídico acordado
+es una contribución al Fondo General, no se generará deuda alguna; proveer para el pago
+de los préstamos mediante asignaciones legislativas que sean cónsonas con los recursos
+disponibles; para autorizar a las entidades gubernamentales mencionadas en el Artículo 1,
+al Departamento de Hacienda y a la Oficina de Gerencia y Presupuesto a llevar a cabo todas
+las acciones necesarias para dar efecto a lo dispuesto en esta Ley, incluyendo la otorgación
+de cualquier documento si fuere necesario; proveer la fuente de repago de cualquier
+préstamo tomado durante el año fiscal 2014-2015 al amparo del Artículo 11 de la Ley 164-
+2001, según enmendada, y disponer el restablecimiento del margen prestatario; y para otros
+fines.
 
-EXPOSICIÓN DE MOTIVOS
-
-El presupuesto aprobado para el año fiscal 2014-2015 fue configurado por la cantidad de $9,565 millones, de los cuales $743 millones están dirigidos para el pago de la deuda pública. El mismo se basó en el estimado de recaudos provisto por el Departamento de Hacienda como parte del proceso presupuestario, donde se incluyó los ingresos que producirían la patente nacional implementada a través de la Ley 40-2013. Los recaudos del Departamento de Hacienda se han visto afectados, por lo que la Oficina de Gerencia y Presupuesto ha estado proactivamente monitoreando el gasto de las entidades gubernamentales y realizando reservas presupuestarias como medida de control, teniendo en consideración que no se afecte la prestación de servicios a la ciudadanía, y sin que se afecte la nómina gubernamental a tenor con la política pública establecida que no promueve el despido de empleados públicos. A esos fines, la OGP ha realizado reservas presupuestarias que ascienden a $125 millones, con lo que hemos manejado la insuficiencia en recaudos a febrero de 2015, según informada por el Departamento de Hacienda, la cual asciende a $121.7 millones.
-
-La presente medida persigue proveer una fuente alterna para el apoyo de las asignaciones presupuestarias del Año Fiscal 2014-2015, con lo que se viabiliza el cumplimiento de nuestras responsabilidades con la ciudadanía y nuestros empleados públicos. Esta medida es una transitoria y temporera mientras se aprueba una fuente permanente para la sostenibilidad fiscal y contributiva, que permita generar los ingresos necesarios y al mismo tiempo lograr el fuerte y contundente empuje a la economía que buscamos y que resulta indispensable para volver al camino del crecimiento sostenido y sustentable.
-
-De igual forma, la medida provee para el pago de cualquier préstamo tomado al amparo del Artículo 11 de la Ley 164-2001, según enmendada, y se dispone el restablecimiento del margen prestatario una vez realizado el pago y se provee la fuente de repago del mismo, el cual provendrá de los ingresos que reciba el Departamento de Hacienda en o antes del 31 de diciembre de 2015.
-
-Esta Administración considera que esta propuesta legislativa es una alternativa prudente y responsable en el manejo de los recursos públicos, en especial atención a la situación fiscal por la que estamos atravesando.
-
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Decrétase por la Asamblea Legislativa de Puerto Rico:
