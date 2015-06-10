@@ -1,6 +1,6 @@
 # Ley Núm. 402 de 9 de septiembre de 2000: Ley de Garantías Sobre Equipos de Asistencia Tecnológica de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000402.htm>
-- Date: 2000-09-09 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación en todo lo que no dependa de las enmiendas a los Reglamentos a prepararse por el Departamento de Asuntos del Consumidor para lo cual se dispone un término de seis (6) meses a part"; aprobada el 2000-09-09; en vigor el 9 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: full text (no article headings found)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529153134 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/402-2000.pdf>
+- Date: 2015-06-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 85 de 10 de junio de 2015; fecha de aprobación de esa última enmienda (10 de junio de 2015); ley original aprobada el 9 de septiembre de 2000; en vigor el 10 de junio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 13
