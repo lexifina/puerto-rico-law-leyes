@@ -1,6 +1,6 @@
-# Ley Núm. 95 de 30 de junio de 2015: Ley para Asegurar la Continuidad de los Servicios de Telecomunicaciones en las Entidades Gubernamentales
+# Ley Núm. 95 de 30 de junio de 2015: Ley para Asegurar la Continuidad de los Servicios de Telecomunicaciones en
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015095.htm>
-- Date: 2015-06-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-06-30; en vigor el 30 de junio de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210506065117 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Telecomunicaciones/95-2015.pdf>
+- Date: 2015-06-30 (fecha de aprobación: "Ley Núm. 95 de 30 de junio de 2015"; en vigor el 30 de junio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
