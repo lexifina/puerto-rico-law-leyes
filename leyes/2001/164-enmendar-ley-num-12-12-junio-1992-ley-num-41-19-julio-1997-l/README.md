@@ -1,6 +1,6 @@
-# Ley Núm. 164 de 17 de diciembre de 2001: Para enmendar la Ley Núm. 12 de 12 de junio de 1992, la Ley Núm. 41 de 19 de julio de 1997, la Ley Núm. 189 de 5 de septiembre de 1996, la Ley Núm. 95 de 8 de junio de 2000, y la Ley Núm. 179 de 18 de agosto de 2000
+# Ley Núm. 164 de 17 de diciembre de 2001: Ley para el Refinanciamiento de las Deudas de Entidades Gubernamentales y la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001164.htm>
-- Date: 2001-12-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2001-12-17; en vigor el 17 de diciembre de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 13
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220901044827 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/164-2001.pdf>
+- Date: 2015-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 97 de 1 de Julio de 2015; fecha de aprobación de esa última enmienda (1 de julio de 2015); ley original aprobada el 17 de diciembre de 2001; en vigor el 1 de julio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 24
