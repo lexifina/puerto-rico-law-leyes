@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 98 DE 1 DE JULIO DE 2015
+
+Para enmendar el Artículo 31 de la Ley Núm. 272-2003, según enmendada, conocida como la “Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado Libre Asociado de Puerto Rico”, a los fines de: extender el término de la asignación destinada a la Autoridad del Distrito del Centro de Convenciones de Puerto Rico; modificar las aportaciones mensuales a ser transferidas por la Compañía de Turismo a la Autoridad del Distrito del Centro de Convenciones de Puerto Rico para cubrir los costos asociados exclusivamente a la operación del Distrito del Centro de Convenciones; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Asamblea Legislativa enmendó la Ley Núm. 351-2000, conocida como la “Ley del Distrito de Comercio Mundial de las Américas” y creó la Autoridad del Distrito del Centro de Convenciones (la “Autoridad”). La Autoridad tiene el deber ministerial de promover la inversión privada para el desarrollo de facilidades hoteleras, de vivienda y de apoyo mediante industrias de servicios, de las propiedades que componen el Distrito del Centro de Convenciones de Puerto Rico (el “Distrito”), y la promoción y operación del mismo.
+
+Desde su inauguración en noviembre del 2005, el Centro de Convenciones de Puerto Rico ha generado un impacto económico en el sector hotelero, de transporte, alimento y servicios. Además, comenzando en el año 2013, la Autoridad inició y completó varias iniciativas que concluyeron en el desarrollo de terrenos del Distrito, las cuales incluyen: el desarrollo y la apertura del Hotel Hyatt House; el inicio de la construcción del Hyatt Place; entre otros. Destacamos que la Autoridad se encuentra en proceso de evaluar y/o concretizar desarrollos de otras parcelas del Distrito en las cuales se habrán de edificar restaurantes, oficinas, centros de servicios y de entretenimiento, que darán al Distrito nuevas dimensiones y permitirán, que se establezca la infraestructura para maximizar el impacto económico del Centro de Convenciones en la industria turística y promover su auto-sustentabilidad.
+
+La Ley Núm. 272-2003, según enmendada, conocida como la “Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado Libre Asociado de Puerto Rico” sirve como herramienta esencial para la administración y desarrollo del Centro de Convenciones. La misma provee a la Autoridad los recursos económicos para sustentar los costos de la operación del Centro de Convenciones de Puerto Rico, entre otras cosas. El desarrollo íntegro del Distrito redundará en el desarrollo económico de industrias relacionadas al turismo, como lo son las industrias de transportación, hoteles, restaurantes, recreación, diversión y ventas al detal. El fortalecimiento de nuestra industria turística promueve, a su vez, el crecimiento económico general de Puerto Rico y aviva el desarrollo y la inversión privada, proveyendo nuevas y mejores oportunidades de empleo.
+
+Por tal razón, esta Administración entiende necesario apoyar la continuidad del crecimiento y progreso del Distrito mediante la extensión del término de la asignación destinada a la Autoridad del Distrito del Centro de Convenciones de Puerto Rico y la modificación de las aportaciones mensuales a ser transferidas por la Compañía de Turismo a la Autoridad del Distrito del Centro de Convenciones de Puerto Rico, para cubrir los costos asociados exclusivamente a la operación del Distrito del Centro de Convenciones.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
