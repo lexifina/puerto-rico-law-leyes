@@ -1,6 +1,6 @@
-# Ley Núm. 172 de 31 de agosto de 1996: Para establecer la política pública en Puerto Rico en cuanto a la recolección, recuperación, manejo adecuado y disposición del aceite usado que se genera en Puerto Rico; prohibir la disposición de aceite usado en terrenos, alcantarillados sanitarios y pluviales, sistemas de desagüe, tanques sépticos
+# Ley Núm. 172 de 31 de agosto de 1996: Ley para el Manejo Adecuado de Aceite Usado en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/13593/172S1168.doc/{B8F5B551-5818-4074-97F4-EC3BD5E062CE}.doc>
-- Date: 1996-08-31 (fecha de aprobación en el prontuario de leyes de SUTRA (08/31/1996); en vigor el 31 de agosto de 1996)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514135948 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Ambientales/172-1996/172-1996.pdf>
+- Date: 2015-07-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 105 de 2 de Julio de 2015; fecha de aprobación de esa última enmienda (2 de julio de 2015); ley original aprobada el 31 de agosto de 1996; en vigor el 2 de julio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 18
