@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 111 de 15 de julio de 2015
+
+Para declarar el día 29 de octubre de cada año como el “Día de la Concienciación sobre los Ataques Cerebrales”, con el propósito de promocionar y concienciar acerca de la importancia de un pronto reconocimiento de los síntomas, como punto de partida para generar una consulta inmediata.
+
+EXPOSICIÓN DE MOTIVOS
+
+Según la Organización Mundial de la Salud, el accidente cerebrovascular (ACV), mejor conocido como ataque cerebral, es la primera causa de discapacidad y la segunda de muerte en países industrializados. Así las cosas, el día 29 de octubre de cada año se celebra el “Día Mundial del Ataque Cerebral o Accidente Cerebrovascular”. En Puerto Rico, el ataque cerebral es una de las principales causas de muerte, pero afortunadamente, puede tratarse y, sobre todo, prevenirse.
+
+Esta información demuestra la importancia de educar sobre la detección temprana de los síntomas de un ataque cerebral; entre estos: ausencia de sensación, debilidad o adormecimiento en la cara, el brazo o la pierna, usualmente en un lado del cuerpo; confusión, problemas repentinos para hablar o comprender el lenguaje; dificultades para ver, desde oscurecimiento hasta visión doble, con uno o ambos ojos; inconvenientes para caminar, mareo, vértigo, pérdida del equilibrio o de la coordinación motora; e intenso y súbito dolor de cabeza. Mediante la detección temprana es posible minimizar los potenciales daños que pueda ocasionar un ataque cerebral.
+
+El rápido reconocimiento de los síntomas del ataque cerebral es un factor que influye de forma determinante sobre las posibilidades de tratamiento, tanto para el accidente isquémico transitorio, producido por la súbita oclusión de una arteria cerebral, como para el accidente hemorrágico, ocasionado por la ruptura de una arteria del cerebro. El accidente isquémico transitorio puede ser tratado, en algunos casos, con drogas trombolíticas que diluyen el coágulo que ha tapado la arteria, siempre y cuando sean administradas durante las primeras horas del suceso. Asimismo, el accidente hemorrágico puede ser tratado con diversas medidas, cuyos resultados serán más notables si se inicia el tratamiento de forma temprana.
+
+Según estudios, solo uno (1) de cada cuatro (4) pacientes que sufren un ataque cerebral llega a tiempo al hospital. Hay varios factores que determinan esta baja proporción de consultas oportunas. Uno de los factores más importante es no reconocer los síntomas a tiempo. Tanto en países desarrollados como en otros con economías emergentes, el nivel de conocimiento social sobre el ataque cerebral es bajo. Esto ha motivado extensas campañas informativas que han logrado resultados alentadores en países latinoamericanos como Brasil. Uno de los datos más preocupantes es que las personas de edad avanzada, uno de los grupos con mayor desconocimiento sobre el ataque cerebral, se encuentran en mayor riesgo de sufrirlo.
+
+En Puerto Rico, los esfuerzos realizados para informar a la ciudadanía acerca del ataque cerebral han sido mínimos. No obstante, a partir de este año, los Hospitales de la red HIMA-SAN PABLO decidieron conmemorar el “Día Mundial del Ataque Cerebral”, esto a través de una campaña cuyo principal objetivo es concienciar a la comunidad sobre la existencia del ataque cerebral, con un mensaje claro y directo. En las actividades referidas, se realizan charlas gratuitas en los cuatro (4) hospitales, se ha creado un portal en Internet con información sobre el ataque cerebral (www.himapr.com/stroke) y se planifica difundir varios puntos de interés o “spots” sobre qué es un ataque cerebral y cómo se previenen.
+
+El objetivo de esta Ley es promocionar y concienciar acerca de la importancia de la detección temprana de los síntomas de un ataque cerebral como punto de partida para generar una consulta inmediata. Ello tendría el efecto de educar a la población para ponerla en posición de reconocer los síntomas de un ataque cerebral y solicitar servicios médicos inmediatamente, en caso de ser necesario, reduciendo el potencial riesgo a un irreversible daño. El ataque cerebral se puede prevenir y tratar. Por lo anterior, esta Asamblea Legislativa designa el 29 de octubre de cada año, como el “Día de la Concienciación sobre los Ataques Cerebrales.”
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
