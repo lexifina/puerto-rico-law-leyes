@@ -1,6 +1,6 @@
-# Ley Núm. 120 de 16 de julio de 2015: Ley para ordenar a la Administración de Seguros de Salud que incluya dentro de su cubierta especial la condición de Hipertensión Pulmonar
+# Ley Núm. 120 de 16 de julio de 2015: Ley para Incluir la Condición de Hipertensión Pulmonar en la Cubierta
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015120.htm>
-- Date: 2015-07-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2015-07-16; en vigor el 16 de julio de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612041845 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/120-2015.pdf>
+- Date: 2015-07-16 (fecha de aprobación: "Ley Núm. 120 de 16 de julio de 2015"; en vigor el 16 de julio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
