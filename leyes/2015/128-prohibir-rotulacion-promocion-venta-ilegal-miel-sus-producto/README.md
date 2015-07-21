@@ -1,6 +1,6 @@
-# Ley Núm. 128 de 21 de julio de 2015: Ley para prohibir la rotulación, promoción y venta ilegal de la miel y sus productos derivados
+# Ley Núm. 128 de 21 de julio de 2015: Ley para Prohibir la Rotulación, Promoción y Venta Ilegal de la Miel y sus
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015128.htm>
-- Date: 2015-07-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-07-21; en vigor el 21 de julio de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608050750 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/128-2015.pdf>
+- Date: 2015-07-21 (fecha de aprobación: "Ley Núm. 128 de 21 de julio de 2015"; en vigor el 21 de julio de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
