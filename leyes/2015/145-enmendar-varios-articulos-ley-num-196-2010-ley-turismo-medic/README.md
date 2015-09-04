@@ -1,6 +1,6 @@
-# Ley Núm. 145 de 4 de septiembre de 2015: Para enmendar los varios Artículos de la Ley Núm. 196 de 2010, Ley de Turismo Médico de Puerto Rico y derogar el apartado (5) del inciso (c) del Artículo 22 de la Ley Núm. 139 de 2008
+# Ley Núm. 145 de 4 de septiembre de 2015: (P. del S. 1324)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015145.htm>
-- Date: 2015-09-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-09-04; en vigor el 4 de septiembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220120031502 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2/0145-2015.pdf>
+- Date: 2015-09-04 (fecha de aprobación: "LEY NUM. 145 4 DE SEPTIEMBRE DE 2015"; en vigor el 4 de septiembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
