@@ -1,6 +1,6 @@
-# Ley Núm. 217 de 20 de agosto de 2004: Para crear el “Centro de Bellas Artes del Oeste” en el área oeste de Puerto Rico; disponer para su desarrollo y adquisición de terrenos para su construcción; y asignar fondos al Municipio de Mayagüez para los gastos administrativos; y autorizar a incurrir en obligaciones hasta la cantidad de treinta
+# Ley Núm. 217 de 20 de agosto de 2004: Centro de Bellas Artes del Oeste
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{CDC46B65-B20B-4D66-971B-487103FA2133}.doc>
-- Date: 2004-08-20 (fecha de aprobación: "LEY NUM. 217 20 DE AGOSTO DE 2004"; en vigor el 20 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220114173906 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/217-2004.pdf>
+- Date: 2015-10-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 164 de 8 de octubre de 2015; fecha de aprobación de esa última enmienda (8 de octubre de 2015); ley original aprobada el 20 de agosto de 2004; en vigor el 8 de octubre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
