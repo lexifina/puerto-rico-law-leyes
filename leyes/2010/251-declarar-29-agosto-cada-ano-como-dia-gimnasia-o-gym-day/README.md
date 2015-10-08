@@ -1,6 +1,6 @@
-# Ley Núm. 251 de 30 de diciembre de 2010: Para declarar el 29 de agosto de cada año como “El Día de la Gimnasia” o “Gym Day”
+# Ley Núm. 251 de 30 de diciembre de 2010: Día de la Gimnasia
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010251.htm>
-- Date: 2010-12-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2010-12-30; en vigor el 30 de diciembre de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231008040525 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/251-2010.pdf>
+- Date: 2015-10-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 168 de 8 de octubre de 2015; fecha de aprobación de esa última enmienda (8 de octubre de 2015); ley original aprobada el 30 de diciembre de 2010; en vigor el 8 de octubre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
