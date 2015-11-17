@@ -1,6 +1,6 @@
-# Ley Núm. 173 de 31 de agosto de 1996: Para establecer el "Programa de Subsidio de Arrendamiento y de Mejoras para Vivienda a Personas de Mayor Edad con Ingresos Bajos", a los fines de facilitar vivienda a este grupo de la población, crear un fondo especial para esos propósitos y enmendar el párrafo tercero del Artículo 14 de la Ley Núm.
+# Ley Núm. 173 de 31 de agosto de 1996: Ley del “Programa de Pareo Estatal de Arrendamiento para Viviendas de Veteranos y
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/15488/173S1274.doc/{A6DB743E-9007-4981-847E-C7CAED126115}.doc>
-- Date: 1996-08-31 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ----------------------- 6"; aprobada el 1996-08-31; en vigor el 31 de agosto de 1996)
-- Text layer: Word (texto según aprobado)
-- Units: 8
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250705043651 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/173-1996.pdf>
+- Date: 2015-11-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 187 de 17 de Noviembre de 2015; fecha de aprobación de esa última enmienda (17 de noviembre de 2015); ley original aprobada el 31 de agosto de 1996; en vigor el 17 de noviembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 10
