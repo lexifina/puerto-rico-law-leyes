@@ -1,6 +1,6 @@
-# Ley Núm. 157 de 19 de septiembre de 2015: Para enmendar el inciso (h) del Artículo 6 de la Ley Núm. 253 de 1995, Ley de Seguro de Responsabilidad Obligatorio para Vehículos de Motor
+# Ley Núm. 157 de 19 de septiembre de 2015: Fondo Legislativo para Impacto Comunitario
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015157.htm>
-- Date: 2015-09-19 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente a partir de su aprobación."; aprobada el 2015-09-19; en vigor el 19 de septiembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423220924 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/157-2015.pdf>
+- Date: 2015-12-07 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 201 del 7 de diciembre de 2015; fecha de aprobación de esa última enmienda (7 de diciembre de 2015); ley original aprobada el 19 de septiembre de 2015; en vigor el 7 de diciembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
