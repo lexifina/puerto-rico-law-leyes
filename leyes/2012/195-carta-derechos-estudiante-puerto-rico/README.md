@@ -1,6 +1,6 @@
-# Ley Núm. 195 de 22 de agosto de 2012: La Carta de Derechos del Estudiante de Puerto Rico
+# Ley Núm. 195 de 22 de agosto de 2012: La Carta de Derechos del Estudiante
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012195.htm>
-- Date: 2012-08-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2012-08-22; en vigor el 22 de agosto de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151557 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cartas%20de%20Derechos/195-2012/195-2012.pdf>
+- Date: 2015-12-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 205 de 8 de Diciembre de 2015; fecha de aprobación de esa última enmienda (8 de diciembre de 2015); ley original aprobada el 22 de agosto de 2012; en vigor el 8 de diciembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
