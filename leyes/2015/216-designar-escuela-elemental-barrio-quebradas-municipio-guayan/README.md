@@ -1,0 +1,6 @@
+# Ley Núm. 216 de 14 de diciembre de 2015: Para designar la Escuela Elemental del Barrio Quebradas del Municipio de Guayanilla, como Escuela “Herminio Arzola Emmanuelli”
+
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015216.htm>
+- Date: 2015-12-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-12-14; en vigor el 14 de diciembre de 2015)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 3
