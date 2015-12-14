@@ -1,6 +1,6 @@
-# Ley Núm. 218 de 14 de diciembre de 2015: Para denominar el tramo del lado oeste de la Casa Olímpica, con el nombre de Pierre de Coubertin
+# Ley Núm. 218 de 14 de diciembre de 2015: Pierre de Coubertin
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015218.htm>
-- Date: 2015-12-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente luego de su aprobación."; aprobada el 2015-12-14; en vigor el 14 de diciembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220114132046 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/218-2015.pdf>
+- Date: 2015-12-14 (fecha de aprobación: "Ley Núm. 218 de 14 de diciembre de 2015"; en vigor el 14 de diciembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
