@@ -1,6 +1,6 @@
-# Ley Núm. 293 de 21 de agosto de 1999: Para crear la Ley de la Junta Interagencial para el Manejo de las Playas de Puerto Rico
+# Ley Núm. 293 de 21 de agosto de 1999: Ley de la Junta Interagencial para el Manejo de las Playas de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99293.htm>
-- Date: 1999-09-20 (cláusula de vigencia: "Esta Ley entrará en vigor a los treinta (30) días luego de su aprobación."; aprobada el 1999-08-21 + 30 días; en vigor el 20 de septiembre de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602121943 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Playas/293-1999.pdf>
+- Date: 2015-12-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 221 de 17 de Diciembre de 2015; fecha de aprobación de esa última enmienda (17 de diciembre de 2015); ley original aprobada el 21 de agosto de 1999; en vigor el 17 de diciembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
