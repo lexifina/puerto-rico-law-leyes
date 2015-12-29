@@ -1,6 +1,6 @@
-# Ley Núm. 250 de 29 de diciembre de 2015: Para decretar el tercer sábado del mes de noviembre de cada año como “Día del Puertorriqueño Ausente”
+# Ley Núm. 250 de 29 de diciembre de 2015: Día del Puertorriqueño Ausente
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015250.htm>
-- Date: 2015-12-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-12-29; en vigor el 29 de diciembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231008040550 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/250-2015.pdf>
+- Date: 2015-12-29 (fecha de aprobación: "Ley Núm. 250 de 29 de diciembre de 2015"; en vigor el 29 de diciembre de 2015)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
