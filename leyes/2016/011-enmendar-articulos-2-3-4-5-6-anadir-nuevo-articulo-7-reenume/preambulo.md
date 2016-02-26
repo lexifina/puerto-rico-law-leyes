@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+LEY NUM. 11 DE 26 DE FEBRERO DE 2016
+
+Para enmendar los Artículos 2, 3, 4, 5, 6; añadir un nuevo Artículo 7; y reenumerar el actual Artículo 7, como el Artículo 8 de la Ley 215-2002, según enmendada, conocida como la “Ley de Promoción de Internados Cooperativistas de Puerto Rico”, a los fines de autorizar a las empresas de base cooperativa a auspiciar, semestralmente, plazas que sean destinadas a los estudiantes subgraduados y graduados del Instituto de Cooperativismo de la Universidad de Puerto Rico; disponer que la Comisión de Desarrollo Cooperativo de Puerto Rico rendirá informes anuales a la Asamblea Legislativa sobre el funcionamiento de los internados aquí instituidos; hacer correcciones técnicas a la Ley; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Mediante la Ley 215-2002, según enmendada, conocida como la “Ley de Promoción de Internados Cooperativistas de Puerto Rico”, se faculta a que la Comisión de Desarrollo Cooperativo propicie, mediante reglamento, los mecanismos necesarios para coordinar la habilitación de plazas a ser ocupadas semestralmente por los participantes del Curso de Seminario de Estudio y Trabajo en Cooperativismo con Práctica Supervisada del Instituto de Cooperativismo de la Universidad de Puerto Rico, ya sean en agencias gubernamentales relacionadas con el cooperativismo, en cualquier otra dependencia gubernamental, en los municipios o los consorcios intermunicipales.
+
+Esta Ley se promulga amparada bajo el precepto de que el cooperativismo, como institución de pueblo, debe subsistir; y que la Asamblea Legislativa, comprometida con su filosofía, debe asegurar su permanencia en Puerto Rico. Es responsabilidad del Gobierno del Estado Libre Asociado de Puerto Rico continuar desarrollando al máximo el movimiento cooperativista para brindarle a sus socios y a la ciudadanía en general, mayores y mejores servicios.
+
+Sin embargo, en la Ley no se incluyen a las empresas de base cooperativa, las cuales pueden ser creadas al amparo de la Ley 255-2002, según enmendada, conocida como la “Ley de Sociedades Cooperativas de Ahorro y Crédito de 2002”, o por la Ley 239-2004, según enmendada, conocida como la “Ley General de Sociedades Cooperativas de Puerto Rico de 2004”. Estimamos que estas instituciones privadas, al igual que otras entidades dirigidas al sector cooperativista, pueden beneficiarse ampliamente, puesto que recibirían la experiencia y el insumo de unos estudiantes con conocimientos plenos en la filosofía cooperativista.
+
+El Instituto de Cooperativismo de la Universidad de Puerto Rico, adscrito a la Facultad de Ciencias Sociales, es un centro permanente de educación cooperativa que desde su creación en el año 1953, mediante la Resolución Conjunta Núm. 95, se ha mantenido como una entidad dinámica. Como tal, posterior a la aprobación de la Ley 215-2002, según enmendada, ha estado reconceptualizando y rediseñando sus ofrecimientos académicos para atemperarlos a los nuevos cambios. Es por ello, que al día de hoy el Curso de Seminario de Estudio y Trabajo en Cooperativismo con Práctica Supervisada, que ofrecía el Instituto, fue puesto en moratoria desde el año académico 2007-2008. A este curso estaba dirigido la creación de plazas en las distintas entidades mencionadas en la Ley 215-2002, según enmendada.
+
+No obstante, en el año académico 2011-2012 fue creada la Secuencia Curricular en Cooperativismo (SCC), disponible para los estudiantes subgraduados y graduados que deseen matricularse. Además, el Consejo de Educación Superior aprobó la creación de una Maestría en Gestión y Desarrollo de Cooperativas y Organizaciones Solidarias, la que estará disponible en los próximos años académicos. Ya sea a través de la SCC, del ofrecimiento académico de una Concentración Menor en Cooperativismo o a través de la Maestría antes mencionada, los estudiantes tendrán la oportunidad de una manera electiva, no obligatoria, de participar en experiencias de estudio y trabajo en las instituciones mencionadas en la Ley 215-2002, según enmendada.
+
+Sostenemos que mediante la aprobación de esta Ley, no sólo se benefician las empresas de base cooperativa, sino los estudiantes que muy bien podrían hacer sus internados, inclusive, cercanos a sus hogares.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
