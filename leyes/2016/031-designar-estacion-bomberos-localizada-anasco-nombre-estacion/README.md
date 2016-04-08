@@ -1,6 +1,6 @@
-# Ley Núm. 31 de 8 de abril de 2016: Para designar la estación de bomberos localizada en Añasco, con el nombre de “Estación de Bomberos Jovito Lugo Portugués”
+# Ley Núm. 31 de 8 de abril de 2016: Estación de Bomberos Jovito Lugo Portugués
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016031.htm>
-- Date: 2016-04-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2016-04-08; en vigor el 8 de abril de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231001043327 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/31-2016.pdf>
+- Date: 2016-04-08 (fecha de aprobación: "Ley Núm. 31 de 8 de abril de 2016"; en vigor el 8 de abril de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
