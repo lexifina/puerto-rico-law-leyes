@@ -1,6 +1,6 @@
-# Ley Núm. 36 de 19 de abril de 2016: Ley del Buen Samaritano en Protección de la Niñez y los Animales Abandonados en Vehículos de Motor
+# Ley Núm. 36 de 19 de abril de 2016: Ley del Buen Samaritano en Protección de la Niñez y los Animales
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016036.htm>
-- Date: 2016-04-19 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2016-04-19; en vigor el 19 de abril de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015722 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Menores%20de%20Edad/36-2016/36-2016.pdf>
+- Date: 2016-04-19 (fecha de aprobación: "Ley Núm. 36 de 19 de Abril de 2016"; en vigor el 19 de abril de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
