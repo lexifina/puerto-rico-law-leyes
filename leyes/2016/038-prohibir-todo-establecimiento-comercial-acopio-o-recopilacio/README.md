@@ -1,6 +1,6 @@
-# Ley Núm. 38 de 3 de mayo de 2016: Ley para prohibir a todo establecimiento comercial el acopio o recopilación de información personal de los consumidores al momento de realizar una transacción comercial
+# Ley Núm. 38 de 3 de mayo de 2016: Ley para Prohibir que se Recopile Información Personal de un Consumidor al Momento de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016038.htm>
-- Date: 2016-05-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2016-05-03; en vigor el 3 de mayo de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529225205 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Transacciones/38-2016/38-2016.pdf>
+- Date: 2016-05-03 (fecha de aprobación: "Ley Núm. 38 de 3 de mayo de 2016"; en vigor el 3 de mayo de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
