@@ -1,6 +1,6 @@
-# Ley Núm. 75 de 5 de julio de 1995: Para estructurar un programa de incentivos especiales para estimular la rehabilitación de Río Piedras; para ordenarle a la Junta de Planificación que establezca una Zona Especial de Planificación en el Barrio Río Piedras del municipio de San Juan; para fijar los límites geográficos que cubrirá la Zo
+# Ley Núm. 75 de 5 de julio de 1995: Ley Especial para la Rehabilitación de Río Piedras
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{9751C3D9-B215-4330-BA5E-8206CC0028FC}.doc>
-- Date: 1995-07-05 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, excepto los incentivos que otorga en sus Artículos 5, 6 y 11, de los cuales entrarán en vigor para cada zona especial de planificación al completarse su proceso de designación, o"; aprobada el 1995-07-05; en vigor el 5 de julio de 1995)
-- Text layer: PDF text layer (publisher)
-- Units: 18
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210512174828 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Incentivos/75-1995/75-1995.pdf>
+- Date: 2016-05-03 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 39 de 3 de Mayo de 2016; fecha de aprobación de esa última enmienda (3 de mayo de 2016); ley original aprobada el 5 de julio de 1995; en vigor el 3 de mayo de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 21
