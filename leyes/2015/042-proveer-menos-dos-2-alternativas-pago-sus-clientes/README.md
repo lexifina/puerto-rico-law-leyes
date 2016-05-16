@@ -1,6 +1,6 @@
-# Ley Núm. 42 de 28 de marzo de 2015: Ley para proveer al menos dos (2) alternativas de pago a sus clientes
+# Ley Núm. 42 de 28 de marzo de 2015: Ley para que Toda Persona Natural o Jurídica que Preste Servicios Provea al Menos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015042.htm>
-- Date: 2015-03-28 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. No obstante, se concede un término de noventa (90) días al Departamento de Hacienda para que promulgue la reglamentación que estime pertinente, y lleve a cabo las gestiones neces"; aprobada el 2015-03-28; en vigor el 28 de marzo de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529113243 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Transacciones/42-2015/42-2015.pdf>
+- Date: 2016-05-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 46 de 16 de Mayo de 2016; fecha de aprobación de esa última enmienda (16 de mayo de 2016); ley original aprobada el 28 de marzo de 2015; en vigor el 16 de mayo de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
