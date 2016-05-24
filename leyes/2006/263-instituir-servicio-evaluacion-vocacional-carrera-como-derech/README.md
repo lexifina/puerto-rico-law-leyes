@@ -1,6 +1,6 @@
-# Ley Núm. 263 de 13 de diciembre de 2006: Ley para instituir el servicio de Evaluación Vocacional y de carrera como un derecho para los estudiantes con impedimentos de Educación Especial
+# Ley Núm. 263 de 13 de diciembre de 2006: Ley del Servicio de Evaluación Vocacional y de Carrera para los Estudiantes
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006263.htm>
-- Date: 2006-12-13 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, y se pondrá en vigor para el segundo semestre del Año Escolar 2006-2007."; aprobada el 2006-12-13; en vigor el 13 de diciembre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220120050437 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Educaci%C3%B3n%20(K-12)/263-2006/263-2006.pdf>
+- Date: 2016-05-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 53 de 24 de Mayo de 2016; fecha de aprobación de esa última enmienda (24 de mayo de 2016); ley original aprobada el 13 de diciembre de 2006; en vigor el 24 de mayo de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
