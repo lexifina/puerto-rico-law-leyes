@@ -1,6 +1,6 @@
-# Ley Núm. 119 de 11 de julio de 1998: Declarar el 2l 24 de julio como el "Día del Natalicio de Abelardo Díaz Alfaro"
+# Ley Núm. 119 de 11 de julio de 1998: Día del Natalicio de Abelardo Díaz Alfaro
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/Lex98119.htm>
-- Date: 1998-07-11 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación Derechos Reservados © 1996-2000. www.lexjuris.com LexJuris de Puerto Rico"; aprobada el 1998-07-11; en vigor el 11 de julio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250718141213 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/119-1998.pdf>
+- Date: 2016-05-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 55 de 30 de mayo de 2016; fecha de aprobación de esa última enmienda (30 de mayo de 2016); ley original aprobada el 11 de julio de 1998; en vigor el 30 de mayo de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
