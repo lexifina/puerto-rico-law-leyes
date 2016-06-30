@@ -1,6 +1,6 @@
-# Ley Núm. 205 de 9 de agosto de 2004: Para adoptar la Ley Orgánica del Departamento de Justicia, establecer las funciones y deberes del Secretario de Justicia y de los demás funcionarios y empleados del Departamento; disponer sobre el sistema de personal, la organización interna del Departamento de Justicia y crear aquellas Oficinas ind
+# Ley Núm. 205 de 9 de agosto de 2004: Ley Orgánica del Departamento de Justicia
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{D50A78EE-66AC-4CCF-B833-905C5D98EB09}.doc>
-- Date: 2004-08-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. El Secretario promulgará la reglamentación dispuesta por esta Ley dentro de los noventa (90) días de su vigencia."; aprobada el 2004-08-09; en vigor el 9 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 76
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604125109 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Justicia/205-2004/205-2004.pdf>
+- Date: 2016-06-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 67 de 30 de Junio de 2016; fecha de aprobación de esa última enmienda (30 de junio de 2016); ley original aprobada el 9 de agosto de 2004; en vigor el 30 de junio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 98
