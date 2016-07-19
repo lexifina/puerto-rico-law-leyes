@@ -1,6 +1,6 @@
-# Ley Núm. 126 de 3 de agosto de 2014: Ley del Programa de Orientación y Planificación Pre-Jubilación a los Servidores Públicos del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 126 de 3 de agosto de 2014: Ley del “Programa de Orientación y Planificación Pre-Jubilación a los Servidores
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014126.htm>
-- Date: 2014-08-03 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-08-03; en vigor el 3 de agosto de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608050819 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Retiro/126-2014.pdf>
+- Date: 2016-07-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 73 de 19 de julio de 2016; fecha de aprobación de esa última enmienda (19 de julio de 2016); ley original aprobada el 3 de agosto de 2014; en vigor el 19 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
