@@ -1,6 +1,6 @@
-# Ley Núm. 41 de 22 de julio de 2009: Ley para el Manejo Adecuado de Neumáticos de Puerto Rico y derogar Núm. 171 de 1996
+# Ley Núm. 41 de 22 de julio de 2009: Ley para el Manejo Adecuado de Neumáticos Desechados del Estado Libre Asociado
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009041.htm>
-- Date: 2010-05-18 (cláusula de vigencia: "Esta Ley entrará en vigor a los trescientos (300) días después de su aprobación."; aprobada el 2009-07-22 + 300 días; en vigor el 18 de mayo de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514122106 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Ambientales/41-2009/41-2009.pdf>
+- Date: 2016-07-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 71 de 19 de Julio de 2016; fecha de aprobación de esa última enmienda (19 de julio de 2016); ley original aprobada el 22 de julio de 2009; en vigor el 19 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 23
