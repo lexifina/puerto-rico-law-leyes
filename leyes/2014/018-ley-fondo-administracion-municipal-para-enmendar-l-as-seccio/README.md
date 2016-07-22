@@ -1,6 +1,6 @@
-# Ley Núm. 18 de 24 de enero de 2014: Ley del Fondo de Administración Municipal, para enmendar l as Secciones 4020.01, 4020.02, y la Sección 6080.14 de la Ley Núm. 1 de 2011, Código de Rentas Internas de 2011
+# Ley Núm. 18 de 24 de enero de 2014: Ley del Fondo de Administración Municipal
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014018.htm>
-- Date: 2014-01-24 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 18 DE 24 DE ENERO DE 2014"; en vigor el 24 de enero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514133942 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Municipios/18-2014/18-2014.pdf>
+- Date: 2016-07-22 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 84 de 22 de Julio de 2016; fecha de aprobación de esa última enmienda (22 de julio de 2016); ley original aprobada el 24 de enero de 2014; en vigor el 22 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
