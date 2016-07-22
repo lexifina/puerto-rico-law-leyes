@@ -1,6 +1,6 @@
-# Ley Núm. 158 de 20 de diciembre de 2005: Ley para crear y demarcar el Destino Turístico Porta del Sol ‑ Puerto Rico, Región Oeste
+# Ley Núm. 158 de 20 de diciembre de 2005: Ley del Destino Turístico Porta del Sol – Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2005/lexl2005158.htm>
-- Date: 2005-12-20 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-12-20; en vigor el 20 de diciembre de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 14
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220819123229 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/158-2005.pdf>
+- Date: 2016-07-22 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 77 de 22 de julio de 2016; fecha de aprobación de esa última enmienda (22 de julio de 2016); ley original aprobada el 20 de diciembre de 2005; en vigor el 22 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 20
