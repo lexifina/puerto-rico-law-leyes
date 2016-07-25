@@ -1,0 +1,47 @@
+# Título y exposición de motivos
+
+LEY NUM. 89 DE 25 DE JULIO DE 2016
+
+Para crear la “Ley de Empleo Temporal en el Servicio Público”; ordenar a la Oficina de Capacitación y Asesoramiento en Asuntos Laborales y de Administración de Recursos Humanos (OCALARH) a adoptar reglamentación de conformidad; derogar la Ley Núm. 110 de 26 de junio de 1958, según enmendada, mejor conocida como “Ley de Personal Irregular al Servicio del Estado Libre Asociado de Puerto Rico”; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 184-2004, según enmendada, conocida como “Ley para la Administración de los Recursos Humanos en el Servicio Público del Estado Libre Asociado de Puerto Rico”, en su Sección 6.2, dispuso que las funciones permanentes de las agencias debían ser atendidas mediante la creación de puestos, independientemente de la procedencia de los fondos. Se estableció además, que cuando surgieran necesidades temporeras, de emergencia o imprevistas, o programas o proyectos bona fide de una duración determinada, financiados con fondos federales, estatales o combinados, se crearían puestos transitorios de duración fija, por un período no mayor de doce (12) meses, pudiendo prorrogarse mientras duraran las circunstancias que dieron origen al nombramiento; en casos de programas o proyectos bona fide, los puestos transitorios se podrían extender por la duración del programa o proyecto bona fide, previa aprobación de la Oficina de Capacitación y Asesoramiento en Asuntos Laborales y de Administración de Recursos Humanos del Estado Libre Asociado de Puerto Rico (OCALARH).
+
+Con relación a este particular, también dicha Sección 6.2 dispuso que las agencias se abstendrían de crear puestos de duración fija para atender necesidades permanentes o para realizar funciones de puestos permanentes vacantes. Sin embargo, cuando se iniciaran nuevos programas o surgieran nuevas necesidades permanentes dentro de un programa, se podrían crear puestos de duración fija, por un período no mayor a un (1) año, en lo que se creaban los puestos regulares de carrera.
+
+Reza también la referida Sección 6.2, que las autoridades nominadoras se abstendrán de formalizar contratos de servicios con personas en su carácter individual, cuando las condiciones y características de la relación que se establezca entre patrono y empleado sean propias de un puesto.
+
+Por otro lado, hace más de medio siglo, se aprobó la Ley Núm. 110 de 26 de junio de 1958, mejor conocida como “Ley de Personal Irregular al Servicio del Estado Libre Asociado de Puerto Rico”, con el fin de establecer las instancias en que se reclutarían empleados para ejercer funciones por tiempo determinado; es decir, de carácter temporal o transitorio. Sin embargo, el uso del personal catalogado como irregular iba destinado a proyectos de duración determinable, como en el caso de la edificación de obras públicas.
+
+A pesar de que el reclutamiento de empleados temporales, fueran estos catalogados como: irregulares, transitorios o por contrato, no debía utilizarse como subterfugio para evadir la creación de puestos regulares de necesidad permanente, la realidad que existe hoy en el servicio público es otra.
+
+Las Estadísticas de Puestos Ocupados en el Gobierno, publicadas por el Instituto de Estadísticas de Puerto Rico, reflejan que a marzo de 2016, en los departamentos y agencias existían 12,813 puestos clasificados como Otros, donde se agrupan los puestos transitorios, irregulares y otros que denotan haber sido reclutados por tiempo definido. En esa clasificación de Otros las referidas estadísticas reflejan que las corporaciones públicas tienen 6,929 puestos con esa clasificación.
+
+Un examen de los puestos ocupados en carácter transitorio denota que muchos de estos están realizando funciones, cuya necesidad es de carácter permanente. Así, encontramos trabajadores sociales en el Departamento de la Familia, enfermeros(as) y médicos en el Departamento de Salud y técnicos de emergencias médicas en el Cuerpo de Emergencias Médicas, entre otros. En el caso del Departamento de la Familia, por ejemplo, la antigüedad promedio de los empleados transitorios es de ocho (8) años.
+
+Conforme a la cultura organizacional que impera en el servicio público, de ordinario, los empleados transitorios han gozado de un mejor standing o reputación profesional que los empleados irregulares. Esto, porque como mencionamos anteriormente, los empleados irregulares se reclutaban mayormente para obras públicas, por lo cual, de ordinario, esta clasificación se le daba a empleados para proyectos de construcción o mantenimiento de áreas verdes. En contraste, los empleados transitorios se reclutan para cubrir muchas otras clases, incluyendo profesionales, como en el caso de maestros(as), ingenieros(as), médicos, contables, abogados(as), etc.
+
+En el caso de los empleados irregulares, la Asamblea Legislativa determinó que no podían mantenerse con carácter irregular por más de tres (3) años, durante los cuales trabajaran mil ochocientas (1,800) horas o más. Un periodo tan extenso denotaba una necesidad permanente y el puesto debía ser presupuestado y creado con carácter regular en el servicio de carrera.
+
+Sin embargo, hoy en día, los empleados transitorios no han gozado de igual trato. Esto es irónico, considerando que las clasificaciones que ocupan los empleados transitorios muchas veces son profesionales, que requieren formación y adiestramiento especializado; a veces son de difícil reclutamiento y hasta se utilizan para ocupar posiciones gerenciales, que envuelven supervisión de otros empleados.
+
+Esto ha creado una disparidad en el trato de los empleados con carácter temporal en el servicio público; a unos se les llama empleados irregulares, a otros por contrato, empleados transitorios y hasta transitorios permanentes, y sus condiciones de empleo son distintas. No hay justificación para mantener tal disparidad dentro de esta categoría de empleados. Además, hay que forzar a las agencias a ser diligentes en la creación o solicitud de creación de puestos, tan pronto se detecte que las funciones que desempeña un empleado con carácter temporal en realidad son de necesidad permanente.
+
+Asimismo, clasificar correctamente a los empleados ayudará en la administración de los recursos humanos del servicio público y evitará erogación de fondos innecesarios o tener que redoblar esfuerzos de reclutamiento, cada vez que un empleado temporal abandona el servicio en búsqueda de mayor estabilidad financiera.
+
+A su vez, esto debe disminuir las reclamaciones laborales por transacciones de personal erradas, que se realizan como consecuencia de una mala categorización del empleado.
+
+Otro efecto positivo de corregir esta situación es mejorar las relaciones obrero patronales, al evitar situaciones donde unionados responden a empleados con carácter temporal, que no gozan ni de permanencia.
+
+Asimismo, una ventaja adicional de corregir esta situación, y que se debe reflejar en la economía, es que muchos de estos empleados, al no gozar de un estatus permanente, se les limitan las concesiones de crédito y préstamos, estancando otras áreas de la economía del País.
+
+Mediante esta legislación también adoptamos disposiciones provisionales para conceder estatus de empleado regular a aquellos empleados transitorios que llevan dos (2) años o más realizando funciones cuya necesidad es permanente, sujeto a ciertos requisitos para elegibilidad.
+
+A través de los años hemos sido testigos de cómo se ha intentado evitar el mantener un sistema de empleados temporales, paralelo al servicio de carrera. Sin embargo, forzosamente debemos concluir que los esfuerzos han sido infructuosos, cuando la evidencia denota que una gran parte de los empleados transitorios lleva prestando más de ocho (8) años de servicios y sigue manteniendo estatus transitorio.
+
+Corregir esta anomalía, mediante la conversión de estatus dispuesta en el Artículo 11 de esta Ley, no solo es necesario en términos de administración pública, sino que también es un mecanismo de justicia social para estos empleados que han brindado servicios al Pueblo de Puerto Rico en tiempos de crisis, sin ninguna expectativa de continuidad. Es momento de redoblar esfuerzos para retener a nuestros profesionales en la Isla y reconocer su lealtad al servicio público. Diariamente, observamos cómo empresas públicas y privadas de otras jurisdicciones llegan a Puerto Rico a reclutar profesionales para prestar servicios en diversas partes de los Estados Unidos. Cualquier persona que lea regularmente los Clasificados, habrá podido notar que ya no solo se reclutan puertorriqueños para trabajar en la agricultura norteamericana como en los años ’50; ahora también se reclutan: maestras(os), enfermeras(os), policías, ingenieros(as), entre otros, para trabajar en estados como: Texas, Florida, New Jersey, New York, Massachusetts, etc.
+
+Por todo lo anterior, esta Asamblea Legislativa está convencida de que es hora de uniformar y controlar los contratos de empleo por tiempo definido en el gobierno; adoptar una nueva Ley de Empleo Temporal en el Servicio Público que corrija las situaciones antes descritas; y derogar la “Ley de Personal Irregular al Servicio del Estado Libre Asociado de Puerto Rico”. El fin es que se facilite la administración de los recursos humanos en el gobierno y se haga justicia a quienes, aún en tiempos de crisis, se han mantenido al servicio del Pueblo de Puerto Rico.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
