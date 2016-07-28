@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NUM. 90 DE 28 DE JULIO DE 2016
+
+Para enmendar el subinciso (c) y las cláusulas (i), (ii) y (iv) del Artículo 11.110; para añadir un nuevo Capítulo 47 a la Ley Núm. 77 de 19 de junio de 1957, según enmendada, mejor conocida como “Código de Seguros de Puerto Rico”, a los fines de atemperar las disposiciones del Código de Seguros de Puerto Rico en cuanto a los dispositivos electrónicos portátiles; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Debido al papel protagónico que han tenido los dispositivos electrónicos portátiles en las últimas décadas, se han estado legislando los parámetros relacionados a la disponibilidad de seguros para dichos dispositivos. Estos seguros protegen a los consumidores ante la pérdida, el robo, los fallos mecánicos, el mal funcionamiento o la destrucción de los dispositivos electrónicos portátiles. Las nuevas tecnologías, y su desarrollo, se han convertido en uno de los factores determinantes más importantes para los consumidores, ya que todos desean contar con los teléfonos celulares, las tabletas y las computadoras más modernas. Ante esta situación, las compañías aseguradoras se han visto presionadas por los consumidores para que las mismas aseguren los dispositivos electrónicos portátiles.
+
+Esta continua presión internacional y local, ha llevado al Código de Seguros de Puerto Rico a encontrarse bajo un proceso de estudio y adopción de nuevas disposiciones, con el propósito de atemperarlo a los desarrollos tecnológicos que impactan la industria y el comercio. Además de desear incorporar las tendencias más recientes, y mundialmente aceptadas, en el campo de los seguros. Asimismo, se pretende flexibilizar la industria de los seguros para beneficio de nuestra economía y del consumidor, siguiendo las iniciativas de la Asociación Nacional de Comisionados de Seguros, a las que se han unido otras jurisdicciones de los Estados Unidos de América, con el propósito principal de modernizar la reglamentación de esta industria y la agilización de los procedimientos necesarios.
+
+Entre los nuevos avances en el mundo tecnológico se encuentra el de las comunicaciones inalámbricas, el cual incluye los teléfonos inalámbricos, los asistentes digitales personales y los auriculares inalámbricos, entre otros dispositivos y accesorios. Por ello, esta medida tiene el propósito de atemperar el término de los dispositivos electrónicos portátiles e incluirlos en los productos que los consumidores pueden asegurar ante situaciones de pérdidas, robos y destrucción. Mediante esta enmienda de avanzada, Puerto Rico seguiría los pasos de cuarenta y cuatro (44) jurisdicciones norteamericanas que han reconocido que, bajo ciertas condiciones, se puede proveer los seguros a los dispositivos electrónicos portátiles, lo que permite la agilización de los procesos de reclamación, tales como en las siguientes jurisdicciones: Florida, Georgia, Maryland, Minnesota, New York, Texas, Washington, Arkansas, California, Illinois, Kansas, Maine, Missouri, Nebraska, Nevada, New Mexico, North Carolina, Oklahoma, Oregon, Tennessee, Virginia, y West Virginia, entre otros.
+
+Por todo lo antes mencionado, esta Asamblea Legislativa entiende meritorio el que se atempere el Código de Seguros de Puerto Rico a las nuevas tendencias tecnológicas, incluyendo la posibilidad de asegurar todos nuestros dispositivos electrónicos portátiles.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
