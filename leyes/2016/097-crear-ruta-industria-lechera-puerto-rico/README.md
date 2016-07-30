@@ -1,6 +1,6 @@
-# Ley Núm. 97 de 30 de julio de 2016: Para crear la Ruta de la Industria Lechera de Puerto Rico
+# Ley Núm. 97 de 30 de julio de 2016: Ruta de la Industria Lechera de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016097.htm>
-- Date: 2016-07-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2016-07-30; en vigor el 30 de julio de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210506043950 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/97-2016.pdf>
+- Date: 2016-07-30 (fecha de aprobación: "Ley Núm. 97 de 30 de Julio de 2016"; en vigor el 30 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
