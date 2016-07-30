@@ -1,6 +1,6 @@
-# Ley Núm. 254 de 3 de septiembre de 2003: Para reglamentar la práctica del masaje y la profesión de Terapeuta de Masaje, establecer los requisitos para ejercer dichas profesiones, crear la Junta Examinadora de Terapeuta de Masajes de Puerto Rico, otorgarle la autoridad para reglamentar, investigar, sancionar a estos profesionales de la salu
+# Ley Núm. 254 de 3 de septiembre de 2003: Ley para Reglamentar la Práctica del Masaje en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003254.htm>
-- Date: 2003-09-03 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-09-03; en vigor el 3 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220110201021 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/254-2003.pdf>
+- Date: 2016-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 94 de 30 de julio de 2016; fecha de aprobación de esa última enmienda (30 de julio de 2016); ley original aprobada el 3 de septiembre de 2003; en vigor el 30 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 21
