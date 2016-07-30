@@ -1,6 +1,6 @@
-# Ley Núm. 205 de 8 de agosto de 1998: Ley para reglamentar la práctica de la Tecnología en Medicina Nuclear en Puerto Rico
+# Ley Núm. 205 de 8 de agosto de 1998: Ley para Reglamentar la Medicina Nuclear y Práctica de la Tecnología
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98205.htm>
-- Date: 1998-08-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-08-08; en vigor el 8 de agosto de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220116091134 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/205-1998.pdf>
+- Date: 2016-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 94 de 30 de julio de 2016; fecha de aprobación de esa última enmienda (30 de julio de 2016); ley original aprobada el 8 de agosto de 1998; en vigor el 30 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
