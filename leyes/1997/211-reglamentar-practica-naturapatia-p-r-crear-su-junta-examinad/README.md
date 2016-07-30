@@ -1,6 +1,6 @@
-# Ley Núm. 211 de 30 de diciembre de 1997: Ley para Reglamentar la Práctica de la Naturapatía en P.R. y crear su Junta Examinadora
+# Ley Núm. 211 de 30 de diciembre de 1997: Ley para Reglamentar la Práctica de la Naturopatía en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97211.htm>
-- Date: 1998-01-01 (cláusula de vigencia: "Esta Ley comenzará a regir el 1ro. de enero de 1998."; en vigor el 1 de enero de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220115152608 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/211-1997.pdf>
+- Date: 2016-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 94 de 30 de julio de 2016; fecha de aprobación de esa última enmienda (30 de julio de 2016); ley original aprobada el 30 de diciembre de 1997; en vigor el 30 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 24
