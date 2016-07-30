@@ -1,6 +1,6 @@
-# Ley Núm. 246 de 15 de agosto de 1999: Ley para reglamentar la profesión de la Optometría
+# Ley Núm. 246 de 15 de agosto de 1999: Ley para Reglamentar la Profesión de la Optometría en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99246.htm>
-- Date: 1999-08-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-08-15; en vigor el 15 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220111180502 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/246-1999.pdf>
+- Date: 2016-07-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 94 de 30 de julio de 2016; fecha de aprobación de esa última enmienda (30 de julio de 2016); ley original aprobada el 15 de agosto de 1999; en vigor el 30 de julio de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
