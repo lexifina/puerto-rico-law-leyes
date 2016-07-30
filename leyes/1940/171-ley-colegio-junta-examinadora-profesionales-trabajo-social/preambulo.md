@@ -18,7 +18,9 @@ Ley Núm. 193 de 4 de agosto de 2004
 Ley Núm. 75 de 30 de mayo de 2008
 
 Ley Núm. 175 de 16 de diciembre de 2009
-Ley Núm. 249 de 30 de diciembre de 2010)
+Ley Núm. 249 de 30 de diciembre de 2010
+
+Ley Núm. 94 de 30 de julio de 2016)
 
 Para colegiar a los trabajadores sociales de Puerto Rico y disponer las facultades del Colegio
 de Trabajadores Sociales de Puerto Rico; para disolver la Sociedad Insular de Trabajadores
