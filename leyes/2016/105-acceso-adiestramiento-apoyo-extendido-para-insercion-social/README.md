@@ -1,6 +1,6 @@
-# Ley Núm. 105 de 1 de agosto de 2016: Ley para el Acceso, Adiestramiento y Apoyo Extendido para la Inserción Social de las Personas de veintidós (22) años en adelante con Impedimentos
+# Ley Núm. 105 de 1 de agosto de 2016: Ley de Apoyo Extendido a Personas Adultas con Impedimentos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016105.htm>
-- Date: 2016-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2016-08-01; en vigor el 1 de agosto de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613061859 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20con%20Impedimentos/105-2016/105-2016.pdf>
+- Date: 2016-08-01 (fecha de aprobación: "Ley Núm. 105 de 1 de agosto de 2016"; en vigor el 1 de agosto de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 19
