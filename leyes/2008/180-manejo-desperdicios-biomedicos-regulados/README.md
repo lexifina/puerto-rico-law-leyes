@@ -1,6 +1,6 @@
 # Ley Núm. 180 de 6 de agosto de 2008: Ley para el Manejo de los Desperdicios Biomédicos Regulados
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008180.htm>
-- Date: 2008-08-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2008-08-06; en vigor el 6 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230713191225 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/180-2008.pdf>
+- Date: 2016-08-03 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 115 de 3 de agosto de 2016; fecha de aprobación de esa última enmienda (3 de agosto de 2016); ley original aprobada el 6 de agosto de 2008; en vigor el 3 de agosto de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
