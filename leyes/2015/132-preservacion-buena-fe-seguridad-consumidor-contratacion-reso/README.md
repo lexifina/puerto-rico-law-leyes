@@ -1,6 +1,6 @@
-# Ley Núm. 132 de 22 de julio de 2015: Ley para la Preservación de la Buena Fe y Seguridad del Consumidor en la Contratación y Resolución de los Contratos sobre Bienes y Servicios
+# Ley Núm. 132 de 22 de julio de 2015: Ley para la Preservación de la Buena Fe y Seguridad del Consumidor en la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015132.htm>
-- Date: 2015-07-22 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 132 DE 22 DE JULIO DE 2015"; en vigor el 22 de julio de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: full text (no article headings found)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607222155 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/132-2015.pdf>
+- Date: 2016-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 128 de 5 de agosto de 2016; fecha de aprobación de esa última enmienda (5 de agosto de 2016); ley original aprobada el 22 de julio de 2015; en vigor el 5 de agosto de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 5
