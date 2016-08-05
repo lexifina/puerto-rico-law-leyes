@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+LEY NUM. 127 DE 5 DE AGOSTO DE 2016
+
+Para ordenar y viabilizar la compraventa y traspaso al Municipio de Comerío de la estructura donde ubicaban las antiguas instalaciones de la extinta Administración de Servicios y Desarrollo Agrícola (ASDA), pertenecientes a la Administración de Empresas Agropecuarias (ADEA), donde se encuentra hoy el Centro de Reciclaje Municipal de Comerío, a fin de potenciar el desarrollo rural del área y maximizar los espacios públicos del pueblo de Comerío; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Desde hace casi una década, el Municipio de Comerío ostenta la posesión (en concepto de arrendatario) de un viejo inmueble de unos cuatro mil (4,000) pies cuadrados, localizado en el barrio Piñas. Se trata del lugar en donde ubicaban las antiguas instalaciones de la extinta Administración de Servicios y Desarrollo Agrícola (ASDA). En dicha propiedad, perteneciente actualmente a la Administración de Empresas Agropecuarias (ADEA), se encuentra el Centro de Reciclaje Municipal de Comerío: sede de un emprendedor y exitoso programa de reciclaje que el ayuntamiento aspira ampliar. Para alcanzar esta meta, es necesario que se realicen mejoras significativas al inmueble donde se encuentra el Centro, a fin de adecuarlo a su entorno y maximizar su funcionalidad para el procesamiento del material reciclable.
+
+De otra parte, es de todos conocido que Comerío es un municipio de la montaña que cuenta con una topografía accidentada y, por tanto, con muy pocos terrenos urbanos que le permitan ampliar o expandir los servicios que brinda a sus ciudadanos. La falta de tierras adecuadas en la zona urbana y aledaña, obliga al ayuntamiento a recurrir a la utilización de estructuras como la que nos ocupa, que si bien no sirven desde hace mucho para el uso concebido originalmente, sí son de utilidad para ofrecer servicios a través del gobierno municipal. Por dicha razón le fue arrendada a la administración municipal. No obstante, el ayuntamiento de Comerío necesita integrar estas instalaciones a su entorno, a fin de establecer un conjunto armónico y funcional con otras instalaciones municipales aledañas; por lo que le urge realizar mejoras significativas.
+
+Dada la importancia fundamental que tiene el reciclaje para el País y a partir del éxito del Municipio de Comerío en el desarrollo de programas y servicios que demuestran su capacidad para beneficiar a sus más de 25,000 habitantes, esta Asamblea Legislativa entiende necesaria su intervención. En otras palabras, considera que debe propiciar el desarrollo del “Programa de Reciclaje” y del “Centro de Reciclaje” municipal y las mejoras proyectadas. Mediante la transferencia al ayuntamiento del edificio y parcela donde se encuentra sito dicho Centro, se apoya la política pública en beneficio del reciclaje y la disposición adecuada de materiales que, de otro modo, colmarían la capacidad de nuestros vertederos e incrementaría el serio problema de saturación y acortarían su vida útil.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
