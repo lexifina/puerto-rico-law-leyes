@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+LEY NUM. 161 DE 9 DE AGOSTO DE 2016
+
+Para enmendar los incisos (b) y (e) del Artículo 2 y añadirle los incisos (h), (i) y (j); agregar un nuevo inciso cuatro (4) al Artículo 3 y renumerar y enmendar el cuarto inciso como quinto; enmendar el primer párrafo del Artículo 4; enmendar los incisos (a), (b), (c), (d) e (i), renumerar el inciso (k) como (j), renumerar y enmendar el inciso (l) como (k), y añadir los incisos (l) y (m) del Artículo 5; añadir los nuevos Artículos 7A y 7B a la Ley Núm. 115 de 2 de junio de 1976; derogar el Artículo 8 y añadir un nuevo Artículo 8; enmendar el inciso (b) del Artículo 9; enmendar el inciso (h) y el penúltimo párrafo del Artículo 16; añadir tres nuevos párrafos iniciales al Artículo 20; y enmendar el Artículo 22 a la Ley Núm. 115 de 2 de junio de 1976, según enmendada, que crea la Junta Examinadora de Peritos Electricistas, a los fines de actualizar sus disposiciones, mejorar su redacción y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley Núm. 115 de 2 de junio de 1976 creó la Junta Examinadora de Peritos Electricistas. Aunque dicha Ley ha sido objeto de varias enmiendas, éstas han sido parciales, aisladas y carecen de una mirada integral a las funciones de ese organismo, y no responden al desarrollo y desempeño actual de la profesión que regula, ni el contexto social y económico en que esa profesión y la propia Junta se desenvuelve hoy, casi 40 años después de su creación.
+
+Las enmiendas que mediante la presente Ley se realizan, tienen el propósito de traer al Siglo 21 a la Junta Examinadora de Peritos Electricistas. Esta acción legislativa, de paso, corrige las deficiencias originales y las que han surgido con el paso del tiempo y la evolución natural de la sociedad y sus procesos. Entre otras cosas, este estatuto añade definiciones actualizadas y más específicas sobre términos clave. Algunas de esas definiciones se encaminan a deslindar los campos de intervención del perito electricista y del ingeniero. De este modo, se evitan incómodos traslapos que han ido apareciendo en la frontera entre esas dos profesiones.
+
+La ley introduce también un cambio en el tipo de autorización que se dará a los distintos grados de la profesión. Los aprendices de electricista obtendrán un certificado, mientras que los ayudantes y los peritos electricistas, continuarán teniendo una licencia. A este cambio corresponde también la fijación de requisitos de estudio y experiencia para los aprendices y ayudantes. Algunas de las enmiendas ponen la ley al día en materia de energía renovable, pues disponen los requisitos para este nuevo campo de la profesión.
+
+Además, la ley ha mejorado los mecanismos de fiscalización y vigilancia de la práctica de la profesión, mediante una definición más precisa de lo que constituye la práctica o ejercicio de la profesión de perito electricista y sus actividades asociadas. Por otro lado, aunque parezca paradójico, se han reducido las penas a imponerse por el ejercicio ilegal de la profesión y otras prácticas prohibidas. La experiencia ha demostrado que los tribunales no son proclives a imponer multas altas a los que practican ilegalmente la profesión. Esto ha generado una pérdida de confianza en los mecanismos para hacer valer la ley. En consecuencia, se ha incrementado la cantidad de quienes ejercen como perito electricista sin licencia, colegiación o sin ambas. Las enmiendas que nutren esta medida, intentan remediar esa situación.
+
+La ley original ya concedía el uso del recurso de injunction contra cualquiera que se dedique a la profesión de electricista sin tener licencia. El lenguaje de la disposición sobre este recurso extraordinario, se ha mejorado para hacer más fácil y accesible su aplicación al establecer que el perjuicio y el daño nacen del mismo hecho de que una persona practique la profesión de electricista sin estar licenciado, colegiado o ambas.
+
+La Asamblea Legislativa declara que regular la profesión de los electricistas es de alto interés público por cuanto la práctica de dicha profesión tiene un impacto directo y continuo en la seguridad pública y desarrollo económico. Para proteger y adelantar ese interés público aprobamos las enmiendas a la Ley 115.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
