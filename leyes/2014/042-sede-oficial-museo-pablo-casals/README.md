@@ -1,6 +1,6 @@
 # Ley Núm. 42 de 26 de marzo de 2014: Ley de la Sede Oficial del Museo Pablo Casals
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014042.htm>
-- Date: 2014-03-26 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación para que la Corporación de las Artes Musicales y la Corporación del Centro de Bellas Artes comiencen a llevar a cabo los negocios y diligencias que sean necesarias para transferir"; aprobada el 2014-03-26; en vigor el 26 de marzo de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529113247 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Arte%20y%20Cultura/42-2014.pdf>
+- Date: 2016-08-09 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 164 de 9 de agosto de 2016; fecha de aprobación de esa última enmienda (9 de agosto de 2016); ley original aprobada el 26 de marzo de 2014; en vigor el 9 de agosto de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
