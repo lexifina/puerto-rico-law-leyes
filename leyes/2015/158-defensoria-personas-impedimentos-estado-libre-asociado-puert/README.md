@@ -1,6 +1,6 @@
-# Ley Núm. 158 de 24 de septiembre de 2015: Ley de la Defensoría de las Personas con Impedimentos del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 158 de 24 de septiembre de 2015: Ley de la Defensoría de las Personas con Impedimentos del Estado Libre
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015158.htm>
-- Date: 2015-09-24 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente a partir de su aprobación."; aprobada el 2015-09-24; en vigor el 24 de septiembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606025311 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Informatica/158-2015.pdf>
+- Date: 2016-12-27 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 199 de 27 de diciembre de 2016; fecha de aprobación de esa última enmienda (27 de diciembre de 2016); ley original aprobada el 24 de septiembre de 2015; en vigor el 27 de diciembre de 2016)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
