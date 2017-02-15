@@ -1,6 +1,6 @@
-# Ley Núm. 1 de 1 de marzo de 2001: Para crear la “Ley para el Desarrollo Integral de las Comunidades Especiales de Puerto Rico”, a fin de establecer la política pública del Estado Libre Asociado de Puerto Rico en lo relativo al desarrollo integral de las comunidades especiales del país; establecer guías a considerar para identificar 
+# Ley Núm. 1 de 1 de marzo de 2001: Ley para el Desarrollo Integral de las Comunidades Especiales de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{6A323C94-13F0-4EDD-ABBB-8BE6AFE79CDB}.doc>
-- Date: 2001-03-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 2001-03-01; en vigor el 1 de marzo de 2001)
-- Text layer: PDF text layer (publisher)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612042019 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DeCom/1-2001.pdf>
+- Date: 2017-02-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 10 de 15 de Febrero de 2017; fecha de aprobación de esa última enmienda (15 de febrero de 2017); ley original aprobada el 1 de marzo de 2001; en vigor el 15 de febrero de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
