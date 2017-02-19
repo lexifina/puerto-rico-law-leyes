@@ -1,6 +1,6 @@
-# Ley Núm. 261 de 8 de septiembre de 2004: Para establecer la Ley del Voluntariado de Puerto Rico, definir la política pública sobre el particular, disponer el ámbito de aplicación de la ley y definir derechos, beneficios y obligaciones de los voluntarios y de las organizaciones que utilicen voluntarios.
+# Ley Núm. 261 de 8 de septiembre de 2004: Ley del Voluntariado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{21B157D5-7BC7-4ECA-8284-5AFBCA3146F6}.doc>
-- Date: 2004-09-08 (fecha de aprobación: "LEY NUM. 261 8 DE SEPTIEMBRE DE 2004"; en vigor el 8 de septiembre de 2004)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225136 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Voluntariado/261-2004.pdf>
+- Date: 2017-02-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 12 de 19 de febrero de 2017; fecha de aprobación de esa última enmienda (19 de febrero de 2017); ley original aprobada el 8 de septiembre de 2004; en vigor el 19 de febrero de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
