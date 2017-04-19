@@ -1,6 +1,6 @@
-# Ley Núm. 97 de 1 de julio de 2015: Para enmendar el Artículo 2, los Artículos 6 y 15 de la Ley Núm. 17 de 1948, Ley del Banco Gubernamental de Fomento para Puerto Rico y otras leyes Relacionadas
+# Ley Núm. 97 de 1 de julio de 2015: Ley para Establecer un Comité de Auditoría y un Comité de Manejo de Riesgo en el BGF y
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015097.htm>
-- Date: 2015-07-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2015-07-01; en vigor el 1 de julio de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 20
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210804180626 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Deuda%20P%C3%BAblica/97-2015/97-2015.pdf>
+- Date: 2017-04-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 22 de 19 de abril de 2017; fecha de aprobación de esa última enmienda (19 de abril de 2017); ley original aprobada el 1 de julio de 2015; en vigor el 19 de abril de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 18
