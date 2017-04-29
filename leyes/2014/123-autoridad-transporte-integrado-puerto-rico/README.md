@@ -1,6 +1,6 @@
-# Ley Núm. 123 de 3 de agosto de 2014: Para crear la Autoridad de Transporte Integrado de Puerto Rico; para establecer sus propósitos, deberes, facultades y poderes; autorizar a la Autoridad de Carreteras y Transportación a transferir a la Autoridad las operaciones, activos, derechos, obligaciones, bienes y fondos relacionados con el Tre
+# Ley Núm. 123 de 3 de agosto de 2014: Ley de la Autoridad de Transporte Integrado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/2013-2016/{E4E927C7-5B0F-42C9-BAA3-5AD8F69C8844}.doc>
-- Date: 2014-08-03 (fecha de aprobación: "LEY NUM. 123 3 DE AGOSTO DE 2014"; en vigor el 3 de agosto de 2014)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608074523 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DTOP/123-2014.pdf>
+- Date: 2017-04-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 24 de 29 de Abril de 2017; fecha de aprobación de esa última enmienda (29 de abril de 2017); ley original aprobada el 3 de agosto de 2014; en vigor el 29 de abril de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 24
