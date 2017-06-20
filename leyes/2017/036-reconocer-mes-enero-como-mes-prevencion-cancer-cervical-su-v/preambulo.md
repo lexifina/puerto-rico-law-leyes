@@ -1,21 +1,61 @@
 # Título y exposición de motivos
 
-LEY NUM. 36 DE 20 DE JUNIO DE 2017
+Ley del “Mes y el Día de la Prevención del Cáncer Cervical”
 
-Para que se reconozca en Puerto Rico, el mes de enero de cada año como el “Mes de la Prevención de Cáncer Cervical”; a su vez, el 27 de enero quedará oficializado como el “Día Símbolo de Prevención de Cáncer Cervical”, como parte del compromiso con esta causa, a fin de crear conciencia y afianzar en la población la importancia de la prevención contra esta enfermedad; y para otros fines relacionados.
+Ley Núm. 36 de 20 de junio de 2017
+
+Para que se reconozca en Puerto Rico, el mes de enero de cada año como el “Mes de la
+Prevención de Cáncer Cervical”; a su vez, el 27 de enero quedará oficializado como el “Día
+Símbolo de Prevención de Cáncer Cervical”, como parte del compromiso con esta causa,
+a fin de crear conciencia y afianzar en la población la importancia de la prevención contra
+esta enfermedad; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-La vacunación es una gran herramienta y es el elemento principal de prevención contra enfermedades, que representa economías significativas en servicios de salud a corto y largo plazo. Además, la misma reduce las incidencias de muerte y mejora la calidad de vida de las personas. Por tal razón, la vacunación debe proveerse a toda la población en forma equitativa, eliminando las barreras de acceso, previniendo enfermedades por medio de la educación, promoción, análisis y el desarrollo de iniciativas que mejoren la calidad de vida de todos los residentes de Puerto Rico.
+La vacunación es una gran herramienta y es el elemento principal de prevención contra
+enfermedades, que representa economías significativas en servicios de salud a corto y largo plazo.
+Además, la misma reduce las incidencias de muerte y mejora la calidad de vida de las personas.
+Por tal razón, la vacunación debe proveerse a toda la población en forma equitativa, eliminando
+las barreras de acceso, previniendo enfermedades por medio de la educación, promoción, análisis
+y el desarrollo de iniciativas que mejoren la calidad de vida de todos los residentes de Puerto Rico.
 
-En particular, el Virus del Papiloma Humano (VPH) es uno de los virus más comunes cuando hablamos de infecciones de transmisión sexual. Este virus causa el noventa y tres (93) por ciento de los casos de cáncer cervical, entre otros diferentes tipos de cáncer y es el sexto cáncer más frecuente en Puerto Rico. En un estudio realizado por el Centro Comprensivo de Cáncer de la Universidad de Puerto Rico (CCCPR), se identificó a nueve mil cuatrocientas ochenta y nueve (9,489) mujeres residentes de Puerto Rico que habían sido diagnosticadas con un tumor primario de cérvix, vagina o vulva durante el periodo de los años 1987 al 2013, y ochenta y seis (86) mujeres que habían sido diagnosticadas con cáncer anal secundario, el cual ha ido en aumento.
+En particular, el Virus del Papiloma Humano (VPH) es uno de los virus más comunes cuando
+hablamos de infecciones de transmisión sexual. Este virus causa el noventa y tres (93) por ciento
+de los casos de cáncer cervical, entre otros diferentes tipos de cáncer y es el sexto cáncer más
+frecuente en Puerto Rico. En un estudio realizado por el Centro Comprensivo de Cáncer de la
+Universidad de Puerto Rico (CCCPR), se identificó a nueve mil cuatrocientas ochenta y nueve
+(9,489) mujeres residentes de Puerto Rico que habían sido diagnosticadas con un tumor primario
+de cérvix, vagina o vulva durante el periodo de los años 1987 al 2013, y ochenta y seis (86) mujeres
+que habían sido diagnosticadas con cáncer anal secundario, el cual ha ido en aumento.
 
-Específicamente, para el periodo comprendido entre los años 2006 y 2007, en Puerto Rico, el cáncer de cuello uterino o cervical fue el séptimo cáncer más común diagnosticado en mujeres y el cáncer oral fue el quinto más común diagnosticado en hombres. Por otro lado, conforme a la información del Registro de Cáncer de Puerto Rico, las tasas de incidencia para cáncer cervical, orofaríngeo y de pene son más altas en Puerto Rico que en la población blanca no hispana que reside en los Estados Unidos.
+Específicamente, para el periodo comprendido entre los años 2006 y 2007, en Puerto Rico, el
+cáncer de cuello uterino o cervical fue el séptimo cáncer más común diagnosticado en mujeres y
+el cáncer oral fue el quinto más común diagnosticado en hombres. Por otro lado, conforme a la
+información del Registro de Cáncer de Puerto Rico, las tasas de incidencia para cáncer cervical,
+orofaríngeo y de pene son más altas en Puerto Rico que en la población blanca no hispana que
+reside en los Estados Unidos.
 
-Por su parte, en Estados Unidos se diagnostican sobre trece mil (13,000) mujeres con cáncer cervical y mueren alrededor de cuatro mil (4,000) cada año. No obstante, esta enfermedad es prevenible por medio de la prueba del Virus del Papiloma Humano (VPH), que busca el virus que puede causar cáncer y la vacunación de VPH. Además de realizar pruebas de cernimiento apropiadas como la de Papanicolaou, que busca células anormales que podrían convertirse en cáncer.
+Por su parte, en Estados Unidos se diagnostican sobre trece mil (13,000) mujeres con cáncer
+cervical y mueren alrededor de cuatro mil (4,000) cada año. No obstante, esta enfermedad es
+prevenible por medio de la prueba del Virus del Papiloma Humano
 
-En ese contexto y reconociendo la importancia de la salud cervical y del rol de la educación y la prevención en la detección temprana, el Congreso de Estados Unidos designó el mes de enero de cada año como el “Mes de la Prevención de Cáncer Cervical”. Aunque el tema se trabaja todo el año, enero es el mes con un enfoque especial y cada estado impacta las comunidades de manera determinada. Durante dicho mes, en toda la Nación, se llevan a cabo actividades especiales relacionadas a la educación, prevención y la importancia de la detección temprana.
+(VPH), que busca el virus que puede causar cáncer y la vacunación de VPH. Además de
+realizar pruebas de cernimiento apropiadas como la de Papanicolaou, que busca células anormales
+que podrían convertirse en cáncer.
 
-Así pues, urge educar a los puertorriqueños sobre este tema, principalmente a nuestros jóvenes, que es el grupo de mayor riesgo. Ante esto, esta Asamblea Legislativa entiende necesario ser parte integral de la campaña educativa que lleva a cabo el grupo de “Voces: Coalición de Vacunación de Puerto Rico, Inc.,” una organización privada, sin fines de lucro, dirigida a dar a conocer el cáncer cervical y la enfermedad del Virus del Papiloma Humano (VPH). De tal forma, que se promueva la educación acerca de esta enfermedad y la importancia de prevenir la misma.
+En ese contexto y reconociendo la importancia de la salud cervical y del rol de la educación y
+la prevención en la detección temprana, el Congreso de Estados Unidos designó el mes de enero
+de cada año como el “Mes de la Prevención de Cáncer Cervical”. Aunque el tema se trabaja todo
+el año, enero es el mes con un enfoque especial y cada estado impacta las comunidades de manera
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+determinada. Durante dicho mes, en toda la Nación, se llevan a cabo actividades especiales
+relacionadas a la educación, prevención y la importancia de la detección temprana.
+
+Así pues, urge educar a los puertorriqueños sobre este tema, principalmente a nuestros jóvenes,
+que es el grupo de mayor riesgo. Ante esto, esta Asamblea Legislativa entiende necesario ser parte
+integral de la campaña educativa que lleva a cabo el grupo de “Voces: Coalición de Vacunación
+de Puerto Rico, Inc.,” una organización privada, sin fines de lucro, dirigida a dar a conocer el
+cáncer cervical y la enfermedad del Virus del Papiloma Humano (VPH). De tal forma, que se
+promueva la educación acerca de esta enfermedad y la importancia de prevenir la misma.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
