@@ -1,6 +1,6 @@
-# Ley Núm. 39 de 4 de julio de 2017: Para que se reconozca en Puerto Rico, el mes de abril como el “Mes del Reciclaje” y el día 15 de noviembre de cada año, el “ Día del Reciclaje”
+# Ley Núm. 39 de 4 de julio de 2017: Ley del Mes del Reciclaje y Día del Reciclaje
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017039.htm>
-- Date: 2017-07-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-07-04; en vigor el 4 de julio de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231201100546 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/39-2017.pdf>
+- Date: 2017-07-04 (fecha de aprobación: "Ley Núm. 39 de 4 de julio de 2017"; en vigor el 4 de julio de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
