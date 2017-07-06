@@ -1,37 +1,116 @@
 # Título y exposición de motivos
 
+“Ley de Apoyo Financiero de la Universidad de Puerto Rico”
+
 Ley Núm. 41 de 6 de julio de 2017
 
-Para crear la “Ley de Apoyo Financiero de la Universidad de Puerto Rico”, a los fines de autorizar a que se creen tablillas conmemorativas de la Universidad de Puerto Rico; crear mecanismos adicionales para ayudar a la Universidad de Puerto Rico a allegar fondos adicionales a sus arcas; y para otros fines relacionados.
+Para crear la “Ley de Apoyo Financiero de la Universidad de Puerto Rico”, a los fines de
+autorizar a que se creen tablillas conmemorativas de la Universidad de Puerto Rico; crear
+mecanismos adicionales para ayudar a la Universidad de Puerto Rico a allegar fondos
+adicionales a sus arcas; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-Actualmente, Puerto Rico se encuentra en una de las peores crisis económicas y fiscales en su historia. Por esta razón, muchas de sus instituciones han sufrido recortes sin precedentes en sus presupuestos, provocando una serie de medidas de austeridad que en muchas ocasiones afecta gravemente el ofrecimiento y la calidad de los servicios que éstas brindan a la ciudadanía. Sin embargo, es de conocimiento público que, debido a un sinnúmero de factores, principalmente el éxodo de puertorriqueños a raíz de la actual crisis, los recaudos del Gobierno han mermado significativamente, razón por la cual las instituciones que reciben su presupuesto en función de una fórmula se ven seriamente afectadas.
+Actualmente, Puerto Rico se encuentra en una de las peores crisis económicas y fiscales en su
+historia. Por esta razón, muchas de sus instituciones han sufrido recortes sin precedentes en sus
+presupuestos, provocando una serie de medidas de austeridad que en muchas ocasiones afecta
+gravemente el ofrecimiento y la calidad de los servicios que éstas brindan a la ciudadanía. Sin
+embargo, es de conocimiento público que, debido a un sinnúmero de factores, principalmente el
+éxodo de puertorriqueños a raíz de la actual crisis, los recaudos del Gobierno han mermado
+significativamente, razón por la cual las instituciones que reciben su presupuesto en función de
+una fórmula se ven seriamente afectadas.
 
-Esta crisis ha golpeado muy fuerte a las familias puertorriqueñas. Los sacrificios más severos han recaído sobre los más vulnerables en nuestra sociedad y ha provocado que miles de puertorriqueños abandonen la Isla buscando mejores oportunidades. La consecuente reducción poblacional se convierte en uno de los retos para encaminarnos hacia la recuperación.
+Esta crisis ha golpeado muy fuerte a las familias puertorriqueñas. Los sacrificios más severos
+han recaído sobre los más vulnerables en nuestra sociedad y ha provocado que miles de
+puertorriqueños abandonen la Isla buscando mejores oportunidades. La consecuente reducción
+poblacional se convierte en uno de los retos para encaminarnos hacia la recuperación.
 
-Las políticas del pasado, junto a nuestra indefensión colonial, llevaron al Congreso de los Estados Unidos a promulgar la ley denominada Puerto Rico Oversight, Management, and Economic Stability Act, conocida como PROMESA (por sus siglas en inglés), Pub. L. 114-187, y delegó amplísimos poderes en una Junta de Supervisión Fiscal (en adelante “Junta de Supervisión”). Nuevamente, por no tener representación plena en el Congreso, dicha Ley se aprobó sin una verdadera participación de nuestro Pueblo. Conforme a PROMESA, las continuas acciones de planificación fiscal, las acciones presupuestarias, legislativas y ejecutivas de Puerto Rico, así como las reestructuraciones de deuda, consensuales o no, y la emisión, garantía, intercambio, modificación, recompra o redención de deuda están sujetas a supervisión.
+Las políticas del pasado, junto a nuestra indefensión colonial, llevaron al Congreso de los
+Estados Unidos a promulgar la ley denominada Puerto Rico Oversight, Management, and
+Economic Stability Act, conocida como PROMESA (por sus siglas en inglés), Pub. L. 114-187, y
+delegó amplísimos poderes en una Junta de Supervisión Fiscal (en adelante “Junta de
+Supervisión”). Nuevamente, por no tener representación plena en el Congreso, dicha Ley se aprobó
+sin una verdadera participación de nuestro Pueblo. Conforme a PROMESA, las continuas acciones
+de planificación fiscal, las acciones presupuestarias, legislativas y ejecutivas de Puerto Rico, así
+como las reestructuraciones de deuda, consensuales o no, y la emisión, garantía, intercambio,
+modificación, recompra o redención de deuda están sujetas a supervisión.
 
-El 30 de octubre de 2016, la Junta de Supervisión designó a Puerto Rico, al Sistema de Retiro de los Empleados del Gobierno, al Sistema de Retiro de la Judicatura, al Sistema de Retiro para Maestros, a la Universidad de Puerto Rico (“UPR”) y veintiuna corporaciones públicas de Puerto Rico como “entidades cubiertas” sujetas a supervisión fiscal a tenor con PROMESA.
+El 30 de octubre de 2016, la Junta de Supervisión designó a Puerto Rico, al Sistema de Retiro
+de los Empleados del Gobierno, al Sistema de Retiro de la Judicatura, al Sistema de Retiro para
+Maestros, a la Universidad de Puerto Rico (“UPR”) y veintiuna corporaciones públicas de Puerto
+Rico como “entidades cubiertas” sujetas a supervisión fiscal a tenor con PROMESA.
 
-Como indicamos anteriormente, la UPR es una de las entidades cubiertas bajo las disposiciones de PROMESA. A tales fines, la Junta de Supervisión estableció unos parámetros para el Plan Fiscal del Gobierno de Puerto Rico que conllevan la reducción del subsidio que la UPR recibe del Fondo General. Estas reducciones son escalonadas y totalizarán sobre $500 millones al cabo del año fiscal 2021.
+Como indicamos anteriormente, la UPR es una de las entidades cubiertas bajo las disposiciones
+de PROMESA. A tales fines, la Junta de Supervisión estableció unos parámetros para el Plan Fiscal
+del Gobierno de Puerto Rico que conllevan la reducción del subsidio que la UPR recibe del Fondo
+General. Estas reducciones son escalonadas y totalizarán sobre $500 millones al cabo del año
+fiscal 2021.
 
-Desde que esta Administración tomó las riendas de Puerto Rico, el norte del Gobernador ha sido en todo momento respetar la autonomía universitaria. Tanto es así, que somos la primera administración en décadas que ha respetado la composición de la Junta de Gobierno de la UPR y no la ha tratado como un bastión político. Más importante aún, el Gobernador, Ricardo Rosselló ha puesto a disposición de la UPR su equipo de trabajo para allegar fondos adicionales a la UPR.
+Desde que esta Administración tomó las riendas de Puerto Rico, el norte del Gobernador ha
+sido en todo momento respetar la autonomía universitaria. Tanto es así, que somos la primera
 
-La precaria situación fiscal nos obliga a todos a hacer ajustes. Es preciso allegar más ingresos a la UPR para que siga brindando servicios, pero al mismo tiempo, es preciso que se invierta en la educación de los niños, la salud de los pobres y el salario de nuestros empleados públicos. En la actualidad, el Fondo General invierte $4,100 al año por estudiante en el Departamento de Educación, $590 por beneficiario de la Tarjeta de Salud y $13,512 por cada estudiante de la UPR. Para poder ofrecer servicios adecuados de salud, educación a nuestros niños y proteger los empleos públicos, tenemos que hacer ajustes en la Universidad de Puerto Rico. Al amparo de la autonomía universitaria, le corresponde a la UPR delinear las estrategias que implementará para lograr eficiencias, reducir sus gastos y aumentar sus ingresos.
+administración en décadas que ha respetado la composición de la Junta de Gobierno de la UPR y
+no la ha tratado como un bastión político. Más importante aún, el Gobernador, Ricardo Rosselló
+ha puesto a disposición de la UPR su equipo de trabajo para allegar fondos adicionales a la UPR.
 
-Esta Administración está comprometida en servir como facilitadora para lograr esos propósitos y mover a la UPR a un futuro de estabilidad. Consistente con su compromiso, el Gobernador, respetando la autonomía universitaria, ha puesto a las agencias gubernamentales a la entera disposición de la UPR. A esos efectos, mediante la Orden Ejecutiva OE 2017-21, el Gobernador estableció como política pública el promover acuerdos interagenciales entre la UPR y las agencias del Gobierno Central para allegarle más recursos a la Universidad. De igual forma, con la Ley 8-2017, se promueven alianzas con la UPR para el adiestramiento y readiestramiento de empleados públicos. Ambas iniciativas pueden allegar de 50 a 100 millones de dólares en ingresos adicionales para la UPR.
+La precaria situación fiscal nos obliga a todos a hacer ajustes. Es preciso allegar más ingresos
+a la UPR para que siga brindando servicios, pero al mismo tiempo, es preciso que se invierta en la
+educación de los niños, la salud de los pobres y el salario de nuestros empleados públicos. En la
+actualidad, el Fondo General invierte $4,100 al año por estudiante en el Departamento de
+Educación, $590 por beneficiario de la Tarjeta de Salud y $13,512 por cada estudiante de la UPR.
+Para poder ofrecer servicios adecuados de salud, educación a nuestros niños y proteger los empleos
+públicos, tenemos que hacer ajustes en la Universidad de Puerto Rico. Al amparo de la autonomía
+universitaria, le corresponde a la UPR delinear las estrategias que implementará para lograr
+eficiencias, reducir sus gastos y aumentar sus ingresos.
 
-El 20 de marzo de 2017, el Gobernador de Puerto Rico envió una carta a la Junta de Supervisión donde identificó $209 millones para la UPR para el año fiscal 2021, lo que reduce a $244 millones el impacto de lo ordenado por la Junta. No obstante, dentro del compromiso de este Gobierno con el principal centro docente de la Isla hemos continuado en la búsqueda de alternativas para ayudar más. Dentro del diálogo que se ha mantenido entre el Gobernador y la comunidad universitaria se han identificado varias iniciativas adicionales que pueden allegar fondos adicionales a la UPR.
+Esta Administración está comprometida en servir como facilitadora para lograr esos propósitos
+y mover a la UPR a un futuro de estabilidad. Consistente con su compromiso, el Gobernador,
+respetando la autonomía universitaria, ha puesto a las agencias gubernamentales a la entera
+disposición de la UPR. A esos efectos, mediante la Orden Ejecutiva OE 2017-21, el Gobernador
+estableció como política pública el promover acuerdos interagenciales entre la UPR y las agencias
+del Gobierno Central para allegarle más recursos a la Universidad. De igual forma, con la Ley 8-
+2017, se promueven alianzas con la UPR para el adiestramiento y readiestramiento de empleados
+públicos. Ambas iniciativas pueden allegar de 50 a 100 millones de dólares en ingresos adicionales
+para la UPR.
 
-Esta Asamblea Legislativa reconoce la importancia de la Educación Superior en Puerto Rico y se alinea al Plan Estratégico de la Universidad de Puerto Rico 2017-2022 que establece la gestión sostenible en la que busca llevar a la Universidad a ser un ente más eficiente que contribuya a su sustentabilidad presupuestaria, incorporando en la formación de sus estudiantes las competencias de autogestión a la vez que sirve de modelo a entidades en y fuera de Puerto Rico.
+El 20 de marzo de 2017, el Gobernador de Puerto Rico envió una carta a la Junta de Supervisión
+donde identificó $209 millones para la UPR para el año fiscal 2021, lo que reduce a $244 millones
+el impacto de lo ordenado por la Junta. No obstante, dentro del compromiso de este Gobierno con
+el principal centro docente de la Isla hemos continuado en la búsqueda de alternativas para ayudar
+más. Dentro del diálogo que se ha mantenido entre el Gobernador y la comunidad universitaria se
+han identificado varias iniciativas adicionales que pueden allegar fondos adicionales a la UPR.
 
-Esto la lleva a buscar una gestión de investigación institucional para optimizar procesos, cambios fiscales y ajustes presupuestarios mediante mejores prácticas académicas, administrativas, tecnológicas y de reingeniería de procesos.
+Esta Asamblea Legislativa reconoce la importancia de la Educación Superior en Puerto Rico
+y se alinea al Plan Estratégico de la Universidad de Puerto Rico 2017-2022 que establece la gestión
+sostenible en la que busca llevar a la Universidad a ser un ente más eficiente que contribuya a su
+sustentabilidad presupuestaria, incorporando en la formación de sus estudiantes las competencias
+de autogestión a la vez que sirve de modelo a entidades en y fuera de Puerto Rico.
 
-La Universidad recibe más del 80% de los ingresos provenientes del Estado, lo cual genera una debilidad financiera dado los momentos difíciles que tiene el País por su estrechez económica. Por lo tanto, el aumentar y diversificar las fuentes de ingreso, no solo es lo deseable, sino imprescindible.
+Esto la lleva a buscar una gestión de investigación institucional para optimizar procesos,
+cambios fiscales y ajustes presupuestarios mediante mejores prácticas académicas,
+administrativas, tecnológicas y de reingeniería de procesos.
 
-Entre las iniciativas trabajadas con los estudiantes, se encuentra el crear Tablillas Especiales Conmemorativas de la UPR. A través de esta iniciativa se dispone que el Departamento de Transportación y Obras Públicas creará una tablilla especializada conmemorativa de la UPR para que los ciudadanos puedan adquirirla y los dineros recaudados se remitan a la UPR. Del mismo modo, creamos en esta Ley un programa de donación para que las personas puedan donar a la UPR su cambio a través de establecimientos participantes. Otras iniciativas, tales como crear marbetes alusivos a los recintos de la UPR y el destinar a la Universidad el 50% de los recaudos por conceptos de multas producto de la Ley que regula el cannabis medicinal, se encuentran bajo consideración de la Asamblea Legislativa en otras piezas legislativas.
+La Universidad recibe más del 80% de los ingresos provenientes del Estado, lo cual genera
+una debilidad financiera dado los momentos difíciles que tiene el País por su estrechez económica.
+Por lo tanto, el aumentar y diversificar las fuentes de ingreso, no solo es lo deseable, sino
+imprescindible.
 
-En reconocimiento a la autonomía universitaria y a nuestro compromiso con el primer centro docente de Puerto Rico, esta Asamblea Legislativa entiende prudente y necesario promulgar esta Ley, para dar herramientas adicionales de recaudación de fondos para la UPR. Con este apoyo, junto a otras iniciativas que dicha institución tenga a bien implantar, la Universidad podrá cumplir con las exigencias de la Junta de Supervisión, y continuar preparando profesionales de excelencia como lo ha venido haciendo por más de 100 años.
+Entre las iniciativas trabajadas con los estudiantes, se encuentra el crear Tablillas Especiales
+Conmemorativas de la UPR. A través de esta iniciativa se dispone que el Departamento de
+Transportación y Obras Públicas creará una tablilla especializada conmemorativa de la UPR para
+que los ciudadanos puedan adquirirla y los dineros recaudados se remitan a la UPR. Del mismo
+modo, creamos en esta Ley un programa de donación para que las personas puedan donar a la UPR
+su cambio a través de establecimientos participantes. Otras iniciativas, tales como crear marbetes
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+alusivos a los recintos de la UPR y el destinar a la Universidad el 50% de los recaudos por
+conceptos de multas producto de la Ley que regula el cannabis medicinal, se encuentran bajo
+consideración de la Asamblea Legislativa en otras piezas legislativas.
+
+En reconocimiento a la autonomía universitaria y a nuestro compromiso con el primer centro
+docente de Puerto Rico, esta Asamblea Legislativa entiende prudente y necesario promulgar esta
+Ley, para dar herramientas adicionales de recaudación de fondos para la UPR. Con este apoyo,
+junto a otras iniciativas que dicha institución tenga a bien implantar, la Universidad podrá cumplir
+con las exigencias de la Junta de Supervisión, y continuar preparando profesionales de excelencia
+como lo ha venido haciendo por más de 100 años.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
