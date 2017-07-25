@@ -1,6 +1,6 @@
-# Ley Núm. 146 de 10 de agosto de 1995: Para ordenar la creación de un Registro de Contratistas adscrito a la Oficina de Construcción del Departamento de Asuntos del Consumidor; para ordenar el registro de toda persona natural o jurídica que se dedique a la industria de la construcción, mejoras permanentes o modificaciones de residencias,
+# Ley Núm. 146 de 10 de agosto de 1995: Ley de Registro de Contratistas
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{6F170C60-16D5-45E5-B8D3-2348FCA15562}.doc>
-- Date: 1995-08-10 (fecha de aprobación: "LEY 146 10 DE AGOSTO DE 1995"; en vigor el 10 de agosto de 1995)
-- Text layer: PDF text layer (publisher)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607142749 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Registros/146-1995.pdf>
+- Date: 2017-07-25 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 48 de 25 de julio de 2017; fecha de aprobación de esa última enmienda (25 de julio de 2017); ley original aprobada el 10 de agosto de 1995; en vigor el 25 de julio de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
