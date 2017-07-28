@@ -1,6 +1,6 @@
-# Ley Núm. 62 de 11 de junio de 2014: Ley de Apoyo a la Microempresa al Pequeño y Mediano Comerciante
+# Ley Núm. 62 de 11 de junio de 2014: Ley de Apoyo a la Microempresa, al Pequeño y Mediano Comerciante
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014062.htm>
-- Date: 2014-06-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Excepto el Artículo 11, Programa Renta Preferencial, el cual entrará en vigor una vez finalice la vigencia de la Ley 1-2013, conocida como “Ley de Empleos Ahora”. Nota al calce"; aprobada el 2014-06-11; en vigor el 11 de junio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507011856 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Empleos/62-2014/62-2014.pdf>
+- Date: 2017-07-28 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 54 de 28 de julio de 2017; fecha de aprobación de esa última enmienda (28 de julio de 2017); ley original aprobada el 11 de junio de 2014; en vigor el 28 de julio de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 15
