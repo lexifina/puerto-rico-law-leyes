@@ -1,6 +1,6 @@
 # Ley Núm. 58 de 1 de agosto de 2017: Ley del Programa Mujeres Agricultoras
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017058.htm>
-- Date: 2017-08-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-08-01; en vigor el 1 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528064233 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/58-2017.pdf>
+- Date: 2017-08-01 (fecha de aprobación: "Ley Núm. 58 de 1 de agosto de 2017"; en vigor el 1 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
