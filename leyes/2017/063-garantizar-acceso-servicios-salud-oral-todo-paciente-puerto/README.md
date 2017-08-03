@@ -1,6 +1,6 @@
-# Ley Núm. 63 de 3 de agosto de 2017: Ley para garantizar el acceso a los servicios de salud oral a todo paciente en Puerto Rico
+# Ley Núm. 63 de 3 de agosto de 2017: Ley para Establecer como Política Pública del Gobierno de Puerto Rico el
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017063.htm>
-- Date: 2017-08-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-08-03; en vigor el 3 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210527114328 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Salud/63-2017.pdf>
+- Date: 2017-08-03 (fecha de aprobación: "Ley Núm. 63 de 3 de agosto de 2017"; en vigor el 3 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
