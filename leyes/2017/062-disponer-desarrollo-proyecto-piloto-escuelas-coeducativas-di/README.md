@@ -1,6 +1,6 @@
-# Ley Núm. 62 de 3 de agosto de 2017: Ley para disponer el desarrollo de un proyecto piloto de escuelas coeducativas dirigido a promover la equidad de género
+# Ley Núm. 62 de 3 de agosto de 2017: Ley para Disponer el Desarrollo de un Proyecto Piloto de Escuelas Coeducativas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017062.htm>
-- Date: 2017-08-03 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2017-08-03; en vigor el 3 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210527171646 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/62-2017.pdf>
+- Date: 2017-08-03 (fecha de aprobación: "Ley Núm. 62 de 3 de agosto de 2017"; en vigor el 3 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
