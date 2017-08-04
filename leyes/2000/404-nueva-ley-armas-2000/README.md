@@ -1,6 +1,6 @@
-# Ley Núm. 404 de 11 de septiembre de 2000: Nueva Ley de Armas de 2000
+# Ley Núm. 404 de 11 de septiembre de 2000: Ley de Armas de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000404.htm>
-- Date: 2000-09-11 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 404 del 11 de septiembre de 2000"; en vigor el 11 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240703030201 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/PDF/404-2000.pdf>
+- Date: 2017-08-04 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 68 de 4 de Agosto de 2017; fecha de aprobación de esa última enmienda (4 de agosto de 2017); ley original aprobada el 11 de septiembre de 2000; en vigor el 4 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
