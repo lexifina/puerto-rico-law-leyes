@@ -1,6 +1,6 @@
-# Ley Núm. 19 de 24 de enero de 2014: Ley de la Corporación de Financiamiento Municipal y enmendar la Sección 4050.06, Sección 4050.07, Sección 4050.08, Sección 4050.09, y la Sección 6080.14 de la Ley Núm. 1 de 2011, Código de Rentas Internas de 2011
+# Ley Núm. 19 de 24 de enero de 2014: Ley de la Corporación de Financiamiento Municipal
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014019.htm>
-- Date: 2014-01-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. El Artículo 11 comenzará a regir a partir del 1 de febrero de 2014."; aprobada el 2014-01-24; en vigor el 24 de enero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507003143 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Municipios/19-2014/19-2014.pdf>
+- Date: 2017-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 81 de 5 de agosto de 2017; fecha de aprobación de esa última enmienda (5 de agosto de 2017); ley original aprobada el 24 de enero de 2014; en vigor el 5 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
