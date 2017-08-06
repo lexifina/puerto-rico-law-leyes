@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+LEY NUM. 78 DE 6 DE AGOSTO DE 2017
+
+Para añadir los incisos (F) y (G) al párrafo (1) del apartado (a) de la Sección 1033.15; enmendar los párrafos (1) y (3) y añadir el párrafo (4) al apartado (g) de la Sección 6010.02; enmendar el apartado (d) de la Sección 6010.06; añadir la Sección 6010.08; enmendar el apartado (b) y añadir el apartado (d) de la Sección 6030.21; añadir la Sección 6030.22; enmendar el apartado (d) de la Sección 6042.18 y añadir el párrafo (4) al apartado (b) y el apartado (d) a la Sección 6080.02 a la Ley 1-2011, según enmendada, conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico”, a los fines de establecer unos procedimientos más ágiles y eficientes para atender las reclamaciones de los contribuyentes; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Es de conocimiento general que durante la pasada administración el Departamento de Hacienda enfrentó problemas para realizar el pago de los reintegros. Sobre el particular, el Departamento utilizaba como justificación para el atraso de dichos pagos, las notificaciones de reparos y errores matemáticos en la radicación de las planillas de los contribuyentes.
+
+En muchos de estos casos el “error” se debía a una diferencia entre la información contenida en la planilla del contribuyente y la información sometida al Departamento mediante declaraciones informativas, lo cual no cumple con la definición de error matemático establecida en la Ley 1-2011, según enmendada, conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico” (en adelante el “Código de Rentas Internas”). Aunque dicho mecanismo pueda tener utilidad para el Departamento de Hacienda al momento de fiscalizar y aumentar los recaudos, el mismo impone un peso desmedido sobre el contribuyente que intenta probar que la información reportada al Departamento es incorrecta. En la práctica, los contribuyentes se ven sin un foro ante el Área de Rentas Internas del Departamento, siendo su único recurso recurrir a la Secretaría de Procedimientos Adjudicativos, la cual comparte su personal con la Oficina de Apelaciones Administrativas. Por consiguiente, resulta importante aclarar el alcance del término “error matemático” y agilizar el proceso de revisión de discrepancias entre la información del Departamento de Hacienda y las planillas de los contribuyentes.
+
+Por otra parte, el Departamento utilizó el poder de inspeccionar negocios para imponer multas excesivas a pequeños comerciantes. Durante la pasada administración se volvió una práctica común imponer multas que alcanzaban los veinte mil (20,000) dólares por infracción a pequeños comerciantes en una primera infracción, aun cuando el Secretario de Hacienda cuenta con discreción para imponer multas por cuantías menores. Esto contribuyó al cierre de negocios a través de toda la Isla.
+
+Las altas multas obligaron a la gran mayoría de los contribuyentes a radicar querellas administrativas, para que fuera la Secretaría de Procedimientos Adjudicativos y Apelaciones Administrativas del Departamento de Hacienda la cual decidiera si la multa era excesiva o no. Consecuentemente, dicha oficina sufrió un aumento desmedido en su carga de casos. El efecto fue que contribuyentes vieron atrasada la resolución de sus casos por meses y hasta años.
+
+Esta Ley busca corregir algunas de las prácticas erradas de la pasada administración y agilizar el proceso bajo el cual se cuestionan ciertas deficiencias determinadas por el Departamento de Hacienda, creándole justicia a los contribuyentes, los comerciantes y al propio Departamento.
+
+Asimismo, se busca aclarar otras disposiciones del Código de Rentas Internas, con el propósito de disminuir la carga de casos de revisión ante el Departamento de Hacienda. Entre estas, se encuentran las reclamaciones de las deducciones por intereses hipotecarios, las prescripciones de deudas tasadas por el Departamento de Hacienda y las reducciones de varias multas administrativas y penalidades en una primera infracción.
+
+Esta Asamblea Legislativa está comprometida en procurar la eficiencia en los procesos ante las diferentes agencias del Gobierno de Puerto Rico, en particular, el Departamento de Hacienda, el cual impacta de manera directa a nuestros ciudadanos. Por lo tanto, y tomando en consideración los argumentos antes esbozados, entendemos pertinente enmendar el Código de Rentas Internas, a los fines de establecer unos procedimientos administrativos más ágiles y eficientes para atender las reclamaciones de los constituyentes.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
