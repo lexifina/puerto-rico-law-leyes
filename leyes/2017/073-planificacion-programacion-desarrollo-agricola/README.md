@@ -1,6 +1,6 @@
-# Ley Núm. 73 de 5 de agosto de 2017: Ley de Planificación, Programación y Desarrollo Agrícola
+# Ley Núm. 73 de 6 de agosto de 2017: Ley de Planificación, Programación y Desarrollo Agrícola
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924125233 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Agricultura/73-2017.pdf>
-- Date: 2017-08-05 (fecha de aprobación: "Ley Núm. 73 de 5 de agosto de 2017"; en vigor el 5 de agosto de 2017)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017073.htm>
+- Date: 2017-08-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-08-06; en vigor el 6 de agosto de 2017)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 9
