@@ -1,6 +1,6 @@
 # Ley Núm. 86 de 7 de agosto de 2017: Ley del Consejo Consultivo del Programa de Tiempo Lectivo Extendido
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017086.htm>
-- Date: 2017-08-07 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-08-07; en vigor el 7 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210805061612 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Educaci%C3%B3n%20(K-12)/86-2017.pdf>
+- Date: 2017-08-07 (fecha de aprobación: "Ley Núm. 86 de 7 de agosto de 2017"; en vigor el 7 de agosto de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
