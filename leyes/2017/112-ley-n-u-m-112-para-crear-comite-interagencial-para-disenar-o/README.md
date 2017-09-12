@@ -1,6 +1,6 @@
-# Ley Núm. 112 de 12 de septiembre de 2017: Ley N ú m. 112 Para crear un Comité Interagencial para diseñar y ofrecer adiestramientos y/o seminarios sobre el problema del abuso sexual a menores para empleados del Depto. de Educación
+# Ley Núm. 112 de 12 de septiembre de 2017: Ley para Crear un Comité Interagencial para Diseñar y Ofrecer Adiestramientos a los
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017112.htm>
-- Date: 2017-09-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente su aprobación."; aprobada el 2017-09-12; en vigor el 12 de septiembre de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103904 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Menores%20de%20Edad/112-2017.pdf>
+- Date: 2017-09-12 (fecha de aprobación: "Ley Núm. 112 de 12 de septiembre de 2017"; en vigor el 12 de septiembre de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
