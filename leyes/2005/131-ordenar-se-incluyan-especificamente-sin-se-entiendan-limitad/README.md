@@ -1,6 +1,6 @@
-# Ley Núm. 131 de 17 de octubre de 2005: Ley para ordenar que se incluyan específicamente, sin que se entiendan limitados, como productos y/o servicios de primera necesidad susceptibles a la congelación y/o fijación de precios en situaciones de emergencia a los siguientes: Departamento de Asuntos del Consumidor DACO
+# Ley Núm. 131 de 17 de octubre de 2005: Ley de los Productos y Servicios de Primera Necesidad Susceptibles a la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005131.htm>
-- Date: 2005-10-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2005-10-17; en vigor el 17 de octubre de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608022618 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Emergencias%20y%20Desastres/131-2005.pdf>
+- Date: 2017-11-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 114 de 15 de noviembre de 2017; fecha de aprobación de esa última enmienda (15 de noviembre de 2017); ley original aprobada el 17 de octubre de 2005; en vigor el 15 de noviembre de 2017)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
