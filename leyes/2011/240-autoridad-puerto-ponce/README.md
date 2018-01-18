@@ -1,6 +1,6 @@
 # Ley Núm. 240 de 12 de diciembre de 2011: Ley de la Autoridad del Puerto de Ponce
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011240.htm>
-- Date: 2011-12-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-12-12; en vigor el 12 de diciembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603033607 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Puertos/240-2011.pdf>
+- Date: 2018-01-18 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 4 de 18 de enero de 2018; fecha de aprobación de esa última enmienda (18 de enero de 2018); ley original aprobada el 12 de diciembre de 2011; en vigor el 18 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
