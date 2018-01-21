@@ -1,6 +1,6 @@
-# Ley Núm. 1 de 4 de enero de 2010: Para crear el Programa de Internados en Política Pública Carlos Romero Barceló
+# Ley Núm. 1 de 4 de enero de 2010: Programa de Internados en Política Pública Carlos Romero Barceló
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010001.htm>
-- Date: 2010-01-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, disponiéndose que el Programa de Internado aquí establecido deberá comenzar a operar durante el segundo semestre del año académico 2010-2011."; aprobada el 2010-01-04; en vigor el 4 de enero de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612042011 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Internados/1-2010.pdf>
+- Date: 2018-01-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 36 de 21 de enero de 2018; fecha de aprobación de esa última enmienda (21 de enero de 2018); ley original aprobada el 4 de enero de 2010; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
