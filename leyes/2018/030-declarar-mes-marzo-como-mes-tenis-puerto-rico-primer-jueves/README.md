@@ -1,6 +1,6 @@
-# Ley Núm. 30 de 21 de enero de 2018: Para declarar el mes de marzo como el “Mes del Tenis en Puerto Rico” y el primer jueves del mes de marzo de cada año como el “Día Puertorriqueño del Tenis”
+# Ley Núm. 30 de 21 de enero de 2018: Mes del Tenis en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018030.htm>
-- Date: 2018-01-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-01-21; en vigor el 21 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250425113433 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/30-2018.pdf>
+- Date: 2018-01-21 (fecha de aprobación: "Ley Núm. 30 de 21 de enero de 2018"; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
