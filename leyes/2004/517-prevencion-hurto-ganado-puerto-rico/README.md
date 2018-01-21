@@ -1,6 +1,6 @@
 # Ley Núm. 517 de 29 de septiembre de 2004: Ley para la Prevención de Hurto de Ganado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004517.htm>
-- Date: 2004-09-29 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 517 de 29 de septiembre de 2004"; en vigor el 29 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 11
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528164350 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/517-2004.pdf>
+- Date: 2018-01-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 39 de 21 de enero de 2018; fecha de aprobación de esa última enmienda (21 de enero de 2018); ley original aprobada el 29 de septiembre de 2004; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 12
