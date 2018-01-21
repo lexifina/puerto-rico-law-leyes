@@ -1,6 +1,6 @@
-# Ley Núm. 28 de 21 de enero de 2018: Ley de Licencia Especial para Empleados con Enfermedades Graves de Carácter Catastrófico
+# Ley Núm. 28 de 21 de enero de 2018: Ley de Licencia Especial para Empleados con Enfermedades Graves de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018028.htm>
-- Date: 2018-01-21 (fecha de aprobación en el encabezado de la ley: "LEY NÚM. 28 DE 21 DE ENERO DE 2018"; en vigor el 21 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602205043 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Salud/28-2018.pdf>
+- Date: 2018-01-21 (fecha de aprobación: "Ley Núm. 28 de 21 de enero de 2018"; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
