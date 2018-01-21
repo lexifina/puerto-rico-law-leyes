@@ -1,6 +1,6 @@
 # Ley Núm. 216 de 1 de noviembre de 2011: Ley de Transición del Programa Impulso a la Vivienda
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011216.htm>
-- Date: 2011-11-01 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 216 DE 1 DE NOVIEMBRE DE 2011"; en vigor el 1 de noviembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 11
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604040627 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Vivienda/216-2011/216-2011.pdf>
+- Date: 2018-01-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 13 de 21 de Enero de 2018; fecha de aprobación de esa última enmienda (21 de enero de 2018); ley original aprobada el 1 de noviembre de 2011; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 12
