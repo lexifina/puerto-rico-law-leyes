@@ -1,6 +1,6 @@
-# Ley Núm. 35 de 21 de enero de 2018: Para convertir el Centro Médico de Mayagüez en un “Centro Médico Académico” para el adiestramiento de médicos residentes en el área Oeste
+# Ley Núm. 35 de 21 de enero de 2018: Ley para el Establecimiento del Centro Médico Académico del Oeste
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018035.htm>
-- Date: 2018-01-21 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-01-21; en vigor el 21 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015807 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Medicos/35-2018.pdf>
+- Date: 2018-01-21 (fecha de aprobación: "Ley Núm. 35 de 21 de enero de 2018"; en vigor el 21 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
