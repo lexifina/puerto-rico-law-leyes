@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+LEY NUM. 52 DE 24 DE ENERO DE 2018
+
+Para enmendar el Articulo 17.005 de la Ley 81-1991, según enmendada, "Ley de Municipios Autónomos del Estado Libre Asociado de Puerto Rico", con el propósito de armonizar el mismo con el Artículo 17.003 en cuanto a la cantidad mínima de los miembros de la Junta de Directores de las corporaciones municipales; reducir el requisito de residencia en el municipio de los miembros de la Junta de Directores de una corporación de desarrollo municipal; autorizar el pago de una dieta en calidad de reembolso por los gastos en que incurran los miembros de la Junta en el ejercicio de los deberes del cargo; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+En el Capítulo 17 de la Ley 81-1991, según enmendada, "Ley de Municipios Autónomos del Estado Libre Asociado de Puerto Rico", se faculta a los municipios a autorizar la creación de Corporaciones Especiales para el Desarrollo Municipal sin fines de lucro, con el propósito primordial de promover en el municipio cualesquiera actividades, empresas y programas municipales, estatales y federales, dirigidos al desarrollo integral y que redunden en el bienestar general de los habitantes del municipio a través del crecimiento y ampliación de diversas áreas, tales como servicios de tipo social, el desarrollo de terrenos públicos, la vivienda de tipo social, el comercio, la industria, la agricultura, la recreación, la salud, el ambiente, el deporte y la cultura, así como la generación de electricidad de fuentes renovables de energía.
+
+La Junta de Directores de la Corporación es el organismo investido de los poderes otorgados a la Corporación. En el Artículo 17.005 de la Ley 81-1991, supra, establece como requisito para ser miembro de la Junta de Directores de la Corporación que éstos sean residentes del correspondiente municipio para el que se incorpore la entidad. Con ello se evita que personas no residentes del municipio puedan ocupar una silla en el organismo rector de la corporación de desarrollo, limitando la participación de personas de pueblos aledaños en la misma.
+
+Aunque con un principio loable de mantener las decisiones de una corporación de desarrollo en residentes del municipio, entendemos que resulta limitante al desarrollo de las propias corporaciones, especialmente en los municipios más pequeños. Definitivamente personas que residan en jurisdicciones municipales cercanas, pero fuera del municipio donde se crea la corporación, pueden hacer aportaciones significativas a la misma. Tanto profesionales del campo académico como profesores universitarios; de la banca; la industria farmacéutica; la industria de las comunicaciones; artistas; filántropos; auspiciadores; atletas; entre otras personas de diversa experiencia no necesariamente residen en, pero desean compartir sus talentos para beneficio de los residentes del municipio que organizó la correspondiente corporación de desarrollo.
+
+Así también es prudente corregir una incongruencia que existe entre los Artículos 17.003 y 17.005 de la Ley 81-1991. El Artículo 17.003 indica, en cuanto a la composición de la Junta de Directores, que no podrán ser menos de doce (12), pero podrá ser mayor si se compone su número en múltiplos de tres (3). Por otro lado, el Artículo 17.005 indica que la Junta de Directores consistirá de trece (13) Directores residentes en el correspondiente municipio.
+
+Por ello, es menester enmendar el Artículo 17.005 de la Ley 81-1991, según enmendada, "Ley de Municipios Autónomos del Estado Libre Asociado de Puerto Rico", con el propósito de armonizar el mismo con el Artículo 17.003 en cuanto a la cantidad mínima de los miembros de la Junta de Directores de las corporaciones municipales y reducir el requisito de residencia en el municipio de los miembros de la Junta de Directores de una corporación de desarrollo municipal.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
