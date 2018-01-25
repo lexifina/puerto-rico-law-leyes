@@ -1,6 +1,6 @@
-# Ley Núm. 122 de 6 de agosto de 2010: Ley para el Financiamiento del Programa “Mi Nuevo Hogar” y enmendar el apartado (2) del inciso (a) del Artículo 6 de la Ley Núm. 36 de 1989; Ley de Dinero y Bienes Líquidos Abandonados y No Reclamados
+# Ley Núm. 122 de 6 de agosto de 2010: Ley para el Financiamiento del Programa Llave Dorada
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010122.htm>
-- Date: 2010-08-06 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2010-08-06; en vigor el 6 de agosto de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612012420 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Vivienda/122-2010.pdf>
+- Date: 2018-01-25 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 58 de 25 de enero de 2018; fecha de aprobación de esa última enmienda (25 de enero de 2018); ley original aprobada el 6 de agosto de 2010; en vigor el 25 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
