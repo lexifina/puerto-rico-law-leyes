@@ -1,6 +1,6 @@
-# Ley Núm. 66 de 30 de enero de 2018: Ley para designar la estación de bomberos ubicada en Barceloneta con el nombre de “ Estación de Bomberos Teniente Edwin Torres Cubano”
+# Ley Núm. 66 de 30 de enero de 2018: Estación de Bomberos Teniente Edwin Torres Cubano
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018066.htm>
-- Date: 2018-01-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-01-30; en vigor el 30 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230331195236 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/66-2018.pdf>
+- Date: 2018-01-30 (fecha de aprobación: "Ley Núm. 66 de 30 de enero de 2018"; en vigor el 30 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
