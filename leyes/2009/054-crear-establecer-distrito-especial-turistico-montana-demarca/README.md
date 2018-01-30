@@ -1,6 +1,6 @@
-# Ley Núm. 54 de 4 de agosto de 2009: Ley Para crear y establecer el “Distrito Especial Turístico de la Montaña” ; demarcar el área geográfica del Destino; ordenar a la Compañía de Turismo
+# Ley Núm. 54 de 4 de agosto de 2009: Distrito Especial Turístico de la Montaña
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2009/lexl2009054.htm>
-- Date: 2009-08-04 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2009-08-04; en vigor el 4 de agosto de 2009)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 12
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528104229 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/54-2009.pdf>
+- Date: 2018-01-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 68 de 30 de enero de 2018; fecha de aprobación de esa última enmienda (30 de enero de 2018); ley original aprobada el 4 de agosto de 2009; en vigor el 30 de enero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 13
