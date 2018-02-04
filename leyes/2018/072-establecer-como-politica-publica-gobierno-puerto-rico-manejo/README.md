@@ -1,6 +1,6 @@
-# Ley Núm. 72 de 4 de febrero de 2018: Ley para establecer como política pública del Gobierno de Puerto Rico el manejo, la conservación y preservación de la Reserva Natural Caño Tiburones localizada entre los Municipios de Arecibo y Barceloneta
+# Ley Núm. 72 de 4 de febrero de 2018: Ley para el Manejo, Conservación y Preservación de la Reserva Natural Caño Tiburones
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018072.htm>
-- Date: 2018-02-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-02-04; en vigor el 4 de febrero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924122653 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Naturales/72-2018.pdf>
+- Date: 2018-02-04 (fecha de aprobación: "Ley Núm. 72 de 4 de febrero de 2018"; en vigor el 4 de febrero de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
