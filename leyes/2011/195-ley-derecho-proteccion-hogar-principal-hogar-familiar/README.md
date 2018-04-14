@@ -1,6 +1,6 @@
 # Ley Núm. 195 de 13 de septiembre de 2011: Ley del Derecho a la Protección del Hogar Principal y el Hogar Familiar
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011195.htm>
-- Date: 2011-09-13 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y la protección aquí dispuesta será de aplicación prospectiva. Los casos que estén presentados en el Tribunal antes de la vigencia de esta Ley, cuando les sea aplicable, le aplica"; aprobada el 2011-09-13; en vigor el 13 de septiembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151602 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Vivienda/195-2011.pdf>
+- Date: 2018-04-14 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 87 de 14 de abril de 2018; fecha de aprobación de esa última enmienda (14 de abril de 2018); ley original aprobada el 13 de septiembre de 2011; en vigor el 14 de abril de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 17
