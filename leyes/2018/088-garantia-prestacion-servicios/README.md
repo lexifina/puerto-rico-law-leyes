@@ -1,6 +1,6 @@
 # Ley Núm. 88 de 14 de abril de 2018: Ley de Garantía de Prestación de Servicios
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018088.htm>
-- Date: 2018-04-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-04-14; en vigor el 14 de abril de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210510225103 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Emergencias%20y%20Desastres/88-2018.pdf>
+- Date: 2018-04-14 (fecha de aprobación: "Ley Núm. 88 de 14 de abril de 2018"; en vigor el 14 de abril de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
