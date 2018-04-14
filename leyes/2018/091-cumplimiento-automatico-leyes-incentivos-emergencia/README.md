@@ -1,0 +1,6 @@
+# Ley Núm. 91 de 14 de abril de 2018: Ley de Cumplimiento Automático con las Leyes de Incentivos por Emergencia
+
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018091.htm>
+- Date: 2018-04-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-04-14; en vigor el 14 de abril de 2018)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 6
