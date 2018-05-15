@@ -1,6 +1,6 @@
-# Ley Núm. 98 de 15 de mayo de 2018: Para declarar el día 27 de abril de cada año como el “Día del Diseño Gráfico”
+# Ley Núm. 98 de 15 de mayo de 2018: Día del Diseño Gráfico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018098.htm>
-- Date: 2018-05-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-05-15; en vigor el 15 de mayo de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220516175542 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/98-2018.pdf>
+- Date: 2018-05-15 (fecha de aprobación: "Ley Núm. 98 de 15 de mayo de 2018"; en vigor el 15 de mayo de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
