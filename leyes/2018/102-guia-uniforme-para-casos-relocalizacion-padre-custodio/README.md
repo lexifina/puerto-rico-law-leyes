@@ -1,6 +1,6 @@
-# Ley Núm. 102 de 15 de mayo de 2018: Ley de la Guía Uniforme para Casos de Relocalización del Padre Custodio
+# Ley Núm. 102 de 15 de mayo de 2018: Guía Uniforme para Casos de Relocalización del Padre Custodio
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018102.htm>
-- Date: 2018-05-15 (fecha de aprobación en el encabezado de la ley: "LEY NÚM. 102 DE 15 DE MAYO DE 2018"; en vigor el 15 de mayo de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613062016 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Menores%20de%20Edad/102-2018.pdf>
+- Date: 2018-05-15 (fecha de aprobación: "Ley Núm. 102 de 15 de mayo de 2018"; en vigor el 15 de mayo de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
