@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 42 de 13 de junio de 2018: Para autorizar una extensión de seis (6) meses adicionales a la vigencia de los Fondos Legislativos otorgados en la Resolución Conjunta 5-2017.
+# Resolución Conjunta Núm. 42 de 13 de junio de 2018: Para autorizar una extensión de seis (6) meses adicionales a la vigencia de los Fondos
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/2017-2020/{3DA70D9B-219B-4397-BB54-D883B42E13B2}.doc>
-- Date: 2018-06-13 (evento de aprobación en SUTRA, medida RCC0301 (sutra.oslpr.org/medidas/127367): "Res. Conj. 42-2018 Fecha: 06/13/2018"; en vigor el 13 de junio de 2018)
-- Text layer: Word: texto enrolado de la medida RCC0301 (documento del evento "Se dispone que sea enrolado", 05/22/2018, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210428182918 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0042-2018.pdf>
+- Date: 2018-06-13 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCC0301 (sutra.oslpr.org/medidas/127367): "Res. Conj. 42-2018 Fecha: 06/13/2018"; en vigor el 13 de junio de 2018; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCC0301) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 2
