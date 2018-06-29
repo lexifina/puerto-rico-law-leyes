@@ -1,6 +1,6 @@
 # Ley Núm. 113 de 4 de julio de 2011: Ley para el Fomento y Desarrollo de la Industria de Barcos Cruceros de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011113.htm>
-- Date: 2011-07-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2011-07-04; en vigor el 4 de julio de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 15
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514140526 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/113-2011/113-2011.pdf>
+- Date: 2018-06-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 124 de 29 de Junio de 2018; fecha de aprobación de esa última enmienda (29 de junio de 2018); ley original aprobada el 4 de julio de 2011; en vigor el 29 de junio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 14
