@@ -1,6 +1,6 @@
-# Ley Núm. 84 de 9 de julio de 2014: Ley de la Corporación del Centro Regional del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 84 de 9 de julio de 2014: Ley del Programa del Centro Regional del Gobierno de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014084.htm>
-- Date: 2014-07-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-07-09; en vigor el 9 de julio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 16
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210805032930 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Desarrollo%20Econ%C3%B3mico/84-2014.pdf>
+- Date: 2018-07-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 141 de 10 de Julio de 2018; fecha de aprobación de esa última enmienda (10 de julio de 2018); ley original aprobada el 9 de julio de 2014; en vigor el 10 de julio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 12
