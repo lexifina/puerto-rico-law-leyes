@@ -1,6 +1,6 @@
-# Ley Núm. 351 de 2 de septiembre de 2000: Ley del Distrito de Comercio Mundial de las Américas
+# Ley Núm. 351 de 2 de septiembre de 2000: Ley del Distrito del Centro de Convenciones de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2000/lex2000351.htm>
-- Date: 2000-09-02 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2000-09-02; en vigor el 2 de septiembre de 2000)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015823 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/351-2000.pdf>
+- Date: 2018-07-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 141 de 10 de julio de 2018; fecha de aprobación de esa última enmienda (10 de julio de 2018); ley original aprobada el 2 de septiembre de 2000; en vigor el 10 de julio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
