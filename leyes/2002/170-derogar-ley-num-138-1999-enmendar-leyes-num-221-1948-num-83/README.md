@@ -1,6 +1,6 @@
-# Ley Núm. 170 de 11 de agosto de 2002: Para derogar la Ley Núm. 138 de 1999 y enmendar las leyes Núm. 221 de 1948, Núm. 83 de 1987, Núm. 120 de 1994 y Núm 17 de 1993: Reasignar dinero al Fondo General del Tesoro
+# Ley Núm. 170 de 11 de agosto de 2002: Ley de la Asignación Anual para los Programas de Becas y Ayudas Educativas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002170.htm>
-- Date: 2002-08-11 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores a esta."; aprobada el 2002-08-11; en vigor el 11 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250705044035 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/170-2002.pdf>
+- Date: 2018-07-11 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 145 de 11 de julio de 2018; fecha de aprobación de esa última enmienda (11 de julio de 2018); ley original aprobada el 11 de agosto de 2002; en vigor el 11 de julio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
