@@ -1,6 +1,6 @@
-# Ley Núm. 109 de 24 de agosto de 2017: Ley para la Reestructuración de la Deuda del Banco Gubernamental de Fomento para Puerto Rico
+# Ley Núm. 109 de 24 de agosto de 2017: <english>
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017109.htm>
-- Date: 2017-08-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Véase Versión en Ingles. (See English Version)"; aprobada el 2017-08-24; en vigor el 24 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231224 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/109-2017.pdf>
+- Date: 2018-07-18 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 147 de 18 de julio de 2018; fecha de aprobación de esa última enmienda (18 de julio de 2018); ley original aprobada el 24 de agosto de 2017; en vigor el 18 de julio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
