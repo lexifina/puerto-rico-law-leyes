@@ -1,6 +1,6 @@
-# Ley Núm. 155 de 23 de julio de 2018: Para declarar la última semana del mes de febrero de cada año como la “Semana Conmemorativa de la Comunidad Dominicana en Puerto Rico”
+# Ley Núm. 155 de 23 de julio de 2018: Semana Conmemorativa de la Comunidad Dominicana en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018155.htm>
-- Date: 2018-07-23 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2018-07-23; en vigor el 23 de julio de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430204954 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/155-2018.pdf>
+- Date: 2018-07-23 (fecha de aprobación: "Ley Núm. 155 de 23 de julio de 2018"; en vigor el 23 de julio de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
