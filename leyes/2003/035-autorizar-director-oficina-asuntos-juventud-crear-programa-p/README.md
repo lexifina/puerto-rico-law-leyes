@@ -1,6 +1,6 @@
-# Ley Núm. 35 de 3 de enero de 2003: Para autorizar al Director de la Oficina de Asuntos de la Juventud crear un programa para conceder préstamos para estudios técnicos y vocacionales
+# Ley Núm. 35 de 3 de enero de 2003: Ley del Programa para Conceder Préstamos a Jóvenes para Cursar Estudios
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003035.htm>
-- Date: 2003-01-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación excepto el Artículo 4 que comenzará a regir el lro. de julio de 2003. Presidente de la Cámara Presidente del Senado Nota Importante: Esta ley es copia de la ley original cuando"; aprobada el 2003-01-03; en vigor el 3 de enero de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015814 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/35-2003.pdf>
+- Date: 2018-08-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 170 de 2 de agosto de 2018; fecha de aprobación de esa última enmienda (2 de agosto de 2018); ley original aprobada el 3 de enero de 2003; en vigor el 2 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
