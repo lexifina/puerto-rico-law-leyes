@@ -1,23 +1,71 @@
 # Título y exposición de motivos
 
-LEY NUM. 177 DE 5 DE AGOSTO DE 2018
+Ley para Autorizar a las Agencias, Instrumentalidades y Corporaciones Públicas
+del Gobierno de Puerto Rico a Establecer Planes de Pago con los Municipios
+hasta el 1 de julio de 2021
 
-Para autorizar a las agencias, instrumentalidades y corporaciones públicas del Gobierno de Puerto Rico a establecer planes de pago con los municipios, según sus circunstancias, siempre y cuando esto no afecte sus proyecciones de recaudo y sus respectivos planes fiscales, sin sujeción a cualquier requisito específico que tenga una ley general o especial a tales efectos; y para otros fines relacionados.
+Ley Núm. 177 de 5 de agosto de 2018
+
+Para autorizar a las agencias, instrumentalidades y corporaciones públicas del Gobierno de
+Puerto Rico a establecer planes de pago con los municipios, según sus circunstancias,
+siempre y cuando esto no afecte sus proyecciones de recaudo y sus respectivos planes
+fiscales, sin sujeción a cualquier requisito específico que tenga una ley general o especial
+a tales efectos; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-Durante el mes de septiembre de 2017, Puerto Rico recibió el embate de dos poderosos huracanes que devastaron todos nuestros municipios. El 6 de septiembre, recibimos al huracán Irma, un huracán categoría 5 que llegó a tener vientos sostenidos de sobre 185 millas por hora. Tras ese huracán, sobre un millón de residentes de Puerto Rico estuvieron sin servicio de energía eléctrica. Se trabajó incansablemente para restituir el servicio eléctrico. No obstante, mientras terminábamos de lidiar con los estragos de Irma, el 20 de septiembre, Puerto Rico completo fue azotado por el huracán María, otro poderoso huracán categoría 5 que arropó a Puerto Rico de este a oeste. La magnitud de los daños ocasionados por dicho huracán no tienen paralelo en nuestra historia moderna. De hecho, este evento fue catalogado por la agencia federal conocida como FEMA como el desastre natural más grande de los Estados Unidos. Tras su paso, el 100% del servicio eléctrico, de agua potable y de telecomunicaciones se vio severamente afectado a un nivel nunca antes visto. Como resultado de estos eventos, miles de casas y hogares sufrieron daños catastróficos y en algunos casos irreparables.
+Durante el mes de septiembre de 2017, Puerto Rico recibió el embate de dos poderosos
+huracanes que devastaron todos nuestros municipios. El 6 de septiembre, recibimos al huracán
+Irma, un huracán categoría 5 que llegó a tener vientos sostenidos de sobre 185 millas por hora.
+Tras ese huracán, sobre un millón de residentes de Puerto Rico estuvieron sin servicio de energía
+eléctrica. Se trabajó incansablemente para restituir el servicio eléctrico. No obstante, mientras
+terminábamos de lidiar con los estragos de Irma, el 20 de septiembre, Puerto Rico completo fue
+azotado por el huracán María, otro poderoso huracán categoría 5 que arropó a Puerto Rico de este
+a oeste. La magnitud de los daños ocasionados por dicho huracán no tienen paralelo en nuestra
+historia moderna. De hecho, este evento fue catalogado por la agencia federal conocida como
+FEMA como el desastre natural más grande de los Estados Unidos. Tras su paso, el 100% del
+servicio eléctrico, de agua potable y de telecomunicaciones se vio severamente afectado a un nivel
+nunca antes visto. Como resultado de estos eventos, miles de casas y hogares sufrieron daños
+catastróficos y en algunos casos irreparables.
 
-Durante la emergencia, los municipios han sido pieza clave para la recuperación siendo la primera línea de respuesta de sus residentes. Es de conocimiento general la grave crisis económica por la que atraviesa el Gobierno, incluyendo los municipios. Estos municipios han estado manejando, desde antes de los huracanes, grandes retos fiscales.
+Durante la emergencia, los municipios han sido pieza clave para la recuperación siendo la
+primera línea de respuesta de sus residentes. Es de conocimiento general la grave crisis económica
+por la que atraviesa el Gobierno, incluyendo los municipios. Estos municipios han estado
+manejando, desde antes de los huracanes, grandes retos fiscales.
 
-En estos tiempos de emergencia, los ayuntamientos municipales han tenido que dejar atrás algunas de sus obligaciones con el gobierno central, ante la falta de flujo de efectivo. La necesidad de los municipios de brindar servicios de primera necesidad a sus constituyentes ha provocado que algunos municipios estén en deuda con el gobierno central, con cifras que en la actualidad no pueden pagar.
+En estos tiempos de emergencia, los ayuntamientos municipales han tenido que dejar atrás
+algunas de sus obligaciones con el gobierno central, ante la falta de flujo de efectivo. La necesidad
+de los municipios de brindar servicios de primera necesidad a sus constituyentes ha provocado que
+algunos municipios estén en deuda con el gobierno central, con cifras que en la actualidad no
+pueden pagar.
 
-Nuestra administración reconoce la complicada situación económica por la que atraviesan muchos municipios, así como el gobierno central y las corporaciones públicas. Estamos trabajado arduamente para lograr que Puerto Rico salga de esta crisis fiscal que heredamos. Por ello, adoptamos la Ley 96-2018, conocida como la “Ley de Apoyo a los Municipios”, y el “Fondo de Asistencia de Emergencia Municipal” que asigna un millón de dólares a cada uno de los 78 municipios de Puerto Rico. De igual forma, hemos trabajado medidas adicionales para allegarle recursos adicionales, como el Fondo Municipal de $50 millones anuales parte del Acuerdo con la Junta de Supervisión Fiscal. A nivel administrativo, hemos trabajado medidas para flexibilizar estos requisitos de deudas y planes de pago ante la situación fiscal. Ello, sin trastocar la precaria situación fiscal del gobierno central y las corporaciones públicas.
+Nuestra administración reconoce la complicada situación económica por la que atraviesan
+muchos municipios, así como el gobierno central y las corporaciones públicas. Estamos trabajado
+arduamente para lograr que Puerto Rico salga de esta crisis fiscal que heredamos. Por ello,
+adoptamos la Ley 96-2018, conocida como la “Ley de Apoyo a los Municipios”, y el “Fondo de
+Asistencia de Emergencia Municipal” que asigna un millón de dólares a cada uno de los 78
+municipios de Puerto Rico. De igual forma, hemos trabajado medidas adicionales para allegarle
 
-Existen diversas leyes que regulan los planes de pago, y estas permiten al deudor a ponerse al día en sus deudas, pagando una porción de su deuda a plazos. No obstante, existen leyes que imponen específicamente un porciento de la deuda a pagar. Los municipios interesan saldar sus deudas, sin embargo, en ocasiones no pueden cumplir con los parámetros establecidos en leyes que permiten planes de pago.
+recursos adicionales, como el Fondo Municipal de $50 millones anuales parte del Acuerdo con la
+Junta de Supervisión Fiscal. A nivel administrativo, hemos trabajado medidas para flexibilizar
+estos requisitos de deudas y planes de pago ante la situación fiscal. Ello, sin trastocar la precaria
+situación fiscal del gobierno central y las corporaciones públicas.
 
-A tales efectos, esta Asamblea Legislativa entiende prudente autorizar a las agencias, instrumentalidades y corporaciones públicas a que, de entenderlo meritorio y sin que se afecten las proyecciones de recaudo y sus respectivos planes fiscales, puedan permitir planes de pago, con pagos menores a aquellos requeridos por Ley hasta el 1 de julio de 2021. Para ello, el jefe de agencia podrá eximir de requisitos específicos en Ley, según las circunstancias de cada caso, en tiempos de crisis fiscal.
+Existen diversas leyes que regulan los planes de pago, y estas permiten al deudor a ponerse
+al día en sus deudas, pagando una porción de su deuda a plazos. No obstante, existen leyes que
+imponen específicamente un porciento de la deuda a pagar. Los municipios interesan saldar sus
+deudas, sin embargo, en ocasiones no pueden cumplir con los parámetros establecidos en leyes
+que permiten planes de pago.
 
-Esta acción legislativa es necesaria para salvaguardar la salud, el bienestar y la seguridad de los 78 municipios de Puerto Rico durante la actual crisis fiscal así como para permitir que los ayuntamientos provean más ayudas a nuestros residentes.
+A tales efectos, esta Asamblea Legislativa entiende prudente autorizar a las agencias,
+instrumentalidades y corporaciones públicas a que, de entenderlo meritorio y sin que se afecten las
+proyecciones de recaudo y sus respectivos planes fiscales, puedan permitir planes de pago, con
+pagos menores a aquellos requeridos por Ley hasta el 1 de julio de 2021. Para ello, el jefe de
+agencia podrá eximir de requisitos específicos en Ley, según las circunstancias de cada caso, en
+tiempos de crisis fiscal.
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Esta acción legislativa es necesaria para salvaguardar la salud, el bienestar y la seguridad
+de los 78 municipios de Puerto Rico durante la actual crisis fiscal así como para permitir que los
+ayuntamientos provean más ayudas a nuestros residentes.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
