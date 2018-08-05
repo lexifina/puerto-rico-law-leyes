@@ -1,6 +1,6 @@
-# Ley Núm. 184 de 5 de agosto de 2018: Ley para la Prevención de Nacimientos de Bebés Prematuros y Orientación a las Familias
+# Ley Núm. 184 de 5 de agosto de 2018: Ley para la Prevención de Nacimientos de Bebés Prematuros y Orientación a
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018184.htm>
-- Date: 2018-08-05 (fecha de aprobación en el encabezado de la ley: "LEY NÚM. 184 DE 5 DE AGOSTO DE 2018"; en vigor el 5 de agosto de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604220704 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/184-2018.pdf>
+- Date: 2018-08-05 (fecha de aprobación: "Ley Núm. 184 del 5 de agosto de 2018"; en vigor el 5 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
