@@ -1,6 +1,6 @@
-# Ley Núm. 223 de 21 de agosto de 2004: Para establecer la “Ley de Nuestra Música Puertorriqueña” mediante la cual se dispone que todo aquel festival, concierto, o cualquier otro evento musical sufragado por la Rama Ejecutiva o sus corporaciones públicas o los municipios en su totalidad o en el que se aporte por el ejecutivo o la corporac
+# Ley Núm. 223 de 21 de agosto de 2004: Ley de Nuestra Música Autóctona Puertorriqueña
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{978DD5A4-BCE7-4BED-A05D-7A6B3B0BE9B0}.doc>
-- Date: 2004-08-21 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 2004-08-21; en vigor el 21 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603163924 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/223-2004.pdf>
+- Date: 2018-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 206 de 5 de agosto de 2018; fecha de aprobación de esa última enmienda (5 de agosto de 2018); ley original aprobada el 21 de agosto de 2004; en vigor el 5 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
