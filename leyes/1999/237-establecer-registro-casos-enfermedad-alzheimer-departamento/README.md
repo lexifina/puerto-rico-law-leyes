@@ -1,6 +1,6 @@
-# Ley Núm. 237 de 15 de agosto de 1999: Para establecer el Registro de Casos de la Enfermedad de Alzheimer en el Departamento de Salud
+# Ley Núm. 237 de 15 de agosto de 1999: Ley para Establecer el Registro de Casos de la Enfermedad de Alzheimer, la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99237.htm>
-- Date: 1999-08-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1999-08-15; en vigor el 15 de agosto de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423013856 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/237-1999.pdf>
+- Date: 2018-08-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 192 de 5 de agosto de 2018; fecha de aprobación de esa última enmienda (5 de agosto de 2018); ley original aprobada el 15 de agosto de 1999; en vigor el 5 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 12
