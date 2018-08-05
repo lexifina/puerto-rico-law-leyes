@@ -1,6 +1,6 @@
-# Ley Núm. 194 de 5 de agosto de 2018: Para declarar monumentos históricos las ruinas y las chimeneas de las antiguas centrales Los Caños en el Municipio de Arecibo y Bayaney en el Municipio de Hatillo
+# Ley Núm. 194 de 5 de agosto de 2018: Ruta del Azúcar Norteño
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018194.htm>
-- Date: 2018-08-05 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-08-05; en vigor el 5 de agosto de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151616 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/194-2018.pdf>
+- Date: 2018-08-05 (fecha de aprobación: "Ley Núm. 194 de 5 de agosto de 2018"; en vigor el 5 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
