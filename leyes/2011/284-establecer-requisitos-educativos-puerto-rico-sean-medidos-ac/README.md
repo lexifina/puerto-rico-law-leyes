@@ -1,6 +1,6 @@
-# Ley Núm. 284 de 30 de diciembre de 2011: Ley para Establecer que los Requisitos Educativos en Puerto Rico sean Medidos, Acreditados, Licenciados y Aprobados en Créditos y en Horas, por Cualquier Entidad u Organismo Regulador o Acreditador de las Distintas Profesiones y Oficios
+# Ley Núm. 284 de 30 de diciembre de 2011: Ley para Establecer que los Requisitos Educativos en Puerto Rico sean Medidos,
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011284.htm>
-- Date: 2011-12-30 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 284 de 30 de diciembre de 2011"; en vigor el 30 de diciembre de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602183948 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/284-2011.pdf>
+- Date: 2018-08-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 212 de 12 de agosto de 2018; fecha de aprobación de esa última enmienda (12 de agosto de 2018); ley original aprobada el 30 de diciembre de 2011; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
