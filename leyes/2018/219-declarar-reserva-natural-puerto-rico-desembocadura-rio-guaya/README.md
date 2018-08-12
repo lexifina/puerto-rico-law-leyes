@@ -1,6 +1,6 @@
-# Ley Núm. 219 de 12 de agosto de 2018: Para declarar Reserva Natural de Puerto Rico la desembocadura del Río Guayanés en el Municipio de Yabucoa
+# Ley Núm. 219 de 12 de agosto de 2018: Ley de la Reserva Natural de Puerto Rico Desembocadura del Río Guayanés de Yabucoa
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018219.htm>
-- Date: 2018-08-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2018-08-12; en vigor el 12 de agosto de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603234632 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/219-2018.pdf>
+- Date: 2018-08-12 (fecha de aprobación: "Ley Núm. 219 de 12 de agosto de 2018"; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
