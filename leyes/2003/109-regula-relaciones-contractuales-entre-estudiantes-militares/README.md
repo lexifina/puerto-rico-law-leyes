@@ -1,6 +1,6 @@
-# Ley Núm. 109 de 11 de abril de 2003: Ley que regula las relaciones contractuales entre los estudiantes militares de educación postsecundaria en el Estado Libre Asociado de Puerto Rico y las instituciones superiores de enseñanza
+# Ley Núm. 109 de 11 de abril de 2003: Ley que Regula las Relaciones Contractuales entre los Estudiantes Militares de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003109.htm>
-- Date: 2003-04-11 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 109 de 11 de abril de 2003"; en vigor el 11 de abril de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231227 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/109-2003.pdf>
+- Date: 2018-08-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 212 de 12 de agosto de 2018; fecha de aprobación de esa última enmienda (12 de agosto de 2018); ley original aprobada el 11 de abril de 2003; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
