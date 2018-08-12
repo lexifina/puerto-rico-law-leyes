@@ -1,6 +1,6 @@
 # Ley Núm. 33 de 7 de junio de 2017: Ley para las Iglesias-Escuela
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017033.htm>
-- Date: 2017-06-07 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-06-07; en vigor el 7 de junio de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602015221 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/33-2017.pdf>
+- Date: 2018-08-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 212 de 12 de Agosto de 2018; fecha de aprobación de esa última enmienda (12 de agosto de 2018); ley original aprobada el 7 de junio de 2017; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 24
