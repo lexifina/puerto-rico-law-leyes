@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 213 de 12 de agosto de 2018
+
+Para enmendar los incisos (d) y (e) del Artículo 38 de la Ley Núm. 104 de 25 de junio de 1958, según enmendada, conocida como “Ley de Condominios”, a fin de reconfigurar los requisitos para la aprobación de los condóminos, para la instalación de un generador industrial de energía eléctrica para llevar energía a las áreas comunes o de manera individual para beneficio de todos los apartamientos, haciendo uso de la infraestructura eléctrica del condominio; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Durante el pasado mes de septiembre, Puerto Rico sufrió el embate de los poderosos ciclones tropicales: Irma y María. Estos huracanes, con sus poderosos vientos afectaron de gran manera nuestros sistemas de comunicaciones, de agua potable y de electricidad, dejando al descubierto la fragilidad de la infraestructura que hace posible la continuidad y la calidad de los servicios esenciales que recibimos, y a los cuales todos estamos acostumbrados. El daño a nuestro sistema eléctrico fue tal que, según ha sido reportado por la Autoridad de Energía Eléctrica, el 100% de sus clientes quedaron desprovistos de servicio eléctrico.
+
+Ante esta situación, miles de personas a lo largo de nuestro archipiélago han recurrido a la instalación de generadores de emergencia, para de alguna manera satisfacer las necesidades de energía en sus hogares. Sin embargo, debido a la naturaleza de los edificios que albergan sus residencias, en la mayoría de los casos a los condóminos se les hace imposible la instalación de generadores de energía eléctrica individuales para suplir energía a sus respectivos apartamientos. Ante ello, la única opción viable para éstos sería la instalación de un generador de energía industrial, que haciendo uso de la infraestructura del edificio, lleve energía eléctrica a los apartamientos de manera individual, o al menos a las áreas comunes del edificio, como lo son los pasillos, escaleras y elevadores.
+
+Sin embargo, el proceso de aprobación por parte de los condóminos para la instalación de un generador de energía en un condominio en ocasiones se torna complicado, e incluso hasta imposible, afectando grandemente la calidad de vida y creando un enorme problema de seguridad para las personas que en ellos residen. Esto es así, debido a que el estado de derecho vigente requiere que para llevar a cabo cualquier obra o mejora que a su vez requiera la imposición de una derrama para costearla, se requiere unanimidad de los titulares. Asimismo, el estado de derecho vigente requiere que para llevar a cabo una obra o mejora que de alguna manera altere la fachada del edificio, se requiera el consentimiento unánime de los titulares.
+
+Así las cosas, y ante la lentitud de la Autoridad de Energía Eléctrica en restablecer el servicio de energía en nuestro archipiélago, esta Asamblea Legislativa estima conveniente y necesario el hacer cambios a la Ley Núm. 104 de 25 de junio de 1958, según enmendada, conocida como “Ley de Condominios”, con el fin de hacer más asequible la instalación de un generador de energía eléctrica industrial en los edificios sometidos al régimen dispuesto en la Ley Núm. 104, supra.
+
+Con esta enmienda a la Ley Núm. 104, se pretende permitir que la instalación de un generador industrial de electricidad para llevar energía a las áreas comunes o de manera individual a los apartamientos, pueda realizarse mediante la aprobación por la mayoría cualificada de dos terceras (2/3) partes de los titulares que a su vez reúnan las dos terceras (2/3) partes de las participaciones en las áreas comunes, aunque para ello se haga necesaria la imposición de una derrama, se afecte en alguna forma la fachada del edificio o se modifique el destino y/o uso de alguna área comprendida en la escritura matriz, según sea el caso.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
