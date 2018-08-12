@@ -1,6 +1,6 @@
 # Ley Núm. 20 de 26 de febrero de 2015: Ley de Fondos Legislativos para Impacto Comunitario
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015020.htm>
-- Date: 2015-02-26 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2015-02-26; en vigor el 26 de febrero de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 17
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604151339 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Organizaciones%20Sin%20Fines%20de%20Lucro/20-2015/20-2015.pdf>
+- Date: 2018-08-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 214 de 12 de agosto de 2018; fecha de aprobación de esa última enmienda (12 de agosto de 2018); ley original aprobada el 26 de febrero de 2015; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 18
