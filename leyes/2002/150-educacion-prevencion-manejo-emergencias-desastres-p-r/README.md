@@ -1,6 +1,6 @@
-# Ley Núm. 150 de 10 de agosto de 2002: Ley de Educación en la Prevención y Manejo de Emergencias y Desastres en P.R
+# Ley Núm. 150 de 10 de agosto de 2002: Ley de Educación en la Prevención y Manejo de Emergencias y Desastres
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2002/lexl2002150.htm>
-- Date: 2002-08-10 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores a esta."; aprobada el 2002-08-10; en vigor el 10 de agosto de 2002)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430202054 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/150-2002.pdf>
+- Date: 2018-08-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 212 de 12 de Agosto de 2018; fecha de aprobación de esa última enmienda (12 de agosto de 2018); ley original aprobada el 10 de agosto de 2002; en vigor el 12 de agosto de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
