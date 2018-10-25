@@ -1,6 +1,6 @@
-# Ley Núm. 235 de 23 de octubre de 2018: Ley de Moratoria y de Modificaciones de Hipotecas a Causa del Huracán María
+# Ley Núm. 235 de 25 de octubre de 2018: Ley de Moratoria y de Modificaciones de Hipotecas a causa del huracán María
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603055325 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/235-2018.pdf>
-- Date: 2018-10-23 (fecha de aprobación: "Ley Núm. 235 de 23 de octubre de 2018"; en vigor el 23 de octubre de 2018)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018235.htm>
+- Date: 2018-10-25 (fecha de aprobación en el encabezado de la ley: "Ley Num. 235 de 25 de octubre de 2018"; en vigor el 25 de octubre de 2018)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 10
