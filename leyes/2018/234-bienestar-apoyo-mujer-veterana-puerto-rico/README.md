@@ -1,6 +1,6 @@
-# Ley Núm. 234 de 23 de octubre de 2018: Ley para el Bienestar y Apoyo a la Mujer Veterana en Puerto Rico
+# Ley Núm. 234 de 25 de octubre de 2018: Ley para el bienestar y apoyo a la mujer veterana en Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603055357 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/234-2018.pdf>
-- Date: 2018-10-23 (fecha de aprobación: "Ley Núm. 234 de 23 de octubre de 2018"; en vigor el 23 de octubre de 2018)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018234.htm>
+- Date: 2018-10-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-10-25; en vigor el 25 de octubre de 2018)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 10
