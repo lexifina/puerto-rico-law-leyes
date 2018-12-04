@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+Ley Núm. 251 de 4 de diciembre de 2018
+
+Para enmendar los Artículos 3, 7, 31, 32, 33, 35, 38, 39, 40, 41 y 46, añadir nuevos Artículos 41 y 42 en el Capítulo VII y reenumerar los Artículos 41 al 90 como 43 al 92 respectivamente en el Plan de Reorganización 2-2011, según enmendado, conocido como el “Plan de Reorganización del Departamento de Corrección y Rehabilitación de 2011”, con el fin de redenominar el Programa de Empresas y Adiestramiento al Trabajo (PEAT) como el Programa de Empresas, Adiestramiento, Trabajo y Cooperativas (PEATC) e incluir a las cooperativas correccionales bajo la supervisión y control de dicho programa; crear el proyecto para el Recogido de Desperdicios Sólidos (REDES), adscrito al PEATC, con el fin de asistir a los municipios en la recolección de los desperdicios de sus ciudadanos, mientras se promueve la reinserción de aquellos sentenciados con buena conducta para que contribuyan a la sociedad; aliviar la carga económica que conlleva la implementación del proyecto; enmendar el Artículo 3 del Plan de Reorganización 3-2011, según enmendado, conocido como “Plan de Reorganización de la Administración de Servicios Generales de Puerto Rico de 2011”, para agilizar el proceso de compra de los suministros necesarios para la implantación de las iniciativas del PEATC y del proyecto REDES ; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Las crisis económicas y fiscales, además de presentar retos, también, generan las condiciones idóneas para la creación de nuevas oportunidades y la concepción de maneras innovadoras para atender viejos problemas. En la actualidad, el Gobierno está sumido en circunstancias financieras que limitan seriamente su capacidad de cumplir con la totalidad de sus obligaciones para con sus ciudadanos.
+
+Esta escasez de recursos económicos ha afectado, en manera muy particular, a los municipios de Puerto Rico. Estos, se encuentran actualmente tomando las medidas, necesarias dirigidas a mantener la prestación de los servicios esenciales que les ofrecen a sus ciudadanos. Entre dichos servicios, se encuentra el recogido de desperdicios sólidos, el cual conlleva la asignación de mucho de los recursos del presupuesto municipal. Además, es el ofrecimiento por el que más se conoce la labor de los municipios.
+
+Varios municipios alrededor de la Isla han comenzado a implantar medidas para remediar el aumento en el costo por el servicio de recolección, acarreo y disposición de los desperdicios sólidos. Entre ellas, se ha optado por el cobro directo a los ciudadanos por la prestación de dicho servicio, conforme las facultades que le fueron conferidas por la Ley 81-1991, según enmendada, conocida como la “Ley de Municipios Autónomos de Puerto Rico”.
+
+Por otro lado, el Departamento de Corrección y Rehabilitación se ha embarcado en una misión por transformar nuestro sistema correccional para enmarcarlo dentro de los principios de la “Justicia Restaurativa”. Dicho concepto se predica sobre la base de que, más allá de la imposición de penas y castigos, es necesario que el Estado atienda y responda a las necesidades de los sentenciados. Esto con el fin de cumplir con el llamado constitucional hacia la rehabilitación.
+
+Para cumplir con dicho propósito, el Departamento de Corrección y Rehabilitación ha establecido un sinnúmero de programas e iniciativas y ha promovido alianzas y acuerdos con el sector público y privado enfocados en la reinserción de la comunidad sentenciada. Parte de este proyecto de reincorporación social conlleva el brindarle la oportunidad a los sentenciados de estudiar, trabajar y realizar actividades en la libre comunidad.
+
+Para la consecución de dichos propósitos, el Departamento de Corrección tiene a su haber el Programa de Empresas y Adiestramiento al Trabajo (PEAT) el cual es responsable de proveer experiencias de adiestramiento, desarrollo empresarial y trabajo con énfasis especial en organizaciones cooperativas, autogestión y empleo para la población sentenciada. A pesar de su enfoque dirigido a organizaciones cooperativas, el PEAT no contempla a las cooperativas dentro de aquellas entidades sobre las que tiene supervisión y control.
+
+Es por ello, que se necesita redenominar el PEAT como el Programa de Empresas, Adiestramiento, Trabajo y Cooperativas (PEATC), con el fin de concederle la facultad de monitorear, supervisar y controlar las cooperativas correccionales. De igual forma, es necesario que las diversas iniciativas al amparo de este programa puedan realizar sus compras en el libre mercado, sin la necesidad de someterse al proceso establecido por el Plan de Reorganización 3-2011, según enmendado, conocido como “Plan de Reorganización de la Administración de Servicios Generales de Puerto Rico de 2011”.
+
+Asimismo, cónsono con el interés de los municipios y de la comunidad sentenciada, se propone la creación del Programa para el Recogido de Desperdicios Sólidos (REDES), adscrito al PEATC. Esto, con el fin de asistir a los municipios en la recolección de los desperdicios de sus ciudadanos, mientras se promueve la reinserción de aquellos sentenciados con buena conducta para que contribuyan a la sociedad.
+
+De esta manera, logramos atender el deseo de los municipios por reducir el costo asociado al recogido de los desperdicios sólidos. Y a su vez, le permitimos a aquellos sentenciados que no representan un riesgo a la sociedad trabajar y adquirir destrezas que le pueden ayudar en su futuro.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
