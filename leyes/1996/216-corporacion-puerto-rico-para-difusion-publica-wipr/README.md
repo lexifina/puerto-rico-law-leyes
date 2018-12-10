@@ -1,6 +1,6 @@
-# Ley Núm. 216 de 12 de septiembre de 1996: Para crear una nueva Corporación de Puerto Rico para la Difusión Pública como instrumentalidad del Estado Libre Asociado de Puerto Rico; establecer sus poderes y prerrogativas y proveer para su organización; establecer la política pública del Gobierno de Puerto Rico en relación a la Difusión Pública
+# Ley Núm. 216 de 12 de septiembre de 1996: Ley de la Corporación de Puerto Rico para la Difusión Pública WIPR
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/18283/216C2520.doc/{26FF5BB4-11C4-4B4E-B771-377654278265}.doc>
-- Date: 1996-09-12 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación a los únicos efectos de que la Autoridad de Teléfonos de Puerto Rico y la nueva Corporación de Puerto Rico para la Difusión Pública inicien las gestiones y procedimientos de rigor"; aprobada el 1996-09-12; en vigor el 12 de septiembre de 1996)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604061935 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/216-1996.pdf>
+- Date: 2018-12-10 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 267 de 10 de Diciembre de 2018; fecha de aprobación de esa última enmienda (10 de diciembre de 2018); ley original aprobada el 12 de septiembre de 1996; en vigor el 10 de diciembre de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 15
