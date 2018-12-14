@@ -1,6 +1,6 @@
-# Ley Núm. 259 de 14 de diciembre de 2018: Para declarar la primera semana del mes de octubre de cada año como la “Semana de la Industria del Café”
+# Ley Núm. 259 de 14 de diciembre de 2018: Semana de la Industria del Café
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018259.htm>
-- Date: 2018-12-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-12-14; en vigor el 14 de diciembre de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602225150 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/259-2018.pdf>
+- Date: 2018-12-14 (fecha de aprobación: "Ley Núm. 259 de 14 de diciembre de 2018"; en vigor el 14 de diciembre de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
