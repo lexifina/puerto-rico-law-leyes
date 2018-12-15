@@ -1,6 +1,6 @@
-# Ley Núm. 3 de 12 de enero de 2018: Ley para prohibir a la AEE la facturación y cobro a sus clientes por el consumo de energía eléctrica reflejado en contadores producto de energía que no sea generada por dicha corporación pública
+# Ley Núm. 3 de 17 de enero de 2018: Ley para Prohibir la Facturación por Consumo de Energía Eléctrica no
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018003.htm>
-- Date: 2018-01-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2018-01-12; en vigor el 12 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20221013000731 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Energ%C3%ADa/3-2018.pdf>
+- Date: 2018-12-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 272 de 15 de diciembre de 2018; fecha de aprobación de esa última enmienda (15 de diciembre de 2018); ley original aprobada el 17 de enero de 2018; en vigor el 15 de diciembre de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
