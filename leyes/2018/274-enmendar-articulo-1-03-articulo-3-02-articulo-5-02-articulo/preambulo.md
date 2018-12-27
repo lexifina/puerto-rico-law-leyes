@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Num. 274 de 27 de diciembre de 2018
+
+Para añadir un nuevo inciso (b) y un nuevo inciso (u), renumerar los subsiguientes incisos y añadir nuevos incisos (kkk) y (lll) al Artículo 1.03; enmendar el inciso (o) del Artículo 3.02; enmendar el inciso (i) del Artículo 5.02; y añadir un nuevo inciso (i) al Artículo 5.10 de la Ley 247-2004, según enmendada, conocida como la “Ley de Farmacia de Puerto Rico”, para incluir disposiciones alusivas a cómo tratar las repeticiones de medicamentos en medio de una emergencia; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El pasado mes de septiembre de 2017 Puerto Rico sufrió el paso directo del huracán María. Este evento atmosférico ha resultado ser uno de los más destructivos que se ha reportado en la historia de Puerto Rico y de Estados Unidos de América. Además de destrozos materiales y la pérdida de vida humana, este fenómeno provocó una amplia gama de situaciones y adversidades con las que ha tenido que lidiar tanto el Gobierno como la población puertorriqueña, siendo el cuidado de la salud una de las más críticas.
+
+Una de las más sensitivas relacionadas con la salud pública es aquella relacionada al acceso a medicamentos. La destrucción provocada por el huracán María afectó profundamente la infraestructura de las telecomunicaciones en Puerto Rico, dejando incomunicadas y aisladas a miles de personas. Como resultado, muchos pacientes perdieron comunicación con sus médicos prescribientes e incluso llegaron a quedarse sin la receta para continuar con su tratamiento farmacológico. Es indispensable que todo paciente pueda tener acceso a sus medicamentos para mantener sus condiciones de salud controladas y evitar complicaciones tanto en el curso normal, como en situaciones de emergencia tales como huracanes, terremotos y otros fenómenos naturales. Sumado a la falta de energía eléctrica y de acceso a agua potable, el no poder adquirir los medicamentos coloca a los pacientes en una situación de grave riesgo y deterioro de su salud. Esta situación pudiera repetirse en el futuro y es necesario tomar previsiones que nos permitan mantener un sistema de distribución y despacho de medicamentos funcional, aun en medio de una situación de emergencia.
+
+Por esto es preciso facilitar que los farmacéuticos, dentro de su juicio profesional, puedan despacharles a los pacientes sus medicinas para cubrir un periodo de tratamiento extendido cuando éstos no tengan comunicación con sus médicos, de este modo extendiendo la vida de la receta.
+
+Teniendo en cuenta lo anteriormente expuesto y la necesidad de todo paciente de poder recibir su tratamiento farmacológico, entendemos necesario que se añada un periodo adicional a la vigencia de la receta, para casos de emergencia y para que dentro de su juicio profesional, el farmacéutico pueda despachar las repeticiones sin la autorización del médico prescribiente, de modo que no se vea afectada la salud del paciente. Esta será una medida excepcional, aplicables a situaciones muy específicas, por lo que los riesgos a la salud sobrepasan los riesgos a las irregularidades administrativas que de ordinario, vienen asociados a este tipo de decisión. No obstante, entendemos que para poder cumplir con nuestro Pueblo, y tomando en consideración las lecciones aprendidas durante el periodo más crítico de la emergencia provocada por el huracán María, entendemos prudente y necesario aprobar esta Ley.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
