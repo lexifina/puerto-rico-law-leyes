@@ -1,6 +1,6 @@
-# Ley Núm. 277 de 20 de diciembre de 2018: Ley para Crear la Secretaría Auxiliar de Educación Montessori Adscrita al
+# Ley Núm. 277 de 28 de diciembre de 2018: Para crear la Secretaría Auxiliar de Educación Montessori adscrita al Departamento de Educación, con el fin de desarrollar el modelo Montessori
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602205122 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/277-2018.pdf>
-- Date: 2018-12-20 (fecha de aprobación: "Ley Núm. 277 de 20 de diciembre de 2018"; en vigor el 20 de diciembre de 2018)
-- Text layer: PDF text layer (publisher) of the OGP compilation
-- Units: 8
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018277.htm>
+- Date: 2018-12-28 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2018-12-28; en vigor el 28 de diciembre de 2018)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 7
