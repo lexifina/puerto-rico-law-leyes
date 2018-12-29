@@ -1,6 +1,6 @@
-# Ley Núm. 296 de 29 de diciembre de 2018: Para declarar monumento histórico los túneles subterráneos que discurren debajo del casco urbano del Municipio de Arecibo
+# Ley Núm. 296 de 29 de diciembre de 2018: Ley para Declarar Monumento Histórico los Túneles Subterráneos de Arecibo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018296.htm>
-- Date: 2018-12-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-12-29; en vigor el 29 de diciembre de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231002130628 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/296-2018.pdf>
+- Date: 2018-12-29 (fecha de aprobación: "Ley Núm. 296 de 29 de diciembre de 2018"; en vigor el 29 de diciembre de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
