@@ -1,6 +1,6 @@
 # Ley Núm. 303 de 30 de diciembre de 2018: Ley de Intercambio Publicitario de Vehículos Gubernamentales
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018303.htm>
-- Date: 2018-12-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-12-30; en vigor el 30 de diciembre de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602121743 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/303-2018.pdf>
+- Date: 2018-12-30 (fecha de aprobación: "Ley Núm. 303 de 30 de diciembre de 2018"; en vigor el 30 de diciembre de 2018)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
