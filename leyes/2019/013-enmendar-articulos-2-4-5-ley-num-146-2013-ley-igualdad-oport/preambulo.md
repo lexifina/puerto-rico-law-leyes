@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 13 de 2 de abril de 2019
+
+Para enmendar los Artículos 2, 4 y 5 de la Ley 146-2013, según enmendada, conocida como “Ley de Igualdad de Oportunidades y Acceso a la Educación Superior”, a los fines de incluir en los beneficios de dicha ley a los estudiantes de escuelas públicas que deseen tomar el SAT; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 146-2013, conocida como “Ley de Igualdad de Oportunidades y Acceso a la Educación Superior”, creó un Fondo Especial que cubre el costo de la Prueba de Evaluación y Admisión Universitaria (PEAU), conocida como el College Board. Dicha ley según su Exposición de Motivos tiene el fin de establecer una política pública clara y definida que reconozca la educación como máxima prioridad. Cónsono con esa política pública, la ley le otorga a los estudiantes de escuelas públicas dos (2) oportunidades para tomar el College Board libre de costo. Sin embargo, esta Ley discrimina con una cantidad de estudiantes de escuelas públicas que tienen el deseo de realizar sus estudios postsecundarios en instituciones de los Estados Unidos de América ya que no les provee para que ellos puedan tomar el SAT libre de costo como sus otros compañeros que desean tomar el PEAU.
+
+El SAT que originalmente se conocía como Scholastic Aptitude Test es un examen estandarizado que utilizan las instituciones universitarias de los Estados Unidos de América para la admisión de sus estudiantes. Dicha prueba es administrada por el College Board de los Estados Unidos, el cual es una entidad sin fines de lucro. Este Board fue fundado en 1900 con el propósito de ampliar el acceso a la educación superior. Hoy día cuentan con más de seis mil (6,000) de las principales instituciones educativas del mundo y se dedica a promover la excelencia y la equidad en la educación. Cada año el Board ayuda a más de siete millones (7,000,000) de estudiantes a prepararse para una transición exitosa a la universidad a través de programas y servicios de preparación como el SAT y el Programa de Colocación Avanzada. La organización también sirve a la comunidad educativa a través de la investigación y la promoción en nombre de estudiantes, educadores y escuelas. Cualquier estudiante que tenga interés de ingresar a una universidad de los Estados Unidos tiene que mostrar los resultados de dicha prueba para ser evaluado.
+
+La Ley 146-2013, aunque tiene una buena intención, se queda corta en brindar igualdad de oportunidades a los estudiantes de escuelas públicas. Esta Ley no le provee a los estudiantes de escuelas públicas la opción de elegir si desean tomar el examen de admisión para las instituciones universitarias de Puerto Rico o para las de los Estados Unidos libre de costo. Esto, a nuestro entender, es un discrimen que no puede tolerarse en nuestro sistema educativo ya que hoy día hay muchos estudiantes que desean adquirir sus grados postsecundarios en universidades de los Estados Unidos de América y no cuentan con los recursos suficientes para tomar el SAT. Dejar desprovistos a una cantidad de estudiantes de escuelas públicas de los beneficios de ésta Ley sería atentar contra el futuro de nuestra Isla.
+
+Es por tal razón, que resulta necesario enmendar la Ley 146-2013, conocida como “Ley de Igualdad de Oportunidades y Acceso a la Educación Superior”, para realmente proveerles una igualdad de oportunidades a nuestros estudiantes de escuelas públicas.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
