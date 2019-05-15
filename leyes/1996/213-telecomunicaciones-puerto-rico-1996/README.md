@@ -1,6 +1,6 @@
-# Ley Núm. 213 de 12 de septiembre de 1996: Para crear la Junta Reglamentadora de Telecomunicaciones de Puerto Rico, establecer sus poderes y prerrogativas y proveer para su organización; para derogar la Ley Núm. 64 de 23 de agosto de 1990, según enmendada; y establecer la política pública del Gobierno de Puerto Rico en relación con las telec
+# Ley Núm. 213 de 12 de septiembre de 1996: Ley de Telecomunicaciones de Puerto Rico de 1996
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/18462/213S1500.doc/{5D40F0F6-19E5-4E38-80EF-DC07051C16E7}.doc>
-- Date: 1996-09-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------- 2"; aprobada el 1996-09-12; en vigor el 12 de septiembre de 1996)
-- Text layer: Word (texto según aprobado)
-- Units: 14
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604104304 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Telecomunicaciones/213-1996.pdf>
+- Date: 2019-05-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 22 de 15 de Mayo de 2019; fecha de aprobación de esa última enmienda (15 de mayo de 2019); ley original aprobada el 12 de septiembre de 1996; en vigor el 15 de mayo de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: full text (no article headings found)
