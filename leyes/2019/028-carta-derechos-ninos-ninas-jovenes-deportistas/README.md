@@ -1,6 +1,6 @@
 # Ley Núm. 28 de 16 de mayo de 2019: Carta de Derechos de los Niños, Niñas y Jóvenes Deportistas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019028.htm>
-- Date: 2019-05-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2019-05-16; en vigor el 16 de mayo de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602205038 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/28-2019.pdf>
+- Date: 2019-05-16 (fecha de aprobación: "Ley Núm. 28 de 16 de mayo de 2019"; en vigor el 16 de mayo de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
