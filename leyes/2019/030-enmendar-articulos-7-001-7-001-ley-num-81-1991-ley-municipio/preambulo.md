@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Num. 30 de 17 de mayo de 2019
+
+Para enmendar los Artículos 7.001 y 7.001-A de la Ley 81-1991, según enmendada, conocida como “Ley de Municipios Autónomos de Puerto Rico”, a los fines de autorizar a los alcaldes a presentar ante la Legislatura Municipal y la Oficina de Gerencia Municipal, adscrita a la Oficina de Gerencia y Presupuesto, el Proyecto de Resolución del Presupuesto, junto a un mensaje presupuestario por escrito, correspondiente al Año Fiscal 2019-2020, no más tarde del 10 de junio de 2019; autorizar a la Oficina de Gerencia Municipal, someter sus observaciones y recomendaciones al alcalde y a la Legislatura Municipal sobre el Proyecto de Resolución del Presupuesto presentado, en un término no más tarde del 20 de junio de 2019 y extender el término que tendrá la Legislatura Municipal para evaluar y aprobar el presupuesto correspondiente al Año Fiscal 2019-2020; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El Artículo 7.001 de la Ley 81-1991, según enmendada, conocida como “Ley de Municipios Autónomos de Puerto Rico”, establece el término requerido a la Administración Municipal, por conducto del Alcalde, para radicar el proyecto de resolución presupuestaria municipal y mensaje de presupuesto ante la Legislatura Municipal. De acuerdo con la legislación vigente, dicho plazo se extiende hasta el 27 de mayo de cada año fiscal. Durante dicho periodo, los municipios tienen que radicar copia de dichos documentos ante la Oficina de Gerencia Municipal, adscrita a la Oficina de Gerencia y Presupuesto (OGP), del Gobierno de Puerto Rico.
+
+Por su parte, el Artículo 7.001-A de la Ley 81-1991, según enmendada, le otorga a la Oficina de Gerencia Municipal, hasta el 25 de junio de cada año fiscal para examinar el presupuesto sometido por los municipios y verificar el cumplimiento con las disposiciones requeridas por ley.
+
+La eliminación gradual del Fondo de Equiparación y la eliminación total del Fondo de Exoneración por parte del Gobierno Central ha ocasionado cambios significativos en los ingresos municipales. Esto ha requerido que esta Asamblea Legislativa y el Gobierno Central se encuentren buscando nuevas alternativas de ingresos para el Año Fiscal 2019-2020, que mitiguen el impacto económico negativo que pueda generar a los municipios la eliminación de dichos fondos.
+
+La magnitud de los asuntos antes señalados requiere, como medida transitoria, concederle tiempo adicional a los municipios para que puedan someter ante la consideración de la Legislatura Municipal y la Oficina de Gerencia Municipal, el Presupuesto Municipal y el Mensaje de Presupuesto correspondiente al Año Fiscal 2019-2020. Anteriormente, la Asamblea Legislativa aprobó un proyecto similar a estos fines, convirtiéndose en la Ley 64-2015, el cual extendió el término de tiempo para presentar el Presupuesto Municipal y el Mensaje de Presupuesto, correspondiente al Año Fiscal 2015-2016.
+
+A modo de excepción, esta Ley propone autorizar a los municipios a presentar ante la Legislatura Municipal el Proyecto de Resolución de Presupuesto y el mensaje presupuestario, no más tarde del 10 de junio de 2019. Durante dicho periodo, el municipio deberá presentar ambos documentos ante la consideración de la Oficina de Gerencia Municipal para que lo evalúe y esta tendrá hasta el 20 de junio de 2019 para emitir sus comentarios. Ante esta situación que pudiera afectar, adversamente, los ingresos municipales, y ante la incertidumbre existente de cómo se mitigará este impacto, esta Asamblea Legislativa entiende pertinente extender el tiempo límite para que el alcalde presente ante la Legislatura Municipal y la Oficina de Gerencia Municipal, el presupuesto municipal para el Año Fiscal 2019-2020.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
