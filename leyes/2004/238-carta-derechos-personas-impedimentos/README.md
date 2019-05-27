@@ -1,6 +1,6 @@
-# Ley Núm. 238 de 31 de agosto de 2004: Para establecer “la Carta de Derechos de las Personas con Impedimentos” a fin de ratificar la política pública del Estado Libre Asociado de Puerto Rico a favor del ejercicio más amplio de los derechos de las personas con impedimentos; establecer tales derechos y los deberes del Estado; otros fines r
+# Ley Núm. 238 de 31 de agosto de 2004: La Carta de Derechos de las Personas con Impedimentos
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{BECB3349-5393-4DEF-A749-980533014E8C}.doc>
-- Date: 2004-08-31 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 2004-08-31; en vigor el 31 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 17
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514140237 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/238-2004/238-2004.pdf>
+- Date: 2019-05-27 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 35 de 27 de Mayo de 2019; fecha de aprobación de esa última enmienda (27 de mayo de 2019); ley original aprobada el 31 de agosto de 2004; en vigor el 27 de mayo de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 19
