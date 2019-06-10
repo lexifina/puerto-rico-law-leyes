@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+Ley Num. 43 de 10 de junio de 2019
+
+Para enmendar el Artículo 1, añadir unos nuevos artículos 2, 3, 4, 5, y 7 y reenumerar los actuales artículos 2 y 3, como 6 y 8, en la Ley 209-2000, la cual ordena al Secretario del Departamento de Educación a establecer, en el currículo de las escuelas superiores públicas, un curso compulsorio de educación vial de un semestre como requisito de graduación del nivel superior, a los fines de ampliar dicha oferta académica mediante la colaboración de la Directoría de Servicios al Conductor y la Comisión para la Seguridad en el Tránsito; para que se incluya como parte inherente del referido curso, módulos temáticos orientados a instruir a los estudiantes sobre los derechos y la obligaciones de los ciclistas y las obligaciones del conductor; autorizar la petición y pareo de fondos y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 209-2000 se promulgó bajo la premisa de que el Secretario del Departamento de Educación es responsable del desarrollo de la educación en todos los niveles de las escuelas públicas del país. Igualmente, consideró que el sistema educativo asegura la unidad del proceso de la educación y facilita su continuidad para satisfacer las exigencias de educación permanente que requiere la sociedad moderna.
+
+A tono con lo anterior, y mediante la antes citada Ley, se ordenó al Secretario del Departamento de Educación a establecer, en el currículo de las escuelas superiores públicas, un curso compulsorio de Seguridad en el Tránsito de un semestre como requisito de graduación del nivel superior. Ello, tomando en consideración que conducir un vehículo de motor conlleva la responsabilidad de hacerlo de una manera segura, siguiendo las leyes de tránsito, las normas de cortesía en una sociedad civilizada y estar conscientes de los peligros existentes. Asimismo, la Ley busca que se establezca el mencionado curso para jóvenes de escuela superior, a fin de crearles conciencia de los peligros en las carreteras, que aprendan sobre el uso del cinturón de seguridad y de los asientos protectores para niños, entre otras cosas.
+
+Se entendió pues, al momento de aprobarse la misma, que se hacía imprescindible que el proceso de educación en la seguridad del tránsito comenzara en los niveles más tempranos de la escuela superior, antes de que se obtenga la licencia.
+
+Ahora bien, entendemos apropiado que lo dispuesto en la Ley 209, antes citada, debe ser reforzado por el bien de nuestros jóvenes estudiantes del sistema público de enseñanza. Por ello, replanteamos la Ley, a los fines de insertar el concepto de la educación vial, y más aún, que se incluya como parte inherente del referido curso, módulos temáticos orientados a instruir a los estudiantes sobre los derechos de los ciclistas y las obligaciones del conductor.
+
+En lo que respecta a la educación vial, nos dice la literatura disponible que esta, como materia de formación en los centros educativos, es la de insertar a los alumnos en la sociedad, promoviendo su autocontrol, favoreciendo el cuidado del propio cuerpo y el de los demás en forma responsable, mediante la prevención de accidentes a través del conocimiento de las reglas de circulación, así como también formar y crear actitudes positivas hacia el fenómeno de tráfico.
+
+Por otra parte, es preciso darle prominencia a los derechos y las obligaciones de los ciclistas y las obligaciones del conductor, puesto que ello constituye una parte importante de la aplicación de la Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”. En específico, la Ley 22 claramente expone que en Puerto Rico los ciclistas tienen “…el derecho a correr bicicleta en cualquier vía pública, sea ésta una calle, un camino o una carretera estatal o municipal, excepto que no correrá bicicleta en una carretera con acceso controlado.” Mientras, se ha establecido que “[t]odo conductor de un vehículo tiene la obligación de ceder el derecho de paso, reduciendo la velocidad o parando si fuere necesario, a todo ciclista que estuviere cruzando la zona de rodaje en un punto donde no haya semáforos instalados o éstos no estuvieren funcionando.”
+
+Sin lugar a duda, es fundamentalmente importante promover la educación temprana sobre la seguridad vial y que se le ofrezca particular importancia a las disposiciones relativas a los ciclistas. Estimamos que este esfuerzo ayudará en los propósitos de prevención de accidentes, puesto que ayudamos a fomentar hábitos y actitudes positivas de convivencia en nuestras carreteras, desde el ambiente escolar.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
