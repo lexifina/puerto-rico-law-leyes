@@ -1,6 +1,6 @@
-# Ley Núm. 59 de 29 de junio de 2019: Para declarar monumento histórico la Antigua Casa Parroquial, hoy Museo de Historia y Cultura Alberto Ávila López, localizado en la calle Estrella #5 de Camuy
+# Ley Núm. 59 de 29 de junio de 2019: Museo de Historia y Cultura Alberto Ávila López
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019059.htm>
-- Date: 2019-06-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-06-29; en vigor el 29 de junio de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230916152153 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/59-2019.pdf>
+- Date: 2019-06-29 (fecha de aprobación: "Ley Núm. 59 de 29 de Junio de 2019"; en vigor el 29 de junio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
