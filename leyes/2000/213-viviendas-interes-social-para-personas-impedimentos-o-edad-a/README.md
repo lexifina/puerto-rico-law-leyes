@@ -1,6 +1,6 @@
-# Ley Núm. 213 de 29 de agosto de 2000: Para requerir a los desarrolladores de proyectos de vivienda de intéres social subsidiados por el Gobierno del Estado Libre Asociado de Puerto Rico, que reserven en dichos proyectos un cinco (5) por ciento del total de unidades de vivienda para destinarlas a la población de personas con impedimentos
+# Ley Núm. 213 de 29 de agosto de 2000: Ley de Viviendas de Interés Social para Personas con Impedimentos o de Edad Avanzada
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{8F85A69E-06C1-4932-9CDC-3676F0DF60BD}.doc>
-- Date: 2000-11-27 (cláusula de vigencia: "Esta Ley comenzará a regir a los noventa (90) días después de su aprobación."; aprobada el 2000-08-29 + 90 días; en vigor el 27 de noviembre de 2000)
-- Text layer: PDF text layer (publisher)
-- Units: 6
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507021125 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20con%20Impedimentos/213-2000/213-2000.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 29 de agosto de 2000; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 7
