@@ -1,6 +1,6 @@
-# Ley Núm. 132 de 2 de septiembre de 2010: Ley de Estímulo al Mercado de Propiedades Inmuebles y enmendar el Art. 11 de la Ley Núm. 75 de 1987, Ley Notarial de Puerto Rico
+# Ley Núm. 132 de 2 de septiembre de 2010: Ley de Estímulo al Mercado de Propiedades Inmuebles
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2010/lexl2010132.htm>
-- Date: 2010-09-02 (fecha de aprobación en el encabezado de la ley: "LEY NUM. 132 DE 2 DE SEPTIEMBRE DE 2010"; en vigor el 2 de septiembre de 2010)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607222158 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Incentivos/132-2010/132-2010.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 2 de septiembre de 2010; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
