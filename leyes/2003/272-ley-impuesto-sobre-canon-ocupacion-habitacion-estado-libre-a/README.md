@@ -1,6 +1,6 @@
-# Ley Núm. 272 de 9 de septiembre de 2003: Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado Libre Asociado de Puerto Rico y enmendar el Código de Rentas Internas; la Ley Núm. 78 de 1993; Ley Núm. 221 de 1948; Ley Núm. 10 de 1970
+# Ley Núm. 272 de 9 de septiembre de 2003: Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003272.htm>
-- Date: 2003-09-09 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 272 de 9 de Septiembre de 2003"; en vigor el 9 de septiembre de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 69
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602224830 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/272-2003/272-2003.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 9 de septiembre de 2003; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 70
