@@ -1,6 +1,6 @@
-# Ley Núm. 187 de 17 de noviembre de 2015: Ley del Portal Interagencial de Validación para la Concesión de Incentivos para el Desarrollo Económico de Puerto Rico
+# Ley Núm. 187 de 17 de noviembre de 2015: Código de Incentivos de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015187.htm>
-- Date: 2015-11-17 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 187 de 17 de noviembre de 2015"; en vigor el 17 de noviembre de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 50
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604195829 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Portales%20Interagenciales/187-2015/187-2015.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 17 de noviembre de 2015; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 104
