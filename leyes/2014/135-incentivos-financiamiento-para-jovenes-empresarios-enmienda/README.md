@@ -1,6 +1,6 @@
-# Ley Núm. 135 de 7 de agosto de 2014: Ley de incentivos y financiamiento para jóvenes empresarios y Enmienda la Ley Núm. 1 de 2011, Código de Rentas Internas de 2011
+# Ley Núm. 135 de 7 de agosto de 2014: Ley de Incentivos y Financiamiento para Jóvenes Empresarios
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014135.htm>
-- Date: 2014-08-07 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y será efectiva para los años contributivos comenzados antes del 1 de enero de 2020."; aprobada el 2014-08-07; en vigor el 7 de agosto de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514142101 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Desarrollo%20Econ%C3%B3mico/135-2014/135-2014.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 7 de agosto de 2014; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 16
