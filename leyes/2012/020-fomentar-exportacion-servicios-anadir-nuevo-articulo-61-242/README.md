@@ -1,6 +1,6 @@
-# Ley Núm. 20 de 17 de enero de 2012: Ley para Fomentar la Exportación de Servicios y añadir un nuevo Artículo 61.242 a la Ley Núm. 77 de 1957; Código de Seguros de Puerto Rico
+# Ley Núm. 20 de 17 de enero de 2012: Ley para Fomentar la Exportación de Servicios
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2012/lexl2012020.htm>
-- Date: 2012-01-17 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Se recibirán solicitudes de nuevos decretos hasta el 31 de diciembre de 2020. Las imposiciones contributivas provistas por esta Ley permanecerán en vigor durante el término en qu"; aprobada el 2012-01-17; en vigor el 17 de enero de 2012)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 19
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514123240 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Desarrollo%20Econ%C3%B3mico/20-2012/20-2012.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 17 de enero de 2012; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 20
