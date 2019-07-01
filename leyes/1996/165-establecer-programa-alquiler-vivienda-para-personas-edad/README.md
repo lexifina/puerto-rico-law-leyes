@@ -1,6 +1,6 @@
-# Ley Núm. 165 de 23 de agosto de 1996: Para establecer el "Programa de Alquiler de Vivienda para Personas de Mayor Edad con Ingresos Bajos", a los fines de proveer vivienda de arrendamiento a este sector de la población; definir sus propósitos y mecanismos de funcionamiento; eximir en un noventa por ciento (90%) del pago de contribución 
+# Ley Núm. 165 de 23 de agosto de 1996: Ley para Establecer el “Programa de Alquiler de Vivienda para Personas de Edad
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/15487/165S1273.doc/{FDC55E26-684B-419A-8B62-594494C2F30C}.doc>
-- Date: 1996-08-23 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación, excepto las exenciones contributivas sobre la propiedad que comenzarán a partir del 1ro de enero del año siguiente a la fecha de aprobación de esta Ley. -----------------------"; aprobada el 1996-08-23; en vigor el 23 de agosto de 1996)
-- Text layer: Word (texto según aprobado)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606002429 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Vivienda/165-1996/165-1996.pdf>
+- Date: 2019-07-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 60 de 1 de Julio de 2019; fecha de aprobación de esa última enmienda (1 de julio de 2019); ley original aprobada el 23 de agosto de 1996; en vigor el 1 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
