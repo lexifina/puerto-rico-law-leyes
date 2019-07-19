@@ -1,6 +1,6 @@
 # Ley Núm. 15 de 28 de febrero de 2017: Ley del Inspector General de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017015.htm>
-- Date: 2017-02-28 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2017-02-28; en vigor el 28 de febrero de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 18
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119230344 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Auditor%C3%ADas/15-2017.pdf>
+- Date: 2019-07-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 70 de 19 de julio de 2019; fecha de aprobación de esa última enmienda (19 de julio de 2019); ley original aprobada el 28 de febrero de 2017; en vigor el 19 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 19
