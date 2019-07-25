@@ -1,6 +1,6 @@
-# Ley Núm. 148 de 8 de agosto de 2006: Ley de Transacciones Electrónicas de 2006
+# Ley Núm. 148 de 8 de agosto de 2006: Ley de Transacciones Electrónicas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006148.htm>
-- Date: 2006-08-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2006-08-08; en vigor el 8 de agosto de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 18
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514132611 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Tecnolog%C3%ADas/148-2006/148-2006.pdf>
+- Date: 2019-07-25 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 75 de 25 de julio de 2019; fecha de aprobación de esa última enmienda (25 de julio de 2019); ley original aprobada el 8 de agosto de 2006; en vigor el 25 de julio de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 23
