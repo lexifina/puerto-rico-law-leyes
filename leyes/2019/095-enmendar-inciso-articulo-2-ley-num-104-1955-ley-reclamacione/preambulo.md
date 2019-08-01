@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+LEY NÚM. 95 DE 1 DE AGOSTO DE 2019
+
+Para enmendar el inciso (a) del Artículo 2 de la Ley Núm. 104 de 29 de junio de 1955, según enmendada, conocida como “Ley de Reclamaciones y Demandas contra el Estado”, a los fines de eliminar el requisito de áreas de especialidad en el campo de la medicina a los profesionales de la salud que laboren en instituciones de salud pública del Gobierno de Puerto Rico, sus dependencias, instrumentalidades o municipios, independientemente de si dicha institución está administrada u operada por una entidad privada; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Esta Administración ha tomado medidas para atender la fuga de talentos que ha experimentado el sector de la medicina. Como es de conocimiento público, durante la pasada década Puerto Rico perdió gran parte de los médicos debido a que emigraron a otras jurisdicciones de nuestra Nación en busca de mejores condiciones de empleo y calidad de vida. En atención a ello, aprobamos la Ley 14-2017, según enmendada, conocida como “Ley de Incentivos para la Retención y Retorno de Profesionales Médicos”, mediante la cual se estableció una tasa contributiva preferente a los médicos, deteniendo el éxodo masivo de estos profesionales.
+
+Dos de los factores que más influyen al éxodo de los médicos es la exposición que tienen a demandas y los altos costos de los seguros de impericia. Estos factores tienen un gran peso en la decisión de los médicos de ejercer su profesión fuera de la isla, provocando una escasez de estos profesionales en todas las áreas de la medicina.
+
+En el caso de las instituciones de salud pública propiedad del Gobierno de Puerto Rico, sus dependencias, instrumentalidades o municipios, también están viéndose afectadas por el éxodo de los médicos, afectando a su vez los servicios que se ofrecen a las personas que acuden a estas facilidades. Cada vez son menos los médicos disponibles para trabajar en este tipo de institución, ya que los costos de las pólizas de seguros de impericia médica y los riesgos asumidos al brindar servicios en las facilidades gubernamentales no son razonables ante los salarios que dichas facilidades pueden pagar. La escasez de profesionales de la salud disponibles para trabajar en estas instituciones provoca, entre otras cosas, largas horas de espera a las personas que van en búsqueda de un alivio de la condición que los aqueja.
+
+Actualmente, las reclamaciones judiciales por daños y perjuicios contra los profesionales de la salud que laboran en las áreas de obstetricia, ortopedia, cirugía general o trauma en instituciones de salud pública propiedad del Gobierno de Puerto Rico, sus dependencias, instrumentalidades o municipios, independientemente de si dichas instituciones están administradas u operadas por una entidad privada, están limitadas a la cantidad de setenta y cinco mil dólares ($75,000.00). La presente Ley tiene el propósito de extender dicha limitación a las reclamaciones que se presenten contra cualquier profesional de la salud que labore en dichas facilidades, sin limitarlo a ciertas especialidades en el campo de la medicina. Con ello, procuramos mejorar las condiciones de empleo en facilidades gubernamentales para profesionales de la salud, de manera que sirva de incentivo para que estos presten sus servicios en las mencionadas instituciones y los residentes de Puerto Rico disfruten de mejor acceso a servicios de salud en las facilidades del Estado.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
