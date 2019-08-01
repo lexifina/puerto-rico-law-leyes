@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 119 de 1 de agosto de 2019
+
+Para enmendar la Sección 13 (d) de la Ley 212-2018, conocida como “Ley de Registro y Licenciamiento de Instituciones de Educación”, a los fines de eximir a las Instituciones de Educación Superior del Estado del pago de cualquier cargo a cobrarse por la expedición de Licencias de Autorización, Licencias de Renovación y Enmiendas a Licencias a las Instituciones de Educación Superior que cumplan con los procedimientos y requisitos establecidos por la Junta de Instituciones Postsecundarias; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Universidad de Puerto Rico es una de varias universidades del Estado y la principal institución con la responsabilidad de ofrecer educación superior a los distintos sectores de la sociedad puertorriqueña, fomentar el desarrollo de la cultura y contribuir a la solución de los problemas de la Isla por medio de las acciones de sus profesores. Es esencialmente una institución de servicio, lejos de ser: “una institución común u ordinaria, ni mucho menos del establecimiento industrial o comercial...”, UPR v. Asociación Puertorriqueña de Profesores Universitarios, 136 DPR 335(1994). Desde su existencia, las aportaciones y contribuciones de la Universidad de Puerto Rico han sido enormes. En cumplimiento con su misión, ha ofrecido oportunidades y acceso a una diversidad de programas de estudios y garantizado una preparación intelectual, profesional y cultural de sus egresados formando así los profesionales que necesita la Isla.
+
+Ante la crisis económica, la Universidad se enfrenta a una difícil y compleja situación fiscal y financiera. El recorte anunciado al presupuesto operacional de la institución, como requerimiento de la Junta de Supervisión Fiscal, anticipa un abismo enorme en la capacidad y las condiciones necesarias para su continuidad. La situación prevaleciente nos exige tomar, con la mayor prontitud y urgencia, todas las medidas que sean necesarias dirigidas a solventar en lo posible la crisis fiscal y mantener la misión de educar que la Universidad de Puerto Rico ha realizado exitosamente desde los umbrales del siglo XX.
+
+En aras de cumplir con su fin público, la Universidad del Estado tiene que mantenerse en constante revisión de sus programas y ofrecimientos académicos para que se ajusten a las necesidades del Puerto Rico del siglo XXI. Empero, los costos económicos que genera la creación y revisión de programas ante la Junta de Instituciones Postsecundaria es una limitación ante la situación económica de la Universidad. La Universidad por ser una corporación pública, goza ya de exención total de muchos requerimientos y obligaciones ante otras agencias del Estado, tales como el Registro de la Propiedad o el Centro de Recaudación de Ingresos Municipales (CRIM).
+
+Por tal razón, la presente medida pretende enmendar la Sección 13 (d) de la Ley 212-2018, a los fines de disponer que las Instituciones de Educación Superior del Estado, en consideración a sus situaciones fiscales, queden exentas del pago de cualquier cargo a cobrarse por la Junta de Instituciones Postsecundarias, como requisito para la obtención de Licencias de Autorización, Licencias de Renovación y Enmiendas a Licencias a las Instituciones de Educación Superior que cumplan con los procedimientos y requisitos establecidos por dicha Junta.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
