@@ -1,6 +1,6 @@
-# Ley Núm. 119 de 12 de julio de 2011: Ley Uniforme de Confiscaciones de 2011 y derogar la Ley Núm. 93 de 1988
+# Ley Núm. 119 de 12 de julio de 2011: Ley Uniforme de Confiscaciones de 2011
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011119.htm>
-- Date: 2011-07-12 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y su aplicación será retroactiva."; aprobada el 2011-07-12; en vigor el 12 de julio de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 30
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210507004913 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Justicia/119-2011/119-2011.pdf>
+- Date: 2019-08-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 108 de 1 de Agosto de 2019; fecha de aprobación de esa última enmienda (1 de agosto de 2019); ley original aprobada el 12 de julio de 2011; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 31
