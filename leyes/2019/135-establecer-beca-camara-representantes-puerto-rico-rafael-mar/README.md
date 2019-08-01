@@ -1,6 +1,6 @@
-# Ley Núm. 135 de 1 de agosto de 2019: Para establecer la “Beca de la Cámara de Representantes de Puerto Rico, Rafael Martínez Nadal”
+# Ley Núm. 135 de 1 de agosto de 2019: Ley para Establecer la “Beca de la Cámara de Representantes de Puerto Rico,
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019135.htm>
-- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. No obstante, se conceden treinta (30) días a la Comisión Especial, creada de conformidad con las reglas y procedimientos de la Cámara de Representantes de Puerto Rico, para que c"; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607195727 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/135-2019.pdf>
+- Date: 2019-08-01 (fecha de aprobación: "Ley Núm. 135 de 1 de agosto de 2019"; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
