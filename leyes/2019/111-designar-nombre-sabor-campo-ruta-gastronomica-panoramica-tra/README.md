@@ -1,6 +1,6 @@
-# Ley Núm. 111 de 1 de agosto de 2019: Para designar con el nombre de “Sabor del Campo” a la Ruta Gastronómica y Panorámica que transcurre entre las carreteras estatales PR-419, PR-411 y PR-412 en Aguada, Añasco y Rincón
+# Ley Núm. 111 de 1 de agosto de 2019: Sabor del Campo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019111.htm>
-- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231116 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/111-2019.pdf>
+- Date: 2019-08-01 (fecha de aprobación: "Ley Núm. 111 de 1 de agosto de 2019"; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
