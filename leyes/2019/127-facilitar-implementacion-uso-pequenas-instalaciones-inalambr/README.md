@@ -1,6 +1,6 @@
-# Ley Núm. 127 de 1 de agosto de 2019: Ley para facilitar la implementación y uso de Pequeñas Instalaciones Inalámbricas o Small Cells en los sistemas de telecomunicaciones en Puerto Rico
+# Ley Núm. 127 de 1 de agosto de 2019: Ley para Facilitar la Implementación y Uso de Pequeñas Instalaciones Inalámbricas o
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019127.htm>
-- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608050803 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/127-2019.pdf>
+- Date: 2019-08-01 (fecha de aprobación: "Ley Núm. 127 de 1 de agosto de 2019"; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 14
