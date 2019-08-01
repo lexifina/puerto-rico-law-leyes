@@ -1,6 +1,6 @@
-# Ley Núm. 8 de 8 de enero de 2004: Para disponer la reestructuración del Departamento de Recreación y Deportes; establecer la política pública respecto a la recreación y los deportes; crear el Fondo Especial del Departamento de Recreación y Deportes y el Fondo para Entrenadores de Atletas de Alto Rendimiento; establecer el Consejo Na
+# Ley Núm. 8 de 8 de enero de 2004: Ley Orgánica del Departamento de Recreación y Deportes
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{8A779E0F-183F-4778-B692-4B8268F027B2}.doc>
-- Date: 2004-01-08 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación a los únicos fines de que se aprueben los reglamentos y se organicen administrativamente los organismos creados en esta Ley. Sus restantes disposiciones entrarán en vigor ciento v"; aprobada el 2004-01-08; en vigor el 8 de enero de 2004)
-- Text layer: PDF text layer (publisher)
-- Units: 31
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210511124212 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/RecrDe/8-2004.pdf>
+- Date: 2019-08-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 131 de 1 de Agosto de 2019; fecha de aprobación de esa última enmienda (1 de agosto de 2019); ley original aprobada el 8 de enero de 2004; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 32
