@@ -1,6 +1,6 @@
-# Ley Núm. 83 de 29 de julio de 2019: Ley de Licencia Especial para Empleados con Situaciones de Violencia Doméstica
+# Ley Núm. 83 de 1 de agosto de 2019: Ley de Licencia Especial para Empleados con Situaciones de Violencia Doméstica o de Género, Maltrato de Menores, Hostigamiento Sexual en el Empleo, Agresión Sexual, Actos Lascivos o de Acecho en su modalidad grave
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210511074811 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/83-2019.pdf>
-- Date: 2019-07-29 (fecha de aprobación: "Ley Núm. 83 de 29 de julio de 2019"; en vigor el 29 de julio de 2019)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019083.htm>
+- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 16
