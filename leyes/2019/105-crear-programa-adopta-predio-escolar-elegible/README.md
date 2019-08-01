@@ -1,6 +1,6 @@
-# Ley Núm. 105 de 1 de agosto de 2019: Para crear el “Programa Adopta un Predio Escolar Elegible”
+# Ley Núm. 105 de 1 de agosto de 2019: Programa Adopta un Predio Escolar Elegible
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019105.htm>
-- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613061849 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/105-2019.pdf>
+- Date: 2019-08-01 (fecha de aprobación: "Ley Núm. 105 de 1 de agosto de 2019"; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
