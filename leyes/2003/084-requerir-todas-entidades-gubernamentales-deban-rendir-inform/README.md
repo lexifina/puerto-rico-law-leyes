@@ -1,6 +1,6 @@
-# Ley Núm. 84 de 13 de marzo de 2003: Para requerir que todas las entidades gubernamentales que deban rendir informes a la Asamblea Legislativa incluyan un resumen al final
+# Ley Núm. 84 de 13 de mayo de 2003: Ley Sobre los Requerimientos en los Informes Periódicos que Todas las
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003084.htm>
-- Date: 2003-03-13 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente luego de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-03-13; en vigor el 13 de marzo de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210511074755 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/84-2003.pdf>
+- Date: 2019-08-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 84 de 1 de agosto de 2019; fecha de aprobación de esa última enmienda (1 de agosto de 2019); ley original aprobada el 13 de mayo de 2003; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 2
