@@ -1,6 +1,6 @@
 # Ley Núm. 14 de 21 de febrero de 2017: Ley de Incentivos Para la Retención y Retorno de Profesionales Médicos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017014.htm>
-- Date: 2017-02-21 (fecha de aprobación en el encabezado de la ley: "Ley Num. 14 de 21 de febrero de 2017"; en vigor el 21 de febrero de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210607142859 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/14-2017.pdf>
+- Date: 2019-08-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 109 de 1 de agosto de 2019; fecha de aprobación de esa última enmienda (1 de agosto de 2019); ley original aprobada el 21 de febrero de 2017; en vigor el 1 de agosto de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 20
