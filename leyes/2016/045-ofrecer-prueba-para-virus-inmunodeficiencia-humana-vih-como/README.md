@@ -1,6 +1,6 @@
-# Ley Núm. 45 de 16 de mayo de 2016: Ley para ofrecer la prueba para el Virus de Inmunodeficiencia Humana (VIH) como parte de las pruebas de rutina de toda evaluación médica realizada al menos una vez cada cinco (5) años
+# Ley Núm. 45 de 16 de mayo de 2016: Ley para Ofrecer la Prueba para el Virus de Inmunodeficiencia Humana (VIH)
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016045.htm>
-- Date: 2016-07-15 (cláusula de vigencia: "Esta Ley comenzará a regir a los sesenta (60) días después de su aprobación."; aprobada el 2016-05-16 + 60 días; en vigor el 15 de julio de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529031726 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/45-2016.pdf>
+- Date: 2019-09-06 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 142 de 6 de septiembre de 2019; fecha de aprobación de esa última enmienda (6 de septiembre de 2019); ley original aprobada el 16 de mayo de 2016; en vigor el 6 de septiembre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
