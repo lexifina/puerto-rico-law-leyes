@@ -1,6 +1,6 @@
-# Ley Núm. 235 de 9 de agosto de 2008: Ley del Protocolo Uniforme de Atención para el Niño Obeso
+# Ley Núm. 235 de 9 de agosto de 2008: Protocolo Uniforme de Atención para el Niño Obeso
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008235.htm>
-- Date: 2008-08-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2008-08-09; en vigor el 9 de agosto de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 4
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603055340 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/235-2008.pdf>
+- Date: 2019-10-29 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 157 de 29 de octubre de 2019; fecha de aprobación de esa última enmienda (29 de octubre de 2019); ley original aprobada el 9 de agosto de 2008; en vigor el 29 de octubre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 6
