@@ -1,6 +1,6 @@
-# Ley Núm. 158 de 29 de octubre de 2019: Para declarar el mes de junio de cada año el “Mes del Síndrome Tourette” y designar el día 7 de junio como el “Día de la Concienciación sobre el Síndrome Tourette”
+# Ley Núm. 158 de 29 de octubre de 2019: Mes del Síndrome Tourette
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019158.htm>
-- Date: 2019-10-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Advertencias: 1. Este documento es copia de la ley original sin enmiendas. 2. Para ver esta ley con sus enmiendas posteriores, si alguna y/o ver la Ley Principal con esta enmi"; aprobada el 2019-10-29; en vigor el 29 de octubre de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606025259 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/158-2019.pdf>
+- Date: 2019-10-29 (fecha de aprobación: "Ley Núm. 158 de 29 de octubre de 2019"; en vigor el 29 de octubre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
