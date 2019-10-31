@@ -1,6 +1,6 @@
-# Ley Núm. 106 de 23 de agosto de 2017: Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo Plan de Aportaciones Definidas para los Servidores Públicos
+# Ley Núm. 106 de 23 de agosto de 2017: Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017106.htm>
-- Date: 2017-08-23 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente luego de su aprobación, no obstante, tendrán vigencia retroactiva aquellas disposiciones de esta Ley que así lo indican."; aprobada el 2017-08-23; en vigor el 23 de agosto de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210613061813 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Retiro/106-2017.pdf>
+- Date: 2019-10-31 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 160 de 31 de octubre de 2019; fecha de aprobación de esa última enmienda (31 de octubre de 2019); ley original aprobada el 23 de agosto de 2017; en vigor el 31 de octubre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
