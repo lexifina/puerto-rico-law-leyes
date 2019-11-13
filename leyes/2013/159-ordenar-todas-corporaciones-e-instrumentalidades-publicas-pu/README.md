@@ -1,6 +1,6 @@
-# Ley Núm. 159 de 24 de diciembre de 2013: Para ordenar a todas las Corporaciones e Instrumentalidades Públicas de Puerto Rico transmitir mediante mecanismos electrónicos en su Portal de Internet las reuniones de sus respectivas Juntas, crear un archivo de grabaciones y otros fines
+# Ley Núm. 159 de 24 de diciembre de 2013: Ley para Ordenar la Transmisión de las Reuniones de las Juntas de Directores en los
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2013/lexl2013159.htm>
-- Date: 2014-01-23 (cláusula de vigencia: "Esta Ley entrará en vigor a los treinta (30) días de su aprobación."; aprobada el 2013-12-24 + 30 días; en vigor el 23 de enero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 10
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606025249 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/159-2013.pdf>
+- Date: 2019-11-13 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 164 de 13 de noviembre de 2019; fecha de aprobación de esa última enmienda (13 de noviembre de 2019); ley original aprobada el 24 de diciembre de 2013; en vigor el 13 de noviembre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
