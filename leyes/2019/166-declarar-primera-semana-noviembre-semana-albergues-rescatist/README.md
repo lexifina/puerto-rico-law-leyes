@@ -1,6 +1,6 @@
-# Ley Núm. 166 de 16 de noviembre de 2019: Para declarar la primera semana de noviembre la “Semana de los Albergues y Rescatistas de Animales y de la Adopción de Mascotas en Puerto Rico” y el día sábado de dicha semana como el “Día Nacional de la Adopción de Mascotas”
+# Ley Núm. 166 de 16 de noviembre de 2019: Ley de la “Semana de los Albergues, Rescatistas de Animales y de la Adopción
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019166.htm>
-- Date: 2019-11-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-11-16; en vigor el 16 de noviembre de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606002341 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/166-2019.pdf>
+- Date: 2019-11-16 (fecha de aprobación: "Ley Núm. 166 de 16 de noviembre de 2019"; en vigor el 16 de noviembre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
