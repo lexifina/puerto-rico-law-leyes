@@ -1,6 +1,6 @@
-# Ley Núm. 180 de 24 de diciembre de 2019: Para reconocer y declarar el lechón asado puertorriqueño como Patrimonio Cultural Gastronómico de Puerto Rico
+# Ley Núm. 180 de 24 de diciembre de 2019: Ley para Reconocer y Declarar el Lechón Asado Puertorriqueño como
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019180.htm>
-- Date: 2019-12-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-12-24; en vigor el 24 de diciembre de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092825 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/180-2019.pdf>
+- Date: 2019-12-24 (fecha de aprobación: "Ley Núm. 180 de 24 de Diciembre de 2019"; en vigor el 24 de diciembre de 2019)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
