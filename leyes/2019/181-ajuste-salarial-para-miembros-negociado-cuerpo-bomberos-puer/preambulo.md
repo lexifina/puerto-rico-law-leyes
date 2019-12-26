@@ -1,0 +1,31 @@
+# Título y exposición de motivos
+
+Ley Núm. 181 de 26 de diciembre de 2019
+
+Para crear la “Ley de Ajuste Salarial para los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico”; establecer un aumento salarial por la cantidad de ciento veinticinco dólares ($125.00) mensuales a los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico, civiles y oficiales; añadir el Artículo 3.14 a la “Ley del Departamento de Seguridad Pública de Puerto Rico”, Ley 20-2017, según enmendada; enmendar el inciso (1) del Artículo 7.020 de la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida como “Código de Seguros de Puerto Rico”; establecer condiciones sobre el uso de los fondos; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Asamblea Legislativa es la responsable de legislar por el bienestar general de nuestros ciudadanos. Diversos grupos exigen que se atiendan sus necesidades. Un reclamo de más de 10 años es el relacionado al ajuste salarial de los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico. Bajo esa premisa se presenta esta legislación como una herramienta para discutir y atender dichos reclamos y necesidades. Esta Ley es para atender el aumento salarial y la necesidad de nuevo equipo contra incendios para el Negociado de Bomberos de Puerto Rico. Esto debido a las precarias condiciones en que se encuentran sus centros de trabajo (Estaciones de Bomberos), equipo de protección personal y las obsoletas unidades de primeras respuestas (extinción y rescate), por encontrarse estas en condiciones no aceptadas bajo los parámetros de “United States Environmental Protection Agency” (EPA).
+
+El Negociado del Cuerpo de Bomberos de Puerto Rico está compuesto por profesionales en la extinción y prevención de incendios. Su compromiso es continuo, cumplir con su deber y servicio es la manera de entrega a sus semejantes. Todos los días se les exige que protejan y brinden seguridad en la sociedad, tanto en las comunidades como en los comercios.
+
+El Negociado del Cuerpo de Bomberos de Puerto Rico, cuenta con Bomberos e Inspectores que trabajaron sobre treinta y seis (36) horas consecutivas en sus lugares de trabajo luego del paso del huracán María, bajo condiciones extremas mientras realizaban labores de extinción, rescate, entrega de suministros, corte de árboles y postes, entre otros, afines para reestablecer el flujo vehicular y permitir que otras agencias ejercieran sus deberes durante la emergencia. Los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico son de los primeros servidores públicos en brindar sus servicios en momentos de emergencia. Además, de prevenir y extinguir incendios, en momentos inclusive de accidentes de tránsito, demuestran su valor y vocación al servicio y a su prójimo.
+
+La mayoría de los que componen el Negociado del Cuerpo de Bomberos de Puerto Rico, durante la catástrofe que desembocó el huracán María, trabajaron en muchas ocasiones una jornada laboral de doce (12) horas, con poca alimentación y poco tiempo de descanso, y sin los equipos necesarios, inclusive muchos de ellos no pudieron regresar a sus hogares para saber si sus familiares se encontraban bien hasta casi setenta y dos (72) horas después del azote del huracán. Muchos pasaron largas horas bajo sol y lluvia. Su desempeño y colaboración fue vital para reestablecer el orden en las carreteras y comunidades.
+
+Por años, los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico han solicitado que se atiendan distintos reclamos y peticiones. Entre las peticiones y reclamos se encuentra un aumento salarial, pues existen compañeros dentro del Departamento de Seguridad Pública con responsabilidades similares, y poseen un salario marcadamente mayor. El aumento salarial es sinónimo de reconocimiento a la experiencia y servicio en momentos de emergencia. Escuchar y atender sus reclamos, es atender sus necesidades y hacerles justicia.
+
+Al evaluar las tareas y deberes que desempeñan los hombres y mujeres que laboran con dedicación y compromiso en el Negociado del Cuerpo de Bomberos de Puerto Rico encontramos que son semejantes al que se exponen los hombres y mujeres que componen el Negociado de la Policía de Puerto Rico. Esto debido a la naturaleza de trabajo que realizan, y también, a la exposición de alto riesgo y esfuerzo físico.
+
+Es por esta razón que los empleados del Negociado del Cuerpo de Bomberos se exponen a padecer de enfermedades y accidentes ocupacionales debido a que de ordinario están expuestos a escenas de alto riesgo que inciden en su salud y seguridad.
+
+La similitud de las labores de los empleados del Negociado del Cuerpo de Bomberos de Puerto Rico y del Negociado de la Policía de Puerto Rico son tan marcadas que la propia Ley 20-2017, según enmendada, conocida como “Ley que crea el Departamento de Seguridad Pública”, le concedió beneficios exclusivamente a estos dos (2) negociados debido al alto riesgo al que se exponen en la ejecución de sus funciones. La intención del legislador en dicha ley fue exponer la similitud de ambos negociados. Tan importante es el Negociado del Cuerpo de Bomberos de Puerto Rico que el entonces Gobernador de Puerto Rico firmó una Orden Ejecutiva a los efectos de que miembros de este Cuerpo pudieran viajar a los Estados Unidos de América con el fin de ayudar en la reconstrucción y en la catástrofe que ocasionó el huracán Florence en Carolina del Norte.
+
+Por consiguiente, a través de esta legislación, se provee para atender y hacerle justicia a los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico mediante un aumento de ciento veinticinco dólares ($125.00) mensuales.
+
+Para sufragar el costo del aumento concedido mediante la presente Ley, se enmienda la “Ley del Departamento de Seguridad Pública de Puerto Rico”, Ley 20-2017, según enmendada, para proveer que los fondos generados por las inspecciones que realiza el Negociado del Cuerpo de Bomberos se utilicen a esos fines. De existir algún sobrante, el mismo ingresará al Fondo General.
+
+Esta Asamblea Legislativa tiene el compromiso inequívoco de hacerles justicia salarial a los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico mediante la aprobación de esta legislación.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
