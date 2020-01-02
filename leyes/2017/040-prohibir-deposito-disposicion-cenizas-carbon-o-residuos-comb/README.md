@@ -1,6 +1,6 @@
-# Ley Núm. 40 de 4 de julio de 2017: Ley para prohibir el depósito y la disposición de cenizas de carbón o residuos de combustión de carbón en Puerto Rico
+# Ley Núm. 40 de 4 de julio de 2017: Ley para Prohibir el Depósito y la Disposición de Cenizas de Carbón o
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017040.htm>
-- Date: 2017-07-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente luego de su aprobación."; aprobada el 2017-07-04; en vigor el 4 de julio de 2017)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529153150 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Ambientales/40-2017.pdf>
+- Date: 2020-01-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 5 de 2 de enero de 2020; fecha de aprobación de esa última enmienda (2 de enero de 2020); ley original aprobada el 4 de julio de 2017; en vigor el 2 de enero de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 8
