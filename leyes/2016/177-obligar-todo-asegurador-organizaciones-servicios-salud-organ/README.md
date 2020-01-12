@@ -1,6 +1,6 @@
-# Ley Núm. 177 de 13 de agosto de 2016: Para obligar a todo asegurador y organizaciones de servicios de salud organizados conforme a la Ley Núm. 77 de 1957, Código de Seguros de Puerto Rico
+# Ley Núm. 177 de 13 de agosto de 2016: Ley para Obligar a las Aseguradoras de Servicios de Salud a Incluir el Suministro
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2016/lexl2016177.htm>
-- Date: 2016-08-13 (cláusula de vigencia: "esta Ley entrará en vigor inmediatamente después de su aprobación y se le brinda un término de noventa (90) días a partir de su aprobación para que la Oficina del(de la) Comisionado(a) de Seguros y la Administración de Seguros de Salud establezc"; aprobada el 2016-08-13; en vigor el 13 de agosto de 2016)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605092913 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/177-2016.pdf>
+- Date: 2020-01-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 19 de 12 de enero de 2020; fecha de aprobación de esa última enmienda (12 de enero de 2020); ley original aprobada el 13 de agosto de 2016; en vigor el 12 de enero de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
