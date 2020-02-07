@@ -1,0 +1,11 @@
+# Título y exposición de motivos
+
+Ley Núm. 25 de 7 de febrero de 2020
+
+Para enmendar el Artículo 2.7 de la Ley Núm. 54 de 15 de agosto de 1989, según enmendada, conocida como “Ley de Prevención e Intervención con la Violencia Doméstica”, a los fines de establecer la obligación de la Secretaría del Tribunal de enviar copia de las órdenes de protección, a los familiares y/o personas, natural o jurídica, que la víctima, previa orientación, determine de manera libre y voluntaria que se le notifique; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La ley de Prevención e Intervención con la Violencia Doméstica ha sido una herramienta del Sistema Judicial de Puerto Rico para combatir la violencia doméstica. Un mal que no discrimina entre hombres o mujeres, a pesar de que la inmensa mayoría de los casos reportados son contra la mujer. Está definida en la Ley Núm. 54, supra, como un patrón de conducta constante de empleo de fuerza física o violencia psicológica, intimidación o persecución contra una persona por parte de su cónyuge, excónyuge, una persona con quien cohabita o haya cohabitado, con quien sostiene o haya sostenido una relación consensual o una persona con quien se haya procreado una hija o hijo, para causarle daño físico a su persona, sus bienes o la persona de otro para causarle grave daño emocional. Se ha demostrado que este mal que aqueja a nuestra sociedad requiere de mucha atención de la Legislatura y es política pública del Gobierno de Puerto Rico combatir esta conducta tipificada como delito. A través de los años se ha tenido que enmendar la ley de manera que la misma se atempere a las necesidades y situaciones que van surgiendo. En varios incidentes desgraciados la víctima por diversas razones entre ellas el temor a la propagación de la violencia, no le notifica a sus familiares cercanos. Esto expone a la propia víctima y los familiares cercanos a una potencial exposición a peligro inminente en donde el agresor por causarle grave daño emocional a la víctima agreda a terceros. La notificación a los familiares cercanos de la víctima le brindará apoyo emocional de su núcleo cercano y le ayudará a tomar medidas de seguridad.
+
+DecrÉtAse por la Asamblea Legislativa de Puerto Rico:
