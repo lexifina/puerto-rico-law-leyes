@@ -1,6 +1,6 @@
-# Ley Núm. 237 de 31 de agosto de 2004: Para establecer parámetros uniformes en los procesos de contratación de servicios profesionales o consultivos para las agencias y entidades gubernamentales del Estado Libre Asociado de Puerto Rico, y para otros fines.
+# Ley Núm. 237 de 31 de agosto de 2004: Ley para Establecer Parámetros Uniformes en los Procesos de Contratación de
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{560C0B59-9288-492B-966D-B4382E374583}.doc>
-- Date: 2004-08-31 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación. Presidente de la Cámara Presidente del Senado"; aprobada el 2004-08-31; en vigor el 31 de agosto de 2004)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603033644 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Contratos/237-2004/237-2004.pdf>
+- Date: 2020-03-07 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 26 de 7 de marzo de 2020; fecha de aprobación de esa última enmienda (7 de marzo de 2020); ley original aprobada el 31 de agosto de 2004; en vigor el 7 de marzo de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
