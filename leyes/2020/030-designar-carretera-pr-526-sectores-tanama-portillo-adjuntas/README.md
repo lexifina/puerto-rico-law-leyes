@@ -1,6 +1,6 @@
-# Ley Núm. 30 de 17 de marzo de 2020: Para designar la Carretera PR-526 en los sectores Tanamá y Portillo de Adjuntas, con el nombre de “Antonio Portalatín Betancourt”
+# Ley Núm. 30 de 17 de marzo de 2020: Carretera Antonio ‘Don Toño’ Portalatín Betancourt
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020030.htm>
-- Date: 2020-03-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2020-03-17; en vigor el 17 de marzo de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20231001175228 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/4-rc/30-2020.pdf>
+- Date: 2020-03-17 (fecha de aprobación: "Ley Núm. 30 de 17 de Marzo de 2020"; en vigor el 17 de marzo de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
