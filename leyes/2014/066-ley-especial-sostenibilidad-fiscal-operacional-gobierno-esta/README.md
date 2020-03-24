@@ -1,6 +1,6 @@
-# Ley Núm. 66 de 17 de junio de 2014: Ley Especial de Sostenibilidad Fiscal y Operacional del Gobierno del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 66 de 17 de junio de 2014: Ley Especial de Sostenibilidad Fiscal y Operacional del Gobierno del Estado Libre
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014066.htm>
-- Date: 2014-06-17 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2014-06-17; en vigor el 17 de junio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 35
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210527003242 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Presupuesto/66-2014/66-2014.pdf>
+- Date: 2020-03-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 32 de 24 de marzo de 2020; fecha de aprobación de esa última enmienda (24 de marzo de 2020); ley original aprobada el 17 de junio de 2014; en vigor el 24 de marzo de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 36
