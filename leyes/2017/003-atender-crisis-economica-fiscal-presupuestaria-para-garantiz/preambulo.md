@@ -5,16 +5,14 @@ el Funcionamiento del Gobierno de Puerto Rico”
 
 Ley Núm. 3 de 23 de enero de 2017, según enmendada
 
-[Ir a Tabla de Contenido]
+{Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 46 de 19 de julio de 2017
 Ley Núm. 100 de 15 de mayo de 2018
 Ley Núm. 55 de 21 de junio de 2019
 
-Ley Núm. 162 de 9 de noviembre de 2019)
-
-(Ultima enmienda aun no incorporada:
+Ley Núm. 162 de 9 de noviembre de 2019
 Ley Núm. 32 de 24 de marzo de 2020)
 
 Para crear la “Ley para Atender la Crisis Económica, Fiscal y Presupuestaria para Garantizar
@@ -45,9 +43,9 @@ La debacle que enfrenta Puerto Rico actualmente se debe a una serie de problemas
 profundos y estructurales, que llevan manifestándose por varios años, y en algunos casos, de por
 varias décadas. El Gobierno de Puerto Rico ha acumulado una deuda de alrededor $70,000
 millones (sin contar la deuda de los sistemas de retiro y otras, que aumentan el total a unos
-
 $140,000 millones) y desde el 2014 tiene una calificación crediticia por debajo del grado de
 inversión o “chatarra”. La deuda de por sí no es negativa si se usa para invertir en obra permanente
+
 y proyectos que generan un retorno económico y social, pero es nefasta si se utiliza para pagar
 déficits operacionales. Esta última, ha sido la consigna constante de las administraciones del
 Partido Popular.
@@ -96,7 +94,6 @@ de nuevos impuestos, ha tenido un efecto negativo en la economía y en la riquez
 puertorriqueño.
 
 Cada intento de la Administración García Padilla de evitar una administración fiscal
-
 responsable llevó a Puerto Rico a alejarse de la estabilidad fiscal y la sostenibilidad. La
 
 Administración García Padilla propagó un discurso falaz con el fin de crear una dicotomía entre
@@ -184,6 +181,7 @@ degradaron la deuda pública del Gobierno de Puerto Rico y sus corporaciones pú
 chatarra. El letargo financiero en el que se mantiene a Puerto Rico no tiene justificación,
 
 particularmente en tiempos donde las tasas de interés están a niveles tan bajos que algunas
+
 jurisdicciones han emitido deuda inclusive a tasas de interés negativas.
 
 Es hora de implementar una administración y política pública que deje de improvisar y
@@ -232,9 +230,9 @@ o Restructurar el Gobierno para obtener presupuestos balanceados mientras se man
 los servicios esenciales para los puertorriqueños.
 o Restructurar el sistema de pensiones conforme a PROMESA y restablecer el acceso a
 los mercados capitales.
-
 Para atender la crisis por la cual atravesamos, es menester crear una reforma laboral
 comprensiva, que incluya el aumentar la fuerza laboral de Puerto Rico, que ahora mismo es un
+
 40% (comparado con 60% en USA) y reducir la tasa de desempleo (13% en comparación a 4.5%
 en los demás estados). También tenemos que lograr una reforma energética que logre buscar
 maneras de bajar el costo energético y mejorar su infraestructura. Debemos llevar a cabo una
@@ -284,6 +282,7 @@ puede delegarse a los municipios”. Domínguez Castro v. E.L.A., 178, D.P.R. 1,
 
 De igual forma, nuestro más alto foro se ha expresado recientemente sobre el uso del poder de
 razón de Estado en momentos de crisis. En este sentido, dicho Foro expresó que la inminencia de
+
 la crisis fiscal decretada por la Ley 7-2009, conocida como “Ley Especial Declarando Estado de
 Emergencia Fiscal y Estableciendo Plan Integral de Estabilización Fiscal para Salvar el Crédito de
 Puerto Rico”, quedó evidenciada en su Exposición de Motivos. Luego de analizar la Exposición
@@ -328,7 +327,6 @@ medidas menos onerosas para lograr ese fin”. Íd., pág. 8.
 Usando como base este marco legal, esta Asamblea Legislativa entiende que las medidas que
 se toman en esta Ley, son necesarias y razonables para atender de forma adecuada la crisis fiscal,
 económica y presupuestaria por la que atraviesa Puerto Rico. Esta medida, se promulga con la
-
 facultad de esta Asamblea Legislativa para aprobar y promulgar legislación económica dirigida a
 promover el bienestar de la comunidad puertorriqueña.
 
@@ -377,9 +375,9 @@ En general, según la Ley PROMESA, un plan fiscal contemplará estimados de reca
 gastos; garantizará el financiamiento necesario para los servicios públicos esenciales; contemplará
 el financiamiento suficiente para los sistemas de retiro; contemplará la eliminación de déficit
 estructurales; contemplará una carga de endeudamiento que sea sostenible; mejorará la gobernanza
-
 fiscal; la rendición de cuentas y los controles internos; permitirá alcanzar las metas fiscales; creará
 previsiones financieras para el periodo cubierto; incluirá un análisis de sostenibilidad de deuda;
+
 contemplará los gastos capitales y las inversiones necesarias para promover el crecimiento
 económico; adoptará recomendaciones de la Junta; incorporará toda información adicional que la
 Junta estime necesaria; garantizará que los activos, fondos o recursos de una instrumentalidad no
@@ -426,9 +424,9 @@ El investir al Gobernador con la facultad y autoridad suprema en el Poder Ejecut
 limitaciones de ninguna clase", requiere, para que esa expresión tenga verdadero contenido que,
 como mínimo, el Primer Ejecutivo tenga la autoridad legal para impartir instrucciones u órdenes
 de carácter obligatorio a los funcionarios de la Rama Ejecutiva que nombra, para que se tomen las
-
 medidas que a su juicio adelanten la política pública del gobierno. Ello a su vez supone que el
 Gobernador tiene la facultad de remover a ese funcionario si rehúsa actuar acorde a lo que es la
+
 política pública expresada por el Gobernador. Solo de esta forma el Primer Ejecutivo se cerciorará
 que se ejecuta la política pública establecida y se cumpla con la ley. En última instancia, el poder
 de destituir es equivalente al poder de controlar las acciones de los funcionarios del ejecutivo que
