@@ -1,6 +1,6 @@
-# Ley Núm. 180 de 27 de julio de 1998: Para establecer la Ley de Salario Mínimo, Vacaciones y Licencia por Enfermedad de Puerto Rico
+# Ley Núm. 180 de 27 de julio de 1998: Ley de Salario Mínimo, Vacaciones y Licencia por Enfermedad de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1998/LEX98180.htm>
-- Date: 1998-07-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 1998-07-27; en vigor el 27 de julio de 1998)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514140028 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Trabajo/180-1998/180-1998.pdf>
+- Date: 2020-04-09 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 37 de 9 de abril de 2020; fecha de aprobación de esa última enmienda (9 de abril de 2020); ley original aprobada el 27 de julio de 1998; en vigor el 9 de abril de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 18
