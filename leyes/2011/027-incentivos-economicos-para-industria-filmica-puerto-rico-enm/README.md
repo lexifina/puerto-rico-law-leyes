@@ -1,6 +1,6 @@
-# Ley Núm. 27 de 4 de marzo de 2011: Ley de Incentivos Económicos para la Industria Fílmica de Puerto Rico, enmendar la Ley Núm. 121 de 2001 y derogar la Ley Núm. 362 de 1999
+# Ley Núm. 27 de 4 de marzo de 2011: Ley de Incentivos Económicos para la Industria Fílmica de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2011/lexl2011027.htm>
-- Date: 2011-03-04 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. Las solicitudes de beneficios bajo esta Ley serán recibidas por el Secretario de Desarrollo hasta el 30 de junio de 2018. Las contribuciones impuestas y exención dispuestas por e"; aprobada el 2011-03-04; en vigor el 4 de marzo de 2011)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514134643 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Incentivos/27-2011/27-2011.pdf>
+- Date: 2020-04-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 40 de 16 de Abril de 2020; fecha de aprobación de esa última enmienda (16 de abril de 2020); ley original aprobada el 4 de marzo de 2011; en vigor el 16 de abril de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
