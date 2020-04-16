@@ -1,6 +1,6 @@
-# Ley Núm. 43 de 16 de abril de 2020: Ley para combatir el COVID-19
+# Ley Núm. 43 de 16 de abril de 2020: Ley para Combatir el COVID-19
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020043.htm>
-- Date: 2020-04-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2020-04-16; en vigor el 16 de abril de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210529093308 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/43-2020.pdf>
+- Date: 2020-04-16 (fecha de aprobación: "Ley Núm. 43 de 16 de abril de 2020"; en vigor el 16 de abril de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8

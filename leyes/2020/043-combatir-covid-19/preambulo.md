@@ -1,23 +1,70 @@
 # Título y exposición de motivos
 
+“Ley para Combatir el COVID-19”
+
 Ley Núm. 43 de 16 de abril de 2020
 
-Para crear la “Ley para combatir el COVID-19”; establecer la política pública del Gobierno de Puerto Rico sobre el tratamiento del coronavirus; disponer que todo cuidado médico, estudio, análisis, diagnóstico y tratamiento de COVID-19, incluyendo hospitalización, será libre de costo para toda la ciudadanía sin importar si cuentan o no con seguro de salud; establecer que ninguna organización de seguros de salud, aseguradora, PBM o terceros administradores podrá requerir algún copago deducible, referido o pre autorización, por el diagnóstico y tratamiento del COVID-19, incluyendo hospitalización; permitir el pago o reembolso a los proveedores; establecer facultad de reglamentación; delegar la facultad para imponer multas por el incumplimiento con ésta; y para otros fines relacionados.
+Para crear la “Ley para combatir el COVID-19”; establecer la política pública del Gobierno de
+Puerto Rico sobre el tratamiento del coronavirus; disponer que todo cuidado médico,
+estudio, análisis, diagnóstico y tratamiento de COVID-19, incluyendo hospitalización,
+será libre de costo para toda la ciudadanía sin importar si cuentan o no con seguro de
+salud; establecer que ninguna organización de seguros de salud, aseguradora, PBM o
+terceros administradores podrá requerir algún copago deducible, referido o pre
+autorización, por el diagnóstico y tratamiento del COVID-19, incluyendo
+hospitalización; permitir el pago o reembolso a los proveedores; establecer facultad de
+reglamentación; delegar la facultad para imponer multas por el incumplimiento con
+ésta; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-Los coronavirus son una extensa familia de virus que pueden causar enfermedades tanto en animales como en humanos. En los humanos, se sabe que varios coronavirus causan infecciones respiratorias que pueden ir desde el resfriado común hasta enfermedades más graves como el síndrome respiratorio de Oriente Medio (MERS) y el síndrome respiratorio agudo severo (SRAS). Pero la más reciente amenaza a la humanidad de esta familia de virus se conoce como el COVID-19.
+Los coronavirus son una extensa familia de virus que pueden causar enfermedades tanto en
+animales como en humanos. En los humanos, se sabe que varios coronavirus causan infecciones
+respiratorias que pueden ir desde el resfriado común hasta enfermedades más graves como el
+síndrome respiratorio de Oriente Medio (MERS) y el síndrome respiratorio agudo severo (SRAS).
+Pero la más reciente amenaza a la humanidad de esta familia de virus se conoce como el COVID-
+19.
 
-La COVID-19 es la enfermedad infecciosa causada por el coronavirus que se ha descubierto más recientemente. Tanto el nuevo virus como la enfermedad eran desconocidos antes de que estallara el brote en Wuhan (China) en diciembre de 2019.
+La COVID-19 es la enfermedad infecciosa causada por el coronavirus que se ha descubierto
+más recientemente. Tanto el nuevo virus como la enfermedad eran desconocidos antes de que
+estallara el brote en Wuhan (China) en diciembre de 2019.
 
-Los síntomas más comunes de la COVID-19 son fiebre, cansancio y tos seca. Algunos pacientes pueden presentar dolores, congestión nasal, rinorrea, dolor de garganta o diarrea. Estos síntomas suelen ser leves y aparecen de forma gradual. Algunas personas se infectan pero no desarrollan ningún síntoma y no se encuentran mal. La mayoría de las personas (alrededor del 80%) se recupera de la enfermedad sin necesidad de realizar ningún tratamiento especial. Alrededor de 1 de cada 6 personas que contraen la COVID-19 desarrolla una enfermedad grave y tiene dificultad para respirar. Las personas mayores y las que padecen afecciones médicas subyacentes, como hipertensión arterial, problemas cardiacos o diabetes, tienen más probabilidades de desarrollar una enfermedad grave. En torno al 2% de las personas que han contraído la enfermedad han muerto. Las personas que tengan fiebre, tos y dificultad para respirar deben buscar atención médica.
+Los síntomas más comunes de la COVID-19 son fiebre, cansancio y tos seca. Algunos
+pacientes pueden presentar dolores, congestión nasal, rinorrea, dolor de garganta o diarrea. Estos
+síntomas suelen ser leves y aparecen de forma gradual. Algunas personas se infectan pero no
+desarrollan ningún síntoma y no se encuentran mal. La mayoría de las personas (alrededor del
+80%) se recupera de la enfermedad sin necesidad de realizar ningún tratamiento especial.
+Alrededor de 1 de cada 6 personas que contraen la COVID-19 desarrolla una enfermedad grave y
+tiene dificultad para respirar. Las personas mayores y las que padecen afecciones médicas
+subyacentes, como hipertensión arterial, problemas cardiacos o diabetes, tienen más
+probabilidades de desarrollar una enfermedad grave. En torno al 2% de las personas que han
+contraído la enfermedad han muerto. Las personas que tengan fiebre, tos y dificultad para respirar
+deben buscar atención médica.
 
-Una persona puede contraer la COVID-19 por contacto con otra que esté infectada por el virus. La enfermedad puede propagarse de persona a persona a través de las gotículas procedentes de la nariz o la boca que salen despedidas cuando una persona infectada tose o exhala. Estas gotículas caen sobre los objetos y superficies que rodean a la persona, de modo que otras personas pueden contraer la COVID-19 si tocan estos objetos o superficies y luego se tocan los ojos, la nariz o la boca. También pueden contagiarse si inhalan las gotículas que haya esparcido una persona con COVID-19 al toser o exhalar. Por eso es importante mantenerse a más de 1 metro (3 pies) de distancia de una persona que se encuentre enferma.
+Una persona puede contraer la COVID-19 por contacto con otra que esté infectada por el virus.
+La enfermedad puede propagarse de persona a persona a través de las gotículas procedentes de la
+nariz o la boca que salen despedidas cuando una persona infectada tose o exhala. Estas gotículas
+caen sobre los objetos y superficies que rodean a la persona, de modo que otras personas pueden
+contraer la COVID-19 si tocan estos objetos o superficies y luego se tocan los ojos, la nariz o la
+boca. También pueden contagiarse si inhalan las gotículas que haya esparcido una persona con
 
-En días recientes la Organización Mundial de la Salud (OMS) declaro el COVID-19 como una pandemia. Esto significa que es una enfermedad epidémica que se extiende en varios países del mundo de manera simultánea. Según la OMS, hasta este 11 de marzo se habían reportado 118.000 casos de infectados en 114 países y la muerte de 4,291 personas (aunque 57 países han reportado diez casos o menos y más del 90% de casos está en sólo cuatro países; en dos de ellos, China y Corea del Sur, el número disminuye significativamente).
+COVID-19 al toser o exhalar. Por eso es importante mantenerse a más de 1 metro (3 pies) de
+distancia de una persona que se encuentre enferma.
 
-La OMS reconoce que cambiar el lenguaje sobre el coronavirus no cambia en nada el comportamiento del patógeno, pero si esperan que altere la forma en que los países lo abordan. Por lo que recientemente hicieron un llamado a que los gobiernos tomen "medidas urgentes y agresivas" para combatir el brote.
+En días recientes la Organización Mundial de la Salud (OMS) declaro el COVID-19 como una
+pandemia. Esto significa que es una enfermedad epidémica que se extiende en varios países del
+mundo de manera simultánea. Según la OMS, hasta este 11 de marzo se habían reportado 118.000
+casos de infectados en 114 países y la muerte de 4,291 personas (aunque 57 países han reportado
+diez casos o menos y más del 90% de casos está en sólo cuatro países; en dos de ellos, China y
+Corea del Sur, el número disminuye significativamente).
 
-Por todo lo anterior, esta Asamblea Legislativa entiende imperativo y necesario tomar las medidas necesarias para garantizar el diagnóstico y tratamiento adecuado para toda la ciudadanía del COVID-19. De esta manera, garantizamos que todos los ciudadanos puedan realizarse las pruebas necesarias y recibir el tratamiento necesario libre de costo.
+La OMS reconoce que cambiar el lenguaje sobre el coronavirus no cambia en nada el
+comportamiento del patógeno, pero si esperan que altere la forma en que los países lo abordan.
+Por lo que recientemente hicieron un llamado a que los gobiernos tomen "medidas urgentes y
+agresivas" para combatir el brote.
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Por todo lo anterior, esta Asamblea Legislativa entiende imperativo y necesario tomar las
+medidas necesarias para garantizar el diagnóstico y tratamiento adecuado para toda la ciudadanía
+del COVID-19. De esta manera, garantizamos que todos los ciudadanos puedan realizarse las
+pruebas necesarias y recibir el tratamiento necesario libre de costo.
+
+Decrétase por la Asamblea Legislativa de Puerto Rico:
