@@ -1,6 +1,6 @@
-# Ley Núm. 228 de 13 de octubre de 2006: Ley para designar el mes de octubre como el “ Mes de la Prevención de Cáncer de Seno en Puerto Rico”
+# Ley Núm. 228 de 13 de octubre de 2006: Mes de la Prevención de Cáncer de Seno en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2006/lexl2006228.htm>
-- Date: 2006-10-13 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2006-10-13; en vigor el 13 de octubre de 2006)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210603101642 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/228-2006.pdf>
+- Date: 2020-04-16 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 46 de 16 de abril de 2020; fecha de aprobación de esa última enmienda (16 de abril de 2020); ley original aprobada el 13 de octubre de 2006; en vigor el 16 de abril de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
