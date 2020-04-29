@@ -1,0 +1,14 @@
+# Título y exposición de motivos
+
+(R. C. del S. 510)
+RESOLUCIÓN CONJUNTA NÚM. 31
+29 DE ABRIL DE 2020
+Para ordenar al Departamento de Hacienda establecer una moratoria voluntaria sobre los planes de pago, a opción del contribuyente, sobre los pagos correspondientes durante la extensión de la declaración de emergencia en consideración a la pandemia provocada por el COVID-19; prohibir el cobro de intereses, recargos y/o penalidades por un contribuyente acogerse a la referida moratoria; establecer la extensión de la moratoria; disponer de los requisitos para acogerse a la moratoria; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+El COVID-19 o coronavirus, ha alcanzado niveles tales de contagio a nivel mundial que ha sido catalogado como una pandemia. Ya han sido confirmados más de un millón de contagios. Más de sesenta mil (68,000) muertes han sido atribuidas al contagio del virus. Entre las medidas adoptadas por los países de mayor éxito en la lucha contra el COVID-19, se encuentra el distanciamiento social, la suspensión de actividades multitudinarias y el encierro.
+
+En Puerto Rico, han sido adoptadas medidas agresivas para evitar la propagación descontrolada del COVID-19. Estas medidas, aunque tienen efectos negativos sobre la economía, a nuestro juicio, son indispensables para salvaguardar la salud y vida de todos los que residimos en la isla. Entre las medidas adoptadas, debemos resaltar la Orden Ejecutiva Núm. 2020-23, eventualmente extendida y ampliada mediante la Orden Ejecutiva Núm. 2020-0029. A grandes rasgos ambas órdenes requieren un cierre total del comercio con contadas excepciones. Permitiendo a modo de excepción la operación limitada de supermercados, la industria farmacéutica, hospitales y la industria de alimentos. Por otro lado, los servicios gubernamentales están limitados a los esenciales. Las escuelas y universidades de todos los niveles están funcionando a distancia mediante el uso de herramientas tecnológicas. Además, es requerido que todos permanezcamos en nuestras residencias y salgamos únicamente cuando resulta indispensable para alguna de las actividades permitidas entre 5:00 de la mañana y 7:00 de la noche.
+
+Si bien es cierto, que tanto el Gobierno Estatal como el Gobierno Federal han anunciado e implementado iniciativas para mitigar los daños económicos de este lockdown. También es cierto que muchos han sufrido daños económicos que los bonos, incentivos o ayudas que ofrecen las estructuras gubernamentales no alcanzan a cubrir. Las circunstancias son tales que las instituciones bancarias y cooperativas en su mayoría han extendido moratorias sobre todo tipo de deudas a sus clientes. En consideración a lo antes expresado, entendemos que resulta razonable que el Departamento de Hacienda permita que aquellos contribuyentes que se encuentren en un plan de pago puedan voluntariamente acogerse a una moratoria sobre el pago del mismo.
+
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
