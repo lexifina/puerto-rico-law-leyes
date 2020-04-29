@@ -1,6 +1,6 @@
-# Ley Núm. 49 de 29 de abril de 2020: Ley para establecer la línea de emergencia para casos de violencia doméstica 0-0-0
+# Ley Núm. 49 de 29 de abril de 2020: Ley para Establecer la Línea de Emergencia para Casos de Violencia Doméstica 0-0-0
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020049.htm>
-- Date: 2020-04-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2020-04-29; en vigor el 29 de abril de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528184906 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/49-2020.pdf>
+- Date: 2020-04-29 (fecha de aprobación: "Ley Núm. 49 de 29 de abril de 2020"; en vigor el 29 de abril de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 8
