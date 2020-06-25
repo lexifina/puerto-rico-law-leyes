@@ -1,6 +1,6 @@
-# Ley Núm. 59 de 25 de junio de 2020: Ley para la Educación, Prevención y Manejo de la Violencia Doméstica para los Municipios de Puerto Rico
+# Ley Núm. 59 de 25 de junio de 2020: Ley para la Educación, Prevención y Manejo de la Violencia Doméstica para
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020059.htm>
-- Date: 2020-06-25 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación"; aprobada el 2020-06-25; en vigor el 25 de junio de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528010138 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/59-2020.pdf>
+- Date: 2020-06-25 (fecha de aprobación: "Ley Núm. 59 de 25 de Junio de 2020"; en vigor el 25 de junio de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
