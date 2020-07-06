@@ -1,6 +1,6 @@
-# Ley Núm. 159 de 23 de julio de 1999: Beneficios para los Boy Scouts of America
+# Ley Núm. 159 de 23 de julio de 1999: Boys Scouts
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Ley1999/lex99159.htm>
-- Date: 1999-07-23 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación."; aprobada el 1999-07-23; en vigor el 23 de julio de 1999)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 2
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210606025256 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/159-1999.pdf>
+- Date: 2020-07-06 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 62 de 6 de julio de 2020; fecha de aprobación de esa última enmienda (6 de julio de 2020); ley original aprobada el 23 de julio de 1999; en vigor el 6 de julio de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 3
