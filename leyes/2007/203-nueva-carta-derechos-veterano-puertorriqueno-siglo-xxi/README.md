@@ -1,6 +1,6 @@
-# Ley Núm. 203 de 14 de diciembre de 2007: Para crear la Ley conocida como “Carta de Derechos del Veterano Puertorriqueño del Siglo XXI”, a los fines de compilar toda la legislación aprobada en pro de los veteranos puertorriqueños; derogar la Ley Núm. 13 de 2 de octubre de 1980, según enmendada; crear el Fideicomiso de Educación de Veteranos
+# Ley Núm. 203 de 14 de diciembre de 2007: Nueva Carta de Derechos del Veterano Puertorriqueño del Siglo XXI
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{5D8ACA9C-D99B-4E91-B2B6-083EB36EC67B}.doc>
-- Date: 2007-12-14 (cláusula de vigencia: "Esta Ley empezará a regir inmediatamente después de su aprobación, excepto en cuanto a los reglamentos dispuestos por la misma, los cuales deberán ser adoptados y aprobados dentro de noventa (90) días siguientes de la aprobación de la Ley."; aprobada el 2007-12-14; en vigor el 14 de diciembre de 2007)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514134311 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/203-2007/203-2007.pdf>
+- Date: 2020-07-31 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 78 de 31 de Julio de 2020; fecha de aprobación de esa última enmienda (31 de julio de 2020); ley original aprobada el 14 de diciembre de 2007; en vigor el 31 de julio de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
