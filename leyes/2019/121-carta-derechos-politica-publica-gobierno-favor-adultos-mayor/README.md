@@ -1,6 +1,6 @@
-# Ley Núm. 121 de 1 de agosto de 2019: Ley de la Carta de Derechos y la Política Pública del Gobierno a favor de los Adultos Mayores
+# Ley Núm. 121 de 1 de agosto de 2019: Carta de Derechos y la Política Pública del Gobierno a Favor de los Adultos Mayores
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019121.htm>
-- Date: 2019-08-01 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2019-08-01; en vigor el 1 de agosto de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 27
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612041815 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/121-2019.pdf>
+- Date: 2020-07-31 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 77 de 31 de Julio de 2020; fecha de aprobación de esa última enmienda (31 de julio de 2020); ley original aprobada el 1 de agosto de 2019; en vigor el 31 de julio de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 28
