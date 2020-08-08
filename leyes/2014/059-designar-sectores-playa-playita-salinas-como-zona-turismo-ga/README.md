@@ -1,6 +1,6 @@
-# Ley Núm. 59 de 30 de mayo de 2014: Para designar los sectores La Playa y La Playita de Salinas como “Zona de Turismo Gastronómico”
+# Ley Núm. 59 de 30 de mayo de 2014: Zona de Turismo Gastronómico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014059.htm>
-- Date: 2014-05-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-05-30; en vigor el 30 de mayo de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528025044 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Turismo/59-2014.pdf>
+- Date: 2020-08-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 100 de 8 de agosto de 2020; fecha de aprobación de esa última enmienda (8 de agosto de 2020); ley original aprobada el 30 de mayo de 2014; en vigor el 8 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
