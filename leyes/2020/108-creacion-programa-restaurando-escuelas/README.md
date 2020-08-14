@@ -1,6 +1,6 @@
-# Ley Núm. 108 de 14 de agosto de 2020: Ley para la Creación del Programa Restaurando Escuelas
+# Ley Núm. 108 de 14 de agosto de 2020: Programa Restaurando Escuelas
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020108.htm>
-- Date: 2020-08-14 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2020-08-14; en vigor el 14 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612231241 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/108-2020.pdf>
+- Date: 2020-08-14 (fecha de aprobación: "Ley Núm. 108 de 14 de Agosto de 2020"; en vigor el 14 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
