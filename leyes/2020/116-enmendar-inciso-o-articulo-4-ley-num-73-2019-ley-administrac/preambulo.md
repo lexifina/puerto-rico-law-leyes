@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 116 de 14 de agosto de 2020
+
+Para enmendar el inciso (o) del Artículo 4 de la Ley 73-2019, según enmendada, conocida como la “Ley de la Administración de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico de 2019”, y el segundo párrafo del Artículo 4 de la Ley 489-2004, según enmendada, conocida como la “Ley para el Desarrollo Integral del Distrito de Planificación Especial del Caño de Martín Peña”, con el fin de excluir expresamente a la Corporación del Proyecto ENLACE del Caño Martín Peña de la aplicación de la Ley 73-2019, según enmendada; realizar la correspondiente corrección en la Ley 489-2004, según enmendada; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Corporación del Proyecto ENLACE del Caño Martín Peña (en adelante, la “Corporación”) se estableció mediante la Ley 489-2004, según enmendada, conocida como la “Ley para el Desarrollo Integral del Distrito de Planificación Especial del Caño de Martín Peña”, (en adelante, la “Ley 489”), como:
+
+[E]l ente con la obligación por ley de coordinar e implantar todas las fases del Proyecto ENLACE Caño Martín Peña que incluye la implantación del Plan de Desarrollo Integral y del Plan de Usos de Terrenos para el Distrito Especial del Caño Martín Peña, en las áreas de vivienda, desarrollo urbano, infraestructura y desarrollo socioeconómico, y todos los proyectos relacionados al dragado y canalización de dicho cuerpo de agua, así como del desarrollo de iniciativas comunitarias que promuevan el desarrollo social, económico y cultural.
+
+Esta corporación será responsable de coordinar los esfuerzos del Gobierno y de la participación ciudadana para capacitar, promover, facilitar incentivos y crear los mecanismos necesarios para darle continuidad al Proyecto ENLACE y lograr la consecución de sus metas.
+
+Desde su concepción en el año 2004, la Asamblea Legislativa reconoció que, para lograr los propósitos de la Ley 489, era necesario exceptuar a la Corporación de ciertos estatutos en aras de lograr que esta pudiera gozar de agilidad y eficiencia en sus procesos internos. En esa dirección, el Artículo 4 de dicha Ley excluyó a la Corporación de la “aplicación de la Ley de Personal del Servicio Público de Puerto Rico, Ley Núm. 5 de 14 de octubre de 1975, según enmendada, y de la Ley Núm. 164 de 23 de junio de 1974, según enmendada, conocida como “Ley de la Administración de Servicios Generales””. (Énfasis nuestro). Este lenguaje permanece inalterado, como parte de la Ley 489.
+
+Si bien los estatutos antes mencionados ya han sido derogados y sustituidos mediante nueva legislación, como mencionáramos anteriormente, las exclusiones permanecen como parte del Artículo 4 de la Ley 489. La Ley 8-2017, según enmendada, conocida como la “Ley para la Administración y Transformación de los Recursos Humanos en el Gobierno de Puerto Rico”, reconoció en su Sección 5.2 la exclusión que anteriormente había sido estatuida en lo respectivo a la derogada Ley Núm. 5 de 14 de octubre de 1975, según enmendada, conocida como la “Ley de Personal del Servicio Público de Puerto Rico”. Sin embargo, durante el proceso de aprobación de la Ley 73-2019, conocida como la “Ley de la Administración de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico de 2019”, no se incluyó una exclusión expresa de la Corporación a las disposiciones de dicho estatuto.
+
+Ante esta situación, para efectos de claridad y precisión en la legislación aplicable, esta Asamblea Legislativa entiende meritorio incluir expresamente la exclusión de la Corporación de las disposiciones de la Ley 73-2019, según enmendada. De esta forma, se dispersa cualquier duda en cuanto a si dicha Ley incluyó o no a la Corporación dentro de su marco legal y mandato legislativo, dado la excepción que persiste en el Artículo 4 de la Ley 489 que podría entenderse como extensiva a cualquier estatuto sucesor. Además, garantizamos que la Corporación cuente con un marco legal claro y certero sobre la legislación que le es aplicable en cuanto a sus procedimientos internos y, en este caso, preservar el procedimiento interno de compras que han ejecutado hasta el momento.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
