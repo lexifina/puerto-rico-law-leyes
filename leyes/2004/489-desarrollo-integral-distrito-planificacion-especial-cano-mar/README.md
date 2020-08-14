@@ -1,6 +1,6 @@
-# Ley Núm. 489 de 24 de septiembre de 2004: Ley para el Desarrollo Integral del Distrito de Planificación Especial del Caño Martín Peña
+# Ley Núm. 489 de 24 de septiembre de 2004: Ley para el Desarrollo Integral del Distrito de Planificación Especial del Caño
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004489.htm>
-- Date: 2004-09-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2004-09-24; en vigor el 24 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 38
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210528184943 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/DeCom/489-2004.pdf>
+- Date: 2020-08-14 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 116 de 14 de agosto de 2020; fecha de aprobación de esa última enmienda (14 de agosto de 2020); ley original aprobada el 24 de septiembre de 2004; en vigor el 14 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 44
