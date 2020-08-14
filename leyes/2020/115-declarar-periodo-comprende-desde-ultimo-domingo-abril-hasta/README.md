@@ -1,6 +1,6 @@
-# Ley Núm. 115 de 14 de agosto de 2020: Para declarar el período que comprende desde el último domingo de abril, hasta el primer sábado de mayo de cada año como “Semana del Bombero Puertorriqueño”
+# Ley Núm. 115 de 14 de agosto de 2020: Semana del Bombero Puertorriqueño
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020115.htm>
-- Date: 2020-08-14 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2020-08-14; en vigor el 14 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103711 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/115-2020.pdf>
+- Date: 2020-08-14 (fecha de aprobación: "Ley Núm. 115 de 14 de Agosto de 2020"; en vigor el 14 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
