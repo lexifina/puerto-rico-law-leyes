@@ -1,6 +1,6 @@
-# Ley Núm. 118 de 15 de agosto de 2020: Ley para crear el Programa Piloto de Monitoreo Académico
+# Ley Núm. 118 de 15 de agosto de 2020: Programa Piloto de Monitoreo Académico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020118.htm>
-- Date: 2020-08-15 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. No obstante, se conceden noventa (90) días, luego de aprobado el mismo, al Secretario(a) del Departamento de Educación para implantar el Programa aquí creado."; aprobada el 2020-08-15; en vigor el 15 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103558 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/118-2020.pdf>
+- Date: 2020-08-15 (fecha de aprobación: "Ley Núm. 118 de 15 de agosto de 2020"; en vigor el 15 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
