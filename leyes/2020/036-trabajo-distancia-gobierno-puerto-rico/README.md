@@ -1,6 +1,6 @@
 # Ley Núm. 36 de 9 de abril de 2020: Ley de Trabajo a Distancia del Gobierno de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020036.htm>
-- Date: 2020-04-09 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. No obstante, la implementación de este Programa será a partir del Año Fiscal 2020-2021."; aprobada el 2020-04-09; en vigor el 9 de abril de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 16
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210530015719 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/36-2020.pdf>
+- Date: 2020-08-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 125 de 15 de agosto de 2020; fecha de aprobación de esa última enmienda (15 de agosto de 2020); ley original aprobada el 9 de abril de 2020; en vigor el 15 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 17
