@@ -1,6 +1,6 @@
-# Ley Núm. 131 de 16 de agosto de 2020: Para declarar el 19 y la tercera semana de septiembre como el “Día y la Semana del Personal de la Instrumentación Quirúrgica”, respectivamente
+# Ley Núm. 131 de 16 de agosto de 2020: Día del Personal de la Instrumentación Quirúrgica
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020131.htm>
-- Date: 2020-08-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2020-08-16; en vigor el 16 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250425230123 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/131-2020.pdf>
+- Date: 2020-08-16 (fecha de aprobación: "Ley Núm. 131 de 16 de Agosto de 2020"; en vigor el 16 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
