@@ -1,6 +1,6 @@
-# Ley Núm. 127 de 16 de agosto de 2020: Ley para la notificación del contenido de Aditivos en la gasolina
+# Ley Núm. 127 de 16 de agosto de 2020: Ley para la Notificación del Contenido de Aditivos en la Gasolina
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020127.htm>
-- Date: 2020-08-16 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 127 de 16 de agosto de 2020"; en vigor el 16 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210608050758 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/127-2020.pdf>
+- Date: 2020-08-16 (fecha de aprobación: "Ley Núm. 127 de 16 de agosto de 2020"; en vigor el 16 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
