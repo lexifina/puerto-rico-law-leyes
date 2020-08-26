@@ -1,6 +1,6 @@
-# Ley Núm. 111 de 29 de julio de 2014: Para enmendar el Artículo 387 del Código Político de Puerto Rico de 1902; enmendar la Sección 1 de la Ley Núm. 88 de 1969, Día de los Próceres Puertorriqueños y derogar otras leyes relacionadas sobre los días feriados en Puerto Rico
+# Ley Núm. 111 de 29 de julio de 2014: Día de las Mujeres y Hombres Próceres de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014111.htm>
-- Date: 2014-07-29 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-07-29; en vigor el 29 de julio de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220126042911 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/111-2014.pdf>
+- Date: 2020-08-26 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 126 de agosto de 2020; fecha de aprobación de esa última enmienda (26 de agosto de 2020); ley original aprobada el 29 de julio de 2014; en vigor el 26 de agosto de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 9
