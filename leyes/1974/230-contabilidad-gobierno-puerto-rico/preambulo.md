@@ -4,7 +4,7 @@
 
 Ley Núm. 230 de 23 de Julio de 1974, según enmendada
 
-[Ir a Tabla de Contenido]
+{Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 37 de 16 de Junio de 1975
@@ -19,6 +19,7 @@ Ley Núm. 48 de 23 de Mayo de 1995
 Ley Núm. 175 de 31 de Agosto de 1996
 Ley Núm. 187 de 4 de Septiembre de 1996
 
+Ley Núm. 33 de 12 de Julio de 1997
 Ley Núm. 93 de 20 de Agosto de 1997
 Ley Núm. 123 de 17 de Agosto de 2001
 Ley Núm. 177 de 21 de Diciembre de 2001
@@ -39,13 +40,15 @@ Ley Núm. 306 de 21 de Diciembre de 2012
 Ley Núm. 79 de 1 de Julio de 2014
 Ley Núm. 99 de 1 de Julio de 2015
 Ley Núm. 208 de 8 de Diciembre de 2015
-Ley Núm. 26 de 29 de Abril de 2017)
+Ley Núm. 26 de 29 de Abril de 2017
+Ley Núm. 133 de 28 de Agosto de 2020)
 
 Para establecer la política pública respecto al control y contabilidad de fondos y propiedad
 pública; para autorizar al Secretario de Hacienda de Puerto Rico a diseñar e intervenir la
 organización fiscal; los sistemas de contabilidad y los procedimientos de pagos e ingresos
 de las dependencias y entidades corporativas del Estado Libre Asociado de Puerto Rico;
 para disponer los principios y normas generales que deberán seguirse en la contabilidad de
+
 ingresos, las asignaciones, los desembolsos y la propiedad pública; para derogar ciertas
 leyes vigentes y Artículos del Código Político Administrativo y para imponer penalidades.
 
