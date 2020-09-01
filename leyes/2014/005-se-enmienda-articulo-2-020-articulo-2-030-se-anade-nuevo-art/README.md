@@ -1,6 +1,6 @@
-# Ley Núm. 5 de 3 de enero de 2014: Se enmienda el Artículo 2.020, Artículo 2.030, y se añade un nuevo Artículo 2.090 a la Ley Núm. 194 de 2011, Código de Seguros de Salud de Puerto Rico, se añade la Sección 18 al Artículo VI de la Ley Núm. 72 de 1993, Ley de la Administración de Seguros de Salud y se añade los nuevos incisos (o) y (p
+# Ley Núm. 5 de 3 de enero de 2014: Ley para Establecer la Política Pública del ELA Relacionada con la Interpretación
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014005.htm>
-- Date: 2014-01-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2014-01-03; en vigor el 3 de enero de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 5
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210924131855 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/5-2014.pdf>
+- Date: 2020-09-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 138 del 1 de Septiembre de 2020; fecha de aprobación de esa última enmienda (1 de septiembre de 2020); ley original aprobada el 3 de enero de 2014; en vigor el 1 de septiembre de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
