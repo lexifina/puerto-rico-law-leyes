@@ -1,6 +1,6 @@
-# Ley Núm. 28 de 20 de julio de 2005: Ley para establecer las escalas de salario de Enfermeras en el Servicio Público
+# Ley Núm. 28 de 20 de julio de 2005: Ley para Establecer las Escalas de Salario para los Profesionales de la
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2005/lexl2005028.htm>
-- Date: 2005-07-20 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2005-07-20; en vigor el 20 de julio de 2005)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602205046 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/28-2005.pdf>
+- Date: 2020-09-01 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 136 del 1 de septiembre de 2020; fecha de aprobación de esa última enmienda (1 de septiembre de 2020); ley original aprobada el 20 de julio de 2005; en vigor el 1 de septiembre de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
