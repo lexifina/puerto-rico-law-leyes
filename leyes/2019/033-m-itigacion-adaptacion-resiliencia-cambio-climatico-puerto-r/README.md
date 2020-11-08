@@ -1,6 +1,6 @@
-# Ley Núm. 33 de 22 de mayo de 2019: Ley de M itigación, Adaptación y Resiliencia al Cambio Climático de Puerto Rico
+# Ley Núm. 33 de 22 de mayo de 2019: Ley de Mitigación, Adaptación y Resiliencia al Cambio Climático de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019033.htm>
-- Date: 2019-05-22 (fecha de aprobación en el encabezado de la ley: "Ley Num. 33 de 22 de mayo de 2019"; en vigor el 22 de mayo de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210602015206 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/33-2019.pdf>
+- Date: 2020-11-08 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 147 de 8 de noviembre de 2020; fecha de aprobación de esa última enmienda (8 de noviembre de 2020); ley original aprobada el 22 de mayo de 2019; en vigor el 8 de noviembre de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 28
