@@ -1,6 +1,6 @@
-# Ley Núm. 73 de 23 de julio de 2019: Ley de la Administración de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico de 2019
+# Ley Núm. 73 de 19 de julio de 2019: Ley de la Administración de Servicios Generales para la Centralización de las
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019073.htm>
-- Date: 2019-07-23 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. El Gobernador de Puerto Rico adoptará las medidas de transición que fueran necesarias a los fines de que se implanten las disposiciones de esta Ley sin que se interrumpan los ser"; aprobada el 2019-07-23; en vigor el 23 de julio de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210514092128 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/73-2019.pdf>
+- Date: 2020-11-18 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 150 de 18 de noviembre de 2020; fecha de aprobación de esa última enmienda (18 de noviembre de 2020); ley original aprobada el 19 de julio de 2019; en vigor el 18 de noviembre de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 84
