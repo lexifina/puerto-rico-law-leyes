@@ -1,6 +1,6 @@
-# Ley Núm. 85 de 4 de agosto de 2020: Para enmendar las Secciones 3.2, 3.4, 3.9, 3.14, 3.15 y 3.16 de la Ley Núm. 38 de 2017, Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico
+# Resolución Conjunta Núm. 85 de 18 de noviembre de 2020: <english>
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020085.htm>
-- Date: 2020-08-04 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2020-08-04; en vigor el 4 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 7
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250605105557 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/85-2020.pdf>
+- Date: 2020-11-18 (fecha de aprobación: "Resolución Conjunta Núm. 85 de 18 de noviembre de 2020"; en vigor el 18 de noviembre de 2020)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 9
