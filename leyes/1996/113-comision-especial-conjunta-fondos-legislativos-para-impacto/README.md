@@ -1,6 +1,6 @@
-# Ley Núm. 113 de 11 de agosto de 1996: Para crear la Comisión Especial Conjunta Sobre Donativos Legislativos adscrita a la Asamblea Legislativa de Puerto Rico; establecer sus funciones, deberes y responsabilidades; determinar su organización, poderes de investigación, reglamentación y facultad para establecer los procedimdientos de inves
+# Ley Núm. 113 de 11 de agosto de 1996: Ley de la Comisión Especial Conjunta de Fondos Legislativos para Impacto Comunitario
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/17145/113S1375.doc/{6B0063EF-0083-4C6C-90D1-BCE86C2EEF8E}.doc>
-- Date: 1996-08-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, excepto el Artículo 9 que comenzará a regir el 1ro. de julio de 1996. ----------------------- 1 2 5 5"; aprobada el 1996-08-11; en vigor el 11 de agosto de 1996)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210612103853 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Organizaciones%20Sin%20Fines%20de%20Lucro/113-1996/113-1996.pdf>
+- Date: 2021-05-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 3 de 24 de mayo de 2021; fecha de aprobación de esa última enmienda (24 de mayo de 2021); ley original aprobada el 11 de agosto de 1996; en vigor el 24 de mayo de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
