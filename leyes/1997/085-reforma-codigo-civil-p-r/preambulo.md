@@ -6,7 +6,8 @@ Código Civil de Puerto Rico
 Ley Núm. 85 de 16 de Agosto de 1997, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 327 de 2 de Septiembre de 2000)
+Ley Núm. 327 de 2 de Septiembre de 2000
+Ley Núm. 3 de 24 de mayo de 2021)
 
 Para crear la Comisión Conjunta Permanente para la Revisión y Reforma del Código Civil de
 Puerto Rico de 1930; disponer sobre su composición, propósito, deberes y facultades; y
