@@ -1,6 +1,6 @@
-# Ley Núm. 53 de 27 de julio de 1997: Crea el Programa Pilar Barbosa de Internados en Educación
+# Ley Núm. 53 de 27 de julio de 1997: Programa Pilar Barbosa de Internados en Educación
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/ley1997/lex97053.htm>
-- Date: 1997-07-27 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, excepto el Artículo 7, que comenzará a regir el día 1ero de julio de 1997."; aprobada el 1997-07-27; en vigor el 27 de julio de 1997)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210919193549 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Internados/53-1997.pdf>
+- Date: 2021-05-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 3 de 24 de mayo de 2021; fecha de aprobación de esa última enmienda (24 de mayo de 2021); ley original aprobada el 27 de julio de 1997; en vigor el 24 de mayo de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
