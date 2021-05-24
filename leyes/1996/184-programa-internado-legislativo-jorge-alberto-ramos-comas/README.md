@@ -1,6 +1,6 @@
-# Ley Núm. 184 de 3 de septiembre de 1996: Para establecer el Programa de Internado Legislativo de la Asamblea Legislativa de Puerto Rico; crear una Comisión Conjunta que tendrá a su cargo la organización y funcionamiento del Programa; y para asignar fondos.
+# Ley Núm. 184 de 3 de septiembre de 1996: Programa de Internado Legislativo Jorge Alberto Ramos Comas
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/17194/184S1385.doc/{4620231F-BD41-4E10-9607-FEC78802B089}.doc>
-- Date: 1996-09-03 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación, disponiéndose que el Programa de Internado aquí establecido deberá comenzar a operar durante el segundo semestre del año académico 1996-1997. ----------------------- 2"; aprobada el 1996-09-03; en vigor el 3 de septiembre de 1996)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210605050113 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Internados/184-1996.pdf>
+- Date: 2021-05-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 3 de 24 de mayo de 2021; fecha de aprobación de esa última enmienda (24 de mayo de 2021); ley original aprobada el 3 de septiembre de 1996; en vigor el 24 de mayo de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
