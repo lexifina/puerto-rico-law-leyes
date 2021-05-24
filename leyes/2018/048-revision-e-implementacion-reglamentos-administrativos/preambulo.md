@@ -2,7 +2,10 @@
 
 “Ley de la Revisión e Implementación de Reglamentos Administrativos”
 
-Ley Núm. 48 de 30 de enero de 2018
+Ley Núm. 48 de 30 de enero de 2018, según enmendada
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 3 de 24 de mayo de 2021)
 
 Para crear la Comisión Conjunta para la Revisión e Implementación de Reglamentos
 Administrativos; disponer sobre su funcionamiento; establecer su composición, deberes,
@@ -26,12 +29,12 @@ jurídico. Salvo disposición en contrario, se deberá cumplir con los requisito
 38-2017, conocida como “Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto
 Rico”. La misma requiere que:
 
-[S]iempre que una agencia pretenda adoptar un reglamento se cumpla con los requisitos
-mínimos del procedimiento de reglamentación informal. Conforme con ello, para que un
-reglamento aprobado por una agencia administrativa sea válido es necesario que se cumpla con
-dos requisitos procesales fundamentales, a saber: (1) que se notifique al público del reglamento
-que pretende aprobarse y (2) que se le provea a la ciudadanía una oportunidad para someter
-comentarios sobre el reglamento que se intenta promulgar.
+Siempre que una agencia pretenda adoptar un reglamento se cumpla con los requisitos mínimos
+del procedimiento de reglamentación informal. Conforme con ello, para que un reglamento
+aprobado por una agencia administrativa sea válido es necesario que se cumpla con dos requisitos
+procesales fundamentales, a saber: (1) que se notifique al público del reglamento que pretende
+aprobarse y (2) que se le provea a la ciudadanía una oportunidad para someter comentarios sobre
+el reglamento que se intenta promulgar.
 
 A pesar de estas disposiciones que garantizan la participación ciudadana en el proceso de
 adopción de un reglamento, en ocasiones el producto finalmente aprobado no es consistente con
@@ -45,7 +48,6 @@ existe una verdadera fiscalización por parte de la Rama de Gobierno que le dele
 
 Esta Ley persigue atender estas situaciones mediante la creación de una Comisión con el deber
 de revisar los reglamentos administrativos, así como para asegurar el cabal cumplimiento de estos
-
 con el texto y espíritu de sus leyes habilitadoras. Además, busca garantizar que se cumpla con todo
 mandato de aprobar reglamentos.
 
