@@ -5,7 +5,8 @@ Ley del Programa Córdova y Fernós de Internados Congresionales
 Ley Núm. 59 de 5 de agosto de 1993, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 94 de 23 de abril de 2004)
+Ley Núm. 94 de 23 de abril de 2004
+Ley Núm. 3 de 24 de mayo de 2021)
 
 Para establecer el Programa Córdova y Fernós de Internados Congresionales en la Asamblea
 Legislativa de Puerto Rico, crear una Comisión Conjunta que tendrá a su cargo la
