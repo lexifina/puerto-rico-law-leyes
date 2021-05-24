@@ -1,6 +1,6 @@
-# Ley Núm. 206 de 28 de agosto de 2003: Para designar Corredor Ecológico de San Juan las fincas mencionadas y otros
+# Ley Núm. 206 de 28 de agosto de 2003: Ley del Corredor Ecológico de San Juan
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2003/lexl2003206.htm>
-- Date: 2003-08-28 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Presidente del Senado Presidente de la Cámara Nota Importante: Esta ley es copia de la ley original cuando fue aprobada, no incluye enmiendas posteriores."; aprobada el 2003-08-28; en vigor el 28 de agosto de 2003)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 15
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210604125106 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Recursos%20Naturales/206-2003/206-2003.pdf>
+- Date: 2021-05-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 2 de 24 de mayo de 2021; fecha de aprobación de esa última enmienda (24 de mayo de 2021); ley original aprobada el 28 de agosto de 2003; en vigor el 24 de mayo de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 16
