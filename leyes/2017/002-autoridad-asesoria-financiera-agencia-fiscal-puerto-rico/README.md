@@ -1,6 +1,6 @@
-# Ley Núm. 2 de 18 de enero de 2017: Para crear la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico (AAFAF); a los fines de disponer las facultades de la Autoridad para fiscalizar el cumplimiento del presupuesto certificado y plan fiscal aprobado a tenor con el Puerto Rico Oversight, Management and Economic Stability Ac
+# Ley Núm. 2 de 18 de enero de 2017: Ley de la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/124364/0002s0211.doc>
-- Date: 2017-01-18 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2017-01-18; en vigor el 18 de enero de 2017)
-- Text layer: Word (texto según aprobado)
-- Units: 22
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20210624161635 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Deuda%20P%C3%BAblica/2-2017.pdf>
+- Date: 2021-06-09 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 7 de 9 de junio de 2021; fecha de aprobación de esa última enmienda (9 de junio de 2021); ley original aprobada el 18 de enero de 2017; en vigor el 9 de junio de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 24
