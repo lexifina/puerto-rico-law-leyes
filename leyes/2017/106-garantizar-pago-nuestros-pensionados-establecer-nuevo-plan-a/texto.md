@@ -8,7 +8,8 @@ Ley Núm. 262 de 14 de diciembre de 2018
 Ley Núm. 29 de 23 de mayo de 2019
 Ley Núm. 71 de 19 de julio de 2019
 Ley Núm. 72 de 23 de julio de 2019
-Ley Núm. 160 de 31 de octubre de 2019)
+Ley Núm. 160 de 31 de octubre de 2019
+Ley Núm. 7 de 9 de junio de 2021)
 
 Para establecer la “Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo
 Plan de Aportaciones Definidas para los Servidores Públicos”, a los fines de reformar el
@@ -574,44 +575,175 @@ establecer un Nuevo Plan de Aportaciones Definidas que asegure el futuro de nues
 públicos. De esta forma, se toman medidas que se ajustan a la realidad fiscal que vivimos y que no
 afectan la capacidad del Gobierno de proveer servicios esenciales a la ciudadanía.
 
-Artículo 1.4 — Política Pública. (3 L.P.R.A. § 9534) [Nota: La Ley 160-2019 enmendó el Art. 1.4, añadió
+Artículo 1.4 — Política Pública. (3 L.P.R.A. § 9534)
 
-un nuevo Art. 1.5 y renumeró los subsiguientes]
-
-Se declara como política pública del Gobierno de Puerto Rico la protección de las
-pensiones de todos los retirados del servicio público que fueron Participantes en los tres Sistemas
+Se declara como política pública del Gobierno de Puerto Rico la protección de las pensiones
+de todos(as) los(as) retirados(as) del servicio público que fueron Participantes en los tres Sistemas
 de Retiro mencionados anteriormente. Por ello, a partir del 1 de julio de 2017, conforme a la
 Resolución Conjunta de la Cámara Núm. 188 de 2017, según certificada por la Junta de
 Supervisión Fiscal el 13 de julio de 2017, el Gobierno de Puerto Rico se convirtió en el pagador
-directo de las pensiones de nuestros retirados. Ante el peso que ello supone sobre el Fondo General,
-el cual se estima en miles de millones de dólares al año, se eliminaron las aportaciones patronales
-que se realizaban hasta ese momento a los tres Sistemas de Retiro, así como la Aportación
-Adicional Uniforme, conforme a lo dispuesto en la Resoluciones Conjuntas de la Cámara Núm.
-186, 187 y 188 de 2017. Los Sistemas de Retiro deberán aportar sus fondos disponibles y el
+directo de las pensiones de nuestros(as) retirados(as) mientras se dilucida en el Tribunal de Distrito
+de los Estados Unidos para el Distrito de Puerto Rico la controversia en torno a las garantías
+jurídicas y autorizaciones legales, o falta de ambas, de las tres emisiones de bonos realizadas por
+la Administración de los Sistemas de Retiro (ASR) en el 2008. Entre otras consideraciones, el
+servicio de deuda de estas tres emisiones de bonos representa un riesgo de insolvencia para los
+Sistemas de Retiro y una desviación ilícita de las aportaciones patronales que a ellas se estuvieran
 
-producto neto de la liquidación de sus activos al Fondo General para ayudar al pago de las
-Pensiones Acumuladas, exceptuando el edificio sede del Sistema de Retiro para Maestros,
-conocido como el Edificio Capital Center, Torre Norte, ubicado en Hato Rey, Puerto Rico, el cual
-no se tendrá que liquidar. Una vez los Sistemas de Retiro agoten sus activos, la Cuenta para el
-Pago de las Pensiones Acumuladas, la cual se nutrirá en gran medida del Fondo General, según
-dispuesto en esta Ley, asumirá y garantizará el pago de las Pensiones Acumuladas conforme se
-establece en esta Ley. No obstante, la Rama Legislativa, las corporaciones públicas, el Gobierno
-y la Administración de los Tribunales estarán obligados a pagar el Cargo Pay-Go según
-corresponde a cada uno para nutrir la Cuenta para el Pago de las Pensiones Acumuladas.
+haciendo desde su emisión. Ante el peso que ello supone sobre el Fondo General, el cual se estima
+en miles de millones de dólares al año, se eliminaron de manera provisional las aportaciones
+patronales que se realizaban hasta ese momento a los tres Sistemas de Retiro, así como la
+Aportación Adicional Uniforme, conforme a lo dispuesto en las Resoluciones Conjuntas de la
+Cámara Núm. 186, 187 y 188 de 2017. Los Sistemas de Retiro deberán aportar sus fondos
+disponibles y el producto neto de la liquidación de sus activos al Fondo General para ayudar al
+pago de las Pensiones Acumuladas, exceptuando el edificio sede del Sistema de Retiro para
+Maestros, conocido como el Edificio Capital Center, Torre Norte, ubicado en Hato Rey, Puerto
+Rico, el cual no se tendrá que liquidar. Una vez los Sistemas de Retiro agoten sus activos, la Cuenta
+para el Pago de las Pensiones Acumuladas, la cual se nutrirá en gran medida del Fondo General,
+según dispuesto en esta Ley, asumirá y garantizará el pago de las Pensiones Acumuladas conforme
+se establece en esta Ley. No obstante, los Municipios, la Rama Legislativa, las Corporaciones
+Públicas, el Gobierno y la Administración de los Tribunales estarán obligados a pagar el Cargo
+Pay-Go según corresponde a cada uno para nutrir la Cuenta para el Pago de las Pensiones
+Acumuladas.
 
-Igualmente, se declara como política pública proteger el futuro de nuestros servidores
-públicos. Mediante esta Ley nos aseguramos que éstos puedan tener un retiro digno, libre de
-incertidumbre, segregando sus aportaciones personales, garantizando las mismas y estableciendo
-un nuevo plan de aportaciones definidas, en fideicomiso o instrumento similar que les permitirá
-proteger y garantizar sus aportaciones en cuentas separadas.
+Igualmente, se declara como política pública proteger el futuro de nuestros(as) servidores(as)
+públicos(as). Mediante esta Ley nos aseguramos que estos puedan tener un retiro digno, libre de
+incertidumbre, garantizando las pensiones y estableciendo un nuevo fideicomiso o instrumento
+similar.
 
-Siendo la política pública de esta administración, proteger el futuro de nuestros servidores
-públicos, entendemos apropiado tomar todas las medidas legales a nuestro haber para cumplir con
-el mandato expreso de esta Ley. Por ello, y en aras de salvaguardar la continuidad íntegra del pago
-de las pensiones de todos los retirados del servicio público que fueron participantes de los distintos
-sistemas de retiros previamente existentes, se declara como política pública extender las antes
-mencionadas protecciones acudiendo a todos los foros judiciales que sean necesarios para lograr
-tales fines.”
+Conforme a lo anterior, será política pública del Gobierno de Puerto Rico, sus Corporaciones
+Públicas, los Municipios y los Sistemas de Retiro:
+
+(a) proteger el presente y futuro de nuestros(as) servidores(as) públicos(as) para impedir
+que caigan en la pobreza tras una vida de servicio por su país, y para reclutar y retener el mejor
+talento posible ahora y siempre en el servicio público de Puerto Rico;
+
+(b) expresar el más absoluto y enérgico rechazo a cualquier Plan de Ajuste o Acuerdo de
+Reestructuración que reduzca, perjudique, amenace, subordine o empeore las pensiones, las
+anualidades, los beneficios y otras acreencias actuales de servidores(as) públicos(as)
+Pensionados(as) y los(as) Participantes de los Sistemas de Retiro, más de lo que ya fueron
+reducidas, perjudicadas, amenazadas o empeoradas previo a la radicación de la petición de quiebra
+el 3 de mayo de 2017;
+
+(c) definir como inviable y rechazar absolutamente cualquier Plan de Ajuste que produzca
+una reestructuración insostenible de los bonos del Gobierno de Puerto Rico, sus Corporaciones
+Públicas y los Sistemas de Retiro, y que no evite un segundo evento de insolvencia o quiebra para
+las finanzas públicas;
+
+(d) reconocer que una reestructuración insostenible de los bonos del Gobierno de Puerto
+Rico, sus Corporaciones Públicas y los Sistemas de Retiro, o cualquier evento sucesivo de
+insolvencia o quiebra para las finanzas públicas, representa una amenaza directa e intolerable para
+los servicios públicos esenciales de los que depende el pueblo de Puerto Rico, y para las pensiones
+y otras acreencias de los(as) servidores(as) públicos(as) que los proveen, ya sean Pensionados(as)
+o Participantes de los Sistemas de Retiro;
+
+(e) medir y promover la sostenibilidad de la deuda de Puerto Rico pagadera con fondos
+públicos de manera agregada y según determinada mediante análisis de la capacidad de sostener
+el servicio de esa deuda agregada conforme el poder adquisitivo en Puerto Rico, y neto del gasto
+necesario para satisfacer el pago de las pensiones y los servicios públicos esenciales;
+
+(f) reconocer que la JSAF necesita que el Gobierno de Puerto Rico tome acciones
+afirmativas que le permitan cumplir con todos los requisitos dispuestos en la Sección 314 de
+PROMESA para la confirmación de un Plan de Ajuste, incluyendo, sin que se entienda como una
+limitación, autorizar las emisiones de bonos que habrán de intercambiarse como consecuencia de
+un Plan de Ajuste y enmendar cualesquiera leyes que sean incompatibles con los acuerdos
+alcanzados entre la JSAF y grupos de acreedores;
+
+(g) condenar el Plan de Ajuste Conjunto para el Gobierno de Puerto Rico, la
+Administración de los Sistemas de Retiro de Empleados del Gobierno y la Judicatura de Puerto
+Rico, y la Autoridad de Edificios Públicos de Puerto Rico, presentado por la JSAF el 27 de
+septiembre de 2019, enmendado el 28 de febrero de 2020 y el 9 de marzo de 2021, ante el Tribunal
+de Distrito de los Estados Unidos para el Distrito de Puerto Rico, por ser irremediablemente
+incompatible con la Política Pública descrita en esta Ley;
+
+(h) rechazar cualquier Plan de Ajuste que pretenda utilizar la Sección 1129(b) del Código
+de Quiebras de los Estados Unidos para imponer recortes adicionales a servidores(as) públicos(as)
+Pensionados(as) y Participantes de los Sistemas de Retiro;
+
+(i) rechazar cualquier Plan de Ajuste o Acuerdo de Reestructuración cuya viabilidad o
+garantía de pago para el servicio de deuda requiera aumentar o establecer impuestos regresivos,
+tarifas u otros mecanismos que encarezcan los servicios de agua, luz, transportación, educación y
+demás servicios públicos esenciales para recaudar ingresos públicos del bolsillo de las familias
+trabajadoras y pensionadas en Puerto Rico;
+
+(j) rechazar cualquier Plan de Ajuste o Acuerdo de Reestructuración cuya viabilidad o
+garantía de pago para el servicio de deuda requiera recortes a servicios públicos esenciales
+provistos por el Gobierno de Puerto Rico, sus Corporaciones Públicas y los Municipios,
+incluyendo, sin que se entienda como una limitación, educación, salud, protección ambiental,
+vivienda, sanidad y manejo de desperdicios sólidos, seguridad y manejo de emergencias,
+alcantarillado y procesamiento de agua, energía eléctrica, infraestructura vial y transportación
+colectiva;
+
+(k) reconocer que todo intento de recortar el presupuesto disponible para los servicios
+públicos esenciales provistos desde el Gobierno de Puerto Rico, sus Corporaciones Públicas y los
+Municipios, o de reducir el gasto de nómina o la cantidad de servidores(as) públicos(as) con
+derecho a ser Participantes de los Sistemas de Retiro, también es un intento de recortar los recursos
+disponibles para cumplir con las pensiones, las anualidades, los beneficios y otras acreencias que
+pudieran tener los(as) Pensionados(as) y Participantes de los Sistemas de Retiro, y las pérdidas
+que ello representaría en aportaciones individuales o patronales deben ser compensadas para velar
+por la solvencia actuarial de los Sistemas de Retiro y el Fideicomiso para la Administración
+Conjunta de los Sistemas de Retiro (FACSiR);
+
+(l) expresar de manera clara e inequívoca que no se tomará acción alguna que permita la
+confirmación de cualquier Plan de Ajuste que sea incompatible con lo dispuesto en esta Política
+Pública, incluyendo, sin que se entienda como una limitación, la eliminación de barreras
+estatutarias o reglamentarias, la creación de legislación o reglamentación, o cualesquiera
+autorizaciones necesarias para permitir que el Plan de Ajuste de la JSAF cumpla con los requisitos
+dispuestos en la Sección 314(b)(3) y la Sección 314(b)(5) de PROMESA;
+(m)reconocer que los(as) Pensionados(as) y Participantes de los Sistemas de Retiro ya han sido
+perjudicados(as) en sus acreencias contra el Gobierno de Puerto Rico, sus Corporaciones Públicas,
+
+los Municipios y los Sistemas de Retiro durante los años previos a la presentación de la petición
+de quiebra, por cantidades que superan:
+
+(i) el cuarenta y dos (42) por ciento del valor agregado de las pensiones, los beneficios y
+demás derechos de retiro para el(la) Pensionado(a) o beneficiario(a) promedio del
+Programa de Beneficio Definido bajo la Ley Núm. 447 de 15 de mayo de 1951, según
+enmendada, que fueran Participantes desde una fecha previa al 1 de abril de 1990;
+(ii) el treinta y uno (31) por ciento del valor agregado de las pensiones, los beneficios y
+demás derechos de retiro para el(la) Pensionado(a) o beneficiario(a) promedio del
+Programa de Beneficio Definido bajo la Ley Núm. 447 de 15 de mayo de 1951, según
+enmendada, que fueran Participantes desde una fecha posterior al 1 de abril de 1990 pero
+previa al 1 de enero de 2000; y
+(iii)el quince (15) por ciento del valor agregado de los beneficios y demás derechos de
+retiro para el(la) beneficiario(a) promedio del Programa de Cuentas de Ahorro para el
+Retiro bajo la Ley Núm. 447 de 15 de mayo de 1951, según enmendada, que fueran
+Participantes desde el 1 de enero de 2000.
+(n) garantizar que ninguna parte de los fondos y recursos del gobierno estatal,
+comprometidos para actividades relacionadas a la participación del Gobierno de Puerto Rico, sus
+Corporaciones Públicas, los Municipios y los Sistemas de Retiro en los procesos bajo el Título III
+de PROMESA, sean dirigidos hacia la consecución de cualquier Plan de Ajuste incompatible con
+lo dispuesto en esta Ley;
+(o) promover la creación de un Fideicomiso para la Administración Conjunta de los
+Sistemas de Retiro (FACSiR) que sea custodio, recaude, administre y garantice adecuadamente
+los recursos destinados al pago de la totalidad de pensiones y beneficios a los que actualmente
+tienen derecho nuestros(as) servidores(as) públicos(as), de modo que permita proteger, capitalizar
+y garantizar a perpetuidad los derechos y beneficios de retiro para los(as) Pensionados(as) y
+Participantes de los Sistemas de Retiro;
+(p) garantizar el derecho a un retiro digno como parte fundamental de una vida digna y
+como corolario del derecho a la inviolabilidad de la dignidad del ser humano consagrada en la
+Primera Sección de la Carta de Derechos de la Constitución de Puerto Rico;
+(q) reconocer que un retiro digno consiste en disfrutar de una pensión vitalicia que proteja
+a cada persona contra la pobreza en su vejez, en devolver a los(as) Pensionados(as) y Participantes
+de los Sistemas de Retiro los derechos y beneficios que han perdido mediante legislación en
+tiempos de crisis fiscales o graves emergencias en las finanzas públicas, y en expandir los derechos
+y beneficios de Pensionados(as) y Participantes del FACSiR una vez alcanzado el Coeficiente de
+Financiación Adecuada;
+(r) velar por la integridad, sana administración y Mejores Prácticas de Contabilidad de
+todos los fondos públicos disponibles al Gobierno de Puerto Rico, sus Corporaciones Públicas, los
+Municipios y los Sistemas de Retiro para evitar pérdidas de fondos públicos que atenten contra la
+capacidad del Gobierno de Puerto Rico, sus Corporaciones Públicas, los Municipios, los Sistemas
+de Retiro y el FACSiR de cumplir con los objetivos trazados en esta Política Pública;
+(s) definir cualquier reconocimiento o repago de alguna parte de cualesquiera Bonos
+Impugnados, sin la debida adjudicación de un tribunal con competencia de que dichos bonos
+fueron emitidos de conformidad con las leyes y los reglamentos correspondientes, incluyendo la
+Constitución de Puerto Rico, como un atentado a la integridad, sana administración y las Mejores
+
+Prácticas de Contabilidad de los fondos públicos disponibles al Gobierno de Puerto Rico, sus
+Corporaciones Públicas, los Municipios y los Sistemas de Retiro; y
+
+(t) proteger los Ingresos del FACSiR contra desviaciones, impagos u otros
+incumplimientos que menoscaban la eventual relación contractual entre el Gobierno de Puerto
+Rico y el FACSiR.
 
 Artículo 1.5 — Defensa del Pago de las Pensiones de Nuestros Retirados [Nota: La Ley 160-2019
 
@@ -636,7 +768,6 @@ Artículo 1.6 — Aplicabilidad de esta Ley a los Sistemas de Retiro. (3 L.P.R.A
 Esta Ley será de aplicación al Sistema de Retiro de los Empleados de Gobierno de Puerto Rico
 y al Sistema de Retiro para Maestros de Puerto Rico. Con relación al Sistema de Retiro para la
 Judicatura, únicamente le serán de aplicación las disposiciones del Capítulo 2, exceptuando lo
-
 dispuesto en el Artículo 2.6, de esta Ley que establecen el sistema “Pay as you Go”, sujeto a lo
 que se dispone más adelante. Asimismo, el Sistema de Retiro para la Judicatura deberá cumplir
 con todo lo dispuesto en dicho Capítulo con relación a los Sistemas de Retiro.
@@ -645,60 +776,331 @@ Artículo 1.7 — Definiciones. (3 L.P.R.A. § 9536)
 
 Las siguientes palabras y términos, cuando sean usados o se haga referencia a los mismos en
 esta Ley, tendrán el significado indicado a continuación a menos que del contexto surja claramente
-otro significado. Los tiempos usados en el presente incluyen también el futuro, y el género
-masculino incluye el femenino, salvo en aquellos casos que tal interpretación resultase absurda. El
-número singular incluye el plural y el plural el singular.
+otro significado. Los tiempos usados en el presente incluyen también el futuro, si en algún lugar
+se usa una palabra en masculino solamente como norma genérica, se entenderá enmendado a una
+palabra o palabras que muestren la inclusión masculina y femenina, así como no binaria en el
+lenguaje, salvo en aquellos casos que tal interpretación resultase absurda. El número singular
+incluye el plural y el plural el singular.
 (a) AAFAF: la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico creada por la
 Ley 2-2017.
-(b) Administradores de los Sistemas de Retiro: el Administrador del Sistema de Retiro de los
+
+(b) Acuerdo de Reestructuración: significa cualquier acuerdo entre: (1) el Gobierno de Puerto
+Rico, según definido en esta Ley; (2) la JSAF; (3) bonistas del Gobierno de Puerto Rico; y (4)
+aseguradoras de bonos, se hayan o no subrogado en el derecho de crédito de los bonistas, del
+Gobierno de Puerto Rico; con relación a, o en apoyo de, cualquier transacción que implique una
+Modificación Calificativa, según este concepto es definido en el Título VI de PROMESA, o un
+Ajuste, según este concepto es utilizado en el Título III de PROMESA, de los bonos del Gobierno
+de Puerto Rico.
+(c) Administradores de los Sistemas de Retiro: el Administrador del Sistema de Retiro de los
 Empleados del Gobierno de Puerto Rico según establecido por la Ley Núm. 447 del 15 de mayo
 de 1951, según enmendada, y el Director Ejecutivo del Sistema de Retiro para Maestros de Puerto
 Rico, según establecido por la Ley 160-2013.
-(c) Aportaciones Adeudadas: cantidades que el Gobierno, los Municipios, las Corporaciones
+(d) AEP: la Autoridad de Edificios Públicos de Puerto Rico, creada por la Ley Núm. 56 de 19 de
+junio de 1958, según enmendada.
+(e) Aportaciones Adeudadas: cantidades que el Gobierno, los Municipios, las Corporaciones
 Públicas y otras entidades consideradas patronos bajo cualquiera de los Sistemas de Retiro
 cobijados por esta Ley le adeuden a los Sistemas de Retiro, a la Cuenta para el Pago de las
 Pensiones Acumuladas y/o al Nuevo Plan de Aportaciones Definidas.
-(d) Aportaciones Individuales: aquellas cantidades que se hayan descontado o se descontarán de
-la retribución base percibida por el Participante, para ser acreditadas a su Cuenta de Aportaciones
-Definidas, según definidas en el Artículo 1.6(u).
-(e) Beneficiario: toda persona que recibe cualquier pensión, anualidad o beneficio, según
-dispuesto en esta Ley.
-(f) Cargo Administrativo: cargo que podrá establecer y cobrar la Junta de Retiro, o su designado,
-y que deberán pagar el Gobierno, la Rama Judicial, la Rama Legislativa, las Corporaciones
-Públicas y aquellas otras entidades consideradas patrono bajo los Sistemas de Retiro de los
-Empleados del Gobierno de Puerto Rico y el Sistema de Retiro para Maestros de conformidad con
-esta Ley para financiar las operaciones del Nuevo Plan de Aportaciones Definidas y/o la Cuenta
-para el Pago de las Pensiones Acumuladas; excepto los Municipios.
-(g) Cargo “Pay-Go”: cargo que establecerá e impondrá la AAFAF y que deberán pagar el
-Gobierno, los Municipios, la Rama Judicial, la Rama Legislativa, las Corporaciones Públicas y
-aquellas otras entidades consideradas patrono bajo los Sistemas de Retiro de los Empleados del
-Gobierno de Puerto Rico y el Sistema de Retiro para Maestros de conformidad al Capítulo 2 de
-esta Ley. Este cargo será cobrado por el Secretario de Hacienda o su designado, de acuerdo a lo
+(f) Aportaciones Individuales: aquellas cantidades que se hayan descontado o se descontarán de
+la retribución base percibida por el(la) Participante, para ser acreditadas a su Cuenta de
+Aportaciones Definidas, según definidas en el Artículo 1.7(kk).
+(g) toda persona que recibe cualquier pensión, anualidad o beneficio, según dispuesto en esta Ley.
+(h) Bonos Impugnados: colectivamente, todas las emisiones de bonos realizadas por el Gobierno
+de Puerto Rico cuyas garantías jurídicas, cuantías garantizadas, fuentes de pago comprometidas o
+autorizaciones legales hayan sido retadas ante el Tribunal de Distrito de los Estados Unidos para
+el Distrito de Puerto Rico o ante el Tribunal General de Justicia por parte del Gobierno de Puerto
+Rico, la JSAF, los comités oficiales de acreedores(as) y retirados(as), cualesquiera otras Partes
+Interesadas, según dicho término es definido en el Código de Quiebras de los Estados Unidos, o
+personas con legitimación activa para intervenir mediante la presentación de petición de quiebra,
+memorando de derecho, moción, demanda, o procedimiento adversarial al amparo de algún caso
+presentado y pendiente de resolución final bajo del Título III de PROMESA. Incluye, sin que se
+entienda como una limitación:
+
+(1) la Serie A de los Senior Pension Funding Bonds emitida por la Administración
+de los Sistemas de Retiro de los Empleados del Gobierno y la Judicatura (ASR) el 31 de enero
+de 2008 por la cantidad agregada de mil quinientos ochenta y ocho millones ochocientos diez
+mil setecientos noventa y nueve y sesenta céntimos (1,588,810,799.60) dólares en principal,
+que incluye mil quinientos cuarenta y tres millones setecientos setenta mil (1,543,770,000)
+dólares en bonos a plazo y cuarenta y cinco millones cuarenta mil setecientos noventa y nueve
+dólares y sesenta céntimos (45,040,799.60) dólares en bonos de apreciación de capital, y que
+fue suscrita por UBS Financial Services Incorporated of Puerto Rico, Popular Securities,
+Santander Securities, BBVAPR MSD, Citi, Lehman Brothers, Merrill Lynch & Co., Oriental
+Financial Services Corporation, Samuel A. Ramírez & Co., Inc., Scotia Capital, TCM Capital
+y Wachovia Capital Markets, LLC originalmente ofrecidos para reventa exclusivamente a
+residentes de Puerto Rico en el mercado de capital de Puerto Rico;
+
+(2) la Serie B de los Senior Pension Funding Bonds emitida por la ASR el 2 de
+junio de 2008 por la cantidad agregada de mil cincuenta y ocho millones seiscientos treinta y
+cuatro mil seiscientos trece y cinco céntimos (1,058,634,613.05) dólares en principal, que
+incluye ochocientos dieciséis millones cien mil (816,100,000) dólares en bonos a plazo y
+doscientos cuarenta y dos millones quinientos treinta y cuatro mil seiscientos trece y cinco
+céntimos (242,534,613.05) dólares en bonos de apreciación de capital, y que fue suscrita por
+UBS Financial Services Incorporated of Puerto Rico, Popular Securities, Santander Securities
+originalmente ofrecidos para reventa exclusivamente a residentes de Puerto Rico en el mercado
+de capital de Puerto Rico;
+
+(3) la Serie C de los Senior Pension Funding Bonds emitida por la ASR el 30 de
+junio de 2008 por la cantidad agregada de trescientos millones doscientos dos mil novecientos
+treinta (300,202,930) dólares en principal, que incluye doscientos noventa y ocho millones
+(298,000,000) de dólares en bonos a plazo y dos millones doscientos dos mil novecientos
+treinta (2,202,930) dólares en bonos de apreciación de capital, y que fue suscrita por UBS
+Financial Services Incorporated of Puerto Rico, Popular Securities, Santander Securities,
+BBVAPR MSD, Citi, Eurobank MSD, Lehman Brothers, Merrill Lynch & Co., Oriental
+Financial Services Corporation, Samuel A. Ramírez & Co., Inc., Scotia Capital y Wachovia
+Capital Markets, LLC y originalmente ofrecidos para reventa exclusivamente a residentes de
+Puerto Rico en el mercado de capital de Puerto Rico;
+
+(4) la Serie K de los Government Facilities Revenue Refunding Bonds emitidos por
+la Autoridad de Edificios Públicos (AEP) el 1 de julio de 2009 por la cantidad de cincuenta
+millones (50,000,000) de dólares en principal de bonos a plazo identificados por el número
+CUSIP 745235L82 al momento de la emisión, y que fue suscrita por Merrill Lynch & Co. y
+Ramírez & Co., Inc.;
+
+(5) la Serie P de los Government Facilities Revenue Refunding Bonds emitida por
+la AEP el 1 de julio de 2009 por la cantidad agregada de trescientos treinta millones
+novecientos treinta y cinco mil (330,935,000) dólares en principal, que incluye doscientos
+quince millones ciento sesenta mil (215,160,000) dólares en bonos a plazo identificados por
+los números CUSIP 745235K75, 745235K83, 745235K91, 745235L25 y 745235L33 al
+momento de la emisión, y ciento quince millones setecientos setenta y cinco mil (115,775,000)
+dólares en bonos en serie identificados por los números CUSIP 745235L41, 745235L58,
+745235L66 y 745235L74 al momento de la emisión, y que fue suscrita por Merrill Lynch &
+Co., Ramírez & Co., Inc., Barclays Capital, Goldman Sachs & Co., J.P. Morgan, Morgan
+Stanley, Popular Securities, Santander Securities y UBS Financial Services Incorporated of
+Puerto Rico;
+
+(6) la Serie Q de los Government Facilities Revenue Refunding Bonds emitida por
+la AEP el 28 de octubre de 2009 por la cantidad agregada de ciento cincuenta millones
+quinientos cuarenta mil (152,540,000) dólares en principal, que incluye ciento cuarenta y
+cuatro millones trescientos cuarenta mil (144,340,000) dólares en bonos a plazo identificados
+por los números CUSIP 745235M24, 745235M32 y 745235M40 al momento de la emisión, y
+ocho millones doscientos mil (8,200,000) dólares en bonos en serie identificados por el número
+de CUSIP 745235L90 al momento de la emisión, y que fue suscrita por Merrill Lynch & Co.,
+Ramírez & Co., Inc., Barclays Capital, Goldman Sachs & Co., J.P. Morgan, Morgan Stanley,
+
+Popular Securities, Santander Securities y UBS Financial Services Incorporated of Puerto
+Rico;
+
+(7) la Serie R de los Government Facilities Revenue Bonds emitida por la AEP el
+24 de agosto de 2011 por la cantidad agregada de setecientos cincuenta y seis millones
+cuatrocientos cuarenta y nueve mil (756,449,000) dólares en principal identificados por los
+números CUSIP 745235 M57, 745235 M73, 745235 M65 y 745235 M81 al momento de la
+emisión, y que fue suscrita por Popular Securities, Bank of America Merrill Lynch, Santander
+Securities, UBS Financial Services Incorporated of Puerto Rico, Barclays Capital, BBVAPR
+MSD, Citigroup, FirstBank Securities, Oriental Financial Services, Ramírez & Co., Inc.,
+Raymond James y Scotia MSD, y originalmente ofrecidos para reventa exclusivamente a
+residentes de Puerto Rico en el mercado de capital de Puerto Rico;
+
+(8) la Serie S de los Government Facilities Revenue Bonds emitida por la AEP el
+24 de agosto de 2011 por la cantidad agregada de trescientos tres millones novecientos cuarenta
+y cinco mil (303,945,000) dólares en principal, que incluye doscientos ocho millones
+novecientos cuarenta y cinco mil (208,945,000) dólares en bonos a plazo identificados por los
+números CUSIP 745235P62 y 745235P70 al momento de la emisión, y noventa y cinco
+millones (95,000,000) de dólares en bonos en serie identificados por los números CUSIP
+745235M99, 745235N23, 745235N31, 745235N49, 745235N56, 745235N64, 745235N72,
+745235N80, 745235N98, 745235P21, 745235P39, 745235P47, 745235P54 y 745235P88 al
+momento de la emisión, y que fue suscrita por Ramírez & Co., Inc., RBC Capital Markets,
+Barclays Capital, BMA Capital Markets, Bank of America Merrill Lynch, Citigroup, Goldman
+Sachs & Co., Jefferies & Company, J.P. Morgan, Morgan Stanley, Raymond James, UBS
+Financial Services Incorporated of Puerto Rico, Wells Fargo Securities, BBVAPR MSD,
+FirstBank Puerto Rico Securities, Oriental Financial Services, Popular Securities, Santander
+Securities, Scotia MSD y VAB Financial;
+
+(9) la Serie T de los Government Facilities Revenue Bonds ⎼ Qualified Zone
+Academy Bonds emitida por la AEP el 22 de diciembre de 2011 por la cantidad agregada de
+ciento veintiún millones quinientos veintiocho mil (121,528,000) dólares en principal
+identificados por el número CUSIP 745235Q20 al momento de la emisión, y que fue suscrita
+por Santander Securities y UBS Financial Services Puerto Rico;
+
+(10) la Serie U de los Government Facilities Revenue Refunding Bonds emitida por
+la AEP el 21 de junio de 2012 por la cantidad agregada de quinientos ochenta y dos millones
+trescientos cuarenta y cinco mil (582,345,000) dólares en principal, que incluye quinientos
+treinta y ocho millones seiscientos setenta y cinco mil (538,675,000) dólares en bonos a plazo
+identificados por el número CUSIP 745235R37 al momento de la emisión, y cuarenta y tres
+millones seiscientos setenta mil (43,670,000) dólares en bonos en serie identificados por los
+números CUSIP 745235S51, 745235R45, 745235R52, 745235R60, 745235R78, 745235R86,
+745235R94, 745235S28, 745235S36, 745235S44 y 745235S69 al momento de la emisión, y
+que fue suscrita por Goldman Sachs & Co., BMO Capital Markets, RBC Capital Markets,
+Barclays, Bank of America Merrill Lynch, Citigroup, Jefferies, J.P. Morgan, Morgan Stanley,
+Ramírez & Co., Inc., Raymond James | Morgan Keegan, Wells Fargo Securities, BBVAPR
+MSD, FirstBank PR Securities, Oriental Financial Services, Popular Securities, Santander
+Securities, Scotia MSD, UBS Financial Services Puerto Rico y VAB Financial;
+
+(11) la Serie A de los General Obligation Bonds emitida por el Gobierno de Puerto
+Rico el 17 de marzo de 2014 por la cantidad de tres mil quinientos millones (3,500,000,000)
+de dólares en principal de bonos a plazo identificados por el número CUSIP 74514LE86 al
+momento de la emisión, y que fue suscrita por Barclays, Morgan Stanley, RBC Capital
+Markets, Bank of America Merrill Lynch, Goldman Sachs & Co., J.P. Morgan, Ramírez &
+Co., Inc., FirstBank PR Securities, Jefferies, Mesirow Financial, Inc., Oriental Financial
+Services, Popular Securities, Santander Securities y UBS Financial Services Puerto Rico;
+
+(12) la Serie A de los Public Improvement Refunding Bonds ⎼ General Obligation
+Bonds emitida por el Gobierno de Puerto Rico el 3 de abril de 2012 por la cantidad agregada
+de dos mil trescientos dieciocho millones ciento noventa mil (2,318,190,000) dólares en
+principal, que incluye mil seiscientos setenta y ocho millones setecientos cuarenta y cinco mil
+(1,678,745,000) dólares en bonos a plazo identificados por los números CUSIP 74514LD20,
+74514LB63, 74514LB71 y 74514LB89 al momento de la emisión, y seiscientos treinta y nueve
+millones cuatrocientos cuarenta y cinco mil (639,445,000) dólares en bonos en serie
+identificados por los números CUSIP 74514LA31, 74514LC47, 74514LA49, 74514LC54,
+74514LA56, 74514LC62, 74514LD46, 74514LC70, 74514LA64, 74514LD53, 74514LC88,
+74514LA72, 74514LD61, 74514LA80, 74514LD79, 74514LD38, 74514LC96, 74514LA98,
+74514LB22, 74514LD87, 74514LB30, 74514LB48, 74514LB97, 74514LB55, 74514LC21 y
+74514LC39 al momento de la emisión, y que fue suscrita por Barclays Capital, J.P. Morgan,
+Goldman Sachs & Co., Jefferies, BMO Capital Markets, Bank of America Merrill Lynch,
+Citigroup, Morgan Stanley, Ramírez & Co., Inc., Raymond James, RBC Capital Markets, UBS
+Financial Services Puerto Rico, Wells Fargo Securities, BBVAPR MSD, FirstBank PR
+Securities, Oriental Financial Services, Popular Securities, Santander Securities, Scotia MSD
+y VAB Financial;
+
+(13) la Serie B de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 29 de marzo de 2012 por la cantidad agregada de cuatrocientos quince
+millones doscientos setenta mil (415,270,000) dólares en principal, que incluye cuarenta y
+nueve millones seiscientos diez mil (49,610,000) dólares en bonos a plazo identificados por el
+número CUSIP 74514LA23, y trescientos sesenta y cinco millones seiscientos sesenta mil
+(365,660,000) dólares en bonos en serie identificados por los números CUSIP 74514LZS9,
+74514LZT7, 74514LZU4, 74514LZV2, 74514LZW0, 74514LZX8, 74514LZY6, 74514LZZ3,
+y que fue suscrita por UBS Financial Services Puerto Rico, Bank of America Merrill Lynch,
+Popular Securities, Santander Securities, Barclays Capital, BBVAPR MSD, Citigroup,
+FirstBank PR Securities, Oriental Financial Services, Ramírez & Co., Inc., Raymond James y
+Scotia MSD;
+
+(14) la Serie C de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 17 de marzo de 2011 por la cantidad agregada de cuatrocientos cuarenta y
+dos millones quince mil (442,015,000) dólares en principal, que incluye ciento veintisiete
+millones quince mil (127,015,000) dólares en bonos a plazo identificados por el número CUSIP
+74514LXH5, y trescientos quince millones (315,000,000) de dólares en bonos en serie
+identificados por los números CUSIP 74514LWY9, 74514LXD4, 74514LXE2, 74514LXA0,
+74514LXB8, 74514LXF9, 74514LWZ6, 74514LXC6, 74514LXG7 y 74514LWX1, y que fue
+suscrita por Morgan Stanley, Barclays Capital, BMO Capital Markets, Bank of America
+Merrill Lynch, Citi, Goldman Sachs & Co., Jefferies & Company, J.P. Morgan, Ramírez &
+
+Co., Inc., Raymond James, RBC Capital Markets, UBS Financial Services Incorporated of
+Puerto Rico, Wells Fargo Securities, BBVAPR MSD, FirstBank Puerto Rico Securities,
+Oriental Financial Services, Popular Securities, Santander Securities y VAB Financial;
+
+(15) la Serie D de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 12 de julio de 2011 por la cantidad de cincuenta y dos millones ciento noventa
+mil (52,190,000) dólares en principal en bonos en serie identificados por los números CUSIP
+74514LYX9, 74514LYY7, 74514LYZ4, 74514LZA8, 74514LB6, 74514LZC4, 74514LZH3,
+74514LZF7, 74514LZD2, 74514LZJ9, 74514LZG5 y 74514LZE0, y que fue suscrita por J.P.
+Morgan, Barclays Capital, BMO Capital Markets, Bank of America Merrill Lynch, Citi,
+Goldman Sachs & Co., Jefferies & Company, Morgan Stanley, Ramírez & Co., Inc., Raymond
+James, RBC Capital Markets, UBS Financial Services Incorporated of Puerto Rico, Wells
+Fargo Securities, BBVAPR MSD, FirstBank Puerto Rico Securities, Oriental Financial
+Services, Popular Securities, Santander Securities, Scotia MSD y VAB Financial;
+
+(16) la Serie E de los Public Improvement Bonds emitida por el Gobierno de Puerto
+Rico el 12 de julio de 2011 por la cantidad de doscientos cuarenta y cinco millones novecientos
+quince mil (245,915,000) dólares en principal en bonos en serie identificados por los números
+CUSIP 74514LZK6, 74514LZL4, 74514LZM2, 74514LZN0, 74514LZP5 y 74514LZQ3, y
+que fue suscrita por J.P. Morgan, Barclays Capital, BMO Capital Markets, Bank of America
+Merrill Lynch, Citi, Goldman Sachs & Co., Jefferies & Company, Morgan Stanley, Ramírez &
+Co., Inc., Raymond James, RBC Capital Markets, UBS Financial Services Incorporated of
+Puerto Rico, Wells Fargo Securities, BBVAPR MSD, FirstBank Puerto Rico Securities,
+Oriental Financial Services, Popular Securities, Santander Securities, Scotia MSD y VAB
+Financial;
+
+(17) la Serie A de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 17 de septiembre de 2009 por la cantidad de tres millones cuatrocientos
+veinticinco mil (3,425,000) dólares en principal de bonos a plazo identificados por el número
+CUSIP 74514LVV6, y que fue suscrita por Morgan Stanley, JP Morgan, Barclays Capital,
+Goldman Sachs & Co., Merrill Lynch, Ramírez & Co., Inc., Popular Securities, Santander
+Securities y UBS Financial Services of Puerto Rico;
+
+(18) la Serie 2007 A-4 de los Public Improvement Refunding Bonds emitida por el
+Gobierno de Puerto Rico el 17 de septiembre de 2009 por la cantidad de noventa y tres millones
+ochocientos treinta y cinco mil (93,835,000) dólares en principal de bonos en serie
+identificados por los números CUSIP 74514LVT1 y 74514LVU8, y que fue suscrita por
+Morgan Stanley y JP Morgan;
+
+(19) la Serie B de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 17 de noviembre de 2009 por la cantidad de trescientos setenta y dos millones
+seiscientos ochenta y cinco mil (372,685,000) dólares en principal de bonos a plazo
+identificados por los números CUSIP 74514LVX2, 74514LVY0, 74514LVZ7 y 74514LVW4,
+y que fue suscrita por Morgan Stanley, JP Morgan, Barclays Capital, Goldman Sachs, Merrill
+Lynch, Ramírez & Co., Inc., Popular Securities, Santander Securities y UBS Financial
+Services Incorporated of Puerto Rico;
+
+(20) la Serie C de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 16 de diciembre de 2009 por la cantidad de doscientos diez millones
+doscientos cincuenta mil (210,250,000) dólares en principal de bonos a plazo identificados por
+
+el número CUSIP 74514LWA1, y que fue suscrita por Morgan Stanley, Citi, JP Morgan,
+Barclays Capital, Goldman Sachs & Co., Merrill Lynch & Co., Ramírez & Co., Inc., UBS
+Financial Services Incorporated of Puerto Rico, FirstBank Puerto Rico Securities, Popular
+Securities y Santander Securities; y
+
+(21) la Serie A de los Public Improvement Refunding Bonds emitida por el Gobierno
+de Puerto Rico el 17 de febrero de 2011 por la cantidad de trescientos cincuenta y seis millones
+quinientos veinte mil (356,520,000) dólares en principal de bonos en serie identificados por
+los números CUSIP 74514LWN3, 74514LWJ2, 74514LWP8, 74514LWK9, 74514LWL7,
+74514LWM5, 74514LWQ6, 74514LWT0, 74514LWR4 y 74514LWS2, y que fue suscrita por
+Barclays Capital, Jefferies & Company, Bank of America Merrill Lynch, Citi, Goldman Sachs
+& Co., J.P. Morgan, Morgan Stanley, Ramírez & Co., Inc., Raymond James, RBC Capital
+Markets, UBS Financial Services Incorporated of Puerto Rico, Wells Fargo Securities,
+BBVAPR MSD, FirstBank Puerto Rico Securities, Oriental Financial Services, Popular
+Securities y Santander Securities;
+(i) Bonos No Impugnados: colectivamente, todas las emisiones de bonos realizadas por el
+Gobierno de Puerto Rico cuyas garantías jurídicas, cuantías garantizadas, fuentes de pago
+comprometidas o autorizaciones legales no hayan sido retadas ante el Tribunal de Distrito de los
+Estados Unidos para el Distrito de Puerto Rico o ante el Tribunal General de Justicia por parte del
+Gobierno de Puerto Rico, la JSAF, los comités oficiales de acreedores y retirados, cualesquiera
+otras Partes Interesadas, según dicho término es definido en el Código de Quiebras de los Estados
+Unidos, o personas con legitimación activa para intervenir mediante la presentación de petición de
+quiebra, memorando de derecho, moción, demanda, o procedimiento adversarial al amparo de
+algún caso presentado y pendiente de resolución final bajo del Título III de PROMESA; y que aún
+estén pendientes de pago.
+(j) Cargo Administrativo: cargo que podrá establecer y cobrar la Junta de Retiro, o su
+designado(a), y que deberán pagar el Gobierno, la Rama Judicial, la Rama Legislativa, las
+Corporaciones Públicas y aquellas otras entidades consideradas patrono bajo los Sistemas de
+Retiro de los Empleados del Gobierno de Puerto Rico y el Sistema de Retiro para Maestros de
+conformidad con esta Ley para financiar las operaciones del Nuevo Plan de Aportaciones
+Definidas y/o la Cuenta para el Pago de las Pensiones Acumuladas; excepto los Municipios.
+(k) Cargo Pay-Go: cargo que establecerá e impondrá la AAFAF y que deberán pagar el Gobierno,
+los Municipios, la Rama Judicial, la Rama Legislativa, las Corporaciones Públicas y aquellas otras
+entidades consideradas patrono bajo los Sistemas de Retiro de los Empleados del Gobierno de
+Puerto Rico y el Sistema de Retiro para Maestros de conformidad al Capítulo 2 de esta Ley. Este
+cargo será cobrado por el(la) Secretario(a) de Hacienda o su designado(a), de acuerdo a lo
 establecido en esta Ley.
-(h) Código: la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas para un
-Nuevo Puerto Rico”.
-(i) Cuenta de Aportaciones Definidas: cuenta en fideicomiso, separado de los activos generales
+(l) Código: la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas para
+un Nuevo Puerto Rico”.
+(m)Código de Quiebras: se refiere al Título 11 del Código de los Estados Unidos, el cual dispone
+sobre los mecanismos de composición o ajustes de deudas para individuos, corporaciones y
+entidades gubernamentales.
+(n) Coeficiente de Financiación Adecuada: es la proporción, equivalente a 1.2, de recursos
+propios totales del Fideicomiso para la Administración Conjunta de los Sistemas de Retiro relativo
+a sus obligaciones totales, según determinados anualmente mediante estudio actuarial
+
+independiente basado en el método y la valoración agregada del costo y la financiación actuarial
+utilizados por la Oficina del Contralor del Estado de Nueva York para la administración de los
+sistemas de retiro gubernamentales de ese estado, para alcanzar un nivel adecuado de financiación
+de las pensiones.
+(o) Cuenta de Aportaciones Definidas: cuenta en fideicomiso, separado de los activos generales
 y cuentas del Gobierno, que se creará a partir del 1 de julio de 2017 a nombre de cada Participante,
 conforme a lo establecido en el Capítulo 3 de esta Ley.
-
-(j) Cuenta para el Pago de las Pensiones Acumuladas: cuenta en fideicomiso, separado de los
+(p) Cuenta para el Pago de las Pensiones Acumuladas: cuenta en fideicomiso, separado de los
 activos generales y cuentas del Gobierno, designada para pagar las Pensiones Acumuladas por el
 Sistema de Retiro de los Empleados del Gobierno de Puerto Rico, el Sistema de Retiro para
 Maestros y el Sistema de Retiro para la Judicatura bajo el esquema de “pay as you go”, según
 establecido en el Capítulo 2 de esta Ley. Esta cuenta, en fideicomiso, estará centralizada y
 segregada de los activos generales y cuentas del Gobierno, a cargo del Departamento de Hacienda
 y se dedicará única y exclusivamente a los fines dispuestos en esta Ley, y sujeto los términos y
-condiciones establecidos en ésta.
-(k) Empresa o Corporación Pública: toda instrumentalidad gubernamental del Gobierno de
+condiciones establecidos en esta.
+(q) CUSIP: se refiere al Comité de Procedimientos Uniformes de Identificación de Valores
+(Committee on Uniform Securities Identification Procedures), cuyo sistema de numeración
+permite la identificación única de todas las acciones y los bonos registrados en los mercados de
+capital de los Estados Unidos y Canadá, y se utiliza para crear una distinción concreta entre los
+valores que se negocian en los mercados públicos. El Comité de Procedimientos Uniformes de
+Identificación de Valores (CUSIP) supervisa todo el sistema de numeración CUSIP.
+(r) Empresa o Corporación Pública: toda instrumentalidad gubernamental del Gobierno de
 Puerto Rico que haya sido creada o que en el futuro se creare. No incluirá, sin embargo, aquellas
-empresas subsidiarias de instrumentalidades gubernamentales cuyos empleados, a juicio de la
-Junta de Retiro, no tuvieran una clara relación de empleado y patrono con el Gobierno de Puerto
-Rico. Cualquier funcionario o empleado que fuere Participante en los Sistemas de Retiro y pasare
-o hubiere pasado a ser funcionario o empleado de una empresa subsidiaria de cualquier empresa o
-corporación pública sin que haya interrupción en el servicio, continuará gozando de los mismos
-derechos y privilegios como Participante, aunque dicha empresa subsidiaria no esté cubierta por
-los tres Sistemas de Retiro.
-(l) Entidad Administradora: persona o entidad jurídica seleccionada por la Junta de Retiro para
+empresas subsidiarias de instrumentalidades gubernamentales cuyos empleados(as), a juicio de la
+Junta de Retiro, no tuvieran una clara relación de empleado(a) y patrono con el Gobierno de Puerto
+Rico. Cualquier funcionario(a) o empleado(a) que fuere Participante en los Sistemas de Retiro y
+pasare o hubiere pasado a ser funcionario(a) o empleado(a) de una empresa subsidiaria de cualquier
+empresa o corporación pública sin que haya interrupción en el servicio, continuará gozando de los
+mismos derechos y privilegios como Participante, aunque dicha empresa subsidiaria no esté
+cubierta por los tres Sistemas de Retiro.
+(s) Entidad Administradora: persona o entidad jurídica seleccionada por la Junta de Retiro para
 administrar la Cuenta para el Pago de las Pensiones Acumuladas y/o el Nuevo Plan de
 Aportaciones Definidas. La Entidad Administradora deberá ser una empresa reconocida, con al
 menos diez (10) años de experiencia en la administración de planes de retiro, que goce de buena
@@ -706,48 +1108,149 @@ reputación en la industria financiera y que garantice al Gobierno contractualme
 generar un ahorro de al menos veinticinco por ciento (25 %) de los gastos operacionales actuales
 incurridos en operar los Sistemas de Retiro. Ello, no descarta que el Gobierno o alguna de sus
 instrumentalidades asuma y ejerza las funciones de la Entidad Administradora, de entenderse
-necesario y apropiado, siempre tomando en consideración los mejores intereses de los
-Participantes, Retirados y Beneficiarios y la protección y garantía del balance de sus Aportaciones
-Individuales.
-(m) Gobierno de Puerto Rico o Gobierno: el Gobierno de Puerto Rico y todos sus
-departamentos, divisiones, negociados, oficinas, agencias y dependencias, para fines de esta
-definición, incluye el Departamento de Educación de Puerto Rico. Para fines de esta Ley, este
-término incluye otras entidades gubernamentales o no gubernamentales, cuyos empleados cotizan
-actualmente en los Sistemas de Retiro.
-(n) Junta de Retiro: junta creada al amparo de las disposiciones del Capítulo 4 de esta Ley.
-(o) Maestro: profesional que enseña en los salones de clase, los Directores de escuela y demás
-denominaciones y categoría de maestros que existan o puedan existir dentro de la nomenclatura
-del Departamento de Educación del Gobierno de Puerto Rico, el Secretario de Educación y
-funcionarios alternos, y aquellos otros empleados o funcionarios que se acojan a los beneficios de
-la Ley 160-2013, de acuerdo con las disposiciones de la misma, siempre que posean un certificado
-válido para trabajar como maestros.
-(p) Nuevo Plan de Aportaciones Definidas: nuevo plan de aportaciones definidas del que
-participarán los Participantes, según establecido en el Capítulo 3 de esta Ley.
-(q) Participantes: empleados activos del Gobierno de Puerto Rico, los Maestros y miembros del
-Sistema de Retiro para Maestros, los empleados de los Municipios, y los empleados de las
+necesario y apropiado, siempre tomando en consideración los mejores intereses de los(as)
+Participantes, Retirados(as) y Beneficiarios(as) y la protección y garantía del balance de sus
+Aportaciones Individuales.
+(t) ERISA: significa la “Ley para la Seguridad de los Ingresos de Retiro de los Empleados” (en
+inglés, “Employee Retirement Income Security Act”) de 1974, incorporada al Título 29 del Código
+de los Estados Unidos.
 
-Corporaciones Públicas, excepto los empleados de la Universidad de Puerto Rico y la Autoridad
-de Energía Eléctrica. Además, incluye a aquellos empleados que pasen o hayan pasado a laborar
-dentro de una Alianza Público Privada y todo aquel miembro del Sistema de Retiro de los
-Empleados del Gobierno de Puerto Rico que haya realizado aportaciones a dicho Sistema y éstas
-no se le hayan reembolsado. Este término incluye a los ex empleados del Gobierno de Puerto Rico
-que se separaron del servicio público y que no se le reembolsaron sus aportaciones y/o cualquier
-beneficio acumulado hasta la fecha de separación.
-(r) Pensión Acumulada: anualidad, beneficio o beneficio definido, al cual el Participante tendría
-derecho al momento de retirarse del servicio a tenor con las aportaciones y reglas aplicables a sus
-respectivos Sistemas de Retiro, computadas hasta el momento en que entre en vigor la presente
-Ley.
-(s) Pensionado: toda persona que reciba una pensión o anualidad de acuerdo con las disposiciones
-de esta Ley o de las que crean los diferentes Sistemas de Retiro.
-(t) Preretirado: toda persona acogida al programa de Preretiro Voluntario creado mediante la Ley
-211-2015, según enmendada, conocida como “Ley del Programa de Preretiro Voluntario”.
-(u) Retribución: recompensa bruta y en efectivo que devenga un empleado. Al computar la
-retribución se excluirá toda bonificación concedida en adición al salario, así como todo pago por
-concepto de horas extraordinarias de trabajo.
-(v) Sistemas de Retiro: el Sistema de Retiro de los Empleados del Gobierno de Puerto Rico según
-establecido por la Ley Núm. 447 de 15 de mayo de 1951, según enmendada, y el Sistema de Retiro
-para Maestros de Puerto Rico, según establecido por la Ley 160-2013.
-(w) Sistema de Retiro para la Judicatura: El Sistema de Retiro para la Judicatura, creado
+(u) Fideicomiso para la Administración Conjunta de los Sistemas de Retiro: en adelante,
+FACSiR, es el nuevo Sistema de Retiro diseñado y promovido en esta Ley, y que administraría un
+nuevo fideicomiso en el que se consolidan los recursos y las obligaciones del Sistema de Retiro de
+los Empleados del Gobierno de Puerto Rico, según establecido por la Ley Núm. 447 de 15 de mayo
+de 1951, según enmendada, en adelante SRE; el Sistema de Retiro para la Judicatura, creado
+mediante la Ley Núm. 12 de 19 de octubre de 1954, según enmendada, en adelante SRJ; y el
+Sistema de Retiro para Maestros de Puerto Rico, según establecido por la Ley 160-2013, en
+adelante SRM, y se centralizan la gestión y los gastos de administración de los mismos, tras la
+confirmación de un Plan de Ajuste viable, justo y equitativo para el Pueblo y para los y las
+Pensionados(as) y Participantes de los Sistemas de Retiro.
+(v) Gobierno de Puerto Rico o Gobierno: el Gobierno de Puerto Rico y todos sus departamentos,
+divisiones, negociados, oficinas, agencias y dependencias, para fines de esta definición, incluye el
+Departamento de Educación de Puerto Rico. Para fines de esta Ley, este término incluye otras
+entidades gubernamentales o no gubernamentales, cuyos empleados(as) cotizan actualmente en
+los Sistemas de Retiro.
+(w) Ingresos del Fideicomiso o Ingresos del FACSiR: incluirán, sin que se entienda como una
+lista exhaustiva o limitación:
+
+(1) la transferencia del cien (100) por ciento del balance depositado en la Cuenta para el
+Pago de las Pensiones Acumuladas, creada por virtud de la Ley 106-2017, según
+enmendada;
+(2) el cien (100) por ciento de las aportaciones individuales de los y las Participantes;
+(3) el cien (100) por ciento de las aportaciones patronales del Gobierno de Puerto Rico;
+(4) el cien (100) por ciento de los ahorros anuales producidos por la descarga, anulación o
+reducción en el Servicio de Deuda Pendiente de Pago de los Bonos Impugnados;
+(5) la restitución del cien (100) por ciento de las aportaciones individuales retenidas a los
+y las Participantes del Programa de Cuentas de Ahorro para el Retiro, creado por virtud del
+Capítulo 3 de la Ley Núm. 447 de 15 de mayo de 1951, y los daños correspondientes a la
+rentabilidad de inversión dejada de devengar tras el incumplimiento del Administrador del
+SRE con el Artículo 3-103 y el Artículo 3-105 del Programa de Cuentas de Ahorro para el
+Retiro y la Ley Núm. 447 de 15 de mayo de 1951, según enmendada;
+(6) el cien (100) por ciento de cualesquiera sentencias judiciales, y los derechos propios y
+del Gobierno de Puerto Rico a procurar y recibir restitución, por daños y perjuicios sufridos
+en el erario público a consecuencia de la impericia, negligencia, temeridad o malicia de los
+bancos suscriptores y sus representantes o consultores(as) profesionales en la emisión,
+compra y venta de Bonos Impugnados;
+(7) el cien (100) por ciento de los réditos por las inversiones y los activos del FACSiR,
+incluyendo los activos de los Sistemas de Retiro que no hayan sido liquidados o
+transferidos a la Cuenta para el Pago de las Pensiones Acumuladas tras la aprobación de la
+Ley 106-2017, según enmendada, cuya titularidad también será transferida, sin liquidar el
+activo, al FACSiR;
+(8) el cien (100) por ciento de las economías netas producidas en la administración del
+FACSiR y sus activos;
+(9) el cien (100) por ciento de cualesquiera otros ingresos propios que pueda generar el
+FACSiR sin arriesgar el Coeficiente de Financiación Adecuada, en cumplimiento con los
+
+deberes fiduciarios dispuesto en la Sección 3.08 de esta Ley, y que sean cónsonos con los
+poderes conferidos al Fideicomiso en ley; y,
+(10) la cantidad mayor entre: (i) el cincuenta (50) por ciento de los ahorros anuales
+producidos por la descarga o reducción en el servicio de deuda de Bonos No Impugnados,
+o (ii) la totalidad de los ahorros anuales que sean necesarios producir en el servicio de
+deuda de Bonos No Impugnados para alcanzar el Coeficiente de Financiación Adecuada
+en un plazo no mayor de quince (15) años, a través de un Plan de Ajuste de Deuda bajo el
+Título III de PROMESA.
+(x) JSAF: la Junta de Supervisión y Administración Financiera, creada al amparo de los Títulos I
+y II de PROMESA.
+(y) Junta de Retiro: junta creada al amparo de las disposiciones del Capítulo 4 de esta Ley.
+(z) “Ley Sarbanes-Oxley”: significa la “Ley Sarbanes-Oxley” de 2002, Ley Pública 107-204,
+aprobada por el Gobierno de los Estados Unidos el 30 de julio de 2002.
+(aa) Maestro(a): profesional que enseña en los salones de clase, los(as) Directores(as) de escuela
+y demás denominaciones y categoría de maestros(as) que existan o puedan existir dentro de la
+nomenclatura del Departamento de Educación del Gobierno de Puerto Rico, el(la) Secretario(a) de
+Educación y funcionarios(as) alternos(as), y aquellos(as) otros(as) empleados(as) o
+funcionarios(as) que se acojan a los beneficios de la Ley 160-2013, de acuerdo con las
+disposiciones de la misma, siempre que posean un certificado válido para trabajar como
+maestros(as).
+(bb) Mejores Prácticas de Contabilidad: significa el establecimiento de un sistema de controles
+de contabilidad que sean cónsonos con los principios de contabilidad generalmente aceptados
+(GAAP, por sus siglas en inglés), ERISA y la “Ley Sarbanes-Oxley”. Además significa, sin que
+se entienda como una lista exhaustiva o una limitación: (1) la creación de un equipo de
+auditores(as) internos(as); (2) la publicación trimestral y permanente de un desglose detallado de
+los ingresos, los gastos, las inversiones y su rendimiento, las personas naturales o jurídicas que
+administran los activos o asesoran en la inversión de los activos, y los honorarios y otras tarifas
+devengadas por las personas naturales o jurídicas que administran los activos o asesoran en la
+inversión de los activos; (3) la publicación anual y permanente de estados financieros auditados y
+estudios de valoración actuarial; (4) la publicación trimestral y permanente de un resumen
+estadístico de los(as) Participantes y Pensionados(as), desglosados por grupos de edad, escalas
+salariales o de beneficios, y programas de retiro correspondientes; (5) la realización y publicación
+regular y permanente de auditorías de cumplimiento (compliance audits) y rendimiento
+(performance audits), conforme los estándares de la Oficina de Rendición de Cuentas
+Gubernamental de los Estados Unidos (US GAO, por sus siglas en inglés), también conocido como
+Yellow Book; (6) la traducción al español y al inglés de todos los informes periódicos cuya
+producción es requerida mediante esta Ley; (7) la remisión de copias fieles y exactas, de manera
+regular y permanente, de cualesquiera informes periódicos sean requeridos producir mediante ley,
+reglamento, boletín administrativo, carta circular, principios de contabilidad generalmente
+aceptados, o políticas internas para los sistemas de retiro en Puerto Rico o de conformidad a
+normas del Gobierno de los Estados Unidos de América, a la Asamblea Legislativa y a las
+comisiones legislativas que tengan jurisdicción sobre los Sistemas de Retiro y el Presupuesto del
+Gobierno de Puerto Rico; y, (8) la adopción y publicación de políticas de inversión.
+
+(cc) Nuevo Plan de Aportaciones Definidas: nuevo plan de aportaciones definidas del que
+participarán los(as) Participantes, según establecido en el Capítulo 3 de esta Ley.
+(dd) Participantes: empleados(as) activos(as) del Gobierno de Puerto Rico, los(as) Maestros(as)
+e integrantes del Sistema de Retiro para Maestros de Puerto Rico, los(as) empleados(as) de los
+Municipios, los(as) jueces integrantes del Sistema de Retiro de la Judicatura de Puerto Rico, y
+los(as) empleados(as) de las Corporaciones Públicas, excepto los(as) empleados(as) de la
+Universidad de Puerto Rico y la Autoridad de Energía Eléctrica. Además, incluye a aquellos(as)
+empleados(as) acogidos(as) a las disposiciones de la Ley 211-2015, según enmendada, conocida
+como “Ley del Programa de Preretiro Voluntario”, y los(as) que pasen o hayan pasado a laborar
+dentro de una Alianza Público Privada y todo aquel integrante del Sistema de Retiro de los
+Empleados del Gobierno de Puerto Rico que haya realizado aportaciones a dicho Sistema y estas
+no se le hayan reembolsado. Este término incluye a los(as) exempleados(as) del Gobierno de
+Puerto Rico que se separaron del servicio público y que no se le reembolsaron sus aportaciones
+y/o cualquier beneficio acumulado hasta la fecha de separación.
+(ee) Pensión Acumulada: anualidad, beneficio o beneficio definido, al cual el(la) Participante
+tendría derecho al momento de retirarse del servicio a tenor con las aportaciones y reglas aplicables
+a sus respectivos Sistemas de Retiro, computadas hasta el momento en que entre en vigor la
+presente Ley.
+(ff) Pensionado(a): toda persona que reciba una pensión o anualidad de acuerdo con las
+disposiciones de esta Ley o de las que crean los diferentes Sistemas de Retiro.
+(gg) Plan de Ajuste: plan propuesto por la JSAF para la reducción de las deudas del Gobierno de
+Puerto Rico a través del Título III de PROMESA, conforme la Sección 312 de PROMESA.
+(hh) Preretirado(a): toda persona acogida al programa de Preretiro Voluntario creado mediante
+la Ley 211-2015, según enmendada, conocida como “Ley del Programa de Preretiro Voluntario”.
+(ii) PROMESA: la Ley Pública 114-187, también conocida como “Ley de Supervisión,
+Administración y Estabilidad Económica de Puerto Rico”, aprobada por el Gobierno de los
+Estados Unidos de América.
+(jj) Quiebra: El proceso de reestructuración de deuda al que la JSAF acogió al Gobierno de Puerto
+Rico el 3 de mayo de 2017, ante el Tribunal de Distrito de Estados Unidos para el Distrito de
+Puerto Rico, al amparo del Título III de PROMESA.
+(kk) Retribución: recompensa bruta y en efectivo que devenga un(a) empleado(a). Al computar
+la retribución se excluirá toda bonificación concedida en adición al salario, así como todo pago
+por concepto de horas extraordinarias de trabajo.
+(ll) Servicio de Deuda Pendiente de Pago de los Bonos Impugnados: es el costo de
+amortización, incluyendo el pago de intereses y la porción correspondiente del principal, o las
+transferencias anuales de fondos públicos que deben ser realizadas por el Gobierno de Puerto Rico
+en cumplimiento con las emisiones de bonos que aún no se hubieren madurado, vencido,
+cancelado, intercambiado, refinanciado o reestructurado desde la fecha de vigencia de la Sección
+405 de PROMESA, o en la fecha de efectividad de la Sección 362 del Código de Quiebras de los
+Estados Unidos según aplicable a Puerto Rico mediante la Sección 301(a) de PROMESA, y hasta
+las respectivas fechas de vencimiento de cada emisión de bonos.
+(mm) Sistemas de Retiro: el Sistema de Retiro de los Empleados del Gobierno de Puerto Rico
+según establecido por la Ley Núm. 447 de 15 de mayo de 1951, según enmendada, y el Sistema
+de Retiro para Maestros de Puerto Rico, según establecido por la Ley 160-2013.
+
+(nn) Sistema de Retiro para la Judicatura: El Sistema de Retiro para la Judicatura, creado
 mediante la Ley Núm. 12 de 19 de octubre de 1954, según enmendada, conocida como “Ley de
 Retiro de la Judicatura”.
 
@@ -763,16 +1266,17 @@ pago de las Pensiones Acumuladas por los Sistemas de Retiro, incluyendo el Siste
 para la Judicatura, al momento en que entre en vigor la presente Ley. A partir del 1 de julio de
 2017, los pagos de las Pensiones Acumuladas de los tres Sistemas de Retiro se deben desembolsar
 de los fondos depositados en dicha cuenta, la cual se debe nutrir de las siguientes fuentes:
+
 (a) El producto neto líquido de las liquidaciones de los activos de los Sistemas de Retiro,
 incluyendo el Sistema de Retiro para la Judicatura, conforme a la Resolución Conjunta de la
 Cámara 188-2017, según aprobada conforme a PROMESA, excepto los fondos segregados del
 Programa de Aportaciones Definidas del Sistema de Retiro para Maestros establecido mediante la
 Ley 160-2013, según enmendada, y el edificio sede del Sistema de Retiro para Maestros, conocido
-
 como el Edificio Capital Center, Torre Norte, ubicado en Hato Rey, Puerto Rico, el cual no se
 tendrá que liquidar, de conformidad con las obligaciones actuales de los Sistemas de Retiro;
-(b) El Cargo “Pay-Go” que determine e imponga la AAFAF al Gobierno, los Municipios, la Rama
-Legislativa, la Administración de Tribunales, las Corporaciones Públicas y otras entidades
+
+(b) El Cargo “Pay-Go” que determine e imponga la AAFAF al Gobierno, los Municipios, la
+Rama Legislativa, la Administración de Tribunales, las Corporaciones Públicas y otras entidades
 cubiertas. Este cargo será equivalente a la cantidad en efecto pagada a los Pensionados y
 Beneficiarios provenientes de cada entidad cubierta. El Secretario de Hacienda o la persona o
 entidad que éste designe estará autorizado a cobrar el Cargo “Pay-Go”. En el caso de los
@@ -782,24 +1286,27 @@ patrono, el desembolso de los beneficios de todos los Pensionados y Beneficiario
 garantizados por el Fondo General a través del esquema “pay as you go”, subsistiendo la
 responsabilidad de las entidades de remitir el pago de dicho Cargo en cumplimiento con sus
 obligaciones bajo esta Ley;
+
 (c) Las asignaciones en el presupuesto de gastos del Gobierno de Puerto Rico, las asignaciones
 especiales para financiar las deficiencias para el pago de las pensiones y las leyes especiales
 aprobadas a estos fines;
-(d) Las donaciones, legados y cualquier otra aportación que cualquier entidad, pública o privada,
-haga a esta cuenta en virtud de cualquier otra ley;
-(e) Fondos provenientes del veinticinco por ciento (25 %) del pago inicial o pagos periódicos de
-contratos de Alianza Público Privada, según establecido en el inciso (e) del Artículo 17 de la Ley
-29-2009, según enmendada, conocida como la “Ley de Alianzas Público Privadas”, según se
-determine de tiempo en tiempo; y
-(f) Otros fondos e ingresos que la Asamblea Legislativa destine para estos propósitos.
 
+(d) Las donaciones, legados y cualquier otra aportación que cualquier entidad, pública o
+privada, haga a esta cuenta en virtud de cualquier otra ley;
+
+(e) Fondos provenientes del veinticinco por ciento (25 %) del pago inicial o pagos periódicos
+de contratos de Alianza Público Privada, según establecido en el inciso (e) del Artículo 17 de la
+
+Ley 29-2009, según enmendada, conocida como la “Ley de Alianzas Público Privadas”, según se
+determine de tiempo en tiempo; y
+
+(f) Otros fondos e ingresos que la Asamblea Legislativa destine para estos propósitos.
 La Oficina de Gerencia y Presupuesto podrá retener cualquiera de las asignaciones a las
 agencias del Gobierno de Puerto Rico, las cantidades necesarias para el pago del Cargo “Pay-Go”,
 cuando determine que esta retención es necesaria para asegurar el cumplimiento con esta
 obligación por parte de las entidades cubiertas. Además, cada entidad gubernamental deberá
 consignar cada año en su presupuesto general de gastos los fondos necesarios para el pago del
 Cargo “Pay-Go”.
-
 En el caso de Participantes, Beneficiarios o Pensionados cuyo patrono deje o haya dejado de
 existir, aquéllos que pasen o hayan pasado a una Alianza Público Privada y aquellos cuyo patrono,
 por alguna razón, no pagare el Cargo “Pay-Go”, sus pensiones, al igual que todos los pensionados
@@ -815,7 +1322,6 @@ la presente Ley. Detallará, sin que esto se entienda como una limitación, el b
 al que tiene derecho el Participante, el historial de empleo y las aportaciones realizadas, de acuerdo
 a cada ley de retiro aplicable en la cual cotizó el Participante, Beneficiario o Pensionado. De
 acuerdo a lo contenido en el registro, se emitirán los pagos correspondientes de las Pensiones
-
 Acumuladas a las que tienen derecho, conforme a los términos de pago aplicables hasta el
 momento en que entre en vigor la presente Ley y de acuerdo a los Sistemas de Retiro a los que
 pertenezcan cada uno de los Participantes, Beneficiarios o Pensionados. No obstante, lo relativo al
@@ -836,6 +1342,7 @@ cada uno por los tres Sistemas de Retiro al momento en que entre en vigor la pre
 los términos de pago de la misma. Los tres Sistemas de Retiro deberán tomar todas las medidas
 necesarias para garantizar que el registro contenga información fiel y exacta respecto a cada
 Participante, Beneficiario y Pensionado.
+
 3. Una vez se produzca el registro, se le notificará a cada Participante, Beneficiario y
 Pensionado el contenido del mismo utilizando un método certero, eficaz e idóneo (podrá incluir
 una notificación por correo postal, accesibilidad a la información a través de un portal en la
@@ -861,7 +1368,6 @@ que el término de cuarenta y cinco (45) días no discurrirá mientras esté pen
 de evidencia fehaciente ante una entidad gubernamental y ésta no sea producida o se certifique
 que ésta no existe o no está disponible. Los Administradores de los Sistemas de Retiro deberán
 analizar la evidencia presentada y notificar al Participante su decisión respecto al asunto, por
-
 escrito. Si un Participante, Beneficiario o Pensionado no le presenta a los Administradores de
 los Sistemas de Retiro evidencia fehaciente de que la información contenida en el registro es
 incorrecta dentro del término provisto en este inciso, se entenderá que dicha información es
@@ -881,6 +1387,7 @@ días. De no presentarse la apelación, la determinación advendrá final y firm
 sobre cualquier apelación presentada por un Participante, Beneficiario o Pensionado. En la
 eventualidad de que la Junta no se exprese al respecto en dicho periodo o si un Participante,
 Beneficiario o Pensionado queda insatisfecho con la determinación final de la Junta de Retiro,
+
 podrá presentar un recurso de revisión judicial ante el Tribunal de Apelaciones conforme el
 Reglamento del Tribunal de Apelaciones para la revisión de decisiones administrativas.
 (c) Nada de lo dispuesto en este Artículo deberá entenderse como que interfiere de forma alguna
@@ -905,7 +1412,6 @@ Artículo 2.4. — Pensiones Acumuladas. (3 L.P.R.A. § 9544)
 (a) Al entrar en vigor esta Ley, se preservarán y garantizarán por el Gobierno los beneficios de las
 Pensiones Acumuladas de los Participantes de los Sistemas de Retiro que comenzaron a trabajar
 antes de entrar en vigor la presente Ley.
-
 (b) Aquellos Participantes que al momento de entrar en vigor la presente Ley tengan derecho a
 retirarse y recibir algún tipo de pensión y/o anualidad bajo las disposiciones aplicables a sus
 respectivos Sistemas de Retiro, podrán retirarse en cualquier fecha posterior y tendrán derecho a
@@ -925,6 +1431,7 @@ recursos fiscales lo permitan, conforme al Plan Fiscal Certificado.
 (d) A partir del 1 de julio de 2017, el Participante no hará aportaciones individuales ni pagos a la
 Cuenta para el Pago de las Pensiones Acumuladas, ni aportaciones adicionales a sus respectivos
 Sistemas de Retiro.
+
 (e) A partir del 1 de julio de 2017, el Gobierno de Puerto Rico, las Corporaciones Públicas, los
 Municipios, la Rama Legislativa, la Rama Judicial y otras entidades cubiertas no vendrán
 requeridas a realizar aportaciones patronales, incluyendo la Aportación Adicional Uniforme y la
@@ -950,7 +1457,6 @@ del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto Rico”,
 cotizando conforme a las disposiciones del referido estatuto. Las Pensiones Acumuladas de dichos
 maestros y miembros del Sistema de Retiro para Maestros serán las que se computen a base de los
 términos y condiciones dispuestos en dicha Ley. Del mismo modo, se dispone que las Pensiones
-
 Acumuladas de los jueces que se encuentran cotizando y aquellos de nuevo ingreso al Sistema de
 Retiro para la Judicatura que sean nombrados luego de la vigencia de esta Ley, se continuarán
 computando conforme a las disposiciones de la Ley Núm. 12 de 19 de octubre de 1954, según
@@ -995,7 +1501,6 @@ aprobación de la presente Ley.
 (3) La participación en el Nuevo Plan de Aportaciones Definidas será opcional para el
 Gobernador de Puerto Rico, para todos los Secretarios de Gobierno, Jefes de Agencia e
 Instrumentalidades Públicas, los ayudantes y asesores del Gobernador, los miembros de
-
 Comisiones y Juntas nombrados por el Gobernador, los miembros de la Asamblea Legislativa,
 los empleados y funcionarios de la Asamblea Legislativa, de la Oficina de Servicios
 Legislativos y de la Superintendencia del Capitolio y para el Contralor de Puerto Rico.
@@ -1040,7 +1545,6 @@ autoridad y facultad para recaudar y depositar en un fondo de fideicomiso, que n
 las disposiciones de la Ley 219-2012, según enmendada, conocida como la “Ley de Fideicomisos”,
 que será separado de los activos generales y cuentas del Gobierno, bajo su custodia las
 Aportaciones Individuales de los Participantes. Una vez comience a ofrecer sus servicios la
-
 Entidad Administradora, el Secretario de Hacienda le transferirá los fondos de las Aportaciones
 Individuales para ser depositados en las Cuentas de Aportaciones Definidas de cada Participante.
 La Entidad Administradora establecerá para tales fines un fideicomiso, que no estará sujeto a las
@@ -1086,7 +1590,6 @@ siguientes obligaciones:
 Nuevo Plan de Aportaciones Definidas deberá deducir del salario del Participante las aportaciones
 que se disponen en el Artículo 3.4 de esta Ley y transferirlas de inmediato al Nuevo Plan de
 Aportaciones Definidas para ser depositadas en la Cuenta de Aportación Definida. Se autoriza al
-
 Secretario de Hacienda o a cualquier oficial pagador del patrono a realizar los descuentos, aunque
 el salario que hubiere que pagarse al Participante como resultado de estos descuentos quede
 reducido a menos de cualquier mínimo prescrito por ley. La Junta de Retiro establecerá la forma
@@ -1103,6 +1606,7 @@ acompañado por una certificación oficial de deuda:
 i. A los patronos deudores, la transferencia de las Aportaciones Adeudadas.
 ii. Al Secretario de Hacienda, que realice cualquier compensación y/o ajuste entre las
 cuentas, obligaciones y anticipos que Hacienda debe remitir al patrono deudor, y transfiera
+
 las cantidades de las Aportaciones Adeudadas al Nuevo Plan de Aportaciones Definidas
 y/o a la Cuenta para el Pago de las Pensiones Acumuladas, según corresponda.
 iii. Al Centro de Recaudación de Ingresos Municipales (CRIM), que remese, dentro de los
@@ -1133,7 +1637,6 @@ cubierta, a sabiendas, y sin causa justificada, dejare de hacer los pagos corres
 Nuevo Plan de Aportaciones Definidas y/o a la Cuenta para el Pago de las Pensiones
 Acumuladas, incurrirá en delito menos grave y se le impondrá una pena de reclusión de seis
 (6) meses o pena de multa de cinco mil dólares ($5,000) o ambas penas, a discreción del
-
 Tribunal. Dicha multa la pagará el Titular, Jefe de Agencia o cualquier funcionario con
 responsabilidad, Empresa Pública o Municipio con su propio pecunio. El Gobierno de Puerto
 Rico y sus instrumentalidades no le brindarán representación legal al funcionario en el
@@ -1148,6 +1651,7 @@ vigencia de esta Ley, se instará, sin espacio a discreción, una acción de cob
 contra el Titular o Jefe de Agencia, Director de Presupuesto o Finanzas o cualquier funcionario
 con responsabilidad que haya dejado de remitir dichos pagos. El Gobierno de Puerto Rico y
 sus instrumentalidades no le brindarán representación legal al funcionario en estos
+
 procedimientos. Esta disposición tendrá supremacía sobre cualquier otro estatuto. Las
 disposiciones de este inciso no se entenderán como que excluyen o liberan al Gobierno, las
 Corporaciones Públicas, los Municipios u otras entidades cubiertas de su responsabilidad y
@@ -1178,7 +1682,6 @@ adicionales o extraordinarios, según determine la Junta de Retiro, asegurándos
 mismos sean razonables. Se le deberá proveer a los Participantes periódicamente, y por lo
 menos una vez al año, informes de la actividad de su Cuenta de Aportaciones Definidas, sea
 en papel o en formato accesible en un portal de internet del Gobierno.
-
 (3) Las transferencias de balances del Programa de Aportaciones Definidas del Sistema de
 Retiro para Maestros acumulados desde el 1 de agosto de 2014, según aplicables.
 (4) Los balances segregados a partir del 1 de julio de 2017, conforme las Resoluciones
@@ -1237,6 +1740,7 @@ en el Gobierno de Puerto Rico, o su representante;
 activo del Departamento de Educación, designado por el Gobernador por un término de cinco
 (5) años, quien ejercerá sus funciones hasta que se nombre un sucesor y éste tome posesión del
 cargo;
+
 6. Un (1) representante de las corporaciones públicas, designado por el Gobernador por un
 término de cinco (5) años, quien ejercerá sus funciones hasta que se nombre un sucesor y éste
 tome posesión del cargo;
@@ -1261,7 +1765,6 @@ servirán ad honorem.
 del Tribunal Supremo de Puerto Rico deberán contar con conocimiento y experiencia en la
 administración y funcionamiento de sistemas financieros o en la administración de recursos
 humanos y deberán gozar de buena reputación moral.
-
 (c) Siete (7) miembros de la Junta de Retiro constituirán quórum para resolver cualquier asunto
 ante su consideración y toda resolución adoptada por el mismo deberá ser aprobada por mayoría
 de los presentes. Los miembros podrán asistir a dichas reuniones mediante mecanismos de
@@ -1282,6 +1785,7 @@ A los fines de llevar a cabo los deberes que dispone esta Ley, la Junta de Retir
 siguientes poderes, deberes y facultades:
 (a) Fungir como el máximo ente rector de los Sistemas de Retiro. A esos fines, la Junta tendrá y
 ejercerá todos los poderes, deberes y facultades conferidos a las Juntas de Síndicos de los Sistemas
+
 de Retiro. Al entrar en vigor esta Ley, estos poderes y facultades se transferirán automática y
 permanentemente a la Junta de Retiro. Consecuentemente, las Juntas de Síndicos de los Sistemas
 de Retiro quedarán disueltas al entrar en vigor esta Ley. Cualquier referencia a las Juntas de
@@ -1306,7 +1810,6 @@ Administradoras. Todas las disposiciones y reglamentos adoptados por los Adminis
 Sistemas de Retiro continuarán en vigor luego de la aprobación de esta Ley hasta que estos sean
 enmendados o modificados por las Entidades Administradoras o la Junta de Retiro. Todo lo
 anterior estará sujeto a las disposiciones del Capítulo 7 de esta Ley.
-
 (c) Adoptar todas las reglas, reglamentos, normas y procedimientos para su organización y
 funcionamiento; y para la implementación de esta Ley.
 (d) Cobrar las deducciones adicionales a las Aportaciones Individuales de los Participantes hasta
@@ -1327,6 +1830,7 @@ económica y fiscal del Gobierno de Puerto Rico.
 (h) Nombrar aquellas comisiones, juntas y comités que estime necesarios para el mejor logro de
 los objetivos de esta Ley.
 (i) Demandar y ser demandado, incluso a nombre de los Sistemas de Retiro.
+
 (j) Llevar a cabo todos los poderes necesarios para cumplir con esta Ley y con los reglamentos
 que se adopten conforme a la misma.
 
@@ -1348,7 +1852,6 @@ fecha se podrá prorrogar por un término razonable de ser necesario, mediante r
 AAFAF. A partir de esa fecha, todos los poderes, deberes y facultades de los Administradores de
 los Sistemas de Retiro se transferirán permanentemente a las Entidades Administradoras, al
 Director Ejecutivo de la Junta de Retiro o la persona que la Junta de Retiro determine.
-
 (c) Los Administradores de los Sistemas de Retiro deberán realizar todas las gestiones necesarias
 para la liquidación de sus activos y transferencia al Fondo General y/o la Cuenta para el Pago de
 las Pensiones Acumuladas, según aplicable, excepto el edificio sede del Sistema de Retiro para
@@ -1369,6 +1872,7 @@ ante los cambios propuestos.
 (d) La Junta de Retiro, en coordinación y con la asistencia y recursos de los Administradores de
 los Sistemas de Retiro, deberán formular e implementar una campaña de educación dirigida a los
 Participantes, Pensionados y Beneficiarios respecto a las disposiciones de esta Ley.
+
 (e) Los Administradores de los Sistema de Retiro, al igual que los empleados de los Sistemas de
 Retiro, continuarán ejerciendo sus funciones durante el periodo de transición.
 
@@ -1395,370 +1899,38 @@ de los Sistemas de Retiro.
 
 CAPÍTULO 6 – CLÁUSULAS ENMENDATORIAS
 
-Artículo 6.1 — Se enmienda el Artículo 2 de la Ley Núm. 12 de 19 de octubre de 1954, según
-enmendada, conocida como “Ley de Retiro de la Judicatura”, para que lea como sigue:
+Artículo 6.1 — Omitido. [Nota: Enmienda el Artículo 2 de la Ley Núm. 12 de 19 de octubre de 1954, según
 
-“Artículo 2. – Definiciones.
+enmendada, conocida como “Ley de Retiro de la Judicatura”]
 
-Los términos o frases según se usan en esta Ley tendrán los significados que a
-continuación se expresan, salvo cuando el contexto indique claramente otro significado:
-(1) Administrador – Significará la persona o la entidad que la Junta de Retiro, creada mediante
-la “Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo Plan de
-Aportaciones Definidas Para los Servidores Públicos”, designe para ejercer las funciones de
-Administrador del Sistema.
-…
-(9) Junta – Significará la Junta de Retiro, creada mediante la “Ley para Garantizar el Pago a
-Nuestros Pensionados y Establecer un Nuevo Plan de Aportaciones Definidas Para los
-Servidores Públicos”.
+Artículo 6.2. – Omitido. [Nota: Enmienda el Artículo 1-104 de la Ley Núm. 447 del 15 de mayo de 1951, según
 
-…”
+enmendada]
 
-Artículo 6.2 – Se enmienda el Artículo 1-1.04 de la Ley Núm. 447 del 15 de mayo de 1951, según
-enmendada, para que lea como sigue:
+Artículo 6.3 — Omitido. [Nota: Enmienda el Artículo 4-101 de la Ley Núm. 447 del 15 de mayo de 1951,
 
-“Artículo 1-1.04. – Definiciones.
-
-Los siguientes términos y frases, según se usan en esta Ley tendrán los significados que
-a continuación se expresan, salvo cuando el contexto indique claramente otro significado:
-1) Junta. – Significará la Junta de Retiro, creada mediante la “Ley para Garantizar el Pago a
-Nuestros Pensionados y Establecer un Nuevo Plan de Aportaciones Definidas Para los
-Servidores Públicos”.
-2) Administrador. – Significará la persona o la entidad que la Junta de Retiro, creada mediante
-la “Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo Plan de
-Aportaciones Definidas Para los Servidores Públicos”, designe para ejercer las funciones de
-Administrador del Sistema.
-…”
-
-Artículo 6.3 — Se enmienda el Artículo 4-101 de la Ley Núm. 447 del 15 de mayo de 1951, según
-enmendada, para que lea como sigue:
-
-“Artículo 4-101. – Administración.
-
-El Sistema creado por esta Ley se considerará un fideicomiso. Cualquier cambio en la
-estructura de beneficios que conlleve un aumento en el importe de la anualidad u otros
-
-beneficios deberá estar sustentado con estudios actuariales previos donde se determine su costo
-y la legislación correspondiente proveerá para su financiamiento.
-
-El Sistema creado por esta Ley se organizará como un organismo del Gobierno de
-Puerto Rico, independiente y separado de otros. La Junta de Retiro no estará sujeta a las
-disposiciones del Plan 3-2011, según enmendado, conocido como “Plan de Reorganización de
-la Administración de Servicios Generales de 2011”, ni de la “Ley Orgánica de la Oficina de
-Gerencia y Presupuesto del Gobierno”, y se regirán por la Ley 8-2017, según enmendada,
-conocida como “Ley para la Administración y Transformación de los Recursos Humanos en
-el Gobierno de Puerto Rico”.
-
-La Junta de Retiro, creada mediante la “Ley para Garantizar el Pago a Nuestros
-Pensionados y Establecer un Nuevo Plan de Aportaciones Definidas para los Servidores
-Públicos”, será responsable de ver que se pongan en vigor las disposiciones de esta Ley.”
+según enmendada]
 
 Artículo 6.4 — Se derogan los incisos 11 y 12 y se renumeran los incisos 13, 14 y 15 como 11,
 12 y 13, respectivamente, del Artículo 4-103 de la Ley Núm. 447 del 15 de mayo de 1951, según
 enmendada.
 
-Artículo 6.5 — Se enmienda el Artículo 1.1 de la Ley 160-2013, según enmendada, conocida
-como “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto Rico”, para
-que lea como sigue:
+Artículo 6.5 — Omitido. [Nota: Enmienda el Artículo 1.1 de la Ley 160-2013, según enmendada, conocida
 
-“Artículo 1.1. – Definiciones.
+como “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto Rico”]
 
-Las siguientes palabras y términos, cuando sean usados o se haga referencia a los
-mismos en esta Ley, tendrán el significado indicado a continuación a menos que del contexto
-surja claramente otro significado. Los tiempos usados en el presente incluyen también el
-futuro, y el género masculino incluye el femenino, salvo en aquellos casos que tal
-interpretación resultase absurda. El número singular incluye el plural y el plural el singular.
-(a) …
+Artículo 6.6 — Omitido. [Nota: Enmienda el Artículo 2.3 de la Ley 160-2013, según enmendada, conocida
 
-…
-(f) Director Ejecutivo. —la persona o la entidad que la Junta de Retiro, creada mediante la
-“Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo Plan de
-Aportaciones Definidas Para los Servidores Públicos”, designe para ejercer las funciones de
-Administrador del Sistema.
-…
-(k) Junta de Síndicos. —la Junta de Retiro, creada mediante la “Ley para Garantizar el Pago
-a Nuestros Pensionados y Establecer un Nuevo Plan de Aportaciones Definidas Para los
-Servidores Públicos”.
-…”
-
-Artículo 6.6 — Se enmienda el Artículo 2.3 de la Ley 160-2013, según enmendada, conocida
-como “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto Rico”, para
-que lea como sigue:
-
-“Artículo 2.3. – Junta de Síndicos del Sistema.
-
-Los poderes y facultades del Sistema y la responsabilidad de establecer la organización
-administrativa y buen funcionamiento del mismo recaerá sobre la Junta de Retiro, creada
-mediante la “Ley para Garantizar el Pago a Nuestros Pensionados y Establecer un Nuevo Plan
-de Aportaciones Definidas para los Servidores Públicos”.
+como “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto Rico”]
 
 Artículo 6.7 — Se derogan los Artículos 2.4, 2.5 y 2.6 de la Ley 160-2013, según enmendada,
 conocida como “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de Puerto
 Rico”, y se renumeran los Artículos 2.7 y 2.8 como 2.4 y 2.5, respectivamente.
 
-Artículo 6.8 — Se enmiendan los párrafos (3), (8), (9), (11) y (14) del apartado (a) y los apartados
-(b) y (d) de la Sección 1081.01 de la Ley 1-2011, según enmendada, conocida como “Código de
-Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
+Artículo 6.8 — Omitido. [Nota: Enmienda los párrafos (3), (8), (9), (11) y (14) del apartado (a) y los apartados
 
-“Sección 1081.01. — Fideicomisos de Empleados.
-
-(a) Exención. — Un fideicomiso organizado bajo las leyes de Puerto Rico que forme parte de
-un plan de retiro de un patrono, de participación en ganancias, bonificación en acciones o
-pensiones, para el beneficio exclusivo de sus empleados residentes en Puerto Rico o que rindan
-servicios principalmente en Puerto Rico, y de los beneficiarios de éstos y un fideicomiso
-organizado bajo las leyes de Puerto Rico o que sea considerado un fideicomiso doméstico bajo
-el Código de Rentas Internas de los Estados Unidos de 1986, según enmendado, o cualquier
-disposición legal sucesora, que forme parte de un plan de retiro de un patrono, de participación
-en ganancias, bonificación en acciones o pensiones, para el beneficio exclusivo de sus
-empleados residentes en Puerto Rico o empleados residentes en Puerto Rico y Estados Unidos
-y de los beneficiarios de éstos y que, con respecto a sus participantes y beneficiarios de los
-Estados Unidos, cumpla con los requisitos de cualificación de la Sección 401(a) del Código de
-Rentas Internas de los Estados Unidos, según enmendado (en adelante referido para propósitos
-de esta Sección como el “Código Federal”) no será tributable bajo este Subcapítulo y ninguna
-otra disposición de este Subcapítulo será aplicable con respecto a dicho fideicomiso o a sus
-beneficiarios, sujeto a que en sus términos y operación cumpla con los siguientes requisitos de
-cualificación. —
-
-(1) …
-(2) …
-(3) si el fideicomiso, o dos (2) o más fideicomisos, o el fideicomiso o fideicomisos y el
-plan o planes de anualidades son designados por el patrono como parte de un plan que
-cumpla con los requisitos mínimos de cubierta dispuestos en este párrafo.
-
-(A) …
-(B) …
-(C) …
-(D) …
-(E) Regla Especial para Planes Cualificados en los Estados Unidos. — Si el fideicomiso
-está organizado en los Estados Unidos y, con respecto a todos sus participantes,
-
-incluyendo aquellos que son residentes de Puerto Rico, para un año del plan, el plan de
-retiro cumple con los requisitos de cubierta de la Sección 410(b) del Código Federal,
-se entenderá que para ese mismo año del plan el mismo cumple con los requisitos de
-esta Sección 1081.01(a)(3), siempre y cuando el plan haya sido debidamente certificado
-por el Secretario como un plan cualificado bajo esta sección.
-(F) Exclusión de Planes de Gobierno. - Los requisitos de cubierta de la Sección
-1081.01(a)(3) no han de aplicar a aquellos planes de retiro establecidos por el Gobierno
-de Puerto Rico, el Gobierno de los Estados Unidos, y sus respectivos municipios,
-agencias, instrumentalidades y corporaciones públicas.
-(4) …
-(5) …
-(6) …
-(7) …
-(8) En el caso de cualquier plan que provee aportaciones o beneficios para empleados,
-todos o algunos de los cuales son empleados-dueños (según se definen en el apartado (e))
-un fideicomiso que forme parte de dicho plan constituirá un fideicomiso cualificado bajo
-esta Sección solamente si el mismo reúne los requisitos del apartado (f). Para la pérdida de
-la exención en el caso de fideicomisos de empleados, bajo ciertas circunstancias, véanse
-las Secciones 1102.06 y 1102.07.
-(9) El plan deberá también cumplir con las disposiciones que le sean aplicables de la Ley
-Federal de Seguridad en el Ingreso por Retiro (“Employee Retirement Income Security Act
-of 1974”, conocida como “ERISA”, por sus siglas en inglés).
-(10) …
-(11) Para los años contributivos comenzados a partir del 1 de enero de 2012, un fideicomiso
-no constituirá un fideicomiso exento bajo el apartado (a) de esta Sección si el plan del cual
-el fideicomiso es parte concede beneficios o aportaciones con respecto a un participante en
-exceso de los siguientes límites -
-(A) …
-(B) En el caso de un plan de aportaciones definidas, las aportaciones anuales del
-patrono y del participante y otras adiciones en relación a un participante, sin incluir
-aportaciones transferidas de otro plan de retiro cualificado, no pueden exceder de lo
-menor de:
-
-(i) el límite aplicable para determinado año contributivo bajo la Sección 415(c) del
-Código Federal, según ajustado por el Servicio de Rentas Internas Federal, o
-(ii) cien por ciento (100 %) de la compensación del participante pagada por el
-patrono durante el año natural o el año del plan, según seleccionado por el patrono.
-La compensación del participante incluye las aportaciones que el participante hace
-a un plan cualificado bajo un acuerdo de aportaciones en efectivo o diferidas para
-ese año.
-(C) …
-(12) …
-(13) …
-(14) Agrupación de Patronos. —
-(A) …
-
-(B) …
-(C) Exclusión de Planes de Gobierno. - Los requisitos de agregación de patronos de la
-Sección 1081.01(a)(13) no han de aplicar a aquellos planes de retiro establecidos por
-el Gobierno de Puerto Rico, el Gobierno de los Estados Unidos, y sus respectivos
-municipios, agencias, instrumentalidades y corporaciones públicas.
-(15) …
-(b) Tributación del Beneficiario. —
-(1) En general. — La cantidad realmente distribuida o puesta a disposición de cualquier
-participante o beneficiario por un fideicomiso de empleados exentos según la Sección
-1081.01(a) será tributable a dicho participante o beneficiario en el año en el cual sea así
-distribuida o puesta a su disposición y le aplicarán las reglas de la Sección
-1031.01(b)(11)(A) como si fuera una anualidad cuyo precio o consideración es el monto
-de las aportaciones voluntarias hechas por el participante, excluyendo las ganancias de
-inversión atribuibles a las mismas, y aquellas cantidades sobre las cuales el participante
-previamente pagó contribuciones sobre ingresos de Puerto Rico.
-(A) Distribuciones Totales efectuadas antes del 1 de enero de 2018. — Si la totalidad
-de los beneficios bajo el fideicomiso con respecto a un participante es pagada o puesta
-a la disposición del participante o su beneficiario dentro de un solo año contributivo de
-éste debido a la separación del servicio del participante por cualquier razón, o la
-terminación del plan (en adelante referida para propósitos de este apartado como una
-“distribución total”), el monto de dicha distribución, en la cantidad que exceda el monto
-aportado por el participante, que ya haya sido tributado por éste, será considerado como
-una ganancia de capital a largo plazo sujeta a una tasa de veinte por ciento (20 %). No
-obstante lo anterior, en el caso de distribuciones totales realizadas por un fideicomiso
-que forme parte de un plan de pensiones, participación en ganancias, de bonificación
-en acciones o de adquisición de acciones para empleados, si:
-
-(i) el fideicomiso está organizado bajo las leyes del Gobierno de Puerto Rico, o
-tiene un fiduciario residente de Puerto Rico y utiliza a dicho fiduciario como agente
-pagador; y
-(ii) al menos un diez por ciento (10 %) del total de los activos del fideicomiso
-atribuibles a los participantes residentes de Puerto Rico, computado a base del
-balance promedio de las inversiones del fideicomiso durante el año del plan durante
-el cual se realiza la distribución y cada uno de los dos años del plan precedentes a
-la fecha de la distribución, han estado invertidos en compañías inscritas de
-inversión organizadas bajo las leyes de Puerto Rico y sujetas a tributación bajo la
-Sección 1112.01 del Código, anualidades fijas o variables emitidas por una
-compañía de seguros doméstica o una compañía de seguros extranjera que durante
-los tres años calendarios anteriores a la fecha de la distribución derivó más del
-ochenta por ciento (80 %) de sus ingresos brutos de fuentes de Puerto Rico,
-depósitos en cuentas que devenguen intereses en bancos comerciales y mutualistas,
-cooperativas, asociaciones de ahorro autorizadas por el Gobierno Federal o por el
-Gobierno de Puerto Rico o en cualquier otra organización de carácter bancario
-radicada en Puerto Rico, incluyendo, pero no limitado a, certificados de depósito,
-o cualquier otra propiedad que mediante reglamento o carta circular el Secretario
-
-cualifique como propiedad localizada en Puerto Rico, entonces el monto de dicha
-distribución en exceso del monto aportado por el participante, que haya sido
-tributado por éste, será considerado como una ganancia de capital a largo plazo
-sujeta a una tasa de diez por ciento (10 %). En el caso de planes de aportación
-definida donde se mantiene una cuenta separada para cada participante o
-beneficiario, se podrá cumplir con el requisito de inversión en “propiedad
-localizada en Puerto Rico” en relación con los activos acreditados a la cuenta del
-participante o beneficiario. En el caso de transferencias de un plan cualificado bajo
-el apartado (a) de esta Sección (el plan cedente) a otro plan cualificado bajo el
-apartado (a) de esta Sección, se cumplirá con el requisito de inversión en
-“propiedad localizada en Puerto Rico” de este inciso (B) con respecto al plan
-cedente tomando en consideración el período de tiempo durante el cual el plan
-cedente, o la cuenta del participante en el plan cedente, cumplió con el requisito de
-inversión de este inciso (B). El Secretario podrá mediante reglamento, carta
-circular, determinación administrativa o acuerdo final disponer la manera en que se
-cumplirá con el requisito de inversión en Puerto Rico.
-(B) Distribuciones Totales efectuadas después del 31 de diciembre de 2017. — Si la
-totalidad de los beneficios bajo el fideicomiso con respecto a un participante es pagada
-o puesta a la disposición del participante o su beneficiario dentro de un solo año
-contributivo de éste debido a la separación del servicio del participante por cualquier
-razón, o la terminación del plan (en adelante referida para propósitos de este apartado
-como una “distribución total”), el monto de dicha distribución, en la cantidad que
-exceda el monto aportado por el participante, que ya haya sido tributado por éste, será
-considerado como ingreso ordinario sujeto a los tipos contributivos provistos en la
-Sección 1021.01. Sin embargo, en el caso de distribuciones totales con respecto a las
-cuales se ha cumplido con las obligaciones de retención en el origen de la Sección
-1081.01(b)(3)(A) y de depósito de la Sección 1081.01(b)(4), en lugar de los tipos
-contributivos provistos en la Sección 1021.01, aplicará la tasa del veinte por ciento (20
-%). No obstante, si se cumplen los requisitos dispuestos en las cláusulas (i) y (ii) del
-inciso (A) de este párrafo, aplicará la tasa de diez por ciento (10 %).
-(C) Otras Distribuciones. — Si cualquier parte de los beneficios bajo el fideicomiso
-con respecto a un participante son pagados o puestos a disposición del participante o
-su beneficiario mediante una opción o forma de pago o distribución que no es una
-distribución total o un préstamo no tributable, el monto de dicho pago o distribución,
-en la cantidad que exceda el monto aportado por el participante, que ya haya sido
-tributado por éste y, de ser aplicable, la exención de ingreso de la Sección
-1031.02(a)(13), será considerado como ingreso ordinario sujeto a los tipos
-contributivos provistos en la Sección 1021.01.
-(2) Excepción y regla especial. —
-(A) A elección del participante o beneficiario, las disposiciones del párrafo (1) de este
-apartado no aplicarán a aquella porción o a la totalidad de una distribución total que el
-plan del cual el fideicomiso exento forma parte transfiera directamente o que el
-participante aporte a una cuenta o anualidad de retiro individual bajo las disposiciones
-de la Sección 1081.02, a una cuenta de retiro individual no deducible bajo las
-
-disposiciones de la Sección 1081.03 o a un plan de retiro cualificado bajo las
-disposiciones del apartado (a) de esta Sección para beneficio de dicho participante o
-beneficiario no más tarde de los sesenta (60) días después de haber recibido dicho pago
-o distribución. En el caso de una transferencia a una cuenta de retiro individual no
-deducible, la excepción a la cual se refiere este párrafo sólo aplicará a aquellas
-distribuciones descritas en la Sección 1081.03(d)(5)(A). No obstante lo anterior, las
-aportaciones por transferencias a cuentas de retiro individual no deducibles estarán
-sujetas a la tributación dispuesta en la Sección 1081.03(d)(5) y, para propósitos de este
-párrafo se considerará que se cumple con los requisitos del mismo si se aporta a la
-cuenta de retiro individual no deducible una cantidad igual a la cantidad total recibida
-del fideicomiso cualificado por el participante o beneficiario reducida por la
-contribución dispuesta en dicha Sección 1081.03(d)(5) que haya sido retenida, según
-allí se dispone.
-(B) ...
-(3) Obligación de deducir y retener. —
-(A) Distribuciones totales. — Toda persona, cualquiera que sea la capacidad en que
-actúe, que efectúe distribuciones totales pagaderas con respecto a cualquier participante
-o beneficiario deberá deducir y retener de dichas distribuciones, efectuadas antes del 1
-de enero de 2018, una cantidad igual al veinte (20%) por ciento del monto de las
-mismas en exceso de las cantidades aportadas por el participante al plan que hayan sido
-tributadas por éste. Esta deducción y retención será de diez por ciento (10 %) si el
-fideicomiso cumple con los requisitos dispuestos en los incisos (A) y (B) del párrafo
-(1) de este apartado. Disponiéndose que, para distribuciones totales efectuadas luego
-del 31 de diciembre de 2017, la contribución que deberá ser retenida será de diez por
-ciento (10 %). Para distribuciones efectuadas antes del 1 de enero de 2018, el patrono
-cuyos empleados participan en el plan o el administrador del plan deberá certificarle a
-la persona que efectúe las distribuciones del fideicomiso que se ha cumplido con el
-requisito de inversión en “propiedad localizada en Puerto Rico”. Una vez se reciba la
-certificación emitida por el patrono, la persona que efectúe las distribuciones del
-fideicomiso no será responsable del pago de contribución, intereses o penalidades en
-caso de que no se haya cumplido con este requisito, pero será responsable de deducir y
-retener el diez por ciento (10 %).
-(B) …
-(C) ...
-(D) ...
-(E) …
-
-(i) …
-(ii) ….
-(4) Obligación de pagar o depositar contribuciones deducidas o retenidas. — Toda persona
-que venga obligada a deducir y retener cualquier contribución bajo las disposiciones del
-párrafo (3) y a entregar en pago de dicha contribución al Secretario deberá pagar el monto
-de la contribución así deducida y retenida en las Colecturías de Rentas Internas de Puerto
-Rico del Departamento de Hacienda, depositarla en cualesquiera de las instituciones
-bancarias designadas como depositarias de fondos públicos que hayan sido autorizadas por
-
-el Secretario a recibir tal contribución, o depositarla utilizando medios electrónicos sujeto
-a lo que establezca el Secretario mediante reglamento, determinación administrativa, carta
-circular o boletín informativo de carácter general. La contribución deberá ser pagada o
-depositada no más tarde del decimoquinto (15to.) día del mes siguiente a la fecha en que
-se efectuó la distribución.
-(5) ...
-(6) ...
-(7) ...
-(8) Penalidad. — En caso de que cualquier persona dejare de depositar las contribuciones
-deducidas y retenidas bajo el párrafo (3) dentro del término establecido por el párrafo (4)
-de este apartado (b), se impondrá a tal persona una penalidad del dos por ciento (2 %) del
-monto de la insuficiencia si la omisión es por treinta (30) días o menos y dos por ciento (2
-%) por cada período o fracción del período adicional de treinta (30) días mientras subsista
-la omisión, sin que exceda de veinticuatro por ciento (24 %) en total. Para fines de este
-párrafo, el término “insuficiencia” significa el exceso del monto de la contribución que
-debió ser depositada sobre el monto, si alguno, de la misma que fue depositada en o antes
-de la fecha prescrita para ello. Para fines de este párrafo, la omisión no se considerará
-continuada después de la fecha en que la contribución sea pagada.
-(9) …
-(10) ...
-(c) …
-(d) Acuerdo de Aportaciones en Efectivo o Diferidas. —
-(1) …
-(2) …
-(3) Solicitud de participación y normas de discriminación. —
-
-(A) …
-…
-(F) Exclusión de Planes de Gobierno. — Las normas de discriminación de la Sección
-1081.01(d)(3), incluyendo la contribución impuesta en la Sección 1081.01(d)(6)(D),
-no han de aplicar a aquellos planes de retiro establecidos por el Gobierno de Puerto
-Rico, el Gobierno de los Estados Unidos, y sus respectivos municipios, agencias,
-instrumentalidades y corporaciones públicas.
-(4) Otros requisitos. —
-(A) Beneficios que no sean las aportaciones pareadas no se condicionarán a la elección
-para diferir. — Un acuerdo de aportaciones en efectivo o diferidas de cualquier patrono
-no se considerará como un acuerdo cualificado de aportaciones en efectivo o diferidas
-si cualquier otro beneficio establecido por el patrono está condicionado directa o
-indirectamente a la elección por el empleado para que el patrono le efectúe o no
-aportaciones bajo el plan en vez de recibirlas en efectivo. La oración anterior no aplica
-a ninguna aportación pareada efectuada por razón de dicha elección.
-(5) …
-(6) …
-(7) …
-(e) …”
+(b) y (d) de la Sección 1081.01 de la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas para
+un Nuevo Puerto Rico”]
 
 CAPÍTULO 7 — DISPOSICIONES FINALES
 
@@ -1790,6 +1962,7 @@ las razones para su denegación y en todo caso le concederá a la entidad gubern
 término no mayor de treinta (30) días para enmendar el Plan Patronal de Preretiro. La Oficina
 de Gerencia y Presupuesto deberá evaluar el Plan Patronal de Preretiro enmendado en un
 término no mayor de treinta (30) días.
+
 iii. De ser aprobada la solicitud, se le notificará inmediatamente al empleado elegible, el cual
 tendrá un término de treinta (30) días, a partir de dicha notificación, para ejercer la opción de
 participar del Programa de Preretiro Voluntario bajo los mismos términos y condiciones.
@@ -1804,7 +1977,6 @@ suscribir un acuerdo de pago que no sea oneroso para la entidad.
 liquidaciones acumuladas por concepto de licencia de vacaciones regulares, enfermedad, y al pago
 de tiempo compensatorio acumulado, de ser aplicable según establecido en el Inciso (b) del
 Artículo 6 de la Ley 211-2015. Se autoriza a las entidades gubernamentales a poder efectuar el
-
 pago de las referidas licencias en un periodo no mayor de veinticuatro (24) meses contados a partir
 desde la autorización del Programa de Preretiro por parte de la Oficina de la OGP.
 (g) Aquellos participantes que durante su reclamación de Preretiro hayan cumplido sesenta y un
@@ -1834,6 +2006,7 @@ determinado periodo y/o beneficios contributivos a entidades o personas del sect
 recluten y/o ofrezcan beneficios a estos empleados públicos. Estos programas de beneficios
 contributivos serán establecidos e implementados por el Departamento de Hacienda. Al diseñar e
 implementar dicho programa, se deberá velar por el cumplimiento con el Plan Fiscal certificado
+
 conforme a PROMESA. La facultad aquí delegada a la AAFAF no incluirá el establecimiento de
 programas o ventanas de retiro temprano.
 
@@ -1877,6 +2050,7 @@ Artículo 7.8 — Responsabilidad. (3 L.P.R.A. § 9588)
 Ninguna persona natural o jurídica, incluyendo funcionarios del Gobierno de Puerto Rico, las
 Corporaciones Públicas y los Municipios, que ejerza funciones al amparo o que emanan de esta
 Ley gozará de inmunidad alguna que le libere de responsabilidad personal por el incumplimiento
+
 con sus deberes impuestos por esta Ley. Esta disposición prevalecerá sobre cualquier otra
 disposición de ley, sea esta especial o general.
 
