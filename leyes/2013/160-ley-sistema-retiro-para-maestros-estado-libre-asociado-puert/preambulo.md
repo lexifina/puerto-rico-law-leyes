@@ -7,10 +7,8 @@ Ley Núm. 160 de 24 de diciembre de 2013, según enmendada
 {Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 106 de 23 de agosto de 2017)
-
-(Enmiendas no incorporadas por virtud de la Decisión Judicial FOMB v. Pierluisi Urrutia: la cual
-declaró nula la Ley Núm. 7 de 9 de junio de 2021)
+Ley Núm. 106 de 23 de agosto de 2017
+Ley Núm. 7 de 9 de junio de 2021)
 
 Para establecer la “Ley del Sistema de Retiro para Maestros del Estado Libre Asociado de
 Puerto Rico”; para derogar la Ley 91-2004, según enmendada, conocida como la “Ley del
@@ -42,6 +40,7 @@ déficit actuarial (1) que amenaza el pago de las pensiones de nuestros maestros
 fiscal del país. Al 30 de junio de 2012, dicho déficit ascendía a aproximadamente $10,251
 millones, conforme al informe actuarial más reciente. Se proyecta que para cumplir con sus
 obligaciones de pago de pensión a los maestros retirados por los próximos años, el Gobierno
+
 ____________________
 
 (1) El déficit actuarial se refiere a la proporción de activos netos con los que cuenta el Sistema en comparación con
