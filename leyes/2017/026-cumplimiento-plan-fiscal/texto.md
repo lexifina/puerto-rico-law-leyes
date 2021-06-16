@@ -20,7 +20,8 @@ Ley Núm. 176 de 16 de diciembre de 2019
 
 Ley Núm. 32 de 24 de marzo de 2020
 Ley Núm. 82 de 3 de agosto de 2020
-Ley Núm. 95 de 8 de agosto de 2020)
+Ley Núm. 95 de 8 de agosto de 2020
+Ley Núm. 8 de 16 de junio de 2021)
 
 Para crear la “Ley de Cumplimiento con el Plan Fiscal”, a los fines de tomar las medidas
 necesarias para atemperar el marco legal y jurídico existente para dar el más fiel
@@ -44,8 +45,8 @@ responsabilidad obligatorio de cuatro mil dólares ($4,000) a cuatro mil quinien
 declaración de un dividendo extraordinario a los miembros de la Asociación de Suscripción
 Conjunta del Seguro de Responsabilidad Obligatorio, así como la aplicación de una
 contribución incentivada a dicho dividendo; disponer la distribución de los ingresos
-obtenidos a través de la contribución incentivada y el ajuste en la prima para que entre al
 
+obtenidos a través de la contribución incentivada y el ajuste en la prima para que entre al
 Fondo General; autorizar al Gobierno a utilizar sobrantes de las corporaciones públicas
 como “fondos disponibles” para contribuir al Fondo General; autorizar a un Comité
 compuesto por los directivos de la Autoridad de Asesoría Financiera y Agencia Fiscal, la
@@ -87,6 +88,7 @@ Introducción
 
 Al presente, Puerto Rico atraviesa una crisis fiscal y social monumental sin precedentes
 históricos. Dicha crisis fue causada, en parte, porque faltaron controles sobre el gasto, medidas de
+
 desarrollo sustentable y sistemas de información gerencial que promuevan claridad y transparencia
 en la gestión gubernamental.
 
@@ -134,10 +136,10 @@ Rico como un ente político sujeto a la cláusula territorial de la Constitució
 v. Sánchez Valle y otros, 192 D.P.R. 594, 631 (2015). “[N]unca hubo una cesión de soberanía, lo
 que hubo fue una delegación de poderes.” Id. a la pág. 635. “Esa delegación de poder no constituye
 una renuncia irrevocable ni una terminación del poder del Congreso. El Pueblo de Estados Unidos
+
 le otorgó al Congreso, por medio de la Constitución, un poder amplio para administrar los
 territorios. Por esa razón, el Congreso no puede renunciar de manera irrevocable a un poder que le
 fue conferido por el Pueblo de Estados Unidos”. Id. a la pág. 638.
-
 ` Así pues, “el Congreso puede permitir que el Estado Libre Asociado permanezca como sistema
 político de forma indefinida, o por el contrario, tiene la autoridad constitucional para enmendar o
 revocar los poderes de administración interna que ejerce el Gobierno de Puerto Rico. Dicho de
@@ -181,13 +183,13 @@ expresa hizo manifiesta su intención de que dicha Ley desplazaría cualquier le
 choque con PROMESA. Esto queda igualmente reconocido en la Sección 8 (2) que establece que
 el Gobierno de Puerto Rico no puede adoptar, implementar o hacer cumplir cualquier estatuto,
 resolución, política o regla que pueda menoscabar o anular los propósitos de PROMESA, según
+
 lo determine la Junta de Supervisión. Así pues, estamos imposibilitados de promulgar legislación
 que deje sin efecto a PROMESA o que menoscabe sus disposiciones y su alcance.
 
 En esta coyuntura, precisa resaltar que bajo la décima enmienda, el Gobierno Federal, no puede
 imponerle a un estado lo que la ley federal PROMESA permite para los territorios. El Congreso le
 impuso una Junta a Washington DC que no es estado y que está bajo la jurisdicción directa del
-
 Congreso. La Junta de la ciudad de New York fue una creación de su propia legislatura estatal y
 no del Congreso. Detroit, que es una ciudad y no un estado, participó de un proceso voluntario de
 quiebra. En fin, no puede perderse de vista que la situación que atravesamos y la imposición de la
@@ -231,6 +233,7 @@ expresado en el título será nula. Dicha citada sección establece la regla de 
 que toda ley aprobada por la Legislatura regule un solo asunto o materia. Sobre este particular el
 Tribunal Supremo de Puerto Rico ha señalado que dicha disposición “no requiere que el título
 constituya un índice detallado del contenido de la ley, sino meramente que sea un hito indicador
+
 del asunto cubierto por la misma.” Herrero v. Emmanuelli, 179 D.P.R. 277, 295 (2010); Rodríguez
 v. Corte, 60 D.P.R. 919, 922 (1942).
 
@@ -239,7 +242,6 @@ terminante se justifica anular una ley por violar dicha disposición constitucio
 Wrangler of P.R., 145 D.P.R. 408, 429-431 (1998) y casos allí citados. Nuestro máximo foro
 judicial ha “adoptado una postura comprensiblemente laxa para no maniatar al legislador”. Herrero
 v. Emmanuelli, supra. Véase también J.J. Álvarez González, Derecho Constitucional de Puerto
-
 Rico y Relaciones Constitucionales con los Estados Unidos, Bogotá, Editorial Temis S.A., 2009,
 pág. 244. En ese sentido, el Tribunal Supremo ha acotado que “una interpretación estricta de la
 disposición constitucional podría impedir y obstaculizar el proceso legislativo, pues obligaría al
@@ -290,7 +292,6 @@ Luego de semanas de incertidumbre, la razón y la sensatez prevalecieron. El 13 
 la Junta de Supervisión aceptó y certificó nuestro Plan Fiscal acompañado de una serie de
 contingencias que garantizan que no habrá despidos de empleados públicos, sin afectar la jornada
 laboral, manteniendo el acceso a servicios de salud a nuestro Pueblo y protegiendo las pensiones
-
 de los más vulnerables. Este Plan Fiscal es la única alternativa para evitar el despido de empleados
 públicos, la eliminación del derecho a la salud y mantener la solvencia de nuestros sistemas de
 retiro manteniendo un gobierno operacional y que cumpla con los parámetros para evitar medidas
@@ -342,7 +343,6 @@ importante. Véase, Trinidad v. E.L.A., 188 D.P.R. 828 (2013) y Domínguez Castr
 supra, págs. 88-89. De igual forma, el Tribunal Supremo reconoció “la precariedad de la economía
 como una realidad que necesariamente pesa en la definición del ámbito de la acción gubernamental
 bajo el poder de razón de Estado” y que en el ejercicio de dicho poder, “la Legislatura goza de
-
 amplia facultad para aprobar reglamentación económica dirigida a promover el bienestar de la
 comunidad”. Domínguez Castro v. E.L.A., supra, pág. 37. Por voz del Juez Asociado, señor
 Kolthoff Caraballo, el Tribunal llamó la atención a que tanto nuestra jurisdicción como el resto del
@@ -378,6 +378,7 @@ de Retiro de Maestros de Puerto Rico, 190 D.P.R. 854 (2014), el Tribunal Supremo
 sobre las medidas aprobadas mediante la Ley 160-2013 para solventar la crisis del Sistema de
 Retiro de Maestros y determinó que la ley no adelantaba el interés estatal importante requerido por
 nuestro ordenamiento constitucional en casos de reformas de sistemas de retiro: garantizar la
+
 solvencia del mismo sistema. Por ello, resolvió que la Ley 160–2013, en lo que respecta al
 menoscabo de obligaciones contractuales, es irrazonable y, por lo tanto, inconstitucional. Íd., pág.
 12. En esa ocasión, el Tribunal fue enfático al destacar que las medidas aprobadas serán
@@ -391,7 +392,6 @@ unas medidas exigidas para lograr implementar el Plan Fiscal certificado por la 
 Supervisión de conformidad con la Ley federal PROMESA. Dicho Plan establece ajustes de índole
 fiscal para estabilizar las finanzas del Gobierno en tiempos que no existe acceso al mercado
 financiero. De no implementar estas medidas, el bienestar social y económico de Puerto Rico
-
 sufrirá daños irreparables por lo que implementar el Plan Fiscal constituye un interés apremiante
 del Estado para velar por el bienestar del interés público.
 
@@ -426,6 +426,7 @@ empleados con carácter temporal en el servicio público y forzar a las agencias
 la creación o solicitud de creación de puestos. También, se promulgó la misma bajo el
 razonamiento de que clasificar correctamente a los empleados ayudaría en la administración de los
 recursos humanos del servicio público y evitará la erogación de fondos innecesarios. Asimismo,
+
 mediante dicha Ley, se le concedió estatus de empleado regular a aquellos empleados transitorios
 que llevaban dos (2) años o más realizando funciones de necesidad permanente, sujeto a ciertos
 requisitos de elegibilidad.
@@ -441,7 +442,6 @@ Por lo cual, encaminar a Puerto Rico hacia la ruta correcta requiere un cambio d
 como el que propone esta Administración a través del Modelo para la Transformación
 Socioeconómica de Puerto Rico, expuesto en el Plan para Puerto Rico. La misión es establecer un
 nuevo gobierno que facilite el desarrollo económico y cuya visión sea la de un gobierno basado en
-
 un modelo científico, donde la evidencia y los resultados importen y la colaboración ciudadana
 sea el eje principal de su validación. Para lograr esta meta el gobierno debe convertirse en un
 facilitador del desarrollo económico, implementando reformas reales y contundentes; la estructura
@@ -475,6 +475,7 @@ públicos sin despidos.
 
 Para que tengamos una idea de los gastos que se generan en las Corporaciones Públicas por el
 pago de todos los beneficios marginales, incluyendo el bono de navidad y aportaciones de salud,
+
 el presupuesto recomendado para el Año Fiscal 2017 presentado ante la Junta de Supervisión
 establece que estas partidas tendrían un gasto presupuestado ascendente a $171.877 millones de
 dólares, esto sin contar a la Universidad de Puerto Rico, la Autoridad de Energía Eléctrica de
@@ -490,7 +491,6 @@ recupere la economía local, no se puede justificar dicha disparidad.
 De igual forma, según estadísticas provistas por el Banco Gubernamental de Fomento y la
 Junta de Planificación de Puerto Rico, en el Año Fiscal 2016, las corporaciones públicas fueron
 responsables de una deuda de $46,861.6 millones lo que representó 72.9% de la deuda pública
-
 total del Gobierno de Puerto Rico, la cual se estimó en $64,254 millones. Las corporaciones
 públicas han aumentado su participación en la deuda de un 68.9% en el Año Fiscal 2004 a un
 72.9% en el Año Fiscal 2016. En términos absolutos, el aumento de la deuda pública total de las
@@ -543,7 +543,6 @@ corporaciones públicas se realice de manera eficiente, responsable y prudente, 
 reducir gastos de manera permanente. El Gobierno de Puerto Rico tiene un interés apremiante en
 controlar los gastos de nóminas para salvaguardar los empleos, la viabilidad de las corporaciones
 públicas así como sus finanzas. La situación fiscal precaria del Gobierno, su Fondo General y sus
-
 Corporaciones Públicas obliga a establecer controles en el gasto en nómina en exceso a lo
 presupuestado para salvaguardar la viabilidad de las corporaciones públicas y a su vez la jornada
 laboral de los empleados públicos y el salario de los mismos.
@@ -575,6 +574,7 @@ Véase Trinidad Hernández v. ELA, supra.
 
 Por su parte, el Artículo II, Sección 7, de nuestra Constitución dispone que: “No se aprobarán
 leyes que menoscaben las obligaciones contractuales”. Art. II, Sec. 7, Const. E.L.A., L.P.R.A.
+
 Tomo 1. Dicha cláusula no establece una prohibición absoluta que impida el poder de
 reglamentación del Estado en beneficio del interés público. Bayrón Toro, 119 D.P.R. a la pág.
 619.
@@ -594,7 +594,6 @@ Aún si el menoscabo es sustancial, la prohibición constitucional no es absolut
 tiene que acomodarse al poder de razón de estado. Bayrón Toro, supra. Al considerar la validez
 de estatutos bajo la cláusula de menoscabo, el criterio aplicable es de razonabilidad. Warner
 Lambert v. Tribunal Superior, supra. Por consiguiente, la función del tribunal consiste en
-
 establecer un balance razonable entre el interés social de promover el bien común y el interés,
 también social, de proteger las transacciones contractuales contra la aplicación arbitraria e
 irrazonable de las leyes. Id.
@@ -625,12 +624,14 @@ de su poder constitucional, especialmente cuando se trata de regulaciones socioe
 Domínguez, supra. Tampoco corresponde realizar una determinación “de novo sobre la existencia
 de otras alternativas para la solución del problema” Id, a la pág. 89. Recientemente, este Tribunal
 reiteró que se debe “dar deferencia a la determinación de la Asamblea Legislativa respecto a la
+
 necesidad y razonabilidad de la medida.” Trinidad Hernández v. ELA, supra. Además, respecto a
 la razonabilidad de la medida “es norma establecida que no corresponde a los tribunales hacer una
 determinación de novo sobre la existencia de otras alternativas para solucionar el problema. La
 determinación de la Asamblea Legislativa en torno a las medidas aprobadas constituye un ejercicio
 de política pública que merece […] deferencia en este sistema de separación de poderes.” Trinidad
 Hernández v. ELA, supra.
+
 Recordemos que, de entenderse que existe un menoscabo a una relación contractual, un
 tribunal debe analizar si la legislación en cuestión sirve un interés público legítimo. Home Bldg.
 & Loan Ass’n, supra, U.S. Trust, 431 U.S. at 25. Se ha definido el concepto de legitimate public
@@ -642,7 +643,6 @@ pública. Véase, Baltimore Teacher’s Union v. City Council of Baltimore et al
 que redujo salarios para cuadrar las finanzas estatales); In re Subway-Surface Supervisors Ass’n
 v. New York City Transit Auth., 375 N.E.2d 384 (1978) (sosteniendo la validez constitucional de
 un estatuto que congeló los salarios municipales en vista de la emergencia fiscal que aquejaba el
-
 estado de Nueva York); Buffalo Teachers, supra (se sostuvo la congelación de salarios de maestros
 ante una crisis fiscal).
 
@@ -673,6 +673,7 @@ remuneración del trabajo en exceso de la jornada regular que podrán disfrutar 
 públicos, independiente de donde laboren. De igual forma, se reducen los días que se podrán
 acumular al mes por concepto de vacaciones y se equiparan a los que actualmente tienen los
 trabajadores en el sector privado, bajando la licencia de vacaciones a quince (15) días. Por último,
+
 se elimina el pago por concepto del exceso de días vacaciones y enfermedad. No obstante, se
 establece de forma obligatoria la implementación de medidas por parte de los supervisores para
 asegurar que nuestros empleados no pierdan los días acumulados y puedan disfrutar los mismos.
@@ -693,7 +694,6 @@ una serie de encomiendas, le confirió la de aprobar y supervisar de la ejecuci�
 la estabilización económica de Puerto Rico.
 
 Dicha norma aprobada el 4 de mayo de 2016 establece una cláusula de supremacía que citamos:
-
 Sec. 1 ‘‘Puerto Rico Oversight, Management, and Economic Stability Act’’ or ‘‘PROMESA’’.
 (SEC. 4. SUPREMACY. The provisions of this Act shall prevail over any general or
 specific provisions of territory law, State law, or regulation that is inconsistent with this
@@ -720,6 +720,7 @@ medidas reducciones en los gastos que generen los fondos suficientes y una reser
 adicional de $200 millones, para el 30 de junio de 2017 entrará en vigor, efectivo el 1 de julio de
 2017, un programa de reducción de jornada laboral para todos los empleados públicos, lo que
 representaría una disminución en el sueldo de nuestros empleados de hasta un veinte (20%) por
+
 ciento del sueldo mensual. De igual forma, establecen que se implementaría la eliminación total
 del bono de navidad para todos los empleados públicos. La alternativa de la Junta de Supervisión
 para reducir la jornada laboral en el gobierno es equivalente a cuatro (4) días al mes para la
@@ -731,15 +732,16 @@ corporaciones e instrumentalidades públicas y las ramas Legislativa y Judicial.
 Gobernador ha mencionado en múltiples foros, la reducción de jornada laboral NO es una opción.
 Por tal razón, estamos tomando estas medidas cautelares para no tener que llegar a esa contingencia
 impuesta por la Junta de Supervisión.
+
 Usando como base este marco legal, esta Asamblea Legislativa está convencida que las
 medidas que se toman en esta Ley son necesarias y razonables para atender de forma adecuada la
 crisis fiscal, económica y presupuestaria que atraviesa Puerto Rico y representan un ejercicio
 legislativo válido.
+
 Las acciones que se toman en la presente Ley y su aplicación a todos los empleados públicos
 unionados o no unionados que laboran en el Gobierno Central y en las Corporaciones Públicas no
 se toman de forma liviana. Al realizar un balance de intereses, en estos momentos de crisis
 entendemos que los beneficios marginales tienen que ser atemperados a las necesidades de los
-
 tiempos y a la crisis fiscal y estructural que enfrenta el Gobierno de Puerto Rico. Ante el nuevo
 estado de Derecho creado por la aprobación de la Ley PROMESA y la llegada de la Junta de
 Supervisión, la presente Ley constituye un medio razonable, equitativo, uniforme y necesario para
@@ -815,6 +817,7 @@ para Puerto Rico establecer la responsabilidad fiscal necesaria dentro del Gobie
 instrumentalidades para satisfacer sus obligaciones y garantizar que se provean aquellos servicios
 gubernamentales esenciales para la salud, seguridad y bienestar de los residentes de Puerto Rico.”
 Del mismo modo, la citada Ley declara que el gobierno podrá “ejercer su poder de razón de Estado
+
 de una manera que reconozca la responsabilidad de satisfacer las obligaciones financieras del
 Gobierno de Puerto Rico y sus instrumentalidades, mientras continúa proveyendo servicios
 gubernamentales esenciales para la salud, seguridad y bienestar de los residentes de Puerto Rico a
@@ -887,7 +890,6 @@ posibilidades son infinitas.
 
 Por eso, es importante tener un paradigma adecuado que propicie la disposición de la propiedad
 inmueble dentro de un marco de competencia justa donde se coloque el bienestar y el interés
-
 público como portaestandarte de cada transacción. Por eso, esta Ley crea el Comité de Evaluación
 y Disposición de Propiedades Inmuebles y le faculta a llevar a cabo todas las acciones necesarias
 para lograr la disposición de los bienes inmuebles. Esto en balance con los mejores intereses del
@@ -910,6 +912,7 @@ Rico”, en relación con el control y la contabilidad de los fondos y propiedad
 la contabilidad del Gobierno de Puerto Rico refleje claramente los resultados de sus operaciones
 financieras, provea la información financiera necesaria para la administración de las operaciones
 gubernamentales y para la preparación y ejecución del presupuesto, y constituya un control
+
 efectivo sobre los ingresos, desembolsos, fondos, propiedad y otros activos del gobierno. De igual
 forma, se establece como política pública que no se establezcan fondos especiales o fuentes de
 repagos exclusivas para unos fines particulares sin considerar el bienestar público. Esto nos
@@ -958,6 +961,7 @@ De igual forma, existen un sinnúmero de fondos especiales creados por Ley para 
 particulares. Dichos fondos, se encuentran desorganizados y bajo el control de las dependencias
 gubernamentales a las que se les asignaron. Ante este marco, el Secretario de Hacienda en la
 actualidad tiene acceso directo a solo 65% de los fondos del Gobierno de Puerto Rico, toda vez
+
 que los demás fondos especiales están en cuentas en cada dependencia ejecutiva sin pasar por la
 supervisión fiscal del Secretario de Hacienda. Esta falta de claridad, redunda en una pobre
 supervisión por parte de las agencias fiscales del Gobierno para tener pleno dominio del Tesoro.
@@ -984,7 +988,6 @@ objetivos fundamentales de la política pública del Gobierno de Puerto Rico, se
 diferentes piezas legislativas dirigidas a estimular el desarrollo de la economía local. Como parte
 de dicha legislación, se encuentra la Ley 129-2005, que creó la Ley de Reservas en las Compras
 del Gobierno, la cual se adoptó como un mecanismo para que los componentes de la economía
-
 local puedan participar efectivamente en el mercado de compras del gobierno y para estimular la
 creación de empleos y la inversión local. Esta Ley, procura patrocinar de manera preferencial en
 las compras del Gobierno, al importantísimo sector de las pequeñas y medianas empresas
@@ -1005,6 +1008,7 @@ general de las instrumentalidades del Gobierno de Puerto Rico asignada a compras
 a microempresas, pequeñas y medianas empresas, hasta que la situación fiscal de Puerto Rico
 permita que se aplique el aumento. Nuestro propósito es seguir contribuyendo con este importante
 sector al mismo tiempo que afrontamos de forma responsable nuestra realidad fiscal y cumplimos
+
 con las metas establecidas en el Plan Fiscal aprobado por la Junta de manera que podamos
 encaminarnos hacia la recuperación económica.
 
@@ -1034,7 +1038,6 @@ Consecuencias del Tabaquismo en la Salud - 50 años de Progreso, pág. 2 (2014).
 
 De hecho, en el período 2005–2009, el tabaquismo fue el causante de más de 480,000 muertes
 prematuras anuales en personas de 35 años de edad o más en los Estados Unidos. A su vez, más
-
 del 87% de las muertes por cáncer de pulmón, 61% de las muertes por enfermedad pulmonar y
 32% de las muertes por enfermedad coronaria, fueron atribuibles al tabaquismo y a la exposición
 al humo de segunda mano. Id., pág. 3.
@@ -1054,6 +1057,7 @@ El impacto indirecto del cigarrillo también es altamente detrimental para la sa
 específico, la exposición al humo de segunda mano tiene un efecto nocivo en los niños. Se ha
 relacionado con el síndrome de la muerte repentina de infantes (sudden infant death syndrome),
 enfermedades respiratorias agudas, infecciones de oído y ataques de asma. Lo más inquietante es
+
 que alrededor del 25% de las personas que no fuman en Estados Unidos, (58 millones
 aproximadamente) están expuestos el humo de segunda mano, incluyendo 15 millones de niños
 entre las edades de 3 a 11 años. Id.
@@ -1085,7 +1089,6 @@ alentar a los individuos a consumir dichos productos, además de seguir fumando;
 de productos no fumables del tabaco incrementa la posibilidad de iniciarse posteriormente en el
 consumo de tabaco fumado; c) los niños que aún no han comenzado a fumar podrían empezar a
 consumir tabaco mediante el fácil acceso al tabaco no fumable; d) no se descarta la posibilidad de
-
 que el “smokeless tobacco” produzca daños considerables a largo plazo en la salud de sus
 consumidores como el aumento del riesgo a desarrollar cáncer oral; y e) los riesgos de crear
 adicción son considerables ya que en su mayoría tienen componentes peligrosos como la nicotina
@@ -1104,6 +1107,7 @@ productos derivados del tabaco, sea fumable o no.
 A tono con lo anteriormente expuesto, esta Asamblea Legislativa entiende meritorio que por
 la lucha contra la adicción a la nicotina, por los gastos de servicios médicos a pacientes por
 enfermedades relacionadas y creadas por la adicción a productos derivados del tabaco, por el
+
 evidente costo y pérdidas en la productividad laboral y en la economía en general y por la
 necesidad de hacer llegar más ingresos al erario para cumplir con el Plan Fiscal y evitar recortes
 que puedan afectar a nuestros sectores más vulnerables, se aumente el arbitrio actual al tabaco sin
@@ -1135,7 +1139,6 @@ presupuesto gubernamental, que permita reducir notablemente el gasto del Estado 
 cantidad y calidad de los servicios prestados, eliminando servicios ineficaces y programas
 inadecuados u obsoletos. En este sentido, es importante establecer y mantener una reserva líquida
 para atender necesidades públicas inesperadas e imprevistas, como las inicialmente descritas, pero
-
 considerando que la aportación a dicho Fondo debe realizarse acorde la situación fiscal. Ante ello,
 se establece que la aportación al Fondo de Emergencia por la cantidad de diez millones de dólares
 ($10,000,000) se mantendrá fija hasta el Año Fiscal 2020-2021. Además, a partir del Año Fiscal
@@ -1192,6 +1195,7 @@ Fiscal. Por esta razón, esta Ley tendrá primacía sobre cualquier otra ley.
 A partir de la fecha de aprobación de esta Ley, se deja sin efecto toda ley orgánica, ley general
 o especial, artículo o sección de ley, normativa, cláusulas y/o disposiciones de convenios
 colectivos, acuerdos, acuerdos suplementarios, órdenes administrativas, políticas, manuales de
+
 empleo, cartas circulares, certificaciones, reglamentos, reglas y condiciones de empleo, cartas
 normativas, planes de clasificación o retribución, cartas contractuales, y/o disposiciones aplicables
 exclusivamente a los beneficios marginales que podrán disfrutar los funcionarios o empleados
@@ -1220,7 +1224,6 @@ la Rama Ejecutiva” incluye a todas sus agencias, así como a las instrumentali
 públicas del Gobierno de Puerto Rico, irrespectivo del grado de autonomía fiscal o presupuestaria
 que de otra forma le confiriere su ley orgánica u otra legislación aplicable. La Universidad de
 Puerto Rico y el Negociado del Sistema de Emergencias 9-1-1, creado al amparo de la Ley 20-
-
 2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública”, estarán
 exentos de la aplicación de la presente Ley.
 
@@ -1270,7 +1273,6 @@ Artículos 2.04, 2.05, 2.08 al 2.11 y 2.18 serán de duración temporera y su vi
 el próximo año fiscal luego de que el Gobierno de Puerto Rico haya logrado un presupuesto
 balanceado y superado la crisis económica. Esta consideración entendemos crea el justo balance
 entre los objetivos de cumplir con el Plan Fiscal certificado y el interés de preservar la justicia
-
 social que enmarcan la protección de los beneficios que reciben nuestros trabajadores del sector
 público. Se restituirán los mismos conforme sea certificado por los miembros del Comité de
 Cumplimiento con el Plan Fiscal.
@@ -1294,7 +1296,7 @@ públicas, sujeto a lo dispuesto en el Artículo 2.03 de esta Ley.
 Los beneficios marginales de los empleados de la Rama Ejecutiva serán los siguientes:
 1. Licencia de vacaciones
 
-A A partir de la vigencia de esta Ley, todo empleado público tendrá derecho a acumular
+a. A partir de la vigencia de esta Ley, todo empleado público tendrá derecho a acumular
 licencia de vacaciones, a razón de dos y medio (2 ½) días de cada mes de servicio. Esta
 disposición no será de aplicación a los empleados docentes y directores escolares, a excepción
 del personal gerencial y administrativo del Departamento de Educación, a los empleados
@@ -1314,19 +1316,19 @@ jornada regular reducida o a jornada parcial acumularán licencia de vacaciones 
 proporcional al número de horas en que presten servicios regularmente.
 c. La licencia por vacaciones se podrá acumular hasta un máximo de sesenta (60) días
 laborables al finalizar cualquier año natural.
-d. La licencia de vacaciones se concede al empleado para proporcionarle un período razonable
-de descanso anual. Como norma general, deberá ser disfrutada durante el año natural en que
-fue acumulada. Cada agencia o instrumentalidad pública viene obligada a formular un plan de
-vacaciones, por cada año natural, en coordinación con los supervisores y los empleados, que
-establezca el período dentro del cual cada empleado disfrutará de sus vacaciones, en la forma
-
-más compatible con las necesidades del servicio. Dicho plan deberá establecerse no más tarde
-del 31 de diciembre de cada año para que entre en vigor el primero de enero de cada año
-siguiente. Será responsabilidad de las agencias, instrumentalidades públicas y de todos los
-empleados dar cumplimiento estricto al referido plan. Sólo podrá hacerse excepción por
-necesidad clara e inaplazable del servicio, debidamente certificada.
+d. La licencia de vacaciones se concede al empleado para proporcionarle un período
+razonable de descanso anual. Como norma general, deberá ser disfrutada durante el año natural
+en que fue acumulada. Cada agencia o instrumentalidad pública viene obligada a formular un
+plan de vacaciones, por cada año natural, en coordinación con los supervisores y los
+empleados, que establezca el período dentro del cual cada empleado disfrutará de sus
+vacaciones, en la forma más compatible con las necesidades del servicio. Dicho plan deberá
+establecerse no más tarde del 31 de diciembre de cada año para que entre en vigor el primero
+de enero de cada año siguiente. Será responsabilidad de las agencias, instrumentalidades
+públicas y de todos los empleados dar cumplimiento estricto al referido plan. Sólo podrá
+hacerse excepción por necesidad clara e inaplazable del servicio, debidamente certificada.
 e. La agencia o instrumentalidad pública viene obligada a, de forma diligente y con estricto
 cumplimiento de lo establecido en la presente Ley, formular y administrar el plan de
+
 vacaciones de modo que los empleados no pierdan licencia de vacaciones al finalizar el año
 natural y disfruten de su licencia regular de vacaciones.
 f. Todo empleado tendrá derecho a disfrutar de su licencia de vacaciones por un período de
@@ -1350,8 +1352,8 @@ cincuenta (50) días, en cualquier año natural, a aquellos empleados que tengan
 acumulada. Al conceder dicha licencia, se tomarán en consideración las necesidades del
 servicio y otros factores tales como los siguientes:
 
-1. la utilización de dicha licencia para actividades de mejoramiento personal del empleado,
-tales como viajes, estudios, etc.;
+1. la utilización de dicha licencia para actividades de mejoramiento personal del
+empleado, tales como viajes, estudios, etc.;
 2. enfermedad prolongada del empleado después de haber agotado el balance de licencia
 de enfermedad;
 3. problemas personales del empleado que requieran su atención personal;
@@ -1366,12 +1368,12 @@ de vacaciones anticipada requerirá en todo caso aprobación previa por escrito 
 Nominadora. Todo empleado a quien se le hubiere anticipado licencia de vacaciones y se
 separe del servicio, voluntaria o involuntariamente, antes de prestar servicios por el período
 necesario requerido para acumular la totalidad de la licencia que le fue anticipada, vendrá
-
 obligado a reembolsar al Gobierno de Puerto Rico cualquier suma de dinero que le haya sido
 pagada por concepto de tal licencia anticipada.
 k. En el caso en que a un empleado se le conceda una licencia sin sueldo, no será menester
 que éste agote la licencia de vacaciones que tenga acumulada antes de comenzar a utilizar la
 licencia sin sueldo.
+
 l. Cuando se autorice el disfrute de licencia de vacaciones acumulada o anticipada a un
 empleado, se podrá autorizar el pago por adelantado de los sueldos correspondientes al período
 de licencia, siempre que el empleado lo solicite con suficiente anticipación. Tal autorización
@@ -1411,14 +1413,13 @@ enfermedad en forma proporcional al número de horas que presten servicios regul
 d. La licencia por enfermedad se utilizará cuando el empleado se encuentre enfermo,
 incapacitado o expuesto a una enfermedad contagiosa que requiera su ausencia del trabajo para
 la protección de su salud o la de otras personas.
-
 e. Todo empleado podrá disponer de hasta un máximo de cinco (5) días al año de los días
 acumulados por enfermedad, siempre y cuando mantenga un balance mínimo de doce (12)
 días, para solicitar una licencia especial con el fin de utilizar la misma en:
-
 1. El cuidado y atención por razón de enfermedad de sus hijos o hijas.
 2. Enfermedad o gestiones de personas de edad avanzada o con impedimentos dentro del
 núcleo familiar, entiéndase cuarto grado de consanguinidad, segundo de afinidad, o
+
 personas que vivan bajo el mismo techo o personas sobre las que se tenga custodia o tutela
 legal.
 
@@ -1460,12 +1461,12 @@ Además del certificado médico, se podrá corroborar la inhabilidad del emplead
 asistir al trabajo por razones de enfermedad por cualquier otro medio apropiado. Lo anterior
 no se aplicará o interpretará de forma que se vulnere la Ley ADA ni la “Ley de Licencia
 Familiar y Médica de 1993” (LLFM).
-
 i. En casos de enfermedad en que el empleado no tenga licencia por enfermedad acumulada,
 se le podrá anticipar hasta un máximo de dieciocho (18) días laborables, a cualquier empleado
 regular que hubiere prestado servicios al Gobierno de Puerto Rico por un periodo no menor de
 un (1) año, cuando exista certeza razonable de que éste se reintegrará al servicio. Cualquier
 empleado a quien se le hubiera anticipando licencia por enfermedad y se separe del servicio,
+
 voluntaria o involuntariamente, antes de haber prestado servicios por el periodo necesario
 requerido para acumular la totalidad de la licencia que le fue anticipada, vendrá obligado a
 reembolsar al Gobierno de Puerto Rico cualquier suma de dinero que quedare al descubierto
@@ -1508,11 +1509,11 @@ del cuerpo materno por vía natural, o extraída legalmente de éste mediante pr
 quirúrgicos-obstétricos. Comprenderá asimismo, cualquier alumbramiento prematuro, el
 malparto o aborto involuntario, inclusive en este último caso, aquellos inducidos legalmente
 por facultativos médicos, que sufriere la madre en cualquier momento durante el embarazo.
-
 c. La empleada podrá optar por tomar hasta sólo una (1) semana de descanso prenatal y
 extender hasta siete (7) las semanas de descanso post-partum a que tiene derecho o hasta once
 (11) semanas, de incluirse las cuatro (4) semanas adicionales para el cuido y atención del
 menor. En estos casos, la empleada deberá someter a la agencia una certificación médica
+
 acreditativa de que está en condiciones de prestar servicios hasta una semana antes del
 alumbramiento.
 d. Durante el periodo de la licencia de maternidad la empleada devengará la totalidad de su
@@ -1555,10 +1556,10 @@ goza la empleada que tiene un alumbramiento. En el caso que adopte a un menor de
 años en adelante, tendrá derecho a la licencia de maternidad a sueldo completo por el término
 de cinco (5) semanas. Esta licencia comenzará a contar a partir de la fecha en que se reciba al
 menor en el núcleo familiar, lo cual deberá acreditarse por escrito.
-
 l. La licencia de maternidad no se concederá a empleadas que estén en disfrute de cualquier
 otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a las empleadas a
 quienes se les haya autorizado licencia de vacaciones o licencias por enfermedad y a las
+
 empleadas que estén en licencia sin sueldo por efecto de complicaciones previas al
 alumbramiento.
 m. La empleada embarazada o que adopte un menor tiene la obligación de notificar con
@@ -1601,9 +1602,9 @@ edad, a tenor con la legislación y procedimientos legales vigentes en Puerto Ri
 jurisdicción de los Estados Unidos, tendrá derecho a una licencia de paternidad que
 comprenderá el periodo de quince (15) días, a contar a partir de la fecha en que reciba al menor
 en el núcleo familiar, lo cual debe acreditarse por escrito. Al reclamar este derecho, el
-
 empleado certificará que está legalmente casado, en los casos en que aplique, y que no ha
 incurrido en violencia doméstica, delito de naturaleza sexual o maltrato de menores. Dicha
+
 certificación se realizará mediante la presentación del formulario requerido por la agencia a
 tales fines, el cual contendrá, además, la firma de su cónyuge.
 
@@ -1696,9 +1697,9 @@ instrumentalidad o corporación pública, como si se tratara de una gestión ofi
 empleado o funcionario.
 c. fines judiciales - Todo empleado citado oficialmente para comparecer ante cualquier
 Tribunal de Justicia, Fiscalía, organismo administrativo, gubernamental o agencias de
+
 gobierno, tendrá derecho a disfrutar de licencia con paga, por el tiempo que estuviese ausente
 de su trabajo con motivo de tales citaciones.
-
 d. licencia para donar sangre – Se concede una licencia con paga, por un periodo de cuatro
 (4) horas al año para acudir a donar sangre, a todo empleado del Gobierno de Puerto Rico, sus
 instrumentalidad y corporaciones públicas.
@@ -1746,7 +1747,6 @@ de la Cruz Roja Americana.
 La Licencia se otorgará siempre y cuando los servicios del funcionario sean solicitados
 por la Cruz Roja Americana y luego de la aprobación de la agencia, instrumentalidad o
 corporación pública donde se desempeñe el funcionario. La Cruz Roja Americana expedirá al
-
 empleado una certificación de los servicios prestados y el tiempo de duración de esa prestación.
 Esa certificación la presentará el empleado a la agencia, instrumentalidad o corporación
 pública donde trabaja.
@@ -1784,27 +1784,35 @@ Todo funcionario o empleado público del Gobierno de Puerto Rico tendrá derecho
 días feriados declarados como tales por el (la) Gobernador(a) de Puerto Rico o por Ley. Los días
 que se enumeran a continuación serán los días feriados que disfrutarán todos los empleados
 públicos:
+
 1. Día de Año Nuevo, que se celebrará el 1 de enero.
 2. Día de Reyes, que se celebrará el 6 de enero.
 3. Natalicio de Martin Luther King, Jr., que se celebrará el tercer lunes de enero.
-4. Día de Jorge Washington, Día de los Presidentes y el Día de los Próceres Puertorriqueños:
-Eugenio María de Hostos, José de Diego, Luis Muñoz Rivera, José Celso Barbosa, Ramón
-Emeterio Betances, Román Baldorioty de Castro, Luis Muñoz Marín, Ernesto Ramos Antonini y
-Luis A. Ferré, que se celebrará el tercer lunes de febrero.
+4. Día de Jorge Washington, Día de los Presidentes y el Día de las Mujeres y
+Hombres Próceres de Puerto Rico, en honor a la vida y obra de: Teniente Augusto
+
+Rodríguez, Eugenio María de Hostos, José de Diego, Luis Muñoz Rivera, José Celso
+Barbosa, Ramón Emeterio Betances, Román Baldorioty de Castro, Luis Muñoz Marín,
+Ernesto Ramos Antonini, Luis A. Ferré Aguayo, Lola Rodríguez de Tió, Nilita Vientós
+Gastón, Julia de Burgos, Mariana Bracetti, Ana Roque de Duprey, Luisa Capetillo,
+María Luisa Arcelay, Sor Isolina Ferré, Felisa Rincón de Gautier, María Libertad
+Gómez y Rafael Hernández Colón, que se celebrará el tercer lunes de febrero.
 5. Día de la Ciudadanía Americana, que se celebrará el 2 de marzo.
 6. Día de Abolición de la Esclavitud, que se celebrará el 22 de marzo.
-
 7. Viernes Santo, cuya celebración es en fechas movibles.
-8. Día de la Conmemoración de los Muertos en la Guerra (Memorial Day) que se celebrará el
-último lunes de mayo.
+8. Día de la Conmemoración de los Muertos en la Guerra (Memorial Day) que se
+celebrará el último lunes de mayo.
 9. Día de la Independencia de los Estados Unidos, que se celebrará el 4 de julio.
-10. Día del Trabajo, que se celebrará el primer lunes de septiembre.
-11. Día de la Raza (Descubrimiento de América), que se celebrará el segundo lunes de octubre.
-12. Día del Veterano, que se celebrará el día 11 de noviembre.
-13. Día de la Cultura Puertorriqueña y el Descubrimiento de Puerto Rico, que se celebrará el 19
-de noviembre.
-14. Día de Acción de Gracias, que se celebrará el cuarto jueves de noviembre.
-15. Día de Navidad, que se celebrará el 25 de diciembre.
+10. Día de la Constitución de Puerto Rico, que se celebrará el 25 de julio.
+11. Día de José Celso Barbosa, que se celebrará el 27 de julio.
+12. Día del Trabajo, que se celebrará el primer lunes de septiembre.
+13. Día de la Raza (Descubrimiento de América), que se celebrará el segundo lunes
+de octubre.
+14. Día del Veterano, que se celebrará el 11 de noviembre.
+15. Día de la Cultura Puertorriqueña y el Descubrimiento de Puerto Rico, que se
+celebrará el 19 de noviembre.
+16. Día de Acción de Gracias, que se celebrará el cuarto jueves de noviembre.
+17. Día de Navidad, que se celebrará el 25 de diciembre.
 
 Artículo 2.06. — Centros de Cuidado Diurno: (3 L.P.R.A. § 9476)
 
@@ -1827,6 +1835,7 @@ todo funcionario o empleado público, unionado o no unionado, que trabaje para a
 Corporación Pública, excluyendo a la Universidad de Puerto Rico, tendrá derecho a una aportación
 patronal que será determinada por el Comité de Cumplimiento con el Plan Fiscal utilizando como
 base las métricas establecidas en el Plan Fiscal, pero que nunca será menor de la aportación
+
 patronal mínima de cien dólares ($100) establecida por Ley para los empleados del Gobierno
 Central. AAFAF podrá negociar y acordar cubiertas de seguros más económicas con aseguradoras
 privadas o bajo cubierta pública para la elección del empleado en el Gobierno como Empleador
@@ -1872,6 +1881,7 @@ acumular el tiempo compensatorio hasta un máximo de doscientas cuarenta (240) h
 casos de empleados que ejerzan funciones de seguridad pública, respuestas a emergencia o
 actividades de temporadas, según estos términos se definen en la “Ley Federal de Normas
 Razonables del Trabajo”, salvo por lo dispuesto en el Artículo 10 de la Ley 53-1996 y el Artículo
+
 2.09 de la Ley 20-2017, se podrán acumular hasta cuatrocientas ochenta (480) horas. La
 compensación de tiempo extra en tiempo compensatorio no procede para las horas que el empleado
 acumule en exceso de los límites mencionados. No obstante, en el caso de los policías, según
@@ -1929,7 +1939,6 @@ final, que en ningún caso excederá el equivalente a dos (2) meses de sueldo, e
 tomará en consideración, entre otros, factores tales como las necesidades del servicio, tiempo
 durante el cual ejerció el cargo y situación fiscal de la agencia o entidad gubernamental, la
 naturaleza de las funciones desempeñadas y los créditos de licencia de vacaciones acumuladas
-
 en empleos anteriores en el Gobierno y no disfrutada al pasar a ocupar puestos de
 nombramiento por el Gobernador. Aquellas personas que hayan recibido el pago por una
 compensación final, según las disposiciones de esta Ley, vendrán obligadas a devolver la
@@ -1964,6 +1973,7 @@ a la Ley 45-1998, la Oficina coordinará y supervisará la creación y funcionam
 Comité de Negociación compuesto por su personal y aquel que designe la Oficina de
 Gerencia y Presupuesto. La Oficina realizará estudios comparativos de convenios
 colectivos y ofrecerá adiestramientos en el área laboral a aquellas agencias que lo soliciten.
+
 f. ...
 g. ...
 h. ...
@@ -1976,7 +1986,6 @@ Reclutamiento, Ascenso y Adiestramiento en el Servicio Público. De igual manera
 mantendrá un registro en línea; disponiéndose que las agencias, instrumentalidades
 públicas, así como las corporaciones públicas, con excepción de la Oficina propia del
 Gobernador, de los Municipios, del Tribunal Supremo, de las Oficinas del Juez Presidente
-
 y del Administrador de los Tribunales, de las Cámaras Legislativas, y de las Legislaturas
 Municipales, deberán cumplir con la obligación de remitir mensualmente a la Oficina de
 Administración y Transformación de los Recursos los Humanos del Gobierno de Puerto
@@ -2010,6 +2019,7 @@ Las disposiciones de esta Ley no le serán aplicables a las siguientes agencias 
 Gobierno e instrumentalidades gubernamentales:
 
 1. ...
+
 ...
 5. Oficina Propia del Gobernador.
 ...
@@ -2024,7 +2034,6 @@ de cumplimiento en cuanto a las áreas esenciales al principio de mérito.
 De igual forma, el concepto de la movilidad y el mecanismo establecido por la
 Oficina para implementar el movimiento de los empleados públicos aplicará en las
 corporaciones públicas o público privadas, agencias que funcionan como empresas o
-
 negocios privados como las Alianzas Público Privadas Participativas (APP+P) y los
 municipios.”
 
@@ -2059,6 +2068,7 @@ partir de la aprobación de la presente Ley para crear los planes de movilidad, 
 deben corresponder a las necesidades inmediatas en la prestación de servicios en el
 Gobierno de Puerto Rico.
 2. ...
+
 3. ...
 4. ...
 5. ...
@@ -2071,7 +2081,6 @@ Gobierno de Puerto Rico.
 12. ...
 13. ...
 5. Otras Acciones
-
 (a) Destaque – se autoriza la asignación temporal de un funcionario o empleado de una
 agencia de la Rama Ejecutiva o municipio y viceversa, para brindar servicios mutuos en
 alguna de dichas jurisdicciones. El funcionario o empleado destacado continuará ocupando
@@ -2105,6 +2114,7 @@ beneficio de libertad bajo palabra que cumpla su sentencia en la libre comunidad
 aquellas limitaciones impuestas por los organismos del Sistema Correccional
 Gubernamental, podrá someter su solicitud de habilitación en cualquier momento al
 Departamento del Trabajo y Recursos Humanos o en su defecto, la Agencia para la cual
+
 presta servicios vendrá obligada a someterla. El empleado continuará desempeñándose en
 su puesto hasta tanto el Secretario del Trabajo y Recursos Humanos determine lo contrario.
 c. ...
@@ -2118,7 +2128,6 @@ Rico”, para que lea como sigue:
 
 A los fines de asegurar la fiel aplicación del Principio de Mérito en el Servicio Público
 durante períodos pre y post eleccionarios, las Autoridades Nominadoras de las agencias,
-
 instrumentalidades y corporaciones públicas del Gobierno de Puerto Rico se abstendrán de
 efectuar cualquier transacción de personal que incluya las áreas esenciales al Principio de
 Mérito, tales como nombramientos, ascensos, descensos, traslados; tampoco podrán efectuar
@@ -2149,6 +2158,7 @@ Gobierno de Puerto Rico”, para que lea como sigue:
 Las siguientes guías son aplicables a todas las agencias gubernamentales bajo esta Ley:
 1. ...
 2. ...
+
 3. La Oficina administrará el plan de retribución en relación con las áreas esenciales al
 principio de mérito. Estas no podrán efectuar ninguna acción que atente o sea contraria al
 principio de mérito en las transacciones de personal en el servicio público de carrera.
@@ -2193,6 +2203,7 @@ empleados como testigos en casos criminales”.
 g. Ley 281-2003, según enmendada, conocida como “Ley para la Administración del Servicio de
 Jurado de Puerto Rico”.
 h. Ley 24-2002, según enmendada.
+
 i. Ley 49 de 27 de junio de 1987, según enmendada.
 j. Ley 134-1998, según enmendada.
 k. Ley 154-2000, según enmendada.
@@ -2251,7 +2262,6 @@ corresponda al cargo sobre el total de primas suscritas durante un mes, no más 
 cinco (5) del mes siguiente. El Departamento de Hacienda establecerá mediante reglamento la
 manera en que se realizará este pago y podrá diseñar y acordar otros métodos para el cobro por
 este concepto, siempre que el cambio redunde en un recaudo efectivo y constante. En la misma
-
 fecha, cada aseguradora y la Asociación de Suscripción Conjunta será responsable de remitir
 al Departamento de Hacienda la cantidad que corresponda al cargo establecido en el Artículo
 7(b)(3). El Departamento de Hacienda establecerá mediante reglamento la manera en que se
@@ -2281,6 +2291,7 @@ dividendos que reciban los aseguradores privados miembros de la Asociación de
 Suscripción Conjunta no estarán sujetos a ninguna otra contribución. Los recaudos
 obtenidos a través de la contribución especial y única aquí dispuesta, no serán
 considerados como parte del cómputo de ninguna de las fórmulas existentes para el
+
 cálculo de asignaciones presupuestarias a ser consignadas como parte del proceso
 presupuestario constitucional.
 (ii) En un término que no excederá de quince (15) días de aprobada esta Ley, la Junta
@@ -2300,7 +2311,6 @@ de Hacienda, quien depositará los fondos en el Fondo General del Gobierno de Pu
 Rico. Durante ese mismo término la Asociación de Suscripción Conjunta desembolsará
 a sus miembros los dividendos autorizados a tenor con la participación proporcional de
 cada miembro.
-
 ...”.
 
 Artículo 3.03. — Se enmiendan los incisos (a), (b) y (d) del Artículo 7 de la Ley Núm. 253 de 27
@@ -2328,6 +2338,7 @@ incremento neto de la prima conforme la cantidad establecida en el inciso (a) de
 Artículo, entre el costo total ajustado de la prima. El por ciento resultante será aplicado a
 los ingresos generados por las aseguradoras, incluyendo la Asociación de Suscripción
 Conjunta, luego de descontados los gastos administrativos y costos relacionados a la
+
 producción de la prima. El balance que resulte al aplicar el por ciento según establecido en
 esta fórmula será transferido al Fondo General del Gobierno de Puerto Rico. Este cargo no
 constituye una contribución sobre prima.
@@ -2370,6 +2381,7 @@ necesarias para cumplir con lo dispuesto en el Plan Fiscal aprobado para el Gobi
 Rico y el que rija a sus corporaciones. Este comité velará porque la transferencia de los fondos
 según se dispone en el Artículo 4.01 de la presente Ley no afecten los servicios que ofrecen las
 corporaciones públicas e instrumentalidades y que sean los sobrantes disponibles luego de haber
+
 sido cubiertos los gastos operacionales y obligaciones de dichas entidades, conforme con el
 presupuesto de gastos recomendado por la Oficina de Gerencia y Presupuesto para cado año fiscal.
 
@@ -2419,6 +2431,7 @@ certificación tendrá que establecer la necesidad, término y la cantidad de fo
 cubrir una deficiencia significativa ocasional en el flujo de caja para cumplir con el Plan Fiscal del
 Gobierno de Puerto Rico. Dicha certificación será firmada y juramentada por el Director Ejecutivo
 de la Autoridad de Asesoría Financiera y Agencia Fiscal (AAFAF) y por el Director de la Oficina
+
 de Gerencia y Presupuesto. La firma y el juramento de estos funcionarios en la certificación será
 indelegable. En dicha certificación los funcionarios acreditarán que la información es correcta,
 exacta y verídica conforme a la realidad fiscal del Gobierno de Puerto Rico.
@@ -2437,7 +2450,6 @@ Se declara como política pública del Gobierno de Puerto Rico la mejor utilizac
 propiedades inmuebles que no se estén utilizando por el Estado, con el propósito de hacerle llegar
 mayores recursos al erario. Además, se propicia que aquellas propiedades inmuebles que en la
 actualidad están en total desuso, puedan dedicarse a actividades para el bienestar común, ya sean
-
 para usos sin fines de lucro, comerciales o residenciales que promuevan la activación del mercado
 de bienes inmuebles y la economía en general.
 
@@ -2462,6 +2474,7 @@ previa a la subasta. La oferta se hace a viva voz, donde los restantes licitador
 las ofertas.
 E. Subasta Pública en Sobre Sellado – Proceso de subasta donde los licitadores hacen su oferta
 secreta en un sobre sellado, cuyo procedimiento se establecerá por reglamento.
+
 F. Venta Directa – Proceso para disponer de una propiedad con una parte que ha cumplido con
 los criterios que se establezcan por reglamento.
 
@@ -2485,7 +2498,6 @@ miembros del Comité no devengarán salario alguno ni compensación por concepto
 el ejercicio de los deberes y facultades que le impone esta Ley. Disponiéndose además, que nada
 de lo aquí establecido aplicará a bienes inmuebles de la Compañía de Fomento Industrial, el Banco
 Gubernamental de Fomento, la Administración de Terrenos, la Autoridad del Distrito del Centro
-
 Convenciones y sus respectivas subsidiarias, en tanto y en cuanto tengan ya establecido a la fecha
 de vigencia de esta Ley un proceso de venta de bienes inmuebles cónsono con este Capítulo.
 
@@ -2509,6 +2521,7 @@ d. Negociar, otorgar contratos, tramitar la disposición de propiedad inmueble d
 Ejecutiva del Gobierno de Puerto Rico y todos aquellos otros instrumentos y acuerdos con
 cualquier persona natural o jurídica necesarios o convenientes para ejercer los poderes y funciones
 conferidas en esta Ley.
+
 e. Entablar cualquier acción judicial para proteger o poner en vigor la política pública establecida
 en esta Ley.
 f. Nombrar aquellos oficiales, agentes y empleados que sean necesarios para el adecuado
@@ -2531,7 +2544,6 @@ deberes:
 a. Deberá establecer mediante reglamento un procedimiento uniforme, eficiente y efectivo para
 la disposición y transferencias de los bienes inmuebles de la Rama Ejecutiva del Gobierno de
 Puerto Rico, ya sea mediante subasta pública a viva voz, subasta pública en sobre sellado o
-
 mediante venta directa. Dicho procedimiento deberá proveer un sistema justo de competencia que
 garantice el interés público. El Comité deberá disponer claramente cuándo se podrá hacer una
 venta directa.
@@ -2619,7 +2631,6 @@ de las disposiciones de la Ley 5-2017. Esta disposición tendrá supremacía sob
 que contravenga o sea inconsistente con lo aquí establecido. Para cada año fiscal, cualquier
 cantidad en exceso de la presupuestada y autorizada por la Oficina de Gerencia y Presupuesto
 a las dependencias y corporaciones públicas provenientes de fondos especiales estatales
-
 ingresarán al Fondo Presupuestario creado en virtud de la Ley Núm. 147 del 18 de junio de
 1980, según enmendada. Esta disposición no será de aplicación a aquellos fondos que son
 asignados a los municipios en virtud del Impuesto sobre Ventas y Uso. Esta disposición no
@@ -2643,9 +2654,7 @@ Rico”, para que lean como sigue:
 “Artículo 8.-Asignaciones de fondos públicos.
 
 (a) ...
-
 ...
-
 (h) Las asignaciones y los fondos sin año económico determinado, que hayan permanecido en
 los libros sin movimiento de desembolso u obligación por un (1) año, se considerarán para los
 efectos de esta Ley, como que han cumplido sus propósitos por lo que se cerrarán e ingresarán
@@ -2665,7 +2674,6 @@ mayor a tres (3) años, podrá solicitarlo justificando la necesidad de mantener
 la Oficina de Gerencia y Presupuesto por lo menos tres (3) meses antes de que se venza el
 referido término. Durante este período, la Oficina de Gerencia y Presupuesto analizará la
 petición y determinará la necesidad de mantener vigente la asignación, el término por el cual
-
 se extenderá la misma y la cantidad. Dichos recursos serán reprogramados por la Asamblea
 Legislativa.
 
@@ -2712,10 +2720,9 @@ en aumento de forma escalonada de la siguiente forma:
 2. Un treinta y dos por ciento (32%) para el año fiscal 2017-2018;
 3. Un treinta y cinco por ciento (35%) para el año fiscal 2018-2019;
 4. Un treinta y ocho por ciento (38%) para el año fiscal 2019-2020;
-
 5. Un cuarenta por ciento (40%) para el año fiscal 2020-2021;
-Este aumento escalonado se aplicará si la Oficina de Gerencia y Presupuesto establece
 
+Este aumento escalonado se aplicará si la Oficina de Gerencia y Presupuesto establece
 que la situación fiscal permite el aumento o si produce un ahorro al fisco. Además, el Secretario
 de Hacienda estará obligado a reservar al menos un tres por ciento (3%) del flujo de efectivo
 que recibe para el pago de la partida de compra de materiales a las micro, pequeñas y medianas
@@ -2736,9 +2743,7 @@ para el Año Fiscal 2016-2017, a un treinta y dos por ciento (32%) para el Año 
 2018, a un treinta y cinco por ciento (35%) para el Año Fiscal 2018-2019, a un treinta y ocho
 por ciento (38%) para el Año Fiscal 2019-2020 y a un cuarenta por ciento (40%) para el Año
 Fiscal 2020-2021, siempre que la situación fiscal lo permita. La OGP establecerá por
-reglamento los requisitos para el cumplimiento con el referido por ciento de reserva.
-
-...”.
+reglamento los requisitos para el cumplimiento con el referido por ciento de reserva. ...”.
 
 CAPÍTULO 8. — ARBITRIOS A LOS CIGARRILLOS Y PRODUCTOS DERIVADOS DEL
 TABACO.
@@ -2758,7 +2763,6 @@ vegetal natural o sintética, o cualquier mezcla de los mismos, o picadura de cu
 materia o sustancia sólida, envuelto en papel o en cualquier sustancia o material que no
 contenga tabaco, el cual por su apariencia, el tipo de tabaco usado en el relleno, su envoltura
 o rotulación, sea susceptible de ser usado, ofrecido o comprado como un cigarrillo; y
-
 (2) cuya longitud, circunferencia y peso no exceda de la longitud, circunferencia y peso
 máximo que establezca el Secretario mediante reglamento, carta circular, u otra
 determinación administrativa de carácter general.
@@ -2785,6 +2789,7 @@ el arbitrio que se dispone a continuación:
 de libra.
 (2) Tabaco Suelto: Veinticinco dólares con cincuenta centavos ($25.50) por cada libra o
 fracción de libra.
+
 (3) Papel de cigarrillo: tres dólares ($3.00) por cada cincuenta papeles o fracción que no
 exceda las seis pulgadas y media (6 ½’’). De exceder las seis pulgadas y media (6 ½’’),
 cada dos y tres cuartos (2 ¾) de pulgadas, o fracción, se considerará un (1) papel de
@@ -2805,7 +2810,6 @@ relleno, su envoltura o rotulación, sea susceptible de ser usado, ofrecido o co
 como un cigarro, cigarrito, “little cigar”, tabaquitos, o cualquier otro producto; y
 (ii) que no sea un cigarrillo, según este término se define en la Sección 3020.05 de este
 Código.
-
 (2) Tabaco suelto.- Significará cualquier tipo de tabaco, mezclado o no con cualquier otra
 sustancia, que no esté envuelto en material alguno y que por su apariencia, características
 intrínsecas, empaque o rotulación, se preste a ser utilizado y pueda ser ofrecido o comprado
@@ -2875,6 +2879,7 @@ electrónico, químico o mecánico, que puede ser utilizado para producir vapor 
 o cualquier otra sustancia como solución o cualquier otra forma, el cual por su apariencia,
 tamaño, su envoltura o rotulación, sea susceptible de ser usado, ofrecido o comprado como
 un cigarrillo electrónico, cigarro electrónico o pipa electrónica.
+
 (2) Cartucho de nicotina.- Significará un cartucho de vapor o cualquier otro contenedor de
 nicotina en una solución líquida que esté diseñado para ser utilizado con o en un cigarrillo
 electrónico o vaporizador.
@@ -2899,7 +2904,6 @@ paquetes, envolturas en que fueren envasados, envueltos, o empaquetados, una eti
 información y características que por reglamento se establezca, disponiéndose que en el caso
 de los cartuchos de nicotina estos deberán contener los mililitros actuales de solución de
 nicotina en la forma y manera que establezca el Secretario. Cada caja, paquete, envoltura o
-
 cajetilla deberá tener estampada en sitio visible y en forma clara y legible la palabra
 “tributable” o “taxable”. En aquellos casos donde el artículo sea vendido de forma individual,
 el mismo deberá tener estampado en sitio visible y en forma clara y legible la palabra
@@ -2920,6 +2924,7 @@ matrícula extranjera y de los Estados Unidos de América y los vendidos a los b
 de países extranjeros y a los buques de países extranjeros en visita de cortesía en Puerto Rico.
 Esta exención solamente se concederá cuando la entrega de cigarrillos, cigarros, tabaco suelto,
 papel de cigarrillo, tubos de cigarrillo, tabaco de mascar, tabaco en polvo, cigarrillos
+
 electrónicos, cartuchos de nicotina y vaporizadores, se haga de acuerdo a las reglas y
 procedimientos que establezca el Secretario y su violación conllevará la obligación del pago
 de los arbitrios que correspondan de parte del introductor o del distribuidor, según sea el caso.
@@ -2944,7 +2949,6 @@ exportación, sujeto a aquellos requisitos o condiciones que imponga el Secretar
 reglamento, disponiéndose que esta exención no será de aplicación a los cigarrillos, cigarros,
 tabaco suelto, tabaco de mascar, tabaco en polvo, papel de cigarrillo, tubos de cigarrillo,
 cigarrillos electrónicos, cartuchos de nicotina y vaporizadores que se vendan en Tiendas y
-
 Terminales Aéreos o Marítimos a personas que no salgan del territorio aduanero de los Estados
 Unidos.”
 
@@ -2964,24 +2968,24 @@ Cigarrillos- Detallistas Sitio Fijo, Ambulante y por cada $750
 máquina expendedora de cigarrillos $300
 Ventas al Por Mayor desde Vehículos de Motor de
 Cigarrillos – por vehículo $300
-Gasolina- Mayorista
-Clase A $6,000
-Gasolina- Detallista Clase B $2,500
-Clase A
-Detallista– Venta de Bebidas Alcohólicas, Cigarrillos y Clase B $900
-Partes y Accesorios de Vehículos - por local $100
-Vehículos de Motor- Traficantes
-Clase A $200
-Vehículos Partes y Accesorios al Por Mayor y al Detalle Clase B $1,000
-Clase A
-Traficantes al Detalle en Cigarrillos y Bebidas Alcohólicas Clase B $200
-por Tiempo Limitado (15 días) Clase C $2,000
-Traficantes al Detalle- “Shows Vehículos de Motor” por
-Tiempo Limitado (Vehículos, Partes y Accesorios) (15 días) $800
-Cemento-Fabricante o Traficante al Por Mayor $100
 
-Armeros-Traficantes en Armas y Municiones $25
-
+Gasolina- Mayorista Clase A $6,000
+Clase B $2,500
+Gasolina- Detallista Clase A
+Clase B $900
+Detallista– Venta de Bebidas Alcohólicas, Cigarrillos y $100
+Partes y Accesorios de Vehículos - por local
+Vehículos de Motor- Traficantes Clase A $200
+Clase B $1,000
+Vehículos Partes y Accesorios al Por Mayor y al Detalle Clase A
+Clase B $200
+Traficantes al Detalle en Cigarrillos y Bebidas Alcohólicas Clase C $2,000
+por Tiempo Limitado (15 días)
+Traficantes al Detalle- “Shows Vehículos de Motor” por $800
+Tiempo Limitado (Vehículos, Partes y Accesorios) (15 días) $100
+Cemento-Fabricante o Traficante al Por Mayor
+$25
+Armeros-Traficantes en Armas y Municiones
 $100
 Clase A $250,000
 Clase B $200,000
@@ -3013,6 +3017,7 @@ posteriormente venda o traspase los cigarrillos, cigarros, tabaco suelto, papel 
 tubos de cigarrillo, tabaco de mascar, tabaco en polvo, cigarrillos electrónicos, cartuchos
 de nicotina o vaporizadores así adquiridos a personas que no tengan derecho a la exención
 del apartado (c) de la Sección 3030.18 de este Código; o
+
 (2) adquiera cigarrillos, cigarros, tabaco suelto, papel de cigarrillo, tubos de cigarrillo,
 tabaco de mascar, tabaco en polvo, cigarrillos electrónicos, cartuchos de nicotina o
 vaporizadores en las tiendas denominadas “Post Exchanges” instaladas en establecimientos
@@ -3055,6 +3060,7 @@ enmendada, para que lea como sigue:
 
 Comenzando en el Año Fiscal 1995-96, el Fondo de Emergencia será capitalizado
 anualmente por una cantidad no menor de un quinto del uno por ciento (0.2%) del total de la
+
 Resolución Conjunta del Presupuesto. A partir del Año Fiscal 1998-99, dicha aportación será
 de una cantidad no menor del uno por ciento (1%) del total de las rentas netas del año fiscal
 anterior. Disponiéndose que hasta el Año Fiscal 2020-2021, dicha aportación será por la
@@ -3117,9 +3123,8 @@ efecto, invalide o declare inconstitucional su aplicación a alguna persona o ci
 Asamblea Legislativa hubiera aprobado esta Ley sin importar la determinación de separabilidad
 que el Tribunal pueda hacer.
 
-Artículo 10.06. — Vigencia.
-
-Esta Ley comenzará a regir inmediatamente después de su aprobación.
+Artículo 10.06. — Vigencia. Esta Ley comenzará a regir inmediatamente después de su
+aprobación.
 
 Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
 Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
