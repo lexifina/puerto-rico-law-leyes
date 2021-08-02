@@ -50,7 +50,8 @@ Ley Núm. 11 de 20 de Enero de 2018
 Ley Núm. 101 de 15 de Mayo de 2018
 Ley Núm. 299 de 29 de Diciembre de 2018
 
-Ley Núm. 147 de 27 de Septiembre de 2019)
+Ley Núm. 147 de 27 de Septiembre de 2019
+Ley Núm. 20 de 2 de Agosto de 2021)
 
 Para crear el Departamento de Asuntos del Consumidor; establecer sus funciones, poderes y
 facultades; para transferirle las funciones y poderes de la Administración de Servicios al
@@ -94,6 +95,7 @@ la Administración de Servicios al Consumidor, ni las disposiciones sustantivas 
 jurídico vigente, ni las estructuras administrativas creadas por diversas leyes especiales han
 conseguido implementar o vindicar adecuadamente los derechos del consumidor, y mientras
 existen Departamentos del Gobierno, a nivel de gabinete, ejerciendo funciones en beneficio de
+
 otros sectores de nuestro pueblo, no existe tal Departamento en beneficio del sector consumidor,
 que es el mayoritario.
 
