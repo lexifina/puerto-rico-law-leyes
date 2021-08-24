@@ -12,7 +12,8 @@ Ley Núm. 21 de 12 de enero de 2020
 Ley Núm. 22 de 12 de enero de 2020
 Ley Núm. 116 de 14 de agosto de 2020
 
-Ley Núm. 150 de 18 de noviembre de 2020)
+Ley Núm. 150 de 18 de noviembre de 2020
+Ley Núm. 31 de 24 de agosto de 2021)
 
 Para crear la “Ley de la Administración de Servicios Generales para la Centralización de las
 Compras del Gobierno de Puerto Rico de 2019”; para derogar el Plan de Reorganización
@@ -43,6 +44,7 @@ devolverle la confianza al pueblo de Puerto Rico. Para lograr esto, se requiere 
 concienzuda de los servicios que provee el Gobierno, a fin de reestructurar estructuras ineficientes
 para lograr transparencia. La falta de rendición de cuentas y supervisión adecuada, así como la
 falta de tecnología, transparencia y uniformidad en los procesos de compras y contratación del
+
 Gobierno de Puerto Rico, hacen el terreno fértil para que la corrupción y malversación de fondos
 se generalice sin tener mayores consecuencias.
 
@@ -91,9 +93,9 @@ excesivos. Hoy día no existe un mecanismo efectivo de medición y análisis de 
 generar informes adecuados de los bienes adquiridos y los servicios contratados por parte del
 Gobierno de Puerto Rico. Otro problema existente es la falta de uniformidad en los procesos de
 compras, como resultado de la coexistencia de sobre 188 reglamentos que rigen los procedimientos
+
 de compras en las diversas entidades gubernamentales. La falta de rendición de cuentas y
 supervisión adecuada, así como la falta de tecnología, transparencia y uniformidad, hacen el
-
 proceso de compras un terreno fértil para que la corrupción y malversación de fondos se generalice
 sin tener mayores consecuencias. Como resultado de lo anterior, el Gobierno de Puerto Rico gasta
 más de seis mil (6,000) millones de dólares en bienes y servicios cada año, lo que redunda en que
@@ -140,6 +142,7 @@ los principios y orientaciones políticas para la gestión y el control de la ad
 servicios y construcción para fines públicos; recursos administrativos y judiciales para la
 resolución de controversias contractuales, y; un conjunto de normas éticas. Al día de hoy, dieciséis
 (16) estados progresistas de los Estados Unidos de América (USA), incluyendo el territorio de
+
 Guam, han elaborado códigos de contratación basados en él Código Modelo de Contratación de la
 American Bar Association para los Gobiernos Estatales y Locales.
 
