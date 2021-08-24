@@ -12,8 +12,9 @@ Ley Núm. 197 de 7 de agosto de 2008
 Ley Núm. 131 de 15 de noviembre de 2013
 Ley Núm. 79 de 4 de junio de 2015
 Ley Núm. 16 de 21 de enero de 2018
+Ley Núm. 33 de 24 de marzo de 2020
 
-Ley Núm. 33 de 24 de marzo de 2020)
+Ley Núm. 26 de 24 de agosto de 2021)
 
 Para crear la Ley Especial de Cooperativas Juveniles.
 
@@ -49,11 +50,11 @@ electivo de Cooperativismo.
 Las cooperativas juveniles escolares, han surgido en las escuelas, por la necesidad de ofrecerle
 a los estudiantes meriendas y efectos escolares.
 
+“Ley Especial de Cooperativas Juveniles” [ Ley 220-2002, según enmendada]
+
 El Capítulo 33 de la Ley General de Sociedades Cooperativas (Ley 50) del 4 de agosto de 1994
 
 [Nota: Derogada y sustituida por la Ley 239-2004, “Ley General de Sociedades Cooperativas de Puerto Rico de
-
-“Ley Especial de Cooperativas Juveniles” [ Ley 220-2002, según enmendada]
 
 2004”], según enmendada dispone que la Administración de Fomento Cooperativo [Nota: Sustituida
 por la Comisión de Desarrollo Cooperativo de Puerto Rico, Ley 247-2008, Art.14] tiene la responsabilidad de
