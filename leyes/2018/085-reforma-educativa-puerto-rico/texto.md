@@ -13,7 +13,8 @@ Ley Núm. 63 de 6 de julio de 2020
 Ley Núm. 98 de 8 de agosto de 2020
 Ley Núm. 124 de 15 de agosto de 2020
 
-Ley Núm. 160 de 30 de diciembre de 2020)
+Ley Núm. 160 de 30 de diciembre de 2020
+Ley Núm. 26 de 24 de Agosto de 2021)
 
 Para establecer la “Ley de Reforma Educativa de Puerto Rico”, con el propósito de fijar la
 nueva política pública del Gobierno de Puerto Rico en el área de educación; revisar y
@@ -90,9 +91,9 @@ desconocido, convirtiendo al estudiante en un ciudadano sin limitaciones geográ
 Según el Instituto de Estadísticas de Puerto Rico, al mes de julio de 2017, la distribución
 porcentual de las personas empleadas por nivel educacional es como sigue: con grado
 universitario, 54.9%; con estudios postsecundarios no universitario, 5.2%; con diploma de escuela
+
 superior, 29.6%; con nivel intermedio, 1.5% y con nivel elemental, 1.7%; otro grado o no supieron
 informar 2.5%. La educación no sólo fomenta el crecimiento del individuo, sino que impacta
-
 directamente el desarrollo económico, debido a que el mejor recurso de cada lugar es su capital
 humano y sus ciudadanos preparados.
 
@@ -138,15 +139,14 @@ propiedad ni fondos públicos para el sostenimiento de escuelas o instituciones 
 no sean las del Estado. Nada de lo contenido en esta disposición impedirá que el Estado pueda
 prestar a cualquier niño servicios no educativos establecidos por la ley para protección o
 bienestar de la niñez. La asistencia obligatoria a las escuelas públicas primarias, hasta donde
+
 las facilidades del Estado lo permitan, según se dispone en la presente, no se interpretará como
 aplicable a aquellos que reciban instrucción primaria en escuelas establecidas bajo auspicios
 no gubernamentales.”
-
 Como se puede apreciar, nuestra Carta Magna regula aspectos generales de la educación de
 nuestros niños. “La educación de los niños no es un fin público cualquiera – es uno de los más
 importantes que tiene el Estado, proclamado constitucionalmente en la Sec. 5 del Art. II”, Asoc.
 Maestros P.R. v. Srio. Educación, 137 D.P.R. 528, 601 (1994).
-
 El sistema de educación pública es la punta de lanza del desarrollo económico y social en
 Puerto Rico. Es precisamente este sistema, el que se ocupa de educar y preparar para el futuro a la
 gran mayoría de los niños de la Isla. Ciertamente, mejorar el sistema de educación pública ha sido,
@@ -155,20 +155,17 @@ del Departamento es mayor al de cualquier otra agencia, tenemos que aceptar que 
 pública en Puerto Rico no está a la altura de otras jurisdicciones ni cumple con las necesidades
 tecnológicas de los tiempos. De igual forma, y más preocupante aún, se ha perdido lo que debe ser
 el norte de todos: el bienestar de los niños.
-
 La educación siempre es, y ha sido un tema medular en cualquier programa de gobierno. El
 Plan para Puerto Rico, plataforma que recibió el aval del pueblo en las urnas en noviembre de
 2016, no es la excepción. Esta Ley está fundamentada en los compromisos que hiciéramos con el
 pueblo y garantiza que la educación en Puerto Rico responda a las necesidades de una sociedad en
 evolución constante, impactada por elementos globales emergentes y por los devastadores efectos
 de los recientes huracanes Irma y María, mientras se mantiene y refuerza la ética y los valores.
-
 Un sistema de educación de excelencia debe proveer para que el participante sea el núcleo de
 ideas innovadoras, promoviendo alternativas y soluciones a situaciones vinculadas a su comunidad
 y a la sociedad en general. Como consecuencia, las escuelas deben servir como conducto de ideas
 concretas y soluciones viables que respondan al desarrollo económico y social, tanto globalmente,
 como de nuestro Puerto Rico contemporáneo.
-
 La Ley 149-1999, según enmendada, conocida como “Ley Orgánica del Departamento de
 Educación de Puerto Rico”, ha sido la piedra angular de la educación pública en Puerto Rico. La
 misma atiende aspectos administrativos del Departamento, de nuestros maestros, así como la
@@ -176,7 +173,6 @@ política pública educativa en el salón de clases. Sin embargo, aunque el esp�
 darle autonomía a las comunidades para empoderarse de la educación de sus hijos, la carencia de
 suficientes garras y parámetros malogró ese fin. Con la presente Ley, pretendemos alcanzar una
 verdadera reforma del sistema educativo de Puerto Rico.
-
 El objetivo de esta reforma es poner los mejores intereses de los estudiantes por encima de
 todo, para que puedan recibir una educación de calidad que les permita desarrollar al máximo sus
 capacidades y convertirse en adultos plenos contribuyendo al bienestar de nuestra sociedad desde
@@ -186,14 +182,13 @@ actual de la Isla en medio de retos económicos gigantes y luego de sufrir el em
 Irma y María. Para esto, establecemos cambios fundamentales en la dirección educativa de Puerto
 Rico. Comenzamos creando una arquitectura que nos permite llegar a nuestra meta, cambiando
 legislación que obstaculiza y se opone a los cambios fundamentales que requieren los tiempos.
-
 Tomando al estudiante como el estandarte del Departamento, se reenfocan las gestiones
 administrativas, académicas y de recursos humanos, para priorizar el derecho educativo de los
+
 estudiantes. Por otro lado, con el propósito de proveer escuelas de alto rendimiento y la
 disponibilidad de recursos humanos de excelencia, es necesaria la consideración de varios
 elementos que deben ser diseñados con cuidado, transparencia y competencia por parte del nivel
 central del Departamento. Dentro de este proceso, existe la necesidad de un sistema de rendición
-
 de cuentas, constante comunicación con la ciudadanía en general y seguimiento a la
 implementación de los diversos cambios en todos los niveles del sistema.
 
@@ -239,12 +234,12 @@ social, cultural y económico de ésta y de futuras generaciones.
 Además de la Constitución de Puerto Rico, el marco filosófico donde se fundamentará
 el sistema educativo en Puerto Rico tendrá su génesis en la Declaración Universal de los Derechos
 Humanos, proclamada por la Asamblea General de las Naciones Unidas en París, el 10 de
+
 diciembre de 1948, en su Resolución 217 A (III), como un ideal común para todos los pueblos y
 naciones. Específicamente, en su Artículo 26 establece que:
 
 “1. Toda persona tiene derecho a la educación. La educación debe ser gratuita, al menos
 en lo concerniente a la instrucción elemental y fundamental. La instrucción elemental será
-
 obligatoria. La instrucción técnica y profesional habrá de ser generalizada; el acceso a los
 estudios superiores será igual para todos, en función de los méritos respectivos.
 2. La educación tendrá por objeto el pleno desarrollo de la personalidad humana y el
@@ -286,12 +281,13 @@ conocimientos que preparen a los estudiantes de manera competente y con creativi
 enfrentarse a los retos del mundo moderno. La educación debe responder a las variadas
 necesidades y talentos de los estudiantes, diversificando los ofrecimientos con alternativas
 creativas de aprendizaje y evaluación, tanto en horario regular como en horario extendido.
+
 Reconocemos la importancia del desarrollo del conocimiento y las competencias académicas, en
 armonía con el desarrollo emocional y social del estudiante.
+
 Como Misión tiene garantizar una educación gratuita y no sectaria, que desarrolle las actitudes,
 destrezas y conocimientos de todos los estudiantes para que los preparen para desempeñarse con
 éxito en un mercado laboral globalizado y de manera competente y con creatividad a los retos del
-
 mundo moderno, independientes, aprendices de por vida, respetuosos de la ley y del ambiente
 natural, y capaces de contribuir al bienestar común.”
 
@@ -335,13 +331,13 @@ evaluar la interacción entre los distintos componentes sociales (hogar, comunid
 grupos en general) y la educación, las organizaciones educativas públicas y privadas, tanto de
 nivel preescolar como postsecundario y la educación en su importante rol de creadora de
 cambios sociales positivos para toda la población.
+
 • Los fundamentos filosóficos son un medio de reflexionar de manera crítica y constructiva,
 analizar las diversas escuelas filosóficas y las variadas e importantes proposiciones
 epistemológicas, axiológicas y valorativas, que justifican los propósitos de la educación en la
 sociedad contemporánea puertorriqueña.
 • Los fundamentos psicológicos son un medio de reflexión crítica del marco de referencia para
 entender los procesos que ocurren en los distintos ambientes en los que se desenvuelven los
-
 profesionales de la educación. Estos procesos incluyen el conocimiento de: objetivos
 educativos y diseño instruccional; desarrollo, personalidad y aptitud del estudiante; proceso
 de aprendizaje, teorías del aprendizaje, de la creatividad y la motivación; los métodos de
@@ -382,13 +378,13 @@ puertorriqueño son, entre otros:
 progresiva; el educador debe buscar siempre algún ejercicio conveniente al desarrollo de
 las facultades humanas. El maestro es un auxiliar de la naturaleza donde el ejercicio
 siempre se aplica a un objeto y así debe hacerse en el arte educativo. Según Hostos, el
+
 mundo que nos rodea estimula el desarrollo de la razón y la enseñanza debe ser adecuada
 al estado del desarrollo de la razón y a sus objetos propios en cada etapa. La enseñanza
 debe basarse siempre en los conocimientos previamente adquiridos y la observación es
 base indispensable de nuestro conocimiento. Hostos abogó por el derecho del niño a buscar
 la verdad por sí mismo, a eliminar la memorización mecánica y por la actividad creativa
 como única forma de crear los intereses cognitivos. También, dio importancia al estudio
-
 científico bajo el sistema de intuir para inducir, inducir para deducir y deducir para
 sistematizar.
 • Paulo Freire (brasilero): Para Freire, la educación tiene que ser liberadora, para que el ser
@@ -427,6 +423,7 @@ ejercicios de creatividad son ejemplos que enmarcan este enfoque de Dewey.
 Tercero, el paradigma constructivista: el desarrollo del conocimiento en los educandos
 se proporciona a través de procesos de construcción social activa (conexión de ideas y
 experiencias previas y nuevas, manipulación de objetos, inquirir, pensamiento crítico creativo),
+
 y que vinculan el conocimiento nuevo con el conocimiento previo. Los teóricos que mejor se
 relacionan a nuestro entorno puertorriqueño son, entre otros:
 
@@ -436,7 +433,6 @@ hacemos día con día y en todos los entornos en los que desarrollamos distintas
 Este paradigma concibe al ser humano como racional activo y competente, quien procesa
 la información obtenida del entorno, la interpreta de acuerdo a lo que ya conoce
 convirtiendo esto en un nuevo conocimiento. Está centrado en la persona y sus experiencias
-
 previas de las cuales realiza nuevas construcciones mentales, concibe el conocimiento
 como una construcción propia donde el alumno queda como protagonista en el proceso de
 enseñanza-aprendizaje. La educación debe favorecer e impulsar el desarrollo cognitivo del
@@ -473,6 +469,7 @@ cuya concepción debe tener en cuenta las siguientes consideraciones: La enseña
 ha de basar en el desarrollo ya alcanzado por el sujeto, sino que, teniéndolo en cuenta, se
 proyecta hacia lo que el sujeto debe lograr en el futuro, como producto de este propio
 proceso; es decir, haciendo realidad las posibilidades que se expresan en la llamada ZDP.
+
 Las situaciones sociales en que las personas viven y se desarrollan constituyen elemento
 esencial en la organización y dirección del proceso de enseñanza y educación. La propia
 actividad que el sujeto realiza en interacción social con un grupo de personas, resulta
@@ -482,7 +479,6 @@ tiene lugar. Ningún intento de promover la educación y el desarrollo de los ni
 disminuir la suprema importancia de la familia, la escuela y toda la sociedad en la
 estimulación, educación y desarrollo infantil. El niño es el único ser vivo que sin la ayuda
 del adulto durante un prolongado período de tiempo, no logra un desarrollo de su
-
 existencia. Paradójicamente a esta aparente insuficiencia adaptativa, posee la capacidad
 para la educabilidad, para que mediante la ayuda y colaboración con los otros, se convierta
 en una persona independiente, autónoma, que contribuya no sólo a su educación, sino
@@ -519,6 +515,7 @@ como del funcionamiento completo del cerebro, ha permitido encontrar algunas res
 ha colaborado con una mejor implantación en el campo educativo. Los grandes avances de la
 neurociencia han consentido develar los mecanismos cerebrales que hacen posible el aprender,
 el recordar y el grabar la información de manera permanente en el cerebro. En efecto la
+
 neurociencia aplicada al ámbito educativo puede generar resultados altamente positivos. En el
 proceso de aprendizaje, es necesario valorar dos puntos relevantes, en primera instancia, el
 estado de ánimo del alumno, o la predisposición que éste tenga hacia la captación de una
@@ -529,7 +526,6 @@ que, si las emociones son placenteras, el rechazo a información novedosa será 
 ende, el aprendizaje más efectivo. Enseñar entonces no puede ser visto como una transmisión
 de ideas o copia de conocimientos, como si se digitalizara algo y se pegara en otro archivo, es
 un acto que requiere de entender al otro, analizar lo que hace falta enseñar y lo que se tiene
-
 para aprender. Es, al mismo tiempo saber, hasta dónde se puede llegar con un cerebro que
 nunca termina de cambiar su forma, adaptándose a múltiples necesidades cognitivas,
 ambientales y de salud, buscando la eficiencia y al mismo tiempo evolucionando. Es por ello
@@ -575,7 +571,6 @@ desarrollo, a saber:
 superintendentes regionales, trabajadores sociales, consejeros profesionales, y psicólogos,
 entre otros).
 2. La cultura educativa (comunidad; padres; colaboradores; tercer sector).
-
 3. La metodología educativa (constructivista, conectivista, cognoscitiva-humanista,
 basada en problemas, hacer haciendo, énfasis en Ciencias, Tecnología, Ingeniería, Artes y
 Matemáticas (Science, Technology, Engineering, Arts, Mathematics).
@@ -609,6 +604,7 @@ diligencia y eficiencia las necesidades y particularidades de las comunidades es
 sirven. A su vez, las Oficinas Regionales Educativas concederán una mayor autonomía a las
 escuelas para que éstas, dentro del marco de esta Ley, la política pública del Departamento y los
 reglamentos promulgados por el Secretario, puedan implementar aquellas medidas que resulten
+
 pertinentes y adecuadas para atender su matrícula y las características particulares de su región
 demográfica.
 
@@ -657,6 +653,7 @@ garantizar que el derecho a la educación de los estudiantes sea promovido de fo
 
 También se promueve un sistema de total transparencia relacionada a la información sobre el
 desempeño de todo el componente educativo. A esos fines, se dispone para el establecimiento de
+
 un sistema de divulgación de información de forma electrónica clara, transparente, accesible,
 interconectada entre las siete (7) regiones y longitudinal que permitirá una identificación
 informada y clara de cuáles son los asuntos que deben atenderse con prioridad. Los datos serán el
@@ -671,7 +668,6 @@ Otra innovación que introducimos mediante esta reforma es el establecimiento de
 Públicas Alianza que serán públicas, gratuitas, no sectarias y libres de cualquier tipo de discrimen.
 La creación de estas escuelas permitirá a los padres y comunidades la oportunidad de insertarse y
 empoderarse de la educación de sus niños, conociendo las necesidades particulares de ellos y de
-
 sus comunidades. Esta iniciativa está reflejada en el Plan para Puerto Rico, página 103, pues de
 esta forma pasamos a un sistema con opción para padres e hijos. Resaltamos que este tipo de
 escuela ha probado ser parte esencial de las mejores prácticas implementadas en otras
@@ -749,6 +745,7 @@ cada escuela, tomando como base el costo promedio de cada estudiante y sus neces
 particulares. Cónsono con ello, se dispone una estructura más eficiente basada en un sistema
 descentralizado de educación que destina no menos del setenta por ciento (70%) del presupuesto
 del Departamento a las gestiones educativas en los salones de clases y a las actividades
+
 relacionadas poniendo primero al estudiante. Con este nuevo sistema presupuestario, se permitirá
 enfocar los recursos para mejorar la educación de todos los estudiantes y fomentar la integración
 a la corriente regular de los estudiantes de educación especial para que puedan formarse
@@ -810,7 +807,6 @@ mismo que entre planteles públicos radicados dentro o fuera de la demarcación 
 residen; 2) estimular a estudiantes talentosos a realizar un mayor esfuerzo intelectual y a iniciar
 estudios universitarios mientras cursan la escuela secundaria; y 3) ofrecer incentivos económicos
 para que las escuelas públicas mejoren sus ofrecimientos. No obstante, esta iniciativa fue
-
 invalidada por el Tribunal Supremo de Puerto Rico en ese entonces, indicando que el
 establecimiento del Programa violentaba la Constitución de Puerto Rico.
 
@@ -840,6 +836,7 @@ controversia sobre la exclusión de una iglesia de participar de un programa que
 reembolso a las organizaciones sin fines de lucro que instalaran en las áreas de juegos de sus patios
 material de gomas recicladas. El 27 de junio de 2017, el Tribunal Supremo Federal concluyó que
 el programa del Departamento de Recursos Naturales del Estado de Missouri violaba la Primera
+
 Enmienda de la Constitución Federal al negar a la iglesia un beneficio, por motivo de su estatus
 religioso, que de otra forma estaría disponible al público. Más allá, como consecuencia de Trinity
 Lutheran Church of Columbia, id, el Tribunal Supremo Federal expidió certiorari y devolvió para
@@ -860,7 +857,6 @@ los niños. Debemos revisitar este asunto a la luz de una detenida evaluación d
 fundamentos en derecho, de los desarrollos históricos a nivel local y jurisprudenciales recientes a
 nivel federal. Por tal razón, nos enfocamos en proveer alternativas adicionales a los participantes
 de este programa que les permita a los padres y madres tener herramientas adicionales para
-
 seleccionar a su discreción de forma privada e independiente el lugar donde estudiará su hijo o
 hija.
 
@@ -905,7 +901,6 @@ b. Esta Ley establece un Sistema de Educación Pública descentralizado, con má
 educativas para los estudiantes y garantiza una distribución equitativa de los recursos.
 c. Se establecen las Oficinas Regionales Educativas, conformadas por escuelas primarias,
 segundas unidades, secundarias, y otras organizaciones, con deberes y responsabilidades
-
 administrativas y académicas que le permitan dirigir la totalidad de la operación de las escuelas.
 Estas regiones se enmarcan en la visión y política pública establecida por el Estado mediante esta
 Ley y cualquier otra que se establezca por reglamento a nivel central y que sean cónsonas con esta
@@ -929,6 +924,7 @@ emocional y mental.
 5. Los maestros serán profesionales capacitados que probadamente y evidenciariamente
 dominen las materias que han de impartir con excelencia. La certificación de maestro que emite
 el Secretario es una garantía al padre o encargado de que así ha sido constatado.
+
 6. Un sistema educativo de excelencia requiere que los recursos y el personal tengan un
 alto grado de compromiso y un sentido de responsabilidad social profundo. Será
 responsabilidad del Estado con el estudiante así garantizarlo.
@@ -952,7 +948,6 @@ perseguir que el estudiante desarrolle:
 1. Las destrezas necesarias para convertirse en motor del desarrollo económico de Puerto
 Rico. Esto incluye no solo el fortalecimiento del aprovechamiento académico de las STEM y
 STEAM, sino también conocimiento financiero, destrezas empresariales y de emprendedores,
-
 el fortalecimiento de sus destrezas lingüísticas, y la apreciación y valoración del modelo
 cooperativo.
 2. Empatía y sensibilidad con las realidades y necesidades del prójimo y los diversos
@@ -973,6 +968,7 @@ en todos estos renglones.
 sustento propio y de su familia, a la economía y al desarrollo de la Isla.
 7. Una conciencia sana y positiva de su identidad en los múltiples aspectos de su
 personalidad y actitudes de respeto hacia sus semejantes.
+
 8. La capacidad de enfrentar situaciones de conflicto entre los deseos personales y los
 imperativos de la sociedad, valiéndose de destrezas socioemocionales, la comunicación y la
 mediación.
@@ -998,7 +994,6 @@ para adaptarse a cambios que generen el desarrollo del conocimiento y la tecnolo
 Además, deben servir como un espacio que provea alternativas extracurriculares a los estudiantes
 después del horario lectivo; como también servir a la comunidad como centros vibrantes de
 participación multisectorial. A estos fines, las escuelas deben viabilizar y promover las alianzas
-
 con el tercer sector y otras instituciones de la sociedad civil. Esta trasciende las limitaciones del
 plantel escolar buscando integrar, e integrarse, a las comunidades que forman parte del entorno de
 la escuela. Las escuelas deben tener la capacidad para acoplar sus ofrecimientos a las necesidades
@@ -1011,15 +1006,14 @@ g. Todas las escuelas, incluyendo las Escuelas Públicas Alianza, forman parte d
 Educación Pública de Puerto Rico; todas están bajo la jurisdicción y administración primaria del
 Secretario y de las Oficinas Regionales Educativas; y todas se rigen por una pauta general,
 dispuesta en esta Ley, que dan coherencia al Sistema de Educación Pública en su conjunto.
-
 Ninguna disposición de esta Ley, menoscaba la autoridad que la Constitución le otorga al
 Secretario para dirigir la educación pública en Puerto Rico. Por el contrario, reafirma su deber y
 responsabilidad de administrar el Sistema de Educación Pública de Puerto Rico con mejor balance
 de poderes y responsabilidades.
-
 El Secretario delegará a las Oficinas Regionales Educativas y a los directores de las escuelas
 de la comunidad, una mayor responsabilidad en la toma de decisiones y ejecución. Esta delegación
 de responsabilidad tendrá que establecerse mediante reglamento. Dicho reglamento tendrá que
+
 enviarse a la Asamblea Legislativa para su aprobación. La Asamblea Legislativa tendrá un término
 de treinta (30) días para aprobar o rechazar el mismo. Una vez transcurrido dicho término, sin que
 la Asamblea Legislativa haya expresado oposición al mismo, se considerará que el mismo fue
@@ -1046,7 +1040,6 @@ que permita a la persona con discapacidad participar y desempeñarse en ese ambi
 aprendizaje en el cual el alumno está separado físicamente del docente. Este modelo puede llevarse
 a cabo a través de cursos en línea y otras modalidades tecnológicas que facilitan la interacción
 pedagógica.
-
 3. Aprendizaje basado en el trabajo: Conocido en inglés como Work Based Learning
 (WBL), es la estrategia que provee al estudiante la oportunidad de aplicar y desarrollar las
 destrezas académicas y ocupacionales, haciendo uso de diferentes modelos, entre ellos; la
@@ -1064,6 +1057,7 @@ cualesquiera otros deberes y responsabilidades establecidos en esta Ley.
 6. Carta Constitutiva: Se refiere a un acuerdo formal, vinculante entre el Secretario y una
 entidad, que la certifica como una Entidad Educativa Certificada y la autoriza a operar y
 administrar una Escuela Pública Alianza dentro de los términos específicos del acuerdo.
+
 7. Certificado: Se refiere al certificado de ayuda económica que el Departamento concederá
 a los estudiantes para sufragar los gastos de sus estudios en una escuela pública, privada o
 universidad del programa que sus padres o madres seleccionen como parte de su ejercicio privado
@@ -1091,7 +1085,6 @@ de Puerto Rico.
 cualquier otro lugar en que se ofrezca una lección.
 17. Educación a distancia: Proceso de enseñanza-aprendizaje donde el maestro y el estudiante
 no están en el mismo lugar.
-
 18. Educación Especial: Enseñanza pública gratuita especialmente diseñada para responder a
 las necesidades particulares de la persona con discapacidad, en el ambiente menos restrictivo.
 19. Entidad Educativa Certificada: Se refiere a: (i) una entidad pública como un municipio,
@@ -1105,6 +1098,7 @@ considerada como una organización administrativa educativa.
 20. ESEA: Se refiere a la “Ley de Educación Elemental y Secundaria” (Elementary and
 Secondary Education Act, ESEA, por sus siglas en inglés) del 1965, Ley Pública 89-10, 79 Stat.
 27, 20 U.S.C. ch 70, según enmendada, y leyes sucesivas.
+
 21. Escuela de la Comunidad: Comunidad de estudio formada por padres, estudiantes,
 maestros y personal de apoyo docente y administrativo que sirve a una comunidad y disfruta de
 autonomía.
@@ -1136,7 +1130,6 @@ por sus siglas en inglés) de 2015, Ley Pública 114-95.
 docente de una escuela para los fines establecidos en esta Ley.
 29. Impedimento o Discapacidad: Cualquier condición física, mental o emocional que limite
 o interfiera con el desarrollo o la capacidad de aprendizaje de la persona.
-
 30. Ley de Ética Gubernamental: Se refiere a la Ley 1-2012, según enmendada, conocida
 como “Ley Orgánica de la Oficina de Ética Gubernamental de Puerto Rico” o cualquier otra ley
 que la sustituya.
@@ -1147,6 +1140,7 @@ cualquier otra ley que la sustituya.
 (a) el Departamento de Educación de Estados Unidos y/o (b) lo establecido en el Plan ESSA
 Consolidado.
 33. Oficina: Se refiere a la Oficina del Programa de Libre Selección de Escuelas.
+
 34. Oficina Regional Educativa: Unidad funcional del Departamento bajo la dirección de un
 Superintendente Regional, a cargo de ejecutar labores académicas y administrativas sobre las
 escuelas comprendidas en su región.
@@ -1181,7 +1175,6 @@ prioritariamente en la prestación de los servicios educativos para el estudiant
 ambiente escolar.
 42. Plan ESSA Consolidado: Se refiere al Plan Estatal Consolidado del Departamento de
 Educación de Puerto Rico bajo la ESEA, según enmendado por la “Ley Cada Estudiante Triunfa”
-
 (Every Student Succeeds Act, ESSA, por sus siglas en inglés). El plan surgirá de la recopilación
 directa de la data sobre efectividad de cada escuela.
 43. Programa de Educación Individualizado o PEI: Documento legal que implica el
@@ -1192,6 +1185,7 @@ estudiante se integrará; la alternativa de ubicación; y los acomodos que se of
 por un periodo no mayor de un año. Este documento será preparado por un Comité de
 Programación y Ubicación de Educación Especial (COMPU) Será obligación del Departamento
 que cada estudiante con necesidades especiales tenga un PEI y que se lleve la educación conforme
+
 al mismo. Será una aspiración del Departamento que todo estudiante de la corriente regular, tenga
 a su vez, un PEI.
 44. Programa de Estudio (POS, por sus siglas en inglés): Secuencia de cursos progresivos,
@@ -1227,7 +1221,6 @@ docentes y académicas en una Oficina Regional Educativa.
 55. Transición: Proceso para facilitar a la persona con discapacidad su adaptación o
 integración a un nuevo ambiente, de las etapas de intervención temprana a la preescolar; a la
 escolar; al mundo del trabajo; a la vida independiente; o a la educación postsecundaria.
-
 56. Tercer Sector: Entidades, asociaciones, fundaciones o corporaciones sin fines de lucro,
 debidamente incorporadas en el Departamento de Estado y no gubernamentales, encargadas de
 realizar proyectos de acción social a través de voluntarios y profesionales.
@@ -1275,11 +1268,11 @@ obligatoria.
 2. Un récord diario de asistencia de los estudiantes de la escuela. Las escuelas utilizarán
 los mecanismos tecnológicos establecidos por el Departamento para registrar la asistencia a
 clases de cada estudiante.
-
 3. Un sistema de notificación de ausencias a los padres. Dichas notificaciones serán
 mensuales, y de existir un patrón se deberá notificar semanal.
 4. Las gestiones que desarrollará la escuela para atender casos de estudiantes con
 problemas de asistencia a clases.
+
 5. Los incentivos para todo padre, tutor o persona encargada de un estudiante en el
 descargo de su deber en cuanto a la asistencia obligatoria del estudiante.
 f. El Secretario rendirá al fin de cada semestre un “Reporte de Deserción Escolar en Puerto Rico”,
@@ -1413,8 +1406,8 @@ instalaciones donde operan las escuelas públicas de Puerto Rico, previa determi
 necesidad. Disponiéndose que, para el cierre, consolidación y/o reorganización de las
 instalaciones, el Secretario seguirá el procedimiento establecido en el Artículo 8.01, inciso (f)
 de esta Ley. Disponiéndose que la Autoridad de Edificios Públicos o la Oficina para el
-Mejoramiento de Escuelas Públicas, continuarán proveyendo los servicios de mantenimiento
 
+Mejoramiento de Escuelas Públicas, continuarán proveyendo los servicios de mantenimiento
 a las facilidades de las escuelas públicas a las que dichas entidades proveen esos servicios
 actualmente.
 15. Desarrollar la estrategia y el manejo de las instalaciones escolares.
@@ -1436,10 +1429,13 @@ integración de profesionales del área psicológica, hasta donde los recursos d
 permitan; como también la promoción de estilos de vida saludables y campañas de prevención
 del contagio de enfermedades y del suicidio. Además, establecerá alianzas con profesionales
 de la salud y entidades afines, de forma que contribuyan a alcanzar este fin.
-20. Promover y viabilizar el establecimiento de cooperativas juveniles para fortalecer el
-desarrollo de estudiantes emprendedores y, a su vez, de la economía de Puerto Rico. De igual
-forma, establecerán alianzas con el sector privado para el desarrollo de cursos de empresarismo
-en las escuelas.
+20. Promover y viabilizar el establecimiento de cooperativas juveniles conforme a la Ley
+Núm. 220–2002, según enmendada, además, de garantizar la conservación y expansión del
+programa de cooperativas juveniles en las escuelas reorganizadas y/o establecidas como
+“Escuelas Públicas Alianza”, según el Capítulo XIII de esta Ley, para fortalecer el desarrollo
+de estudiantes emprendedores y, a su vez, de la economía de Puerto Rico. De igual forma,
+establecerán alianzas con el sector privado para el desarrollo de cursos de empresarismo en las
+escuelas.
 21. Transformar los contenidos educativos de forma que estén atemperados a los cambios
 y exigencias de la economía globalizada de hoy, y efectuar los cambios necesarios en los
 requisitos de certificación de maestros, para asegurar que los cambios curriculares sean
@@ -1455,12 +1451,12 @@ graduación mientras contribuyen al servicio público y aportan a lograr un mejo
 Educación Pública.
 23. Dar el espacio a la opinión de los sectores empresariales, de emprendedores,
 industriales, agroempresarios en todas sus modalidades, de programación y robótica y otras
+
 corporaciones o entidades del tercer sector, a participar y asesorar a través de comités o grupos
 de trabajos establecidos por la Oficina del Secretario. De igual forma, fomentará el desarrollo
 empresarial de emprendedores dirigido a proveer a todos los estudiantes las herramientas
 necesarias para el desarrollo y manejo de negocios, empresas, así como para la creación y el
 manejo de presupuestos.
-
 24. Aceptar donaciones en bienes, especie, servicios o dinero de organismos
 gubernamentales locales, estatales o federales, lo mismo que de personas o instituciones
 privadas, sin sujeción a lo dispuesto en la Ley Núm. 57 de 19 de junio de 1958, según
@@ -1500,6 +1496,7 @@ vi. Fiscalizar el uso de fondos destinados a las escuelas.
 33. Hacer disponibles los servicios de comedor y transportación escolar.
 34. Velar por que los estudiantes con discapacidad reciban los servicios que disponen las
 leyes y reglamentos estatales y federales aplicables a esta población.
+
 35. Establecerá, en coordinación con la Oficina de la Procuradora de la Mujer, un programa
 de enseñanza dirigido a promover la igualdad entre los seres humanos, el manejo de conflicto
 o control de ira y la prevención de violencia doméstica.
@@ -1507,7 +1504,6 @@ o control de ira y la prevención de violencia doméstica.
 37. Diseñará e integrará en el currículo del Programa de Salud Escolar, en todos los niveles,
 actividades escolares, proyectos y módulos electrónicos, dirigidos a brindarle al estudiantado
 de la corriente regular, la oportunidad de adquirir conocimientos, habilidades y destrezas de
-
 vida que les orienten con respecto a las condiciones de salud o trastornos del desarrollo que
 afectan el aprendizaje de los estudiantes de educación especial, con el propósito de
 sensibilizarlos y crearles empatía con miras a aumentar el conocimiento general sobre sus
@@ -1546,6 +1542,7 @@ Para los efectos de este inciso, una personalidad puertorriqueña destacada es u
 ciudadano que se distingue por su calidad, talentos y virtudes en un marco de carácter ético-
 moral y con cualidades dignas de imitar, respetuoso de la ley y capaz de contribuir al bienestar
 común de Puerto Rico al máximo de su potencial.
+
 41. Garantizar los servicios educativos a los niños y jóvenes que cumplen su sentencia en
 una institución juvenil o institución correccional para adultos.
 42. Mantener a la población informada de forma transparente sobre el desempeño del
@@ -1555,7 +1552,6 @@ un ambiente de trabajo donde se promueva su salud y bienestar emocional, garanti
 los derechos adquiridos previo a la aprobación de esta Ley.
 44. Flexibilizar el uso de las instalaciones educativas para servir en la restructuración,
 transformación de la comunidad y el aprendizaje permanente.
-
 45. Proveer herramientas digitales para la medición de la efectividad escolar y del personal
 docente en todas las escuelas públicas de Puerto Rico.
 46. Proporcionar herramientas digitales para la medición del logro académico de los
@@ -1592,6 +1588,7 @@ directamente afectado y con la participación de los gremios certificados, cada 
 si dicho plantel es administrado por el Departamento o una Escuela Pública Alianza, cuente
 con bibliotecas administradas por el personal docente necesario y debidamente certificado por
 el Departamento, durante un horario que facilite el acceso de estudiantes, maestros, padres y
+
 la comunidad en general. Las bibliotecas podrán contar con los recursos impresos y equipo
 tecnológico con Internet de banda ancha para acceder a las diversas fuentes de información.
 Aquellas escuelas que, a la fecha de aprobación de esta Ley, no cuenten con una biblioteca
@@ -1600,7 +1597,6 @@ misma. Para cumplir con lo dispuesto en este inciso, el Departamento podrá real
 acuerdos y alianzas necesarias.
 56. Promulgará por cualquier medio de difusión los alcances de esta Ley, ya sea por la
 página cibernética de la agencia o cualquier otro medio disponible.
-
 57. Fomentar la autoevaluación e introspección en la comunidad escolar al iniciar los
 trabajos con cinco (5) minutos de reflexión en todos los planteles educativos, conforme a la
 Ley 60-2009.
@@ -1647,7 +1643,6 @@ utilizar en la administración y ejecución de sus deberes establecidos en esta 
 El Secretario establecerá la estructura organizacional de cada Oficina Regional Educativa
 mediante reglamento, la cual contará con un Superintendente Regional que estará a cargo de
 implementar la visión y misión establecidas por el Secretario, para el Sistema de Educación
-
 Pública en la Oficina Regional Educativa, hacer recomendaciones al Secretario y ejecutar todos
 los asuntos académicos y administrativos, tales como, presupuesto, cumplimiento y
 responsabilidad, servicios al estudiante, asuntos de la comunidad, mantenimiento de instalaciones,
@@ -1680,6 +1675,7 @@ d. Implementar las normas, directrices, reglas y reglamentos promulgados por el 
 respecto a las compras y suministros de la Oficina Regional Educativa.
 e. Balancear apropiadamente el número de escuelas y de maestros con el número de estudiantes
 servidos, previo análisis a tales efectos.
+
 f. Recopilar, analizar y divulgar al Departamento, la información estudiantil provista por las
 escuelas, incluyendo, pero sin limitarse a, datos académicos, matrícula, asistencia, tasas de
 graduación, entre otros.
@@ -1692,7 +1688,6 @@ j. Establecer con cada Director de Escuela sus deberes y responsabilidades, en c
 el plan estratégico del Departamento y con el Plan Escolar.
 k. Diseñar y proveer programas y servicios para el desarrollo de los estudiantes, maestros y
 directores de las escuelas.
-
 l. Gestionar con las universidades de Puerto Rico la coordinación y revisión de sus ofrecimientos
 con las necesidades del sistema de educación pública en lo referente a:
 
@@ -1726,6 +1721,7 @@ sector y otras entidades que repercutan en beneficio de la comunidad escolar y g
 u. Facilitar el acceso y uso de los planteles a entidades del tercer sector y sin fines de lucro que
 ofrezcan servicios o actividades y programas extracurriculares a la comunidad y los estudiantes,
 como también de forma interagencial para la prestación de servicios.
+
 v. Revisar semanalmente las bitácoras sobre el comportamiento de estudiantes que se alejen de
 la norma comunitaria de trabajo en grupo, asociación de pares y comportamientos ajenos al que
 normalmente exhiben. Deberá notificar al Secretario de forma inmediata para las acciones
@@ -1769,6 +1765,7 @@ o. Implementar las medidas disciplinarias a los estudiantes de conformidad con l
 pública, directrices, normas, reglas y reglamentos promulgados por el Secretario.
 p. Facilitar el acceso y uso de los planteles a entidades del tercer sector y sin fines de lucro que
 ofrezcan servicios, actividades o programas extracurriculares a la comunidad y los estudiantes;
+
 como también de forma interagencial para la prestación de servicios. Además, coordinar con éstos
 para llevar a cabo las actividades y promover las mismas entre la comunidad escolar.
 q. Emplear la autonomía conferida en asuntos de:
@@ -1782,7 +1779,6 @@ estudiantes; previa consulta con el Superintendente Regional;
 Departamento de la Familia e informar al Secretario, o a cualquier otra autoridad competente,
 casos de maltrato de menores que se detecten en la escuela y darle seguimiento a los mismos.
 A tales fines, creará un plan de seguridad en las escuelas públicas del Gobierno de Puerto Rico,
-
 ya sea con la Policía de Puerto Rico, Policías Municipales o con entidades privadas. Para
 cumplir con esta obligación, llevará a cabo las reuniones que estime pertinentes en caso de
 utilizar entidades de seguridad gubernamentales o presupuestará el costo de seguridad en caso
@@ -1815,6 +1811,7 @@ El maestro trabajará eficientemente para:
 a. Educar y fomentar que los estudiantes alcancen o superen las metas de aprendizaje y que
 cumplan con los requisitos de rendimiento establecidos por el Secretario;
 b. Atender las necesidades educativas de los estudiantes;
+
 c. Fomentar la colaboración de los padres en el proceso educativo de los estudiantes;
 d. Preparar a los estudiantes de modo que dominen las habilidades necesarias para graduarse de
 la escuela secundaria, para continuar estudios postsecundarios y/o para incorporarse a la fuerza
@@ -1828,7 +1825,6 @@ aprovechamiento a la formación de los alumnos y disminuir los conflictos que pu
 clase;
 h. Orientar los estudios fundamentado en dónde, qué y cómo pueden estudiar sus alumnos;
 i. Reconocer el esfuerzo y el éxito de sus alumnos;
-
 j. Inculcar principios de trabajo en equipo;
 k. Despertar la motivación interna del alumno por el aprendizaje, preparando con esmero las
 clases y los materiales didácticos con el fin de favorecer el aprendizaje;
@@ -1860,6 +1856,7 @@ Artículo 2.12(a). — Derechos de los Maestros. (3 L.P.R.A. § 9802l)
 
 Además de los derechos que se establezcan mediante la Carta de Derechos de los Maestros del
 Sistema Público de Enseñanza de Puerto Rico, y por otras leyes, normas, reglas, reglamentos,
+
 convenios y aquellos derechos adquiridos previo a la aprobación de esta Ley, el maestro tiene
 derecho a:
 1. Recibir un trato justo y respetuoso. El maestro tiene derecho a impartir sus clases en un
@@ -1905,6 +1902,7 @@ ofrecimientos con las necesidades del Sistema de Educación Pública en lo refer
 capacitación del maestro en las áreas técnicas de su profesión, lo mismo que en las disciplinas de
 su especialidad; (b) el manejo adecuado de la tecnología pedagógica más avanzada; (c) la
 preparación del personal gerencial de las escuelas; (d) la capacitación de personal profesional para
+
 tareas de apoyo a la docencia; y (e) el establecimiento de programas de educación continua y de
 readiestramiento de maestros. Se establece, además, la prioridad para solicitar estos servicios a la
 Universidad de Puerto Rico, sin menoscabo a los ofrecimientos de otras instituciones privadas.
@@ -1950,6 +1948,7 @@ el estudiantado; (c) participar en el trabajo interdisciplinario de equipo en el
 implementación y evaluación de programas en el sistema escolar; (d) administrar e interpretar
 pruebas psicológicas, psicoeducativas, cuestionarios e inventarios; y (e) asesorar a maestros,
 padres, madres, tutores, encargados y administradores en el análisis, intervención e
+
 implementación de estrategias de intervención para la solución de problemas y conflictos
 escolares.
 
@@ -1966,7 +1965,6 @@ c) Siete (7) maestros, uno por cada región educativa, con Doctorado en Pedagog�
 representación del magisterio seleccionado entre sus pares. Para ello, el Superintendente Regional
 convocará a los maestros que cualifiquen, dentro de un término de diez (10) días contados a partir
 con la aprobación de esta Ley;
-
 d) El Subsecretario de Asuntos Académicos del Departamento;
 e) El Presidente de la Comisión con jurisdicción primaria en Educación de la Cámara de
 Representantes de Puerto Rico;
@@ -1993,6 +1991,7 @@ Artículo 2.16. — Deberes y Responsabilidades del CERFE-PR. (3 L.P.R.A. § 980
 
 1. Tendrá el deber de redactar informes de trabajo que contengan sus recomendaciones y
 sugerencias. Dichos informes deberán estar acompañado de estudios y documentos evidenciarios.
+
 2. Crear los comités de trabajo necesarios con el fin de que el Secretario de Educación entienda
 pertinentes para agilizar las labores y rendir los informes correspondientes al Comité Ejecutivo de
 la Comisión.
@@ -2010,7 +2009,6 @@ según enmendada, conocida como la “Ley para la Administración y Transformaci
 Recursos Humanos en el Gobierno de Puerto Rico”, ni al Artículo 14 de la Ley 66-2014, según
 enmendada, conocida como la “Ley Especial de Sostenibilidad Fiscal y Operacional del Gobierno
 del Estado Libre Asociado de Puerto Rico”. No obstante, el Departamento reconocerá los derechos
-
 adquiridos por los maestros previo a la aprobación de esta Ley y adoptará sus reglamentos de
 personal incorporando el principio de mérito a la administración de sus recursos humanos, según
 definido por la Ley 8-2017, el cual comprenderá las áreas esenciales al principio de mérito y otras
@@ -2037,6 +2035,7 @@ disposiciones establecidas en esta Ley y mediante reglamento. Toda convocatoria 
 puesto deberá ser abierta al público en general y publicada conforme se disponga por reglamento.
 g. El Departamento tendrá empleados de confianza, empleados de carrera y empleados
 transitorios.
+
 1. Los empleados de confianza serán de libre selección y remoción y deberán reunir
 aquellos requisitos de preparación, experiencia y de otra naturaleza que el Secretario considere
 imprescindibles para el adecuado desempeño de las funciones asignadas al puesto. Los
@@ -2084,6 +2083,7 @@ Se establece que, a partir de la aprobación de esta Ley, el Departamento tendr�
 ante la Comisión Apelativa del Servicio Público. Se exceptúan de la transición aquellos casos que
 tienen ante la Comisión Apelativa del Servicio Público señalamientos de vistas en su fondo o
 aquellos a los que se le celebró la vista en su fondo y no se ha emitido una determinación final. Se
+
 ordena, además, que una vez sea resuelto el caso por un juez administrativo, el Departamento no
 podrá dilatar el proceso de reinstalación del empleado al Departamento cuando haya obtenido una
 adjudicación favorable. Una vez emitida la Orden, el Departamento tendrá diez (10) días
@@ -2108,7 +2108,6 @@ funcionarios y empleados del Departamento vendrán obligados a cumplir y hacer c
 trabajo, las normas y conductas del Departamento y las leyes promulgadas por la Asamblea
 Legislativa, así como la legislación y reglamentación federal aplicable. El incumplimiento con
 cualquiera de éstas dará paso a la imposición de medidas disciplinarias que comprenderán desde
-
 una amonestación o reprimenda, hasta la destitución del servicio, luego de haberse garantizado el
 debido proceso de ley.
 
@@ -2133,6 +2132,7 @@ a los mismos rangos o niveles independientes de quien los aplique o los realice.
 3. Evaluación sustantiva: Valora los aspectos sustantivos y no los accesorios. Se refiere al
 cumplimiento de metas, productividad, calidad del trabajo, entre otros aspectos. También debe
 considerarse la satisfacción del estudiante.
+
 4. Generar compromisos: Fomenta el espíritu de responsabilidad y de servicio. Se evalúa el
 esfuerzo para satisfacer a los estudiantes en el cumplimiento de sus metas educativas.
 
@@ -2158,7 +2158,6 @@ c) Reforzar las funciones directivas de los puestos de mando a través del lider
 miembros de la comunidad escolar.
 2. Mejorar el desempeño de nuestros docentes y no docentes, facilitando:
 a) El reconocimiento de la actuación del personal;
-
 b) Otorgar estímulos y bonificaciones a dicha actuación; y
 c) El desarrollo de la comunicación superior-subordinado.
 3. Mejorar la gestión de recursos humanos:
@@ -2180,6 +2179,7 @@ Artículo 3.05. — Prohibición de Nepotismo. (3 L.P.R.A. § 9803d)
 
 No se efectuarán nombramientos a puestos transitorios o regulares en una escuela, de personas
 dentro del cuarto grado de consanguinidad o de afinidad con el Director de Escuela, o con
+
 miembros del consejo escolar de dicha escuela, excepto que medie la dispensa correspondiente de
 la Oficina de Ética Gubernamental.
 
@@ -2225,9 +2225,10 @@ contar con experiencia en educación, finanzas y administración de nivel óptim
 para la dirección de la Región Educativa. El Secretario podrá sustituir cualesquiera de los tres (3)
 requisitos, si es una persona con experiencia probada en dirección de escuela por más de diez (10)
 años.
-b. Director de Escuela
 
+b. Director de Escuela
 Sin perjuicio de la posición de carrera que ya ostentan algunos directores de escuela, cuyos
+
 derechos serán respetados, los nuevos directores de escuela serán nombrados por el
 Superintendente Regional de conformidad con las leyes y los reglamentos aplicables. El
 nombramiento del Director de Escuela será por el término de un (1) año y será renovado por un
@@ -2271,6 +2272,7 @@ sea un programa tradicional o alterno:
 Ciencias que incluya cursos generales de pedagogía, una certificación en un área de
 enfoque, educación profesional, ciento ochenta (180) horas de práctica y un semestre
 enseñando o de internado en una escuela.
+
 2. Rutas alternas para la certificación: Los aspirantes que cuenten con un Bachillerato en
 Artes o Ciencias, que no tengan los cursos y experiencia pedagógica, pueden completar
 una de las siguientes tres alternativas para la certificación: i) completar un grado de
@@ -2297,7 +2299,6 @@ ii) 119-139, se le sumarán cuatro (4) puntos; y iii) 140-160, se le sumarán se
 d. El Departamento debe coordinar con las instituciones educativas la revisión del currículo de
 preparación de maestros, para que sus ofrecimientos académicos reflejen e integren los cambios
 necesarios, de forma que los maestros puedan adaptarse a los requerimientos del mundo
-
 contemporáneo (aplicación de la tecnología, aprendizaje a base de proyectos, control de grupo,
 investigación, colaboración y desarrollo de la creatividad) y para que puedan preparar a los
 estudiantes de forma que sean entes de cambio y motor de la economía y desarrollo cultural de la
@@ -2313,6 +2314,7 @@ b. El componente académico, formado por maestros, el personal profesional de ap
 docencia y el Director de Escuela;
 c. El componente gerencial, formado por funcionarios administrativos y empleados de oficina y
 de mantenimiento de la escuela; y
+
 d. El componente externo, formado por los padres, tutores y encargados de los estudiantes y la
 comunidad.
 
@@ -2358,6 +2360,7 @@ logros obtenidos por sus maestros y estudiantes, a nivel estatal, federal o inte
 c. El Secretario promulgará un reglamento que proveerá las medidas correctivas para intervenir
 con aquellas escuelas que incumplan con el Plan Escolar o que reiteradamente reflejen un bajo
 desempeño en su gestión educativa, deficiencias administrativas o irregularidades fiscales. Las
+
 medidas correctivas incluirán entre sus alternativas, la toma de control y administración de dichas
 escuelas por parte del Superintendente Regional.
 
@@ -2392,7 +2395,6 @@ siguientes funciones:
 a. Adoptar metas educativas para la escuela que sean consistentes con las políticas educativas y
 las normas estatales de aprovechamiento académico.
 b. Identificar las necesidades educativas de los estudiantes que asisten a la escuela.
-
 c. Formular un plan de mejoramiento escolar y académico.
 d. Fomentar la participación y colaboración de los padres y la comunidad en la gestión educativa
 de la escuela.
@@ -2405,6 +2407,7 @@ resolución pacífica de conflictos en todos los ámbitos de la vida personal, f
 i. Identificar necesidades particulares de la comunidad escolar y general.
 j. Identificar y establecer alianzas con entidades sin fines de lucro, el tercer sector, instituciones
 educativas, empresas, agencias e instrumentalidades del Estado para proveer actividades
+
 extracurriculares, servicios de salud, y actividades educativas y culturales, entre otros, después del
 horario lectivo.
 k. Realizar y coordinar campañas preventivas de suicidio, bullying, trata humana y enfermedades
@@ -2437,7 +2440,6 @@ sobre la composición de su Consejo de Estudiantes de conformidad con las guías
 que adopte el Secretario. Este será el representante oficial del cuerpo estudiantil de una escuela
 ante la Oficina Regional Educativa, el Director de Escuela, el Consejo Escolar, la facultad y la
 comunidad. En tal capacidad podrá:
-
 a. Organizar y participar en actividades que enriquezcan la experiencia educativa de conformidad
 con las normas y reglamentos en vigor.
 b. Expresar opiniones e inquietudes de la comunidad estudiantil y ofrecer alternativas sobre
@@ -2532,17 +2534,16 @@ será utilizada como base para determinar el “Presupuesto Base por Estudiante�
 Finanzas deberá certificar anualmente a la Asamblea Legislativa la Base Presupuestaria por
 Estudiante proyectada para al año fiscal bajo consideración y la variación que hubiere en el
 presupuesto correspondiente al año anterior.
-
 b. Determinación de Factores de Costo Adicional – De justificarse mediante el uso de datos sobre
 el sistema, el Director de Finanzas puede aumentar el presupuesto de cualquier escuela pública
 utilizando los siguientes factores de costo:
-
 (1) Programas Básicos;
+
 (A) Pre-Kínder a 3er Grado (Elemental);
 (B) 4to a 8vo Grado (Intermedia)
 (C) 9no a 12mo Grado (Secundaria)
-
 (2) Programas Extraordinarios;
+
 (3) Educación Especial;
 (4) Número de estudiantes por salón de clase;
 (5) Condición de las facilidades físicas;
@@ -2588,6 +2589,7 @@ a. Los desembolsos al Departamento, de conformidad con este Artículo, son los p
 nombre del Departamento para Gastos Administrativos.
 b. Desembolsos a escuelas públicas – Se harán desembolsos a escuelas públicas trimestralmente,
 por adelantado, según estipulado en este Capítulo, con excepción de los pagos de nómina, que
+
 serán realizados directamente al Departamento de Finanzas. Los desembolsos y el pago de nómina
 se publicarán trimestralmente, detallando la escuela, por nivel y por grado, en la página cibernética
 del Departamento. La información publicada deberá garantizar la confidencialidad de los maestros.
@@ -2625,12 +2627,12 @@ de las instalaciones escolares; o revisará los reglamentos existentes, según s
 implementar las disposiciones de este Capítulo.
 e. El Secretario podrá crear un comité de consenso para proponer o revisar los estándares y
 reglamentos, de conformidad con este Capítulo. El comité será nombrado por el Secretario e
-
 incluirá diversos intereses, miembros y regiones, incluyendo representantes de las comunidades y
 Consejos Escolares.
 f. Efectivo el 1 de julio de 2018 y previo al cierre, consolidación y/o reorganización de cualquier
 escuela, el Secretario deberá preparar un estudio. El referido estudio deberá contener indicadores
 de medición que permitan la valorización por cada criterio. Tal estudio incluirá la siguiente
+
 información con respecto a la escuela de la cual se propone su cierre, consolidación y/o
 reorganización:
 
@@ -2672,7 +2674,6 @@ salud de los estudiantes o la seguridad general, el Secretario podrá proceder c
 de una escuela pública o consolidar o reorganizar la misma. En dicho caso, el cierre, consolidación
 y/o reorganización de la escuela sólo se mantendrá vigente por un periodo no mayor de seis (6)
 meses. Culminado dicho término, el Secretario deberá cumplir con los requisitos de esta Ley para
-
 que el cierre, consolidación y/o reorganización de la escuela pueda extenderse más allá de los seis
 (6) meses.
 
@@ -2716,10 +2717,10 @@ g. Recibir servicios de transportación y comedor escolar.
 h. Participar de programas y servicios dirigidos al desarrollo y crecimiento del estudiante.
 i. Participar de cursos en instituciones postsecundarias, sujeto a los criterios que se establezcan
 como parte de los acuerdos colaborativos con dichas instituciones.
-
 j. Que se evalúe periódicamente el desempeño del Director, personal docente y no docente de la
 escuela para constatar su ejecución en el cumplimiento con sus deberes y la relación de dicho
 desempeño con el aprovechamiento académico.
+
 k. Que se supervisen las labores del salón de clase adecuadamente, para asegurar su dirección y
 calidad, además del tiempo efectivo de enseñanza (time on-task) y se tomen las medidas
 correctivas necesarias para maximizar la calidad educativa impartida en la escuela.
@@ -2855,8 +2856,8 @@ y el mantenimiento de la infraestructura (Cost of ownership).
 
 El estudio proveerá un inventario de los componentes de la infraestructura como lo son:
 equipos y facilidades, estado operacional, vulnerabilidades técnicas y energéticas, estados y costos
-de mantenimiento y licenciamiento. Además, identificará los recursos humanos y económicos
 
+de mantenimiento y licenciamiento. Además, identificará los recursos humanos y económicos
 dedicados a la operación de la infraestructura, mediante la identificación de procedimientos y
 políticas que rigen la operación de los sistemas.
 
@@ -2901,9 +2902,9 @@ Artículo 9.07. — Acoso Escolar (Bullying). (3 L.P.R.A. § 9809f)
 Queda terminantemente prohibido todo acto de acoso escolar, hostigamiento e intimidación a
 estudiantes dentro de la propiedad o predios de las escuelas, en áreas circundantes al plantel, en
 actividades auspiciadas por las escuelas y/o en la transportación escolar.
+
 a. Acoso (Bullying): Para que una situación o incidente disciplinario sea catalogado como acoso
 escolar, deben estar presentes los siguientes elementos: i) patrón de acciones verbales, escritas o
-
 físicas continuas, repetitivas e intencionales, por uno o más estudiantes; ii) dirigidas a causar daño
 o malestar; y iii) en donde hay un desbalance de poder real o percibido por la víctima. No podrá
 definirse como acoso escolar los incidentes de violencia interpersonal o conflictos entre pares en
@@ -2946,9 +2947,9 @@ h. El Superintendente Regional, en coordinación con los directores escolares y 
 Escolares, proveerá a los empleados y estudiantes de las escuelas públicas la oportunidad de
 participar en programas, actividades y talleres de capacitación, diseñados y desarrollados para
 adquirir conocimiento y herramientas sobre la política pública, establecida en este Artículo, sobre
+
 el hostigamiento e intimidación entre estudiantes o el personal escolar. De la misma manera, los
 trabajadores sociales y los consejeros profesionales tendrán la responsabilidad de orientar a los
-
 estudiantes en torno al problema del hostigamiento e intimidación, y ofrecerán consejería tanto a
 las víctimas de esta conducta, como a los abusadores (bullies).
 i. El Secretario someterá a la Asamblea Legislativa un informe anual, por escuela, de casos
@@ -2993,10 +2994,10 @@ relacionado con el movimiento de escutismo. (3 L.P.R.A. § 9809h)
 
 El movimiento de escutismo es uno de autoeducación para niños y jóvenes. Este movimiento
 ayuda a que los participantes desarrollen sus capacidades físicas, intelectuales, emocionales,
+
 sociales y espirituales, ya sean como individuos y como miembros de la sociedad, encaminándolos
 a construir un mundo mejor. El escutismo no sustituye el ofrecimiento de la escuela, sino que lo
 complementa ayudando en las áreas, que por falta de recursos, en ocasiones no logran cubrir. El
-
 objetivo del movimiento con la educación es que se entienda como una opción para contribuir al
 pleno desarrollo de una persona autónoma, solidaria, responsable y comprometida.
 
@@ -3081,6 +3082,7 @@ cumplimiento de los propósitos de este Artículo.
 limitación, las siguientes gestiones:
 (1) incluir aspectos relativos al concepto de la inclusión, dentro del currículo en los diferentes
 programas académicos, cursos y programas del Departamento;
+
 (2) establecer acuerdos de cooperación con las agencias o entidades que crea pertinentes para
 cumplir con los objetivos de este Artículo;
 (3) crear los reglamentos, cartas circulares u órdenes administrativas que entienda pertinentes
@@ -3088,7 +3090,6 @@ para cumplir con los objetivos de este Artículo;
 (4) establecer el contenido de los cursos a ofrecerse dentro;
 (5) identificar el personal que ofrecerá orientación a los maestros sobre cómo integrar
 estrategias de inclusión dentro de los cursos de corriente regular;
-
 (6) establecer comités de trabajo para lograr los objetivos de esta Ley; y
 (7) asignar el personal necesario para cumplir con los objetivos aquí establecidos.”
 
@@ -3175,6 +3176,7 @@ B. Remedio Provisional
 Se establece un mecanismo de remedio provisional que asegurará proveer al padre, madre,
 tutor o encargado la alternativa de contratar un servicio relacionado que el Departamento no haya
 podido proveerle al estudiante por falta de disponibilidad o agilidad en la coordinación o
+
 prestación. Para poder activar este mecanismo de provisión de servicios, el servicio deberá estar
 contemplado en el Programa Educativo Individualizado.
 
@@ -3270,6 +3272,7 @@ f. Solicitar los servicios de transportación, comedor, servicios de salud, de e
 individualizados, acomodo razonable y cualquier otro servicio provisto por el Departamento para
 atender las necesidades del estudiante. Cualquier denegación o tardanza se le debe explicar
 claramente.
+
 g. Que se le dé oportunidad, por lo menos una vez al mes y en ocasiones de emergencia o crisis,
 para expresar sus opiniones oportunamente en forma ordenada y respetuosa, manteniendo
 autocontrol, mientras que no interfiera con los procesos de enseñanza de la escuela.
@@ -3314,6 +3317,7 @@ formular un plan de servicios integrales en un término no mayor de quince (15) 
 de servicios deberá contar en el expediente del estudiante junto a un informe mensual de progreso.
 i. Ser responsables de inculcar en sus hijos valores de respeto, cuidado y responsabilidad hacia
 la comunidad y propiedad escolar. Dichos valores incluyen el deber de mantener y devolver en
+
 buen estado a la escuela al finalizar el año escolar o cuando se les exigiese, los libros, materiales,
 equipos y computadoras que se les hubiese prestado para sus estudios.
 j. Participar de las actividades realizadas en el plantel después del horario lectivo.
@@ -3413,7 +3417,6 @@ estudiantes puedan desarrollar las destrezas y competencias que le permitan inse
 laboral y que reflejen, además, las necesidades del mercado y economía puertorriqueña y de
 aquellas en las que nos queremos integrar alrededor del mundo. Para garantizar estos ofrecimientos
 se promoverá el desarrollo de servicios, programas de estudios académicos y ocupacionales, el
-
 establecimiento de acuerdos colaborativos con el comercio e instituciones postsecundarias, y se
 proveerá al estudiante la oportunidad de obtener un certificado de destrezas, una credencial, una
 licencia o un grado.
@@ -3442,6 +3445,7 @@ educación ocupacional y técnica, reciban créditos adecuados para los requisit
 aprendizaje y de licencias profesionales, con el propósito de que los egresados pasen los exámenes
 de reválida;
 f. Se proporcionen servicios regionales de educación ocupacional y técnica de manera eficiente.
+
 g. Se desarrollen currículos y/o estándares alternativos que permitan la inclusión de estudiantes
 con discapacidad y que los fondos puedan ser utilizados para la prestación de los servicios
 requeridos en el PEI, según lo dispuesto por la legislación federal.
@@ -3487,6 +3491,7 @@ la misma será establecer programas especiales y promover la admisión de estudi
 regiones educativas (de ahí la referencia de Magneto) con intereses definidos. La Escuela Magneto
 Ocupacional brindará ofrecimientos académicos y ocupacionales en diferentes Programas de
 Estudio. Cada Programa de Estudio, estará compuesto por conglomerados establecidos para el
+
 desarrollo de la fuerza laboral y rutas ocupacionales regidas por la continua innovación en la
 industria según, la región geográfica de Puerto Rico.
 b. Los Programas de Estudios (POS, por sus siglas en inglés) comprenden los ofrecimientos
@@ -3532,6 +3537,7 @@ comunidad.
 5. Pruebas estandarizadas ocupacionales (CTE Skills Assessment): El Departamento
 establecerá un programa confiable de pruebas estandarizadas ocupacionales, basadas en los
 estándares de la industria correspondiente.
+
 6. Programa de aprendiz (Apprentice program): A través de los Programas de Estudio, el
 Departamento establecerá un programa de aprendizaje en el que se combine la capacitación en
 el trabajo con la instrucción académica para los estudiantes ocupacionales y de educación
@@ -3552,7 +3558,6 @@ Préstamos y Premios para el Desarrollo Empresarial de Estudiantes Ocupacionales
 i. Empresas escolares ocupacionales: con el establecimiento y funciones de las empresas
 escolares se propone salvaguardar, ampliar y desarrollar escenarios reales de trabajo como
 parte la formación integral del estudiante ocupacional. Estas empresas escolares
-
 representan una estrategia educativa de WBL adicional para que los estudiantes desarrollen
 destrezas ocupacionales y de empleabilidad según su programa de estudio.
 ii. Fondo para el Acceso de Préstamos y Premios para el Desarrollo Empresarial de
@@ -3579,6 +3584,7 @@ Artículo 12.08. — Junta de Gobierno del Programa de Educación Técnica. (3 L
 Las instituciones de educación superior postsecundaria del Programa de Educación Técnica
 estarán regidas por la Junta de Gobierno del Programa de Educación Técnica, compuesta por el
 Secretario de Educación, el Secretario Auxiliar de Educación Ocupacional y Técnica, el Director
+
 Administrativo de Educación Técnica, el Director Docente de Educación Técnica, el encargado de
 la Secretaría Asociada del Programa de Educación Especial, un representante de los directores
 postsecundarios, un representante de los estudiantes, un representante de la facultad docente de
@@ -3600,7 +3606,6 @@ Artículo 12.09. — Pasantías e Internados Ocupacionales, Técnicos y Agrícol
 Se establecerán acuerdos con entidades del tercer sector, empresas y corporaciones a fines con
 profesiones, oficios técnicos y agrícolas, y con agencias e instrumentalidades del Estado, como el
 Departamento del Trabajo y Recursos Humanos y el Departamento de Agricultura, para ofrecer
-
 internados y pasantías a los estudiantes. Estos internados permitirán que el estudiante valore la
 importancia de estos oficios y profesiones de la agricultura. También le permitirán familiarizarse
 con las labores que algún día podrían realizar y con las comunidades a las que sirven.
@@ -3628,6 +3633,7 @@ b. Ambientes de aprendizaje.
 c. Desarrollo integral del estudiante participante y su aprendizaje.
 d. Diseño de contenido programático.
 e. Evaluación de efectividad organizacional.
+
 f. Competencia organizacional.
 g. Alianza y colaboraciones.
 h. Las mismas podrán recibir cualquier acreditación internacional, federal o estatal que exista
@@ -3679,6 +3685,7 @@ tradicional para que los servicios y la enseñanza que se le brinda a los estudi
 afectados y que no se atrasen en su semestre escolar.
 
 Estos métodos alternos podrán incluir, pero sin limitarse, a:
+
 a. Procurar que los padres asistan a la escuela una vez a la semana a buscar las tareas y entregarlas
 en la fecha pautada por el maestro;
 b. brindar las clases en otras áreas de la escuela que estén en condiciones para recibir a los
@@ -3722,6 +3729,7 @@ limitarse a, asuntos de finanzas, personal, calendario, currículo e instrucció
 que cumplir con el reglamento promulgado por el Secretario a estos fines, las expectativas de
 aprendizaje que se conocen como estándares y tendrá que usar medidas generales de
 aprovechamiento tales como las pruebas META.
+
 c. Una Escuela Pública Alianza estará sujeta a todas las leyes federales y del Gobierno de Puerto
 Rico, al igual que a las disposiciones constitucionales que prohíben el discrimen, incluyendo a la
 población con discapacidad.
@@ -3746,7 +3754,6 @@ f. La Escuela Pública Alianza será administrada y gobernada por una junta de d
 cuerpo de gobernanza de la Entidad Educativa Certificada, según sea estipulado en la Carta
 Constitutiva. Los nombres de los miembros de ese cuerpo de gobernanza deberán ser publicados
 anualmente por cada Escuela Pública Alianza, a través de la página cibernética del Departamento.
-
 g. La Escuela Pública Alianza cumplirá con todas las disposiciones establecidas en la Carta
 Constitutiva y en esta Ley, y estará sujeta a las mismas exigencias de protección de los derechos
 civiles, salud y seguridad que las escuelas públicas de Puerto Rico, salvo las excepciones
@@ -3768,6 +3775,7 @@ inmueble o instalaciones que desee utilizar o convertir para ser utilizada como 
 operación o mantenimiento de ésta, o (iii) cualquier servicio, actividad o proyecto dirigido a
 cumplir con los términos de la Carta Constitutiva. Se dispone, además, que todo bien mueble o
 inmueble propiedad del Estado que haya sido transferido su uso, mediante la negociación o
+
 contratación con una Escuela Pública Alianza, revertirá al patrimonio estatal en caso de cierre de
 la institución o cancelación del contrato.
 j. Cualquier contrato de servicio de la Escuela Pública Alianza con el Departamento, el cuerpo
@@ -3793,7 +3801,6 @@ familiares, para evitar la existencia de nepotismo en los procesos de reclutamie
 La política debe incluir, entre otras cosas, la divulgación a la junta de directores u otro cuerpo de
 gobernanza de la Entidad Educativa Certificada, de cualquier potencial nepotismo en el proceso
 de contratación o supervisión.
-
 f. Las personas que reciban compensación de algún proveedor de servicios que tenga contrato
 con una Entidad Educativa Certificada y autorizada mediante Carta Constitutiva para operar y
 administrar una Escuela Pública Alianza, quedarán impedidas de participar como miembros con
@@ -3812,6 +3819,7 @@ año, un Comité Asesor, el cual estará compuesto por los cinco (5) directores 
 de educación seleccionados de entre los que obtengan el porcentaje más alto de aprobación de la
 PCMAS cada año; estableciéndose que estos Recintos deberán contar con todas las acreditaciones
 correspondientes.
+
 b. Deberes y Poderes. El Secretario actuando como Autorizador tendrá los siguientes deberes y
 facultades:
 
@@ -3840,7 +3848,6 @@ Educativas Certificadas; o (ii) las propuestas con énfasis en modelos que ofrez
 a estudiantes de educación especial, estudiantes en riesgo de fracaso académico o deserción
 escolar, estudiantes dotados, o que provean una educación especializada con enfoque en
 programas educativos innovadores u ofertas especiales para estudiantes.
-
 5. Otorgar Cartas Constitutivas con Entidades Educativas Certificadas para operar y
 administrar múltiples recintos bajo una sola autorización, las cuales también podrán ofrecer
 educación en línea o a distancia sujeto a la previa aprobación del Autorizador.
@@ -3857,6 +3864,7 @@ alcanzado en la implementación de este Capítulo, y el desempeño académico, f
 operacional de todas las Entidades Educativas Certificadas y Escuelas Públicas Alianza.
 10. El Secretario tendrá todos aquellos poderes adicionales que sean necesarios para llevar
 a cabo las funciones delegadas en este Capítulo.
+
 c. El Comité Asesor del Secretario deberá reunirse por lo menos una (1) vez al mes, para la
 evaluación de las solicitudes sometidas por los interesados en establecer Entidades Educativas
 Certificadas. Las solicitudes deberán ser evaluadas siguiendo los parámetros de esta Ley y
@@ -3864,11 +3872,13 @@ auscultando el sentir de la comunidad escolar. El Comité Asesor, por mayoría s
 al Secretario la aprobación o denegatoria de una Carta Constitutiva a una Entidad Educativa. En
 el informe que rinda el Comité Asesor, con su recomendación, deberá explicar las razones y
 fundamentos para la misma.
+
 De la recomendación ser negativa, el Secretario citará una vista formal en conjunto con el
 Comité Asesor, para escuchar los planteamientos de la entidad afectada. Una vez se cumpla con
 este requisito, el Secretario procederá con la certificación correspondiente o con la denegatoria del
 mismo, tomando en consideración las recomendaciones del Comité Asesor y los fundamentos
 expuestos por la parte afectada durante la vista.
+
 Todos los documentos relacionados con la solicitud de una Entidad Educativa, serán de
 carácter público.
 d. Determinaciones de Solicitudes. El Secretario será responsable de revisar y autorizar o denegar
@@ -3901,9 +3911,11 @@ se pueden configurar siguiendo diferentes figuras jurídicas.
 debidamente organizado y certificado por el Departamento del Trabajo y Recursos
 Humanos conforme a las disposiciones de la Ley 45-1998, según enmendada.
 9. Cooperativas debidamente organizadas con fines educativos.
+
 b. Criterios de Aprobación para Entidades Educativas Certificadas. Para cualificar como una
 Entidad Educativa Certificada y recibir una Carta Constitutiva para operar una Escuela Pública
 Alianza, el solicitante debe poseer o ser capaz de satisfacer los siguientes requisitos:
+
 1. Una estructura organizacional adecuada.
 2. Un plan de mejoramiento riguroso, dirigido a trabajar con el aprovechamiento
 académico de los estudiantes.
@@ -3928,7 +3940,6 @@ por el Comité Asesor del Secretario según definido en esta Ley.
 e. Determinación de la Solicitud. El Secretario emitirá una decisión por escrito aprobando o
 denegando total o parcialmente la solicitud. Si la determinación del Secretario resulta en la
 denegación de la solicitud, o en la imposición de cualquier condición con la que el solicitante debe
-
 cumplir previo al otorgamiento de la Carta Constitutiva, el Secretario detallará su razonamiento
 para la denegatoria o las condiciones impuestas. De ser necesario, el Secretario tendrá la facultad
 de requerir al solicitante, por escrito, cualquier información adicional relevante para la
@@ -3946,6 +3957,7 @@ Alianza que ofrecen servicios a los estudiantes elegibles para dichas ayudas, in
 estudiantes con discapacidad y estudiantes con riesgo de fracaso académico o deserción escolar.
 El Departamento garantizará que las Escuelas Públicas Alianza con matrículas de rápida
 expansión, sean tratadas de manera equitativa en el cálculo y desembolso de todos los fondos
+
 estatales y federales de los programas de ayuda destinada a esos fines. Cada Escuela Pública
 Alianza que ofrezca servicios a estudiantes que puedan ser elegibles para recibir servicios
 ofrecidos a través de dichos programas, deberán cumplir con todos los requisitos programáticos
@@ -3974,7 +3986,6 @@ Constitutiva, los mismos servicios de transportación pública y servicio de com
 ofrece a estudiantes matriculados en las otras escuelas administradas por el Departamento.
 h. Donaciones: La junta de directores de la Escuela Pública Alianza estará autorizada a aceptar
 fondos, equipos y donaciones de cualquier naturaleza hechas a la Escuela Pública Alianza y a
-
 disponer de ellos, conforme a las condiciones establecidas por el donante; siempre y cuando no
 sean contrarios a la Ley, a los reglamentos aplicables, ni a los términos de la Carta Constitutiva.
 
@@ -3992,6 +4003,7 @@ fomentar la enseñanza bilingüe de español e inglés y priorizar la educación
 Tecnología, Ingeniería y Matemáticas (STEM, por sus siglas en inglés) o de la Ciencia,
 Tecnología, Ingeniería, Artes y Matemáticas (STEAM, por sus siglas en inglés); también
 puede tener un currículo dedicado a preparar al estudiante para el trabajo y someterse a una
+
 evaluación en estos términos, además de cumplir con los otros aquí establecidos. Este
 requisito no es compulsorio, pero si recomendable para las escuelas departamentales ya
 existentes, aunque éstas deberán demostrar la capacidad que tienen para llevar a cabo sus
@@ -4021,7 +4033,6 @@ cualificaciones que sean razonablemente necesarias para alcanzar la misión educ
 la escuela, siempre y cuando las mismas cumplan con las leyes estatales y federales
 aplicables. Se dispone que dichas cualificaciones no podrán establecerse para discriminar
 contra estudiantes con discapacidades.
-
 10. Deberá garantizar la autonomía fiscal, operacional y administrativa de las escuelas que
 operen, según la Carta Constitutiva y los permisos de la Entidad Educativa Certificada,
 para obtener fondos adicionales para la escuela a través de subvenciones, u otras propuestas
@@ -4037,6 +4048,7 @@ pública y será publicada en la página cibernética del Departamento.
 13. Deberá estipular que la Entidad Educativa Certificada y la escuela o escuelas
 autorizadas bajo la Carta Constitutiva estarán sujetas a los procesos de evaluación y las
 auditorías establecidas por el Secretario o requeridas por ley, para garantizar el
+
 cumplimiento con los términos y condiciones de la Carta Constitutiva y los requisitos
 legales aplicables.
 14. Deberá garantizar que toda Escuela Pública Alianza, cuente con bibliotecas
@@ -4067,13 +4079,11 @@ e. Cada Carta Constitutiva se otorgará por un término inicial de cinco (5) añ
 renovada por términos sucesivos de hasta cinco (5) años. El Secretario deberá especificar el
 término de cada renovación, fundamentado en el rendimiento, capacidades demostradas y las
 circunstancias particulares de la Escuela Pública Alianza. El Secretario podrá otorgar la renovación
-
 disponiendo condiciones específicas para el mejoramiento necesario de una Escuela Pública
 Alianza.
 f. Se podrá revocar o no renovar la Carta Constitutiva en cualquier momento, si el Secretario
 determina que la Escuela Pública Alianza llevó a cabo cualquiera de las acciones enumeradas a
 continuación:
-
 1. Infringir de forma material y sustancial cualquiera de los términos, condiciones,
 estándares, procedimientos o entrega de informes requeridos por la Carta Constitutiva o
 esta Ley;
@@ -4083,6 +4093,7 @@ establecidas en la Carta Constitutiva;
 4. Infringir cualquier disposición de esta Ley o cualquier otra ley, de la cual la Escuela
 Pública Alianza no estaba exenta;
 5. Discriminar contra algún estudiante o personal docente; o
+
 6. No cumple con el pago a empleados, contratistas y/o suplidores siguiendo las normas
 establecidas por ley.
 g. El Secretario deberá establecer un procedimiento para la evaluación de la renovación de las
@@ -4114,7 +4125,6 @@ fin de recibir una oferta de empleo por parte de la Entidad Educativa Certificad
 administrará la escuela. Los empleados del Departamento que reciban y acepten de forma
 voluntaria una oferta de empleo por parte de la Entidad Educativa Certificada, se convertirán en
 empleados de ésta. El Departamento otorgará, por un periodo de dos (2) años, una licencia sin
-
 sueldo para tales empleados. La Entidad Educativa Certificada garantizará la escala salarial y los
 beneficios marginales de los maestros y personal docente y no docente que ostentaban en el
 Departamento al momento de éstos aceptar la oferta de empleo. Estableciéndose que a partir de
@@ -4128,6 +4138,7 @@ inmediatamente culmine la licencia autorizada o presentar su renuncia, se entend
 renunció a la posición que ostentaba antes de haberse autorizado la misma.
 b. Toda Escuela Pública Alianza tendrá que ofrecer un plan de seguro de salud para los empleados
 de la Entidad Educativa Certificada.
+
 c. Aquellas Entidades Educativas Certificadas que establezcan escuelas nuevas, serán
 responsables por el reclutamiento, contratación, adiestramiento y evaluación de su personal
 docente y no docente. Dicho personal, será empleado de la entidad que opera como su patrono y
@@ -4171,6 +4182,7 @@ a) Cada Escuela Pública Alianza deberá, realizar el sorteo de ingreso a la esc
 cantidad de estudiantes solicitantes supera los cupos disponibles, no más tarde del 15 de abril para
 el semestre que inicia en agosto. Dicha fecha tendrá que ser publicada en la página cibernética del
 Departamento y notificada a los padres, tutores o encargados de los estudiantes matriculados, con
+
 al menos quince (15) días antes de celebrar dicho sorteo. Los estudiantes que soliciten el ingreso
 después de la fecha del sorteo pueden inscribirse en la lista de espera.
 b) Los estudiantes matriculados o seleccionados en el sorteo quedarán inscritos en la escuela y
@@ -4203,7 +4215,6 @@ Además, la Oficina tendrá los siguientes deberes y facultades:
 (b) Determinar la cantidad de Certificados a emitirse.
 (c) Analizar y hacer recomendaciones para: identificar los fondos para este Programa; determinar
 la cantidad de dinero de cada certificado a distribuirse a la luz de los fondos disponibles; y la
-
 distribución y entrega de los certificados. Dicho certificado no podrá ser mayor del ochenta por
 ciento (80%) de la totalidad del presupuesto designado para un estudiante.
 (d) Asesorar al Secretario sobre el establecimiento de criterios de evaluación y procesos de
@@ -4217,6 +4228,7 @@ Artículo 14.02. — Elegibilidad. (3 L.P.R.A. § 9814a)
 Serán elegibles para los beneficios del Programa los estudiantes de escuelas públicas o
 Escuelas Públicas Alianza que soliciten admisión a una escuela privada o estudiantes de escuela
 privada que soliciten ingreso a una escuela pública y que cumplan con los requisitos que se
+
 establecen en esta Ley y mediante reglamento para cada una de las modalidades del Programa. El
 Programa empezará a regir a partir del segundo grado y sus beneficios se concederán al comienzo
 de cada año escolar. En total, serán elegibles para dicho programa hasta un tres por ciento (3%)
@@ -4297,7 +4309,6 @@ a) bajos ingresos según las normas federales;
 b) estudiantes con discapacidades severas;
 c) niños adoptados, en albergues o en hogares sustitutos;
 d) estudiantes víctimas de bullying o acoso sexual;
-
 e) estudiantes dotados;
 f) Cualesquiera otro, utilizando el promedio del estudiante en orden descendente a ascendente,
 dando prioridad a los estudiantes de rezago académico.
@@ -4310,6 +4321,7 @@ Artículo 14.09. — Penalidades. (3 L.P.R.A. § 9814h)
 
 Toda persona que por sí misma o a través de un agente violare las disposiciones de este
 Capítulo o los reglamentos adoptados a su amparo, será culpable de delito menos grave y convicta
+
 que fuere, será condenada con pena de reclusión por un término que no excederá de seis (6) meses
 o con multa que no excederá de cinco mil (5,000) dólares, o ambas penas a discreción del tribunal.
 En los casos de apropiación ilegal o malversación de fondos públicos, le aplicarán las penas
@@ -4341,7 +4353,6 @@ Artículo 16.01. — Disposiciones Transitorias. (3 L.P.R.A. § 9816)
 
 Dentro de un periodo que no excederá de noventa (90) días naturales, contados a partir de la
 fecha de aprobación de esta Ley, el Departamento iniciará todas las acciones administrativas
-
 necesarias, apropiadas y convenientes, para eliminar las oficinas de distrito del Departamento y
 distribuir sus funciones, bienes y personal a las nuevas Oficinas Regionales Educativas y al nivel
 central, según el Secretario considere necesarios para cumplir con los propósitos de esta Ley,
@@ -4354,6 +4365,7 @@ efecto por quien corresponda según las funciones y facultades delineadas en est
 
 Los empleados de carrera y/o regulares de los distritos u oficinas eliminadas continuarán
 siendo empleados del Departamento y serán reubicados en un término no mayor de noventa (90)
+
 días, desde la aprobación de esta Ley. Las disposiciones de esta Ley, no podrán ser utilizadas como
 fundamento para el despido de ningún empleado con un puesto regular o de carrera. El Secretario
 tendrá la facultad y discreción de asignar a los empleados transferidos a cualquiera de las áreas del
@@ -4389,39 +4401,9 @@ Asamblea Legislativa, tendrá un término de treinta (30) días para aprobar o r
 Una vez transcurrido dicho término, sin que la Asamblea Legislativa haya expresado oposición al
 mismo, se considerará que el mismo fue aprobado tácitamente.
 
-Artículo 16.04. — Enmienda a la Ley de los Sistemas de Retiro.
+Artículo 16.04. — Omitido. [Nota: Enmienda el Art. 1-104 de la Ley Núm. 447 de 15 de mayo de 1951, según
 
-Se enmienda la definición del término “Empresa Pública” en el Artículo 1-104 de la Ley Núm.
-447 de 15 de mayo de 1951, según enmendada, para que lea como sigue:
-
-“Artículo 1-104. — Definiciones.
-
-Los siguientes términos y frases, según se usan en esta Ley, tendrán los significados
-que a continuación se expresan salvo cuando el contexto indique claramente otro significado:
-(1) ...
-(2) ...
-(3) ...
-(4) Empresa Pública. — Significará toda instrumentalidad gubernamental del Gobierno
-de Puerto Rico, que haya sido creada o que en el futuro se creare. No incluirá, sin embargo,
-aquellas empresas subsidiarias de instrumentalidades gubernamentales cuyos empleados, a
-juicio de la Junta de Síndicos del Sistema de Retiro, no tuvieran una clara relación de empleado
-y patrono con el Gobierno de Puerto Rico. Cualquier funcionario o empleado que fuere
-participante del Sistema y pasare o hubiere pasado a ser funcionario o empleado de una
-empresa subsidiaria de cualquier empresa pública sin que haya interrupción en el servicio,
-continuará con los mismos derechos y privilegios como participante del Sistema, aunque dicha
-empresa subsidiaria no esté cubierta por el Sistema; entendiéndose, que la aportación patronal
-necesaria la hará la empresa subsidiaria de conformidad con las disposiciones de esta Ley. Esta
-definición incluirá a cada entidad no gubernamental que ha sido certificada como una Entidad
-Educativa Certificada a la que se le otorga una Carta Constitutiva, de conformidad con la “Ley
-de Reforma Educativa de Puerto Rico”. No obstante, solo aquellos empleados de la Entidad
-Educativa Certificada que eran personal no docente del Departamento de Educación y que
-comenzaron a trabajar en la Entidad Educativa Certificada como parte de la transición de la
-escuela, conforme a la Carta Constitutiva bajo la Ley de Reforma Educativa de Puerto Rico,
-pueden participar en el Sistema. Los incisos (a) y (b) del Artículo 1-110 de esta Ley no
-aplicarán a una entidad no gubernamental certificada a la que se le haya otorgado una Carta
-Constitutiva, de conformidad con la “Ley de Reforma Educativa de Puerto Rico”.
-
-...”.
+enmendada]
 
 Artículo 16.05. — Cláusula Derogatoria.
 
@@ -4433,8 +4415,8 @@ Artículo 16.06. — Legitimación Activa. (3 L.P.R.A. § 9816c)
 
 La presente Ley reconoce el derecho fundamental a estudiantes, padres, tutores y encargados,
 a una educación pública que propenda el pleno desarrollo de su personalidad y al fortalecimiento
-del respeto de los derechos del hombre y de las libertades fundamentales bajo la Constitución de
 
+del respeto de los derechos del hombre y de las libertades fundamentales bajo la Constitución de
 Puerto Rico; y crea y reafirma la legitimación activa que tienen estudiantes, padres, tutores y
 encargados de reclamar, exigir y vindicar judicialmente este derecho. Dado que todas las Escuelas
 Públicas Alianza son parte del Sistema de Educación Pública de Puerto Rico, dicho derecho
@@ -4445,6 +4427,45 @@ Artículo 16.07. — Vigencia.
 Esta Ley entrará en efecto inmediatamente después de su aprobación, salvo el Programa de
 Libre Selección de Escuelas establecido en el Capítulo XIV, el cual deberá estar listo para
 comenzar a operar en el año fiscal 2019-2020.
+
+TABLA DE CONTENIDO
+
+EXPOSICIÓN DE MOTIVOS
+
+CAPÍTULO I DISPOSICIONES GENERALES
+
+CAPÍTULO II SISTEMA DE EDUCACIÓN PÚBLICA
+
+CAPÍTULO III RECURSOS HUMANOS
+
+CAPÍTULO IV NOMBRAMIENTOS ESPECIALES
+
+CAPÍTULO V ASPIRANTES A MAESTROS
+
+CAPÍTULO VI SISTEMA DE ESCUELAS PÚBLICAS
+
+CAPÍTULO VII PRESUPUESTO ESCOLAR
+
+CAPÍTULO VIII INSTALACIONES ESCOLARES
+
+CAPÍTULO IX ESTUDIANTES
+
+CAPÍTULO X EDUCACIÓN ESPECIAL
+
+CAPÍTULO XI PADRES, ENCARGADOS Y COMUNIDAD EN GENERAL
+
+CAPÍTULO XII EDUCACIÓN OCUPACIONAL, TÉCNICA Y ALTERNATIVA
+
+CAPÍTULO XIII ESCUELAS PÚBLICAS ALIANZA
+
+CAPÍTULO XIV PROGRAMA DE LIBRE SELECCIÓN DE ESCUELAS
+
+CAPÍTULO XV OTRAS DISPOSICIONES
+
+CAPÍTULO XVI DISPOSICIONES FINALES GENERALES
+
+Nota: Esta Tabla de Contenido no forma parte de la “Ley de Reforma Educativa de Puerto Rico”,
+se incluye aquí para la facilidad de los usuarios de este documento.
 
 Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
 Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
@@ -4463,28 +4484,4 @@ pertenecen a la página web del Departamento de Estado del Gobierno de Puerto Ri
 
 de la Oficina de Gerencia y Presupuesto.
 
-TABLA DE CONTENIDO
-
-EXPOSICIÓN DE MOTIVOS
-
-CAPÍTULO I DISPOSICIONES GENERALES
-CAPÍTULO II SISTEMA DE EDUCACIÓN PÚBLICA
-CAPÍTULO III RECURSOS HUMANOS
-CAPÍTULO IV NOMBRAMIENTOS ESPECIALES
-CAPÍTULO V ASPIRANTES A MAESTROS
-CAPÍTULO VI SISTEMA DE ESCUELAS PÚBLICAS
-CAPÍTULO VII PRESUPUESTO ESCOLAR
-CAPÍTULO VIII INSTALACIONES ESCOLARES
-CAPÍTULO IX ESTUDIANTES
-CAPÍTULO X EDUCACIÓN ESPECIAL
-CAPÍTULO XI PADRES, ENCARGADOS Y COMUNIDAD EN GENERAL
-CAPÍTULO XII EDUCACIÓN OCUPACIONAL, TÉCNICA Y ALTERNATIVA
-CAPÍTULO XIII ESCUELAS PÚBLICAS ALIANZA
-CAPÍTULO XIV PROGRAMA DE LIBRE SELECCIÓN DE ESCUELAS
-CAPÍTULO XV OTRAS DISPOSICIONES
-CAPÍTULO XVI DISPOSICIONES FINALES GENERALES
-
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
-
-Nota: Esta Tabla de Contenido no forma parte de la “Ley de Reforma Educativa de Puerto Rico”,
-se incluye aquí para la facilidad de los usuarios de este documento.
