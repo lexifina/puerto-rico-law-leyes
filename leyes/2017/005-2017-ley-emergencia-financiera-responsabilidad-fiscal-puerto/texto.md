@@ -5,7 +5,9 @@
 Ley Núm. 5 de 29 de enero de 2017, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 46 de 19 de Julio de 2017)
+Ley Núm. 46 de 19 de Julio de 2017
+
+Ley Núm. 42 de 16 de septiembre de 2021)
 
 Para crear la “Ley de Emergencia Financiera y Responsabilidad Fiscal de Puerto Rico” a los
 fines de establecer los mecanismos para que el Gobierno de Puerto Rico satisfaga sus
@@ -39,10 +41,10 @@ disponer y establecer todas las reglas y reglamentos que sean necesarios para lo
 PROMESA estableció una Junta de Supervisión Fiscal para Puerto Rico (Junta de Supervisión
 Fiscal) para disponer un método mediante el cual el Gobierno de Puerto Rico y sus
 instrumentalidades alcancen la responsabilidad fiscal y logren acceder a los mercados de capital.
-El 30 de octubre de 2016, la Junta de Supervisión Fiscal designó a Puerto Rico, al Sistema de
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+El 30 de octubre de 2016, la Junta de Supervisión Fiscal designó a Puerto Rico, al Sistema de
 Retiro de los Empleados del Gobierno, al Sistema de Retiro de la Judicatura, al Sistema de Retiro
 para Maestros, a la Universidad de Puerto Rico y veintiuna corporaciones públicas de Puerto Rico
 como “entidades cubiertas” sujetas a supervisión fiscal a tenor con PROMESA. La Sección 405(b)
@@ -89,10 +91,10 @@ salvaguardar la salud, seguridad y el bienestar de los residentes de Puerto Rico
 la economía del Territorio. Además, impiden las negociaciones voluntarias con los acreedores.
 Con el establecimiento de la Junta de Supervisión Fiscal y el requisito de PROMESA de que la
 Junta de Supervisión Fiscal prepare un plan fiscal conforme a PROMESA, es imprescindible que
-esta Asamblea Legislativa y el Gobierno de Puerto Rico dirijan rápidamente su atención a
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+esta Asamblea Legislativa y el Gobierno de Puerto Rico dirijan rápidamente su atención a
 colaborar con la Junta de Supervisión Fiscal para garantizar un proceso de negociación y
 transacción voluntaria (en lugar de uno impuesto sobre el Territorio) para el Gobierno de Puerto
 Rico y sus acreedores. Sin concederle primero una oportunidad al Gobierno de Puerto Rico de
@@ -140,10 +142,10 @@ Ante este tétrico cuadro es hora de enrollarnos las mangas y trabajar arduament
 bienestar de Puerto Rico. Nos corresponde construir un nuevo Puerto Rico e implementar una
 administración y política pública que deje de improvisar y administrar las finanzas de año en año,
 y empezar a abordar el desequilibrio a largo plazo entre el gasto y los ingresos. Nuestro
-compromiso en el Plan para Puerto Rico es atender de manera responsable estas situaciones y
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+compromiso en el Plan para Puerto Rico es atender de manera responsable estas situaciones y
 devolverle la credibilidad a nuestra Isla. Tenemos que mirar hacia el futuro y anticipar estos
 desafíos en lugar de simplemente sobrevivir de una crisis a la siguiente. Los líderes y funcionarios
 de los componentes gubernamentales de Puerto Rico deben concentrarse en equilibrar los gastos
@@ -189,10 +191,10 @@ pagos del servicio a la deuda por un periodo temporero para el Gobierno de Puert
 Gubernamental de Fomento para Puerto Rico (BGF), el Banco de Desarrollo Económico para
 Puerto Rico, o cualquier otra instrumentalidad del Gobierno de Puerto Rico, y (ii) suspender los
 remedios de los acreedores que pudiesen surgir como resultado de la moratoria. El segundo
-objetivo, establecido en los Capítulos 3 y 4 de la “Ley de Moratoria”, era enmendar la “Ley
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+objetivo, establecido en los Capítulos 3 y 4 de la “Ley de Moratoria”, era enmendar la “Ley
 Orgánica del BGF” para proporcionarle al BGF opciones y herramientas para atender sus propias
 dificultades financieras. Estas enmiendas (a) modernizaban la “Ley Orgánica del BGF” en lo que
 respecta al nombramiento de un síndico para el BGF y (b) autorizaban la creación de un banco
@@ -650,100 +652,103 @@ consiente, conforme a términos que por lo demás cumplan con esta Ley y con cua
 aplicable, incluyendo, pero sin limitarse a PROMESA. Se dispone, además, que dicha evidencia
 no puede constituir y no constituirá emisión de deuda nueva conforme a esta Ley.
 
+Toda disposición estatutaria incluida en cualquier ley, reglamento, resolución conjunta, orden
+ejecutiva o administrativa para autorizar al Gobernador, al Secretario de Hacienda o cualquier otro
+jefe de agencia a emitir deuda, bonos u obligaciones de cualquier tipo queda por la presente
+derogada. Lo anterior es aplicable a leyes tales como las Leyes 34-2014, 45-2013, 47-2013, 242-
+2011 y 74-2007, según enmendadas, entre otras.
+
+“Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
+
 Artículo 206. — Poderes de Emergencia Adicionales del Gobernador. (3 L.P.R.A. § 9446)
 
 (a) Durante el Periodo de Emergencia, esta Ley confiere al Gobernador el poder para nombrar
 síndicos a fin de rectificar la emergencia financiera declarada por esta Ley, tomar las acciones
-
-“Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
-
 necesarias para satisfacer las obligaciones de deudas del Territorio y sus instrumentalidades y
 actuar para salvaguardar la prestación de servicios esenciales; sin menoscabar los deberes y
 facultades de la Asamblea Legislativa, el Gobernador, junto a la Autoridad, pueden tomar las
 siguientes acciones según estimen necesario o recomendable para rectificar la emergencia
 financiera, incluyendo pero sin limitarse a:
 
-i. analizar los factores y circunstancias que contribuyen a la emergencia financiera y tomar
-medidas para corregir dichos factores y circunstancias;
+i. analizar los factores y circunstancias que contribuyen a la emergencia financiera y
+tomar medidas para corregir dichos factores y circunstancias;
 ii. limitar los gastos de fondos asignados;
-iii. emitir órdenes ejecutivas u otras directrices relacionadas con el desembolso o disposición
-de fondos en poder del Banco u otra entidad gubernamental;
+iii. emitir órdenes ejecutivas u otras directrices relacionadas con el desembolso o
+disposición de fondos en poder del Banco u otra entidad gubernamental;
 iv. requerir y aprobar o desaprobar, o enmendar o revisar, un plan para el pago de las
 obligaciones de deuda del Territorio y sus instrumentalidades;
-v. requerir y prescribir la forma de los informes especiales que deberán hacer el Territorio o
-una instrumentalidad del Territorio a los acreedores, Junta de Supervisión Fiscal y a la
+v. requerir y prescribir la forma de los informes especiales que deberán hacer el Territorio
+o una instrumentalidad del Territorio a los acreedores, Junta de Supervisión Fiscal y a la
 Asamblea Legislativa;
-vi. examinar todos los récords y libros contables de una entidad gubernamental y requerir la
-comparecencia de testigos y la producción de libros, papeles, contratos y otros documentos
-pertinentes para el análisis de la condición financiera de una agencia del gobierno;
-vii. aprobar o desaprobar cualquier contrato de ejecución futura, gasto o préstamo, la creación
-de cualquier puesto nuevo o que se llene cualquier puesto vacante en una entidad del gobierno
-dentro de la Rama Ejecutiva;
+vi. examinar todos los récords y libros contables de una entidad gubernamental y requerir
+la comparecencia de testigos y la producción de libros, papeles, contratos y otros
+documentos pertinentes para el análisis de la condición financiera de una agencia del
+gobierno;
+vii. aprobar o desaprobar cualquier contrato de ejecución futura, gasto o préstamo, la
+creación de cualquier puesto nuevo o que se llene cualquier puesto vacante en una entidad
+del gobierno dentro de la Rama Ejecutiva;
 viii. revisar y aprobar nóminas u otros cobros reclamados a una entidad del gobierno dentro
 de la Rama Ejecutiva previo al pago;
 ix. no obstante cualquier requisito de nivel mínimo de personal que pueda ser aplicable,
 establecer e implantar niveles de personal para una entidad gubernamental de la Rama
 Ejecutiva;
-x. rechazar, modificar o dar por terminado uno o más términos o condiciones de un contrato
-de ejecución futura existente de una entidad gubernamental dentro de la Rama Ejecutiva;
-xi. actuar como, o designar a un agente único de una entidad gubernamental dentro de la Rama
-Ejecutiva para las negociaciones de convenios colectivos con empleados o sus representantes
-y aprobar cualquier contrato o acuerdo en nombre de la entidad gubernamental;
-xii. nombrar, dirigir, supervisar y remover administradores, incluyendo los jefes de entidades
-gubernamentales dentro de la Rama Ejecutiva; se podrá remover los administradores cuyos
-puesto son de confianza exceptuando aquellos que tengan un nombramiento a término.
-Disponiéndose que cuando el jefe de una entidad gubernamental sujeto al consejo y
-consentimiento del Senado sea removido dicha acción será notificada no más tarde de tres (3)
-días laborables al Senado de Puerto Rico;
-xiii. emplear o contratar, en nombre y a expensas de una entidad del gobierno de la Rama
-Ejecutiva, auditores y otro personal técnico;
-xiv. contratar una o más personas como inspectores generales locales para una o más entidades
-gubernamentales dentro de la Rama Ejecutiva para asegurar la integridad, economía, eficiencia
-y efectividad de las operaciones de las entidades gubernamentales haciendo investigaciones
-significativas y precisas, y auditorías forenses, para detectar y prevenir derroches, fraudes y
-abusos;
+x. rechazar, modificar o dar por terminado uno o más términos o condiciones de un
+contrato de ejecución futura existente de una entidad gubernamental dentro de la Rama
+Ejecutiva;
+xi. actuar como, o designar a un agente único de una entidad gubernamental dentro de la
+Rama Ejecutiva para las negociaciones de convenios colectivos con empleados o sus
+representantes y aprobar cualquier contrato o acuerdo en nombre de la entidad
+gubernamental;
+xii. nombrar, dirigir, supervisar y remover administradores, incluyendo los jefes de
+entidades gubernamentales dentro de la Rama Ejecutiva; se podrá remover los
+administradores cuyos puesto son de confianza exceptuando aquellos que tengan un
+nombramiento a término. Disponiéndose que cuando el jefe de una entidad gubernamental
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+sujeto al consejo y consentimiento del Senado sea removido dicha acción será notificada
+no más tarde de tres (3) días laborables al Senado de Puerto Rico;
+xiii. emplear o contratar, en nombre y a expensas de una entidad del gobierno de la Rama
+Ejecutiva, auditores y otro personal técnico;
+xiv. contratar una o más personas como inspectores generales locales para una o más
+entidades gubernamentales dentro de la Rama Ejecutiva para asegurar la integridad,
+economía, eficiencia y efectividad de las operaciones de las entidades gubernamentales
+haciendo investigaciones significativas y precisas, y auditorías forenses, para detectar y
+prevenir derroches, fraudes y abusos;
 xv. vender, alquilar, traspasar, asignar o de otro modo usar o transferir los activos, y
-obligaciones, de una entidad gubernamental dentro de la Rama Ejecutiva, si la venta, alquiler,
-traspaso, asignación, uso o transferencia no pone en peligro la salud, seguridad y bienestar de
-los residentes de Puerto Rico o afecta inconstitucionalmente un bono, pagaré, valor u
-obligación legal no impugnada de una entidad del gobierno. Estas acciones solo se podrán
-realizar sujeto al ordenamiento jurídico vigente;
-xvi. autorizar que una entidad gubernamental dentro de la Rama Ejecutiva tome dinero en
-préstamo. Estas acciones solo se podrán realizar sujeto al ordenamiento jurídico vigente;
-xvii. aprobar o desaprobar la emisión de obligaciones de deuda de una entidad gubernamental
-dentro de la Rama Ejecutiva. Estas acciones solo se podrán realizar sujeto al ordenamiento
-jurídico vigente;
-xviii. entrar en un proceso de evaluación neutral con una o más de las partes interesadas
-respecto a una obligación de deuda del Territorio o una instrumentalidad del Territorio, bajo
-el cual los participantes, mediante un proceso acordado mutuamente, seleccionen un evaluador
-neutral para supervisar el proceso de resolución neutral y facilitar discusiones y negociaciones
-de buena fe entre los participantes, en un esfuerzo por resolver sus disputas relacionadas con
-la obligación de deuda y bajo el cual el evaluador neutral pueda hacer recomendaciones para
-una transacción o plan de reajuste. Se dispone, sin embargo, que el uso de un proceso de
-evaluación neutral conforme a este subpárrafo (a) (xviii) no restringe o de otro modo prohíbe
-otras negociaciones o acuerdos con una parte interesada en relación con una obligación de
-deuda del Territorio o una instrumentalidad del Territorio;
-xix. tomar las acciones necesarias para garantizar el cumplimiento con la Ley Orgánica de la
-Oficina de Gerencia y Presupuesto, Ley Núm. 147 de 18 de junio de 1980, según enmendada,
-que no sean inconsistentes con las disposiciones de esta Ley;
-xx. requerirle a un oficial, empleado, agente o contratista del Territorio o de una
-instrumentalidad del Territorio que provea a la Junta de Supervisión Fiscal copias, sean escritas
-o en medio electrónico, de los récords, documentos, información o datos que la Junta de
-Supervisión Fiscal pueda requerir;
-xxi. asegurar el pago y administración de impuestos oportunos y eficientes mediante la
+obligaciones, de una entidad gubernamental dentro de la Rama Ejecutiva, si la venta,
+alquiler, traspaso, asignación, uso o transferencia no pone en peligro la salud, seguridad y
+bienestar de los residentes de Puerto Rico o afecta inconstitucionalmente un bono, pagaré,
+valor u obligación legal no impugnada de una entidad del gobierno. Estas acciones solo se
+podrán realizar sujeto al ordenamiento jurídico vigente;
+xvi. entrar en un proceso de evaluación neutral con una o más de las partes interesadas
+respecto a una obligación de deuda del Territorio o una instrumentalidad del Territorio,
+bajo el cual los participantes, mediante un proceso acordado mutuamente, seleccionen un
+evaluador neutral para supervisar el proceso de resolución neutral y facilitar discusiones y
+negociaciones de buena fe entre los participantes, en un esfuerzo por resolver sus disputas
+relacionadas con la obligación de deuda y bajo el cual el evaluador neutral pueda hacer
+recomendaciones para una transacción o plan de reajuste. Se dispone, sin embargo, que el
+uso de un proceso de evaluación neutral conforme a este subpárrafo (a) (xviii) no restringe
+o de otro modo prohíbe otras negociaciones o acuerdos con una parte interesada en relación
+con una obligación de deuda del Territorio o una instrumentalidad del Territorio;
+xvii. tomar las acciones necesarias para garantizar el cumplimiento con la Ley Orgánica
+de la Oficina de Gerencia y Presupuesto, Ley Núm. 147 de 18 de junio de 1980, según
+enmendada, que no sean inconsistentes con las disposiciones de esta Ley;
+xviii. requerirle a un oficial, empleado, agente o contratista del Territorio o de una
+instrumentalidad del Territorio que provea a la Junta de Supervisión Fiscal copias, sean
+escritas o en medio electrónico, de los récords, documentos, información o datos que la
+Junta de Supervisión Fiscal pueda requerir;
+xix. asegurar el pago y administración de impuestos oportunos y eficientes mediante la
 adopción de tecnologías electrónicas de radicación de informes, pagos y auditorías;
-xxii. prevenir una transferencia de propiedad por parte de una instrumentalidad del Territorio
-prohibida bajo la Sección 201(b)(1)(M) y 407(a) de PROMESA;
-xxiii. rescindir una autorización aprobada por la Rama Ejecutiva o la Rama Legislativa luego
-del 4 de mayo de 2016 y antes de la fecha de efectividad de esta Ley para la venta pendiente
-de ejecutarse o transferencia de activos y pasivos de una entidad gubernamental dentro de la
-Rama Ejecutiva, si la venta o transferencia pone en peligro la salud, seguridad y bienestar de
-los residentes de Puerto Rico o afecta un bono, pagaré, valor u obligación legal no impugnada
-de una entidad del gobierno; y
-xxiv. los poderes adicionales conferidos al Gobernador no menoscabarán los deberes y
+xx. prevenir una transferencia de propiedad por parte de una instrumentalidad del
+Territorio prohibida bajo la Sección 201(b)(1)(M) y 407(a) de PROMESA;
+xxi. rescindir una autorización aprobada por la Rama Ejecutiva o la Rama Legislativa
+luego del 4 de mayo de 2016 y antes de la fecha de efectividad de esta Ley para la venta
+pendiente de ejecutarse o transferencia de activos y pasivos de una entidad gubernamental
+dentro de la Rama Ejecutiva, si la venta o transferencia pone en peligro la salud, seguridad
+y bienestar de los residentes de Puerto Rico o afecta un bono, pagaré, valor u obligación
+legal no impugnada de una entidad del gobierno; y
+xxii. los poderes adicionales conferidos al Gobernador no menoscabarán los deberes y
 facultades de la Asamblea Legislativa.
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
@@ -924,16 +929,17 @@ efecto, invalide o declare inconstitucional su aplicación a alguna persona o ci
 Asamblea Legislativa hubiera aprobado esta Ley sin importar la determinación de separabilidad
 que el Tribunal pueda hacer.
 
-Artículo 502. — Vigencia
-
-Esta Ley entrará en vigor inmediatamente después de su aprobación.
+Artículo 502. — Vigencia. Esta Ley entrará en vigor inmediatamente después de su aprobación.
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
 English version of the Puerto Rico Financial Emergency and Fiscal Responsibility Act.
 
-(Unincorporated amendments:
+(Contains amendments incorporated by:
 Act No. 46 of July 19, 2017)
+
+(Unincorporated amendments:
+Act No. 42 of September 16, 2021)
 
 I. STATEMENT OF INTENT
 
@@ -972,12 +978,12 @@ and its instrumentalities as “essential services”, in accordance with the Co
 In passing this Act, this Legislative Assembly is removing several significant and contentious
 obstacles to voluntary negotiations with the Government’s creditors. Specifically, this Act amends
 and repeals portions of the Puerto Rico Emergency Moratorium and Financial Rehabilitation Act,
-Act 21-2016, as amended by Act 40-2016 and Act 68-2016 (the “Moratorium Act”). The
-Moratorium Act, and executive orders issued by the Governor under the Moratorium Act (the
-“Executive Orders”), permitted the Government to withhold the timely payment of its obligations
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+Act 21-2016, as amended by Act 40-2016 and Act 68-2016 (the “Moratorium Act”). The
+Moratorium Act, and executive orders issued by the Governor under the Moratorium Act (the
+“Executive Orders”), permitted the Government to withhold the timely payment of its obligations
 at a point in time before the enactment of PROMESA. The enactment of PROMESA has, however,
 established processes and timelines for the resolution of the Government’s financial emergency
 that preempt and supersede provisions of the Moratorium Act. Through PROMESA and the
@@ -1023,12 +1029,12 @@ Access to the financial information of the Government, as well as the preparatio
 forecasts, have been affected by a fragmented government structure and obsolete government
 systems. Revenues are consistently overestimated and are continuously decreasing despite the fact
 that multiple new taxes were levied. As of May 1, 2016, the Government Development Bank
-defaulted on its bonds and is no longer fulfilling its role of liquidity provider. Puerto Rico’s
-obligations portfolio totals $66 billion and includes 18 different issuers, which are in a precarious
-financial situation. Debt service averages $3.5 billion and consumes more than one fourth of the
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
 
+defaulted on its bonds and is no longer fulfilling its role of liquidity provider. Puerto Rico’s
+obligations portfolio totals $66 billion and includes 18 different issuers, which are in a precarious
+financial situation. Debt service averages $3.5 billion and consumes more than one fourth of the
 revenue sources. The retirement systems are practically insolvent with a $50 billion dollar actuarial
 deficit. The foregoing is exacerbated by the population decrease caused by a migration wave that
 began in 2006 and has become one of the challenges to steering Puerto Rico towards recovery.
@@ -1071,10 +1077,11 @@ On April 6, 2016, then-Governor Alejandro García Padilla (Governor García Padi
 into law the Moratorium Act. When adopting the Moratorium Act, the 17th Legislative Assembly
 made certain findings, as reflected in Section 108 of the Moratorium Act, that the Government
 should prioritize the payment of essential services over debt service. The Moratorium Act was
-enacted at a point in time when federal congressional action to address Puerto Rico’s financial
-crisis had not yet been completed.
 
 “Puerto Rico Financial Emergency and Fiscal Responsibility Act” [Act 5-2017, as amended]
+
+enacted at a point in time when federal congressional action to address Puerto Rico’s financial
+crisis had not yet been completed.
 
 The Moratorium Act had four primary objectives. The first, contained in Chapter 2 of the
 Moratorium Act, authorized the Governor to (i) declare a moratorium on debt service payments
@@ -1239,8 +1246,8 @@ or beneficial owner of any account containing deposits held by the Bank.
 and credit associations (state chartered credit unions) operating in Puerto Rico, and the Public
 Corporation for the Supervision and Insurance of Cooperatives of Puerto Rico, as insurer of the
 share and deposits of cooperative savings and credit associations (state chartered credit unions).
-(q) “Emergency Period” shall mean the period beginning on the effective date of this Act and
-ending on December 31, 2017, provided that, so long as the Oversight Board is constituted for
+(q) “Emergency Period” ’ shall mean the period beginning on the effective date of this Act and
+ending on December 31, 2017, provided, that so long as the Oversight Board is constituted for
 Puerto Rico pursuant to PROMESA, the Governor may, if necessary, extend such period for
 additional terms of no more than six (6) months each through executive order.
 (r) “ERS” shall mean the Employees Retirement System of the Government of the Territory and
