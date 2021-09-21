@@ -3,11 +3,17 @@
 <english>
 
 “Ley de la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico”
+(AAFAF)
 
 Ley Núm. 2 de 18 de enero de 2017, según enmendada
 
+{Ir a Tabla de Contenido}
+
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 7 de 9 de junio de 2021)
+Ley Núm. 7 de 9 de junio de 2021
+
+Ley Núm. 42 de 16 de septiembre de 2021
+Ley Núm. 46 de 21 de septiembre de 2021)
 
 Para crear la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico (AAFAF); a
 los fines de disponer las facultades de la Autoridad para fiscalizar el cumplimiento del
@@ -40,6 +46,7 @@ La política pública de la pasada administración se centró en la renegociaci�
 embargo, el tema de la reestructuración de la deuda fue una distracción de la necesidad urgente de
 reducir los gastos gubernamentales, los cuales superaron los ingresos por $6,000,000,000 en el año
 fiscal de 2013. El servicio de la deuda del Gobierno de Puerto Rico de alrededor de $3,000,000,000
+
 es un poco más del 10% del gasto gubernamental total y la eliminación de la deuda por completo
 sólo reduciría el déficit operacional en un 50%.
 
@@ -47,7 +54,6 @@ Por otro lado, se implementaron medidas bajo la filosofía de “primero impuest
 recortes”; por ejemplo, el aumento de Impuesto Sobre Ventas y Uso (el “IVU”) de un 7% a un
 11.5% y la aprobación de aumentos al arbitrio sobre el crudo. Esta filosofía propició la
 continuación del gasto desmedido y el rechazo a políticas públicas que hubiesen permitido manejar
-
 eficientemente los asuntos fiscales del Gobierno de Puerto Rico. Esto, sin haberse concretado las
 acciones necesarias para lograr una mayor eficiencia operacional en el Gobierno, ni recortes al
 excesivo gasto gubernamental. Sin que se entienda como una lista taxativa, la Administración
@@ -89,6 +95,7 @@ gasto y los ingresos. Tenemos que mirar hacia el futuro y anticipar estos desaf�
 simplemente carenar de una crisis a la siguiente. Los líderes y funcionarios de los componentes
 gubernamentales de Puerto Rico deben concentrarse en equilibrar los gastos y los ingresos, reducir
 el nivel de intervención gubernamental en la economía de Puerto Rico y proporcionar un ambiente
+
 de negocios competitivo, donde impere la buena fe y el respeto al Estado de Derecho, para que los
 inversionistas y empresarios locales y externos lideren el camino hacia la recuperación económica.
 
@@ -97,7 +104,6 @@ Rico (la ‘Ley de Moratoria’). La Ley de Moratoria creó, entre otras cosas, 
 principal ente financiero y operacional, para que proveyera dirección y responsabilidad a la política
 fiscal del Gobierno de Puerto Rico. Esta Asamblea Legislativa, entiende que es necesario derogar
 el Capítulo 6 de la Ley de Moratoria para crear mediante una ley orgánica separada una nueva
-
 Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico (AAFAF), dotándola de
 poderes y facultades adicionales para poder trabajar adecuadamente con la crisis presupuestaria y
 fiscal de Puerto Rico. Esto en el marco de la presente crisis económica, la aprobación de la ley
@@ -140,6 +146,7 @@ la recuperación.
 
 Ante este tétrico cuadro, es hora de dejar atrás la filosofía del “me vale”, enrollarnos las mangas
 y trabajar arduamente por el bienestar de Puerto Rico. Nos corresponde construir un nuevo Puerto
+
 Rico e implementar una administración y política pública que deje de improvisar y administrar las
 finanzas de año en año y empezar a abordar el desequilibrio a largo plazo entre el gasto y los
 ingresos. Nuestro compromiso en el Plan para Puerto Rico es atender de manera responsable estas
@@ -147,7 +154,6 @@ situaciones y devolverle la credibilidad a nuestra Isla. Tenemos que mirar hacia
 anticipar estos desafíos en lugar de simplemente sobrevivir de una crisis a la siguiente. Los líderes
 y funcionarios de los componentes gubernamentales de Puerto Rico deben concentrarse en
 equilibrar los gastos y los ingresos, reducir el nivel de intervención gubernamental en la economía
-
 de Puerto Rico y proporcionar un ambiente de negocios competitivo, donde impere la buena fe,
 para que los inversionistas y empresarios locales y externos lideren el camino hacia la recuperación
 económica.
