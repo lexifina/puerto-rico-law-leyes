@@ -7,10 +7,11 @@ Ley Núm. 62 de 5 de agosto de 1993, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 361 de 16 de septiembre de 2004
-Ley Núm. 92 de 19 de junio de 2015)
+Ley Núm. 92 de 19 de junio de 2015
+Ley Núm. 45 de 21 de septiembre de 2021)
 
 Para reglamentar la publicidad y promoción en ciertos lugares de todo producto elaborado con
-tabaco a los cuales un menor de dieciocho (18) años pueda estar expuesto; facultar al
+tabaco a los cuales un menor de veintiún (21) años pueda estar expuesto; facultar al
 Secretario del Departamento de Asuntos del Consumidor a establecer y adoptar las reglas
 y reglamentos necesarios para la implantación de esta Ley; y para imponer penalidades.
 
