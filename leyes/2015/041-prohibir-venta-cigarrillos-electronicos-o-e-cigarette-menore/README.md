@@ -1,6 +1,6 @@
-# Ley Núm. 41 de 26 de marzo de 2015: Ley para prohibir la venta de cigarrillos electrónicos o "e-cigarette" a menores de dieciocho (18) años de edad y enmendar la sección 6042.08 del Código de Rentas Internas del 2011
+# Ley Núm. 41 de 26 de marzo de 2015: Ley para Prohibir la Venta de Cigarrillos Electrónicos o ‘e-cigarette’ a
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2015/lexl2015041.htm>
-- Date: 2015-03-26 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2015-03-26; en vigor el 26 de marzo de 2015)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220105065322 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/41-2015.pdf>
+- Date: 2021-09-21 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 45 de 21 de septiembre de 2021; fecha de aprobación de esa última enmienda (21 de septiembre de 2021); ley original aprobada el 26 de marzo de 2015; en vigor el 21 de septiembre de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
