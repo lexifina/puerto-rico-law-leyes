@@ -1,13 +1,16 @@
 # Título y exposición de motivos
 
-Ley del “Mes de la Prevención de Cáncer de Seno en Puerto Rico”, y
-el “Día de Concientización del Cáncer de Seno”
+Ley del “Mes de la Prevención de Cáncer de Seno en Puerto Rico”, el “Día de
+Concientización del Cáncer de Seno” y el “Día de la Concientización sobre el
+
+Cáncer de Mama Masculino”
 
 Ley Núm. 228 de 13 de octubre de 2006, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 51 de 20 de junio de 2007
-Ley Núm. 46 de 16 de abril de 2020)
+Ley Núm. 46 de 16 de abril de 2020
+Ley Núm. 50 de 6 de octubre de 2021)
 
 Para designar el mes de octubre de cada año como el “Mes de la Prevención de Cáncer de Seno
 en Puerto Rico”, con el fin de crear conciencia, educar y prevenir a nuestra ciudadanía
