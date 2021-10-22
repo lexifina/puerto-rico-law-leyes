@@ -1,6 +1,6 @@
-# Ley Núm. 52 de 22 de octubre de 2021: Para declarar el mes de septiembre de cada año como el “Mes de la Concienciación de la Enfermedad de Alzheimer” y el 21 de septiembre de cada año como el “Día de la Concienciación de la Enfermedad de Alzheimer”
+# Ley Núm. 52 de 22 de octubre de 2021: Mes y el Día de la Concienciación de la Enfermedad de Alzheimer
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2021/lexl2021052.htm>
-- Date: 2021-10-22 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2021-10-22; en vigor el 22 de octubre de 2021)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20211203124339 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/52-2021.pdf>
+- Date: 2021-10-22 (fecha de aprobación: "Ley Núm. 52 de 22 de octubre de 2021"; en vigor el 22 de octubre de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
