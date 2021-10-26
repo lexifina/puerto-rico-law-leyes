@@ -11,8 +11,10 @@ Ley Núm. 185 de 3 de agosto de 2004
 Ley Núm. 394 de 21 de septiembre de 2004
 Ley Núm. 14 de 20 de enero de 2006
 Ley Núm. 20 de 5 de mayo de 2013
+Ley Núm. 16 de 3 de enero de 2014
 Ley Núm. 157 de 13 de septiembre de 2014
-Ley Núm. 141 de 10 de julio de 2018)
+Ley Núm. 141 de 10 de julio de 2018
+Ley Núm. 53 de 26 de Octubre de 2021)
 
 Para establecer la “Ley del Distrito del Centro de Convenciones de Puerto Rico”; crear la
 Autoridad del Distrito del Centro de Convenciones de Puerto Rico; establecer sus
@@ -42,7 +44,6 @@ beneficios importantes para el bienestar general de los puertorriqueños.
 
 A fin de lograr los propósitos antes expresados y para desarrollar este aspecto importante de
 nuestra industria turística, se adopta concurrentemente con esta Ley, la Ley de la Autoridad del
-
 Centro de Convenciones de Puerto Rico, mediante la cual se desarrollará un Centro de
 Convenciones.
 
@@ -129,6 +130,7 @@ de los usuarios del mismo y para producir ingresos que ayuden a sufragar cualqui
 relacionado al Centro.
 (f) Código de Rentas Internas de 1994 — significará la Ley 120-1994, según enmendada,
 conocida como “Código de Rentas Internas de Puerto Rico de 1994”, o según aplique la Ley 1-
+
 2011, según enmendada, también conocida como “Código de Rentas Internas de Puerto Rico de
 2011”, o cualquier ley subsiguiente que le sustituya.
 (g) Costos — Significará el costo de preconstrucción y construcción; costo de adquisición de todas
@@ -136,7 +138,6 @@ las tierras, estructuras, derechos de paso, franquicias, servidumbres y otros de
 propietarios; costo de demoler, remover o reubicar cualquier edificio o estructura en tierras
 adquiridas, incluyendo el costo de adquisición de cualquier propiedad a la cual dichos edificios o
 estructuras pueden ser trasladadas o reubicadas; costo de toda labor, materiales, maquinaria,
-
 equipo, muebles e inmuebles por su destino; cargos por financiamiento e intereses de todos los
 bonos antes de y durante la construcción y por aquel período que la Autoridad razonablemente
 determine necesario para poner en operación el Centro, o cualquier parte del mismo o proyectos
@@ -162,22 +163,13 @@ a esta Ley.
 (j) Gobierno de Puerto Rico — Significará el Estado Libre Asociado de Puerto Rico.
 (k) Fondo para el Mejoramiento del Distrito — significará el fondo creado en el Artículo 6.09
 de esta Ley, que será utilizado por la Autoridad según establecido en dicho Artículo.
-(l) Ingreso por el impuesto sobre ocupación — Significará todos los ingresos, fondos, más
-cualquier interés y penalidades relacionadas a ellos, recaudados mediante el impuesto sobre la
-ocupación de habitaciones, conforme a la Sección 2051 del Código de Rentas Internas de Puerto
-Rico de 1994, que es depositado en una cuenta especial u otra cuenta, para ser usada por la
-Autoridad para el beneficio del Centro conforme a la Sección 2084 de dicho Código [Nota: Sustituido
-
-por la Ley 272-2003 “Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado Libre Asociado de
-
-Puerto Rico”].
-(m) Junta — Significará la Junta de Gobierno de la Autoridad.
-(n) Ley de la Autoridad — Significará la Ley de la Autoridad del Distrito del Centro de
+(l) Junta — Significará la Junta de Gobierno de la Autoridad.
+(m) Ley de la Autoridad — Significará la Ley de la Autoridad del Distrito del Centro de
 Convenciones de Puerto Rico.
-(ñ) Negociado — Significará el Negociado de Convenciones de Puerto Rico (Puerto Rico
+(n) Negociado — Significará el Negociado de Convenciones de Puerto Rico (Puerto Rico
 Convention Bureau), la principal organización, sin fines de lucro, dedicada a la promoción de
 Puerto Rico como destino para la celebración de reuniones y convenciones.
-(o) Parcela privada o parcelas privadas — Significará cualquier porción del distrito designada
+(ñ) Parcela privada o parcelas privadas — Significará cualquier porción del distrito designada
 por la Autoridad como una parcela privada y que sea vendida, arrendada, subarrendada o de otra
 manera transferida por la Autoridad a terceras personas para su desarrollo, construcción, operación
 o administración, ya sea como hotel, edificio o facilidades de ventas al detal, edificios o facilidades
@@ -186,7 +178,7 @@ restaurantes, residencias o cualquier otro uso que sea conforme a los propósito
 
 los propósitos del distrito, y que se beneficiará del Centro, de los proyectos de mejoramiento, y
 otros proyectos en parcelas privadas.
-(p) Proyecto de mejoramiento o Proyectos de mejoramiento — Significará cualquier propuesto
+(o) Proyecto de mejoramiento o Proyectos de mejoramiento — Significará cualquier propuesto
 desarrollo, mejora, infraestructura, facilidad, trabajo, empresa o servicio provisto, construido,
 operado o mantenido por la Autoridad o por terceros para la Autoridad o para el beneficio del
 distrito, el costo del cual será financiado por la Autoridad conforme a los mecanismos provistos
@@ -272,7 +264,6 @@ privadas.
 
 Como parte de la Junta, se formarán dos (2) comités ejecutivos; uno para atender los asuntos
 relacionados al Distrito, y el otro Comité para tratar asuntos relacionados al Coliseo “José Miguel
-
 Agrelot”. Ambos comités estarán compuestos por tres (3) miembros que serán elegidos por los
 miembros de la Junta de Gobierno de entre sus integrantes. Estos comités ejecutivos constituirán
 los organismos que recomendarán a la Junta la política pública de estas dos instalaciones. La Junta
@@ -317,9 +308,9 @@ b) Representar a la Autoridad en todos los contratos que fuere necesario otorgar
 los deberes y las responsabilidades, facultades y autoridades que le sean delegadas por la Junta.
 c) Evaluar planes de trabajo y someter informes a la Junta, acompañados de sus
 recomendaciones para su aprobación o rechazo.
+
 d) Coordinar el funcionamiento y buena administración del Coliseo de Puerto Rico “José
 Miguel Agrelot” y del Centro, respectivamente.
-
 e) Organizar el funcionamiento y buena administración del Coliseo de Puerto Rico “José
 Miguel Agrelot” y del Centro, respectivamente, de acuerdo al Plan de Organización
 Administrativo que apruebe la Junta.
@@ -362,9 +353,9 @@ o tener acceso a cualquier información relacionada al asunto o a los asuntos en
 interés personal y económico según dichos términos se definen más adelante. Para propósito de
 este inciso, el término “interés económico” significará la titularidad directa o indirecta, ya sea legal
 o en equidad, de un individuo o de un miembro de su unidad familiar (según definido más
+
 adelante), de (1) por lo menos diez por ciento (10%) de las acciones emitidas de una corporación;
 (2) por lo menos de un diez por ciento (10%) de interés en cualquier otra entidad; o (3) la titularidad
-
 de suficientes acciones o participación en una entidad que le conceda a dicha persona un control
 efectivo de las decisiones de dicha entidad.
 
@@ -409,21 +400,21 @@ administrar, proveer mobiliario, instalar, equipar, reemplazar y reparar el Cent
 mejoramiento, proyectos en parcelas privadas o el Distrito, o cualquier parte de éstos.
 (g) Preparar y adoptar reglamentos para la administración y reglamentación de sus asuntos y emitir
 reglas, reglamentos y políticas con relación al desempeño de sus funciones y deberes.
+
 (h) Tomar préstamos con el propósito de financiar los costos del Centro, los proyectos de
 mejoramiento y proyectos en las parcelas privadas o el Distrito y cumplir con cualquiera de sus
 propósitos y poderes corporativos, a discreción de la Junta; hacer y emitir bonos negociables de la
-
 Autoridad; garantizar el pago de dichos bonos, o cualquier parte de los mismos, mediante la
 prenda, hipoteca, cesión o escritura de fideicomiso de propiedades de la Autoridad localizadas en
-o fuera del Distrito, cargos por beneficio, ingresos por el impuesto sobre ocupación, otros ingresos,
-rentas, cuotas, recibos y cualquier interés en contratos, arrendamientos o subarrendamientos; entrar
-en cualesquiera acuerdos con los compradores o tenedores de dichos bonos o con otras personas
-con las cuales la Autoridad está obligada con relación a cualquier bono, emitido o por ser emitido,
-según la Autoridad considere aconsejable, los cuales constituirán contratos con dichos
-compradores o tenedores; obtener cualquier facilidad que aumente su capacidad para tomar dinero
-a préstamo o emitir deuda o que aumente su liquidez con relación a cualesquiera bonos en la forma
-en que la Autoridad determine ventajosa; y, en general, proveer garantías para el pago de los bonos
-y los derechos de los tenedores de éstos.
+o fuera del Distrito, cargos por beneficio, otros ingresos, rentas, cuotas, recibos y cualquier interés
+en contratos, arrendamientos o subarrendamientos; entrar en cualesquiera acuerdos con los
+compradores o tenedores de dichos bonos o con otras personas con las cuales la Autoridad está
+obligada con relación a cualquier bono, emitido o por ser emitido, según la Autoridad considere
+aconsejable, los cuales constituirán contratos con dichos compradores o tenedores; obtener
+cualquier facilidad que aumente su capacidad para tomar dinero a préstamo o emitir deuda o que
+aumente su liquidez con relación a cualesquiera bonos en la forma en que la Autoridad determine
+ventajosa; y, en general, proveer garantías para el pago de los bonos y los derechos de los tenedores
+de estos.
 (i) Pignorar, hipotecar o de cualquier otra manera gravar o ceder cualesquiera de sus propiedades
 muebles, inmuebles o mixtas, tangibles o intangibles, y sus ingresos o recibos, presentes o futuros,
 incluyendo, pero sin limitarse a cualquier interés en contratos, arrendamientos, subarrendamientos
@@ -453,13 +444,13 @@ ninguna otra ley aplicable, gobernando el uso y operación del Centro, y del Dis
 de Puerto Rico “José Miguel Agrelot”, sus facilidades, edificios y equipo, las parcelas privadas y
 las mejoras localizadas en ellas, los proyectos de mejoramiento y la conducta de sus empleados y
 el público, con el fin de promover la seguridad pública en y alrededor del Centro, del Distrito y
+
 del Coliseo de Puerto Rico “José Miguel Agrelot”, para mantener el orden y mejorar la imagen,
 reputación y proyección de las facilidades turísticas en Puerto Rico a nivel internacional.
 
 Se le encomienda a la Junta a adoptar una política pública de preferencia hacia productores
 y promotores puertorriqueños debidamente registrados, según las leyes aplicables del Estado Libre
 Asociado de Puerto Rico, con el uso de fechas del Coliseo. Así también, se le encomienda a la
-
 Junta de Directores desarrollar una política pública definida para darle preferencia a las franquicias
 de equipos deportivos profesionales de Puerto Rico (en especial, de baloncesto y voleibol), para
 que puedan celebrar los respectivos juegos de la Serie Final y de Campeonato, en el Coliseo “José
@@ -499,13 +490,19 @@ desarrollar, usar, administrar, mantener y operar el Centro.
 arrendamientos, empresas conjuntas y sociedades, según considere necesario para inducir a
 terceros a desarrollar, mejorar, operar y administrar las parcelas privadas dentro del Distrito de
 acuerdo con cualquier plan maestro, criterios de diseño y condiciones y restricciones adoptadas e
-impuestas por la Autoridad.
+
+impuestas por la Autoridad. Asimismo, la Autoridad podrá otorgar contratos para utilizar, en
+beneficio de la rehabilitación, desarrollo, construcción o mantenimiento de instalaciones en la
+Ciudad Deportiva Roberto Clemente, y desembolsar, conforme a los términos y condiciones
+establecidos en tales contratos, todo o parte de los fondos que sean asignados por la Asamblea
+Legislativa a la Autoridad para esos fines, independientemente de que dichas instalaciones estén
+o no dentro del Distrito. Disponiéndose, además, que la Ciudad Deportiva Roberto Clemente será
+un proyecto de mejoramiento según definido en el Artículo 1.03 (o) de esta Ley.
 (u) Imponer y recaudar cargos por beneficio, e imponer y ejecutar el gravamen legal tácito que
 asegura el pago de los mismos, contra parcelas privadas para los propósitos de financiar, en todo
 o en parte, los costos de planificación, desarrollo, diseño, construcción, expansión, adquisición,
 operación, mercadeo, reparación y mantenimiento del Centro o cualquier parte del mismo y para
 proveerle servicios al Centro, o a cualquier parte del mismo, a los proyectos de mejoramiento, y
-
 proyectos en parcelas privadas según sea aplicable, o para garantizar o asegurar el reembolso y
 pago de los préstamos que sean emitidos para dichos propósitos.
 (v) Promover eventos y actividades especiales dentro del Distrito.
@@ -537,6 +534,7 @@ necesarias y apropiadas para llevar a cabo el establecimiento, operación y mant
 área, puerto o zona.
 (bb) Entrar en u otorgar contratos con terceros para el desempeño y ejecución de cualquiera de sus
 poderes, derechos y responsabilidades.
+
 (cc) Tener completo dominio e intervención sobre todas sus propiedades y actividades, incluyendo
 el poder de determinar el uso y la inversión de sus fondos, incluyendo los ingresos por impuestos
 sobre ocupación que se le asignen conforme a lo dispuesto en la Sección 2084 del Código de
@@ -551,7 +549,6 @@ parcelas privadas o en el Distrito y para adelantar cualesquiera de los propósi
 y para hacer y otorgar aquellos contratos de financiamiento y de garantía y aquellos documentos
 necesarios para evidenciar dichas deudas, y para establecer los términos y garantizar el pago a la
 Autoridad y bajo aquellos términos y condiciones que la Autoridad requiera a su entera discreción.
-
 (ee) Vender o dispensar, o permitir que otros vendan o dispensen para el consumo en el Centro y
 el Distrito, luego de obtener las licencias apropiadas, bebidas alcohólicas.
 (ff) Recibir, administrar y utilizar los fondos provenientes del Fondo para el Mejoramiento del
@@ -597,7 +594,6 @@ ley sucesora para la declaración de adquisición y entrega material de la propi
 cumplirá con los requisitos de obtener una fianza o poner un depósito que, en la opinión del
 tribunal, sea suficiente para cubrir la diferencia entre la cantidad estimada por la Autoridad y la
 cantidad solicitada por el propietario de la propiedad que es objeto de la expropiación, como
-
 compensación justo, y para cubrir, además, cualquier interés al cual tenga derecho el propietario
 de la propiedad que es objeto de la expropiación.
 
@@ -641,7 +637,6 @@ el uso del Centro a clientes potenciales y a clientes que han reservado el uso d
 venta y promoción del Centro y sus servicios.
 (2) Servicios de operación, incluyendo, pero sin limitarse a servicios de limpieza, reparación
 y mantenimiento, al igual que todas las utilidades públicas, servicios mecánicos, de
-
 telecomunicaciones, técnicos y otros servicios similares que sean necesarios o convenientes
 para llevar a cabo los eventos en el Centro.
 (3) Servicios alimentarios, incluyendo, pero sin limitarse a proveer servicios de comida en los
@@ -666,6 +661,7 @@ impuesto por la Autoridad sobre Parcelas Privadas en proporción a los beneficio
 recibidas o por ser recibidas de los Proyectos de Mejoramiento, proyectos en Parcelas Privadas y
 el Centro, según sea aplicable. El procedimiento para establecer la cantidad de los Cargos por
 Beneficio a ser impuestos sobre cada Parcela Privada será establecido mediante Reglamento.
+
 (b) Usos. — El producto de la recaudación de los Cargos por Beneficios, o los Bonos garantizados
 por los Cargos por Beneficios, será utilizado solamente para financiar la operación y otros gastos
 de la Autoridad y la planificación, el desarrollo, construcción, operación, reparación, reemplazo,
@@ -685,7 +681,6 @@ sea determinado por la Junta.
 adoptará un presupuesto anual de los gastos previsibles del año fiscal siguiente del Centro y el
 Distrito y del desarrollo, construcción, mantenimiento, reparación, reemplazo, renovación,
 expansión, mercadeo y operación por la Autoridad, el Centro, el Distrito y de Proyectos de
-
 Mejoramiento designados y mejoras sobre Parcelas Privadas. El presupuesto anual podrá ser
 enmendado por la Autoridad de tiempo en tiempo, según sea necesario para cubrir cualquier
 incremento en gastos o gastos adicionales del Distrito o de la Autoridad, y para cubrir cualquier
@@ -712,6 +707,7 @@ vendido, arrendado, subarrendado o de otra manera transferido por la Autoridad c
 Privada, estará exenta del pago de Cargos por Beneficio. A menos que de otra manera se disponga
 en esta Ley, ningún propietario o arrendatario de una Parcela Privada estará exento del pago de
 Cargos por Beneficio por la renuncia al uso, o al beneficio recibido, o por el abandono de la Parcela
+
 Privada gravada, de los Proyectos de Mejoramiento, las mejoras sobre Parcelas Privadas o el
 Centro a ser financiadas por medio de dichos cargos.
 (d) Recaudo de los Cargos por Beneficio — Al adoptarse el presupuesto anual o, cualquier
@@ -732,7 +728,6 @@ de tiempo, según determinado por la Junta, la Autoridad exigirá de los arrenda
 de Parcelas Privadas morosas por correo certificado con acuse de recibo, el pago de todas las
 cantidades entonces adeudadas a la Autoridad. Si dichos arrendatarios o propietarios no pagan
 todas las cantidades delincuentes a la Autoridad dentro de los quince (15) días después del envió
-
 de la solicitud de pago por la Autoridad, la Autoridad podrá exigir el pago de todas las cantidades
 entonces morosas en el Tribunal. Los Cargos por Beneficio morosos, más cualquier penalidad,
 intereses y cargos por pago tardío, podrán ser judicialmente reclamados conforme a las
@@ -779,7 +774,6 @@ Usos del Producto. (23 L.P.R.A. § 6441)
 Se autoriza a la Autoridad a emitir y vender sus bonos de tiempo en tiempo por aquellas
 cantidades de principal y bajo aquellos términos y condiciones que, en la opinión de la Autoridad,
 sean necesarios para proveer suficientes fondos para financiar los costos del Centro y de proyectos
-
 de mejoramiento y proyectos en parcelas privadas o el Distrito y para promover cualquiera de sus
 propósitos y llevar a cabo cualquiera de sus poderes. Todos los bonos emitidos por la Autoridad
 estarán sujetos a lo siguiente:
@@ -802,6 +796,7 @@ cualquier o todos los oficiales cuyas firmas o firmas por facsímil aparezcan en
 cesado sus funciones como oficiales de la Autoridad. La validez de la autorización y la emisión de
 los bonos no dependerá en o no se afectará de manera alguna por ningún procedimiento
 relacionado al proyecto para el cual los bonos fueran emitidos, o por cualquier contrato otorgado
+
 con relación a dicho proyecto. Cualquier resolución autorizando los bonos podrá proveer que
 cualquiera de dichos bonos puede tener una mención al efecto de que fue emitido conforme a las
 disposiciones de este Capítulo, y cualquier bono que contenga dicha mención se considerará
@@ -826,7 +821,6 @@ bonos:
 
 (1) Sobre la disposición de una porción de o todos los ingresos brutos o netos, presentes o
 futuros (incluyendo los cargos por beneficio de la Autoridad y el gravamen legal tácito
-
 asegurando el pago de ellos) de la Autoridad o de los dueños o arrendatarios de proyectos en
 parcelas privadas financiadas bajo esta Ley, incluyendo la pignoración del total o parte de
 dichos ingresos para asegurar o garantizar el pago de los bonos;
@@ -848,6 +842,7 @@ o fondos de la Autoridad, presentes o futuros;
 deberán o podrán ser declarados vencidos y pagaderos antes de su fecha de vencimiento, y con
 relación a los términos y las condiciones bajo las cuales dicha declaración y sus consecuencias
 podrán ser renunciadas;
+
 (9) sobre los derechos, remedios, responsabilidades, poderes y obligaciones que surjan por el
 incumplimiento por la Autoridad de cualquiera de sus acuerdos, condiciones u obligaciones;
 (10) sobre conferir en uno o más fideicomisos el derecho de hacer cumplir cualquier acuerdo
@@ -871,7 +866,6 @@ deseabilidad del proyecto, la manera en que el proyecto contribuirá a la seguri
 del Distrito y, con respecto al propuesto deudor, la experiencia, antecedentes, estado financiero
 actual y pasado, de pago de deudas, honradez y capacidad del deudor y del equipo de
 administración del deudor, la manera en que el proyecto del propuesto deudor satisface los criterios
-
 y requisitos de este Capítulo y cualesquiera otros factores que se consideren pertinentes o
 convenientes para asegurar el cumplimiento con los propósitos de este Capítulo.
 
@@ -896,6 +890,7 @@ torno al proyecto o mejoras.
 
 Al aprobar la Autoridad la emisión de bonos para el financiamiento de un proyecto o
 mejoras conforme a este Artículo, la Autoridad adoptará una resolución a tal efecto que cumplirá
+
 con todas las demás disposiciones de esta Ley, conteniendo aquellos otros términos y condiciones
 que se autoricen en este Capítulo. Todas las emisiones de bonos bajo este Artículo estarán sujetas
 y serán hechas conforme a las demás secciones contenidas en este Capítulo.
@@ -1026,6 +1021,7 @@ del Código de Rentas Internas de Puerto Rico de 1994 [Nota: Sustituido por el S
 y materiales de construcción a ser destinados o a ser utilizados en proyectos de la Autoridad. A
 dichos efectos, se dispone de manera expresa, que las disposiciones de la Sección 2004-A del
 Subtítulo B del Código de Rentas Internas de Puerto Rico de 1994 [Nota: Sustituida por la Sección
+
 3010.04 Ley 1-2011, según enmendada, “Código de Rentas Internas de Puerto Rico de 2011”] no serán de
 aplicabilidad a la Autoridad o a cualquier entidad o instrumentalidad sucesora de ésta. También
 estará totalmente exenta la Autoridad o su sucesora de toda contribución sobre ingreso derivado
@@ -1051,7 +1047,6 @@ o servicios a ser prestados una partida equivalente a la patente municipal resul
 de negocio descontado de acuerdo con este Artículo. Todo contratista y subcontratista que realice
 trabajos para la Autoridad radicará copia de todo contrato relacionado con dichos trabajos, dentro
 de los diez (10) días calendario de su otorgación, en el municipio o municipios donde dichos
-
 trabajos serán realizados y proveerá el nombre, dirección física y postal y numero patronal de todo
 subcontratista. El Director Ejecutivo dispondrá por reglamento: los requisitos y procedimientos
 para determinar si el contrato firmado cumple con las disposiciones de este Artículo, incluyendo
@@ -1098,7 +1093,6 @@ a Puerto Rico bajo las disposiciones del inciso (a) de este Artículo, que sean 
 en contravención de lo aquí establecido en las áreas autorizadas del Distrito, cuyo monto, términos
 y condiciones serán determinados conforme a lo provisto en el inciso (d) de este Artículo. Nada
 de lo aquí dispuesto se entenderá como una asunción de responsabilidad de o que la Autoridad sea
-
 responsable por los arbitrios o cualquier otra contribución o impuesto que se adeude en relación
 con los artículos contemplados en el inciso (a) anterior, más allá de la cantidad total de la fianza
 dispuesta en el inciso (d) de este Artículo.
@@ -1113,6 +1107,7 @@ limitación, los siguientes aspectos:
 podrán introducir los artículos contemplados en el inciso (a) anterior;
 (2) destaque de personal del Departamento de Hacienda en las áreas autorizadas del Centro y
 el Distrito;
+
 (3) notificación a los dueños de los artículos contemplados en el inciso (a) anterior, y al público
 que asista a las áreas autorizadas del Centro o el Distrito de las normas y penalidades aplicables
 a la venta o transferencia de dichos artículos en dichas áreas;
@@ -1192,7 +1187,6 @@ por la Sección 4050.06 (h) del Código de Rentas Internas con relación al Impu
 Uso establecido en las Secciones 4020.01 y 4020.02 del Código de Rentas Internas.
 (c) Para propósitos del Fondo para el Mejoramiento del Distrito, el término “Proyectos de
 Mejoramiento en el Distrito” significará los Proyectos de Mejoramiento en los predios de la
-
 antigua base naval en Miramar designados en las Guías de Diseño del Distrito del Centro de
 Convenciones con fecha de diciembre del 2007 como las parcelas A, B (con sus sub-parcelas), C,
 D, E (con sus sub-parcelas) F, G, H, I, y J cuya construcción sea comenzada luego del 30 de junio
@@ -1240,7 +1234,6 @@ La Autoridad podrá formular por todos los medios necesarios, según ésta consi
 necesario, guías operacionales y reglamentarias para el mejor funcionamiento del Centro y el
 Distrito. Asimismo, la Junta tendrá la facultad para adoptar, formular, enmendar y derogar reglas
 y reglamentos cuando así lo considere necesario o cuando se disponga por ley, para regir las
-
 normas de sus actividades y desempeñar los poderes y deberes que por esta Ley se le otorga, sujeto
 a las disposiciones de la Ley Núm. 170 de 12 de Agosto de 1988, según enmendadas, conocida
 como la “Ley de Procedimiento Administrativo Uniforme para el Estado Libre Asociado de Puerto
@@ -1251,6 +1244,7 @@ Artículo 6.13. — Penalidades. (23 L.P.R.A. § 6473)
 Cualquier violación a las disposiciones contenidas en las reglas, reglamentaciones o
 determinaciones administrativas promulgadas por la Autoridad bajo esta Ley, relacionada con la
 seguridad del Distrito o del Centro, constituirá un delito menos grave castigable con multa no
+
 mayor de mil dólares ($1,000), o por pena de cárcel por un término no mayor de seis (6) mesas, o
 por ambas penas, a discreción del tribunal.
 
@@ -1289,7 +1283,6 @@ absurda. El número singular incluye el plural y el plural el singular.
 
 (1) “AFICA” — significará la Autoridad de Puerto Rico para el Financiamiento de Facilidades
 Industriales, Turísticas, Educativas, Médicas y de Control Ambiental, una entidad jurídica y
-
 corporación pública e instrumentalidad del Estado Libre Asociado de Puerto Rico,
 debidamente constituida mediante la Ley Núm. 121 aprobada por la Asamblea Legislativa del
 Estado Libre Asociado el 27 de junio de 1977, según enmendada.
@@ -1299,6 +1292,7 @@ de Puerto Rico, creada por virtud de la Ley Núm. 351, aprobada por la Asamblea 
 del Estado Libre Asociado el 2 de septiembre de 2000, según enmendada, o cualquier
 corporación subsidiaria de la Autoridad creada con el fin de cumplir con los propósitos aquí
 contemplados para la Autoridad.
+
 (3) “Banco” — significará el Banco Gubernamental de Fomento para Puerto Rico.
 (4) “Bonos” — significará los bonos, pagarés u otras obligaciones de la Autoridad del Distrito
 del Centro de Convenciones de Puerto Rico o de la Corporación emitidos para financiar el
@@ -1335,7 +1329,6 @@ que garantice los Bonos, mediante asignaciones presupuestarias aprobadas por la 
 Legislativa para los presupuestos operacionales de cada uno de los próximos treinta (30) años
 fiscales, comenzando en el Año Fiscal 2005-2006. Para este propósito, el Director de la
 Oficina de Gerencia y Presupuesto incluirá en cada uno de los presupuestos operacionales del
-
 Estado Libre Asociado de Puerto Rico sometido anualmente por el Gobernador(a) de Puerto
 Rico a la Asamblea Legislativa, las cantidades necesarias para cumplir con el pago anual del
 principal y los intereses de las Obligaciones y para pagar las otras obligaciones de pago,
@@ -1343,6 +1336,7 @@ durante los próximos treinta (30) años fiscales, comenzando en el Año Fiscal 
 terminando en el año fiscal 2035-2036. Las asignaciones presupuestarias autorizadas por esta
 Ley se usarán exclusivamente para el pago del principal y los intereses de las obligaciones y
 para pagar las otras obligaciones de pago, y para cualquier otro gasto relacionado, y no se
+
 usarán para ningún otro propósito, ni estarán sujetas a reclamaciones por parte de otros
 acreedores del Deudor.
 
@@ -1383,26 +1377,6 @@ Hacienda cubrirá cualquier deficiencia operacional del Coliseo.
 Artículo 6.17. — Vigencia. — Esta Ley entrará en vigor inmediatamente después de su
 aprobación.
 
-Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
-Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
-
-para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
-compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato. En el mismo se han incorporado todas las enmiendas hechas a la Ley a
-fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales de dicha ley y a la colección
-de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre corchetes añadidas al texto, no
-forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley fue derogada y ha sido sustituida
-por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes gubernamentales. Los enlaces a las
-leyes enmendatorias pertenecen a la página web de la Oficina de Servicios Legislativos de la Asamblea Legislativa
-de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web de la US Government Publishing
-
-Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los Reglamentos y Ordenes Ejecutivas del
-Gobernador, pertenecen a la página web del Departamento de Estado del Gobierno de Puerto Rico. Compilado
-
-por la Biblioteca de la Oficina de Gerencia y Presupuesto.
-
-Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
-
 Tabla de Contenido
 
 Exposición de Motivos
@@ -1421,3 +1395,24 @@ Capítulo VI. — Disposiciones Miscelaneas
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley del Distrito del Centro de Convenciones de
 Puerto Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
+
+Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
+Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
+
+para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
+compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
+conocimiento son corregidos de inmediato (email: biblioteca OGP). En el mismo se han incorporado todas las
+enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
+de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
+corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+
+fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
+gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
+Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
+
+web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
+Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
+
+Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+
+Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
