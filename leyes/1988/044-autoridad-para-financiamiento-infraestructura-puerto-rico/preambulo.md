@@ -1,5 +1,7 @@
 # Título y exposición de motivos
 
+<english>
+
 “Ley de la Autoridad para el Financiamiento de la Infraestructura de Puerto Rico”
 
 Ley Núm. 44 de 21 de Junio de 1988, según enmendada
@@ -18,7 +20,8 @@ Ley Núm. 96 de 16 de Junio de 2011
 Ley Núm. 1 de 15 de Enero de 2015
 Ley Núm. 2 de 15 de Enero de 2015
 Ley Núm. 29 de 13 de Marzo de 2015
-Ley Núm. 127 de 21 de Julio de 2015)
+Ley Núm. 127 de 21 de Julio de 2015
+Ley Núm. 53 de 26 de Octubre de 2021)
 
 Para crear la Autoridad para el Financiamiento de la Infraestructura de Puerto Rico con el
 propósito de establecer un mecanismo para conceder asistencia financiera, administrativa
@@ -44,6 +47,7 @@ privados.
 
 Ejemplos clásicos de esa inversión en la infraestructura lo son las carreteras, las represas, el
 sistema de energía eléctrica, el sistema de acueductos, alcantarillados y plantas de tratamiento, las
+
 facilidades telefónicas y muchas otras de similar naturaleza que redundan en nuestro bienestar
 colectivo.
 
@@ -97,9 +101,9 @@ condiciones que establezca la Autoridad.
 
 La Autoridad podrá tomar dinero a préstamo y emitir bonos para cualesquiera de sus propósitos
 corporativos, incluyendo el financiamiento de la construcción, rehabilitación, compra, reparación,
+
 preservación y reemplazo de parte de la infraestructura del Estado Libre Asociado. También la
 Autoridad podrá proveer asistencia consultiva, técnica, administrativa y de asesoramiento a
-
 instrumentalidades y corporaciones públicas en todo lo relacionado con la operación,
 mantenimiento y mejora de su planta física.
 
