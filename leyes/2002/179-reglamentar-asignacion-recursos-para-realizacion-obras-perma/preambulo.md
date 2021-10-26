@@ -1,5 +1,7 @@
 # Título y exposición de motivos
 
+<english>
+
 “Ley para Reglamentar la Asignación de Recursos para la Realización de Obras
 Permanentes (Barril) y la Adquisición de Equipo, Compra de Materiales y Otras
 
@@ -8,7 +10,9 @@ Actividades de Interés Social (Barrilito)”
 Ley Núm. 179 de 16 de Agosto de 2002, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 52 de 13 de Enero de 2004)
+Ley Núm. 52 de 13 de Enero de 2004
+
+Ley Núm. 53 de 26 de Octubre de 2021)
 
 Para adoptar la reglamentación sobre la asignación de fondos públicos de origen legislativo
 producto de la Emisión de Bonos y del Fondo General para la realización de obras
@@ -56,7 +60,7 @@ para asignar fondos estatales a obras y proyectos de construcción en los munici
 inconstitucional.
 
 Ese mismo año, en el caso de David Noriega vs. Rafael Hernández Colón, 135 DPR 406, se
-cuestionó la constitucionalidad de estas asignaciones de fond os por ser violatorias a la separación
+cuestionó la constitucionalidad de estas asignaciones de fondos por ser violatorias a la separación
 de poderes entre las ramas de gobierno. El 24 de octubre de 1989, el Tribunal Superior dictó
 sentencia declarando inconstitucional la práctica legislativa de asignar fondos al "barril de tocino",
 según el mecanismo establecido.
