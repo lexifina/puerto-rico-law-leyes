@@ -25,7 +25,8 @@ Ley Núm. 120 de 15 de Diciembre de 2017
 Ley Núm. 121 de 15 de Diciembre de 2017
 Ley Núm. 139 de 10 de Julio de 2018
 Ley Núm. 242 de 27 de Noviembre de 2018
-Ley Núm. 96 de 1 de Agosto de 2019)
+Ley Núm. 96 de 1 de Agosto de 2019
+Ley Núm. 54 de 2 de Noviembre de 2021)
 
 Para establecer la “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003”;
 derogar el Plan de Reorganización de la Rama Judicial Núm. 1 de 28 de julio de 1994,
@@ -40,6 +41,7 @@ Puerto Rico, aprobada en 1952, que creó el Tribunal Supremo de Puerto Rico como
 última instancia y estableció un sistema judicial unificado e integrado. En el orden constitucional
 se le dio al Poder Judicial la responsabilidad de mantener la confianza del pueblo y de asegurarle
 a cada puertorriqueño y puertorriqueña el disfrute pleno de sus derechos así como de sus
+
 responsabilidades. Luego de la Constitución de 1952 se aprobaron diversas leyes para poner en
 vigor los principios allí consignados.
 
@@ -47,7 +49,6 @@ La Rama Judicial ha propiciado estudios y reformas necesarias para implantar el 
 constitucional y lograr que el sistema de justicia sea de la mejor calidad, rápido, económico y
 accesible. Dichos estudios han recomendado que se sitúe a la Rama Judicial en la vanguardia con
 el uso de tecnología electrónica; con métodos alternos para solucionar disputas, con desvío de
-
 casos de su entorno contencioso, consolidación de sesiones del Tribunal de Primera Instancia, que
 se provea una oportunidad de justicia apelativa, que se agilice el manejo de los casos y que se
 establezcan normas y estándares de tiempo para su procesamiento.
@@ -94,21 +95,21 @@ especiales y de superior jerarquía; así como conceder compensaciones adicional
 jueces que demuestren su compromiso en el servicio judicial.
 c. Atender los reclamos de la ciudadanía de contar con una Judicatura altamente cualificada
 con el comportamiento y el temperamento judicial que requiere la delicada función de impartir
+
 justicia, adoptar Cánones de Ética Judicial que reflejen la expectativa de la sociedad respecto
 a la Judicatura, mediante el reconocimiento de la relación fiduciaria que debe existir entre el
 Juez y la comunidad, y establecer programas educativos compulsorios para los miembros de la
 Judicatura.
-
-d. Proveer a la Rama Judicial con los mecanismos necesarios para responder rápidamente a los
-cambios y procesos judiciales expeditos e institucionalizar métodos alternos en la solución de
-conflictos.
-e. Disponer un mayor acceso efectivo a los tribunales; reconocer la necesidad de representación
-legal de oficio a personas de escasos recursos económicos; establecer programas de educación
-ciudadana y orientación a las partes, a través de materiales educativos que faciliten el
-entendimiento de las controversias legales y orientar sobre los derechos y responsabilidades de
-los ciudadanos.
-f. Adoptar una clara y precisa política pública que reconozca la necesidad de una Rama Judicial
-independiente, eficiente, con un enfoque sensible y humanista.
+d. Proveer a la Rama Judicial con los mecanismos necesarios para responder rápidamente a
+los cambios y procesos judiciales expeditos e institucionalizar métodos alternos en la solución
+de conflictos.
+e. Disponer un mayor acceso efectivo a los tribunales; reconocer la necesidad de
+representación legal de oficio a personas de escasos recursos económicos; establecer
+programas de educación ciudadana y orientación a las partes, a través de materiales educativos
+que faciliten el entendimiento de las controversias legales y orientar sobre los derechos y
+responsabilidades de los ciudadanos.
+f. Adoptar una clara y precisa política pública que reconozca la necesidad de una Rama
+Judicial independiente, eficiente, con un enfoque sensible y humanista.
 
 En virtud de la presente Ley, se reconoce y afirma que la Rama Judicial será independiente,
 accesible y cumplirá sus servicios de manera equitativa, rápida, económica, sensible y con un
@@ -221,6 +222,7 @@ El Juez Presidente del Tribunal Supremo establecerá un sistema de educación ju
 objetivo de promover el mejoramiento profesional e intelectual y el desarrollo de aptitudes de los
 jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones como funcionarios
 sensibles, justos, eficientes y efectivos en la administración de la justicia. Entre otros, dicho
+
 sistema implantará programas educativos periódicos para jueces de nuevo nombramiento, así
 como programas dirigidos a atender las necesidades de educación jurídica continua compulsoria
 de todos los jueces. Disponiéndose, que como parte inherente del referido sistema de educación
@@ -264,6 +266,7 @@ irreproducibles conforme a las Normas del Programa de Conservación y Disposici�
 Documentos de la Rama Judicial, y que tengan valor comercial en el mercado de compra y venta
 de papeles para proceder a su venta. Las normas y el procedimiento aprobado a esos fines, estará
 acorde con la política pública del Estado Libre Asociado de Puerto Rico en cuanto a la disposición
+
 de desperdicios sólidos ya sea mediante la reducción y reciclaje de éstos o mediante otros procesos
 establecidos por ley.
 
@@ -294,6 +297,16 @@ Los fondos que se generen de conformidad con esta Ley no menoscabarán en ningun
 forma la asignación de fondos en años siguientes para gastos ordinarios y de funcionamiento para
 la Rama Judicial.
 
+Artículo 2.011-A. — Fondos Depositados por las Partes en Cualquier Proceso Judicial [Nota:
+
+La Ley 54 2021 añadió este Artículo]
+
+Los fondos depositados por las partes en cualquier proceso judicial, serán transferidos,
+depositados y mantenidos, a partir de la vigencia de esta Ley, en cuentas CIFAA y los intereses
+generados se dispondrán para el Fondo de Acceso a la Justicia de conformidad con la Ley 165-
+2013, según enmendada. Se exceptúa de esta disposición los dineros de menores o incapaces, que
+por expreso mandato judicial sean depositados en cuentas que generen intereses para el titular.
+
 Artículo 2.012. — Tribunal Supremo, Juez Presidente: facultades administrativas;
 asignación y designaciones de jueces y otros funcionarios. (4 L.P.R.A. § 24j)
 
@@ -304,6 +317,7 @@ cumplimiento de los principios y objetivos de esta Ley.
 
 A tenor con lo dispuesto por la Constitución de Puerto Rico respecto a un sistema judicial
 unificado, el Juez Presidente tendrá la facultad exclusiva de designar y asignar a los jueces
+
 administradores, conforme al Artículo 2.013 de esta Ley, y el Tribunal Supremo designará y
 asignará los jueces para celebrar sesiones en el Tribunal de Primera Instancia, y los jueces a los
 diversos paneles del Tribunal de Apelaciones de conformidad con las reglas de administración que
@@ -352,6 +366,7 @@ especial, no sujeta al Artículo 177 del Código Político, según enmendado, qu
 sueldo que por ley les corresponda y durante el término que dure tal designación. El Juez
 Presidente determinará mediante orden la cuantía de esta compensación, a tenor de lo dispuesto en
 esta Ley. Al establecer la compensación se podrán tomar en consideración las condiciones
+
 especiales de trabajo, las realidades administrativas de la Rama Judicial, del tribunal de la región
 judicial o sede de que se trate, el número de jueces y empleados bajo su supervisión, el Plan de
 Retribución vigente en la Rama Judicial, la proporción de la compensación con los sueldos de
@@ -398,6 +413,7 @@ Administrativo en caso de renuncia, ausencia temporal o incapacidad.
 
 El Director Administrativo de los Tribunales, los funcionarios y los empleados de la
 Oficina de Administración de los Tribunales, excepto los abogados de dicha oficina en relación
+
 con el desempeño de funciones oficiales o del notariado, no podrán ejercer la profesión de abogado
 ni el notariado mientras ocupen tales cargos o empleos.
 
@@ -421,7 +437,6 @@ Presidente para el mejor funcionamiento del sistema judicial.
 Se dispone que la Oficina de Administración de los Tribunales podrá contratar sin
 restricciones, para el uso oficial del equipo y de los artefactos de la tecnología de la comunicación
 en la Rama Judicial, en cumplimiento con la obligación de proveer a los ciudadanos de sistemas y
-
 procedimientos ágiles, garantizando la seguridad durante los procesos judiciales, así como en el
 ejercicio efectivo y oportuno de la jurisdicción y para proveer herramientas que permitan el
 cumplimiento cabal de los deberes de sus empleados, funcionarios, juezas y jueces.
@@ -445,6 +460,7 @@ judicial.
 seguidos ante sus funcionarios.
 (d) Hacer cumplir las sentencias, órdenes y providencias, así como las órdenes que dicte un juez
 fuera del estrado, en acciones o procedimientos pendientes ante los tribunales.
+
 (e) Dirigir en bien de la justicia, la conducta de sus funcionarios y de cualquier persona interesada
 en cualquier procedimiento ante su consideración, en cualquier asunto pertinente a dicho
 procedimiento.
@@ -511,7 +527,6 @@ de parte, podrá traer inmediatamente ante sí para considerar y resolver cualqu
 ante el Tribunal de Apelaciones cuando se plantee la existencia de un conflicto entre decisiones
 previas del Tribunal de Apelaciones, se planteen cuestiones noveles de derecho, o se planteen
 cuestiones de alto interés público que incluyan cualquier cuestión constitucional sustancial al
-
 amparo de la Constitución del Estado Libre Asociado de Puerto Rico o de la Constitución de
 Estados Unidos.
 (f) Mediante auto de certificación, a ser expedido discrecionalmente, motu proprio o a solicitud de
@@ -531,6 +546,7 @@ precedentes claros en la jurisprudencia de este Tribunal.
 (h) Mediante recurso gubernativo de una calificación final de un Registrador de la Propiedad,
 denegando el asiento solicitado por el peticionario de conformidad con el término y los requisitos
 en la Ley Núm. 198 de 8 de agosto de 1979 [Nota: Derogada y sustituida por la Ley 210-2015].
+
 (i) De cualesquiera otros recursos y causas que se determinen por ley especial.
 
 CAPITULO 4. — TRIBUNAL INTERMEDIO: TRIBUNAL DE APELACIONES
@@ -556,7 +572,6 @@ El Tribunal de Apelaciones deberá cumplir con el objetivo de esta Ley de dar ma
 a la ciudadanía a los procesos judiciales. Deberá ofrecer acceso fácil, económico y efectivo a sus
 procedimientos, eliminando obstáculos y barreras que impidan impartir justicia apelativa a los
 ciudadanos con reclamos válidos.
-
 Artículo 4.003. — Jueces, número, requisitos (4 L.P.R.A. § 24v)
 
 El Tribunal de Apelaciones se compondrá de treinta y nueve (39) jueces, incluyendo los
@@ -576,6 +591,7 @@ acceso fácil, económico y efectivo a dicho Tribunal. El reglamento interno del
 Apelaciones contendrá, sin limitarse a ello, reglas dirigidas a reducir al mínimo 4 número de
 recursos desestimados por defectos de forma o de notificación, reglas que provean oportunidad
 razonable para la corrección de defectos de forma o de notificación que no afecten los derechos de
+
 las partes, y reglas que permitan la comparecencia efectiva de apelantes por derecho propio y en
 forma pauperis.
 
@@ -603,7 +619,6 @@ Derogada y sustituida por la Ley 38-2017].
 mandamus. Asimismo, cada uno de los jueces de dicho Tribunal podrá conocer en primera
 instancia de los recursos de hábeas corpus y mandamus, pero su resolución en tales casos estará
 sujeta a revisión por el Tribunal de Apelaciones, en cuyo caso, siempre que ello fuera solicitado
-
 por parte interesada dentro de los diez (10) días después que le fuera notificada, el Tribunal
 Supremo nombrará un panel especial no menor de tres (3) jueces ni mayor de cinco (5) jueces que
 revisará la resolución del Juez en cualesquiera de tales casos y dictará la sentencia que a su juicio
@@ -631,8 +646,8 @@ existe conducta constitutiva de demora, abandono, obstrucción o falta de dilige
 de la eficiente administración de la justicia.
 
 Los fondos procedentes de la imposición de sanciones económicas podrán ingresar al
-Fondo General del Estado Libre Asociado de Puerto Rico o podrán ser asignados a una parte, su
-representación legal, o a ambas, a discreción del Tribunal.
+Fondo de Acceso a la Justicia para su disposición al amparo de la Ley 165-2013, según enmendada,
+o podrán ser asignados a una parte, su representación legal, o a ambas, a discreción del Tribunal.
 
 CAPITULO 5. — TRIBUNAL DE PRIMERA INSTANCIA
 
@@ -694,7 +709,6 @@ disposiciones de la Ley Núm. 22 de 7 de enero de 2000, según enmendada, conoci
 “Ley de Vehículos y Tránsito de Puerto Rico”.
 (7) En las reposesiones bajo las disposiciones de la Ley Núm. 208 de 17 de agosto de 1995,
 según enmendada, conocida como “Ley de Transacciones Comerciales”.
-
 (8) En todo asunto civil en que la cuantía en controversia, reclamación legal o valor de la
 propiedad en disputa no exceda de cinco mil (5,000) dólares, sin incluir intereses, costas y
 honorarios de abogado, incluyendo reposesiones, ejecuciones de hipoteca mobiliaria o de
@@ -717,9 +731,11 @@ circunstancias:
 (5) En la expedición de órdenes de excarcelación en casos de prestación de la fianza fijada.
 (6) En los asuntos bajo la Regla 22 de las Reglas de Procedimiento Criminal, relativa a
 procedimientos ante el magistrado.
+
 (7) En los procedimientos para recibir alegaciones de culpabilidad e imponer sentencia en
 infracciones a ordenanzas municipales.
 (c) Arbitros o mediadores:
+
 Los Jueces Municipales podrán participar como árbitros o mediadores en la solución de
 conflictos, cuando sean así certificados de conformidad con la reglamentación aprobada por el
 Tribunal Supremo.
@@ -768,6 +784,7 @@ acumulación de los casos en la sala especializada.
 
 Dichas Salas deberán ser presididas por jueces con adiestramiento especializado en el área
 criminal, los cuales serán designados por el Tribunal Supremo conforme a las reglas de
+
 administración que adopte a esos fines. En aquellas regiones en que se decida no establecer una
 sala especializada fija, la Rama Judicial deberá establecer aquellas reglas y procedimientos
 internos que sean necesarios para garantizar que los casos de asesinatos sean atendidos por un juez
@@ -817,6 +834,7 @@ de Seguros. Estas salas especializadas tendrán competencia para atender controv
 reclamaciones de seguros surgidas a consecuencia de una catástrofe, incluyendo controversias
 sobre cubierta, o límite aplicable de la cubierta; interpretación de los términos o condiciones
 contenidos en la póliza; desacuerdo con la determinación de pago del asegurador, cuando el
+
 asegurado no se someta al proceso de “appraisal” dispuesto en la póliza o contrato de seguro o
 cualquier otra controversia relacionada con reclamaciones de seguros .
 
@@ -949,6 +967,7 @@ Los jueces devengarán:
 (1) El sueldo anual del Juez Presidente del Tribunal Supremo será ciento veinticinco mil (125,000)
 dólares.
 (2) El sueldo anual de los Jueces Asociados será de ciento veinte mil (120,000) dólares.
+
 (3) El sueldo anual de los jueces del Tribunal de Apelaciones será de ciento cinco mil (105,000)
 dólares.
 (4) El sueldo anual de los Jueces Superiores del Tribunal de Primera Instancia será de ochenta mil
