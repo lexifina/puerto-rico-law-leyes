@@ -1,6 +1,6 @@
 # Ley Núm. 60 de 30 de mayo de 2014: Ley Uniforme de Vehículos Oficiales del Estado Libre Asociado de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2014/lexl2014060.htm>
-- Date: 2014-05-30 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2014-05-30; en vigor el 30 de mayo de 2014)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119201852 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Veh%C3%ADculos%20y%20Tr%C3%A1nsito/60-2014/60-2014.pdf>
+- Date: 2021-11-02 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 56 de 2 de Noviembre de 2021; fecha de aprobación de esa última enmienda (2 de noviembre de 2021); ley original aprobada el 30 de mayo de 2014; en vigor el 2 de noviembre de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 11
