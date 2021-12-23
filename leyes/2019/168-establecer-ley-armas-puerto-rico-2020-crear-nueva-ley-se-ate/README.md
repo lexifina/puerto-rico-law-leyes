@@ -1,6 +1,6 @@
-# Ley Núm. 168 de 11 de diciembre de 2019: Para establecer la “Ley de Armas de Puerto Rico de 2020”, a los fines de crear una nueva ley que se atempere a la realidad actual buscando un balance entre el derecho constitucional de una persona a poseer y portar armas y el derecho del estado a regularlo; reducir los costos asociados a poseer y po
+# Ley Núm. 168 de 11 de diciembre de 2019: Ley de Armas de Puerto Rico de 2020
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/127929/0168s1050%20(Conf)(Rec)(Rec).doc>
-- Date: 2020-01-01 (cláusula de vigencia: "Esta Ley entrará en vigor el 1ro de enero de 2020, salvo las disposiciones de los Artículos 7.21, 7.22, 7.23, 7.24 y 7.25 de esta Ley, las cuales comenzarán a regir inmediatamente después de su aprobación."; en vigor el 1 de enero de 2020)
-- Text layer: Word (texto según aprobado)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220327080200 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/168-2019.pdf>
+- Date: 2021-12-23 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 65 de 23 de diciembre de 2021; fecha de aprobación de esa última enmienda (23 de diciembre de 2021); ley original aprobada el 11 de diciembre de 2019; en vigor el 23 de diciembre de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
