@@ -9,7 +9,9 @@ Ley Núm. 93 de 22 de abril de 2004
 Ley Núm. 44 de 11 de agosto de 2005
 
 Ley Núm. 184 de 7 de diciembre de 2010
-Ley Núm. 71 de 23 de julio de 2020)
+Ley Núm. 71 de 23 de julio de 2020
+
+Ley Núm. 69 de 27 de Diciembre de 2021)
 
 Para crear la Junta Examinadora de Técnicos de Emergencias Médicas de Puerto Rico;
 disponer las facultades del Secretario de Salud; fijar los requisitos para los aspirantes a
@@ -46,8 +48,8 @@ posteriormente su problema de salud.
 
 En mérito de todo lo antes esbozado, esta Asamblea Legislativa entiende que la presente
 medida es conveniente a todos los intereses en controversia y resuelve varias de las que
-permanecieron con la aprobación de la Ley Núm. 52 de 23 de febrero de 2000. Es acertado señalar
 
+permanecieron con la aprobación de la Ley Núm. 52 de 23 de febrero de 2000. Es acertado señalar
 que esta Asamblea Legislativa tiene la prerrogativa constitucional de enmendar aquellas
 disposiciones en beneficio de la salud, para así concentrarnos en mejorar el esquema vigente,
 desarrollando a la larga, un instrumento legal de vanguardia que beneficie tanto a los profesionales
