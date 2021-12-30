@@ -1,6 +1,6 @@
-# Ley Núm. 129 de 16 de agosto de 2020: Nueva Ley de Condominios de Puerto Rico
+# Ley Núm. 129 de 16 de agosto de 2020: Ley de Condominios de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020129.htm>
-- Date: 2020-08-16 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación y sus disposiciones regirán a todo inmueble sometido al régimen de Propiedad Horizontal, irrespectivo de la fecha en que fuera sometido a dicho régimen."; aprobada el 2020-08-16; en vigor el 16 de agosto de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 76
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220119180844 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/129-2020.pdf>
+- Date: 2021-12-30 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 83 de 30 de diciembre de 2021; fecha de aprobación de esa última enmienda (30 de diciembre de 2021); ley original aprobada el 16 de agosto de 2020; en vigor el 30 de diciembre de 2021)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 77
