@@ -6,7 +6,8 @@ Ley Núm. 296 de 1 de septiembre de 2000, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 162 de 12 de diciembre de 2001
-Ley Núm. 62 de 17 de febrero de 2006)
+Ley Núm. 62 de 17 de febrero de 2006
+Ley Núm. 79 de 30 de diciembre de 2021)
 
 Para autorizar a los Secretarios de Educación y de Salud a establecer un plan coordinado para
 el diagnóstico de la capacidad física y mental de los estudiantes del sistema de educación
@@ -45,8 +46,8 @@ maximización del potencial individual y que evite la deserción escolar.
 
 La carencia de Sistemas de Servicios de Evaluación a precios razonables para que los
 padres o custodios de los niños paguen por su evaluación, un presupuesto reducido del
-Departamento de Educación para dicha actividad, y una estructura sobre servicios y facilidades de
 
+Departamento de Educación para dicha actividad, y una estructura sobre servicios y facilidades de
 salud que hace inoperantes otros mecanismos cuya implantación fuera cónsona con la realización
 de evaluaciones completas y confiables, han dificultado que los estudiantes de los programas pre-
 escolares y escolares sean debidamente evaluados y diagnosticados al comienzo del año escolar.
@@ -98,7 +99,6 @@ requieren la población pediátrica.
 
 De conformidad con la situación planteada, la Asamblea Legislativa entiende que es
 necesario que se cree legislación para que todo niño y adolescente reciba una evaluación y
-
 diagnóstico adecuado sobre las condiciones físicas y mentales para ubicarlos adecuadamente
 dentro del sistema escolar. Así que el Departamento de Educación deberá coordinar con el
 Departamento de Salud las estructuras, mecanismos, recursos y facilidades que hagan viable los
