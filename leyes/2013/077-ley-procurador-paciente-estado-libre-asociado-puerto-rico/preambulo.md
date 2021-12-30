@@ -7,7 +7,9 @@ Ley Núm. 77 de 24 de julio de 2013, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 5 de 3 de enero de 2014
 Ley Núm. 47 de 23 de julio de 2017
-Ley Núm. 82 de 30 de julio de 2019)
+Ley Núm. 82 de 30 de julio de 2019
+
+Ley Núm. 78 de 30 de Diciembre de 2021)
 
 Para crear la Ley del Procurador del Paciente del Estado Libre Asociado de Puerto Rico, crear
 la Oficina del Procurador del Paciente del Estado Libre Asociado de Puerto Rico,
@@ -44,9 +46,9 @@ que entre sus propósitos se encuentra el brindar servicios de forma eficiente, 
 Sin embargo, durante los procedimientos de aprobación de dicho Plan, no se ofreció ninguna
 información o datos que justificaran o evidenciaran que los servicios en las Procuradurías no
 estaban siendo brindados de forma eficiente y eficaz antes de la aprobación del Plan.
+
 Indudablemente, el Plan de Reorganización se hizo de una forma atropellada y sin tomar las
 debidas atenciones que los Procuradores(as) anteriores habían expresado a la anterior Asamblea
-
 Legislativa. Se advirtió en aquel entonces, que separar las funciones programáticas de las
 administrativas, añadía un nivel adicional de burocracia en los procesos y toma de decisiones y
 por lo tanto, era incompatible con la pretensión de brindar servicios de forma eficiente, eficaz e
