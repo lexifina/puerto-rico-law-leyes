@@ -1,5 +1,7 @@
 # Título y exposición de motivos
 
+<english>
+
 “Ley de la Administración de Seguros de Salud de Puerto Rico”
 
 Ley Núm. 72 de 7 de septiembre de 1993, según enmendada
@@ -58,7 +60,9 @@ Ley Núm. 29 de 23 de Mayo de 2019
 Ley Núm. 10 de 3 de Enero de 2020
 Ley Núm. 19 de 12 de Enero de 2020
 Ley Núm. 105 de 13 de Agosto de 2020
-Ley Núm. 162 de 30 de Diciembre de 2020)
+Ley Núm. 162 de 30 de Diciembre de 2020
+Ley Núm. 69 de 27 de Diciembre de 2021
+Ley Núm. 78 de 30 de Diciembre de 2021)
 
 Para crear la Administración de Seguros de Salud de Puerto Rico; establecer su
 organización, propósitos, deberes funciones; establecer seguros de servicios de salud;
@@ -89,9 +93,9 @@ económica y capacidad de pago de quien los requiera.
 
 La política pública de salud en Puerto Rico ha girado, desde principios de este siglo, en
 torno a la visión de que el Gobierno tiene la responsabilidad de prestar directamente los servicios
+
 de salud. Al amparo de esa política, se han desarrollado dos sistemas de salud notablemente
 desiguales. En términos generales, podemos afirmar que en Puerto Rico la calidad de los cuidados
-
 de salud ha venido a depender preponderantemente de la capacidad económica de la persona para
 cubrir con recursos propios el costo de los mismos.
 
