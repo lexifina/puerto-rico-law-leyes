@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 1 de 25 de febrero de 2022: Para ordenar a la Administración de Seguros de Salud de Puerto Rico (ASES) a paralizar cualquier trámite sobre el Factor de Ajuste de Riesgo o Risk Adjustment Factor del Plan de Salud Vital por noventa (90) días a partir de la aprobación de esta Resolución Conjunta para que sea calculado el Factor d
+# Resolución Conjunta Núm. 1 de 25 de febrero de 2022: Para ordenar a la Administración de Seguros de Salud de Puerto Rico (ASES) a paralizar
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/140582/RCC0277-enrolado.docx>
-- Date: 2022-02-25 (evento de aprobación en SUTRA, medida RCC0277 (sutra.oslpr.org/medidas/140582): "Res. Conj. 1-2022 Fecha: 02/25/2022"; en vigor el 25 de febrero de 2022)
-- Text layer: Word: texto enrolado de la medida RCC0277 (documento del evento "Se dispone que sea enrolado", 02/10/2022, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220512112842 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0001-2022.pdf>
+- Date: 2022-02-25 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCC0277 (sutra.oslpr.org/medidas/140582): "Res. Conj. 1-2022 Fecha: 02/25/2022"; en vigor el 25 de febrero de 2022; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCC0277) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 4
