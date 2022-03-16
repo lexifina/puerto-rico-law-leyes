@@ -1,6 +1,6 @@
-# Ley Núm. 10 de 16 de marzo de 2022: Ley Especial de Salario Base para el Magisterio del Sistema de Educación Pública
+# Ley Núm. 10 de 16 de marzo de 2022: Ley Especial de Salario Base para los Maestros y Maestras del Sistema de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2022/lexl2022010.htm>
-- Date: 2022-03-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente luego de su aprobación."; aprobada el 2022-03-16; en vigor el 16 de marzo de 2022)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220901045912 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/10-2022.pdf>
+- Date: 2022-03-16 (fecha de aprobación: "Ley Núm. 10 de 16 de marzo de 2022"; en vigor el 16 de marzo de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
