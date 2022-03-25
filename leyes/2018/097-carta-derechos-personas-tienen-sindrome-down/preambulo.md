@@ -1,12 +1,12 @@
 # Título y exposición de motivos
 
-Ley para Establecer la “Carta de Derechos de las Personas que Tienen el
-Síndrome de Down”
+Ley de la “Carta de Derechos de las Personas que Tienen el Síndrome de Down”
 
 Ley Núm. 97 de 15 de Mayo de 2018, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 20 de 12 de enero de 2020)
+Ley Núm. 20 de 12 de enero de 2020
+Ley Núm. 13 de 25 de marzo de 2022)
 
 Para establecer la “Carta de Derechos de las Personas que tienen el Síndrome de Down”; y
 para definir las obligaciones y responsabilidades de las agencias del Gobierno de Puerto
