@@ -1,13 +1,14 @@
 # Título y exposición de motivos
 
-Ley para Establecer una Licencia Deportiva Especial
+Ley de la Licencia Deportiva Especial
 
 Ley Núm. 49 del 27 de junio de 1987, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 38 de 23 de julio de 1992
 
-Ley Núm. 488 de 23 de septiembre de 2004)
+Ley Núm. 488 de 23 de septiembre de 2004
+Ley Núm. 19 de 6 de mayo de 2022)
 
 Para establecer una licencia deportiva especial a los empleados públicos y de la empresa
 privada que representen a Puerto Rico en carácter de deportistas debidamente certificados
