@@ -23,6 +23,7 @@ Ley Núm. 43 de 17 de Abril de 2008
 Plan de Reorganización No. 4 de 9 de Diciembre de 2011
 Ley Núm. 160 de 19 de Septiembre de 2014
 Ley Núm. 171 de 2 de Octubre de 2014
-Ley Núm. 8 de 4 de Febrero de 2017)
+Ley Núm. 8 de 4 de Febrero de 2017
+Ley Núm. 26 de 27 de Mayo de 2022)
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
