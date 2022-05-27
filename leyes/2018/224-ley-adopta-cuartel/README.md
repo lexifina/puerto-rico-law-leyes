@@ -1,6 +1,6 @@
 # Ley Núm. 224 de 2 de octubre de 2018: Ley Adopta un Cuartel
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018224.htm>
-- Date: 2018-10-02 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2018-10-02; en vigor el 2 de octubre de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250417221009 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/224-2018.pdf>
+- Date: 2022-05-27 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 25 de 27 de mayo de 2022; fecha de aprobación de esa última enmienda (27 de mayo de 2022); ley original aprobada el 2 de octubre de 2018; en vigor el 27 de mayo de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 10
