@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 10 de 27 de mayo de 2022: Para ordenar al Gobierno del Estado Libre Asociado de Puerto Rico que realice un estudio exhaustivo sobre el impacto de la Pandemia del COVID-19 en los diferentes sectores económicos de Puerto Rico, en aras de aunar esfuerzos para recuperar nuestra economía; el referido estudio será encomendado a la
+# Resolución Conjunta Núm. 10 de 27 de mayo de 2022: Para ordenar al Gobierno del Estado Libre Asociado de Puerto Rico que realice un estudio
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/138583/rcs0071e-22.doc>
-- Date: 2022-05-27 (evento de aprobación en SUTRA, medida RCS0071 (sutra.oslpr.org/medidas/138583): "Res. Conj. 10-2022 Fecha: 05/27/2022"; en vigor el 27 de mayo de 2022)
-- Text layer: Word: texto enrolado de la medida RCS0071 (documento del evento "Se dispone que sea enrolado", 04/26/2022, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220707050049 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0010-2022.pdf>
+- Date: 2022-05-27 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCS0071 (sutra.oslpr.org/medidas/138583): "Res. Conj. 10-2022 Fecha: 05/27/2022"; en vigor el 27 de mayo de 2022; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCS0071) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 7
