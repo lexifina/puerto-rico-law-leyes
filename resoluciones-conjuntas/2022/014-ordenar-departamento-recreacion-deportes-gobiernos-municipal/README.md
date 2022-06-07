@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 14 de 7 de junio de 2022: Para ordenar al Departamento de Recreación y Deportes y a los Gobiernos Municipales, a conjuntamente crear, coordinar e impulsar programas para el establecimiento y utilización de parques biosaludables en Puerto Rico, mediante la coordinación conjunta entre municipios, agencias gubernamentales local
+# Resolución Conjunta Núm. 14 de 7 de junio de 2022: Para ordenar al Departamento de Recreación y Deportes y a los Gobiernos Municipales,
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/137659/RCC0040.docx>
-- Date: 2022-06-07 (evento de aprobación en SUTRA, medida RCC0040 (sutra.oslpr.org/medidas/137659): "Res. Conj. 14-2022 Fecha: 06/07/2022"; en vigor el 7 de junio de 2022)
-- Text layer: Word: texto enrolado de la medida RCC0040 (documento del evento "Se dispone que sea enrolado", 05/10/2022, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20220707044735 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0014-2022.pdf>
+- Date: 2022-06-07 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCC0040 (sutra.oslpr.org/medidas/137659): "Res. Conj. 14-2022 Fecha: 06/07/2022"; en vigor el 7 de junio de 2022; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCC0040) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 4
