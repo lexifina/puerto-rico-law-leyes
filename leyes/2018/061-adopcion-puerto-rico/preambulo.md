@@ -4,10 +4,11 @@
 
 Ley Núm. 61 de 27 de enero de 2018, según enmendada
 
-(Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 156 de 28 de diciembre de 2020)
+{Ir a Tabla de Contenido}
 
-[Ir a Tabla de Contenido]
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 156 de 28 de diciembre de 2020
+Ley Núm. 35 de 7 de junio de 2022)
 
 Para establecer la “Ley de Adopción de Puerto Rico”, con el propósito de codificar en una sola ley
 los aspectos sustantivos y procesales que regulan la adopción; modernizar, agilizar y
@@ -88,7 +89,6 @@ responsabilidad de ser padres y madres.
 
 Por tal razón, entendemos adecuado y apremiante, además, disponer para que el Departamento
 de la Familia establezca, en el referido Departamento, el “Registro Estatal Voluntario de Adopción
-
 de Puerto Rico”. Mediante el mismo, lograremos que, supeditado al cumplimiento de los
 requisitos legales y reglamentarios aplicables, el Estado identifique a tiempo cuántas personas
 están interesadas y cualificadas para adoptar a un menor y que, asimismo, tenga disponible los
@@ -137,10 +137,10 @@ de la Nación Americana.
 Como parte de esta reforma integral de los procedimientos de adopción, derogamos la Ley
 186-2009, conocida como “Ley de Reforma Integral de Procedimientos de Adopción de 2009”,
 según enmendada; y los Artículos 612, 612A, 612B, 613B, 613D, 613O; y 613Q de la Ley 9-1995,
+
 según enmendada, conocida como “Ley de Procedimientos Legales Especiales”. A su vez, se
 enmienda el Artículo 35 y se adoptan unos nuevos Artículos 51, 52 y 53 de la Ley 246-2011, según
 enmendada, conocida como “Ley para la Seguridad, Bienestar y Protección de Menores”, para
-
 incluir cambios dirigidos, en primera instancia, al bienestar del menor y, de no ser posible la
 reunificación familiar, facilitar el plan de permanencia de la adopción para los menores protegidos
 por el Estado. Asimismo, derogamos y se adoptan nuevos Artículos en la Ley 9-1995, según
@@ -168,5 +168,4 @@ adopción como un plan de permanencia.
 Decrétase por la Asamblea Legislativa de Puerto Rico:
 
 CAPÍTULO I
-
 DISPOSICIONES INICIALES
