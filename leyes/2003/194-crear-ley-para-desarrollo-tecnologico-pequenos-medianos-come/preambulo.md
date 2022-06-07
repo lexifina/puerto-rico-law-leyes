@@ -7,7 +7,8 @@ Ley Núm. 194 de 21 de agosto de 2003, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 152 de 19 de octubre de 2010
-Ley Núm. 20 de 21 de enero de 2018)
+Ley Núm. 20 de 21 de enero de 2018
+Ley Núm. 32 de 7 de junio de 2022)
 
 Para crear la Ley para el Desarrollo Tecnológico de los Pequeños y Medianos Comerciantes,
 establecer la política pública en lo relativo a la modernización tecnológica del sector
