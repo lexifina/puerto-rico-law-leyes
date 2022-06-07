@@ -12,7 +12,8 @@ Ley Núm. 287 de 21 de agosto de 1999
 Ley Núm. 66 de 2 de marzo de 2006
 Ley Núm. 35 de 2 de abril de 2008
 Ley Núm. 59 de 11 de abril de 2011
-Ley Núm. 75 de 6 de agosto de 2017)
+Ley Núm. 75 de 6 de agosto de 2017
+Ley Núm. 29 de 7 de junio de 2022)
 
 Para reglamentar la práctica de fumar en determinados lugares públicos y privados; disponer
 sobre la habilitación de áreas para fumar; facultar al Secretario de Salud a establecer y
