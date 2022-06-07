@@ -29,7 +29,8 @@ Ley Núm. 23 de 11 de Julio de 2005
 Ley Núm. 186 de 17 de Agosto de 2012
 
 Ley Núm. 47 de 22 de Abril de 2014
-Ley Núm. 132 de 6 de Agosto de 2014)
+Ley Núm. 132 de 6 de Agosto de 2014
+Ley Núm. 30 de 7 de Junio de 2022)
 
 Para reestructurar el sistema de libertad bajo palabra, abolir la Junta de Libertad Bajo Palabra
 creada por la Ley Núm. 59 de 19 de Junio de 1965, según enmendada, y derogar dicha ley;
