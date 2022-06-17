@@ -6,7 +6,8 @@ Ley Núm. 123 de 3 de Agosto de 2014, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 1 de 15 de Enero de 2015
-Ley Núm. 24 de 29 de Abril de 2017)
+Ley Núm. 24 de 29 de Abril de 2017
+Ley Núm. 38 de 17 de Junio de 2022)
 
 Para crear la Autoridad de Transporte Integrado de Puerto Rico; para establecer sus propósitos,
 deberes, facultades y poderes; autorizar a la Autoridad de Carreteras y Transportación a
@@ -43,9 +44,9 @@ movilidad a la población. Datos del año 2011 de la Sociedad Americana de Autom
 que una persona que conduce 15,000 millas al año en su automóvil gasta anualmente por su uso
 un promedio de $8,776, lo que representa 58 centavos por cada milla recorrida. Este costo aumenta
 a 74.9 centavos por milla recorrida si el vehículo es una camioneta tipo SUV. El gasto promedio
+
 de transportación de una familia representa aproximadamente el 20% de su presupuesto anual, una
 partida mayor a la utilizada para los alimentos (11%) o aspectos de salud (5%). Esta realidad para
-
 las familias puertorriqueñas de bajos y moderados ingresos limita sustancialmente sus
 oportunidades para invertir ese dinero en otros fines e intereses productivos.
 
@@ -97,7 +98,6 @@ Para atender la situación actual, las agencias estatales de transporte y los mu
 encaminar sus políticas, recursos económicos y capital humano, tanto a manejar la capacidad
 existente del sistema de carreteras, como a promover una mejor eficiencia operacional de los
 sistemas de transporte colectivo; desarrollando servicios confiables, sostenibles y efectivos que
-
 cumplan con las necesidades de movilidad de la población en las áreas urbanas. Además, el
 transporte colectivo es un instrumento importante para el desarrollo económico y social de Puerto
 Rico y, por lo tanto, debe contar con una fuente fija de financiamiento que permita su desarrollo.
