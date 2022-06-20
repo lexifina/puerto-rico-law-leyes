@@ -11,6 +11,7 @@ Ley Núm. 12 de 26 de abril de 1963
 Ley Núm. 95 de 5 de junio de 1973
 Ley Núm. 223 de 23 de julio de 1974
 Ley Núm. 27 de 5 de mayo de 1976
+Ley Núm. 8 de 10 de mayo de 1982
 Ley Núm. 61 de 3 de junio de 1983
 Ley Núm. 1 de 1 de diciembre de 1989
 Ley Núm. 41 de 17 de agosto de 1990
@@ -19,7 +20,8 @@ Ley Núm. 33 de 30 de abril de 1996
 Ley Núm. 7 de 4 de enero de 2002
 
 Ley Núm. 143 de 16 de noviembre de 2009
-Ley Núm. 4 de 26 de enero de 2017)
+Ley Núm. 4 de 26 de enero de 2017
+Ley Núm. 41 de 20 de junio de 2022)
 
 Para establecer la jornada de trabajo en Puerto Rico; proveer el pago de un tipo doble de salario
 por las horas trabajadas en exceso de la jornada legal; fijar períodos de descanso,
