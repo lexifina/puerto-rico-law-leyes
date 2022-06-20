@@ -1,6 +1,6 @@
-# Ley Núm. 42 de 20 de junio de 2022: Para declarar a la Ciudad de Cabo Rojo como la Capital del “Mountain Bike” o Ciclismo de Montaña de Puerto Rico
+# Ley Núm. 42 de 20 de junio de 2022: Mountain Bike
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2022/lexl2022042.htm>
-- Date: 2022-06-20 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2022-06-20; en vigor el 20 de junio de 2022)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230923134900 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/42-2022.pdf>
+- Date: 2022-06-20 (fecha de aprobación: "Ley Núm. 42 de 20 de junio de 2022"; en vigor el 20 de junio de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 5
