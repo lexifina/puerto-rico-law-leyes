@@ -13,7 +13,8 @@ Ley Núm. 130 de 13 de junio de 1980
 Ley Núm. 7 de 26 de marzo de 1986
 
 Ley Núm. 124 de 29 de septiembre de 2005
-Ley Núm. 4 de 26 de enero de 2017)
+Ley Núm. 4 de 26 de enero de 2017
+Ley Núm. 41 de 20 de junio de 2022)
 
 Para establecer el pago de un bono a ciertos empleados de la empresa privada y proveer la
 forma y término del pago.
