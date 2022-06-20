@@ -7,7 +7,8 @@ Ley Núm. 289 de 9 de abril de 1946, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 130 de 27 de abril de 1950
 Ley Núm. 121 de 2 de junio de 1976
-Ley Núm. 4 de 26 de enero de 2017)
+Ley Núm. 4 de 26 de enero de 2017
+Ley Núm. 41 de 20 de junio de 2022)
 
 Fijando un día de descanso por cada seis (6) días de trabajo en beneficio de los empleados de
 establecimientos comerciales e industriales, empresas y negocios lucrativos que no
