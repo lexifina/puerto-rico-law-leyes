@@ -29,7 +29,8 @@ Ley Núm. 543 de 30 de Septiembre de 2004
 
 Ley Núm. 49 de 13 de Agosto de 2005
 Ley Núm. 88 de 13 de Mayo de 2006
-Ley Núm. 179 de 16 de Agosto de 2012)
+Ley Núm. 179 de 16 de Agosto de 2012
+Ley Núm. 52 de 30 de Junio de 2022)
 
 Para crear la Ley de Incentivos Contributivos de 1998; determinar las operaciones que serán
 elegibles para incentivos contributivos bajo esta ley; definir la naturaleza, extensión y
