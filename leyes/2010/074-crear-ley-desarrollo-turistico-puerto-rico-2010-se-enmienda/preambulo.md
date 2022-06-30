@@ -15,7 +15,9 @@ Ley Núm. 136 de 5 de Agosto de 2016
 Ley Núm. 137 de 6 de Agosto de 2016
 
 Ley Núm. 208 de 28 de Diciembre de 2016
-Ley Núm. 60 de 1 de Julio de 2019)
+Ley Núm. 60 de 1 de Julio de 2019
+
+Ley Núm. 52 de 30 de Junio de 2022)
 
 Para crear la Ley de Desarrollo Turístico de Puerto Rico de 2010, se enmienda la cláusula (i) del
 inciso (A) del párrafo (2) del apartado (b) de la Sección 1011; enmendar el párrafo (5) del
@@ -45,8 +47,8 @@ proveer el ambiente para la continua formación de capital local y extranjero pa
 en proyectos turísticos, atemperar los incentivos ofrecidos a la industria turística
 puertorriqueña a la evolución de mejores productos turísticos, a los retos que enfrentamos y a
 las oportunidades que nuestro mundo actual nos ofrece, atenuar los altos costos de construcción
-y de operación de los negocios turísticos en Puerto Rico; para flexibilizar las fuentes de
 
+y de operación de los negocios turísticos en Puerto Rico; para flexibilizar las fuentes de
 ingresos que puedan tener las asociaciones de condómines que formen parte de un negocio
 exento de acuerdo a la Ley de Desarrollo Turístico de Puerto Rico de 1993 y la Ley de
 Desarrollo Turístico de Puerto Rico de 2010, y las asociaciones de titulares de dueños de
@@ -90,6 +92,7 @@ No obstante, cabe señalar que los incentivos otorgados por la Ley de Desarrollo
 Rico de 1993, no han sido modificados por alrededor de quince años. Por esta razón resulta
 necesario, con el fin de asegurar un continuo crecimiento en el sector turístico, atemperar los
 incentivos ofrecidos a los retos que enfrentamos hoy día, tales como el incremento significativo
+
 en la competitividad de otros destinos en el Caribe y el resto del mundo y las dificultades en los
 mercados de capital que han restringido la disponibilidad de financiamiento.
 
@@ -138,10 +141,10 @@ ingresos de la actividad turística y que un negocio de turismo náutico sólo t
 el requisito de que el 70% de su ingreso bruto se derive de la explotación de la actividad turística.
 Se enmienda el Código de Rentas Internas para flexibilizar las fuentes de ingresos que puedan
 tener las asociaciones de condómines que formen parte de un negocio exento de acuerdo a la Ley
+
 de Desarrollo Turístico de Puerto Rico de 1993 y la Ley de Desarrollo Turístico de Puerto Rico de
 2010, y las asociaciones de titulares de dueños de multipropiedad y clubes vacacionales, cuyos
 fondos serán utilizados para mejoras a dichos negocios exentos. Además, se enmienda el Código
-
 de Rentas Internas con el propósito de eximir de la contribución básica alterna a individuos sobre
 el ingreso derivado de desarrollo turístico. Dichas enmiendas al Código tienen el propósito de
 atemperar varias disposiciones contenidas en el mismo para que sean cónsonas con la política
