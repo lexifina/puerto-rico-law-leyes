@@ -1,0 +1,29 @@
+# Título y exposición de motivos
+
+Ley Num. 55 de 18 de julio de 2022
+
+Para decretar en Puerto Rico, la última semana del mes de enero de cada año como la “Semana de la Prevención del Consumo de Sustancias Controladas en Menores de Edad”, con el propósito de orientar, educar, crear conciencia y afianzar en la población la importancia de la prevención del consumo de sustancias controladas en los menores de edad.
+
+EXPOSICIÓN DE MOTIVOS
+
+El consumo, uso y abuso de sustancias controladas es un problema serio que abarca a todo Puerto Rico y, lamentablemente, nuestros niños y jóvenes no están exentos de esto. Con frecuencia, pueden recibir acercamientos de personas que intenten inducirlos a probar tabaco, alcohol o drogas. Es por esto que es necesario educar a nuestros niños y jóvenes para que conozcan qué hacer y cómo enfrentarse sin miedo a este tipo de propuesta indeseable, independientemente provenga de un familiar, en su entorno escolar o de algún desconocido.
+
+Como parte de los esfuerzos para combatir este problema a nivel mundial, a través del Anti-Drug Abuse Act of 1988 fue creada la Oficina Nacional de Política para el Control de Drogas. Esta última a su vez administra dos programas: (1) the High Intensity Drug Trafficking Areas (HIDTA) y (2) los Drug-Free Communities (DFC).
+
+El programa HIDTA asiste a las autoridades federales, estatales, locales y tribales que operan en áreas identificadas como regiones críticas para el tráfico de drogas en los Estados Unidos. HIDTA apoya los esfuerzos de legislación en contra de las drogas en los 50 estados, el Distrito de Columbia, Puerto Rico y las Islas Vírgenes de los Estados Unidos. Por otro lado, el programa DFC proporciona subvenciones a coaliciones comunitarias para fortalecer la infraestructura entre los colaboradores locales para crear y mantener una reducción en el abuso de sustancias entre los jóvenes. Actualmente, hay 731 coaliciones financiadas por DFC en todo el País[1].
+
+Desde el año 1990, la Administración de Servicios de Salud Mental y Contra la Adicción (ASSMCA) administra una encuesta titulada Consulta Juvenil. Esta encuesta es un estudio transversal realizado en las escuelas públicas y privadas de Puerto Rico. Fue diseñada con el propósito de monitorear la prevalencia del uso de sustancias entre los estudiantes de séptimo a duodécimo grado. Los objetivos de este estudio incluyen: describir el patrón de uso de drogas entre los estudiantes, analizar las tendencias en el uso de substancias desde el 1990 al presente, identificar los factores de riesgo y protección asociados al uso de substancias en el individuo, familia, pares, escuela y comunidad, y describir las conductas de riesgo (violencia, suicidio, relaciones sexuales) a las que se exponen los estudiantes.
+
+La más reciente Consulta Juvenil comprende los años académicos 2018-2019 y 2019-2020. En esta consulta podemos apreciar que la substancia más utilizada por los estudiantes alguna vez en su vida fue el alcohol (42.9%), seguido por la marihuana (13.0%) y los inhalantes (6.3%). Además, vemos que el 8.7% de los adolescentes indicó haber usado tabaco y el 4.9% reportó el uso de pastillas no recetadas para “coger una nota”. Con excepción de alcohol, los varones informaron haber utilizado todas las sustancias con mayor frecuencia que las féminas. (ver tabla B.2.a Uso de substancias por sexo y nivel escolar, Consulta Juvenil 2018-2020)
+
+Señalamos que en esta Consulta se exploró por primera vez el uso de vaporizadores o cigarrillos electrónicos por parte de los adolescentes. Aproximadamente 1 de cada 5 estudiantes (22.7%) ha usado vaporizadores alguna vez en su vida. De estos, la mayoría reportó haberlos usado con nicotina (32.7%) o marihuana (16.1%)(ver tabla B.2.d Uso de vaporizadores por sexo y nivel escolar, Consulta Juvenil 2018-2020).
+
+Es de conocimiento que los factores de riesgo son características o atributos del individuo, grupo o ambiente que aumentan la probabilidad de que un individuo lleve a cabo la conducta problemática. Los principales factores de riesgo reportados por los estudiantes fueron el uso de alcohol en la familia (56.6%) y entre los amigos (43.7%). Además, entre 2 y 3 de cada 10 estudiantes reportaron percepción de fácil acceso al alcohol (28.6%) y al tabaco (19.2%), ambiente familiar conflictivo (24.2%), uso de drogas en los amigos (20.7%) y el uso de tabaco en la familia (19.4%) y en los amigos (20.1%). Menos del 20% de los estudiantes reportaron como factores de riesgo el fácil acceso a las drogas, el ausentismo escolar, el uso de drogas en la familia o historial familiar de problemas con alcohol o drogas (ver tabla B.4 Factores de Riesgo y protección de uso de substancias por sexo y nivel escolar, Consulta Juvenil 2018-2020).
+
+>
+
+Asimismo, el 41.2% de los adolescentes indicó haber participado durante el último año en actividades de prevención de uso de substancias (tabaco, alcohol, pastillas no recetadas, marihuana y drogas) dentro o fuera de la escuela. La mayoría de los estudiantes (70.5%) indicaron que en alguna de sus clases les habían enseñado sobre los peligros de usar cualquier substancia. Casi todos los estudiantes (96.8%) indicaron que sus padres o tutores les habían hablado sobre los peligros de usar cualquier substancia y la mayoría (64.8%) ha visto o escuchado por televisión, Internet, radio o revistas mensajes que promueven el no usarlas.
+
+Por consiguiente, es responsabilidad de esta Asamblea Legislativa el promulgar medidas preventivas para salvaguardar el bienestar y desarrollo de nuestros niños y jóvenes. Entendemos prudente decretar anualmente en Puerto Rico una semana para orientar y educar a los menores de edad sobre la importancia de no consumir sustancias controladas y los peligros que esto representa en la salud.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
