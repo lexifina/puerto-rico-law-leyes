@@ -50,7 +50,9 @@ Ley Núm. 5 de 7 de abril de 2013
 Ley Núm. 6 de 7 de abril de 2013
 Ley Núm. 86 de 29 de julio de 2013
 Ley Núm. 51 de 27 de julio de 2017
-Ley Núm. 52 de 27 de julio de 2017)
+Ley Núm. 52 de 27 de julio de 2017
+Ley Núm. 52 de 30 de junio de 2022
+Ley Núm. 63 de 18 de julio de 2022)
 
 Para reglamentar el ejercicio de la profesión notarial en Puerto Rico; para derogar la Ley Núm.
 99 aprobada el 27 de junio de 1956, conocida como Ley Notarial de Puerto Rico de 1957,
@@ -63,7 +65,7 @@ establecer penalidades.
 EXPOSICIÓN DE MOTIVOS
 
 La vigente Ley Notarial de Puerto Rico del 27 de junio de 1956 efectiva en 1957, según
-enmendada, que derogo la Ley Notarial del 8 de marzo de 1906, la que a su vez derogó la del 31
+enmendada, que derogó la Ley Notarial del 8 de marzo de 1906, la que a su vez derogó la del 31
 de enero de 1901, y esta a la Ley Orgánica del Notariado y su Reglamento del 29 de octubre de
 1873 efectiva el 1ro. de abril de 1874, la que a su vez era una prolongación de la Ley y el
 Reglamento Español de 1862, tiene como fundamento la institución notarial que existe en los
