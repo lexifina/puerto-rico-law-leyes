@@ -27,7 +27,8 @@ Ley Núm. 135 del 1 de septiembre de 2020
 Ley Núm. 48 de 21 de septiembre de 2021
 Ley Núm. 65 de 23 de diciembre de 2021
 Ley Núm. 72 de 27 de diciembre de 2021
-Ley Núm. 79 de 30 de diciembre de 2021)
+Ley Núm. 79 de 30 de diciembre de 2021
+Ley Núm. 58 de 18 de julio de 2022)
 
 Para establecer el Departamento de Seguridad Pública de Puerto Rico; a los fines de crear un
 nuevo sistema integrado por todos los componentes que administran la seguridad pública
@@ -44,10 +45,10 @@ Agencia Estatal para el Manejo de Emergencias y Administración de Desastres de 
 Rico”; derogar la Ley 539-2004, según enmendada, conocida como “Ley del Cuerpo de
 Emergencias Médicas del Estado Libre Asociado de Puerto Rico”; derogar la Ley 144-
 1994; según enmendada, conocida como “Ley de llamadas 9-1-1”, derogar la Ley Núm. 13
-de 24 de julio de 1985, según enmendada, conocida como “Ley del Instituto de Ciencias
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+de 24 de julio de 1985, según enmendada, conocida como “Ley del Instituto de Ciencias
 Forenses de Puerto Rico”; derogar el Capítulo III del Plan 5-2011, mejor conocido como
 “Plan de Reorganización del Departamento de Justicia de 2011”; derogar el Plan de
 Reorganización 2-1993, según enmendado, conocido como “Comisión de Seguridad y
@@ -93,11 +94,10 @@ como consecuencia del crimen. Por eso, existe la imperiosa necesidad de asumir n
 responsabilidades y encarar el problema. Este enfoque incluye la transparencia y rendición de
 cuentas por parte de las autoridades estatales y locales a todas las comunidades de la Isla.
 
-La criminalidad cada día utiliza mayores herramientas, incrementando el uso de tecnología,
-mejorando su capacidad de organización y, en muchos casos, aumentando el nivel de violencia
-
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+La criminalidad cada día utiliza mayores herramientas, incrementando el uso de tecnología,
+mejorando su capacidad de organización y, en muchos casos, aumentando el nivel de violencia
 utilizada en la comisión de los delitos. Puerto Rico no sólo sufre la extrema violencia debido a los
 asesinatos y homicidios por razón de actividades criminales o tráfico de drogas, sino también por
 muchos otros hechos delictivos tales como robos, secuestros, abusos sexuales, delincuencia juvenil
@@ -144,10 +144,10 @@ El establecimiento de este Departamento busca, también, utilizar mejor los recu
 el capital humano, reuniendo el esfuerzo, trabajo y colaboración de siete (7) agencias de gobierno,
 en un solo componente de seguridad pública. De igual forma, la creación del Departamento de
 Seguridad Pública le dará los poderes a un sólo oficial, su Secretario, cuya misión será coordinar
-los esfuerzos de todos los negociados adscritos a los fines de proteger, investigar y/o prevenir
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+los esfuerzos de todos los negociados adscritos a los fines de proteger, investigar y/o prevenir
 actividades delictivas o situaciones de emergencias en Puerto Rico y trabajar de forma integrada
 con los organismos de Seguridad Nacional de Estados Unidos.
 
@@ -196,11 +196,10 @@ a la información mediante diversos medios de comunicación y la multiplicidad d
 servicios a los que la población puede potencialmente aspirar, son rasgos estructurales y en gran
 medida positivos de la vida moderna.
 
-Estas realidades emergentes, sin embargo, también traen consigo nuevos y complejos
-problemas, como la violencia y la criminalidad. La inseguridad ciudadana no sólo es una de las
-
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+Estas realidades emergentes, sin embargo, también traen consigo nuevos y complejos
+problemas, como la violencia y la criminalidad. La inseguridad ciudadana no sólo es una de las
 amenazas centrales de la convivencia civilizada y pacífica, sino también un desafío para la
 consolidación de la democracia y el estado de derecho.
 
@@ -246,10 +245,11 @@ que causan esas malas prácticas y está ejerciendo funciones para las cuales no
 En estas circunstancias, nuestros servidores públicos no pueden brindarle al Pueblo el servicio de
 excelencia que este exige y merece. Todo esto desemboca en una fuerza laboral desmotivada que
 no necesariamente prestará el servicio de excelencia del que es capaz. Es preciso que utilicemos
-nuestros recursos de forma más efectiva y eficiente para el mejoramiento de nuestro recurso
-humano y los servicios de seguridad que se presentan a la ciudadanía.
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
+nuestros recursos de forma más efectiva y eficiente para el mejoramiento de nuestro recurso
+humano y los servicios de seguridad que se presentan a la ciudadanía.
 
 UNA NUEVA VISION – NUESTRA PRIMERA LINEA DE DEFENSA
 
@@ -329,15 +329,13 @@ basados en estrategias estudiadas y analizadas. Queremos una gestión de cambio 
 
 radical de forma que podamos atender uno de los problemas más significativos y hasta
 
-emblemáticos de Puerto Rico que es la seguridad pública que afecta cada factor de la economía y
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+emblemáticos de Puerto Rico que es la seguridad pública que afecta cada factor de la economía y
 a cada ciudadano que vive en esta Isla.
 
 El DSP y el Centro de Capacitación y Desarrollo de Seguridad Pública serán los encargados
-
 de cumplir con los siguientes objetivos específicos:
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 1. Nueva Imagen, Innovación Radical y Transformacional enfocada a un servicio de
 integridad, ético y directo a la ciudadanía que incluya una nueva visión, misión y valores
@@ -379,13 +377,16 @@ ha demostrado ser exitoso a nivel federal y en otras jurisdicciones estatales, c
 sistema de seguridad pública en la Isla. Es importante que los esfuerzos de seguridad se lleven a
 cabo de forma coordinada y que los distintos componentes gubernamentales marchen al unísono
 mientras hacen su parte por garantizar el bienestar general y la seguridad pública. El Gobierno es
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 uno solo y, así mismo, debe operar, como una máquina donde sus componentes se acoplan para
+
 ejecutar el propósito común.
 
 Mediante esta Ley, creamos el Departamento de Seguridad Publica (DSP) y consolidamos los
-servicios que antes brindaban: la Policía de Puerto Rico, el Cuerpo de Bomberos, el Cuerpo de
 
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+servicios que antes brindaban: la Policía de Puerto Rico, el Cuerpo de Bomberos, el Cuerpo de
 
 Emergencias Médicas, la Agencia Estatal Para el Manejo de Emergencias y Administración de
 
@@ -445,12 +446,12 @@ Para fines de esta Ley, los siguientes términos tendrán el significado que a c
 expresa, a menos que del contexto surja claramente otro significado:
 (a) “Bombero” — Significa aquel miembro del Negociado de Bomberos que está debidamente
 adiestrado y que directamente desempeña tareas encaminadas a garantizar la protección de los
-ciudadanos contra incendios, prevenir y combatir fuegos, salvar vidas y determinar el origen y
-causa del incendio. Esta definición incluye aquellos bomberos que se desempeñan como
-Inspectores.
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+ciudadanos contra incendios, prevenir y combatir fuegos, salvar vidas y determinar el origen y
+causa del incendio. Esta definición incluye aquellos bomberos que se desempeñan como
+Inspectores.
 (b) “DISCO” — Significa la Directoría de Servicios al Conductor según definido y legislado en
 la Ley 22-2000, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, según enmendada,
 y/o cualquier otro organismo u oficina que en el futuro le sustituya.
@@ -492,11 +493,11 @@ nivel estatal para incrementar su capacidad, eficiencia y efectividad.
 (b) Integrar de manera efectiva todos los servicios que ofrece el Departamento y sus Negociados.
 (c) Operar como primera línea de defensa enfocada en prevenir el crimen, atender emergencias y
 proteger la ciudadanía.
-(d) Evitar el abuso y proteger los derechos y libertades de los ciudadanos para construir una base
-sólida con plena confianza de la sociedad.
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+(d) Evitar el abuso y proteger los derechos y libertades de los ciudadanos para construir una base
+sólida con plena confianza de la sociedad.
 (e) Coordinar todos los recursos gubernamentales, así como con los del sector privado, para
 proveer de forma rápida y efectiva los servicios requeridos antes, durante y después de una
 emergencia de manera que se logre asegurar la vida y propiedad de los ciudadanos.
@@ -540,11 +541,11 @@ Gobernador acciones, programas y estrategias para el desarrollo de estas políti
 actividades que se desarrollen en los Negociados que en virtud de esta Ley se crean.
 (i) Asegurará que el personal del Departamento y sus negociados sea uno altamente capacitado en
 asuntos de investigación, seguridad pública y protección a ciudadanos.
-(j) Manejará y supervisará los servicios gerenciales y fiscales, entre otros, de cada uno de los
-Negociados.
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+(j) Manejará y supervisará los servicios gerenciales y fiscales, entre otros, de cada uno de los
+Negociados.
 (k) Aplicará las leyes, normas, reglamentos, memorandos de entendimiento y directrices
 relevantes a los servicios que prestan cada uno de los Negociados.
 (l) Administrará el presupuesto consignado a los Negociados para los servicios que éstos ofrecen
@@ -994,6 +995,7 @@ administración.
 
 El Comisionado de la Policía de Puerto Rico establecerá por reglamento el orden de
 sucesión en caso de su ausencia, incapacidad o muerte.
+
 Artículo 2.03. — Definiciones. (25 L.P.R.A. § 3533)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
@@ -1026,11 +1028,11 @@ reglamentación y de adjudicación en el Negociado de la Policía de Puerto Rico
 (b) Se asegurará del cumplimiento con el Acuerdo para la Reforma de la Policía.
 (c) Determinará, por reglamento, con el consentimiento del Secretario, la organización y estructura
 del Negociado de la Policía de Puerto Rico, las obligaciones, responsabilidades y conducta de sus
-miembros y empleados y cualquier otro asunto necesario para la adecuada operación del
-Negociado que no haya sido delegado al Secretario.
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+miembros y empleados y cualquier otro asunto necesario para la adecuada operación del
+Negociado que no haya sido delegado al Secretario.
 (d) Determinará la ubicación y las funciones de todo miembro del Negociado de la Policía de
 Puerto Rico.
 (e) Determinará, mediante reglamento, con el consentimiento del Secretario y en cumplimiento
@@ -1074,11 +1076,11 @@ Comisionado del Negociado de la Policía de Puerto Rico deberá preparar un info
 los delitos reportados detallados según la naturaleza de los mismos y los récords porcentuales en
 materia de esclarecimiento de actos delictivos y remitirá el mismo al Secretario, dentro de los
 primeros quince (15) días del mes próximo.
-(m) El Comisionado del Negociado deberá adoptar un modelo de recopilación, compilación y
-reporte de las estadísticas de la actividad criminal detallada según la naturaleza del delito por cada
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+(m) El Comisionado del Negociado deberá adoptar un modelo de recopilación, compilación y
+reporte de las estadísticas de la actividad criminal detallada según la naturaleza del delito por cada
 área policíaca del Negociado y los récords porcentuales en materia de esclarecimiento de actos
 delictivos. Este modelo o sistema debe incluir mecanismos para asegurar que se mantienen los más
 altos criterios de control de calidad en la información estadística que se recopila y se divulga,
@@ -1123,11 +1125,11 @@ Piedras Preciosas”. La información provista por las casas de empeño y compra
 piedras preciosas, contendrá una descripción de todo artículo que sea comprado y recibido en
 prenda por estas. Las casas de empeño y los compradores de metales preciosos o piedras preciosas
 no tendrán acceso al Registro, más allá del requerido para ingresar la información aquí dispuesta.
-De igual forma, el reglamento deberá disponer qué personal del Negociado de la Policía deberá
-semanalmente visitar las casas de empeño y a los compradores de piedras preciosas con el
 
 “Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
+De igual forma, el reglamento deberá disponer qué personal del Negociado de la Policía deberá
+semanalmente visitar las casas de empeño y a los compradores de piedras preciosas con el
 propósito de corroborar que la información que ellos envían a través del Registro Electrónico de
 Artículos Hurtados refleja la totalidad de los artículos que estos han comprado o recibido en
 prenda.
@@ -1167,15 +1169,14 @@ debidamente acreditada.
 familia, aun después de haber cesado en su posición y mientras demuestre estar mental y
 moralmente capacitado.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 2.06. — Comisionados Auxiliares. (25 L.P.R.A. § 3536)
 
 El Comisionado del Negociado, con el consentimiento del Secretario, podrá designar
 Comisionados Auxiliares que servirán en dichas posiciones a discreción del Comisionado. La
 posición de los Comisionados Auxiliares será clasificada bajo el servicio de confianza y su salario
 será fijado por el Comisionado del Negociado, con el consentimiento del Secretario, mediante
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 reglamento, tomando en consideración la complejidad de las funciones asignadas. El salario
 asignado a los Comisionados Auxiliares nunca será igual o mayor al que recibe el Comisionado
 Asociado.
@@ -1217,15 +1218,14 @@ la unidad de trabajo de procedencia, según lo requieran las necesidades de serv
 Salvo aquellos traslados que se realicen a petición del miembro del Negociado, todo traslado
 dispuesto por el Comisionado se presumirá que obedece a una exigencia de servicio.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 2.09. — Jornada de Trabajo. (25 L.P.R.A. § 3539)
 
 (a) La jornada legal de trabajo de la Policía será no mayor de ocho (8) horas diarias, ni mayor de
 cuarenta (40) horas a la semana. Los miembros de la Policía que presten servicios de naturaleza
 administrativa, ejecutiva y de supervisión y los que estén sometidos a cursos de adiestramiento
 ofrecidos o auspiciados por el Departamento, estarán excluidos de las disposiciones de este
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 Artículo, correspondiendo al Comisionado la fijación de sus respectivos horarios de trabajo, tanto
 diaria como semanalmente y la concesión de días libres. Los demás miembros de la Policía que
 trabajen en exceso de la jornada aquí establecida, tendrán derecho a que se les pague las horas
@@ -1262,6 +1262,8 @@ en asuntos oficiales del servicio, le será considerado como tiempo trabajado a 
 jornada legal y para el cómputo del pago por cualesquiera horas trabajadas en exceso de ésta,
 siempre que presente el correspondiente informe acreditativo de su labor e intervención.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 2.10. — Policías francos de servicio. (25 L.P.R.A. § 3540)
 
 Para los efectos de cualquier intervención a los fines del cumplimiento de las disposiciones de
@@ -1271,9 +1273,6 @@ Puerto Rico, aun cuando estuvieren francos de servicio. A esos efectos, tendrán
 y atribuciones que por las disposiciones de esta Ley se imponen a los miembros del Negociado de
 la Policía. No obstante lo aquí dispuesto, los miembros del Negociado de la Policía podrán
 dedicarse en su tiempo libre a otras tareas, oficios o profesiones en la empresa privada, siempre y
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 cuando dichas funciones no sean contrarias a los objetivos y propósitos que por las disposiciones
 de esta Ley se le confieren al Negociado de la Policía.
 
@@ -1308,6 +1307,8 @@ Ningún municipio, departamento, agencia o instrumentalidad podrá organizar, ni
 cuerpo alguno de Policía, excepto en los casos autorizados por la “Ley de Municipios Autónomos”,
 Ley 81-1991, según enmendada.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 2.13. — Agentes del Negociado de la Policía de Puerto Rico; facultades. (25 L.P.R.A.
 § 3543)
 
@@ -1317,8 +1318,6 @@ Policía de Puerto Rico, serán ejercidos por Agentes del Negociado que estarán
 (2) arrestar;
 (3) diligenciar órdenes de los tribunales; y
 (4) poseer y portar armas de fuego.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 2.14. — Agentes encubiertos; Disposiciones Especiales. (25 L.P.R.A. § 3544)
 
@@ -1355,6 +1354,9 @@ Negociado de la Policía de Puerto Rico que se haya pensionado por retiro obliga
 edad, o por años de servicio, bajo el sistema de pensión o retiro creado en virtud de las leyes de
 Puerto Rico, para trabajar en el Negociado de la Policía de Puerto Rico como reservista, previa
 evaluación y certificación de la Junta de Evaluación Médica de que sus condiciones físicas y
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 mentales le permitan desempeñar sus labores sujeto a la reglamentación que éste establezca y sin
 menoscabo de la pensión que dicho pensionado recibe por disposición de ley.
 (b) El Comisionado del Negociado, con el consentimiento del Secretario, fijará el tiempo y
@@ -1365,9 +1367,6 @@ misma labor.
 derecho bajo la Ley Núm. 447 de 15 de mayo de 1951, según enmendada, o bajo cualquier otro
 sistema de pensión o retiro creado en virtud de las leyes de Puerto Rico. A esos efectos, se
 exceptúan a los reservistas contratados de la aplicación del Artículo 1 de la Ley Núm. 187 de 2 de
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 mayo de 1952 y del Artículo 4 de la Ley Núm. 40 de 15 de junio de 1959, según enmendadas. La
 contratación de dicho reservista no menoscabará cualquier beneficio o derecho adquirido que
 disfrute como pensionado.
@@ -1404,6 +1403,9 @@ las siguientes normas:
 (a) Los miembros de la Policía no podrán hacer propaganda ni ninguna otra gestión a favor o en
 contra de cualquier partido político ni candidato a cargo público o político, mientras estén en
 servicio o en uniforme.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (b) Se prohíbe toda gestión de parte de miembros de la Policía para que, mediante el uso o empleo
 de influencias extrañas a las normas establecidas mediante reglamento o ley, se les concedan
 traslados, ascensos o cualquier otro beneficio personal dentro de la Policía de Puerto Rico.
@@ -1415,8 +1417,6 @@ descuento.
 de armas de fuego, a que utilicen el arma de reglamento y adquieran municiones para propósitos
 de práctica en clubes, armerías u organizaciones de tiro al blanco, sujeto a la reglamentación que
 a esos efectos adopte el Comisionado del Negociado, con el consentimiento del Secretario.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 2.20. — Medidas Disciplinarias. (25 L.P.R.A. § 3550)
 
@@ -1450,6 +1450,8 @@ Cuando un miembro estuviere suspendido de empleo, o de empleo y sueldo, estará 
 para ejercer sus funciones. Tampoco disfrutará de los derechos y privilegios que por ley se
 conceden a los policías mientras dure la suspensión.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 2.21. — Consejos Comunitarios de Seguridad, Creación. (25 L.P.R.A. § 3551)
 
 El Comisionado determinará mediante reglamentación interna todo lo relativo a los Consejos
@@ -1468,9 +1470,6 @@ conocida como “Ley de la Policía de Puerto Rico”.
 
 Cualquier referencia a la Policía de Puerto Rico y/o al Superintendente de la Policía en
 cualquier reglamento, Orden Ejecutiva u otro documento oficial del Gobierno de Puerto Rico, se
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 entenderá que se refiere al Negociado de la Policía de Puerto Rico, creado mediante esta Ley.
 Igualmente se entenderá que toda ley en la cual se haga referencia a la Policía de Puerto Rico y/o
 al Superintendente de la Policía, queda enmendada a los efectos de ser sustituidas por el Negociado
@@ -1497,6 +1496,9 @@ Artículo 3.02. — Negociado del Cuerpo de Bomberos; Autoridad. (25 L.P.R.A. §
 La autoridad suprema en cuanto a la dirección del Negociado del Cuerpo de Bomberos será
 ejercida por el Gobernador de Puerto Rico, pero la administración y supervisión inmediata estará
 delegada en el Secretario del Departamento de Seguridad Pública del Gobierno de Puerto Rico.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Se crea el cargo de Comisionado del Negociado del Cuerpo de Bomberos quien estará a cargo de
 las operaciones diarias del Negociado de Bomberos.
 
@@ -1517,8 +1519,6 @@ Voluntarios e Inspectores.
 
 Los rangos de Capitán, Teniente y Sargento estarán en el Servicios de Carrera y tendrán a
 su cargo las funciones que por reglamento se establezcan.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 3.03. — Definiciones. (25 L.P.R.A. § 3563)
 
@@ -1547,6 +1547,9 @@ productos o en que se realice cualquier otro proceso industrial. Entre éstos se
 constituya una limitación, fábricas, laboratorios, imprentas, instalaciones farmacéuticas, refinerías
 de petróleo, plantas petroquímicas, molinos de cereales, destilerías, almacenes de adeudo,
 centrales termo-eléctricas, reactores nucleares e instalaciones donde se disponga, se procesen o se
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 almacenen desperdicios tóxicos o peligrosos. La definición de “Industria” incluirá a cualquier
 agencia o instrumentalidad corporativa del Gobierno de Puerto Rico.
 (g) “Inspector” — significa aquel bombero que está debidamente adiestrado y que directamente
@@ -1560,8 +1563,6 @@ requerimientos de clase de peligro según se establecen en las Subpartes C a la 
 Título 49 del Código de Reglamentación Federal. También será parte de esta definición cualquier
 químico peligroso según descrito en la Subparte A de la Parte 370 del Título 40 del Código de
 Reglamentación Federal, (40 CFR 370).
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 3.04. — Comisionado del Cuerpo de Bomberos; Deberes y Poderes. (25 L.P.R.A. §
 3564)
@@ -1592,6 +1593,9 @@ llevadas a cabo por el Negociado durante el año, con aquellas estadísticas que
 como preparar los informes correspondientes sobre estos casos, sin menoscabo a las facultades
 que ostentan el Negociado de la Policía de Puerto Rico y el Departamento de Justicia en la
 investigación y procesamiento en casos de incendios de naturaleza criminal. En casos en que la
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 investigación del Negociado de Bomberos revele indicios de conducta delictiva en un incendio,
 notificará de inmediato al Negociado de la Policía de Puerto Rico y al Departamento de Justicia.
 (h) Tener comando y dominio absolutos en los casos de incendio y alarmas de incendio en toda la
@@ -1606,9 +1610,6 @@ cumplir los objetivos de esta Ley.
 (j) Colaborar y asesorar a aquellas personas que así lo soliciten en la preparación de los planes de
 evacuación de edificios y estructuras en situaciones de incendio o emergencia y en la ejecución de
 los ejercicios de simulacro de estos planes.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (k) Adoptar reglas y reglamentos para la observancia de las debidas condiciones de seguridad,
 medios de egreso y para evitar incendios en sitios de recreo y deportes, en las industrias,
 establecimientos comerciales, escuelas, hoteles, hospitales, en los edificios destinados a
@@ -1640,6 +1641,9 @@ dispuesto en el inciso (p) de la Sección 4 de la Ley Núm. 40 de 1 de mayo de 1
 enmendada, e identificar las comunidades que sean vulnerables a incendios.
 (p) Coordinar con la Autoridad de Acueductos y Alcantarillados la elaboración de un plan de
 trabajo para la evaluación, revisión, y actualización constante de la información y los
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 procedimientos de inspección, operación y mantenimiento de los hidrantes (bocas de incendio).
 Este plan de trabajo garantizará un adecuado mantenimiento preventivo y la inmediata reparación
 de cualquier hidratante que así lo requiera.
@@ -1654,9 +1658,6 @@ residencial, cuando se determine que la violación a leyes y reglamentos de segu
 de incendios constituye un grave riesgo a la seguridad de las personas o a la propiedad.
 (u) Por la presente se faculta al Comisionado de Bomberos de Puerto Rico, para administrar la
 flota vehicular del Negociado. Previa autorización del Secretario de Seguridad Pública, el
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 Comisionado tendrá la responsabilidad de comprar y velar por el debido mantenimiento y
 reparación de la flota vehicular del Negociado. Además, podrá organizar talleres de reparación o
 contratar con talleres privados el mantenimiento y reparación de las unidades en servicio y todas
@@ -1689,11 +1690,14 @@ Para efectos de la Ley Núm. 45 del 18 de abril de 1935, según enmendada, conoc
 incluidos en el concepto de “funcionarios estatales” mientras se encuentren en el desempeño de
 sus deberes como tales. En caso de accidente o enfermedad de trabajo y a los efectos del pago de
 dieta o compensación como tales se estimará el salario semanal a base del que devenga en su cargo
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 o empleo regular. El Secretario, previo acuerdo con el Administrador de la Corporación del Fondo
 del Seguro del Estado, pagará una prima anual como cubierta de protección para todos los
 Bomberos Voluntarios.
 
-Artículo 3.05A. — Jornada de Trabajo. [Nota: La Ley 91-2020 añadió este Artículo]
+Artículo 3.05A. — Jornada de Trabajo. (25 L.P.R.A. § 3565a) [Nota: La Ley 91-2020 añadió este Artículo]
 
 (a) La jornada legal de trabajo de los Bomberos será no mayor de ocho (8) horas diarias, ni mayor
 de cuarenta (40) horas a la semana. Los Bomberos de Puerto Rico que trabajen en exceso de la
@@ -1703,9 +1707,6 @@ jornada a razón de tiempo y medio.
 procedimientos que por Reglamento establezca el Departamento para la autorización, justificación
 y pago de horas extras. Toda solicitud de pago por horas extras que no cumpla con todos los
 requisitos dispuestos en el reglamento será nula y no procederá su pago.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (c) Cualquier alteración que aumente la jornada regular de trabajo diaria o semanal se considera
 tiempo extra y se compensará según establecido en esta Ley.
 (d) El pago de las horas extras deberá hacerse dentro de un término máximo de cuarenta y cinco
@@ -1736,6 +1737,9 @@ realizará inspecciones e investigaciones de solares, edificios, y estructuras, 
 de trabajo o en cualquier otro momento cuando la situación particular así lo amerite, para detectar
 violaciones a las leyes o reglamentos de seguridad, protección y prevención de incendios o la
 existencia de cualquier situación o práctica que conlleve la posibilidad de que se produzca un
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 incendio o explosión o de que se ocasione la muerte o se produzca daño físico a las personas o a
 la propiedad, así como para determinar el origen y causa de un incendio.
 
@@ -1753,9 +1757,6 @@ pertinentes.
 Para llevar a cabo las inspecciones e investigaciones antes mencionadas, el Negociado tendrá
 libre acceso a todos aquellos sitios donde se realicen ocupaciones industriales, comerciales, sitios
 de recreo y deporte, hospitales, escuelas, hoteles, edificios destinados a exhibiciones, asambleas o
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 a espectáculos públicos, edificios multipisos de uso comercial y áreas comunes de edificios
 multipisos de uso residencial, así como en cualquier otro edificio, estructura o solar que no sea de
 uso residencial, con el propósito de obtener información o verificar investigaciones con respecto
@@ -1787,6 +1788,9 @@ o, en su defecto por la Ley. Núm. 170 del 12 de agosto de 1988, según enmendad
 Cualquier persona adversamente afectada por una orden, resolución o decisión del Negociado
 emitida de conformidad con esta ley podrá solicitar, dentro de los treinta (30) días siguientes al
 recibo de la notificación, la revisión judicial de dicha orden, resolución o decisión conforme lo
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 dispuesto en la Ley Núm. 170 del 12 de agosto de 1988, según enmendada, conocida como “Ley
 de Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
@@ -1805,9 +1809,6 @@ mental de nuestros niños y adolescentes.
 
 El Comisionado del Cuerpo de Bomberos determinará mediante reglamentación interna el
 funcionamiento de este organismo. Los gastos de este programa serán sufragados mediante
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 aportaciones de la empresa privada, donativos y recursos del Departamento, siempre y cuando no
 se afecten sus actividades operacionales.
 
@@ -1832,6 +1833,8 @@ extender el término de una orden de desalojo temporero cuando persista el grave
 seguridad de las personas o a la propiedad. Dicha orden se mantendrá en vigor hasta que se corrijan
 las deficiencias señaladas.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 3.10. — Autoridad para Recibir Testimonios y Expedir Citaciones. (25 L.P.R.A. §
 3570)
 
@@ -1852,8 +1855,6 @@ o estructuras, sujetos a las disposiciones de esta Ley o de los reglamentos u ó
 o decisiones emitidas a su amparo tendrán la responsabilidad de hacer cumplir y de que se
 cumplan, respectivamente, los señalamientos prescritos en esta Ley, sus reglamentos o en las
 órdenes, resoluciones o decisiones del Comisionado del Cuerpo de Bomberos.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Cualquier persona natural o jurídica que rehusare permitir la entrada a los sitios indicados en
 esta Ley, o que de cualquier otra manera interviniera con algún miembro del Negociado del Cuerpo
@@ -1880,6 +1881,9 @@ Cualquier referencia al Cuerpo de Bomberos y/o al Jefe del Cuerpo de Bomberos en
 reglamento, Orden Ejecutiva u otro documento oficial del Gobierno de Puerto Rico, se entenderá
 que se refiere al Negociado del Cuerpo de Bomberos, creado mediante esta Ley. Igualmente se
 entenderá que toda ley en la cual se haga referencia al Cuerpo de Bomberos y/o al Jefe del Cuerpo
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 de Bomberos, queda enmendada a los efectos de ser sustituidas por el Negociado del Cuerpo de
 Bomberos del Departamento de Seguridad Pública de Puerto Rico y el Comisionado del Negociado
 del Cuerpo de Bomberos, respectivamente, siempre que sus disposiciones no estén en conflicto
@@ -1894,8 +1898,6 @@ inspecciones que realizan al amparo de las disposiciones de esta Ley serán util
 instancia, para sufragar el aumento de salario concedido mediante la “Ley de Ajuste Salarial para
 los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico”. Cualquier sobrante
 ingresará al Fondo General.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 CAPÍTULO 4. — NEGOCIADO DE SISTEMAS DE EMERGENCIAS 9-1-1
 
@@ -1925,6 +1927,8 @@ ocupará el cargo a discreción del Gobernador.
 El Comisionado de Sistemas de Emergencia establecerá por reglamento el orden de sucesión
 en caso de su ausencia, incapacidad o muerte.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Artículo 4.03 — Definiciones. (25 L.P.R.A. § 3623)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
@@ -1942,9 +1946,6 @@ personal y equipo telefónico y de información al cual se dirigen las llamadas 
 en primera instancia y para el análisis de la naturaleza de la emergencia, antes de referir dicha
 llamada para ser atendida por un Negociado de seguridad pública para despacho de las unidades
 de servicio.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (d) “Centro de atención de llamadas”. — Significa el lugar dentro de la jurisdicción del
 Departamento de Seguridad Pública al cual el centro de recepción de llamadas transfiere la llamada
 al 9-1-1 y la información pertinente sobre el número del teléfono que la origina y la localización
@@ -1971,6 +1972,9 @@ estatales y que el Secretario considere prudente y conveniente integrar al 9-1-1
 (d) Organizar actividades y operaciones para generar fondos, aceptar donaciones y aportaciones
 de las entidades privadas y públicas que tengan facultad para efectuarlas.
 (e) Planificar e implantar los servicios y tecnologías que estime convenientes.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (f) A través del Secretario, contratar los servicios profesionales, y otros que sean necesarios para
 la operación del sistema 9-1-1 y para cumplir con sus responsabilidades, incluyendo la adquisición,
 instalación y operación de equipo, sistemas, materiales y servicios pertinentes, sin excluir la
@@ -1989,9 +1993,6 @@ que se establezcan mediante Reglamento.
 (h) Adoptar aquellos reglamentos que sean necesarios para su funcionamiento interno y la eficiente
 prestación de servicios mediante la coordinación interagencial. Esto incluirá los cargos a los
 usuarios finales de servicios de telecomunicaciones para viabilizar las operaciones 9-1-1, 3-1-1 y
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 las tecnologías necesarias en cada agencia para brindar un servicio de respuesta y atención
 adecuada y sufragar los gastos de operación y mantenimiento del servicio de dichas agencias.
 
@@ -2019,6 +2020,9 @@ abonado, como parte de los cargos mensuales a facturarse. Las llamadas de emerge
 9-1-1 no conllevarán cargos individuales por el uso de las facilidades telefónicas para tal fin.
 (c) En la determinación de los cargos, el Negociado y el Departamento, tomarán en cuenta los
 gastos presupuestados y proyectados para los dos (2) años subsiguientes y tratará de proveer
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 ingresos para cubrir dichos gastos, más una reserva razonable para contingencias, expansión del
 servicio y el reemplazo del equipo obsoleto o inservible.
 (d) El cargo básico por Servicio 9-1-1 por línea telefónica principal no excederá de cincuenta
@@ -2037,9 +2041,6 @@ recaudos serán contabilizados y depositados en una cuenta especial que estará 
 de los fondos operacionales del Departamento y del Fondo General, de forma tal que se garantice
 la permanencia de fondos federales y otros fondos especiales. Queda expresamente prohibido por
 ley, el transferir, mover, relocalizar, reasignar o depositar cualquier fondo o acreencia por concepto
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 de cargos por el Servicio 9-1-1 para cualquier fin que no sea cónsono con la legislación y
 reglamentación federal. La compañía telefónica mantendrá en archivo los récords de facturación,
 pago y depósitos de dichos cargos por el tiempo que se determine por reglamento. Se les
@@ -2066,6 +2067,9 @@ manera ser cónsono con la legislación y reglamentación federal aplicable.
 no más de un diez por ciento (10%) para expansión de servicios y reemplazo de equipos y sistemas;
 no menos de cincuenta y cinco por ciento (55%) para las operaciones regulares del Negociado de
 Sistemas de Emergencias 9-1-1; y no menos de veinticinco por ciento (25%) para pagar el servicio
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 prestado por compañías sean privadas o públicas, que hayan sido activadas a través del servicio 9-
 1-1 para brindar servicios de ambulancia; así como, para llegar a acuerdos colaborativos con los
 municipios que así lo soliciten para la compra de ambulancias y el adiestramiento del personal de
@@ -2083,9 +2087,6 @@ allí recibidas.
 (b) Los centros de recepción de llamadas serán operados por personal del Departamento y/o sus
 negociados. El Departamento podrá contratar servicios privados para tal fin si lo estima
 beneficioso al amparo de los propósitos de esta Ley.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (c) Las compañías telefónicas suplirán, al Centro de Recepción de Llamadas, los números de
 teléfonos y las direcciones de ubicación de los suscriptores que llamen al 9-1-1 para cada llamada
 recibida en dicho Centro. La información de identificación del número y localización se ofrecerá
@@ -2113,6 +2114,9 @@ equipos y sistemas de comunicación e información requeridos para la más efici
 sus funciones.
 (h) El Negociado y las compañías telefónicas, determinarán el número de líneas telefónicas y
 equipos necesarios para proveer un nivel de acceso adecuado al Servicio 9-1-1 en todas las
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 regiones. Estas líneas y equipo podrán ser facturadas al Negociado por las compañías telefónicas
 a tarifas que no excederán las tarifas regulares por dichos servicios.
 
@@ -2129,8 +2133,6 @@ La realización de una llamada telefónica al Sistema 9-1-1, constituirá y se e
 relevo y consentimiento expreso de la persona que efectúa dicha llamada a que la misma sea
 rastreada, identificada por su número de origen, grabada y utilizada para responder eficientemente
 a la emergencia y dar cumplimiento a los propósitos de esta Ley.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 4.09 — Equipos y sistemas para atención y prestación de servicios. (25 L.P.R.A. §
 3629)
@@ -2160,6 +2162,9 @@ Artículo 4.11 — Campaña Educativa. (25 L.P.R.A. § 3631)
 
 El Negociado, en coordinación con el Departamento de Salud y los demás Negociados,
 realizará una campaña educativa anual a través de los medios de comunicación, para orientar y
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 educar a la ciudadanía sobre la importancia y conveniencia de utilizar apropiadamente el Centro
 de Atención de Llamadas 9-1-1, así como identificar cuándo existe una emergencia real que
 requiera la activación de este sistema.
@@ -2177,9 +2182,6 @@ Comisionado, respectivamente. Igualmente se entenderá que toda ley en la cual s
 al Sistemas de Emergencias 9-1-1, a su Junta o Director Ejecutivo queda enmendada a los efectos
 de ser sustituidas por el Negociado de Sistemas de Emergencia, el Secretario del Departamento de
 Seguridad Pública de Puerto Rico y el Comisionado del Sistemas de Emergencias 9-1-1,
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 respectivamente, siempre que sus disposiciones no estén en conflicto con las disposiciones o fines
 del mismo.
 
@@ -2207,6 +2209,8 @@ y Administración de Desastres será ejercida por el Gobernador de Puerto Rico, 
 administración y supervisión inmediata estará delegada en el Secretario del Departamento de
 Seguridad Pública del Gobierno de Puerto Rico.
 
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 Se crea el cargo de Comisionado de Manejo de Emergencias y Administración de Desastres
 quien estará a cargo de las operaciones diarias del Negociado. El Comisionado del Negociado de
 Manejo de Emergencias y Administración de Desastres será nombrado por el Gobernador, con el
@@ -2220,13 +2224,27 @@ años de experiencia en asuntos de seguridad, manejo de emergencias y administra
 El Comisionado del Negociado de Manejo de Emergencias y Administración de Desastres
 establecerá por reglamento el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 
+Artículo 5.02(a). — Identificación de los y las integrantes del Negociado de Manejo de
+Emergencias y Administración de Desastres mediante el uso de una placa. [Nota: La Ley 58-2022
+
+añadió este nuevo Artículo]
+
+Cada integrante del Negociado de Manejo de Emergencias y Administración de Desastres,
+graduado de la Academia de Búsqueda y Rescate, puede identificarse mediante el uso de una placa
+que llevará puesta sobre su uniforme. Las placas deberán contener un número único de
+identificación por cada empleado e igualmente deberán tener un distintivo que le identifique como
+integrantes del Negociado. Los empleados de las Oficinas Municipales para el Manejo de
+Emergencias y Administración de Desastres pueden identificarse mediante el uso de placas
+conforme a los reglamentos que adopte el Negociado.
+
+El Negociado tendrá noventa (90) días contados a partir de la vigencia de la presente medida
+para revisar y, de ser necesario, enmendar sus reglamentos o adoptar nueva reglamentación
+conforme a lo dispuesto en la presente Ley.
+
 Artículo 5.03 — Definiciones. (25 L.P.R.A. § 3643)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (a) “Ayuda federal” (federal disaster assistance) — Significa la ayuda federal a víctimas de un
 desastre, a los gobiernos municipales, al gobierno estatal, o sus instrumentalidades, bajo las
 provisiones de la Ley Federal Robert T. Stafford, Pub. Law 93-288, según enmendada,
@@ -2240,6 +2258,9 @@ y/o lesionados en una o más comunidades.
 (d) “Desalojo” — Significa el movimiento organizado, controlado por fase y supervisado, de la
 población civil de zonas de peligro o potencialmente peligrosas y su recepción y ubicación en áreas
 seguras.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (e) “Emergencia” — Significa cualquier situación o circunstancia para la cual sean necesarios los
 esfuerzos estatales y municipales encaminados a salvar vidas y proteger propiedades, la salud y
 seguridad pública, o para minimizar o evitar el riesgo de que ocurra un desastre en cualquier parte
@@ -2271,9 +2292,6 @@ desastres por medio de la coordinación y utilización de los recursos disponibl
 que se encontraba el área antes del desastre.
 (m) “Representante Autorizado del Gobernador” (Governor's Authorized Representative
 (GAR)) — Significa la persona designada por el Gobernador de Puerto Rico en los acuerdos entre
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 el gobierno federal y el gobierno estatal para ejecutar, en representación del Gobierno de Puerto
 Rico, todos los documentos relacionados a la ayuda federal; y evaluar y tramitar peticiones de
 ayuda federal provenientes de los gobiernos municipales o entidades elegibles para solicitar tal
@@ -2286,6 +2304,9 @@ las necesidades básicas del ser humano. Basados en las circunstancias y requeri
 situación, el Negociado proveerá asistencia a los gobiernos municipales de acuerdo a lo establecido
 en el Plan Estatal de Manejo de Emergencia, utilizando la activación parcial o total de las agencias
 encargadas de las Funciones de Apoyo a Emergencias (ESF) que sean necesarias.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (o) “Técnicos especializados voluntarios” — Significan aquellas personas con conocimientos
 técnicos en refrigeración, plomería, electricidad y construcción, entre otros, que voluntariamente
 se agrupen según lo disponga el Plan de Respuesta Estatal en cada municipio para laborar como
@@ -2317,9 +2338,6 @@ agencias federales, estatales o municipales, mientras esté vigente un estado de
 promulgado por el Gobernador de Puerto Rico mediante una Orden Ejecutiva.
 (h) Coordinar con el Departamento de la Vivienda la administración y mantenimiento de viviendas
 provisionales de cualquier naturaleza para víctimas de emergencias o desastres que han sido
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 trasladadas de sus casas a refugios temporeros. La responsabilidad primordial de administrar y
 operar dichas viviendas recaerá en el Secretario de la Vivienda.
 (i) Coordinar los esfuerzos del Gobierno de Puerto Rico en relación con las operaciones de
@@ -2333,6 +2351,9 @@ participen tanto entidades públicas como privadas y los medios de comunicación
 gratuita y obligatoriamente tal programa en las escuelas, universidades e instituciones de estudios
 post secundarios, inclusive con los seminarios, adiestramientos, conferencias, talleres o cursos
 correspondientes. Durante el período comprendido entre el 1 de mayo hasta el 30 de julio de cada
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 año, conocido como la “Temporada Educativa ante el paso de un Evento Natural”, el Negociado
 procurará que el Comité Interagencial para la Mitigación de Riesgos Naturales y Tecnológicos,
 creado en virtud de esta Ley, promueva la prevención, concienciación, fortalecimiento y
@@ -2364,9 +2385,6 @@ través de los mecanismos provistos por las leyes federales y estatales, para lo
 de este Capítulo.
 (c) Nombrar un Coordinador de Búsqueda y Rescate para Puerto Rico, quien desarrollará tales
 programas, incluyendo el denominado Grupo de Tareas de Búsqueda y Rescate.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (d) Formalizar, con autorización del Secretario del Departamento, contratos y cualquier otro
 instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo mismo que
 contratar los servicios profesionales necesarios con individuos, grupos, corporaciones, agencias
@@ -2379,6 +2397,9 @@ emergencias y desastres. Disponiéndose, no obstante, que toda Organización Com
 misión sea la promoción del principio de la autogestión y el apoderamiento comunitario, según
 definido por la Ley 1-2001, según enmendada, estará exenta del pago de los cargos que aquí se
 imponen.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (g) Atender asuntos relacionados con la administración y con el funcionamiento interno del
 Negociado.
 (h) Establecer, consolidar, y/o eliminar, con la autorización del Secretario, aquellas oficinas
@@ -2411,12 +2432,9 @@ siempre que no esté en conflicto con las disposiciones de esta Ley.
 (s) Establecer los Planes de Continuidad de Operaciones, por sus siglas en inglés, (COOP).
 (t) Establecer el Sistema de Credencialización, el cual validará las capacidades del personal y
 voluntarios que responden y atienden situaciones de emergencias.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (u) Establecer el Centro de Operaciones de Emergencias (COE).
-Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser delegadas
 
+Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser delegadas
 en cualquier miembro del Negociado que el Comisionado determine.
 
 Artículo 5.06. — Coordinación de Esfuerzos entre el Gobierno de Puerto Rico y el Gobierno
@@ -2427,6 +2445,9 @@ Hasta donde sea viable, los planes y programas de manejo de emergencias y desast
 
 Gobierno de Puerto Rico deberán coordinarse con los del Gobierno de los Estados Unidos de
 América. El Comisionado, será responsable por la coordinación y la implantación de dichos planes
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 y programas, y actuará como enlace entre el Gobierno de Puerto Rico y el Gobierno de los Estados
 Unidos de América a este fin.
 (b) Situación donde exista una declaración de estado de emergencia o desastre por el Gobernador
@@ -2461,9 +2482,6 @@ fase de manejo de emergencia. La función principal será actuar como enlace del
 del Plan Estatal de Emergencia para coordinar toda acción requerida bajo este Plan y el Negociado.
 Al Coordinador se le proveerán los recursos necesarios para ejecutar sus funciones. Tendrá la
 autorización del Jefe de Agencia para tomar decisiones, comprometer recursos y fondos dentro del
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 marco operacional de las agencias. El Coordinador Interagencial será responsable por la operación
 de la Oficina para el Manejo de Emergencias y Administración de Desastres de su agencia.
 (d) Preparar y mantener actualizado un Plan de Recuperación en caso de emergencia o desastre
@@ -2471,6 +2489,8 @@ que incluya acciones, medidas y prioridades para reestablecer a Puerto Rico a su
 en el menor tiempo posible. Este Plan se coordinará con la Agencia Estatal y sería integrado al
 Plan Estatal para el Manejo de Emergencias. El Coordinador Interagencial será responsable por el
 Plan y la coordinación aquí requerida.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 5.08. — Creación del Comité Interagencial para la Mitigación de Riesgos Naturales
 y Tecnológicos. (25 L.P.R.A. § 3648)
@@ -2509,9 +2529,6 @@ Municipal nombrado por el Alcalde quien deberá poseer, como mínimo, un grado a
 disciplina relacionada con la seguridad pública y/o gestiones de emergencia. El nombramiento del
 Director Municipal deberá ser aprobado por la Legislatura Municipal. El Director Municipal será
 responsable de:
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (a) Desarrollar e implantar el Plan para el Manejo de Emergencias y Administración de Desastres.
 (b) Cumplir con los requisitos establecidos en el Plan de Respuesta Estatal.
 (c) Responder de manera inicial a emergencias y desastres y coordinar con las agencias
@@ -2519,6 +2536,9 @@ municipales y estatales pertinentes acciones y recursos necesarios para la más 
 (d) Será responsable de la mitigación, preparación, respuesta y recuperación requerida en el control
 de desastres en su municipio, llevando a cabo estas funciones para minimizar o prevenir pérdida
 de vida y propiedades.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
+
 (e) La Oficina Municipal para el Manejo de Emergencias de cada municipio ejercerá sus funciones
 dentro del límite jurisdiccional del municipio, pero podrá ejercer aquellas funciones fuera del
 límite municipal que sean necesarias a los propósitos de esta Ley o que le sean requeridas por el
@@ -2557,12 +2577,11 @@ del Departamento, la Corporación del Fondo del Seguro del Estado extenderá la 
 a los miembros de los Cuerpos de Voluntarios, sujeto a las condiciones establecidas en las leyes
 que regulan las compensaciones por accidentes del trabajo y hará la liquidación anual del seguro
 a base de los gastos incurridos.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (n) Los beneficios que se concedan a los miembros de los Cuerpos de Voluntarios se harán
 extensivos a los miembros de cuerpos de emergencia provenientes de fuera de Puerto Rico y que
 presten servicios en nuestro territorio.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Artículo 5.10. — Poderes Extraordinarios del Gobernador de Puerto Rico. (25 L.P.R.A. §
 3650)
@@ -2605,12 +2624,11 @@ del Gobernador, estén capacitadas para llevar a cabo la misma.
 La limpieza o remoción de ruinas y escombros de una propiedad privada no deberán llevarse
 a cabo sin antes obtener el consentimiento por escrito del dueño de la propiedad. En el documento
 que se firme a esos efectos, el dueño de la propiedad deberá eximir al Gobernador, o a su agente,
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 de responsabilidad por los daños que puedan causarle a su propiedad durante el proceso de
 limpieza o remoción y asimismo deberá comprometerse a indemnizar al Gobierno de Puerto Rico
 en caso de que surja cualquier reclamación con motivo de dicha limpieza o remoción.
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 Habiéndose obtenido el consentimiento del dueño de la propiedad privada, los agentes del
 Gobernador estarán plenamente autorizados para entrar en dicha propiedad y llevar a cabo
@@ -2656,11 +2674,10 @@ se encuentre en dicho lugar en cumplimiento de gestiones oficiales, ni responder
 perjuicios cuando su negligencia resultare en daño o pérdida de la propiedad de dichos empleados
 u oficiales, o pérdida o daño de la propiedad que se encuentre en dicho albergue como parte del
 equipo suministrado por el Negociado.
-
-“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
-
 (b) Ninguno de los siguientes será responsable por la muerte o lesiones a personas o daños a la
 propiedad, salvo casos de negligencia crasa, conducta impropia o mala fe:
+
+“Ley del Departamento de Seguridad Pública de Puerto Rico” [ Ley 20-2017, según enmendada]
 
 (1) El Gobierno de Puerto Rico y sus empleados, los municipios y sus empleados en el
 desempeño de sus funciones y actividades;
@@ -2668,7 +2685,7 @@ desempeño de sus funciones y actividades;
 desempeño de sus funciones y actividades;
 (3) cualquier voluntario que preste servicios de manejo de emergencias.
 
-Artículo 6.14. — Violaciones y Penalidades. (25 L.P.R.A. § 3654)
+Artículo 5.14. — Violaciones y Penalidades. (25 L.P.R.A. § 3654)
 
 Será sancionada con pena de reclusión que no excederá de seis (6) meses o multa que no
 excederá de cinco mil (5,000) dólares o ambas penas a discreción del tribunal, toda persona, natural
@@ -3116,6 +3133,7 @@ L.P.R.A. § 3697)
 Las facultades, poderes y funciones de investigar delegadas en esta Ley al Negociado de
 Investigaciones Especiales, serán ejercidos por Agentes del Negociado que estarán facultados
 para:
+
 (1) denunciar;
 (2) arrestar;
 (3) diligenciar órdenes de los tribunales;
