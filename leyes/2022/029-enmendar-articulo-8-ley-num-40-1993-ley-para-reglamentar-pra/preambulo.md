@@ -1,21 +1,65 @@
 # Título y exposición de motivos
 
-Ley Núm. 29 de 7 de junio de 2022
+Resolución Conjunta para la Digitalización del Archivo Histórico Municipal de
+San Germán
 
-Para enmendar el Artículo 8 de la Ley 40-1993, según enmendada, mejor conocida como “Ley para Reglamentar la Práctica de Fumar en Determinados Lugares Públicos y Privados”, a los fines de establecer que las orientaciones a ser brindadas a los empleados, sean provistas en coordinación con el Programa de Control de Tabaco o la Secretaría Auxiliar de Salud Ambiental del Departamento de Salud; y establecer que dichas orientaciones se llevarán a cabo, al menos, una vez cada dos (2) años y ampliar las posibilidades de la forma de brindar dichas orientaciones mediante charlas educativas, en modalidades como, seminarios web, videos, módulos cibernéticos, opúsculos educativos, entre otros, que puedan ser establecidos mediante reglamentación por el Departamento de Salud, y para otros fines relacionados.
+Resolución Conjunta Núm. 29 de 18 de julio de 2022
+
+Para ordenar al Instituto de Cultura Puertorriqueña y al Archivo General de Puerto Rico en
+coordinación con el Municipio de San Germán, a que identifiquen los sistemas y recursos
+necesarios para la digitalización del Archivo Histórico Municipal de San Germán; dicha
+disposición debe crear los mecanismos y medios de colaboración con la Universidad de
+Puerto Rico y otros centros de educación superior a los fines de identificar los recursos
+necesarios para el proceso de digitalización; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-La Ley 40-1993, según enmendada, fue un paso en la dirección correcta por parte del Gobierno del Estado Libre Asociado de Puerto Rico en el ámbito salubrista. Su propósito original de elevar la conciencia social sobre los riesgos que conlleva la práctica nociva de fumar ha probado estar cada vez más cerca. Sin embargo, es menester reconocer, que el progreso que se ha logrado tanto a nivel nacional como federal, no ha sido lo suficientemente rápido.
+El Archivo Histórico Municipal de San Germán es uno de los cinco archivos históricos
+municipales establecidos en Puerto Rico. En el 1973, el Archivo General de Puerto Rico inició un
+proyecto de rescate de toda la documentación municipal del Siglo XIX existente en nuestros
+pueblos, ya que estos documentos estaban en condiciones deplorables, custodiados en sótanos, y
+otros lugares no apropiados. En aquellos pueblos donde la documentación se mantenía en locales
+con controles de seguridad y accesible al público se permitió que las autoridades municipales
+custodiaran los mismos. De esta forma, retuvieron sus archivos los Municipios de San Germán,
+Ponce, Mayagüez, Vega Baja y Caguas.
 
-Más aun, así lo ha reconocido el Cirujano General de los Estados Unidos de América en su informe: “Las consecuencias del tabaquismo en la salud: 50 años de progreso, un informe de la Dirección General de Servicios de Salud, 2014”. En este, deja saber que “[m]ás de 20 millones de estadounidenses han muerto a causa del tabaquismo desde que se publicó la primera edición del Informe de la Dirección General de Servicios de Salud sobre el tabaquismo y la salud en 1964”[1]. Casi 2.5 millones de estos murieron de una enfermedad cardiaca o cáncer del pulmón causados por exposición al humo de segunda mano. Según el CDC[2] el humo de segunda mano ocurre cuando las personas que no fuman respiran el humo que exhalan los fumadores o el humo proveniente de la quema de productos de tabaco.
+El Archivo Histórico Municipal de San Germán (en adelante Archivo) estuvo hasta el año 1979
+localizado en la antigua Casa Alcaldía de dicho Municipio. El traslado de estos documentos
+históricos al anexo del Centro de Convenciones Santiago R. Palmer, resolvió el problema de
+hacinamiento, producido por la acumulación de documentos en las diferentes dependencias
+municipales. A partir de esa fecha San Germán y Puerto Rico cuentan con facilidades adecuadas
+para la valoración, selección, ordenación y divulgación del acervo histórico de la llamada “Ciudad
+de las Lomas” y la “Fundadora de Pueblos”.
 
-Se ha demostrado en repetidas ocasiones que el consumo de tabaco ha estado relacionado causalmente a enfermedades en casi todos los órganos de sus usuarios. Asimismo, la exposición al humo de segunda mano ha sido relacionada causalmente a varios tipos de cáncer, enfermedades respiratorias y cardiovasculares, y alteraciones al funcionamiento inmunitario.
+Este Archivo contiene documentación de gran importancia que ayuda a reconstruir la historia
+de una ciudad tan antigua como lo es San Germán y todos aquellos pueblos de la región que
+surgieron de ella. En el mismo se encuentran documentos de finales del siglo XVIII en adelante.
+Entre algunos de los documentos que se pueden encontrar están: Actas Municipales, libros de
+contabilidad, clasificada por temas, mapas, planos de la obra pública, entre otros. Es necesario
+crear conciencia de la importancia de conocer nuestra historia. No existe pueblo que siga con paso
+firme su senda, sin conocer el camino ya transitado. De otro modo, generaciones pudieran terminar
+en un circunvalar eterno, condenando a las generaciones por venir a los mismos errores. En ese
+sentido, la historia de San Germán, —conocido en un principio como Villa de la Nueva
+Salamanca— es la punta de lanza para muchos de nuestros municipios, y es imperioso conservarla
+y divulgarla.
 
-El informe Departamento de Salud y Servicios Humanos de los Estados Unidos establece que “se ha comprobado la eficacia de programas y políticas integrales de control del tabaquismo para controlar el consumo del tabaco”. Añade que “[s]e pueden obtener logros adicionales con el uso completo, obligatorio y sostenido de estas medidas”. Algunas de las medidas recomendadas para reducir la tasa de tabaquismo son: contrarrestar el mercadeo con campañas nacionales de gran impacto, ampliar las iniciativas de investigación de control y prevención del consumo del tabaco, y ampliar las medidas de protección de espacios cerrados sin humo. En un enfoque integral, estimamos necesario tomar las medidas necesarias para lograr que la población logre un mejoramiento en su salud.
+Por su parte, este Archivo es reconocido a nivel internacional por ser referencia oficial de la
+historia de Puerto Rico y también es parte del Censo de Archivos del Ministerio de Cultura y
+Deporte del Gobierno de España.
 
-A raíz de estos planteamientos y de una profunda preocupación por el bienestar general de la ciudadanía, esta Asamblea Legislativa propone enmendar el Artículo 8 de la Ley 40-1993, supra. Dicho Artículo establece que todo dueño, administrador o jefe de los lugares reglamentados por la referida Ley tendrán la obligación de orientar a sus empleados sobre el alcance y justificación de sus disposiciones mediante charlas educativas que podrán ser coordinadas con el Departamento de Salud. Aun así, no establece un término específico para su celebración, ni garantiza que la información provista en estas charlas sea una que lleve un mensaje eficiente sobre los peligros y los efectos que sirvieron como piedra angular para la instauración de esta Ley.
+Resolución Conjunta para la Digitalización del Archivo Histórico Municipal de San Germán [RC 29-2022]
 
-Dado que el ritmo actual del progreso en el control del tabaquismo no es suficientemente rápido, concluimos que es necesario hacer más. Entendiendo que este asunto es uno que reviste del alto interés para el Pueblo de Puerto Rico, considerando los efectos demostrados de esta práctica nociva, esta Asamblea Legislativa estima conveniente disponer que las orientaciones a ser brindadas a los empleados, sean provistas en coordinación con el Programa de Control de Tabaco o la Secretaría Auxiliar de Salud Ambiental del Departamento de Salud; y establecer que dichas charlas se llevarán a cabo, al menos, una vez cada dos (2) años.
+El Archivo es administrado y custodiado por el Gobierno Municipal de San Germán, con la
+debida autorización del Archivo General de Puerto Rico, adscrito al Instituto de Cultura
+Puertorriqueña. Actualmente, dentro las limitaciones tecnológicas que existen en el Archivo, el
+servicio que se da es de calidad y compromiso de salvaguardar el patrimonio histórico, pero se
+podría maximizar.
 
-DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
+Por esto, esta medida va dirigida a actualizar la documentación y digitalizar todos los archivos
+y bibliotecas, con el propósito de preservar los datos históricos y, además, facilitar el trabajo del
+investigador o investigadora que utilizan el Archivo. De igual forma, las facilidades físicas del
+Archivo necesitan ser restauradas y habilitadas para un centro de cómputos donde junto a la
+documentación física y digital, el investigador pueda aprovechar su visita y evaluar la información
+que requiere sin tener que ir a otro lugar a verificarla.
+
+Resuélvese por la Asamblea Legislativa de Puerto Rico:
