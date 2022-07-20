@@ -24,7 +24,8 @@ Ley Núm. 179 de 5 de Agosto de 2018
 Ley Núm. 183 de 5 de Agosto de 2018
 Ley Núm. 37 de 27 de Mayo de 2019
 Ley Núm. 116 de 1 de Agosto de 2019
-Ley Núm. 131 de 1 de Agosto de 2019)
+Ley Núm. 131 de 1 de Agosto de 2019
+Ley Núm. 67 de 20 de Julio de 2022)
 
 Para disponer la reestructuración del Departamento de Recreación y Deportes; establecer la
 política pública respecto a la recreación y los deportes; crear el Fondo Especial del
@@ -45,7 +46,6 @@ EXPOSICION DE MOTIVOS
 
 El crecimiento físico, mental, emocional y espiritual de un pueblo depende de muchos
 factores externos e internos de cada individuo. El Estado Libre Asociado de Puerto Rico tiene el
-
 deber y la autoridad de impulsar que los factores externos propendan a un fin común, el bienestar
 del pueblo. La importancia que tienen la recreación y los deportes para la vida de los Pueblos es
 apenas cuestionada a la altura del siglo 21. Según la Declaración Universal de Derechos Humanos
