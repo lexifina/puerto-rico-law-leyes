@@ -1,3 +1,5 @@
+<english>
+
 “Ley del Distrito del Centro de Convenciones de Puerto Rico”
 
 Ley Núm. 351 de 2 de septiembre de 2000, según enmendada
@@ -14,7 +16,8 @@ Ley Núm. 20 de 5 de mayo de 2013
 Ley Núm. 16 de 3 de enero de 2014
 Ley Núm. 157 de 13 de septiembre de 2014
 Ley Núm. 141 de 10 de julio de 2018
-Ley Núm. 53 de 26 de Octubre de 2021)
+Ley Núm. 53 de 26 de octubre de 2021
+Ley Núm. 67 de 20 de julio de 2022)
 
 Para establecer la “Ley del Distrito del Centro de Convenciones de Puerto Rico”; crear la
 Autoridad del Distrito del Centro de Convenciones de Puerto Rico; establecer sus
@@ -39,6 +42,7 @@ estimular considerablemente el desarrollo económico en industrias relacionadas 
 lo son las industrias de transportación, hoteles, restaurantes, recreación, diversión y
 establecimientos de ventas al detal. Al estimular dichas industrias de servicios se promoverá a su
 vez el desarrollo económico general del gobierno de Puerto Rico, se fomentará el desarrollo y la
+
 inversión privada y se proveerán nuevas y mejores oportunidades de empleo, proveyendo así
 beneficios importantes para el bienestar general de los puertorriqueños.
 
@@ -492,12 +496,19 @@ terceros a desarrollar, mejorar, operar y administrar las parcelas privadas dent
 acuerdo con cualquier plan maestro, criterios de diseño y condiciones y restricciones adoptadas e
 
 impuestas por la Autoridad. Asimismo, la Autoridad podrá otorgar contratos para utilizar, en
-beneficio de la rehabilitación, desarrollo, construcción o mantenimiento de instalaciones en la
-Ciudad Deportiva Roberto Clemente, y desembolsar, conforme a los términos y condiciones
+beneficio de la rehabilitación, desarrollo, construcción o mantenimiento de instalaciones en el
+Distrito Deportivo Roberto Clemente, y desembolsar, conforme a los términos y condiciones
 establecidos en tales contratos, todo o parte de los fondos que sean asignados por la Asamblea
 Legislativa a la Autoridad para esos fines, independientemente de que dichas instalaciones estén
-o no dentro del Distrito. Disponiéndose, además, que la Ciudad Deportiva Roberto Clemente será
-un proyecto de mejoramiento según definido en el Artículo 1.03 (o) de esta Ley.
+o no dentro del Distrito. De igual forma, la Autoridad será la encargada de la planificación y la
+organización del Distrito. Disponiéndose, además, que el Distrito Deportivo Roberto Clemente
+será un proyecto de mejoramiento según definido en el Artículo 1.03 (o) de esta Ley.
+
+Disponiéndose, que todo contrato y acuerdo que pretenda suscribir la Autoridad como parte
+de sus funciones y responsabilidades en el Distrito Deportivo Roberto Clemente, deberá estar
+aprobado y firmado por el Secretario del Departamento de Recreación y Deportes o cualquier otro
+funcionario autorizado dentro del Departamento. Ningún contrato o acuerdo en virtud de este
+inciso, será válido si no contiene la firma del Departamento de Recreación y Deportes.
 (u) Imponer y recaudar cargos por beneficio, e imponer y ejecutar el gravamen legal tácito que
 asegura el pago de los mismos, contra parcelas privadas para los propósitos de financiar, en todo
 o en parte, los costos de planificación, desarrollo, diseño, construcción, expansión, adquisición,
@@ -529,12 +540,12 @@ operación y mantenimiento dentro del Centro y el Distrito de un puerto libre, z
 comercio extranjero o áreas para el recibo de artículos de comercio del extranjero; acelerar y
 fomentar el comercio con el extranjero y el manejo, procesamiento y entrega de artículos al
 comercio extranjero libre del pago de impuestos de aduana; entrar en cualquier acuerdo requerido
+
 por tales departamentos o agencias con relación a dicho propósito, y hacer todas las cosas
 necesarias y apropiadas para llevar a cabo el establecimiento, operación y mantenimiento de dicha
 área, puerto o zona.
 (bb) Entrar en u otorgar contratos con terceros para el desempeño y ejecución de cualquiera de sus
 poderes, derechos y responsabilidades.
-
 (cc) Tener completo dominio e intervención sobre todas sus propiedades y actividades, incluyendo
 el poder de determinar el uso y la inversión de sus fondos, incluyendo los ingresos por impuestos
 sobre ocupación que se le asignen conforme a lo dispuesto en la Sección 2084 del Código de
@@ -574,6 +585,7 @@ Artículo 2.05. — Declaración de Utilidad Pública. (23 L.P.R.A. § 6415)
 
 A los fines y efectos provistos por esta Ley, todas las obras y proyectos que lleve a cabo la
 Autoridad y todos los bienes muebles e inmuebles, y todo derecho o interés en la propiedad de los
+
 mismos, necesarios para los fines enunciados, que se adquieran por el proceso de expropiación
 forzosa, se declaran de utilidad pública, y dichos bienes muebles o inmuebles y cualquier derecho
 o interés en los mismos podrán ser expropiados sin la previa declaración de utilidad pública
@@ -616,6 +628,7 @@ imposición, inscripción y administración de condiciones, y restricciones aseg
 cumplimiento con cualquier plan maestro y criterios de diseño adoptados por la Autoridad y que
 incluirán un procedimiento mediante el cual la Autoridad, o un comité nombrado por la Autoridad,
 revisará y aprobará la conformidad de todos los planos propuestos para mejoras en todas las
+
 parcelas privadas con dichas condiciones y restricciones, plan maestro y criterios de diseño. La
 Autoridad podrá imponer un cargo por dicha revisión.
 
@@ -661,7 +674,6 @@ impuesto por la Autoridad sobre Parcelas Privadas en proporción a los beneficio
 recibidas o por ser recibidas de los Proyectos de Mejoramiento, proyectos en Parcelas Privadas y
 el Centro, según sea aplicable. El procedimiento para establecer la cantidad de los Cargos por
 Beneficio a ser impuestos sobre cada Parcela Privada será establecido mediante Reglamento.
-
 (b) Usos. — El producto de la recaudación de los Cargos por Beneficios, o los Bonos garantizados
 por los Cargos por Beneficios, será utilizado solamente para financiar la operación y otros gastos
 de la Autoridad y la planificación, el desarrollo, construcción, operación, reparación, reemplazo,
@@ -695,6 +707,7 @@ y mejoras sobre Parcelas Privadas, o parte de las mismas que estén existentes;
 (3) La cantidad total a ser impuesta y cobrada en concepto de Cargos por Beneficio;
 (4) La cantidad de Cargos por Beneficio a ser impuesta sobre cada Parcela Privada dentro del
 Distrito; y
+
 (5) La descripción y costo de las mejoras en el Centro que serán construidas, reemplazadas o
 renovadas y de los gastos del Centro que serán financiados por los Cargos por Beneficio a ser
 impuestos.
@@ -707,7 +720,6 @@ vendido, arrendado, subarrendado o de otra manera transferido por la Autoridad c
 Privada, estará exenta del pago de Cargos por Beneficio. A menos que de otra manera se disponga
 en esta Ley, ningún propietario o arrendatario de una Parcela Privada estará exento del pago de
 Cargos por Beneficio por la renuncia al uso, o al beneficio recibido, o por el abandono de la Parcela
-
 Privada gravada, de los Proyectos de Mejoramiento, las mejoras sobre Parcelas Privadas o el
 Centro a ser financiadas por medio de dichos cargos.
 (d) Recaudo de los Cargos por Beneficio — Al adoptarse el presupuesto anual o, cualquier
@@ -740,6 +752,7 @@ arrendatario deposite en el Tribunal, para beneficio de la Autoridad, todas las 
 productos recibidos por dicho arrendatario con relación a la Parcela Privada, hasta que los Cargos
 por Beneficio morosos y cualquier penalidad, cargos por pago tardío o intereses sobre los mismos
 se hayan satisfecho totalmente.
+
 (e) Gravamen Legal Tácito — Los Cargos por Beneficio impuestos sobre Parcelas Privadas
 conforme a las disposiciones de esta Ley constituirán un gravamen legal tácito sobre dichas
 Parcelas Privadas, que tendrá prioridad sobre cualquier otro gravamen sobre dicha propiedad
@@ -784,6 +797,7 @@ por ley); denominaciones; formas; series; privilegios de conversión; manera de 
 medio, fuente y lugar de repago; garantías; términos de redención, con o sin primas; aceleración;
 reemplazo de bonos mutilados, destruidos, robados o perdidos; manera y términos de
 autenticación; y todas las otras condiciones y acuerdos que la Autoridad crea conveniente en
+
 relación con la emisión de los bonos. Los bonos podrán ser vendidos en venta pública o privada
 por aquel precio o precios que la Autoridad determine. No obstante la forma y tenor de ellos, y en
 la ausencia de una disposición en la faz del bono indicando que el bono no es negociable, todos
@@ -796,7 +810,6 @@ cualquier o todos los oficiales cuyas firmas o firmas por facsímil aparezcan en
 cesado sus funciones como oficiales de la Autoridad. La validez de la autorización y la emisión de
 los bonos no dependerá en o no se afectará de manera alguna por ningún procedimiento
 relacionado al proyecto para el cual los bonos fueran emitidos, o por cualquier contrato otorgado
-
 con relación a dicho proyecto. Cualquier resolución autorizando los bonos podrá proveer que
 cualquiera de dichos bonos puede tener una mención al efecto de que fue emitido conforme a las
 disposiciones de este Capítulo, y cualquier bono que contenga dicha mención se considerará
@@ -830,6 +843,7 @@ propiedades de la Autoridad o de proyectos en parcelas privadas financiados bajo
 y la reglamentación y disposición de ellos;
 (4) sobre las limitaciones de los propósitos para los cuales podrá usarse el producto de la venta
 de cualquier emisión de bonos;
+
 (5) sobre las limitaciones en cuanto a la emisión de bonos adicionales;
 (6) con relación al procedimiento por el cual los términos de cualquier resolución que autorice
 la emisión de bonos, cualquier contrato de fideicomiso o cualquier otro contrato con los
@@ -842,7 +856,6 @@ o fondos de la Autoridad, presentes o futuros;
 deberán o podrán ser declarados vencidos y pagaderos antes de su fecha de vencimiento, y con
 relación a los términos y las condiciones bajo las cuales dicha declaración y sus consecuencias
 podrán ser renunciadas;
-
 (9) sobre los derechos, remedios, responsabilidades, poderes y obligaciones que surjan por el
 incumplimiento por la Autoridad de cualquiera de sus acuerdos, condiciones u obligaciones;
 (10) sobre conferir en uno o más fideicomisos el derecho de hacer cumplir cualquier acuerdo
@@ -877,6 +890,7 @@ final y conclusiva:
 
 (a) El deudor, junto con su fiador, si alguno, de un proyecto o mejoras propuestas bajo este
 Artículo, serán financieramente responsables, totalmente capaces y dispuestos a cumplir sus
+
 obligaciones bajo la propuesta emisión de bonos del Distrito, incluyendo la obligación de hacer
 pagos en las cantidades y en las fechas requeridas, operar, reparar y mantener el proyecto o
 mejoras por cuenta propia, pagar los costos incurridos por la Autoridad con relación al proyecto
@@ -890,7 +904,6 @@ torno al proyecto o mejoras.
 
 Al aprobar la Autoridad la emisión de bonos para el financiamiento de un proyecto o
 mejoras conforme a este Artículo, la Autoridad adoptará una resolución a tal efecto que cumplirá
-
 con todas las demás disposiciones de esta Ley, conteniendo aquellos otros términos y condiciones
 que se autoricen en este Capítulo. Todas las emisiones de bonos bajo este Artículo estarán sujetas
 y serán hechas conforme a las demás secciones contenidas en este Capítulo.
@@ -923,6 +936,7 @@ Artículo 5.05. — Bonos de Reembolso. (23 L.P.R.A. § 6445)
 Se autoriza a la Autoridad a emitir bonos de reembolso con el propósito de reembolsar
 aquellos bonos que estén vigentes y pendientes de pago en ese momento o para reembolsar
 cualquier obligación vigente emitida para los propósitos de la Autoridad. Los bonos de reembolso
+
 podrán ser vendidos o intercambiados por bonos vigentes emitidos bajo esta Ley y por otras
 obligaciones vigentes, de ser vendidos, el producto de dicha venta podrá destinarse, además de a
 cualquier propósito autorizado, a la compra, redención, pago o revocación de dichos bonos u
@@ -968,6 +982,7 @@ L.P.R.A. § 6450)
 
 El Gobierno del Estado Libre Asociado de Puerto Rico se compromete y acuerda con los
 tenedores de cualesquiera bonos emitidos bajo esta Ley y con las personas o entidades que
+
 contraten con la Autoridad de acuerdo a las disposiciones de esta Ley, que no limitará ni alterará
 los derechos aquí conferidos a la Autoridad hasta que dichos bonos y el interés sobre ellos queden
 totalmente pagados y dichos contratos sean totalmente cumplidos y honrados por parte de la
@@ -1012,6 +1027,7 @@ general del pueblo de Puerto Rico, la industria de hospitalidad de Puerto Rico, 
 Asociado de Puerto Rico, y el ejercicio de las facultades y los derechos conferidos bajo esta Ley
 constituyen el desempeño de funciones esenciales de gobierno. Por lo tanto, la Autoridad estará
 exenta del pago de todos los impuestos, arbitrios, permisos, aranceles, tarifas, costos y/o
+
 contribuciones sobre la propiedad mueble e inmueble impuestas por el Estado Libre Asociado de
 Puerto Rico o sus municipios sobre las propiedades de la Autoridad que no hayan sido vendidas,
 arrendadas o de otra manera traspasadas a terceros como parcelas privadas conforme a esta Ley,
@@ -1021,37 +1037,38 @@ del Código de Rentas Internas de Puerto Rico de 1994 [Nota: Sustituido por el S
 y materiales de construcción a ser destinados o a ser utilizados en proyectos de la Autoridad. A
 dichos efectos, se dispone de manera expresa, que las disposiciones de la Sección 2004-A del
 Subtítulo B del Código de Rentas Internas de Puerto Rico de 1994 [Nota: Sustituida por la Sección
-
 3010.04 Ley 1-2011, según enmendada, “Código de Rentas Internas de Puerto Rico de 2011”] no serán de
 aplicabilidad a la Autoridad o a cualquier entidad o instrumentalidad sucesora de ésta. También
 estará totalmente exenta la Autoridad o su sucesora de toda contribución sobre ingreso derivado
 de cualquier actividad o empresa de la Autoridad, y de las patentes municipales impuestas
 conforme a la Ley 113 de 10 de Julio de 1974, según enmendada (21 L.P.R.A. § 651 et seq.) ,
-conocida como “Ley de Patentes Municipales”. Además, la Autoridad o su sucesora y sus
-contratistas y subcontratistas estarán totalmente exentos de los arbitrios municipales sobre la
-construcción, impuestos por cualquier ordenanza municipal, conforme a la Ley Núm. 81 de 30 de
-Agosto de 1991, según enmendada, conocida como “Ley de Municipios Autónomos del Estado
-Libre Asociado de Puerto Rico de 1991”. La Autoridad también estará exenta del pago de toda
-clase de cargos, sellos de rentas internas y comprobantes, costos o impuestos requeridos por ley
-para el enjuiciamiento de procesos judiciales, la emisión de certificaciones en todas la oficinas y
-dependencias del Estado Libre Asociado de Puerto Rico, y el otorgamiento de documentos
-públicos o privados del Estado Libre Asociado de Puerto Rico. Los contratistas o subcontratistas
-que realicen trabajos para la Autoridad, determinarán su volumen de negocios para propósitos de
-las patentes municipales, descontando los pagos que vengan obligados a realizar a subcontratistas
-bajo el contrato primario con la Autoridad. Los subcontratistas que a su vez utilicen otros
-subcontratistas dentro del mismo proyecto, descontarán también esos pagos de la determinación
-de su volumen de negocio. Un contratista o subcontratista podrá descontar los pagos descritos en
-las oraciones anteriores de sus respectivos volúmenes de negocios solamente si dicho contratista
-o subcontratista certifica al Director Ejecutivo que no incluyó en el contrato firmado para las obras
-o servicios a ser prestados una partida equivalente a la patente municipal resultante del volumen
-de negocio descontado de acuerdo con este Artículo. Todo contratista y subcontratista que realice
-trabajos para la Autoridad radicará copia de todo contrato relacionado con dichos trabajos, dentro
-de los diez (10) días calendario de su otorgación, en el municipio o municipios donde dichos
-trabajos serán realizados y proveerá el nombre, dirección física y postal y numero patronal de todo
-subcontratista. El Director Ejecutivo dispondrá por reglamento: los requisitos y procedimientos
-para determinar si el contrato firmado cumple con las disposiciones de este Artículo, incluyendo
-la radicación de copia del mismo en el municipio o municipios correspondientes; y las penalidades
-por incumplimiento con las disposiciones de este Artículo.
+conocida como “Ley de Patentes Municipales”. [Nota: Derogada y sustituida por la Ley 107-2020, “Código
+Municipal de Puerto Rico”] Además, la Autoridad o su sucesora y sus contratistas y subcontratistas
+estarán totalmente exentos de los arbitrios municipales sobre la construcción, impuestos por
+cualquier ordenanza municipal, conforme a la Ley Núm. 81 de 30 de Agosto de 1991, según
+enmendada, conocida como “Ley de Municipios Autónomos del Estado Libre Asociado de Puerto
+Rico de 1991” [Nota: Derogada y sustituida por la Ley 107-2020, “Código Municipal de Puerto Rico”]. La
+Autoridad también estará exenta del pago de toda clase de cargos, sellos de rentas internas y
+comprobantes, costos o impuestos requeridos por ley para el enjuiciamiento de procesos judiciales,
+la emisión de certificaciones en todas la oficinas y dependencias del Estado Libre Asociado de
+Puerto Rico, y el otorgamiento de documentos públicos o privados del Estado Libre Asociado de
+Puerto Rico. Los contratistas o subcontratistas que realicen trabajos para la Autoridad,
+determinarán su volumen de negocios para propósitos de las patentes municipales, descontando
+los pagos que vengan obligados a realizar a subcontratistas bajo el contrato primario con la
+Autoridad. Los subcontratistas que a su vez utilicen otros subcontratistas dentro del mismo
+proyecto, descontarán también esos pagos de la determinación de su volumen de negocio. Un
+contratista o subcontratista podrá descontar los pagos descritos en las oraciones anteriores de sus
+respectivos volúmenes de negocios solamente si dicho contratista o subcontratista certifica al
+Director Ejecutivo que no incluyó en el contrato firmado para las obras o servicios a ser prestados
+una partida equivalente a la patente municipal resultante del volumen de negocio descontado de
+acuerdo con este Artículo. Todo contratista y subcontratista que realice trabajos para la Autoridad
+radicará copia de todo contrato relacionado con dichos trabajos, dentro de los diez (10) días
+calendario de su otorgación, en el municipio o municipios donde dichos trabajos serán realizados
+y proveerá el nombre, dirección física y postal y numero patronal de todo subcontratista. El
+Director Ejecutivo dispondrá por reglamento: los requisitos y procedimientos para determinar si
+el contrato firmado cumple con las disposiciones de este Artículo, incluyendo la radicación de
+copia del mismo en el municipio o municipios correspondientes; y las penalidades por
+incumplimiento con las disposiciones de este Artículo.
 
 Artículo 6.02. — Exención Contributiva de Parcelas Privadas. (23 L.P.R.A. § 6462)
 
@@ -1098,6 +1115,7 @@ con los artículos contemplados en el inciso (a) anterior, más allá de la cant
 dispuesta en el inciso (d) de este Artículo.
 (d) Reglamentos — La Autoridad y el Departamento de Hacienda establecerán, mediante
 reglamento aprobado conjuntamente, todos los procedimientos que consideren necesarios y
+
 convenientes para una adecuada fiscalización de la entrada, custodia y salida de los artículos
 contemplados en el inciso (a) anterior en las áreas del Centro y el Distrito que mediante dicho
 reglamento se autoricen a esos fines. Dicho reglamento incluirá, sin que se entienda como una
@@ -1107,7 +1125,6 @@ limitación, los siguientes aspectos:
 podrán introducir los artículos contemplados en el inciso (a) anterior;
 (2) destaque de personal del Departamento de Hacienda en las áreas autorizadas del Centro y
 el Distrito;
-
 (3) notificación a los dueños de los artículos contemplados en el inciso (a) anterior, y al público
 que asista a las áreas autorizadas del Centro o el Distrito de las normas y penalidades aplicables
 a la venta o transferencia de dichos artículos en dichas áreas;
@@ -1145,6 +1162,7 @@ Artículo 6.06. — Contenidos de Escrituras o Contratos. (23 L.P.R.A. § 6466)
 Cada contrato, contrato de arrendamiento, escritura de compraventa, transferencia o cesión
 de cualquier porción de la propiedad dentro del Distrito establecerá explícitamente que el
 comprador, arrendatario, cesionario o donatario está consciente de, conoce y cumplirá plenamente
+
 con las disposiciones de esta Ley, los criterios de los cargos por beneficio a ser impuestos,
 cualquier plan maestro y criterios de diseño adoptados o por ser adoptados por la Autoridad, y
 todas las condiciones y restricciones impuestas sobre el Distrito por la Autoridad. Dicha
@@ -1244,7 +1262,6 @@ Artículo 6.13. — Penalidades. (23 L.P.R.A. § 6473)
 Cualquier violación a las disposiciones contenidas en las reglas, reglamentaciones o
 determinaciones administrativas promulgadas por la Autoridad bajo esta Ley, relacionada con la
 seguridad del Distrito o del Centro, constituirá un delito menos grave castigable con multa no
-
 mayor de mil dólares ($1,000), o por pena de cárcel por un término no mayor de seis (6) mesas, o
 por ambas penas, a discreción del tribunal.
 
@@ -1286,13 +1303,13 @@ Industriales, Turísticas, Educativas, Médicas y de Control Ambiental, una enti
 corporación pública e instrumentalidad del Estado Libre Asociado de Puerto Rico,
 debidamente constituida mediante la Ley Núm. 121 aprobada por la Asamblea Legislativa del
 Estado Libre Asociado el 27 de junio de 1977, según enmendada.
+
 (2) “Autoridad” — significará la Autoridad del Distrito del Centro de Convenciones de Puerto
 Rico, una corporación pública e instrumentalidad gubernamental del Estado Libre Asociado
 de Puerto Rico, creada por virtud de la Ley Núm. 351, aprobada por la Asamblea Legislativa
 del Estado Libre Asociado el 2 de septiembre de 2000, según enmendada, o cualquier
 corporación subsidiaria de la Autoridad creada con el fin de cumplir con los propósitos aquí
 contemplados para la Autoridad.
-
 (3) “Banco” — significará el Banco Gubernamental de Fomento para Puerto Rico.
 (4) “Bonos” — significará los bonos, pagarés u otras obligaciones de la Autoridad del Distrito
 del Centro de Convenciones de Puerto Rico o de la Corporación emitidos para financiar el
@@ -1331,12 +1348,12 @@ fiscales, comenzando en el Año Fiscal 2005-2006. Para este propósito, el Direc
 Oficina de Gerencia y Presupuesto incluirá en cada uno de los presupuestos operacionales del
 Estado Libre Asociado de Puerto Rico sometido anualmente por el Gobernador(a) de Puerto
 Rico a la Asamblea Legislativa, las cantidades necesarias para cumplir con el pago anual del
+
 principal y los intereses de las Obligaciones y para pagar las otras obligaciones de pago,
 durante los próximos treinta (30) años fiscales, comenzando en el Año Fiscal 2005-2006 y
 terminando en el año fiscal 2035-2036. Las asignaciones presupuestarias autorizadas por esta
 Ley se usarán exclusivamente para el pago del principal y los intereses de las obligaciones y
 para pagar las otras obligaciones de pago, y para cualquier otro gasto relacionado, y no se
-
 usarán para ningún otro propósito, ni estarán sujetas a reclamaciones por parte de otros
 acreedores del Deudor.
 
@@ -1379,19 +1396,19 @@ aprobación.
 
 Tabla de Contenido
 
-Exposición de Motivos
+Exposición de Motivos……………………………………………………………………………
 
-Capítulo I. — Disposiciones Generales
+Capítulo I. — Disposiciones Generales…………………………………………………..
 
-Capítulo II. — Junta de Gobierno; Facultades y Deberes
+Capítulo II. — Junta de Gobierno; Facultades y Deberes…………………………………
 
-Capítulo III. — Desarrollo y Administración del Centro y del Distrito
+Capítulo III. — Desarrollo y Administración del Centro y del Distrito…………………….
 
-Capítulo IV. — Cargos por Beneficios
+Capítulo IV. — Cargos por Beneficios………………………………………………………
 
-Capítulo V. — Emisión de Bonos
+Capítulo V. — Emisión de Bonos…………………………………………………………..
 
-Capítulo VI. — Disposiciones Miscelaneas
+Capítulo VI. — Disposiciones Miscelaneas…………………………………………………
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley del Distrito del Centro de Convenciones de
 Puerto Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
