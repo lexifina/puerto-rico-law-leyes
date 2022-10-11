@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 84 de 11 de octubre de 2022
+
+Para enmendar el Artículo 3 de la Ley Núm. 9 de 24 de julio de 1952, según enmendada; adicionar un nuevo inciso (C) y renumerar los actuales incisos (C), (D) y (E) como los incisos (D), (E) y ( F ) al Artículo 8 de la Ley 197-2002, conocida como “Ley del Proceso de la Transición del Gobierno”, a los fines de establecer la participación de la Oficina del Contralor(a) de Puerto Rico en los procesos de transición de administración gubernamental del Estado Libre Asociado de Puerto Rico, en virtud del Artículo III, Sección 22 de la Constitución del Estado Libre Asociado.
+
+EXPOSICIÓN DE MOTIVOS
+
+El Artículo III, Sección 22 de la Constitución del Estado Libre Asociado de Puerto Rico crea la figura del Contralor con el siguiente mandato: "...[e]l Contralor fiscalizará todos los ingresos, cuentas y desembolsos del Estado, de sus agencias e instrumentalidades y de los municipios, para determinar si se han hecho de acuerdo con la ley." Por otro lado, el Artículo 3 de la Ley Número 9 de 24 de julio de 1952, determina que "[e]l Contralor tendrá las funciones que se le asignan en el Art. III, sec. 22, de la Constitución del Estado Libre Asociado de Puerto Rico, y las ejercerá tanto con respecto a las cuentas, los fondos, los ingresos, los desembolsos y las propiedades del Gobierno como a los que se tuvieren en fideicomiso…”.
+
+Como cuestión de hecho, las transiciones gubernamentales son uno de los procesos más neurálgicos que existen en nuestro sistema democrático, pues facilita la continuidad de la gestión gubernamental y permite al gobierno entrante obtener la información necesaria para asumir responsablemente la obligación de continuar brindando ininterrumpidamente los servicios públicos. A pesar de la claridad del ordenamiento sobre la responsabilidad de realizar un proceso de transición amplio y ordenado, ello no ha evitado la renuencia de participar o de colaborar de algunos actores. No obstante, un proceso de transición amplio y colaborativo permite fundamentar muchos de los señalamientos de mala administración y/o corrupción gubernamental.
+
+Debido a las funciones de alto interés público que la Constitución y la ley le brindan a la Oficina del Contralor(a), es importante que dicho funcionario se encuentre presente en todas las etapas de los procesos de transición para ir auscultando los ingresos, cuentas, desembolsos y todo tipo de transacciones de la administración saliente que salgan a relucir en el proceso de transición. De esta forma, la Oficina del Contralor(a) puede ir investigando y procesando aquellas acciones u omisiones que no vayan de acorde a la ley, que permitan un mejor ejercicio gerencial y evitaría dilaciones innecesarias en la investigación de estos casos.
+
+Es necesario destacar, que con el propósito de regular los procesos de transición del Gobierno de Puerto Rico luego de una Elección General, se aprobó la Ley 197-2002, según enmendada, conocida como “Ley para Regular el Proceso de Transición del Gobierno de Puerto Rico. El propósito de esta Ley es que se garantice una transición ordenada y eficiente entre la administración entrante y la saliente. Para ser consistente con el propósito de esta Ley, es necesario también enmendar la Ley 197-2002 para incluir al Contralor(a) o su representante autorizado en la composición de los comités de transición que se creen.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
