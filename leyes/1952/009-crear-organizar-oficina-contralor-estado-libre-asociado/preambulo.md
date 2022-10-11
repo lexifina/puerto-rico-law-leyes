@@ -1,7 +1,6 @@
 # Título y exposición de motivos
 
-Ley para Crear y Organizar la Oficina del Contralor del Estado Libre Asociado
-de Puerto Rico
+Ley de la Oficina del Contralor del Estado Libre Asociado de Puerto Rico
 
 Ley Núm. 9 de 24 de Julio de 1952, según enmendada
 
@@ -17,7 +16,9 @@ Ley Núm. 19 de 24 de Febrero de 2010
 Ley Núm. 275 de 24 de Diciembre de 2011
 
 Ley Núm. 58 de 19 de Marzo de 2012
-Ley Núm. 243 de 24 de Diciembre de 2015)
+Ley Núm. 243 de 24 de Diciembre de 2015
+
+Ley Núm. 84 de 11 de Octubre de 2022)
 
 Para crear y organizar la Oficina del Contralor de Puerto Rico y derogar la Ley Núm. 10 de 8
 de Abril de 1946, la Ley Núm. 347 de 12 de Mayo de 1947 y el Artículo 81 de la Ley Núm.
