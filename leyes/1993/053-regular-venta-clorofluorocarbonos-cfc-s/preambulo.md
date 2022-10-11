@@ -5,15 +5,17 @@ Ley para Regular la Venta de Clorofluorocarbonos (CFC’S)
 Ley Núm. 53 de 5 de agosto de 1993, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 237 de 9 de noviembre de 2018)
+Ley Núm. 237 de 9 de noviembre de 2018
+Ley Núm. 86 de 11 de octubre de 2022)
 
-Para ordenar a la Junta de Calidad Ambiental que establezca reglamentación dirigida a limitar
-la venta de clorofluorocarbonos (CFC'S) a los Técnicos de Refrigeración y Aire
-Acondicionado de Puerto Rico debidamente reglamentados y colegiados de conformidad
-con la Ley Núm. 36 de 20 de mayo de 1970, según enmendada; y disponer que la
-instalación y reparación de los sistemas de refrigeración y aire acondicionado de unidades
-móviles e industriales que requieran clorofluorocarbonos (CFC'S) sean realizados por
-dichos Técnicos de Refrigeración y Aire Acondicionado.
+Para ordenar a la Junta de Calidad Ambiental [Nota: Sustituida por el Departamento de Asuntos del
+Consumidor DACO, Ley 86-2022] que establezca reglamentación dirigida a limitar la venta de
+clorofluorocarbonos (CFC'S) a los Técnicos de Refrigeración y Aire Acondicionado de
+Puerto Rico debidamente reglamentados y colegiados de conformidad con la Ley Núm. 36
+de 20 de mayo de 1970, según enmendada; y disponer que la instalación y reparación de
+los sistemas de refrigeración y aire acondicionado de unidades móviles e industriales que
+requieran clorofluorocarbonos (CFC'S) sean realizados por dichos Técnicos de
+Refrigeración y Aire Acondicionado.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -59,24 +61,3 @@ técnicos de refrigeración y aire acondicionado en protección del interés pú
 medioambiente al reducir el deterioro continuo de la capa de ozono.
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
-
-Artículo . — (12 L.P.R.A. § 1330)
-
-A los efectos de esta Ley, los siguientes términos tendrán el significado que a continuación se
-expresa:
-1) Junta de Calidad Ambiental - Significa la entidad gubernamental delegada para la
-implantación de la política pública en protección del medioambiente de Puerto Rico e islas dentro
-de su Jurisdicción.
-2) Refrigerantes - Significa cualquier compuesto químico que contenga clorofluorocarbonos
-(CFC'S), hidrofluorocarbonos, halógenos, tetraclorocarbonos, diclorodifluorometano,
-triclorofluorometano, monocloropentafluorometano y cualesquiera otra substancia, compuesto
-químico u orgánico de cualesquiera naturaleza o marca que tenga un efecto reductor de la capa de
-ozono.
-3) Técnico de Refrigeración y Aire Acondicionado - Significa toda persona autorizada a ejercer
-la profesión de Técnico de Refrigeración y Aire Acondicionado en el Estado Libre Asociado de
-Puerto Rico, de conformidad con la Ley Núm. 36 de 20 de mayo de 1970, según enmendada, y
-que esté colegiada con sus cuotas al día.
-4) Departamento de Asuntos al Consumidor (DACO) - significa la entidad gubernamental
-delegada para vindicar e implantar los derechos del consumidor, frenar las tendencias
-inflacionarias; así como el establecimiento y fiscalización de un control de precios sobre los
-artículos y servicios de uso y consumo.
