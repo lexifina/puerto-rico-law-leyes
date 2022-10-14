@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+(P. del S. 150)
+(Conferencia)
+
+LEY
+
+Para enmendar el inciso (b) y añadir un inciso (k) a la Sección 3, del Artículo VI, de la Ley 72-1993, según enmendada, conocida como “Ley de la Administración de Seguros de Salud de Puerto Rico”, a los fines de incluir como beneficiarios del Plan de Salud del Gobierno a los policías estatales y municipales, retirados y activos, sus cónyuges e hijos; fijar su aportación; autorizar a la ASES a promulgar aquellos reglamentos que estime pertinentes, en cuanto a cubiertas y beneficios, criterios de elegibilidad y el pago de primas; disponer que sea opcional para los policías municipales acogerse al Plan de Salud del Gobierno y de optar por acogerse al mismo la aportación patronal vaya a ASES; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+Los empleados de la Policía de Puerto Rico y los Policías Municipales son servidores públicos que diariamente arriesgan su vida para garantizar la seguridad de los puertorriqueños. Públicamente se han discutido las vicisitudes que los policías, tanto activos como retirados, enfrentan para acceder a servicios de salud. Esta lamentable situación se repite tanto para los agentes del Negociado de la Policía de Puerto Rico, como para los adscritos a la Policía Municipal. Conforme a esas necesidades, diferentes administraciones gubernamentales, han tomado medidas dirigidas a brindar mayores y mejores beneficios de salud a estos servidores públicos.
+
+La Ley 72-1993, según enmendada, conocida como “Ley de la Administración de Seguros de Salud de Puerto Rico”, establece que todos los residentes de Puerto Rico podrán ser beneficiarios del Plan de Salud, siempre y cuando cumplan con ciertos requisitos. En la Sección 3, inciso (b), se incluye a los miembros de la Policía de Puerto Rico, sus cónyuges e hijos, conforme a lo dispuesto en la Ley 20-2017, según enmendada, mejor conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”. No obstante, los policías retirados no están contemplados en esta Ley, como beneficiarios del Plan de Salud. Gran parte de estos hombres y mujeres que brindaron una vida de servicio al país, hoy día carecen de un plan médico, debido a que no poseen los recursos económicos para cubrirlo.
+
+Ciertamente, el Gobierno del Estado Libre Asociado de Puerto Rico enfrenta una crisis fiscal, la cual ha impactado a todos los ciudadanos directamente. La Policía de Puerto Rico y la Policía Municipal no cotizan para el Seguro Social, lo que incide en ingresos económicos más inestables luego de su retiro. La situación económica que enfrentan ambos cuerpos policiacos es una precaria que les impide contar con ingresos suficientes para adquirir un plan de seguro de salud. Ante esta situación entendemos necesario que la Asamblea Legislativa provea la alternativa para que los oficiales retirados y activos, tanto del cuerpo de la Policía como de la Policía Municipal; para que tengan la opción de beneficiarse del Plan de Salud del Gobierno. No debemos limitar el acceso a la salud de quienes dieron todo por Puerto Rico.
+
+Entendemos meritorio reconocer y agradecer a estos servidores públicos por su trabajo y sacrificio durante sus años de servicio. Esta Asamblea Legislativa tiene el compromiso de otorgar y defender los beneficios que promuevan una mejor calidad de vida de quienes por muchos años velaron por la seguridad y calidad de la nuestra. Así las cosas, es necesario brindarles esta alternativa a nuestros Policías retirados y activos, sus cónyuges e hijos. De esta manera hacemos justicia a esta población que tanto bien hizo al país y que hoy no cuentan con un plan médico que les permita cuidar adecuadamente de su salud. El Gobierno del Estado Libre Asociado de Puerto Rico, debe velar por que se les ofrezcan servicios de salud de la más alta calidad y sin barreras de clase alguna.
+
+Por lo tanto, este proyecto persigue enmendar la Ley de la Administración de Seguros de Salud de Puerto Rico, a los fines de incluir, entre los beneficiarios de dicha cubierta, a todos los miembros del Negociado de la Policía de Puerto Rico, así como los Policías Municipales (activos y retirados) para que tengan la alternativa de escoger el Plan de Salud del Gobierno; y que según sea el caso, la aportación patronal sea enviada directamente a la Administración de Servicios de Salud (ASES).
+
+Conforme a los fundamentos antes expuestos, esta Asamblea Legislativa estima procedente e indispensable reciprocar los años de servicio y dedicación de los agentes tanto de la policía estatal, como la municipal retirados, así como quienes diariamente velan por la seguridad de nuestros ciudadanos.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
