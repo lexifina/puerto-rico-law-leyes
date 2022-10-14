@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 92 de 14 de octubre de 2022
+
+Para enmendar el Artículo 4 de la Ley 15-2017, según enmendada, conocida como “Ley del Inspector General de Puerto Rico”, y enmendar el Artículo 2.006 de la Ley 107-2020, según enmendada, conocida como el “Código Municipal de Puerto Rico”, a los fines de brindar mayor autonomía a la figura del Auditor Interno de las entidades excluidas de la jurisdicción de dicha ley; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Mediante la Ley 15-2017, según enmendada, conocida como “Ley del Inspector General de Puerto Rico”, se transfirió a la Oficina del Inspector General de Puerto Rico el poder de realizar auditorías fiscales, gerenciales y operacionales del Gobierno del Estado Libre Asociado de Puerto Rico. Sin embargo, por virtud de esa ley y enmiendas subsiguientes, se determinó excluir ciertas entidades gubernamentales de la jurisdicción de la Oficina recién creada.
+
+Como resultado, ciertas entidades como las Ramas Legislativas y Judicial, los municipios, la Universidad de Puerto Rico, la Oficina de Gerencia y Presupuesto, la Oficina de Ética Gubernamental, la Corporación del Proyecto ENLACE del Caño Martín Peña y la Compañía para el Desarrollo Integral de la Península de Cantera, deberán realizar la función de auditoría interna de sus operaciones y transacciones con personal designado por cada una de estas entidades. Sin embargo, desafortunadamente, el ordenamiento jurídico no impide que la persona designada para realizar la función de Auditor Interno sea un funcionario de confianza designado por el jefe de la entidad excluida de la aplicación de la Ley 15-2017, y, como tal, sujeto a su juicio exclusivo sobre la permanencia o remoción de este en el cargo.
+
+Ante esto, esta Asamblea Legislativa ha concluido que existe un enorme riesgo al permitir que la misma persona que supervisa y monitorea las transacciones y determinaciones gerenciales de un ejecutivo esté simultáneamente sujeta a la determinación de libre remoción por parte de la entidad supervisada. A modo de comparación, la figura del Contralor de Puerto Rico, nombrada por la Rama Ejecutiva y confirmada por la Rama Legislativa, no está sujeta a la libre y caprichosa remoción por parte de ninguna de las entidades que audita en ausencia de una votación con mayoría extraordinaria de dos terceras partes de los miembros de cada cámara legislativa. Véase Const. E.L.A., Art. II, Sec. 21. Por ello, los creadores de la Constitución del Estado Libre Asociado determinaron que la figura del Contralor de Puerto Rico no fuera una unidad administrativa de la Rama Ejecutiva. Véase Const. E.L.A., Art. II, Sec. 21.
+
+Mediante la presente Ley, se establece una prohibición expresa para que la persona que ocupe la posición o cumpla con las funciones de Auditor Interno de una entidad excluida de la aplicación de la Ley 15-2017, sea un empleado de confianza o rinda sus servicios por medio del mecanismo de contratación gubernamental, excepto la Rama Legislativa y la Rama Judicial. Nótese que el objetivo de esta Ley es ampliar el marco de confiabilidad pública sobre aquellas entidades a quienes corresponde supervisar y auditar las transacciones fiscales y gerenciales gubernamentales. Así, se busca reducir el riesgo de que las determinaciones de un Auditor Interno respondan a temores sobre su permanencia en el cargo que ocupa.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
