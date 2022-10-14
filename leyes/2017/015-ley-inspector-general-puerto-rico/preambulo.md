@@ -9,7 +9,10 @@ Ley Núm. 1 de 3 de enero de 2018
 
 Ley Núm. 125 de 10 de julio de 2018
 Ley Núm. 203 de 5 de agosto de 2018
-Ley Núm. 70 de 19 de julio de 2019)
+Ley Núm. 70 de 19 de julio de 2019
+
+Ley Núm. 38 de 9 de abril de 2020
+Ley Núm. 92 de 14 de octubre de 2022)
 
 Para declarar la política pública sobre la integridad y eficiencia gubernamental; crear la Oficina
 del Inspector General de Puerto Rico; disponer su propósito, organización, funciones y
@@ -44,10 +47,10 @@ prevenir el fraude.
 
 En Puerto Rico, esta función la llevan a cabo las oficinas de auditoría interna existentes en los
 organismos gubernamentales y la Oficina del Contralor, entre otras entidades. Sin embargo, el
+
 personal que labora en estas oficinas de auditoría interna es nombrado y le responde directamente
 al jefe de la entidad gubernamental. Esto propicia la falta de independencia de criterio y de
 acciones al momento de realizar investigaciones y estudios con el objetivo de evaluar la
-
 efectividad, eficiencia y economía de los programas, actividades y proyectos desarrollados por los
 organismos del Gobierno. La situación tiende a complicarse en aquellos casos donde existen
 hallazgos y señalamientos que pueden afectar el desempeño del titular del organismo concernido.
@@ -93,13 +96,13 @@ servía al Pueblo de Puerto Rico de salvaguarda para evitar el desembolso irresp
 fondos públicos y de la propiedad pública, y la corrupción. Estas actuaciones y falta de controles
 adecuados tuvieron como resultado un palpable aumento en la corrupción pública. En el Plan para
 Puerto Rico, se plasmó la promesa de reactivar esta Oficina para auditar debidamente las agencias
+
 de la Rama Ejecutiva. Es nuestro compromiso y nuestra política pública atajar la corrupción
 pública para lograr los más altos niveles de transparencia y eficacia gubernamental.
 
 La situación antes planteada, unida a la precaria situación fiscal que atraviesa el Gobierno de
 Puerto Rico y a la falta de controles internos, ameritan que se adopten medidas rigurosas para
 lograr la recuperación económica, fiscalizar efectivamente el uso de los fondos y la propiedad
-
 pública y sanear la administración pública. Puerto Rico necesita que rescatemos los más altos
 valores, la confianza, la integridad y las mejores prácticas de sana administración en el servicio
 público. Para ello, es necesario erradicar los malos hábitos y conducta impropia de aquéllos en
