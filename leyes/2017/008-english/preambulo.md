@@ -18,7 +18,8 @@ Ley Núm. 166 de 29 de Julio de 2018
 Ley Núm. 230 de 17 de Octubre de 2018
 Ley Núm. 176 de 16 de Diciembre de 2019
 
-Ley Núm. 36 de 9 de Abril de 2020)
+Ley Núm. 36 de 9 de Abril de 2020
+Ley Núm. 95 de 31 de Octubre de 2022)
 
 Para adoptar la “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”, y a su vez instituir al Gobierno como Empleador Único y
