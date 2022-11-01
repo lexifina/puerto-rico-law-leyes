@@ -1,6 +1,6 @@
-# Ley Núm. 97 de 1 de noviembre de 2022: Para declarar el 29 de octubre de cada año como el “Día de Concienciación sobre la Psoriasis”
+# Ley Núm. 97 de 1 de noviembre de 2022: Día de Concienciación sobre la Psoriasis en Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2022/lexl2022097.htm>
-- Date: 2022-11-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2022-11-01; en vigor el 1 de noviembre de 2022)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20221202135338 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/97-2022.pdf>
+- Date: 2022-11-01 (fecha de aprobación: "Ley Núm. 97 de 1 de noviembre de 2022"; en vigor el 1 de noviembre de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 4
