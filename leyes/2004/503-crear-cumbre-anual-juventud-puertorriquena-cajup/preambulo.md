@@ -7,7 +7,8 @@ Ley Núm. 503 de 29 de septiembre de 2004, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 14 de 16 de abril de 2009
 
-Ley Núm. 288 de 29 de diciembre de 2018)
+Ley Núm. 288 de 29 de diciembre de 2018
+Ley Núm. 98 de 8 de Noviembre de 2022)
 
 Para crear la Cumbre Anual de la Juventud Puertorriqueña (CAJUP).
 
