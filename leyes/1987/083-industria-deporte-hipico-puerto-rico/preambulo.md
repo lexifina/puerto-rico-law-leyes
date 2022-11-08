@@ -1,5 +1,7 @@
 # Título y exposición de motivos
 
+«english»
+
 “Ley de la Industria y el Deporte Hípico de Puerto Rico”
 
 Ley Núm. 83 de 2 de Julio de 1987, según enmendada
@@ -22,7 +24,9 @@ Ley Núm. 160 de 30 de Noviembre de 2009
 Ley 199 de 14 de Diciembre de 2014
 
 Ley Núm. 185 de 10 de Noviembre de 2015
-Ley Núm. 81 de 29 de Julio de 2019)
+Ley Núm. 81 de 29 de Julio de 2019
+
+Ley Núm. 99 de 8 de Noviembre de 2022)
 
 Para crear la Administración de la Industria y el Deporte Hípico; disponer su organización y
 funcionamiento; establecer sus deberes y facultades y los procedimientos a cumplirse para
