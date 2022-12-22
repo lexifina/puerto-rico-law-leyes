@@ -1,6 +1,6 @@
-# Ley Núm. 351 de 16 de septiembre de 2004: Ley del Sistema de Vigilancia de Defectos Congénitos en Puerto Rico
+# Ley Núm. 351 de 16 de septiembre de 2004: Ley del Sistema de Vigilancia de Defectos Congénitos
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2004/lexl2004351.htm>
-- Date: 2004-09-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2004-09-16; en vigor el 16 de septiembre de 2004)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 12
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230928171602 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/351-2004.pdf>
+- Date: 2022-12-22 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 109 de 22 de diciembre de 2022; fecha de aprobación de esa última enmienda (22 de diciembre de 2022); ley original aprobada el 16 de septiembre de 2004; en vigor el 22 de diciembre de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 13
