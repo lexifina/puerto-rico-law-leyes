@@ -1,6 +1,6 @@
 # Título y exposición de motivos
 
-Ley de Días Feriados en Puerto Rico
+Ley para Transferir la Fecha de Celebración de Ciertos Días Feriados en Puerto Rico
 
 Ley Núm. 88 de 27 de junio de 1969, según enmendada
 
@@ -17,7 +17,9 @@ Ley Núm. 182 de 1 de diciembre de 2010
 Ley Núm. 111 de 29 de julio de 2014
 Ley Núm. 40 de 26 de marzo de 2015
 Ley Núm. 152 de 23 de julio de 2018
-Ley Núm. 126 de agosto de 2020)
+Ley Núm. 126 de agosto de 2020
+
+Ley Núm. 117 de 23 de diciembre de 2022)
 
 Para transferir la fecha de celebración de ciertos días de fiesta legal en Puerto Rico.
 
