@@ -1,6 +1,6 @@
-# Ley Núm. 118 de 23 de diciembre de 2022: Ley especial para acelerar los procesos para otorgar títulos de propiedad bajo el Programa de Autorización de Títulos adscrito al Departamento de la Vivienda
+# Ley Núm. 118 de 23 de diciembre de 2022: Ley para Acelerar los Procesos para Otorgar Títulos de Propiedad bajo el Programa de
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2022/lexl2022118.htm>
-- Date: 2022-12-23 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 118 de 23 de diciembre de 2022"; en vigor el 23 de diciembre de 2022)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230515130430 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/118-2022.pdf>
+- Date: 2022-12-23 (fecha de aprobación: "Ley Núm. 118 de 23 de diciembre de 2022"; en vigor el 23 de diciembre de 2022)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 23
