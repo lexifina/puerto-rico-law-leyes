@@ -24,7 +24,8 @@ Ley Núm. 95 de 10 de Septiembre de 2009
 Ley Núm. 164 de 26 de Diciembre de 2013
 
 Ley Núm. 81 de 22 de Julio de 2016
-Ley Núm. 11 de 21 de Marzo de 2022)
+Ley Núm. 11 de 21 de Marzo de 2022
+Ley Núm. 2 de 9 de Enero de 2023)
 
 Para crear la Oficina del Comisionado de Instituciones Financieras, establecer sus funciones,
 poderes y facultades; crear una Junta Financiera, establecer sus funciones, poderes y
@@ -47,8 +48,8 @@ de junio de 1965, según enmendada, Ley de Préstamos Personales Pequeños; Ley 
 97, aprobada el 5 de junio de 1973, según enmendada, Ley de Instituciones Hipotecarias ;
 Ley Núm. 20, aprobada el 8 de mayo de 1973, según enmendada, Ley de Arrendamiento
 de Propiedad Mueble; Ley Núm. 93, aprobada el 26 de junio de 1964,según enmendada,
-Ley de Bancos de Ahorro; Ley Núm. 17, aprobada el 3 de mayo de 1967, según enmendada,
 
+Ley de Bancos de Ahorro; Ley Núm. 17, aprobada el 3 de mayo de 1967, según enmendada,
 Ley para Reglamentar la Venta de Giros; Ley Núm. 40, aprobada el 23 de abril de 1928,
 según enmendada, Ley de Compañías de Fideicomisos; Ley Núm. 131, aprobada el 23 de
 julio de 1974, según enmendada, Ley sobre Transferencia de Fondos al Extranjero; Ley
@@ -94,7 +95,6 @@ acreedores, accionistas u otro tipo de asociación.
 
 La supervisión que se le ofrece a estas industrias está actualmente dividida en distintas agencias
 gubernamentales. La dispersión de esta responsabilidad supervisora ha creado duplicidad de
-
 recursos y trabajo, aumentos en los costos operacionales gubernamentales y ha generado confusión
 en el público quien con gran frecuencia desconoce la agencia a la cual debe dirigirse para resolver
 un problema.
