@@ -1,16 +1,21 @@
 # Título y exposición de motivos
 
-Ley del “Fondo de Becas Para Hijos de Miembros del Cuerpo de la Policía”
+Ley del “Fondo de Becas para Hijos, Hijastros Para Quien el Empleado Actúa Como Padre
+y Cónyuge Supérstite, de los Integrantes del Negociado de la Policía”
 
 Ley Núm. 111 de 16 de Julio de 1988, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 50 de 6 de Agosto de 1991
-Ley Núm. 99 de 25 de Junio de 1998)
+Ley Núm. 99 de 25 de Junio de 1998
+Ley Núm. 3 de 9 de Enero de 2023)
 
-Para crear el “Fondo de Becas para Hijos de Miembros del Cuerpo de la Policía” para beneficio
-de aquellos cuyos padres resultaren muertos en el cumplimiento de su deber; y para asignar
-fondos.
+Para crear el “Fondo de Becas para Hijos de Miembros del Cuerpo de la Policía” [Nota: La Ley 3-
+
+2023, Sec. 4, sustituyó el nombre del Fondo por “Fondo de Becas para Hijos, Hijastros Para Quien el Empleado Actúa
+
+Como Padre y Cónyuge Supérstite, de los Integrantes del Negociado de la Policía] para beneficio de aquellos
+cuyos padres resultaren muertos en el cumplimiento de su deber; y para asignar fondos.
 
 EXPOSICION DE MOTIVOS
 
