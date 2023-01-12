@@ -1,0 +1,12 @@
+# Título y exposición de motivos
+
+(R. C. del S. 226)
+
+RESOLUCIÓN CONJUNTA
+
+Para ordenar al Comité de Evaluación y Disposición de Bienes Inmuebles, creado por la Ley 26-2017, según enmendada, conocida como “Ley de Cumplimiento con el Plan Fiscal”, evaluar conforme a las disposiciones del estado de derecho vigente, la transferencia, arrendamiento, usufructo o cualquier otro negocio jurídico válido en nuestro ordenamiento, al Gobierno Municipal de Cayey, las instalaciones de la Escuela Miguel Meléndez Muñoz, sita en la Urbanización Reparto Montellano, Calle D de dicho municipio, a los fines de permitir a la administración municipal desarrollar cualquier tipo de proyecto comunitario en beneficio de sus residentes; y para otros fines relacionados.
+EXPOSICIÓN DE MOTIVOS
+En el 2018, el Departamento de Educación cerró la Escuela Superior Miguel Meléndez Muñoz, situada en la Urbanización Reparto Montellano, Calle D en Cayey. Desde entonces, como muchos otros inmuebles del Gobierno, estas instalaciones permanecen en desuso y en total abandono. Recientemente el Departamento de Educación certificó al Comité de Evaluación y Disposición de Bienes Inmuebles (“CEDBI”), que, de conformidad a la base de datos del Área de Planificación y Rendimiento, dicho plantel se encuentra en desuso. Así las cosas, quedó evidenciado que el Departamento carece de un plan educativo definido para reabrir estas instalaciones, lo cual permite que el inmueble antes mencionado quede sujeto a cualquier negocio jurídico permisible.
+En este sentido, es interés del Gobierno Municipal de Cayey, de sus residentes y comunidades aledañas, tomar posesión del inmueble, a los fines de desarrollar un proyecto comunitario de beneficio para la ciudadanía cayeyana. Sabido es que, de continuar en desuso este plantel, se corre el riesgo de ver un incremento en la actividad delictiva, así como en la proliferación de problemas de salud ambiental los cuales, en mayor o menor grado, pudieran afectar la calidad de vida de residentes y comunidades localizados en la periferia de estas instalaciones.
+Por todo lo cual, corresponde a esta Asamblea Legislativa anticipar y evitar el surgimiento de problemas en nuestras comunidades. Por ende, entendemos adecuado ordenar al Comité de Evaluación y Disposición de Bienes Inmuebles evaluar la transferencia del inmueble antes mencionado al Gobierno Municipal de Cayey, a los fines de otorgar un uso distinto y de mayor provecho para nuestra gente.
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
