@@ -1,6 +1,6 @@
-# Ley Núm. 18 de 12 de enero de 2023: Mes de Cuidadores
+# Ley Núm. 18 de 12 de enero de 2023: Para declarar el mes de noviembre como el “Mes de Cuidadores”; declarar el 5 de noviembre como el “Día de Cuidadores”
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20241207173717 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/18-2023.pdf>
-- Date: 2023-01-12 (fecha de aprobación: "Ley Núm. 18 de 12 de enero de 2023"; en vigor el 12 de enero de 2023)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2023/lexl2023018.htm>
+- Date: 2023-01-12 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Notas al calce [1] https://issuu.com/caregiversdepuertorico/docs/aniversario_caregivers_de_puerto_ri [2] Caregivers MonthMes del Cuidador | CareGivers de Puerto Rico (caregive"; aprobada el 2023-01-12; en vigor el 12 de enero de 2023)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 5
