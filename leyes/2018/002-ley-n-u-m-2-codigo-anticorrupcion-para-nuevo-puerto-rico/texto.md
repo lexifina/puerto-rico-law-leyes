@@ -1,11 +1,12 @@
-<English>
+<english>
 
 “Código Anticorrupción para el Nuevo Puerto Rico”
 
 Ley Núm. 2 de 4 de enero de 2018, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 144 de 6 de septiembre de 2019)
+Ley Núm. 144 de 6 de septiembre de 2019
+Ley Núm. 11 de 12 de enero de 2023)
 
 Para consolidar las disposiciones anticorrupción de distintas leyes en un “Código
 Anticorrupción para el Nuevo Puerto Rico”; enmendar el Artículo 1.1 de la Ley 1-2012,
@@ -135,7 +136,6 @@ estará compuesto por los siguientes Títulos:
 I. Título y Alcance
 II. Ley Orgánica de la Oficina de Ética Gubernamental
 III. Código de Ética para Contratistas Suplidores y Solicitantes de Incentivos Económicos
-
 del Gobierno de Puerto Rico
 IV. Protecciones Contra Represalias
 V. Acciones Civiles por Daños Ocasionados al Estado
@@ -270,19 +270,25 @@ dentro del tiempo límite establecido, y que no se ha recibido compensación por
 efectos, toda factura para el cobro de bienes o servicios que se presente ante las agencias ejecutivas
 deberá contener la siguiente certificación:
 
-“Bajo pena de nulidad absoluta certifico que ningún servidor público de la entidad
-gubernamental es parte o tiene algún interés en las ganancias o beneficios producto del contrato
-objeto de esta factura y de ser parte o tener interés en las ganancias o beneficios productos del
-contrato ha mediado una dispensa previa. La única consideración para suministrar los bienes
-o servicios objeto del contrato ha sido el pago acordado con el representante autorizado de la
-entidad gubernamental. El importe de esta factura es justo y correcto. Los trabajos han sido
+"Bajo pena de nulidad absoluta certifico que ningún servidor público de la entidad
+gubernamental es parte o tiene algún interés en las ganancias o beneficios productos del
+contrato objeto de esta factura y de ser parte o tener interés en las ganancias o beneficios
+productos del contrato ha mediado una dispensa previa. La única consideración para
+suministrar los bienes o servicios objeto del contrato ha sido el pago acordado con el
+representante autorizado de la entidad gubernamental. El importe de esta factura es justo y
 
-realizados, los productos han sido entregados y los servicios han sido prestados, y no se ha
-recibido pago por ellos”.
+correcto. Los trabajos han sido realizados, los productos han sido entregados y los servicios
+han sido prestados, y no se ha recibido pago por ellos.”
 
 Disponiéndose que los contratistas y proveedores de bienes y servicios del Fondo para
-Servicios contra Enfermedades Catastróficas Remediables, adscrito al Departamento de Salud,
-estarán exentos de cumplir con la certificación que dispone este inciso.
+Servicios contra Enfermedades Catastróficas Remediables, adscrito al Departamento de Salud, así
+como los contratistas y proveedores de bienes y servicios dirigidos a investigaciones académicas
+y proyectos subvencionados de la Universidad de Puerto Rico, estarán exentos de cumplir con la
+certificación que dispone este inciso. Esta exención de la certificación dispuesta para los
+contratistas y proveedores de bienes y servicios dirigidos a investigaciones académicas y proyectos
+subvencionados de la Universidad de Puerto Rico no será aplicable en las facturas para pagos de
+servicios o entrega de bienes que se hayan realizado de manera parcial o total, especificando el
+contratista el bien entregado o servicio rendido.
 (f) Ninguna persona ofrecerá o entregará a servidor público o ex servidor público de las agencias
 ejecutivas, o miembros de la unidad familiar de estos, con la que interese establecer, o haya
 establecido, una relación contractual, comercial o financiera, directa o indirectamente, algún
@@ -316,13 +322,13 @@ indirectamente, ventaja o beneficio económico para él, para un miembro de su u
 para cualquier otra persona, negocio o entidad.
 (l) Ninguna persona solicitará u obtendrá de un servidor o ex servidor público, información
 confidencial, con el propósito de obtener, directa o indirectamente, ventaja o beneficio económico
+
 para él o para cualquier otra persona natural o jurídica; ni para fines ajenos a la encomienda
 contratada.
-(m) Ninguna persona aceptará o mantendrá relaciones contractuales o de negocio con un servidor
+(m)Ninguna persona aceptará o mantendrá relaciones contractuales o de negocio con un servidor
 público, o miembro de su unidad familiar, que tenga el efecto de menoscabar la independencia de
 criterio del funcionario o servidor público en el desempeño de sus funciones oficiales. Se le prohíbe
 a toda persona aceptar o mantener relaciones contractuales o de negocio con un ex servidor público
-
 durante un (1) año a partir del momento en que haya dejado de ocupar su cargo, si en el desempeño
 de sus funciones gubernamentales, dicho ex servidor público participó directamente en
 transacciones entre las agencias ejecutivas y la persona.
@@ -370,7 +376,6 @@ o contra los fondos públicos de los contenidos en los Artículos 250 al 266 de 
 según enmendada, conocida como “Código Penal de Puerto Rico”, por cualquiera de los delitos
 tipificados en este Código o por cualquier otro delito grave que involucre el mal uso de los fondos
 o propiedad pública, incluyendo sin limitarse los delitos mencionados en la Sección 6.8 de la Ley
-
 8-2017, estará inhabilitada de contratar o licitar con cualquier agencia ejecutiva del Gobierno de
 Puerto Rico por el término aplicable bajo el Artículo 6.8 de la Ley 8-2017. Cuando no se disponga
 un término, la persona quedará inhabilitada por diez (10) años contados a partir de la fecha en que
@@ -454,6 +459,7 @@ organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporacio
 instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
 conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
 las dependencias y las oficinas adscritas a ésta.
+
 (d) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
 entidad jurídica o agente de éstos.
 
@@ -463,7 +469,6 @@ corrupción. (3 L.P.R.A. § 1884a)
 (a) Ninguna persona podrá hostigar, discriminar, despedir, amenazar o suspender algún beneficio,
 derecho o protección a otra persona por el hecho de que ésta provea información, coopere o funja
 como testigo en cualquier investigación que conduzca a alguna denuncia, acusación, convicción,
-
 acción civil o administrativa, por conducta relacionada con el uso ilegal de propiedad o fondos
 públicos.
 (b) Ninguna persona podrá despedir, amenazar, discriminar, o en forma alguna tomar represalias
@@ -501,6 +506,7 @@ cuando el denunciante, querellante o testigo de alegados actos constitutivos de 
 acusado o convicto como coautor de los mismos actos ilegales sobre los que ofrece información o
 presta declaración, y se inician o se han iniciado los procedimientos administrativos para
 imponerle medidas disciplinarias, separarlo del servicio público o destituirlo del cargo conforme
+
 a las normas y reglamentos que rigen la administración de recursos humanos y el debido proceso
 de ley.
 
@@ -550,6 +556,7 @@ amenazado o le fue suspendido cualquier derecho, beneficio o protección. Una ve
 anterior, la parte demandada deberá alegar y fundamentar el hecho de que no fue la persona
 causante del daño, que no existe el daño alegado o que hubo una razón legítima para su actuación.
 En caso de que la parte demandada presente prueba robusta y convincente para rebatir la
+
 presunción de violación al Artículo 4.2, el demandante deberá probar por preponderancia de la
 prueba que las defensas exculpatorias alegadas por la parte demandada no son realmente
 excluyentes de su responsabilidad.
@@ -559,7 +566,6 @@ Artículo 4.6. — Acciones de Naturaleza Administrativa. (3 L.P.R.A. § 1884e)
 Además de cualquier otro remedio administrativo o judicial que en derecho proceda en contra
 de cualquier funcionario o empleado público que viole cualesquiera de las disposiciones de este
 Título, la convicción penal o la determinación de responsabilidad civil por un Tribunal con
-
 jurisdicción y competencia constituirá causa suficiente para la formulación de cargos conforme a
 las normas y reglamentos que rigen los procedimientos administrativos aplicables.
 
@@ -595,6 +601,7 @@ Rico, a nivel federal, estatal o cualquier otra jurisdicción de los Estados Uni
 Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vice-presidente,
 director, director ejecutivo, o a todo miembro de una Junta de Oficiales o Junta de Directores, o
 persona que desempeñe funciones equivalentes.
+
 (c) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
 civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
 cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
@@ -643,6 +650,7 @@ competente.
 En aquellos casos en que la convicción o alegación de culpabilidad no fuere declarada bajo las
 leyes de Puerto Rico, sólo podrán considerarse para efectos de esta Ley aquellas sentencias o
 decretos de autoridades judiciales competentes en que se haya declarado la culpabilidad del
+
 acusado más allá de toda duda razonable en acusaciones por delitos cuya tipificación exija probar
 todos los elementos de algún delito tipificado en las Leyes de Puerto Rico.
 
@@ -689,6 +697,7 @@ funciones, cargos o puestos.
 (b) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico y sus
 organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporaciones públicas,
 instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
+
 conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
 las dependencias y las oficinas adscritas a ésta.
 (c) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
@@ -697,9 +706,8 @@ entidad jurídica o agente de éstos.
 Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vicepresidente,
 director, director ejecutivo, o a todo miembro de una junta de oficiales o junta de directores, o
 persona que desempeñe funciones equivalentes.
-(e) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades civiles
-y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
-
+(e) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
+civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
 cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
 que constituyan para estos fines un alter ego de la persona jurídica o subsidiarias de la misma.
 (f) “Registro”: el “Registro de Personas Convictas por Corrupción” creado mediante el Artículo
@@ -797,6 +805,7 @@ Artículo 7.1 — Creación y Composición. (3 L.P.R.A. § 1887)
 A los fines de lograr una continua cooperación de todas las agencias con participación en la
 lucha contra la corrupción, se crea el “Grupo para la Prevención y Erradicación de la Corrupción”.
 Este Grupo estará compuesto por los siguientes miembros:
+
 (a) El(la) Director(a) de la Oficina de Ética Gubernamental, que lo presidirá;
 (b) El(la) Contralor(a) del Gobierno de Puerto Rico;
 (c) El Presidente o la Presidenta del Panel sobre el Fiscal Especial Independiente;
@@ -805,11 +814,9 @@ Este Grupo estará compuesto por los siguientes miembros:
 (f) El(la) Inspector(a) General del Gobierno de Puerto Rico;
 (g) El (la) Comisionado(a) del Negociado de la Policía de Puerto Rico; y
 (h) Cualquier otro miembro que sea invitado por el (la) presidente(a).
-
 El Grupo invitará a participar de sus reuniones al fiscal a cargo de la oficina de Puerto Rico
 del Departamento de Justicia Federal y al agente especial a cargo de la oficina de Puerto Rico del
 Negociado Federal de Investigaciones (FBI por sus siglas en inglés).
-
 El Grupo acordará las normas para su funcionamiento interno incluyendo la frecuencia de sus
 reuniones.
 
@@ -865,6 +872,7 @@ que le sustituya, o cualquier otro delito grave contra la función pública o lo
 (c) ...
 ...
 (g) ...
+
 (h) Uno de los siguientes delitos graves cuando se cometa en conexión con un delito de los
 mencionados en el inciso (b) de este Artículo: impedimento o persuasión de incomparecencia
 de testigos; perjurio; fraude o engaño sobre testigos; amenaza o intimidación a testigos;
@@ -874,7 +882,6 @@ destrucción de pruebas; preparación de escritos falsos; presentación de escri
 Podrá así mismo suspender los efectos de la sentencia que hubiere dictado en todo caso
 de delito menos grave que surja de los mismos hechos o de la misma transacción que hubiere
 dado lugar, además, a sentencia por delito grave que no fuere de los excluidos de los beneficios
-
 de esta Ley, incluyendo el caso en que la persona haya sido declarada no culpable en dicho
 delito grave o rebajado dicho delito grave a delito menos grave y así convicta, y ordenará que
 la persona sentenciada quede en libertad a prueba siempre que al tiempo de imponer dicha
@@ -917,6 +924,7 @@ someter cada seis (6) meses ante el Administrador una declaración jurada hacien
 constar, que no ha cometido ninguno de los siguientes delitos:
 
 (1) apropiación ilegal agravada, en todas sus modalidades;
+
 (2) extorsión;
 (3) fraude en las construcciones;
 (4) fraude en la ejecución de obras de construcción;
@@ -925,7 +933,6 @@ constar, que no ha cometido ninguno de los siguientes delitos:
 operaciones del Gobierno;
 (7) soborno, en todas sus modalidades;
 (8) soborno agravado;
-
 (9) oferta de soborno;
 (10) influencia indebida;
 (11) delitos contra fondos públicos;
