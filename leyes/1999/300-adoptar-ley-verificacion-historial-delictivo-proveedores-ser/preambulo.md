@@ -10,7 +10,9 @@ Ley Núm. 12 de 8 de Enero de 2004
 
 Ley Núm. 273 de 14 de Septiembre de 2004
 Ley Núm. 224 de 17 de Diciembre de 2015
-Ley Núm. 212 de 12 de Agosto de 2018)
+
+Ley Núm. 212 de 12 de Agosto de 2018
+Ley Núm. 17 de 12 de Enero de 2023)
 
 Para adoptar la “Ley de Verificación de Historial Delictivo de Proveedores de Servicios de
 Cuidado a Niños y Envejecientes de Puerto Rico” [Nota: Renominada como la “Ley de
@@ -46,8 +48,8 @@ De conformidad con estas consideraciones, el Gobierno de Puerto Rico ha declarad
 política pública la protección de las víctimas de delitos sexuales de naturaleza violenta y ha
 implantado un agresivo y abarcador programa de prevención, detección, procesamiento criminal
 y tratamiento en casos de maltrato o abuso físico o sexual. Estas iniciativas están dirigidas,
-particularmente a los grupos o segmentos sociales que tradicionalmente han requerido protección
 
+particularmente a los grupos o segmentos sociales que tradicionalmente han requerido protección
 adicional o especial, tales como mujeres, niños y envejecientes. Entre las medidas preventivas
 implantadas como parte de dicha política pública se incluye la aprobación de la Ley Núm. 28 de 1
 de julio de 1997 [Nota: Sustituida por la Ley 266-2004], mediante la cual se creó en esta jurisdicción un
@@ -95,8 +97,8 @@ medidas extraordinarias para la protección de los mismos. Se ha reconocido en l
 federal y estatal, el poder inherente al Estado para prohibir o reglamentar ciertas actividades con
 el propósito de fomentar o proteger la seguridad pública, la moral, la salud y bienestar general de
 la ciudadanía. Berman vs. Parker, 348 US 26, (1954); Vélez vs. Municipio de Toa Baja, 109 DPR
-369 (1980). Nuestro gobierno ha declarado como política pública garantizar la seguridad y el mejor
 
+369 (1980). Nuestro gobierno ha declarado como política pública garantizar la seguridad y el mejor
 bienestar de nuestros niños, niñas y envejecientes. El Tribunal Supremo de Puerto Rico ha
 reiterado que los casos donde están involucrados menores están revestidos del más alto interés
 público. Pueblo en interés de los menores R.P.S., M.P.S. y C.J.N.S., 93 J.T.S. 121, 134 D.P.R. __
