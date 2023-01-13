@@ -7,7 +7,8 @@ Ley Núm. 355 de 22 de diciembre de 1999, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 336 de 2 de septiembre de 2000
 Ley Núm. 97 de 26 de julio de 2010
-Ley Núm. 11 de 10 de febrero de 2015)
+Ley Núm. 11 de 10 de febrero de 2015
+Ley Núm. 27 de 13 de enero de 2023)
 
 Para crear la “Ley Uniforme de Rótulos y Anuncios de Puerto Rico de 1999”; crear el Registro
 de Rotulistas de Puerto Rico y el Registro de Rótulos y Anuncios de Puerto Rico; establecer
