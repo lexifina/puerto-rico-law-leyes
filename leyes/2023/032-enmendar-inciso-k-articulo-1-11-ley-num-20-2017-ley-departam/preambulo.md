@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+Ley Núm. 32 de 27 de enero de 2023
+
+Para enmendar el inciso (k) del Artículo 1.11 de la Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”, a los fines de incluir entre las funciones del Centro de Capacitación y Desarrollo de Seguridad Pública, adiestrar a los integrantes de todos los negociados del Departamento sobre cómo intervenir o interactuar con personas diagnosticadas con autismo; disponer que el Departamento de Seguridad Pública, en coordinación con el Departamento de Salud, crearán un brazalete para identificar a las personas con autismo; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Constitución del Estado Libre Asociado de Puerto Rico reconoce la igualdad de todos los seres humanos, al tiempo que le impone al Gobierno la responsabilidad indelegable de proteger, promover, defender, fomentar y crear las circunstancias y mecanismos particulares que permitan la igual calidad de vida de todos sus ciudadanos.[1]
+
+Basado en ese deber indelegable, a través del tiempo, esta Asamblea Legislativa ha ido creando y fortaleciendo el andamiaje jurídico que salvaguarda a las personas con diversidad funcional. Ello evidentemente incluye a las personas con autismo. Así por ejemplo, se les han concedido rótulos removibles[2], y se les ha eximido de tener que presentar una nueva certificación médica al momento de renovar el mismo.[3] Se designó un día de cada año para conmemorar la lucha contra el autismo.[4] En 2012, se instituyó la regulación más abarcadora sobre la condición al aprobarse la “Ley para el Bienestar, Integración y Desarrollo de las Personas con Autismo”.[5] Asimismo, se legisló para incluir dicha condición en la licencia de conducir si así se le solicita al Secretario de Transportación y Obras Públicas.[6] Por último, el más reciente de estos esfuerzos legislativos derivó en la “Ley para el Tratamiento de Oxigenación Hiperbárica para las Personas con Trastorno de Espectro de Autismo”.[7]
+
+El autismo se refiere al “Trastorno del Espectro Autista”, una afección neurológica y del desarrollo que afecta la manera en la que una persona percibe y socializa con otras personas, lo que causa problemas en la interacción social y la comunicación. En la actualidad, el diagnóstico de este rastorno incluye otras afecciones que solían diagnosticarse por separado e incluyen el trastorno autista, el trastorno generalizado del desarrollo no especificado de otra manera (PDD-NOS, por sus siglas en inglés) y el Síndrome de Asperger.[8]
+
+Un estudio en Puerto Rico reveló que para el año natural 2011, cerca de 7 mil niños y niñas menores de 18 años padecían el trastorno del espectro autista. Entre los menores de 4 a 17 años, 1 de cada 110 niños y niñas tenían el trastorno. Estas cifras coinciden con las de la National Health Interview Survey de los Centers for Disease Control and Prevention para ese mismo año.[9] Para ese entonces, la prevalencia se situaba en 1 de cada 62 nacimientos, incluso mayor que en Estados Unidos donde se sitúa en 1 de cada 54.[10]
+
+Ciertamente, con una prevalencia tan alta, es de esperar que en algún momento funcionarios de la seguridad pública podrían tener que interactuar o intervenir con una persona diagnosticada con autismo. En algunos casos, dependiendo del nivel de la condición, la interacción con estas personas puede suponer un reto, por lo que se precisa algún grado de conocimiento para poder hacerlo de la manera más prudente.
+
+Diariamente, los oficiales del orden público interactúan con diversas personas en situaciones de emergencia. Así, de la misma manera que cada emergencia es distinta, también lo son los individuos involucrados, especialmente si se trata de personas con autismo. Sabemos que los oficiales de la ley y el orden están capacitados para responder ante tales situaciones siguiendo un protocolo determinado, sin embargo, tal protocolo puede no ser siempre la mejor manera de interactuar con personas con algún desorden autista. Por lo tanto, dado a que los oficiales de la seguridad pública suelen ser los primeros en responder a una emergencia, es fundamental que estos tengan un conocimiento práctico sobre el autismo y la amplia variedad de comportamientos que las personas así diagnosticadas pueden exhibir en tales situaciones.
+
+En atención a lo anterior, esta medida provee para que los integrantes de todos los negociados cobijados por el Departamento de Seguridad Pública de Puerto Rico, como parte de su adiestramiento, tomen cursos sobre cómo intervenir o interactuar debidamente con personas diagnosticadas con autismo.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
