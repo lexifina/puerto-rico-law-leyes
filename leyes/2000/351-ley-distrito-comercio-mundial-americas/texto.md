@@ -17,12 +17,13 @@ Ley Núm. 16 de 3 de enero de 2014
 Ley Núm. 157 de 13 de septiembre de 2014
 Ley Núm. 141 de 10 de julio de 2018
 Ley Núm. 53 de 26 de octubre de 2021
-Ley Núm. 67 de 20 de julio de 2022)
+Ley Núm. 67 de 20 de julio de 2022
+Ley Núm. 36 de 14 de febrero de 2023)
 
 Para establecer la “Ley del Distrito del Centro de Convenciones de Puerto Rico”; crear la
-Autoridad del Distrito del Centro de Convenciones de Puerto Rico; establecer sus
-deberes, poderes y derechos; crear su Junta de Directores; fijar penalidades; y establecer el
-Fondo del Centro de Convenciones.
+Autoridad del Distrito del Centro de Convenciones de Puerto Rico; establecer sus deberes,
+poderes y derechos; crear su Junta de Directores; fijar penalidades; y establecer el Fondo
+del Centro de Convenciones.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -107,12 +108,12 @@ de 1994, según enmendada, conocida como “Código de Rentas Internas de Puerto
 [Nota: Sustituido por el Subtítulo C de la Ley 1-2011, según enmendada, “Código de Rentas Internas de Puerto Rico
 de 2011”].
 
-(b) Autoridad — Significará la Autoridad del Distrito del Centro de Convenciones de Puerto Rico
-creada conforme a esta Ley.
+(b) Autoridad — Significará la Autoridad del Distrito del Centro de Convenciones de Puerto
+Rico creada conforme a esta Ley.
 (c) Bono o Bonos — Significará cualquier bono, pagaré o cualquier otra evidencia de deuda
 emitida o contratada por la Autoridad bajo las disposiciones de y conforme a esta Ley.
-(d) Cargo por beneficio o Cargos por beneficio — Significará los cargos que serán impuestos
-por la Autoridad bajo el Artículo 4.02 de esta Ley.
+(d) Cargo por beneficio o Cargos por beneficio — Significará los cargos que serán
+impuestos por la Autoridad bajo el Artículo 4.02 de esta Ley.
 (e) Centro — Significará el Centro de Convenciones de Puerto Rico que será desarrollado y
 operado en el inmueble propiedad de o arrendado por la Autoridad, o por las personas o entidades
 designadas por ésta, y el cual será adecuado para los siguientes propósitos y eventos: congresos,
@@ -137,32 +138,32 @@ conocida como “Código de Rentas Internas de Puerto Rico de 1994”, o según 
 
 2011, según enmendada, también conocida como “Código de Rentas Internas de Puerto Rico de
 2011”, o cualquier ley subsiguiente que le sustituya.
-(g) Costos — Significará el costo de preconstrucción y construcción; costo de adquisición de todas
-las tierras, estructuras, derechos de paso, franquicias, servidumbres y otros derechos e intereses
-propietarios; costo de demoler, remover o reubicar cualquier edificio o estructura en tierras
-adquiridas, incluyendo el costo de adquisición de cualquier propiedad a la cual dichos edificios o
-estructuras pueden ser trasladadas o reubicadas; costo de toda labor, materiales, maquinaria,
-equipo, muebles e inmuebles por su destino; cargos por financiamiento e intereses de todos los
-bonos antes de y durante la construcción y por aquel período que la Autoridad razonablemente
-determine necesario para poner en operación el Centro, o cualquier parte del mismo o proyectos
-de mejoramiento, proyectos en una parcela privada o el distrito; costo de servicios de ingenieros,
-asesores financieros y legales, planos, especificaciones, estudios, mensuras, estimados de costos e
-ingresos, y cualesquiera otros gastos necesarios o incidentales a la determinación de la viabilidad
-y deseabilidad de construir el Centro, o cualquier expansión al mismo, proyectos de mejoramiento
-y proyectos en parcelas privadas; cargos por la emisión de cartas de crédito, seguros de bono,
-servicio de deuda o seguro para reservas del servicio de deuda, fianzas u otros instrumentos
-similares que aumenten la capacidad crediticia; gastos administrativos, proveer capital de trabajo,
-reservas para el principal e interés y para extensiones, aumentos, adiciones y mejoras; cualesquiera
-otros gastos que sean necesarios o incidentales al desarrollo, la construcción del Centro, o
-cualquier expansión del mismo o de proyectos de mejoramiento y proyectos en parcelas privadas,
-o al financiamiento de construcción y para poner al Centro y dichos proyectos en operación; el
-costo de la creación y mantenimiento de una cuenta de reserva para gastos operacionales y
-cualesquiera otros costos que la Autoridad determine apropiados para sus propósitos corporativos
-y el cumplimiento de sus poderes corporativos.
-(h) Distrito — Significará el Centro de Convenciones de Puerto Rico establecido en el Artículo
-1.04 de esta Ley.
-(i) Fondo del Centro de Convenciones — Significará el fondo creado según lo dispuesto en el
-Artículo 1.04 de esta Ley, que será utilizado por la Autoridad a su absoluta discreción, conforme
+(g) Costos — Significará el costo de preconstrucción y construcción; costo de adquisición de
+todas las tierras, estructuras, derechos de paso, franquicias, servidumbres y otros derechos e
+intereses propietarios; costo de demoler, remover o reubicar cualquier edificio o estructura en
+tierras adquiridas, incluyendo el costo de adquisición de cualquier propiedad a la cual dichos
+edificios o estructuras pueden ser trasladadas o reubicadas; costo de toda labor, materiales,
+maquinaria, equipo, muebles e inmuebles por su destino; cargos por financiamiento e intereses de
+todos los bonos antes de y durante la construcción y por aquel período que la Autoridad
+razonablemente determine necesario para poner en operación el Centro, o cualquier parte del
+mismo o proyectos de mejoramiento, proyectos en una parcela privada o el distrito; costo de
+servicios de ingenieros, asesores financieros y legales, planos, especificaciones, estudios,
+mensuras, estimados de costos e ingresos, y cualesquiera otros gastos necesarios o incidentales a
+la determinación de la viabilidad y deseabilidad de construir el Centro, o cualquier expansión al
+mismo, proyectos de mejoramiento y proyectos en parcelas privadas; cargos por la emisión de
+cartas de crédito, seguros de bono, servicio de deuda o seguro para reservas del servicio de deuda,
+fianzas u otros instrumentos similares que aumenten la capacidad crediticia; gastos
+administrativos, proveer capital de trabajo, reservas para el principal e interés y para extensiones,
+aumentos, adiciones y mejoras; cualesquiera otros gastos que sean necesarios o incidentales al
+desarrollo, la construcción del Centro, o cualquier expansión del mismo o de proyectos de
+mejoramiento y proyectos en parcelas privadas, o al financiamiento de construcción y para poner
+al Centro y dichos proyectos en operación; el costo de la creación y mantenimiento de una cuenta
+de reserva para gastos operacionales y cualesquiera otros costos que la Autoridad determine
+apropiados para sus propósitos corporativos y el cumplimiento de sus poderes corporativos.
+(h) Distrito — Significará el Centro de Convenciones de Puerto Rico establecido en el
+Artículo 1.04 de esta Ley.
+(i) Fondo del Centro de Convenciones — Significará el fondo creado según lo dispuesto en
+el Artículo 1.04 de esta Ley, que será utilizado por la Autoridad a su absoluta discreción, conforme
 a esta Ley.
 (j) Gobierno de Puerto Rico — Significará el Estado Libre Asociado de Puerto Rico.
 (k) Fondo para el Mejoramiento del Distrito — significará el fondo creado en el Artículo 6.09
@@ -173,20 +174,20 @@ Convenciones de Puerto Rico.
 (n) Negociado — Significará el Negociado de Convenciones de Puerto Rico (Puerto Rico
 Convention Bureau), la principal organización, sin fines de lucro, dedicada a la promoción de
 Puerto Rico como destino para la celebración de reuniones y convenciones.
-(ñ) Parcela privada o parcelas privadas — Significará cualquier porción del distrito designada
-por la Autoridad como una parcela privada y que sea vendida, arrendada, subarrendada o de otra
-manera transferida por la Autoridad a terceras personas para su desarrollo, construcción, operación
-o administración, ya sea como hotel, edificio o facilidades de ventas al detal, edificios o facilidades
-de oficinas, atracciones, facilidades turísticas, marinas, facilidades recreativas o de diversión,
-restaurantes, residencias o cualquier otro uso que sea conforme a los propósitos de esta Ley o con
+(ñ) Parcela privada o parcelas privadas — Significará cualquier porción del distrito
+designada por la Autoridad como una parcela privada y que sea vendida, arrendada, subarrendada
+o de otra manera transferida por la Autoridad a terceras personas para su desarrollo, construcción,
+operación o administración, ya sea como hotel, edificio o facilidades de ventas al detal, edificios
+o facilidades de oficinas, atracciones, facilidades turísticas, marinas, facilidades recreativas o de
+diversión, restaurantes, residencias o cualquier otro uso que sea conforme a los propósitos de esta
 
-los propósitos del distrito, y que se beneficiará del Centro, de los proyectos de mejoramiento, y
-otros proyectos en parcelas privadas.
-(o) Proyecto de mejoramiento o Proyectos de mejoramiento — Significará cualquier propuesto
-desarrollo, mejora, infraestructura, facilidad, trabajo, empresa o servicio provisto, construido,
-operado o mantenido por la Autoridad o por terceros para la Autoridad o para el beneficio del
-distrito, el costo del cual será financiado por la Autoridad conforme a los mecanismos provistos
-en esta Ley.
+Ley o con los propósitos del distrito, y que se beneficiará del Centro, de los proyectos de
+mejoramiento, y otros proyectos en parcelas privadas.
+(o) Proyecto de mejoramiento o Proyectos de mejoramiento — Significará cualquier
+propuesto desarrollo, mejora, infraestructura, facilidad, trabajo, empresa o servicio provisto,
+construido, operado o mantenido por la Autoridad o por terceros para la Autoridad o para el
+beneficio del distrito, el costo del cual será financiado por la Autoridad conforme a los mecanismos
+provistos en esta Ley.
 
 Un proyecto de mejoramiento podrá incluir sin limitarse a, facilidades de marinas, hoteles,
 facilidades y edificios de ventas al detal, facilidades y edificios de oficinas, facilidades turísticas,
@@ -1188,7 +1189,7 @@ Autoridad sea parte.
 
 Artículo 6.09. — Fondo para el Mejoramiento del Distrito. (23 L.P.R.A. § 6469a) [Nota: El Art.
 
-3 de la Ley 157-2014 añadió este Artículo]
+3 de la Ley 157-2014 añadió este Artículo. Enmendado por la Ley 36-2023]
 
 (a) Se crea el Fondo para el Mejoramiento del Distrito, el cual será utilizado exclusivamente por
 la Autoridad para cualquiera de las siguientes actividades:
@@ -1197,18 +1198,19 @@ la Autoridad para cualquiera de las siguientes actividades:
 financiamientos otorgado por la Autoridad para Proyectos de Mejoramiento en el Distrito;
 (2) proveer préstamos para Proyectos de Mejoramiento en el Distrito; y
 (3) financiar obras de construcción y mantenimiento por la Autoridad en el Distrito.
-La Autoridad en el ejercicio de su discreción determinará las cantidades que serán asignadas
-del Fondo para el Mejoramiento del Distrito para cada una de las actividades enumeradas en
-este inciso (a).
-(b) El Fondo para el Mejoramiento del Distrito se nutrirá cada año fiscal de la distribución asignada
-por la Sección 4050.06 (h) del Código de Rentas Internas con relación al Impuesto sobre Ventas y
-Uso establecido en las Secciones 4020.01 y 4020.02 del Código de Rentas Internas.
+La Autoridad en el ejercicio de su discreción determinará las cantidades que serán
+asignadas del Fondo para el Mejoramiento del Distrito para cada una de las actividades
+enumeradas en este inciso (a).
+(b) El Fondo para el Mejoramiento del Distrito se nutrirá cada año fiscal de la distribución
+asignada por la Sección 4050.06 (h) del Código de Rentas Internas con relación al Impuesto sobre
+Ventas y Uso establecido en las Secciones 4020.01 y 4020.02 y las Secciones 4210.01 y 4210.02
+del Código de Rentas Internas.
 (c) Para propósitos del Fondo para el Mejoramiento del Distrito, el término “Proyectos de
-Mejoramiento en el Distrito” significará los Proyectos de Mejoramiento en los predios de la
-antigua base naval en Miramar designados en las Guías de Diseño del Distrito del Centro de
-Convenciones con fecha de diciembre del 2007 como las parcelas A, B (con sus sub-parcelas), C,
-D, E (con sus sub-parcelas) F, G, H, I, y J cuya construcción sea comenzada luego del 30 de junio
-de 2014.
+Mejoramiento en el Distrito” significará todo proyecto de mejoramiento dentro del área geográfica
+delimitada en el Artículo 1.04 de esta Ley, entiéndase toda la propiedad inmueble ahora poseída o
+de aquí en adelante adquirida por la Autoridad o asignada por Ley a esta; las parcelas privadas,
+según se definen en esta Ley; las instalaciones que componen el Coliseo de Puerto Rico “José
+Miguel Agrelot”, así como en los predios del Antiguo Casino y Bahía Urbana, entre otros.
 
 Artículo 6.10. — Fondos y Cuentas; Sistema de Contabilidad. (23 L.P.R.A. § 6470)
 
@@ -1242,8 +1244,9 @@ adquisición, venta, arrendamiento, usufructo, derecho de superficie, constituci
 servidumbre, o cualesquiera otra transferencia, enajenación o cesión de cualquier propiedad
 mueble o inmueble, o cualesquiera derechos sobre éstas, en la cual sea parte la Autoridad, no estará
 sujeta a las disposiciones aplicables:
-(a) a la Ley Núm. 12 de 10 de diciembre de 1975, según enmendada, (28 L.P.R.A. § 31 et seq.), o
-cualquier ley sucesora de ésta, y
+
+(a) a la Ley Núm. 12 de 10 de diciembre de 1975, según enmendada, (28 L.P.R.A. § 31 et
+seq.), o cualquier ley sucesora de ésta, y
 (b) cualquier otra disposición de ley o reglamento similar.
 
 Artículo 6.12. — Reglamentación. (23 L.P.R.A. § 6472)
@@ -1418,18 +1421,18 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato (email: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
+conocimiento son corregidos de inmediato (mail: biblioteca OGP- 787-725-9420 x2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
 
-web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
+los Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado
 
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
