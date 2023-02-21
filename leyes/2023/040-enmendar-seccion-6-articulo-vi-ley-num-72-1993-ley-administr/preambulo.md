@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 40 de 21 de febrero de 2023
+
+Para enmendar la Sección 6 del Artículo VI de la Ley 72-1993, según enmendada, conocida como “Ley de la Administración de Seguros de Salud de Puerto Rico”; y enmendar el inciso (5) del Artículo 19.030 de la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida como “Código de Seguros de Puerto Rico”, a los fines de ampliar la cobertura de servicios en el hogar a menores de veintiún (21) años postrados en cama con diversidades físicas o fisiológicas complejas; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+En Puerto Rico, un poco más de cien (100) niños y jóvenes entre cero (0) meses a veintiún (21) años de edad viven con diversidades físicas y fisiológicas complejas que les obligan a permanecer postrados en cama dado una diversidad de condiciones complejas, tales como parálisis cerebral, distrofia muscular, espina bífida, microcefalia, entre otras condiciones, denominadas como “condiciones raras”, que aún permanecen sin nombrar por la ciencia, pero que se mantienen bajo investigación. Dicha población urge una atención especial, toda vez que algunos de sus integrantes requieren de un cuidado superior, como lo es el tratamiento de úlceras, reposicionamiento, alimentación, aseo, entre otras necesidades. Cabe destacar que los servicios de salud en el hogar pediátrico son una alternativa razonable y costo efectiva para la atención de las necesidades de esta población, al menos en lo que se refiere al servicio de salud en el hogar pediátrico, ya que dichos servicios aspiran a minimizar riesgos de hospitalización, manteniendo un cuidado salubrista en el hogar pediátrico con personal altamente capacitado, entre estos servicios de enfermería, terapia respiratoria y técnicos de emergencias médicas-paramédico.
+
+Los servicios de cuidado en el hogar pediátrico son importantes ya que tienen el propósito de educar e integrar a los padres, madres o encargados en el cuidado del paciente. Además, cuidar pacientes con condiciones crónicas, por tiempo prolongado, puede generar el síndrome del cuidador quemado, esto debido al requerimiento de tiempo y aislamiento social. El ofrecimiento de servicios en el hogar puede contribuir a dar un respiro y tiempo libre al cuidador principal. Por otro lado, la población pediátrica es propensa a desmejorar o descompensar su salud más rápido que un adulto. Pacientes pediátricos sin un cuido adecuado en el hogar pueden experimentar complicaciones médicas, muchas veces mortales, riesgos de lesiones graves, reingresos frecuentes a los hospitales con costos más elevados en atención médica y carga familiar excesiva.
+
+Por todo lo cual, esta Asamblea Legislativa entiende necesario reconocer expresamente el derecho y beneficio de los pacientes menores de veintiún (21) años de edad, postrados en cama debido a diversidades físicas o fisiológicas complejas, a recibir servicios de cuidado de salud en el hogar.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
