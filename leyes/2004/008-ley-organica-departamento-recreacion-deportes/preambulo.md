@@ -25,7 +25,10 @@ Ley Núm. 183 de 5 de Agosto de 2018
 Ley Núm. 37 de 27 de Mayo de 2019
 Ley Núm. 116 de 1 de Agosto de 2019
 Ley Núm. 131 de 1 de Agosto de 2019
-Ley Núm. 67 de 20 de Julio de 2022)
+Ley Núm. 67 de 20 de Julio de 2022
+Ley Núm. 106 de 16 de Diciembre de 2022
+Ley Núm. 108 de 16 de Diciembre de 2022
+Ley Núm. 43 de 27 de Febrero de 2023)
 
 Para disponer la reestructuración del Departamento de Recreación y Deportes; establecer la
 política pública respecto a la recreación y los deportes; crear el Fondo Especial del
