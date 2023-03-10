@@ -5,7 +5,8 @@
 Ley Núm. 121 de 1 de agosto de 2019, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 77 de 31 de Julio de 2020)
+Ley Núm. 77 de 31 de julio de 2020
+Ley Núm. 47 de 10 de marzo de 2023)
 
 Para establecer la Política Pública y la Carta de Derechos de los Adultos Mayores; establecer
 las responsabilidades de las agencias e instrumentalidades del Gobierno; establecer el
@@ -42,6 +43,7 @@ bienestar y su participación en la comunidad.
 Un Puerto Rico como Estado Posibilitador, donde los recursos se coloquen en función del
 adulto mayor para su bienestar en su sentido más amplio, procurando su completa integración a la
 sociedad, reconociendo sus aportaciones y la necesidad de tener un envejecimiento activo, según
+
 definido por la Organización Mundial de la Salud, como también proveyendo los mecanismos a
 aquellos que por su condición requieran cuidados especializados.
 
