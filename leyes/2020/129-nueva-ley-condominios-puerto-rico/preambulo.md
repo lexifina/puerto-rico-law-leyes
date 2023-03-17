@@ -7,7 +7,8 @@ Ley Núm. 129 de 16 de agosto de 2020, según enmendada
 {Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 83 de 30 de diciembre de 2021)
+Ley Núm. 83 de 30 de diciembre de 2021
+Ley Núm. 50 de 17 de marzo de 2023)
 
 Para establecer la “Ley de Condominios de Puerto Rico”, a los fines de actualizar las normas
 que rigen la convivencia en los condominios; derogar la Ley Núm. 104 de 25 de junio de
@@ -45,6 +46,7 @@ presente legislación.
 
 El Tribunal Supremo ha sido fuente importante, ofreciendo su interpretación a distintas y
 variadas controversias que han surgido a través de los años con relación a esta Ley. Con la
+
 aprobación de la “Ley de Condominios”, se estableció una regulación detallada y completa del
 Régimen de Propiedad Horizontal con el objetivo de promover este tipo de construcciones a fin de
 que familias que habitasen en áreas urbanas densamente pobladas donde el costo de la vivienda
@@ -92,9 +94,9 @@ apartamento de uno residencial a uno no residencial y viceversa. Esta nueva Ley 
 para obras necesarias para la conservación o seguridad del inmueble solo se requiere de la
 aprobación de una mayoría simple de los titulares, siempre y cuando dicha obra no afecte en forma
 adversa los elementos comunes del inmueble. En dicho caso, se requerirá el consentimiento de dos
-
 terceras partes (2/3) de los titulares, que a su vez, reúnan dos terceras partes (2/3) de las
 participaciones en las áreas comunes, aclarando que no se podrá nunca realizar obra que afecte la
+
 solidez del edificio. Sin embargo, se mantiene el requisito de unanimidad en varias de sus
 disposiciones, respecto a los inmuebles sometidos al régimen de propiedad horizontal, previo a la
 aprobación de esta Ley.
@@ -141,7 +143,6 @@ veinticuatro (24) horas para convocar. También se adoptan diferentes medios tec
 notificación, como el correo electrónico o medios similares. También se autorizan los desembolsos
 para Obras para Atender Estado de Emergencia del fondo de reserva. Esto para cubrir gastos
 operacionales necesarios para atender un “Estado de Emergencia”, siempre y cuando cuente con
-
 la previa autorización mayoritaria del Consejo de Titulares debidamente convocado en asamblea
 extraordinaria para atender este asunto específico.
 
