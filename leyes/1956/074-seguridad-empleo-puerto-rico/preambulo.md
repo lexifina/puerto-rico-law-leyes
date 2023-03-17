@@ -66,7 +66,8 @@ Ley Núm. 185 de 8 de Diciembre de 2016
 Ley Núm. 4 de 26 de Enero de 2017
 Ley Núm. 167 de 29 de Julio de 2018
 Ley Núm. 60 de 1 de Julio de 2019
-Ley Núm. 54 de 26 de Mayo de 2020)
+Ley Núm. 54 de 26 de Mayo de 2020
+Ley Núm. 52 de 17 de Marzo de 2023)
 
 Estableciendo el seguro de empleo en el Estado Libre Asociado de Puerto Rico; disponiendo
 para el pago del seguro por desempleo, adiestramiento y readiestramiento; imponiendo
@@ -91,9 +92,9 @@ e incumbencia general que requiere la adopción por la Asamblea Legislativa de m
 tendientes a evitar su desarrollo y a aliviar la carga que el mismo produce y que recae sobre el
 trabajador desempleado y su familia. El logro de un seguro social requiere protección contra este
 gran riesgo a nuestra vida económica. Este objetivo puede obtenerse mediante el funcionamiento
+
 de oficinas públicas y gratuitas de empleo, adoptando métodos apropiados para reducir al mínimo
 el auge del desempleo, y mediante la acumulación sistemática de fondos durante períodos de
-
 empleo que permitan el pago de beneficios durante períodos de desempleo, manteniendo así el
 poder adquisitivo, promoviendo la movilidad y aprovechamiento de las mejores destrezas de
 aquellos trabajadores desempleados, y limitando las serias consecuencias sociales del desempleo.
