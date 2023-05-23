@@ -1,16 +1,22 @@
 # Título y exposición de motivos
 
-Ley de Préstamos y Garantía para el Establecimiento de Centros de Cuidado Diurno
-para Niños y Personas de Edad Avanzada, Centros de Actividades Múltiples para
-Personas de Edad Avanzada e Instituciones de Cuidado de Larga Duración, así
-como para Establecer el Fondo Rotativo para la Autogestión en Comunidades
-Especiales y de las Mujeres en Desventaja Económica
+“Ley del Programa de Garantías de Créditos e Inversión para el Establecimiento de
+Centros de Cuidado Diurno para la Niñez y Personas Adultos Mayores, Centros de
+
+Actividades Múltiples o Establecimientos de Cuidado Prolongado para Personas
+Adultos Mayores”
 
 Ley Núm. 212 del 29 de agosto de 2000, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 316 del 28 de diciembre de 2003
-Ley Núm. 265 del 9 de septiembre de 2004)
+Ley Núm. 265 del 9 de septiembre de 2004
+Ley Núm. 60 de 23 de mayo de 2023)
+
+Para crear la “Ley del Programa de Garantías de Créditos e Inversión para el
+Establecimiento de Centros de Cuidado Diurno para la Niñez y Personas Adultos
+Mayores, Centros de Actividades Múltiples o Establecimientos de Cuidado
+Prolongado para Personas Adultos Mayores”, y para asignar fondos.
 
 EXPOSICION DE MOTIVOS
 
