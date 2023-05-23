@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 62 de 23 de mayo de 2023
+
+Para enmendar los Artículos 1, 3, 4 y 5 de la Ley 22-2023, conocida como “Ley de Orientación al Consumidor Sobre la Información de Contacto de la Oficina Independiente de Protección al Consumidor en la Facturas de Compañías de Telecomunicaciones”, a los fines de conformarla al estado de derecho sustantivo vigente; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley Núm. 33 de 27 de junio de 1985, según enmendada, conocida como “Ley para Establecer Requisitos Procesales Mínimos para la Suspensión de Servicios Públicos Esenciales” reconoció en Puerto Rico el derecho a todo consumidor de un servicio de naturaleza esencial a objetar su factura oportunamente. Dicha Ley solo aplica a los consumidores de servicios provistos por corporaciones públicas. En el momento de su aprobación, la Ley Núm. 33 le aplicaba a la Autoridad de Energía Eléctrica, la Autoridad de Acueductos y Alcantarillados, la Autoridad de Teléfonos y la Autoridad de Comunicaciones. El Artículo 3 de esta Ley dispone un término de veinte (20) días para objetar la factura del servicio esencial, entre otros términos oportunos. Pero esta Ley es de aplicación únicamente a corporaciones públicas y no a proveedores privados de servicios, tales como las telecomunicaciones.
+
+Ante la privatización de las telecomunicaciones en Puerto Rico, la Junta Reglamentadora de Telecomunicaciones decidió aplicar mediante reglamento los mismos requisitos de la Ley Núm. 33 a las nuevas industrias privadas de telecomunicaciones. Se mantuvieron los términos aplicables de dicha Ley al aprobarse los Reglamentos 5939 y 5940 de la Junta Reglamentadora de Telecomunicaciones. Estos Reglamentos fundamentalmente calcaron las disposiciones de la Ley Núm. 33 y se las aplicaron a las empresas privadas, ya que luego de la privatización, la Ley Núm. 33 no les era aplicable. La base legal de estos Reglamentos fue la Ley 213-1996, según enmendada, conocida como “Ley de Telecomunicaciones de Puerto Rico de 1996”, que le proveyó amplia autoridad a la Junta Reglamentadora de Telecomunicaciones de establecer los criterios regulatorios aplicables a la industria de telecomunicaciones. La Junta Reglamentadora creó una unidad encargada de atender querellas de los clientes y requiere que se les notifique a los clientes del derecho a querellarse sobre sus facturas. Dicha unidad continúa operando hoy en día.
+
+Las disposiciones de los Reglamentos 5939 y 5940 fueron incluidas en el 2011 por el Reglamento 8065, que sustituyó a los anteriores. Este Reglamento 8065 continúa en vigor luego de que la Junta Reglamentadora de Telecomunicaciones se convirtiera en el Negociado de Telecomunicaciones, adscrito a la Junta Reglamentadora de Servicio Público, bajo el Plan de Reorganización aprobado a dichos efectos y las disposiciones de la Ley 211-2018, según enmendada, conocida como “Ley de Ejecución del Plan de Reorganización de la Junta Reglamentadora de Servicio Público de Puerto Rico”.
+
+Esta Ley aclara los fundamentos legales del Reglamento 8065, reconociendo el derecho de los consumidores a querellarse de acuerdo con los términos de dicho Reglamento. Además, deja claro que la entidad con jurisdicción para atender querellas de los consumidores es el Negociado de Telecomunicaciones de la Junta Reglamentadora de Servicio Público conforme a la Ley 213-1996, según enmendada, conocida como “Ley de Telecomunicaciones de Puerto Rico”. De igual manera, realiza enmiendas técnicas a la Ley 22-2023 para conformarla al estado de derecho sustantivo que impera.
+
+Por todo lo cual esta Asamblea Legislativa del Estado Libre Asociado de Puerto Rico, en el esfuerzo constante de promover la protección de los consumidores, procura mediante esta legislación conformarla al estado de derecho sustantivo vigente.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
