@@ -8,7 +8,8 @@ Ley Núm. 122 del 6 de agosto de 2010, según enmendada
 Ley Núm. 42 de 14 de febrero de 2012
 Ley Núm. 155 de 4 de agosto de 2012
 Ley Núm. 31 de 19 de febrero de 2014
-Ley Núm. 58 de 25 de enero de 2018)
+Ley Núm. 58 de 25 de enero de 2018
+Ley Núm. 65 de 12 de junio de 2023
 
 Para establecer la “Ley para el Financiamiento del Programa “Mi Nuevo Hogar” [Nota: Sustituido
 por la “Ley para el Financiamiento del Programa Llave Dorada”]; enmendar el apartado (2) del
@@ -43,6 +44,7 @@ El éxito de este programa ha sido tal, que desde su implantación en los primer
 separaron fondos para proveer 530 bonos. Esto ha ayudado a disponer del inventario de viviendas
 nuevas y de reventa favoreciendo el fortalecimiento de la industria de los bienes raíces y por ende
 la economía de Puerto Rico. Hasta abril de 2010 se habían ayudado a cerca de 6,000 familias e
+
 invertido más de $27 millones, entre fondos propios y asignaciones del Plan de Estímulo
 Económico Criollo.
 
