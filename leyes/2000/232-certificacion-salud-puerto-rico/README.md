@@ -1,6 +1,6 @@
-# Ley Núm. 232 de 30 de agosto de 2000: Para crear la Ley de Certificación de Salud de Puerto Rico; establecer el alcance de los requisitos de esta Ley; definir términos; y que el Departamento de Salud adopte todas aquellas providencias reglamentarias pertinentes para el cumplimiento de esta Ley.
+# Ley Núm. 232 de 30 de agosto de 2000: Ley de Certificación de Salud de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{268792E0-533A-4DF1-8DAE-FCE6CD1B01C4}.doc>
-- Date: 2000-08-30 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2000-08-30; en vigor el 30 de agosto de 2000)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423024436 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/232-2000.pdf>
+- Date: 2023-06-12 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 67 de 12 de junio de 2023; fecha de aprobación de esa última enmienda (12 de junio de 2023); ley original aprobada el 30 de agosto de 2000; en vigor el 12 de junio de 2023)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 6
