@@ -2,10 +2,13 @@
 
 Ley de la “Semana de las Organizaciones Juveniles de Puerto Rico”
 
-Ley Núm. 67 del 5 de julio de 1988
+Ley Núm. 67 del 5 de julio de 1988, según enmendada
 
-Para declarar la semana que termina el cuarto domingo del mes de junio de cada año “Semana
-de las Organizaciones Juveniles de Puerto Rico”.
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 71 de 26 de junio de 2023)
+
+Para declarar la semana del primer lunes de febrero de cada año “Semana de las Organizaciones
+Juveniles de Puerto Rico”.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -42,10 +45,10 @@ superación, de suerte que en su día esté preparada para asumir el liderato qu
 corresponderá, el presidente del Concilio de Organizaciones Juveniles, Sr. Ángel Ortiz, ha tenido
 la feliz idea de dedicarle una semana al año, a exaltar los valores de la juventud. Dicha iniciativa
 ha sido acogida con justificado beneplácito por esta Asamblea Legislativa que entiende debe
+
 hacerse un reconocimiento oficial a todas las Organizaciones Juveniles de Puerto Rico, declarando
 la Semana de las Organizaciones Juveniles de Puerto Rico. Dicha semana será la que termine el
 cuarto domingo del mes de junio de cada año, día a que a su vez ha sido declarado Día de la
-
 Juventud mediante la Ley Núm. 13 de 18 de abril de 1974, según enmendada, culminando así la
 Semana de las Organizaciones Juveniles con el Día de la Juventud.
 
