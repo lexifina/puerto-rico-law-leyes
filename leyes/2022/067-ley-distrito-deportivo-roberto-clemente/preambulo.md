@@ -2,7 +2,10 @@
 
 “Ley del Distrito Deportivo Roberto Clemente”
 
-Ley Núm. 67 de 20 de julio de 2022
+Ley Núm. 67 de 20 de julio de 2022, según enmendada
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 92 de 8 de agosto de 2023)
 
 Para crear el Distrito Deportivo Roberto Clemente, a los fines de transformar y establecer la
 política pública del Estado Libre Asociado de Puerto Rico sobre el uso y operación de
@@ -43,9 +46,9 @@ en el Municipio de Carolina.
 
 Tratándose de tan importante encomienda para el pueblo de Puerto Rico, a través de los años
 la Legislatura ha destinado al desarrollo de la Ciudad Deportiva asignaciones presupuestarias de
+
 millones de dólares. De igual forma, la Asamblea Legislativa ha enmendado la Ley Núm. 133, con
 el propósito de facilitar el desarrollo de Ciudad Deportiva. Sin embargo, aun con los fondos
-
 otorgados mediante asignaciones presupuestarias de la Legislatura de Puerto Rico y con las
 medidas legislativas aprobadas, el centro deportivo se estancó en su reapertura.
 
@@ -94,6 +97,7 @@ entidad que desarrolle los proyectos que se realicen en el mismo. La Autoridad s
 de la planificación y la organización del Distrito Deportivo, maximizando su potencial. El
 propósito es crear una alianza entre la Autoridad y el Departamento de Recreación y Deportes que
 faculta a la Autoridad a desarrollar las facilidades, además del plan de trabajo a desarrollarse dentro
+
 del Distrito Deportivo, dejando al Departamento de Recreación y Deportes de la titularidad del
 terreno, además de un rol esencial en la administración y operación de los terrenos en el día a día.
 
