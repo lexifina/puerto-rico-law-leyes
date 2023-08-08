@@ -13,7 +13,8 @@ Ley Núm. 181 de 30 de diciembre de 2013
 Ley Núm. 130 de 22 de julio de 2015
 Ley Núm. 145 de 4 de septiembre de 2015
 Ley Núm. 71 de 5 de agosto de 2017
-Ley Núm. 145 de 30 de octubre de 2020)
+Ley Núm. 145 de 30 de octubre de 2020
+Ley Núm. 94 de 8 de agosto de 2023)
 
 Para derogar la Ley Núm. 22 de 22 de abril de 1931, según enmendada, conocida como “Ley
 del Tribunal Examinador de Médicos de Puerto Rico”; crear la “Ley de la Junta de
@@ -45,8 +46,8 @@ profesión a niveles que desvirtúan el carácter integral del ser humano.
 Los adelantos en el campo de la salud y la medicina ocurren aceleradamente, por lo que hay
 que evitar que los pacientes estén expuestos al riesgo de recibir atención médica por personas que
 no estén autorizadas para ello. El Gobierno de Puerto Rico tiene como prioridad proteger la salud
-y seguridad de los ciudadanos. La Ley Núm. 22 de 22 de abril de 1931, según enmendada, fue el
 
+y seguridad de los ciudadanos. La Ley Núm. 22 de 22 de abril de 1931, según enmendada, fue el
 comienzo de tal protección a la salud y bienestar general, pero al presente su texto no ha sido lo
 suficiente para obligar a los funcionarios a cargo de la misma a cumplir con su responsabilidad
 ética y social. Es necesaria la intervención de esta Asamblea Legislativa para atender este asunto
@@ -95,6 +96,7 @@ profesionales entiendan la importancia de la reflexión y de la formación perma
 conciencia ética profesional. La educación profesional para la conciencia ética capacita y
 sensibiliza para que se puedan identificar las situaciones que tienen alcance moral, para que se
 puedan identificar los principios que están implicados y además puedan deliberar en la situación
+
 y encontrar los cursos de acción éticamente justificados en las circunstancias concretas que
 configuran cada caso particular.
 
