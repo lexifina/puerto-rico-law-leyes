@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 93 de 8 de agosto de 2023
+
+Para viabilizar de manera excepcional la configuración de la Junta de Contratistas de Servicios de Impermeabilización, Sellado y Reparación de Techos de Puerto Rico y permitir la otorgación de la licencia a sus integrantes sin necesidad de tomar examen alguno, sujeto al cumplimiento de ciertos requisitos; permitir un nuevo término de doce (12) meses para que dicha Junta, una vez constituida, otorgue licencias sin la necesidad de examen, sujeto al cumplimiento de ciertos requisitos; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Dada las condiciones climáticas y sísmicas de Puerto Rico, muchas personas se ven obligadas a contratar los servicios de impermeabilización, reparación o sellado de techos. Con el fin de garantizar que toda persona que se dedique a proveer este servicio esté debidamente certificada, la Ley 281-2000, según enmendada, conocida como “Ley de la Junta de Contratistas de Servicios de Impermeabilización, Sellado y Reparación de Techos de Puerto Rico”, creó dicha Junta para establecer los controles necesarios que protegieran a los consumidores de incumplimientos o deficiencias en los servicios de impermeabilización, sellado y reparación de techos en Puerto Rico.
+
+Bajo dicho estatuto se dispuso que la Secretaría de Estado concediera a los primeros integrantes de la Junta de Contratistas de Servicios de Impermeabilización, Sellado y Reparación de Techos de Puerto Rico la correspondiente licencia, sin necesidad de tomar examen alguno.
+
+El estado de derecho vigente requiere que al menos tres (3) integrantes de la Junta sean contratistas, mayores de edad, gozar de buena reputación moral, ser residentes de Puerto Rico, y tener licencia como contratistas de impermeabilización, sellado y reparación de techos en Puerto Rico. La citada Ley 281 contemplaba una sucesión de los integrantes, según los términos dispuestos, sin necesidad de reiniciar la Junta y por ello no se vislumbró́ la posibilidad de eximir por una segunda ocasión a los integrantes nombrados.
+
+Sin embargo, actualmente la Junta no está́ operando y no existen contratistas que cuenten con una licencia vigente, incluyendo los últimos integrantes de la Junta. Ante este escenario, resulta indispensable aprobar legislación que pueda configurar nuevamente la Junta de Contratistas de Servicios de Impermeabilización, Sellado y Reparación de Techos de Puerto Rico, con el requisito de eximir de examen a los integrantes que requieren la licencia correspondiente.
+
+Por otro lado, la citada Ley 281-2000, supra, permitía que la Junta otorgara licencias sin examen, dentro del término de seis (6) meses desde la aprobación de dicho estatuto. En el 2004, la Ley 551-2004 enmendó la citada Ley 281-2000, para, entre otras cosas, permitir la otorgación de la licencia, por un nuevo término de seis (6) meses, sin la necesidad de tener que aprobar examen alguno, siempre y cuando se cumplieran con los requisitos mínimos establecidos. Posteriormente, mediante la Ley 5-2006, se permitió que corriera un término adicional de seis (6) meses, luego de aprobado el Reglamento Interno de la Junta, para otorgar licencias sin examen. Ello porque la Ley 281-2000, ante, otorgaba un término inicial de seis (6) que no se pudo ejecutar, debido a que la Junta se constituyó al año de haberse aprobado la legislación y no se contaba con un reglamento aprobado por esta.
+
+Actualmente, resulta necesario permitir de manera excepcional mediante esta Ley Especial, un nuevo término de doce (12) meses para que la Junta, una vez constituida, otorgue licencias sin la necesidad de examen. De esta forma estos profesionales formarán parte de la cadena de trabajadores importantes para la reconstrucción de Puerto Rico. Todo lo anterior se hará como parte de un ejercicio de política pública para poder modernizar todas las normas relacionadas con la fiscalización y licenciamiento de las profesiones en Puerto Rico, conforme al alto interés público para la debida protección del consumidor que contrata los mismos y merece un servicio de excelencia, seguro y confiable para realizar mejoras a su hogar.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
