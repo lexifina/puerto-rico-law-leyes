@@ -1,0 +1,27 @@
+# Título y exposición de motivos
+
+Ley Núm. 91 de 8 de agosto de 2023
+
+Para añadir un nuevo Artículo 1.018-A a la Ley 107-2020, según enmendada, conocida como “Código Municipal de Puerto Rico”; con el fin de permitir planes de pago para las sentencias finales y firmes pendientes de pago de los municipios hasta el 1 de julio de 2030; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Con la aprobación de la Ley 66-2014 y posteriormente la Ley 3-2017, según enmendada, conocida como “Ley para Atender la Crisis Económica, Fiscal y Presupuestaria para Garantizar el Funcionamiento del Gobierno de Puerto Rico”, se adoptó una política pública de esta Asamblea Legislativa que establece que la responsabilidad fiscal es la clave para que Puerto Rico recupere su credibilidad ante los inversionistas y mercados financieros, restablezca su crédito y regrese al camino del manejo responsable de la deuda y de sus finanzas, logrando una eficiente reestructuración de la misma. Esta Ley resultó ser necesaria para atender la grave crisis fiscal, económica y presupuestaria por la que atravesaba el Gobierno a la fecha de su aprobación, 23 de enero de 2017.
+
+La política pública así establecida, garantizó la continuidad de la gestión pública en áreas esenciales de salud, seguridad, educación, trabajo social y desarrollo, entre otros, así como la prestación de los servicios necesarios e indispensables para la ciudadanía.
+
+Luego de la aprobación de la referida Ley, Puerto Rico fue impactado por un gran número de fenómenos atmosféricos, huracanes devastadores, terremotos y la pandemia causada por el COVID-19. La pandemia mundial provocada por el COVID-19 ha impactado distintos sectores de nuestra sociedad de manera significativa. En particular la economía del sector gubernamental y del país en general se encuentra en niveles críticos. El impacto a las economías de los municipios ha sido devastador pues la reducción en las operaciones del sector empresarial y consecuente reducción de la actividad económica a causa de la pandemia, se ha reflejado en una merma significativa y sustancial en los recaudos municipales.
+
+Como es de esperarse, los municipios de Puerto Rico no han sido la excepción, en esta crisis económica. Los mismos son la primera línea con la ciudadanía, y sus servicios son esenciales para todos. Esta crisis ha golpeado fuertemente a la mayoría de los municipios, quienes han tenido que hacer recortes y tomar decisiones difíciles para seguir operando.
+
+Desde la aprobación de la Ley 66, y posteriormente la Ley 3, las agencias y los Municipios han podido llevar a cabo planes de pago para el pago de sentencias finales y firmes pendientes. De esta manera, los municipios se han protegido de tener que pagar sumas globales, que pondrían en precario sus finanzas.
+
+A tales fines, el Artículo 13 de la Ley 3-2017, en particular dispone que “[a]nte el impacto negativo a la estabilidad fiscal y operacional del Gobierno de Puerto Rico, incluyendo los gobiernos municipales, que conllevaría el pago mediante una suma global, las disposiciones de este Artículo serán aplicables a todas las sentencias finales y firmes, con excepción de las relacionadas con expropiaciones, que a la fecha de la aprobación de esta Ley se encuentren pendientes de pago, así como a las que durante el transcurso de la vigencia de esta Ley se emitan, donde las agencias, instrumentalidades, corporaciones públicas, los municipios o el Gobierno de Puerto Rico estén en la obligación de efectuar un desembolso de fondos con cargo al Fondo General, el fondo de la corporación pública que se trate, o con cargo al presupuesto municipal, según fuera el caso”.
+
+Con la aprobación de la Ley 107-2020, se adoptó el “Código Municipal de Puerto Rico”, con el fin de recoger en un solo documento, toda la legislación relacionada a los municipios. Dicho Código, en su Artículo 1.018, establece las Facultades, Deberes y Funciones Generales del Alcalde. Entre las facultades del Alcalde se encuentra representar al municipio en acciones judiciales o extrajudiciales promovidas por o en contra del municipio. Dicho Artículo también establece que el alcalde tendrá la facultad de someter ante la Legislatura Municipal, los procesos para solicitar un plan de pago, según autoriza la Ley 3.
+
+No obstante, las medidas de responsabilidad fiscal que establece la Ley 3 están estuvieron en vigor hasta el 1 de julio de 2021. Esto significa que, a partir de esa fecha, los Municipios no podrán ofrecer planes de pago en sentencias finales y firmes pendientes de pago. En ese sentido, el pago de toda sentencia cuyo caso se haya radicado posterior a esa fecha no podrá ser objeto de los planes de pago de la Ley 66 o la Ley 3. Por tal razón, esta Ley crea un proceso temporero de pago de sentencias finales y firmes en el Código Municipal. Obviamente, aquellas sentencias cuyos casos se hayan presentado antes del 1 de julio de 2021 seguirán bajo las disposiciones de la Ley 3 y la Ley 66. En ese sentido, la presente Ley es para los casos presentados del 1ro de julio de 2021 en adelante.
+
+La situación fiscal de los municipios exige que se enmiende el Código Municipal, a los fines de extender hasta el 1 de julio de 2030, la autorización a los municipios para ofrecer planes de pago. De esta manera, nos aseguramos que nuestros municipios sigan operando y ofreciendo servicios esenciales a la ciudadanía.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
