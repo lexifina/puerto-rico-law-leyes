@@ -1,5 +1,12 @@
 # Título y exposición de motivos
 
+«english»
+
+Advertencia: Esta versión de la Ley 379-1948 se compila omitiendo las enmiendas de la Ley 41-2022 la cual fue
+anulada por Decisión de la Jueza Laura T Swain emitida el 3 de marzo de 2023 en In re: FOMB v. Pierluisi Urrutia,
+
+17-BK3283-LTS (Adv. Proc. 22-00063-LTS).
+
 Ley para Establecer la Jornada de Trabajo en Puerto Rico
 
 Ley Núm. 379 de 15 de mayo de 1948, según enmendada
@@ -21,7 +28,11 @@ Ley Núm. 7 de 4 de enero de 2002
 
 Ley Núm. 143 de 16 de noviembre de 2009
 Ley Núm. 4 de 26 de enero de 2017
-Ley Núm. 41 de 20 de junio de 2022)
+Ley Núm. 82 de 8 de agosto de 2023)
+
+[Enmiendas No Incorporadas:
+
+Ley Núm. 41 de 20 de junio de 2022 (anulada, por lo que esta compilación se retrotrae a la versión anterior)]
 
 Para establecer la jornada de trabajo en Puerto Rico; proveer el pago de un tipo doble de salario
 por las horas trabajadas en exceso de la jornada legal; fijar períodos de descanso,
