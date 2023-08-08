@@ -1,12 +1,15 @@
 # Título y exposición de motivos
 
+«english»
+
 “Ley de los Centros Médicos Académicos Regionales de Puerto Rico”
 
 Ley Núm. 136 de 27 de julio de 2006, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 177 de 6 de agosto de 2008
-Ley Núm. 103 de 27 de junio de 2011)
+Ley Núm. 103 de 27 de junio de 2011
+Ley Núm. 94 de 8 de agosto de 2023)
 
 Para crear los “Centros Médicos Académicos Regionales de Puerto Rico” a los fines de
 garantizar los talleres para la educación de profesiones de la salud, en especial para la
@@ -45,8 +48,8 @@ profesiones aliadas a la salud.
 Con el fin de fortalecer y desarrollar los programas para la educación de los profesionales
 de la salud, la investigación clínica, epidemiológica y sociomédica en Puerto Rico, se crean
 mediante este Proyecto de Ley Centros Médicos Regionales de Puerto Rico. Estas serán
-corporaciones públicas o privadas sin fines de lucro que respaldarán las Escuelas de Medicina
 
+corporaciones públicas o privadas sin fines de lucro que respaldarán las Escuelas de Medicina
 acreditadas del país, que ofrezcan programas acreditados de internados y residencias para
 profesionales de la salud, así como centros de investigación científica. Dichas escuelas y sus
 afiliados necesitan talleres clínicos hospitalarios, ambulatorios y pacientes que acudan a éstas
