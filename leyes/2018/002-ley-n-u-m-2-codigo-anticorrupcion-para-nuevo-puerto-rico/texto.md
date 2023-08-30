@@ -6,7 +6,8 @@ Ley Núm. 2 de 4 de enero de 2018, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 144 de 6 de septiembre de 2019
-Ley Núm. 11 de 12 de enero de 2023)
+Ley Núm. 11 de 12 de enero de 2023
+Ley Núm. 102 de 30 de agosto de 2023)
 
 Para consolidar las disposiciones anticorrupción de distintas leyes en un “Código
 Anticorrupción para el Nuevo Puerto Rico”; enmendar el Artículo 1.1 de la Ley 1-2012,
@@ -44,8 +45,8 @@ organizados.
 Puerto Rico tiene una tasa considerablemente alta de corrupción, usualmente relacionada al
 mal uso de fondos públicos. La modalidad de corrupción más frecuente en el país es la que se da
 a través de sobornos entre una empresa privada y un funcionario público. La mayoría de los casos
-que han llegado a los tribunales y ciertamente los más notables, se relacionan con la otorgación de
 
+que han llegado a los tribunales y ciertamente los más notables, se relacionan con la otorgación de
 contratos. Sin embargo, la corrupción no se limita al proceso de contratación de servicios, por lo
 que probablemente otros actos corruptos pasan desapercibidos.
 
@@ -97,8 +98,8 @@ los whistleblowers, pues fortalece las protecciones contra represalias para todo
 públicos y cualquier otra persona que denuncie actos de corrupción gubernamental. Por otro lado,
 facilitamos los mecanismos legales para que el Estado sea resarcido por aquellos que con su
 conducta, además de fallarle a la confianza depositada por el pueblo, afectan el erario público.
-Sobre el particular, se dispone que el Gobierno podrá reclamar civilmente para obtener
 
+Sobre el particular, se dispone que el Gobierno podrá reclamar civilmente para obtener
 compensación por el triple del daño causado al erario, siendo suficiente para probar la reclamación
 la sentencia de convicción por la conducta que causó la pérdida.
 
@@ -177,8 +178,8 @@ contratantes, en relación a un objeto cierto, materia del contrato, y en virtud
 establezca.
 (d) Contribución: cualquier pago, regalo, suscripción, comisión, concesión, beneficio, propina,
 préstamo, adelanto, soborno o cualquier promesa o acuerdo de concederlo.
-(e) Empleado público: persona que ocupa un cargo o está empleada en las agencias ejecutivas del
-Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial y no está investida con
+(e) Empleado público: persona que ocupa un cargo o está empleada en las agencias ejecutivas
+del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial y no está investida con
 parte de la soberanía del Estado, comprende a los empleados públicos regulares e irregulares, los
 que prestan servicios por contrato que equivalen a un puesto o cargo regular, los de nombramiento
 transitorio y los que se encuentran en período probatorio.
@@ -381,13 +382,20 @@ Puerto Rico por el término aplicable bajo el Artículo 6.8 de la Ley 8-2017. Cu
 un término, la persona quedará inhabilitada por diez (10) años contados a partir de la fecha en que
 termine de cumplir la sentencia.
 
-Todo contrato deberá incluir una cláusula de resolución en caso de que la persona que contrate
-con las agencias ejecutivas resultare convicta, en la jurisdicción estatal o federal, por alguno de los
-delitos que le inhabilitan para contratar bajo el inciso anterior.
+Todo contrato vigente será rescindido de manera inmediata de advenir durante su vigencia una
+convicción, por cualquiera de los delitos establecidos en las disposiciones mencionadas en el
+párrafo anterior. Todo contrato deberá incluir una cláusula de rescisión en caso de que la persona
+que contrate con las agencias ejecutivas resultare convicta, en cualquier jurisdicción local o
+federal, por alguno de los delitos que le inhabilitan para contratar según lo dispuesto en este
+Artículo.
 
-En los contratos se certificará que la persona no ha sido convicta, en la jurisdicción estatal o
+En los contratos se certificará que la persona no ha sido convicta, en la jurisdicción local o
 federal, por ninguno de los delitos antes dispuestos. El deber de informar será de naturaleza
 continua durante todas las etapas de contratación y ejecución del contrato.
+
+Las agencias ejecutivas que tengan la obligación de rescindir un contrato al amparo de lo
+establecido en esta Ley, deberán aprobar un plan de transición y contingencia para asegurar la
+continuidad de servicios esenciales.
 
 Artículo 3.5. — Procedimiento. (3 L.P.R.A. § 1883d)
 
@@ -411,13 +419,14 @@ empleado de la Rama Ejecutiva, las agencias deberán notificar copia de la misma
 Artículo 3.7. — Sanciones y penalidades. (3 L.P.R.A. § 1883f)
 
 El incumplimiento por parte de cualquier persona de cualquiera de las disposiciones del
-Artículo 3.2 de este Código será causa suficiente para que el Gobierno de Puerto Rico pueda dar
-por terminado el contrato. Además, el Gobierno, a través del Secretario de Justicia, podrá reclamar
-indemnización al amparo del Artículo 5.2 de este Código.
+Artículo 3.2, o que sea convicta por cualquiera de los delitos mencionados en el Artículo 3.4 de
+este Código conllevará la rescisión inmediata de cualquier contrato vigente. Además, el Gobierno,
+a través del Secretario de Justicia, podrá reclamar indemnización al amparo del Artículo 5.2 de
+este Código.
 
 Toda persona que viole intencionalmente las prohibiciones y disposiciones establecidas en los
 incisos (f), (j) (k) (l) (o), y (p) del Artículo 3.2 será culpable de delito grave con pena de reclusión
-por un fijo de tres (3) años y multa de cinco mil (5,000) dólares. Además, el Tribunal podrá
+por un tiempo fijo de tres (3) años y multa de cinco mil (5,000) dólares. Además, el Tribunal podrá
 imponer las penas de restitución, prestación de servicios comunitarios, de suspensión o de
 revocación de licencia, permiso o autorización.
 
@@ -452,6 +461,7 @@ empleada, en el Gobierno de Puerto Rico.
 (b) “Empleado público”: aquella persona que ocupa un cargo o está empleada en las agencias
 ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial y no está
 investida con parte de la soberanía del Estado, comprende a los empleados públicos regulares e
+
 irregulares, los que prestan servicios por contrato que equivalen a un puesto o cargo regular, los
 de nombramiento transitorio y los que se encuentran en período probatorio.
 (c) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico y sus
@@ -459,7 +469,6 @@ organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporacio
 instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
 conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
 las dependencias y las oficinas adscritas a ésta.
-
 (d) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
 entidad jurídica o agente de éstos.
 
@@ -506,7 +515,6 @@ cuando el denunciante, querellante o testigo de alegados actos constitutivos de 
 acusado o convicto como coautor de los mismos actos ilegales sobre los que ofrece información o
 presta declaración, y se inician o se han iniciado los procedimientos administrativos para
 imponerle medidas disciplinarias, separarlo del servicio público o destituirlo del cargo conforme
-
 a las normas y reglamentos que rigen la administración de recursos humanos y el debido proceso
 de ley.
 
@@ -549,6 +557,7 @@ remedios administrativos antes de incoar la acción civil.
 La parte demandante en la causa de acción aquí dispuesta podrá probar la violación de sus
 derechos mediante evidencia directa o circunstancial. Por otro lado, la persona podrá establecer un
 caso prima facie de violación a las disposiciones del Artículo 4.2 de este Código, probando que
+
 coopera o cooperó con alguna investigación sobre corrupción gubernamental que afecta o afectó a
 alguna persona con quien la parte demandada tuviese algún vínculo o relación, sea directa o
 indirecta, y que subsiguientemente a dicha cooperación fue despedido, hostigado, discriminado,
@@ -556,7 +565,6 @@ amenazado o le fue suspendido cualquier derecho, beneficio o protección. Una ve
 anterior, la parte demandada deberá alegar y fundamentar el hecho de que no fue la persona
 causante del daño, que no existe el daño alegado o que hubo una razón legítima para su actuación.
 En caso de que la parte demandada presente prueba robusta y convincente para rebatir la
-
 presunción de violación al Artículo 4.2, el demandante deberá probar por preponderancia de la
 prueba que las defensas exculpatorias alegadas por la parte demandada no son realmente
 excluyentes de su responsabilidad.
@@ -569,9 +577,8 @@ Título, la convicción penal o la determinación de responsabilidad civil por u
 jurisdicción y competencia constituirá causa suficiente para la formulación de cargos conforme a
 las normas y reglamentos que rigen los procedimientos administrativos aplicables.
 
-Artículo 4.7. — Representación Legal a Funcionarios y Empleados Públicos. [Nota: La Ley 144-
-
-2019 añadió este nuevo Artículo y renumeró el subsiguiente]
+Artículo 4.7. — Representación Legal a Funcionarios y Empleados Públicos. (3 L.P.R.A. §
+1884e-1) [Nota: La Ley 144-2019 añadió este nuevo Artículo y renumeró el subsiguiente]
 
 Cualquier funcionario o empleado público que alegue una violación a las disposiciones del
 Artículo 4.2 de este Código tendrá derecho a recibir y podrá solicitar al Departamento del Trabajo
@@ -601,7 +608,6 @@ Rico, a nivel federal, estatal o cualquier otra jurisdicción de los Estados Uni
 Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vice-presidente,
 director, director ejecutivo, o a todo miembro de una Junta de Oficiales o Junta de Directores, o
 persona que desempeñe funciones equivalentes.
-
 (c) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
 civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
 cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
@@ -650,7 +656,6 @@ competente.
 En aquellos casos en que la convicción o alegación de culpabilidad no fuere declarada bajo las
 leyes de Puerto Rico, sólo podrán considerarse para efectos de esta Ley aquellas sentencias o
 decretos de autoridades judiciales competentes en que se haya declarado la culpabilidad del
-
 acusado más allá de toda duda razonable en acusaciones por delitos cuya tipificación exija probar
 todos los elementos de algún delito tipificado en las Leyes de Puerto Rico.
 
@@ -697,7 +702,6 @@ funciones, cargos o puestos.
 (b) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico y sus
 organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporaciones públicas,
 instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
-
 conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
 las dependencias y las oficinas adscritas a ésta.
 (c) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
@@ -775,6 +779,7 @@ hasta tanto sean habilitadas de conformidad a dicha Sección.
 Una vez el Director de la Oficina de Administración y Transformación de los Recursos
 Humanos del Gobierno de Puerto Rico corrobore que la persona convicta ha sido habilitada y así
 se le acredite al Secretario del Departamento de Justicia, éste último tendrá la obligación de
+
 eliminar del Registro de Personas Convictas por Corrupción toda la información concerniente a la
 convicción particular.
 
@@ -861,6 +866,7 @@ y Libertad a Prueba”, para que lea como sigue:
 El Tribunal de Primera Instancia podrá suspender los efectos de la sentencia de
 reclusión en todo caso de delito grave y todo caso de delito menos grave que surja de los
 mismos hechos o de la misma transacción, que no fuere:
+
 (a) ...
 (b) Uno de los siguientes delitos graves: actos lascivos cuando la víctima sea menor de catorce
 (14) años, secuestro, escalamiento, robo, estrago, homicidio negligente, soborno, oferta de
@@ -872,7 +878,6 @@ que le sustituya, o cualquier otro delito grave contra la función pública o lo
 (c) ...
 ...
 (g) ...
-
 (h) Uno de los siguientes delitos graves cuando se cometa en conexión con un delito de los
 mencionados en el inciso (b) de este Artículo: impedimento o persuasión de incomparecencia
 de testigos; perjurio; fraude o engaño sobre testigos; amenaza o intimidación a testigos;
@@ -924,7 +929,6 @@ someter cada seis (6) meses ante el Administrador una declaración jurada hacien
 constar, que no ha cometido ninguno de los siguientes delitos:
 
 (1) apropiación ilegal agravada, en todas sus modalidades;
-
 (2) extorsión;
 (3) fraude en las construcciones;
 (4) fraude en la ejecución de obras de construcción;
@@ -1000,31 +1004,36 @@ subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsec
 subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada inconstitucional, la
 resolución, dictamen o sentencia a tal efecto dictada no afectará ni invalidará la aplicación del
 remanente de esta Ley a aquellas personas o circunstancias en que se pueda aplicar válidamente.
-Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales hagan cumplir
-las disposiciones y la aplicación de esta Ley en la mayor medida posible, aunque se deje sin efecto,
-anule, invalide, perjudique o declare inconstitucional alguna de sus partes, o aunque se deje sin
-efecto, invalide o declare inconstitucional su aplicación a alguna persona o circunstancia. Esta
-Asamblea Legislativa hubiera aprobado esta Ley sin importar la determinación de separabilidad
-que el Tribunal pueda hacer.
+
+Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales hagan
+cumplir las disposiciones y la aplicación de esta Ley en la mayor medida posible, aunque se deje
+sin efecto, anule, invalide, perjudique o declare inconstitucional alguna de sus partes, o aunque se
+deje sin efecto, invalide o declare inconstitucional su aplicación a alguna persona o circunstancia.
+Esta Asamblea Legislativa hubiera aprobado esta Ley sin importar la determinación de
+separabilidad que el Tribunal pueda hacer.
 
 Artículo 10.5. — Vigencia.
 
 Esta Ley entrará en vigor inmediatamente después de su aprobación.
 
-Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Estado Libre
-Asociado de Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas
-aprobadas para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es
+Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
+Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
 
-una compilación oficial y podría no estar completamente libre de errores inadvertidos. En el mismo se han
-incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
-a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
+compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
 
-letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
-caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
-dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
-de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
-la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Compilado por
+conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
+enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
+de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
+corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
 
-la Biblioteca de la Oficina de Gerencia y Presupuesto.
+fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
+gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
+Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
+
+web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
+Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
+
+Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
