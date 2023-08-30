@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+Ley Núm. 102 de 30 de agosto de 2023
+
+Para enmendar los Artículos 3.4 y 3.7 de la Ley 2-2018, según enmendada, conocida como “Código de Anticorrupción para el Nuevo Puerto Rico”, a fin de especificar y reafirmar la intención legislativa en cuanto a que la convicción de un contratista del Gobierno del Estado Libre Asociado de Puerto Rico por alguno de los delitos establecidos en la Ley conlleva la recisión inmediata del contrato sin discreción alguna por la agencia pertinente; disponer que el Gobierno, a través del Secretario de Justicia, podrá reclamar indemnización al amparo del Artículo 5.2 de este Código; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+La corrupción pública es un mal por el que Puerto Rico lleva atravesando desde hace décadas. Innumerables leyes se han aprobado para intentar atajar este problema de índole moral que afecta a los servicios que necesita el pueblo de Puerto Rico. Según la Exposición de Motivos de la Ley 2-2018, según enmendada, conocida como “Código de Anticorrupción para el Nuevo Puerto Rico”, “…Puerto Rico tiene una tasa considerablemente alta de corrupción, usualmente relacionada al mal uso de fondos públicos. La modalidad de corrupción más frecuente en el país es la que se da a través de sobornos entre una empresa privada y un funcionario público. La mayoría de los casos que han llegado a los tribunales y ciertamente los más notables, se relacionan con la otorgación de contratos. Sin embargo, la corrupción no se limita al proceso de contratación de servicios, por lo que probablemente otros actos corruptos pasan desapercibidos”. No obstante, la redacción que contempla tanto el Artículo 3.4 como el 3.7 resulta ambivalente en cuanto a la discreción que podría tener el Gobierno para rescindir un contrato, por ejemplo, en el caso de una corporación cuyo agente principal fue convicto por algunos de los delitos que establece la Ley. A pesar de que la intención legislativa es evitar que personas, naturales o jurídicas, tengan algún vínculo contractual con el Gobierno, no podemos dar espacio a otras interpretaciones. La buena práctica legislativa nos indica que debemos ser específicos, especialmente en estas legislaciones de naturaleza penal en donde está en juego el interés público.
+
+Así las cosas, esta Asamblea Legislativa comprometida con atacar y prever los actos de corrupción, aprueba la presente ley de manera que se aclare su redacción y reafirmar su intención legislativa de que todo contrato vigente sea rescindido de manera inmediata, si el contratante con el gobierno comete y es convicto por actos de corrupción.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
