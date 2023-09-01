@@ -7,7 +7,9 @@
 Ley Núm. 120 de 20 de junio de 2018, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 17 de 11 de Abril de 2019)
+Ley Núm. 17 de 11 de Abril de 2019
+
+Ley Núm. 112 de 1 de Septiembre de 2023)
 
 Para crear la “Ley para Transformar el Sistema Eléctrico de Puerto Rico”; a los fines de
 autorizar el marco legal requerido para la venta, disposición y/o transferencia de activos,
