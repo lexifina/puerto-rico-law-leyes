@@ -1,6 +1,6 @@
-# Ley Núm. 113 de 3 de octubre de 2023: Día de Concienciación sobre la Hepatitis en Puerto Rico
+# Ley Núm. 113 de 3 de octubre de 2023: Para declarar el 28 de julio de cada año como el “Día de Concienciación sobre la Hepatitis en Puerto Rico”
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250718135422 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/113-2023.pdf>
-- Date: 2023-10-03 (fecha de aprobación: "Ley Núm. 113 de 3 de octubre de 2023"; en vigor el 3 de octubre de 2023)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2023/lexl2023113.htm>
+- Date: 2023-10-03 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Notas al calce [1] http://www.salud.gov.pr/Sobre-tu-Salud/Pages/Condiciones/Hepatitis.aspx [2] https://www.who.int/es/campaigns/world-hepatitis-day/2019 [3] https://www.who.i"; aprobada el 2023-10-03; en vigor el 3 de octubre de 2023)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 4
