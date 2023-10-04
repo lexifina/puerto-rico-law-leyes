@@ -1,6 +1,6 @@
 # Ley Núm. 117 de 4 de octubre de 2023: Ley Protectora de Madres Atletas de Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260717233415 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/117-2023.pdf>
-- Date: 2023-10-04 (fecha de aprobación: "Ley Núm. 117 de 4 de octubre de 2023"; en vigor el 4 de octubre de 2023)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2023/lexl2023117.htm>
+- Date: 2023-10-04 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 117 de 4 de octubre de 2023"; en vigor el 4 de octubre de 2023)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 10
