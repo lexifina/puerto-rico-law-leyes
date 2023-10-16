@@ -7,7 +7,8 @@ Ley Núm. 170 de 20 de julio de 1979, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 111 de 20 de diciembre de 1991
 Ley Núm. 61 de 11 de abril de 2000
-Ley Núm. 94 de 30 de julio de 2016)
+Ley Núm. 94 de 30 de julio de 2016
+Ley Núm. 118 de 16 de octubre de 2023)
 
 Para reglamentar la práctica de la podiatría en el Estado Libre Asociado de Puerto Rico; crear
 la Junta Examinadora de Médicos Podiatras; establecer sus facultades y obligaciones y fijar
