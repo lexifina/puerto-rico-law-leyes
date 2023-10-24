@@ -1,6 +1,6 @@
-# Ley Núm. 120 de 24 de octubre de 2023: Ley para Designar la Reserva Natural Mar Chiquita
+# Ley Núm. 120 de 24 de octubre de 2023: Para designar la Reserva Natural Mar Chiquita en la zona costera del norte de Puerto Rico, en el Municipio de Manatí
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423204323 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/120-2023.pdf>
-- Date: 2023-10-24 (fecha de aprobación: "Ley Núm. 120 de 24 de octubre de 2023"; en vigor el 24 de octubre de 2023)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2023/lexl2023120.htm>
+- Date: 2023-10-24 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2023-10-24; en vigor el 24 de octubre de 2023)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 8
