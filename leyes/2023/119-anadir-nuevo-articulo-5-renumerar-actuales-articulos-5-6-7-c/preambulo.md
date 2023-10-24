@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 119 de 24 de octubre de 2023
+
+Para añadir un nuevo Artículo 5, renumerar los actuales Artículos 5, 6 y 7, como los Artículos 6, 7 y 8, respectivamente, y a su vez enmendarlos, y renumerar el actual Artículo 8, como 9, en la Ley 338-1998, según enmendada, conocida como “Carta de los Derechos del Niño”, a los fines de proveer para la creación y actualización continua de una denominada “Guía de Servicios para la Niñez”, a través de la cual se compilará en un solo documento, toda la información acerca de los programas, servicios y ayudas que ofrecen las agencias gubernamentales que sirven a la niñez, desde su nacimiento hasta la edad de veintiún (21) años; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Carta de Derechos del Niño es una compilación general, no exhaustiva, de los derechos que les son reconocidos a la niñez en Puerto Rico y de otros derechos que tienen como integrantes de la familia y la comunidad, y que por primera vez son reconocidos a través de la Ley 338-1998, según enmendada. En síntesis, esta Carta se crea bajo la premisa de que la Constitución del Estado Libre Asociado de Puerto Rico y numerosas leyes, reconocen una gama de derechos a la niñez. Sin embargo, se entendió importante desarrollar un documento que reflejara la importancia y el sentido de responsabilidad del Gobierno respecto a la niñez para la sociedad puertorriqueña.
+
+Ciertamente, los derechos consignados en la Carta, constituyen el reconocimiento por parte del Gobierno del Estado Libre Asociado de Puerto Rico de que la familia, como institución básica de la sociedad, tiene la responsabilidad de velar por el pleno desarrollo de la niñez. Para lograr ese objetivo entendió que se debía contar con el compromiso de la familia, la comunidad y el Gobierno. Así las cosas, se supone lo anterior resulte en la formación de una niñez sana, balanceada emocionalmente, en donde se formen y mejoren sus condiciones, tanto físicas, mentales y emocionales, donde no solo puedan ser personas productivas, también activamente comprometidos con su mejoramiento individual y como parte del colectivo.
+
+Por tanto, esta declaración de los derechos de los niños en Puerto Rico tuvo el propósito de destacar la importancia que tiene la debida atención a la niñez para su bienestar inmediato y para el futuro de la patria. Asimismo, recaba de las agencias públicas y de la empresa privada la realización del máximo esfuerzo para actuar y hacer efectivos estos derechos de la niñez de Puerto Rico.
+
+En cambio, a pesar de los esfuerzos encaminados por el Gobierno y la sociedad en general, vemos como el maltrato infantil sigue en una espiral ascendente en Puerto Rico. Para junio de 2021, el Departamento de la Familia informó haber recibido 6,221 referidos de maltrato infantil, de los cuales 624 fueron fundamentados. Esto representa un aumento de 21.4%, comparado con el mismo periodo para el 2020.
+
+Siendo la política pública del Gobierno del Estado Libre Asociado de Puerto Rico asegurar el mejor interés y la protección integral de los menores, nos parece razonable proveer para la creación de una “Guía de Servicios para la Niñez”, a través de la cual se compilará en un solo documento, toda la información acerca de los programas, servicios y ayudas que ofrecen las agencias gubernamentales que sirven a a la niñez, desde su nacimiento hasta la edad de los veintiún (21) años, incluyendo servicios prenatales. Esta Guía contemplará aspectos de educación, recreación, salud y de prevención de maltrato, negligencia y explotación, entre otros. Una vez confeccionada, esta deberá ser revisada cada dos años, a fin de modificarla y atemperarla a la realidad de los servicios y ayudas que se estén brindando a la niñez en ese momento.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
