@@ -1,6 +1,6 @@
-# Ley Núm. 122 de 1 de noviembre de 2023: Ley para el Programa de Competencias Universitarias en Diseño y Desarrollo
+# Ley Núm. 122 de 1 de noviembre de 2023: Ley para el Programa de Competencias Universitarias en Diseño y Desarrollo de Aplicaciones Móviles
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250428214616 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/122-2023.pdf>
-- Date: 2023-11-01 (fecha de aprobación: "Ley Núm. 122 de 1 de noviembre de 2023"; en vigor el 1 de noviembre de 2023)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2023/lexl2023122.htm>
+- Date: 2023-11-01 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2023-11-01; en vigor el 1 de noviembre de 2023)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 7
