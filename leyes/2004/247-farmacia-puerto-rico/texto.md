@@ -27,7 +27,8 @@ Ley Núm. 273 de 15 de diciembre de 2018
 Ley Núm. 274 de 15 de diciembre de 2018
 Ley Núm. 137 de 1 de agosto de 2019
 Ley Núm. 45 de 16 de abril de 2020
-Ley Núm. 142 de 9 de octubre de 2020)
+Ley Núm. 142 de 9 de octubre de 2020
+Ley Núm. 123 de 6 de noviembre de 2023)
 
 Para reglamentar el ejercicio de la profesión de farmacia y de la ocupación de técnico de
 farmacia; crear la Junta de Farmacia de Puerto Rico, determinar su organización y
@@ -124,8 +125,8 @@ Clínicos en Institución de Educación Superior. — Es el documento uniforme q
 Departamento de Salud para la radicación compulsoria de todo médico, dentista o podiatra que
 adquiera, conserve y administre medicamentos y/o productos biológicos en sus oficinas. El
 registro se radicará cada tres años durante el mes de nacimiento del médico, dentista o podiatra,
-en el año que le corresponda renovar su licencia profesional de médico, dentista o podiatra. El
 
+en el año que le corresponda renovar su licencia profesional de médico, dentista o podiatra. El
 registro se radicará por escrito de forma electrónica o en las oficinas de la División de Farmacias
 y Medicamentos adscrita a la Secretaría Auxiliar para la Reglamentación y Acreditación de
 Facilidades de Salud (S.A.R.A.F.S.).
@@ -168,10 +169,10 @@ receta a establecimientos autorizados según se dispone en esta ley.
 (o) Distribuidor al por menor de medicamentos sin receta. — Toda persona debidamente
 autorizada y registrada por el Secretario para vender al por menor medicamentos sin receta de
 acuerdo con las disposiciones de esta ley.
+
 (p) Distribuidor al por mayor de medicamentos veterinarios. — Toda persona
 debidamente autorizada y registrada para vender al por mayor medicamentos veterinarios, según
 se dispone en esta ley.
-
 (q) Distribuidor al por menor de medicamentos veterinarios sin receta. — Toda persona
 debidamente autorizada y registrada para vender al por menor medicamentos veterinarios sin
 receta, de acuerdo con las disposiciones de esta ley.
@@ -213,10 +214,10 @@ farmacia.
 en los récords del Departamento de Salud, responsable de velar por el fiel cumplimiento de las
 disposiciones de esta ley y de otras leyes que aplican a la manufactura, distribución y dispensación
 de medicamentos en Puerto Rico. En los casos de farmacéuticos regentes en la industria
+
 farmacéutica, se entenderá que se trata del farmacéutico en una empresa farmacéutica cuyo nombre
 aparece como tal en los expedientes del Departamento de Salud. Tendrá la responsabilidad, como
 miembro de un equipo multidisciplinario, de velar por el fiel cumplimiento de las disposiciones de
-
 esta ley y de otras leyes que aplican a la manufactura, empaque y distribución de medicamentos
 y administración de vacunas a humanos en Puerto Rico.
 (aa) Farmacia. — Establecimiento de servicio de salud, ubicado físicamente en la jurisdicción
@@ -251,28 +252,28 @@ Inspector Asesor en Servicios Farmacéuticos o tres (3) años de experiencia com
 Farmacia para cualificar como Inspector Auxiliar.
 (5) Tipos de Inspectores. —
 
-(a) Inspector Asesor en Servicios Farmaceuticos. — Es un farmacéutico debidamente
-licenciado por la Junta de Farmacia de Puerto Rico y que tenga su registro profesional
-vigente. Este podrá inspeccionar y examinar toda documentaci6n y actividades sujetas a
-las licencias, certificados y autorizaciones especiales expedidas al amparo de esta ley
-dentro de las siguientes facilidades:
+(a) Inspector Asesor en Servicios Farmacéuticos. — Es un farmacéutico
+debidamente licenciado por la Junta de Farmacia de Puerto Rico y que tenga su registro
+profesional vigente. Este podrá inspeccionar y examinar toda documentaci6n y actividades
+sujetas a las licencias, certificados y autorizaciones especiales expedidas al amparo de esta
+ley dentro de las siguientes facilidades:
 
 (1) Farmacias,
 (2) farmacias de la comunidad,
 (3) farmacias institucionales,
 (4) industrias farmacéuticas,
+
 (5) droguerías,
 (6) distribuidores de medicamentos con recetas,
 (7) instalaciones veterinarias,
 (8) industrias de gas y oxígeno, y
-
-(9) cualquier otra facilidad que el Secretario establezca mediante reglamentación a
-estos efectos. En adición, se faculta a inspeccionar y examinar toda documentación y
-actividades sujetas a cualquier otra licencia, como por ejemplo las licencias de
-botiquines, certificados y autorizaciones especiales que el Secretario establezca
-mediante reglamentación a estos efectos.
-(b) Inspector Auxiliar. — Es un Técnico de Farmacia debidamente licenciado por la Junta
-de Farmacia de Puerto Rico y que tenga su registro profesional vigente. Este podrá
+(9) cualquier otra facilidad que el Secretario establezca mediante
+reglamentación a estos efectos. En adición, se faculta a inspeccionar y examinar
+toda documentación y actividades sujetas a cualquier otra licencia, como por
+ejemplo las licencias de botiquines, certificados y autorizaciones especiales que el
+Secretario establezca mediante reglamentación a estos efectos.
+(b) Inspector Auxiliar. — Es un Técnico de Farmacia debidamente licenciado por la
+Junta de Farmacia de Puerto Rico y que tenga su registro profesional vigente. Este podrá
 inspeccionar y examinar toda documentación y actividades sujetas a las licencias,
 certificados y autorizaciones especiales expedidas al amparo de esta ley dentro de las
 siguientes facilidades:
@@ -280,11 +281,11 @@ siguientes facilidades:
 (2) Distribuidor al por menor de medicamentos sin receta.
 (3) Agentes representantes.
 (4) Distribuidor al por mayor de medicamentos veterinarios sin receta.
-(5) Distribuidor al por menor de medicamentos veterinarios con receta. En adición, se
-faculta a inspeccionar y examinar toda documentación y actividades sujetas a cualquier
-otra licencia, como por ejemplo las licencias de botiquines, certificados y
-autorizaciones especiales que el Secretario establezca mediante reglamentación a estos
-efectos.
+(5) Distribuidor al por menor de medicamentos veterinarios con receta. En
+adición, se faculta a inspeccionar y examinar toda documentación y actividades
+sujetas a cualquier otra licencia, como por ejemplo las licencias de botiquines,
+certificados y autorizaciones especiales que el Secretario establezca mediante
+reglamentación a estos efectos.
 (ff) Información confidencial. — Toda información obtenida durante la relación entre
 farmacéutico y paciente bajo la expectativa de que ésta no será divulgada, incluyendo información
 de salud protegida del paciente.
@@ -305,13 +306,13 @@ servicios profesionales.
 predilección de forma voluntaria y sin presiones de parte de otras personas o instituciones.
 (mm) Manufactura. — La producción, preparación y procesamiento de drogas, directa o
 indirectamente, por extracción de sustancias de origen natural o independientemente por medio de
+
 síntesis química o biológica para ser utilizadas como medicamentos. Incluye empaque y
 reempaque de la sustancia y la rotulación de su envase.
 (nn) Medicamento o medicina o fármaco. — Toda droga en forma de dosificación adecuada
 para ser utilizada en seres humanos u otros animales.
 (oo) Medicamento o medicina de receta. — Aquel medicamento que las leyes de Puerto Rico
 o de los Estados Unidos exigen que sea dispensado mediante receta, el cual se dispensará por un
-
 farmacéutico en una farmacia debidamente autorizada y registrada por el Secretario de Salud, o en
 el caso de los medicamentos para uso en los animales podrá ser dispensado además, por un médico
 veterinario debidamente autorizado a ejercer su profesión en Puerto Rico.
@@ -350,6 +351,7 @@ entidad aseguradora o entidad de servicio indirecto que contraten o tengan relac
 remunerada de cualquier forma o gratuita con el proveedor en cuanto a los sistemas de
 procesamiento de medicamentos y de las reclamaciones de medicamentos, información de salud,
 récord médico o expediente farmacéutico o de salud del paciente. También incluirá aquel
+
 subcontratista que desarrolle, reciba, mantenga o transmita información de salud protegida.
 Asimismo, cualquier asociado de negocio o business associate, según definido en el Health
 Information Privacy Act of 1999 (HIPAA), será responsable de asegurar y mantener la
@@ -357,7 +359,6 @@ confidencialidad e integridad de la data e información de salud del paciente, s
 información utilizada para los fines exclusivos del objeto de la contratación o relación de negocio.
 (ww) Prescribiente. — Facultativo, médico, odontólogo, dentista, podiatra, o médico
 veterinario autorizado a ejercer en Puerto Rico en cualquier otra jurisdicción o territorio de Estados
-
 Unidos, quien expide la receta o prescripción para que se dispensen medicamentos a un paciente
 con quien mantiene una válida relación profesional.
 (xx) Producto biológico. — Es todo producto biológico según definido en la subsección(i)(1)
@@ -387,23 +388,34 @@ grupo de médicos y el farmacéutico, siguiendo las guías establecidas por la J
 colaborativa la misma.
 (bbb) Radiofarmacia. — Toda farmacia autorizada y registrada por el Secretario de Salud para
 dedicarse a la preparación y dispensación de medicamentos radioactivos.
-(ccc) Receta o prescripción. — orden escrita original, expedida y firmada por un facultativo
-como el médico, odontólogo, dentista, podiatra o cuando es para uso en animales, por un médico
-veterinario, en el curso normal y ejercicio legal de su profesión en Puerto Rico, para que ciertos
-medicamentos o artefactos sean dispensados cumpliendo con las disposiciones de esta Ley. Será
-obligatorio para el facultativo quien la expide, cumplir con la responsabilidad profesional de una
+(ccc) Receta o prescripción. — orden original escrita expedida y firmada, o generada y
+transmitida electrónicamente, o en forma oral, o por un medio de una transmisión electrónica por
+un prescribiente en el curso normal y ejercicio legal de su profesión en Puerto Rico, o en cualquier
+otra jurisdicción o territorio de los Estados Unidos de América, para dispensar medicamentos o
+artefactos a un paciente específico cumpliendo con las disposiciones de esta ley y las leyes de los
+Estados de procedencia de la misma. Entre los medios de transmisión electrónica de recetas
+autorizadas estarán incluidos, pero no limitados, el correo electrónico y facsímil. Toda orden
+transmitida por otros medios electrónicos, distintos a la receta electrónica deberá tener la imagen
+
+y la firma de puño y letra del prescribiente. La receta deberá incluir toda la información requerida
+por esta Ley. La cuenta de correo electrónico, el facsímil y el récord electrónico en que la farmacia
+recibe las órdenes serán oficiales y habilitados para ese propósito. El equipo y método utilizado
+para transmitir la receta deberá resguardar el derecho del paciente a la privacidad de su información
+de salud, conforme a las disposiciones de la ley federal Health Insurance Portability and
+Accountability Act, mejor conocida como Ley HIPPA. En el caso de transmisiones orales de parte
+del prescribiente, la misma será transcrita prontamente y archivado por el farmacéutico. Será
+obligatorio para el prescribiente quien la expide, cumplir con la responsabilidad profesional de una
 verdadera relación médico-paciente. Disponiéndose que se podrán repetir en Puerto Rico, previa
-autorización del prescribiente, tanto recetas expedidas por facultativos autorizados a ejercer en
-Puerto Rico, como recetas expedidas por facultativos autorizados a ejercer en cualquier Estado de
-los Estados Unidos de América, cuyo original haya sido dispensado en el estado de procedencia,
-en conformidad con lo dispuesto en la Ley Núm. 4 de 23 de junio de 1971, según enmendada,
-conocida como “Ley de Sustancias Controladas”.
+autorización del prescribiente, tanto recetas expedidas por prescribientes autorizados a ejercer en
+Puerto Rico, como recetas expedidas por prescribientes autorizados a ejercer en cualquier Estado
+de los Estados Unidos de América, cuyo original haya sido dispensado en el Estado de
+procedencia, en conformidad con lo dispuesto en la Ley Núm. 4 de 23 de junio de 1971, según
+enmendada, conocida como “Ley de Sustancias Controladas”.
 (ddd) Recetario. — El espacio o área de una farmacia dedicado a la dispensación de
 medicamentos y artefactos de receta.
 (eee) Relación médico-paciente. — Es aquella acción mediante la cual un facultativo, según se
 alude en este inciso, asume o ha asumido la responsabilidad de realizar una evaluación y
 determinación clínica con relación a la salud del paciente. Determina la necesidad de tratamiento
-
 médico basado en el diagnóstico general o preliminar de la condición médica que la amerita y
 muestra evidencia de estar disponible para dar seguimiento en caso de reacción adversa o fallo en
 el régimen terapéutico. Entendiéndose que una válida relación profesional no puede establecerse
@@ -429,6 +441,7 @@ de auxiliar de farmacia, de acuerdo con la Ley Núm. 282 de 5 de mayo de 1945, s
 (jjj) Receta generada y transmitida electrónicamente. — Significa aquella receta o
 prescripción generada y transmitida electrónicamente por un prescribiente a la farmacia que
 libremente seleccione el paciente, mediante un sistema que autentique la firma electrónica del
+
 prescribiente y garantice la seguridad de la transmisión de acuerdo con los estándares, leyes y
 reglamentos aplicables. Para los efectos de esta ley, la receta generada y transmitida
 electrónicamente se conocerá también como receta o prescripción electrónica y constituirá una
@@ -469,28 +482,29 @@ a cabo cualquiera de las siguientes funciones:
 1. recibir, evaluar e interpretar la receta;
 2. completar la información necesaria en el expediente farmacéutico del paciente;
 3. determinar y ofrecer al paciente la posibilidad de intercambio del medicamento por un
-medicamento bioequivalente de acuerdo con las disposiciones del Artículo 5.03 de esta Ley;
+medicamento bioequivalente de acuerdo con las disposiciones del Artículo 5.03 de esta
+Ley;
+
 4. preparar o componer, envasar y rotular el medicamento, cumpliendo con las leyes y
 reglamentos estatales y federales aplicables;
 5. verificar la receta con el medicamento y el expediente farmacéutico del paciente, para
 identificar, prevenir o solucionar problemas relacionados con medicamentos.
-6. entregar el medicamento o artefacto recetado, luego de haber orientado sobre el mismo al
-paciente o a su representante autorizado, disponiéndose que la orientación sobre el
-medicamento conlleva la discusión de la información que a juicio profesional del farmacéutico
-sea necesaria y significativa para optimizar la farmacoterapia del paciente. La entrega y
-orientación se llevará a cabo persona a persona por el farmacéutico, a menos que el paciente
-renuncie expresamente a recibir la orientación. La orientación será confidencial y podrá ser
-complementada, pero no sustituida por información escrita.
+6. entregar el medicamento o artefacto recetado, luego de haber orientado sobre el mismo
+al paciente o a su representante autorizado, disponiéndose que la orientación sobre el
+medicamento conlleva la discusión de la información que a juicio profesional del
+farmacéutico sea necesaria y significativa para optimizar la farmacoterapia del paciente.
+La entrega y orientación se llevará a cabo persona a persona por el farmacéutico, a menos
+que el paciente renuncie expresamente a recibir la orientación. La orientación será
+confidencial y podrá ser complementada, pero no sustituida por información escrita.
 (b) Ofrecer orientación al paciente o su representante autorizado sobre el uso adecuado de
 medicamentos o artefactos que no requieren receta.
 (c) Proveer cuidado farmacéutico o atención farmacéutica llevando a cabo el siguiente proceso:
 1. obtener e interpretar información del paciente;
 2. identificar, evaluar y jerarquizar los problemas relacionados con medicamentos;
-3. diseñar un plan de atención dirigido al logro de metas farmacoterapéuticas para el paciente
-con la colaboración del paciente y el conocimiento de su(s) médico(s);
-
-4. implantar con el consentimiento del paciente y el conocimiento de su(s) médico(s) el plan
-y darle seguimiento;
+3. diseñar un plan de atención dirigido al logro de metas farmacoterapéuticas para el
+paciente con la colaboración del paciente y el conocimiento de su(s) médico(s);
+4. implantar con el consentimiento del paciente y el conocimiento de su(s) médico(s) el
+plan y darle seguimiento;
 5. documentar todo el proceso en el expediente farmacéutico del paciente.
 (d) Participar en conjunto con el paciente y otros de sus proveedores de cuidado de salud, en la
 toma de decisiones acerca del uso de medicamentos, forma de dosificación, formulación, sistema
@@ -499,8 +513,8 @@ de administración, dosis o régimen de administración más apropiado.
 médicos cumpliendo con un protocolo, sin que afecte la libre selección por el paciente de la
 farmacia que dispensará sus medicamentos.
 (f) Supervisar las funciones técnicas y administrativas que delega al técnico de farmacia.
-(g) Supervisar el internado, como farmacéutico preceptor, de internos de farmacia o de internos de
-técnico de farmacia.
+(g) Supervisar el internado, como farmacéutico preceptor, de internos de farmacia o de internos
+de técnico de farmacia.
 (h) Actuar como farmacéutico regente de una farmacia, droguería, distribuidor al por mayor de
 medicamentos de receta, o planta manufacturera de industria farmacéutica, disponiéndose que esta
 función es realizada en un solo establecimiento.
@@ -515,51 +529,65 @@ situaciones de emergencia que puedan ocurrir como consecuencia de la administrac
 medicamentos, así como una Certificación de Resucitación Cardiopulmonar vigentes, y se
 mantenga actualizado al completar un mínimo de una (1) hora (0.1 créditos) de educación continua
 anual sobre inmunización, podrá administrar las vacunas recomendadas por el “CDC Advisory
+
 Committee On Inmunization Practices" para poblaciones identificadas, cumpliendo, además,
 cualquier otro requisito que disponga el Secretario de Salud mediante reglamento.
+
 El farmacéutico deberá:
-1. Antes de administrar una vacuna, abrir un expediente de vacunación con información sobre
-el paciente, incluyendo nombre y apellidos, fecha de nacimiento, dirección, nombre de su
-médico primario, condiciones de salud principales, alergias y récord previo de vacunación;
-información sobre la vacuna, incluyendo nombre, dosis, ruta de administración,
-manufacturero, número de lote y fecha de expiración; consentimiento informado, firmado por
-el paciente o su representante; fecha, nombre de la farmacia, nombre del farmacéutico y
-cualquier otra información que el farmacéutico estime pertinente.
-2. Ofrecer al paciente o su representante, oralmente y por escrito, la información provista o
-recomendada por el “CDC” para dicha vacuna.
+1. Antes de administrar una vacuna, abrir un expediente de vacunación con información
+sobre el paciente, incluyendo nombre y apellidos, fecha de nacimiento, dirección, nombre
+de su médico primario, condiciones de salud principales, alergias y récord previo de
+vacunación; información sobre la vacuna, incluyendo nombre, dosis, ruta de
+administración, manufacturero, número de lote y fecha de expiración; consentimiento
+informado, firmado por el paciente o su representante; fecha, nombre de la farmacia,
+nombre del farmacéutico y cualquier otra información que el farmacéutico estime
+pertinente.
+2. Ofrecer al paciente o su representante, oralmente y por escrito, la información provista
+o recomendada por el “CDC” para dicha vacuna.
 3. Reportar cualquier evento adverso, según requerido por el “Vaccine Adverse Events
 Reporting System (VAERS)” y al médico primario identificado por el paciente.
 4. Notificar al Departamento de Salud la información requerida sobre la vacunación de
 pacientes.
-5. Cumplir con toda directriz que emita el Secretario de Salud relacionado con las vacunas,
-incluyendo lo referente a su uso, administración, controles o restricción en el despacho o venta.
+5. Cumplir con toda directriz que emita el Secretario de Salud relacionado con las
+vacunas, incluyendo lo referente a su uso, administración, controles o restricción en el
+despacho o venta.
 
-La farmacia que ofrezca el servicio de administración de vacunas por el farmacéutico
-deberá:
+La farmacia que ofrezca el servicio de administración de vacunas por el farmacéutico deberá:
+1. Desarrollar normas y procedimientos escritos que deberán cumplirse para la
+administración de vacunas, siguiendo las recomendaciones del “CDC” vigentes,
+incluyendo: vacunas que se autoriza al farmacéutico, debidamente certificado a
+administrar; edad y otras características de los pacientes a los cuales se le autoriza
+administrar cada vacuna; contraindicaciones, precauciones, cuándo referir al paciente;
+proceso de vacunación; procedimientos a seguir en situación de emergencia por reacción
+alérgica u otros efectos adversos inesperados; documentación y mantenimiento de récords;
+disposición de materiales y equipo contaminados; notificación al Departamento de Salud;
+reporte de eventos adversos; y otros.
+2. Proveer un espacio adecuado, en términos de limpieza y privacidad. para la
+administración de las vacunas, donde se exhibirá el Certificado para Administración de
+Vacunas, expedido al farmacéutico por la Junta de Farmacia. El espacio deberá contar con
+el equipo y material necesario para la administración de las vacunas, así como para la
+atención de situaciones de emergencia. Estos espacios de emergencias deberán contar,
+como mínimo, con el siguiente equipo: desfibrilador automático externo, medicamentos
+para resucitación, no limitándose a epinefrina, diphehydramine, methyl prednisolone,
+oxígeno y el equipo para administrar el mismo. Nada de lo establecido anteriormente
+limitará las facultades del Departamento de Salud, para determinar administrativamente,
+qué otros medicamentos y/o equipos habrá de ser requeridos como para atender situaciones
+de emergencia en éstas facilidades
+3. Conservar el expediente de vacunación de cada paciente en un lugar seguro del
+recetario a perpetuidad. Este expediente se considerará confidencial y la información
 
-1. Desarrollar normas y procedimientos escritos que deberán cumplirse para la administración
-de vacunas, siguiendo las recomendaciones del “CDC” vigentes, incluyendo: vacunas que se
-autoriza al farmacéutico, debidamente certificado a administrar; edad y otras características de
-los pacientes a los cuales se le autoriza administrar cada vacuna; contraindicaciones,
-precauciones, cuándo referir al paciente; proceso de vacunación; procedimientos a seguir en
-situación de emergencia por reacción alérgica u otros efectos adversos inesperados;
-documentación y mantenimiento de récords; disposición de materiales y equipo contaminados;
-notificación al Departamento de Salud; reporte de eventos adversos; y otros.
-2. Proveer un espacio adecuado, en términos de limpieza y privacidad. para la administración
-de las vacunas, donde se exhibirá el Certificado para Administración de Vacunas, expedido al
-farmacéutico por la Junta de Farmacia. El espacio deberá contar con el equipo y material
-necesario para la administración de las vacunas, así como para la atención de situaciones de
-emergencia. Estos espacios de emergencias deberán contar, como mínimo, con el siguiente
-equipo: desfibrilador automático externo, medicamentos para resucitación, no limitándose a
-epinefrina, diphehydramine, methyl prednisolone, oxígeno y el equipo para administrar el
-mismo. Nada de lo establecido anteriormente limitará las facultades del Departamento de
-Salud, para determinar administrativamente, qué otros medicamentos y/o equipos habrá de ser
-requeridos como para atender situaciones de emergencia en éstas facilidades
-3. Conservar el expediente de vacunación de cada paciente en un lugar seguro del recetario a
-perpetuidad. Este expediente se considerará confidencial y la información contenida en él
-podrá ser divulgada siguiendo lo establecido en el Artículo 5.02(n) de esta Ley.
+contenida en él podrá ser divulgada siguiendo lo establecido en el Artículo 5.02(n) de esta
+Ley.
 4. Contar con un seguro de responsabilidad que responda por cualquier daño causado al
 paciente por negligencia del farmacéutico o de la farmacia al administrar una vacuna.
+(l) Administrar medicamentos orales, tópicos, o por vía intranasal, o de forma subcutánea e
+intramuscular, pero no de forma intravenosa, que sean ordenados por el médico del paciente con
+autoridad prescriptiva, siguiendo procedimientos escritos y estandarizados, según establezca el
+Departamento de Salud, mediante reglamentación. El farmacéutico que administre medicamentos
+deberá estar debidamente entrenado en administración de medicamentos por un programa
+aprobado por el American Council of Pharmacy Education (ACPE), o un programa aprobado por
+una escuela de farmacia acreditada por el ACPE, o un programa reconocido por la Junta de
+Farmacia de Puerto Rico.
 
 Artículo 2.03. — Responsabilidades de la ocupación de técnico de farmacia. (20 L.P.R.A. §
 407c)
@@ -577,13 +605,22 @@ funciones, técnicas o administrativas relacionadas a la dispensación de medica
 mediante receta que le delegue el farmacéutico y que no requieran para su desempeño el juicio
 profesional del farmacéutico. El técnico de farmacia no podrá verificar recetas ni orientar al
 paciente sobre los medicamentos recetados. Tampoco podrá ejercer ninguna de las otras funciones
-del farmacéutico, incluidas en los Artículos 2.02 (b), (c), (d), (e), (f), (g), (h), (i) o (j) de esta Ley.
+del farmacéutico, incluidas en los Artículos 2.02 (b), (c), (d), (e), (f), (g), (h), o (j) de esta Ley.
+
+Solamente el técnico de farmacia que cumpla con los requisitos establecidos por esta ley para
+la administración de vacunas podrá administrar las vacunas recomendadas por el “CDC Advisory
+Committe On Inmunization Practices” para poblaciones identificadas, bajo la supervisión directa
+del farmacéutico autorizado a vacunar. Los requisitos incluirán el adiestramiento en técnicas de
+administración de vacunas. Requiere además una Certificación de Resucitación cardiopulmonar
+vigente, y se mantenga actualizado al completar un mínimo de una (1) hora (0.1 créditos) de
+educación continua anual sobre inmunización.
 
 Artículo 2.05. — Normas o estándares de la práctica de farmacia. (20 L.P.R.A. § 407e)
 
 La Junta, con la colaboración de organizaciones profesionales e instituciones educativas
 farmacéuticas, adoptará por reglamento, una guía de buena práctica de farmacia que incluirá las
 normas o estándares para proveer servicios farmacéuticos de calidad, basados en las
+
 responsabilidades y funciones de la profesión de farmacia que sean consistentes con las
 disposiciones de esta Ley.
 
@@ -625,10 +662,9 @@ uno (1) en industria farmacéutica y uno (1) en farmacia institucional. Ningún 
 podrá ser dueño, accionista o pertenecer a la junta de síndicos o junta de directores de una
 universidad, colegio o escuela técnica donde se realicen estudios conducentes a obtener un grado
 en el campo de la farmacia o de técnico de farmacia.
-
 (d) Vacantes
-Toda vacante que ocurra antes de expirar el término de nombramiento del miembro que la
 
+Toda vacante que ocurra antes de expirar el término de nombramiento del miembro que la
 ocasione, será cubierta en la misma forma en que éste fue nombrado y ejercerá sus funciones por
 el término dispuesto en el inciso (b) de este Artículo.
 
@@ -709,8 +745,8 @@ reválida de farmacéutico y de técnico de farmacia, las características de lo
 a edad, sexo, escuela de donde provienen, índice académico al iniciar y finalizar sus estudios
 profesionales o técnicos y cualesquiera otras características o datos que la Junta estime necesarios
 y convenientes para mantener actualizado un sistema de información confiable y adecuado;
-(i) Establecer relaciones estadísticas sobre los datos en el sistema de información, manteniendo la
-confidencialidad de los datos individuales de las personas afectadas;
+(i) Establecer relaciones estadísticas sobre los datos en el sistema de información, manteniendo
+la confidencialidad de los datos individuales de las personas afectadas;
 (j) Aprobar y promulgar las normas que sean necesarias para reglamentar el ejercicio profesional
 del farmacéutico y la ocupación de técnico de farmacia con el propósito de proteger y garantizar
 la mejor salud, seguridad y bienestar del pueblo;
@@ -719,16 +755,16 @@ debidamente juramentada o querella formal del Secretario de Salud, Secretario de
 Colegio de Farmacéuticos contra un farmacéutico, un técnico de farmacia, un interno de farmacia
 o un interno de técnico de farmacia que incurra en violación a las disposiciones de las leyes y
 cánones de ética que reglamentan la profesión de farmacia y la ocupación de técnico de farmacia
+
 y la manufactura, distribución y dispensación de medicamentos, poniendo en peligro la salud
 pública;
-
 (l) Establecer los mecanismos de consulta y coordinación que sean necesarios para llevar a cabo
 sus funciones y para cumplir con los propósitos de esta Ley, incluyendo la contratación, previa
 aprobación del Secretario, de los servicios profesionales y técnicos que sean esenciales;
-(m) Someter recomendaciones a las autoridades competentes respecto a las normas y
+(m)Someter recomendaciones a las autoridades competentes respecto a las normas y
 procedimientos para la evaluación de los programas educativos para farmacéuticos y para técnicos
 de farmacia que se ofrezcan en cualquier institución educativa pública o privada en Puerto Rico;
-(n) Establecer los procedimientos y mecanismos que estime convenientes para lograr un
+n) Establecer los procedimientos y mecanismos que estime convenientes para lograr un
 intercambio de información con aquellas instituciones de educación superior de Puerto Rico y del
 exterior que tienen programas, colegio o escuelas dedicadas a la enseñanza de farmacia o a la
 formación y educación de técnicos de farmacia, sobre los últimos avances, desarrollos,
@@ -818,6 +854,7 @@ Artículo 4.12. — Reciprocidad de certificado de técnico de farmacia
 Artículo 4.13. — Concesión de certificado y recertificación de técnico de farmacia
 Artículo 4.14. — Denegación, suspensión, cancelación o revocación de licencia o certificado
 Artículo 4.15. — Derechos
+Artículo 4.16. — Términos para renovar Certificaciones del farmacéutico y técnico de farmacia.
 
 Artículo 4.01. — Requisitos para ejercer la profesión de farmacia. (20 L.P.R.A. § 409)
 
@@ -842,9 +879,9 @@ programa de estudios esté acreditado o reconocido por el Consejo de Educación 
 Rico o su sucesor. Esta acreditación o reconocimiento se basará en criterios establecidos por dicha
 agencia en consulta con la Junta de Farmacia, en armonía con los estándares de acreditación del
 Consejo Americano de Educación Farmacéutica. Aquellas personas graduadas de escuelas de
+
 farmacia de países extranjeros deberán presentar certificación de equivalencia académica otorgada
 por la Asociación Nacional de Juntas de Farmacia.
-
 (c) Haber completado en forma satisfactoria un período de internado por un número mínimo de
 mil quinientas (1,500) horas bajo la supervisión de un farmacéutico preceptor. La Junta podrá
 aumentar, por reglamento, el número de horas requeridas luego de haberse notificado a las escuelas
@@ -892,6 +929,7 @@ determinación de la calificación mínima que deberá obtenerse para aprobar la
 
 La Junta, a opción del aspirante, le podrá ofrecer el examen general y/o el examen sobre
 aspectos legales que suministra la Asociación Nacional de Juntas de Farmacia (National
+
 Association of Boards of Pharmacy) en sustitución de los correspondientes exámenes elaborados
 por la Junta.
 
@@ -930,31 +968,31 @@ jurisdicción con la que la Junta tenga vigente un convenio de reciprocidad, sie
 persona cumpla con los siguientes requisitos:
 
 1. Ser mayor de edad y presentar un certificado negativo de antecedentes penales;
-2. Ser graduado de un colegio o escuela de farmacia reconocida o acreditada por la máxima
-autoridad acreditadora pertinente en Puerto Rico basado en criterios establecidos por dicha
-agencia en consulta con la Junta de Farmacia;
-3. Tener no menos de un (1) año de experiencia en el ejercicio de la profesión de farmacia en
-la jurisdicción donde haya obtenido su licencia de farmacéutico;
-4. Aprobar el examen sobre aspectos legales de la práctica de farmacia que se señala en el
-Artículo 4.04 (b) ó (c) de esta Ley;
-5. No haber incurrido en alguna de las causas establecidas en esta Ley para la denegación de
-una licencia de farmacéutico en la jurisdicción donde haya obtenido su licencia o en otra donde
-haya ejercido la profesión de farmacia;
-6. Cumplir con todos los demás requisitos aplicables que se exigen en esta Ley para ejercer la
-profesión de farmacia en Puerto Rico según disponga la Junta por reglamento.
+2. Ser graduado de un colegio o escuela de farmacia reconocida o acreditada por la
+máxima autoridad acreditadora pertinente en Puerto Rico basado en criterios establecidos
+por dicha agencia en consulta con la Junta de Farmacia;
+3. Tener no menos de un (1) año de experiencia en el ejercicio de la profesión de farmacia
+en la jurisdicción donde haya obtenido su licencia de farmacéutico;
+4. Aprobar el examen sobre aspectos legales de la práctica de farmacia que se señala en
+el Artículo 4.04 (b) ó (c) de esta Ley;
+5. No haber incurrido en alguna de las causas establecidas en esta Ley para la denegación
+de una licencia de farmacéutico en la jurisdicción donde haya obtenido su licencia o en otra
+donde haya ejercido la profesión de farmacia;
+
+6. Cumplir con todos los demás requisitos aplicables que se exigen en esta Ley para
+ejercer la profesión de farmacia en Puerto Rico según disponga la Junta por reglamento.
 (b) Todo farmacéutico que interese obtener una licencia al amparo de las disposiciones de este
 Artículo deberá radicar en la Junta los siguientes documentos:
-
 1. Un documento oficial con retrato y firma que acredite su identidad;
-2. Una solicitud de examen sobre aspectos legales y solicitud de licencia por reciprocidad en
-los formularios que al efecto la Junta provea;
-3. Evidencia fehaciente de que cumple con los requisitos establecidos en el inciso (a.1), (a.2),
-(a.3) y (a.5) de este Artículo;
-4. El original de su licencia de farmacéutico, acompañada de una certificación expedida por
-la autoridad competente en la cual se haga constar que dicha licencia no ha sido revocada,
-suspendida temporalmente o de alguna otra forma restringida;
-5. El pago de los derechos de solicitud de reválida de farmacéutico, según se establece en el
-Artículo 4.15 de esta Ley.
+2. Una solicitud de examen sobre aspectos legales y solicitud de licencia por reciprocidad
+en los formularios que al efecto la Junta provea;
+3. Evidencia fehaciente de que cumple con los requisitos establecidos en el inciso (a.1),
+(a.2), (a.3) y (a.5) de este Artículo;
+4. El original de su licencia de farmacéutico, acompañada de una certificación expedida
+por la autoridad competente en la cual se haga constar que dicha licencia no ha sido
+revocada, suspendida temporalmente o de alguna otra forma restringida;
+5. El pago de los derechos de solicitud de reválida de farmacéutico, según se establece en
+el Artículo 4.15 de esta Ley.
 (c) En caso de que el solicitando no apruebe el examen de aspectos legales requerido, podrá
 repetirlo presentando nueva solicitud de examen junto con los derechos correspondientes.
 (d) Las limitaciones y restricciones establecidas en el Artículo 4.04 de esta Ley sobre el número
@@ -988,10 +1026,11 @@ y se acompañará de los siguientes documentos:
 
 1. Evidencia acreditativa de que el solicitante ha cumplido con el requisito de educación
 continua, según exigido por la citada Ley Núm. 11 y sus reglamentos;
-2. Una certificación del Colegio de Farmacéuticos de Puerto Rico haciendo constar que el
-solicitante es miembro activo de dicha entidad;
-3. El pago de los derechos por recertificación de farmacéutico, según se dispone en el Artículo
-4.15 de esta Ley.
+2. Una certificación del Colegio de Farmacéuticos de Puerto Rico haciendo constar que
+el solicitante es miembro activo de dicha entidad;
+
+3. El pago de los derechos por recertificación de farmacéutico, según se dispone en el
+Artículo 4.15 de esta Ley.
 La Junta expedirá la recertificación no más tarde de los treinta (30) días siguientes a la fecha
 de presentación de la solicitud y ordenará la inscripción correspondiente en el Registro de
 Farmacéuticos de la Oficina de Reglamentación y Certificación de Profesionales de la Salud.
@@ -1012,9 +1051,9 @@ certificado de especialidad expedido por la Junta.
 Todo farmacéutico que interese administrar vacunas en Puerto Rico deberá someter a la Junta
 de Farmacia una solicitud de Certificado para Administración de Vacunas. Dicha solicitud deberá
 incluir:
-(a) Nombre y apellidos, número de licencia de farmacéutico y número de registro como profesional
-de la salud vigentes, y certificación como miembro activo del Colegio de Farmacéuticos de Puerto
-Rico.
+(a) Nombre y apellidos, número de licencia de farmacéutico y número de registro como
+profesional de la salud vigentes, y certificación como miembro activo del Colegio de
+Farmacéuticos de Puerto Rico.
 (b) Evidencia de que ha completado un adiestramiento de un mínimo de veinte (20) horas en
 institución reconocida por el “Center for Disease Control and Prevention (CDC)” y el
 “Accreditation Council For Pharmacy Education (ACPE)”.
@@ -1044,7 +1083,6 @@ Artículo 4.08. — Requisitos para ejercer la ocupación de técnico de farmaci
 
 Solamente podrán ejercer la ocupación de técnico de farmacia en Puerto Rico las personas que
 cumplan con los siguientes requisitos:
-
 (a) Poseer un certificado obtenido de acuerdo con las disposiciones de esta Ley o un certificado
 vigente obtenido de acuerdo con las disposiciones de la ley que por ésta se deroga;
 (b) Tener su certificado y recertificación inscritos en el Registro de Técnicos de Farmacia de la
@@ -1080,9 +1118,10 @@ Toda persona que interese tomar la reválida requerida en esta Ley para obtener 
 de técnico de farmacia, deberá presentar a la Junta los siguientes documentos:
 (a) Una solicitud de examen de reválida en el formulario que provea la Junta dentro del término
 que establezca por reglamento;
-(b) Evidencia acreditativa de que el solicitante cumple con los requisitos establecidos en los incisos
-(a), (b), (c) y (d) del Artículo 4.09 de esta Ley;
+(b) Evidencia acreditativa de que el solicitante cumple con los requisitos establecidos en los
+incisos (a), (b), (c) y (d) del Artículo 4.09 de esta Ley;
 (c) Un documento oficial con retrato y firma que acredite la identidad del solicitante;
+
 (d) El pago de los derechos de la solicitud de examen de reválida de técnico de farmacia,
 establecidos en el Artículo 4.15 de esta Ley.
 
@@ -1165,11 +1204,11 @@ de junio de 1976, según enmendada, y por los reglamentos adoptados en virtud de
 
 La solicitud de recertificación se hará en el formulario que a esos efectos provea la Junta y se
 acompañará de los siguientes documentos:
-1. Evidencia acreditativa de que el solicitante ha cumplido con el requisito de educación continua,
-según exigido por la Ley Núm. 11 antes citada y por sus reglamentos.
-2. El pago de los derechos para la recertificación del técnico de farmacia, según se establece en el
-Artículo 4.15 de esta Ley.
 
+1. Evidencia acreditativa de que el solicitante ha cumplido con el requisito de educación
+continua, según exigido por la Ley Núm. 11 antes citada y por sus reglamentos.
+2. El pago de los derechos para la recertificación del técnico de farmacia, según se
+establece en el Artículo 4.15 de esta Ley.
 La Junta expedirá la recertificación no más tarde de los treinta (30) días siguientes a la fecha
 de presentación de la solicitud y ordenará la inscripción correspondiente en el Registro de Técnicos
 de Farmacia de la Oficina de Reglamentación y Certificación de los Profesionales de la Salud.
@@ -1182,41 +1221,42 @@ La Junta denegará la licencia de farmacéutico o el certificado de técnico de 
 
 sea el caso, a toda persona que:
 1. Trate de obtener dicha licencia o certificado mediante fraude o engaño;
-2. No cumpla con los requisitos establecidos en esta Ley para obtener tal licencia o certificado;
+2. No cumpla con los requisitos establecidos en esta Ley para obtener tal licencia o
+certificado;
 3. Esté mentalmente incapacitado según declarado por un tribunal competente;
+
 4. Sea adicto a sustancias controladas o a bebidas alcohólicas, disponiéndose que una vez
 presente evidencia de haberse rehabilitado la Junta podrá reconsiderar la denegación;
 5. Haya sido convicto en los últimos diez (10) años de cualquier delito que implique
 depravación moral o que afecte o esté sustancialmente relacionado con las cualificaciones,
 funciones y deberes de la profesión de farmacia o de la ocupación de técnico de farmacia;
 6. Su conducta o condición física constituya un peligro para la salud pública.
-
 (b) Suspensión, cancelación o revocación de licencia o certificado
 La Junta podrá suspender, cancelar o revocar la licencia o certificado de un farmacéutico o de
-
 un técnico de farmacia por las siguientes causas:
 1. Haber obtenido su licencia, certificado o recertificación mediante fraude o engaño;
-2. Ser adicto a sustancias controladas o bebidas alcohólicas, disponiéndose que la Junta podrá
-requerir que el farmacéutico o técnico de farmacia participe en un programa de tratamiento o
-rehabilitación luego de lo cual podrá reinstalarse la licencia o certificado, al comprobarse que
-ha superado su condición.
-3. Haber sido convicto por violación a la Ley de Sustancias Controladas de Puerto Rico o a la
-Ley Federal de Sustancias Controladas, o por cualquier otro delito que implique depravación
-moral o que afecte o esté sustancialmente relacionado con las cualificaciones, funciones y
-deberes de la profesión de farmacia o de la ocupación de técnico de farmacia;
+2. Ser adicto a sustancias controladas o bebidas alcohólicas, disponiéndose que la Junta
+podrá requerir que el farmacéutico o técnico de farmacia participe en un programa de
+tratamiento o rehabilitación luego de lo cual podrá reinstalarse la licencia o certificado, al
+comprobarse que ha superado su condición.
+3. Haber sido convicto por violación a la Ley de Sustancias Controladas de Puerto Rico
+o a la Ley Federal de Sustancias Controladas, o por cualquier otro delito que implique
+depravación moral o que afecte o esté sustancialmente relacionado con las cualificaciones,
+funciones y deberes de la profesión de farmacia o de la ocupación de técnico de farmacia;
 4. Esté mentalmente incapacitado según declarado por un tribunal competente;
-5. Haber prestado testimonio de declaración falsa en beneficio de un aspirante a una licencia
-de farmacéutico o a un certificado de técnico de farmacia o en cualquier investigación que
-conduzca la Junta o el Secretario de Salud;
-6. Haber alterado o falsificado cualquier documento o material con la intención maliciosa de
-engañar a los miembros de la Junta;
-7. Haber permitido, fomentando o ayudado a que una persona ejerza como farmacéutico o
-como técnico de farmacia, a sabiendas de que esa persona no posee la licencia o certificado
-como tal;
-8. No cumpla con las disposiciones de leyes y cánones de ética que reglamentan el ejercicio
-de la profesión de farmacia y la manufactura, distribución y dispensación de medicamentos;
-9. Haber demostrado un patrón de incompetencia manifiesta en el ejercicio de la profesión u
-ocupación que ponga en riesgo, la salud, seguridad y bienestar de un consumidor;
+5. Haber prestado testimonio de declaración falsa en beneficio de un aspirante a una
+licencia de farmacéutico o a un certificado de técnico de farmacia o en cualquier
+investigación que conduzca la Junta o el Secretario de Salud;
+6. Haber alterado o falsificado cualquier documento o material con la intención maliciosa
+de engañar a los miembros de la Junta;
+7. Haber permitido, fomentando o ayudado a que una persona ejerza como farmacéutico
+o como técnico de farmacia, a sabiendas de que esa persona no posee la licencia o
+certificado como tal;
+8. No cumpla con las disposiciones de leyes y cánones de ética que reglamentan el
+ejercicio de la profesión de farmacia y la manufactura, distribución y dispensación de
+medicamentos;
+9. Haber demostrado un patrón de incompetencia manifiesta en el ejercicio de la profesión
+u ocupación que ponga en riesgo, la salud, seguridad y bienestar de un consumidor;
 10. Su conducta o condición física constituya peligro para la salud pública.
 
 Artículo 4.15. — Derechos. (20 L.P.R.A. § 409n)
@@ -1247,23 +1287,50 @@ la Junta, mediante reglamento, establezca otros derechos:
 
 10. Certificación de licencia para fines de solicitud
 
-de reciprocidad en otra jurisdicción………………………..… $25.00
+de reciprocidad en otra jurisdicción……………………………… $25.00
 
 11. Certificado para Administración de Vacunas (solicitud/renovación) $25.00
 
 12. Otras certificaciones relacionadas con licencias y certificados ...... $25.00
 
 (b) Los derechos aquí establecidos se pagarán en cheque o giro a nombre del Secretario de
+
 Hacienda o con tarjeta de crédito o débito siguiendo las normas y procedimientos dispuestos por
+
 el Secretario de Hacienda con respecto a la forma del pago.
+
 (c) El importe de los derechos por solicitud de examen no será devuelto al solicitante por dejar de
+
 presentarse a examen o por no haberlo aprobado.
+
 (d) Todos los fondos que la Junta recaude por los derechos establecidos en el Capítulo IV de esta
+
 Ley ingresarán al Fondo de Salud creado bajo las disposiciones de Ley Núm. 26 de 13 de
+
 noviembre de 1975, según enmendada, para ser utilizados por la Junta de Farmacia conforme con
+
 la reglamentación aprobada a estos efectos.
+
 (e) La Junta mantendrá en cuenta separada los fondos recibidos en virtud de las disposiciones en
+
 el Artículo 3.02 (s) de esta Ley.
+
+Artículo 4.16. — Términos para renovar Certificaciones del farmacéutico y técnico de
+farmacia. [Nota: La Ley 123-2003 añadió este nuevo Art. 4.16]
+
+Todas las certificaciones requeridas por esta Ley para un farmacéutico o para un técnico de
+farmacia que requieran recertificación tendrán una vigencia de tres (3) años. En los casos en que
+el farmacéutico o el técnico de farmacia posea múltiples certificaciones se sincronizarán el periodo
+de vigencia de estas para que coincidan en su periodo de vigencia y de esta forma se renueven
+simultáneamente. Para el proceso de sincronizar los periodos de las certificaciones se usará la fecha
+de vencimiento más lejana, que no exceda de tres (3) años, para consolidar la fecha de vigencia y
+renovación de las certificaciones.
+
+De ser necesario, en los casos que una certificación requiera créditos u horas de educación
+continua se procederá a ajustar la cantidad requerida de forma proporcional que resulte equivalente
+al término de tres años. Del mismo modo cualquier costo actual de renovación o recertificación
+será ajustado de forma proporcional a lo que equivaldría el costo de la certificación para el término
+de tres años.
 
 CAPITULO V. — MANUFACTURA, DISTRIBUCION, Y DISPENSACION DE
 MEDICAMENTOS
@@ -1273,7 +1340,8 @@ Artículo 5.02. — Dispensación de medicamentos de receta
 Artículo 5.03. — Intercambio de "medicamentos bioequivalentes"
 Artículo 5.04. — Medicamentos con requisitos especiales para su dispensación
 Artículo. 5.05. — Sistemas de procesamiento de medicamento y de las reclamaciones de
-medicamentos
+
+Medicamentos
 Artículo 5.06. — Medicamentos sin receta
 Artículo 5.07. — Industria farmacéutica
 Artículo 5.08. — Distribución al por mayor
@@ -1286,6 +1354,7 @@ Artículo 5.14. — Distribuidor al por menor de medicamentos veterinarios sin r
 Artículo 5.15. — Artefactos
 Artículo 5.16. — Vigencia y derechos de licencias, certificados y autorizaciones
 Artículo 5.17. — Otorgación, denegación, suspensión, cancelación o renovación de licencias,
+
 certificados y autorizaciones
 
 Artículo 5.01. — Registro de Medicamentos Productos Naturales o Homeopáticos. (20
@@ -1296,7 +1365,6 @@ entregar, almacenar, regalar o donar, ni hacer promoción alguna de medicamentos
 medicamentos de receta o sin receta, productos naturales o productos homeopáticos para ser
 utilizados en seres humanos o animales a menos que dichos medicamentos, productos naturales o
 productos homeopáticos hayan sido notificados al registro que a tales fines disponga el
-
 Departamento. Con respecto a los productos naturales o suplementos nutricionales, no requerirán
 registración siempre y cuando cumplan con todos los requisitos federales para la venta, promoción
 y distribución.
@@ -1311,13 +1379,14 @@ correspondientes, según se establezca mediante ley o reglamento. Disponiéndose
 notificación, que no requerirá acción o aprobación posterior por parte del Departamento, contendrá
 un archivo electrónico, en un formato de hoja de cálculo (spreadsheet), que contenga la totalidad
 de medicamentos que el manufacturero o distribuidor pretenda exhibir, ofrecer para la venta,
+
 distribuir, vender, entregar, almacenar, regalar, donar o promocionar en Puerto Rico, con un detalle
 solo de la siguiente información:
 
 (a) Nombre y dirección de la entidad donde se prepara, fabrica o reenvasa el medicamento.
 (b) Nombre y dirección del distribuidor en Puerto Rico.
-(c) Forma, tamaño y concentración en que se expende el medicamento (especificando si es en
-forma sólida o líquida), así como las dosificaciones en las que estará disponible.
+(c) Forma, tamaño y concentración en que se expende el medicamento (especificando si
+es en forma sólida o líquida), así como las dosificaciones en las que estará disponible.
 (d) Enlace directo a la información de referencia del medicamento en la base de datos en
 Internet DailyMeds, del Instituto de Salud del Departamento de Salud y Servicios Humanos
 de los Estados Unidos.
@@ -1325,7 +1394,6 @@ de los Estados Unidos.
 (f) Número del National Drug Code (NDC).
 (g) Nombre de quién será su agente representante, con su información de contacto.
 (h) Número de la licencia vigente, expedida en virtud de las disposiciones de esta Ley.
-
 Disponiéndose, además, que el Secretario del Departamento de Salud establecerá mediante
 reglamento un registro para productos homeopáticos en el formato digital o electrónico que el
 Departamento disponga para tales fines cuando dichos productos se rijan bajo las normas y estén
@@ -1335,18 +1403,16 @@ cumplimiento de la política pública que debe implantar, establecer mediante re
 para los demás productos naturales no manufacturados en laboratorios certificados por la FDA en
 Estados Unidos y productos homeopáticos en el formato digital o electrónico que el Departamento
 disponga para tales fines.
-
-El Departamento de Salud garantizará el acceso directo y continuo al Departamento de
-Asuntos del Consumidor (DACO), al Registro de Medicamentos, al Registro de Productos
-Naturales y al Registro de Productos Homeopáticos para así fortalecer el desempeño eficaz de la
-función fiscalizadora del DACO en lo que respecta a la venta de estos productos.
+El Departamento de Salud garantizará el acceso directo y continuo al Departamento de Asuntos
+del Consumidor (DACO), al Registro de Medicamentos, al Registro de Productos Naturales y al
+Registro de Productos Homeopáticos para así fortalecer el desempeño eficaz de la función
+fiscalizadora del DACO en lo que respecta a la venta de estos productos.
 
 Artículo 5.02. — Dispensación de medicamentos de receta. (20 L.P.R.A. § 410a)
 
 (a) Todo medicamento de receta será dispensado solamente por un farmacéutico en una farmacia
 registrada y autorizada por el Secretario para operar como tal y acorde a lo dispuesto en el Artículo
 1.03(i). El farmacéutico ejercerá su juicio profesional en cuanto a la precisión, validez y
-
 autenticidad de la receta que recibe, consistente con las leyes y reglamentos aplicables. El técnico
 de farmacia, interno de farmacia o interno de técnico de farmacia podrá intervenir en la
 dispensación de medicamentos bajo la supervisión directa del farmacéutico según dispuesto por
@@ -1359,11 +1425,15 @@ odontólogo o podiatra, podrá vender o participar en alguna transacción comerc
 lucro teniendo por objeto muestras de medicamentos con cualquier paciente o el recetar
 determinados medicamentos bioequivalentes o genéricos, biosimilares, de marca o cualquier otro
 tipo de medicamento, contrario a los criterios médicos de calidad o prestación de servicios
+
 reconocidos mediante las leyes y reglamentos federales y estatales, aplicables a la dispensación de
 medicamentos.
 (c) La receta original será la orden escrita, expedida y firmada a mano o la receta generada y
-transmitida electrónicamente por el prescribiente, e incluirá la siguiente información, además de
-cualquiera requerida por otras disposiciones de esta ley y de otras leyes y reglamentos aplicables:
+transmitida electrónicamente por el prescribiente o la enviada a través de un medio de transmisión
+electrónica, tal como correo electrónico, facsímil o receta electrónica (e-prescribing) según se
+permite en el inciso (ccc) del Artículo 1.03 de esta Ley, y que contenga la firma del prescribiente,
+e incluirá la siguiente información, además de cualquiera requerida por otras disposiciones de esta
+Ley y de otras leyes y reglamentos aplicables:
 
 (1) Fecha en que se expide.
 (2) Nombre completo y dirección del paciente.
@@ -1375,11 +1445,11 @@ dispuesto en esta ley.
 (5) Nombre del medicamento prescrito con su forma de dosificación, potencia y cantidad.
 (6) Indicaciones de uso para el paciente. El farmacéutico podrá completar cualquier
 información que falte en la receta, anotándola al dorso de la receta, cuando se trate de una
-orden firmada a mano, o grabándola en el sistema que recibe y almacena recetas transmitidas
-electrónicamente cuando la receta ha sido generada y transmitida electrónicamente, luego de
-verificarla con el prescribiente o paciente, según corresponda. El sistema electrónico que recibe
-y almacena las recetas debe tener la capacidad de preservar, imprimir y proveer al requerírsele,
-toda información según contemplado en ley.
+orden firmada a mano, o grabándola en el sistema que recibe y almacena recetas
+transmitidas electrónicamente cuando la receta ha sido generada y transmitida
+electrónicamente, luego de verificarla con el prescribiente o paciente, según corresponda.
+El sistema electrónico que recibe y almacena las recetas debe tener la capacidad de
+preservar, imprimir y proveer al requerírsele, toda información según contemplado en ley.
 (d) La rotulación de todo medicamento dispensado mediante receta contendrá, entre otros, los
 siguientes datos: nombre de la farmacia con su dirección y teléfono, número de serie asignado a la
 receta, fecha en que se dispensó, nombre, potencia e indicaciones de uso del medicamento, nombre
@@ -1393,7 +1463,6 @@ su puño y letra lo contrario.
 medio oral, fax, imagen digitalizada o correo electrónico, por el propio paciente o su representante,
 o por el prescribiente, a la farmacia libremente seleccionada por el paciente o su representante,
 garantizándose el derecho del paciente a la libre selección de su proveedor de servicios
-
 farmacéuticos. El farmacéutico transcribirá la receta transmitida por medio oral al momento de
 recibirla. Tanto la receta transmitida por medio oral como la transmitida por fax, imagen
 digitalizada o correo electrónico incluirán todos los datos requeridos en el inciso (c) de este
@@ -1401,12 +1470,18 @@ Artículo, y se documentará la fecha y hora en que se hizo la transmisión. En 
 o su representante entregará la receta original al farmacéutico al momento de recibir el
 medicamento recetado. Esto no aplicará cuando la receta haya sido electrónicamente generada y
 transmitida de acuerdo con esta Ley.
+
 (f) El farmacéutico podrá repetir la dispensación de una receta mediante autorización previa del
-prescribiente, incluida en la receta original o recibida posteriormente por vía oral, fax, imagen
-digitalizada, correo electrónico, si tiene accesible en la farmacia la receta en su forma original, ya
-sea expedida y firmada a mano o generada y transmitida electrónicamente, o en el expediente
-farmacéutico del paciente. El farmacéutico documentará la repetición al dorso de la receta original
-o en el expediente farmacéutico del paciente.
+prescribiente, incluida en la receta original o mediante enmienda a la receta original recibida
+posteriormente por los medios permitidos en el inciso (ccc) del Artículo 1.03 de esta Ley, si tiene
+accesible en la farmacia la receta en su forma original ya sea expedida y firmada a mano o generada
+y transmitida electrónicamente, o en el expediente farmacéutico del paciente. Disponiéndose que
+en los casos en que en la receta original el prescribiente prescriba cantidades de medicamento que
+equivalgan a más de treinta (30) días de terapia y el paciente, su representante autorizado o un
+tercero elija un despacho inicial de la receta por la cantidad equivalente a solo treinta (30) días de
+terapia, se considerará una repetición autorizada por cada porción remanente equivalente a treinta
+(30) días de terapia de la cantidad de medicamento prescrita. El farmacéutico documentará la
+repetición al dorso de la receta original o en el expediente farmacéutico del paciente.
 (g) Para atender casos de emergencia, definidos según disponga el Secretario por reglamento, el
 contenido de una receta podrá transmitirse por medio oral, fax, imagen digitalizada o correo
 electrónico, directamente por el prescribiente a la farmacia seleccionada por el paciente. El
@@ -1425,52 +1500,47 @@ junio de 1971, según enmendada [24 L.P.R.A. secs. 2101 et seq.].
 según permitido en incisos (e), (f) y (g) de este Artículo, deberá mantenerse en sitio apropiado
 dentro del recetario para evitar su acceso a personas no autorizadas y que garantice el derecho de
 confidencialidad del paciente.
-(i) No se despachará una receta expedida por facultativos autorizados a ejercer en la jurisdicción
-de Puerto Rico una vez transcurridos seis (6) meses después de la fecha de haber sido expedida;
-con excepción de las recetas de medicamentos clasificados como “Non-Controlled”, que hayan
-sido realizadas por facultativos autorizados a ejercer en la jurisdicción de Puerto Rico, las cuales
-tendrán una vigencia de (1) año después de la fecha de haber sido expedida dicha receta. Esto
-aplicará igualmente a las repeticiones de las mismas, excepto que las recetas expedidas por
-facultativos autorizados, a ejercer en cualquier Estado de Estados Unidos de América, podrán
-repetirse en Puerto Rico solamente dentro del término de tres (3) meses, contados desde la fecha
-en que se registró la receta.
+(i) Las recetas emitidas por prescribientes autorizados a ejercer en Puerto Rico o Estados Unidos
+tendrán vigencia de un (1) año desde su expedición. Este inciso no será de aplicación a las recetas
+de Sustancias Controladas en las Clasificaciones I, II, III, IV y V del Artículo 201 de la Ley Núm.
+4 de 23 de junio de 1971, según enmendada, mejor conocida como “Ley de Sustancias Controladas
+de Puerto Rico” o en la “Ley Federal de Sustancias Controladas”.
 
-Cuando medie un estado de emergencia, según definido en el Artículo 1.03 de esta Ley, y
-un farmacéutico o un titular de un permiso de artefacto médico reciba una solicitud de repetición
-de receta, éstos podrán dispensar un suministro de emergencia por una única vez de hasta treinta
-(30) días del medicamento recetado. En tal caso, el farmacéutico o titular de un permiso de
-artefacto médico deberá tomar en cuenta lo siguiente:
+Cuando medie un estado de emergencia, según definido en el Artículo 1.03 de esta Ley, y un
+farmacéutico o un titular de un permiso de artefacto médico reciba una solicitud de repetición de
+receta, estos podrán dispensar un suministro de emergencia por una única vez de hasta treinta (30)
+días del medicamento recetado. En tal caso, el farmacéutico o titular de un permiso de artefacto
+médico deberá tomar en cuenta lo siguiente:
 
-1) La receta o prescripción no sea para una sustancia controlada de la Clasificación I o II; en
-cuanto a las clasificaciones III, IV y V, será necesario que el farmacéutico cumpla con todas
-las disposiciones de la “Ley de Vigilancia de Recetas de Medicamentos Controlados”, Ley 70-
-2017, amparado por su juicio profesional.
-2) Que dentro del juicio profesional del farmacéutico dispensador o del titular del permiso, la
-interrupción de la terapia podría razonablemente producir consecuencias indeseables para la
-salud del paciente.
-3) El farmacéutico dispensador o titular del permiso creará un expediente y documente las
-repeticiones en el sistema de datos de la farmacia de conformidad con la reglamentación
+1) La receta o prescripción no sea para una sustancia controlada de la Clasificación I o II;
+en cuanto a las clasificaciones III, IV y V, será necesario que el farmacéutico cumpla con
+todas las disposiciones de la “Ley de Vigilancia de Recetas de Medicamentos
+Controlados”, Ley 70-2017, amparado por su juicio profesional.
+
+2) Que dentro del juicio profesional del farmacéutico dispensador o del titular del permiso,
+la interrupción de la terapia podría razonablemente producir consecuencias indeseables
+para la salud del paciente.
+3) El farmacéutico dispensador o titular del permiso creará un expediente y documente
+las repeticiones en el sistema de datos de la farmacia de conformidad con la reglamentación
 aplicable.
-4) Una vez estos criterios estén presentes, el asegurador o el PBM, según sea el caso, tendrá la
-responsabilidad de pago por las reclamaciones fidedignas sometidas por la farmacia respecto
-al pago o reembolso de los medicamentos dispensados o despachados, bajo una solicitud de
-repetición de receta, o del artefacto, durante el periodo de emergencia.
+4) Una vez estos criterios estén presentes, el asegurador o el PBM, según sea el caso,
+tendrá la responsabilidad de pago por las reclamaciones fidedignas sometidas por la
+farmacia respecto al pago o reembolso de los medicamentos dispensados o despachados,
+bajo una solicitud de repetición de receta, o del artefacto, durante el periodo de emergencia.
 5) Este procedimiento se considerará uno extraordinario y excepcional, por tanto, el
 farmacéutico o la farmacia, así como el titular de un permiso de artefacto médico, no podrán
 ser penalizados de forma alguna por el asegurador o PBM por cualquier omisión al proceso
 ordinario.
-6) La farmacia, farmacéutico, técnico de farmacia o titular de un permiso de artefacto médico,
-no incurrirá en responsabilidad legal alguna como resultado de su desempeño de buena fe y de
-conformidad con lo dispuesto por esta sección durante un estado de emergencia, siempre y
-cuando no haya incurrido en conducta negligente o criminal.
-
-Esto no será de aplicación para el despacho de oxígeno por receta para uso ambulatorio
-que podrá ser despachado dentro de un término de (1) año después de expedida la receta. No
-obstante al tiempo de vigencia de la receta, el facultativo autorizado a ejercer en la jurisdicción de
-Puerto Rico que expide la misma, tendrá la facultad de determinar la necesidad de las repeticiones
-y la vigencia de la receta, de conformidad con los cambios en las condiciones de salud que presente
-el paciente.
-
+6) La farmacia, farmacéutico, técnico de farmacia o titular de un permiso de artefacto
+médico, no incurrirá en responsabilidad legal alguna como resultado de su desempeño de
+buena fe y de conformidad con lo dispuesto por esta sección durante un estado de
+emergencia, siempre y cuando no haya incurrido en conducta negligente o criminal.
+Esto no será de aplicación para el despacho de oxígeno por receta para uso ambulatorio que
+podrá ser despachado dentro de un término de (1) año después de expedida la receta. No obstante
+al tiempo de vigencia de la receta, el facultativo autorizado a ejercer en la jurisdicción de Puerto
+Rico que expide la misma, tendrá la facultad de determinar la necesidad de las repeticiones y la
+vigencia de la receta, de conformidad con los cambios en las condiciones de salud que presente el
+paciente.
 Para efectos de este inciso, “Non-Controlled” significa aquellos medicamentos que no se
 encuentran incluidos en las Clasificaciones I, II, III, IV y V del Artículo 201 de la Ley Núm. 4 de
 23 de junio de 1971, según enmendada, mejor conocida como la “Ley de Sustancias Controladas
@@ -1480,16 +1550,17 @@ Pub. Law, 91-513, aprobada el 27 de octubre de 1970, y en conformidad con las re
 estatales y federales establecidas bajo dichas leyes.
 (j) Al momento de dispensar una receta o verificar la dispensación en los casos en que un técnico
 de farmacia, un interno de farmacia o un interno de técnico de farmacia haya intervenido en la
-dispensación de la receta, el farmacéutico tendrá que firmar en la parte inferior derecha del frente
-de la misma. Disponiéndose, que en los casos en que la receta ha sido generada y transmitida
-electrónicamente el sistema que la recibe y procesa deberá autenticar la identidad del farmacéutico
-que asume la responsabilidad por la dispensación.
+dispensación de la receta, el farmacéutico tendrá que dispensar y proceder a firmar la receta en la
+parte inferior derecha del frente de la misma. En los casos de las farmacias que cuentan con un
+sistema computarizado de procesamiento de recetas, el farmacéutico utilizará sus credenciales de
+acceso individual al sistema al momento de la dispensación, asumiendo así la responsabilidad por
+la dispensación de la misma.
 (k) Los farmacéuticos podrán intercambiar un medicamento prescrito por un medicamento
 bioequivalente siguiendo los criterios y procedimientos establecidos en esta ley y el reglamento
 adoptado en virtud del mismo.
-
 (l) La dispensación de una receta incluirá la entrega y orientación confidencial persona a persona
 del farmacéutico al paciente o su representante autorizado.
+
 (m) La receta será archivada en un lugar seguro del recetario por un periodo mínimo de dos (2)
 años, contados desde la fecha de su dispensación. La receta y cualquier anotación en la misma
 requerida por ésta o por otras leyes aplicables, así como el expediente farmacéutico del paciente,
@@ -1511,9 +1582,33 @@ la ley federal Health Insurance Portability and Accountability Act de 1996, mejo
 (o) Las farmacias tendrán la obligación de proveerle a los pacientes la información completa y
 precisa sobre las razones para la denegación del despacho de cualquier medicamento o medicina
 de receta.
-(p) El Secretario dispondrá por reglamento las normas, requisitos y procedimientos necesarios para
-implementar lo dispuesto en este Artículo en un término de sesenta días desde la aprobación de la
-Ley.
+(p) [Nota: La Ley 123-2023 renumeró el anterior Inciso (p) como (s) por lo que este inciso se quedó en blanco]
+(q) A partir del inicio de vigencia de esta Ley, toda receta emitida para una sustancia controlada
+debe tramitarse a través de receta electrónica (e-prescribing), que cumpla con los requisitos del
+inciso (c) de este Artículo, o la receta original escrita, expedida y firmada a mano por el
+prescribiente. En caso de farmacias que compartan una misma base de datos mediante transmisión
+electrónica con acceso a la receta original y al expediente farmacéutico del paciente, no constituirá
+transferencia la dispensación original de la receta ni las repeticiones autorizadas de la misma.
+Podrá el paciente, de así elegirlo, solicitar la dispensación o repetición de la misma en cualesquiera
+de dichas farmacias. Esto incluirá las recetas vigentes que estén archivadas y para las cuales aún
+no haya ocurrido un primer despacho. Se documentará en el sistema electrónico, el nombre de la
+farmacia donde se encuentre la receta original, el nombre del farmacéutico que transfiera la receta,
+el nombre de la farmacia, del farmacéutico que repitió la receta y el número de repeticiones
+restantes, si alguna. La farmacia asumirá la responsabilidad de fraude en que se pueda incurrir
+como consecuencia de esta práctica y deberá asegurarse de orientar al paciente sobre la misma y
+contar con una autorización escrita del paciente a esos efectos.
+(r) Se establece que el farmacéutico o la farmacia no podrán ser penalizados dentro del proceso
+de una auditoría ni de otra forma alguna por una organización de seguros de salud, o asegurador o
+intermediario o tercero administrador o administrador de beneficios de farmacia, por haber
+realizado la dispensación de la receta de conformidad con los procesos permitidos en esta Ley.
+Una vez estos criterios estén presentes, el asegurador o intermediario o tercero administrador o
+administrador de beneficios de farmacia, según sea el caso, tendrá la responsabilidad de pago por
+las reclamaciones fidedignas sometidas por la farmacia respecto al pago o reembolso de los
+medicamentos dispensados o despachados.
+
+(s) El Secretario dispondrá por reglamento las normas, requisitos y procedimientos necesarios
+para implementar lo dispuesto en este Artículo en un término de ciento veinte (120) días desde la
+aprobación de la Ley.
 
 Artículo 5.03. — Intercambio de Medicamentos Bioequivalentes. (20 L.P.R.A. § 410b)
 
@@ -1529,49 +1624,49 @@ El farmacéutico podrá intercambiar medicamentos bioequivalentes en la forma qu
 continuación se detalla:
 
 1. Al prescribirse un medicamento bajo un nombre comercial o marca de fábrica, se
-interpretará que se ha prescrito cualquier medicamento bioequivalente a éste, a menos que el
-prescribiente indique, de su puño y letra, la frase “No intercambie” o haga constar en la receta
-generada y transmitida electrónicamente que no autoriza el intercambio. El farmacéutico
-indicará al paciente o su representante la posibilidad de intercambiar el medicamento prescrito.
-Disponiéndose que en todos los casos, el paciente o su representante debe ser mayor de
-dieciocho (18) años de edad. Si el paciente o su representante está de acuerdo con el
+interpretará que se ha prescrito cualquier medicamento bioequivalente a éste, a menos que
+el prescribiente indique, de su puño y letra, la frase “No intercambie” o haga constar en la
+receta generada y transmitida electrónicamente que no autoriza el intercambio. El
+farmacéutico indicará al paciente o su representante la posibilidad de intercambiar el
+medicamento prescrito. Disponiéndose que en todos los casos, el paciente o su
+representante debe ser mayor de dieciocho (18) años de edad. Si el paciente o su
+representante está de acuerdo con el intercambio, el farmacéutico seleccionará aquel
+bioequivalente que cumpla con todas y cada una de las siguientes condiciones:
 
-intercambio, el farmacéutico seleccionará aquel bioequivalente que cumpla con todas y cada
-una de las siguientes condiciones:
-
-a. Que esté incluido en el "Orange Book" bajo una codificación que comience con la letra
-"A";
+a. Que esté incluido en el "Orange Book" bajo una codificación que comience con
+la letra "A";
 b. Que sea de menor precio que el medicamento prescrito. En caso de que no haya
-disponible el medicamento prescrito o uno de menor precio, se podrá dispensar uno de
-igual precio, de así aceptarlo el paciente o su representante;
-c. que el paciente o su representante haya consentido al intercambio. El consentimiento
-del paciente se documentará con su firma al dorso de la receta, salvo cuando la receta ha
-sido generada y transmitida electrónicamente, que se documentará en el expediente
-farmacéutico del paciente.
-2. Si el paciente solicita el intercambio del medicamento de marca recetado, a pesar de que el
-prescribiente haya indicado en la receta de su puño y letra la frase “No Intercambie”, el
-farmacéutico deberá obtener la autorización del prescribiente antes de hacer el intercambio,
-documentando en el expediente farmacéutico del paciente o al dorso de la receta la fecha y
-hora en que obtuvo dicha autorización.
-3. Cuando se prescriba un medicamento por su nombre genérico, el farmacéutico seleccionará
-el genérico o producto de marca de menor precio que tenga disponible.
-4. Al hacer el intercambio, el farmacéutico deberá anotar en el expediente farmacéutico del
-paciente o al dorso de la receta la fecha en que se realiza el intercambio y firmar la receta.
-Disponiéndose que en los casos en que la receta ha sido generada y transmitida
+disponible el medicamento prescrito o uno de menor precio, se podrá dispensar uno
+de igual precio, de así aceptarlo el paciente o su representante;
+c. que el paciente o su representante haya consentido al intercambio. El
+consentimiento del paciente se documentará con su firma al dorso de la receta, salvo
+cuando la receta ha sido generada y transmitida electrónicamente, que se
+documentará en el expediente farmacéutico del paciente.
+2. Si el paciente solicita el intercambio del medicamento de marca recetado, a pesar de
+que el prescribiente haya indicado en la receta de su puño y letra la frase “No Intercambie”,
+el farmacéutico deberá obtener la autorización del prescribiente antes de hacer el
+intercambio, documentando en el expediente farmacéutico del paciente o al dorso de la
+receta la fecha y hora en que obtuvo dicha autorización.
+3. Cuando se prescriba un medicamento por su nombre genérico, el farmacéutico
+seleccionará el genérico o producto de marca de menor precio que tenga disponible.
+4. Al hacer el intercambio, el farmacéutico deberá anotar en el expediente farmacéutico
+del paciente o al dorso de la receta la fecha en que se realiza el intercambio y firmar la
+receta. Disponiéndose que en los casos en que la receta ha sido generada y transmitida
 electrónicamente, el sistema que la recibe y procesa deberá autenticar la identidad del
 farmacéutico que asume la responsabilidad por la dispensación. Además, el farmacéutico
-anotará al dorso de la receta, o en el expediente farmacéutico del paciente, el nombre comercial
-o marca de fábrica del medicamento dispensado. De no tener nombre comercial o marca de
-fábrica, anotará el nombre genérico y el nombre del manufacturero o del distribuidor que
-aparece en la rotulación del medicamento.
+
+anotará al dorso de la receta, o en el expediente farmacéutico del paciente, el nombre
+comercial o marca de fábrica del medicamento dispensado. De no tener nombre comercial
+o marca de fábrica, anotará el nombre genérico y el nombre del manufacturero o del
+distribuidor que aparece en la rotulación del medicamento.
 5. El farmacéutico rotulará el producto dispensado con el nombre comercial o marca de
 fábrica, en caso de que haya dispensado el producto de marca, y con el nombre genérico y
 nombre del manufacturero, en caso de que haya dispensado un producto genérico.
-Disponiéndose, que en caso que el farmacéutico intercambie el medicamento prescrito por otro
-medicamento, de conformidad con este Artículo, la rotulación del producto dispensado deberá
-incluir los nombres de ambos medicamentos con la frase “bioequivalente a” o un lenguaje
-similar que indique que el medicamento prescrito fue intercambiado, excepto que el
-prescribiente indique de su puño y letra lo contrario.
+Disponiéndose, que en caso que el farmacéutico intercambie el medicamento prescrito por
+otro medicamento, de conformidad con este Artículo, la rotulación del producto dispensado
+deberá incluir los nombres de ambos medicamentos con la frase “bioequivalente a” o un
+lenguaje similar que indique que el medicamento prescrito fue intercambiado, excepto que
+el prescribiente indique de su puño y letra lo contrario.
 6. Al intercambiar un medicamento prescrito bajo nombre comercial por un medicamento
 bioequivalente en conformidad con las disposiciones expresadas en este Artículo, el
 farmacéutico no incurrirá en mayor responsabilidad que aquélla en que pudiera incurrir si
@@ -1608,6 +1703,7 @@ medicamentos y cumplir con los requisitos que por reglamento se establezcan.
 
 Para los efectos de este inciso, cualquier disposición relacionada con los productos biológicos
 que entre en conflicto o trate sobre un asunto regulado por alguna ley, reglamento federal o alguna
+
 directriz administrativa emitida por la Administración de Drogas y Alimentos Federal (U.S. Food
 and Drug Administration) que sea aplicable a Puerto Rico para con los productos biológicos, se
 entenderá enmendada para que armonice con tal ley o reglamento federal.
@@ -1618,69 +1714,76 @@ tanto, para los efectos de la sustitución de un producto biológico, se seguir�
 parámetros:
 
 1. Un farmacéutico podrá sustituir un producto biológico de referencia sólo sí:
-a. El producto biológico ha sido: (i) aprobado como intercambiable con el producto
-biológico recetado según estipulado en 42 USC 262(k)(4) e incluido en el “List of Licensed
-Biological Products with (1) Reference Product Exclusivity and (2) Biosimilarity or
-Interchangeability Evaluations to Date”, mejor conocido como “Purple Book”, o (ii) el
-FDA lo ha designado como terapéuticamente intercambiable al producto recetado según la
-edición más reciente del “Approved Drug Products with Therapeutic Equivalence
-Evaluations” mejor conocido como “Orange Book”, o cualesquiera ediciones posteriores
-que sustituyan los mismos;
-b. El prescribiente no indique en la receta de su puño y letra la utilización de la frase “No
-Intercambie” o así lo indique dicha receta mediante el envío de la misma por medios
-electrónicos autorizados mediante ley o reglamentación; y
-c. En aquellas recetas donde haya un producto biológico que pueda ser sustituido según el
-subinciso (1) del inciso (d) de este Artículo, el farmacéutico deberá informarle al paciente
-que el mismo puede ser sustituido por un producto intercambiable, y que el paciente tiene
-el derecho de rehusar la sustitución del producto biológico seleccionado por el
-farmacéutico.
-
-d. Dentro de un periodo que no excederá los dos (2) días luego de despachar un producto
-biológico, el farmacéutico que efectúe la transacción, o una persona designada por el
-farmacéutico, deberá comunicar al médico el producto específico que se le despachó al
-paciente, incluyendo el nombre del producto y el manufacturero del mismo. Esta
-comunicación deberá ser efectuada mediante una entrada en el sistema de expediente
-electrónico o el expediente de farmacia que esté accesible electrónicamente por el médico.
-De lo contrario, el farmacéutico deberá comunicarle al médico cuál fue el producto
-biológico despachado. Esta comunicación podrá hacerse mediante llamada telefónica, fax,
-transmisión electrónica, u otro método prevaleciente, pero no será requerida cuando:
-
-1) No exista un medicamento para el producto recetado, que cumpla con los criterios
-de substitución para el producto recetado establecidos en el subinciso (1) del inciso (d)
-de este Artículo, o
+a. El producto biológico ha sido: (i) aprobado como intercambiable con el
+producto biológico recetado según estipulado en 42 USC 262(k)(4) e incluido en el
+“List of Licensed Biological Products with (1) Reference Product Exclusivity and
+(2) Biosimilarity or Interchangeability Evaluations to Date”, mejor conocido como
+“Purple Book”, o (ii) el FDA lo ha designado como terapéuticamente
+intercambiable al producto recetado según la edición más reciente del “Approved
+Drug Products with Therapeutic Equivalence Evaluations” mejor conocido como
+“Orange Book”, o cualesquiera ediciones posteriores que sustituyan los mismos;
+b. El prescribiente no indique en la receta de su puño y letra la utilización de la
+frase “No Intercambie” o así lo indique dicha receta mediante el envío de la misma
+por medios electrónicos autorizados mediante ley o reglamentación; y
+c. En aquellas recetas donde haya un producto biológico que pueda ser sustituido
+según el subinciso (1) del inciso (d) de este Artículo, el farmacéutico deberá
+informarle al paciente que el mismo puede ser sustituido por un producto
+intercambiable, y que el paciente tiene el derecho de rehusar la sustitución del
+producto biológico seleccionado por el farmacéutico.
+d. Dentro de un periodo que no excederá los dos (2) días luego de despachar un
+producto biológico, el farmacéutico que efectúe la transacción, o una persona
+designada por el farmacéutico, deberá comunicar al médico el producto específico
+que se le despachó al paciente, incluyendo el nombre del producto y el
+manufacturero del mismo. Esta comunicación deberá ser efectuada mediante una
+entrada en el sistema de expediente electrónico o el expediente de farmacia que esté
+accesible electrónicamente por el médico. De lo contrario, el farmacéutico deberá
+comunicarle al médico cuál fue el producto biológico despachado. Esta
+comunicación podrá hacerse mediante llamada telefónica, fax, transmisión
+electrónica, u otro método prevaleciente, pero no será requerida cuando:
+1) No exista un medicamento para el producto recetado, que cumpla con
+los criterios de substitución para el producto recetado establecidos en el
+subinciso (1) del inciso (d) de este Artículo, o
 2) En una repetición de receta (refill) no se cambie el producto despachado
 originalmente.
-Será deber del farmacéutico mantener evidencia de la notificación al prescribiente de
-la receta de dicho intercambio por un periodo de tres (3) años contados a partir desde la
-dispensación del producto biosimilar.
-e. Cualquier otro criterio que establezca el Departamento mediante reglamentación a estos
-efectos utilizando criterios que salvaguarden la salud de los pacientes.
-Será deber del Departamento de Salud del Estado Libre Asociado de Puerto Rico el
-mantener en su página electrónica oficial de dominio público un listado actualizado, de los
-productos biosimilares que han sido determinados y reconocidos por la Administración de
-Drogas y Alimentos Federal (U.S. Food and Drug Administration) que pueden ser
-intercambiados según lo establecido en este Artículo. En su defecto, deberá colocar el
-enlace hacia la lista aprobada de productos biosimilares de la Administración de Drogas y
-Alimentos Federal (U.S. Food and Drug Administration).
-Para la dispensación o despacho de productos biológicos se solicitará y obtendrá del
-Secretario una licencia, según se dispone por el Reglamento del Departamento de Salud
-para la Conservación y Registro de Productos Biológicos y la reglamentación federal
-emitida por la Administración de Drogas y Alimentos Federal (U.S. Food and Drug
-Administration). Para adquirir y conservar productos biológicos exclusivamente para su
-administración a pacientes en las oficinas de médicos, dentistas y podiatras, y para adquirir
-y conservar productos biológicos exclusivamente para su administración a pacientes por
-instituciones de educación superior como parte de los protocolos de investigación
-aprobados por la Administración de Alimentos y Drogas (FDA), se requerirá obtener un
-certificado de registro trienal de medicamentos y productos biológicos en oficina médica,
-o registro trienal de medicamentos y productos biológicos para ensayos clínicos en
-institución de educación superior, según corresponda, de acuerdo a lo dispuesto en el
-Artículo 5.11 de esta Ley. Los productos biológicos se mantendrán refrigerados a
-temperatura no mayor de 12.5 grados centígrados o 55 grados Fahrenheit, o de acuerdo a
-las especificaciones del manufacturero y se cumplirá con todos los requisitos adicionales
-aplicables para su adquisición, conservación y manejo establecidos por el Secretario
-mediante reglamento.
-(e) Vacunas. — El farmacéutico certificado para suministrar vacunas, sólo podrá administrar
-vacunas a personas de doce (12) años de edad o más.
+Será deber del farmacéutico mantener evidencia de la notificación al
+prescribiente de la receta de dicho intercambio por un periodo de tres (3) años
+contados a partir desde la dispensación del producto biosimilar.
+
+e. Cualquier otro criterio que establezca el Departamento mediante
+reglamentación a estos efectos utilizando criterios que salvaguarden la salud de los
+pacientes.
+Será deber del Departamento de Salud del Estado Libre Asociado de Puerto Rico el mantener
+en su página electrónica oficial de dominio público un listado actualizado, de los productos
+biosimilares que han sido determinados y reconocidos por la Administración de Drogas y
+Alimentos Federal (U.S. Food and Drug Administration) que pueden ser intercambiados según lo
+establecido en este Artículo. En su defecto, deberá colocar el enlace hacia la lista aprobada de
+productos biosimilares de la Administración de Drogas y Alimentos Federal (U.S. Food and Drug
+Administration).
+Para la dispensación o despacho de productos biológicos se solicitará y obtendrá del Secretario
+una licencia, según se dispone por el Reglamento del Departamento de Salud para la Conservación
+y Registro de Productos Biológicos y la reglamentación federal emitida por la Administración de
+Drogas y Alimentos Federal (U.S. Food and Drug Administration). Para adquirir y conservar
+productos biológicos exclusivamente para su administración a pacientes en las oficinas de
+médicos, dentistas y podiatras, y para adquirir y conservar productos biológicos exclusivamente
+para su administración a pacientes por instituciones de educación superior como parte de los
+protocolos de investigación aprobados por la Administración de Alimentos y Drogas (FDA), se
+requerirá obtener un certificado de registro trienal de medicamentos y productos biológicos en
+oficina médica, o registro trienal de medicamentos y productos biológicos para ensayos clínicos
+en institución de educación superior, según corresponda, de acuerdo a lo dispuesto en el Artículo
+5.11 de esta Ley. Los productos biológicos se mantendrán refrigerados a temperatura no mayor
+de 12.5 grados centígrados o 55 grados Fahrenheit, o de acuerdo a las especificaciones del
+manufacturero y se cumplirá con todos los requisitos adicionales aplicables para su adquisición,
+conservación y manejo establecidos por el Secretario mediante reglamento.
+(e) Vacunas. — El farmacéutico certificado para administrar vacunas, y el técnico de farmacia
+autorizado y certificado para administrar vacunas bajo supervisión directa de dicho farmacéutico,
+solo podrán administrar vacunas recomendadas por el “CDC Advisory Commitee On Inmunization
+Practices” a personas mayores de once (11) años, inclusive. Igualmente podrán administrar
+vacunas para proteger del COVID-19 e Influenza, a personas mayores de tres (3) años en adelante.
+Para el resto de las vacunas recomendadas por el “CDC Advisory Committe On Inmunization
+Practices”, el farmacéutico y el técnico de farmacia, bajo la supervisión directa del farmacéutico,
+solo podrán administrarlas a personas de tres (3) a once (11) años con un referido médico. Para el
+caso de la vacuna contra el dengue, se requiere orden médica para la administración de la misma
+al amparo de esta Ley, sin importar la edad del paciente.
 
 Artículo. 5.05. — Sistemas de procesamiento de medicamento y de las reclamaciones de
 medicamentos [Nota: La Ley 45-2020 añadió este Artículo y renumeró los subsiguientes]
@@ -1689,36 +1792,37 @@ medicamentos [Nota: La Ley 45-2020 añadió este Artículo y renumeró los subsi
 tenga cualquier tipo de relación con un proveedor de servicios de salud en Puerto Rico, en cuanto
 a asuntos relacionados con la información de salud o farmacológica de un paciente, contenida en
 el récord médico o expediente farmacéutico o de salud del paciente, que se encuentre en cualquier
+
 medio, ya sea impreso, electrónico o de cualquier otra forma permitida o reconocida en las leyes
 federales, estatales o reglamentos, vendrá obligado a:
 
-(1) Acordar con el proveedor o facilidad de salud, una fecha específica, la cual no podrá ser
-mayor de siete (7) días calendario, contados a partir del momento en que el proveedor o la
-facilidad de salud le informe a la persona, por cualquier medio, que la relación de negocios,
-servicios, programación o de cualquier otra índole habrá de finalizar entre ambos; para hacer
-disponible la información, récord médico o expediente farmacéutico o de salud de los pacientes
-del proveedor o facilidad de salud, en un formato que le permita a los proveedores o a la
-facilidad de salud, utilizarlo, migrarlo y transferirlo de un sistema o programa de computadoras
-(hardware y software) a otro. Disponiéndose además, que el proveedor o la facilidad de salud
-debe notificarle, con al menos treinta (30) días de anticipación, a la persona con la que tiene la
-relación de negocios, de servicios, programación o de cualquier otra índole sobre la
-terminación de la relación contractual o de negocios existente entre ambos, para comenzar el
-proceso de transferencia de información. Este proceso se deberá realizar sin cargo, facturación
-o penalidad alguna.
-(2) Cuando el proveedor o facilidad de salud le informe a la persona con la que tiene la relación
-de negocios, de servicios, programación o de cualquier otra índole que la relación contractual
-o de negocios entre ambos habrá de finalizar, conforme a este Artículo, dicha persona no puede
-interrumpir el uso, acceso y cualquier gestión del proveedor o facilidad de salud relacionada
-con la información de salud, récord médico y expediente farmacéutico o de salud de los
-pacientes, mientras se coordina la fecha para el intercambio o migración al sistema, programa,
-plataforma, base de datos o programa que usará prospectivamente el proveedor o la facilidad
-de salud, ni durante el proceso de transición hasta que finalice el mismo y se verifique que la
-información contenida fue debidamente transferida y la misma está accesible al proveedor o
-facilidad de salud.
+(1) Acordar con el proveedor o facilidad de salud, una fecha específica, la cual no podrá
+ser mayor de siete (7) días calendario, contados a partir del momento en que el proveedor
+o la facilidad de salud le informe a la persona, por cualquier medio, que la relación de
+negocios, servicios, programación o de cualquier otra índole habrá de finalizar entre ambos;
+para hacer disponible la información, récord médico o expediente farmacéutico o de salud
+de los pacientes del proveedor o facilidad de salud, en un formato que le permita a los
+proveedores o a la facilidad de salud, utilizarlo, migrarlo y transferirlo de un sistema o
+programa de computadoras (hardware y software) a otro. Disponiéndose además, que el
+proveedor o la facilidad de salud debe notificarle, con al menos treinta (30) días de
+anticipación, a la persona con la que tiene la relación de negocios, de servicios,
+programación o de cualquier otra índole sobre la terminación de la relación contractual o
+de negocios existente entre ambos, para comenzar el proceso de transferencia de
+información. Este proceso se deberá realizar sin cargo, facturación o penalidad alguna.
+(2) Cuando el proveedor o facilidad de salud le informe a la persona con la que tiene la
+relación de negocios, de servicios, programación o de cualquier otra índole que la relación
+contractual o de negocios entre ambos habrá de finalizar, conforme a este Artículo, dicha
+persona no puede interrumpir el uso, acceso y cualquier gestión del proveedor o facilidad
+de salud relacionada con la información de salud, récord médico y expediente farmacéutico
+o de salud de los pacientes, mientras se coordina la fecha para el intercambio o migración
+al sistema, programa, plataforma, base de datos o programa que usará prospectivamente el
+proveedor o la facilidad de salud, ni durante el proceso de transición hasta que finalice el
+mismo y se verifique que la información contenida fue debidamente transferida y la misma
+está accesible al proveedor o facilidad de salud.
 (3) Luego de la finalización del proceso de transición y de la relación contractual, según
 dispuesto en este Artículo, la persona contratista que realizó la transferencia de información
-deberá certificarle al proveedor o facilidad de salud, con prueba fehaciente, que destruyó todos
-los récords médicos o expedientes farmacéutico o de salud de los pacientes.
+deberá certificarle al proveedor o facilidad de salud, con prueba fehaciente, que destruyó
+todos los récords médicos o expedientes farmacéutico o de salud de los pacientes.
 (b) Los contratos entre las partes tienen que reconocer el mandato de esta Ley, así como las
 disposiciones establecidas en la Ley Pública 104-191 de 21 de agosto de 1996, conocida como el
 Health Insurance Portability and Accountability Act of 1996 (HIPAA), y el Health Information
@@ -1726,7 +1830,6 @@ Technology for Economic and Clinical Health Act (HITECH).hite
 (c) Queda terminantemente prohibido a cualquier persona, retener, negar acceso y no migrar o
 hacer disponible al proveedor o facilidad de salud, la información de salud, récord médico o
 expediente farmacéutico o de salud de un paciente, por dicha persona estar en medio de una disputa
-
 o acción legal con un proveedor relacionado a negocios, servicios o gestiones de cualquier índole
 entre la persona y el proveedor.
 
@@ -1735,14 +1838,15 @@ Artículo 5.06. — Medicamentos sin receta. (20 L.P.R.A. § 410d)
 (a) Los medicamentos sin receta, con excepción de los que se indican más adelante, podrán
 adquirirse en farmacias y en otros establecimientos debidamente autorizados y registrados por el
 Departamento.
-(b) Los siguientes medicamentos sin receta sólo podrán adquirirse en farmacias:
 
-1. Medicamentos sin receta que contengan sustancias controladas según definidas por la Ley
-Núm. 4 de 23 de junio de 1971, según enmendada, conocida como Ley de Sustancias
+(b) Los siguientes medicamentos sin receta sólo podrán adquirirse en farmacias:
+1. Medicamentos sin receta que contengan sustancias controladas según definidas por la
+Ley Núm. 4 de 23 de junio de 1971, según enmendada, conocida como Ley de Sustancias
 Controladas de Puerto Rico;
 2. Medicamentos inyectables;
 3. Medicamentos que requieran refrigeración para su almacenamiento y conservación;
 4. Otros medicamentos que el Departamento determine por reglamento.
+
 (c) El Departamento podrá ejercer la facultad de reglamentar que le confiere el anterior inciso
 (b)(5) solamente cuando determine, amparado en estudios realizados de conformidad con criterios
 científicos generalmente aceptados, que existe un riesgo sustancial de serios efectos adversos a la
@@ -1757,14 +1861,15 @@ Artículo 5.07. — Industria farmacéutica. (20 L.P.R.A. § 410e)
 del Secretario que le autorice a fabricar, mercadear y distribuir los mismos en Puerto Rico.
 Además, deberá cumplir con los siguientes requisitos:
 
-1. Contar con uno (1) o más farmacéutico(s) que participará(n) en el equipo multidisciplinario
-que asegura el cumplimiento con las disposiciones de leyes y reglamentos del Departamento
-de Salud y otras agencias gubernamentales referentes a la manufactura, empaque y distribución
-de medicamentos en Puerto Rico, excepto las empresas que se dedican a la manufactura,
-empaque y distribución de oxígeno y cualquier otro gas médico, en cuyo caso como requisito
-de personal podrá seleccionar entre un farmacéutico autorizad, o un químico. La industria
-notificará al Departamento de Salud la identificación del farmacéutico regente
-independientemente del número de farmacéuticos que laboren en su equipo multidisciplinario.
+1. Contar con uno (1) o más farmacéutico(s) que participará(n) en el equipo
+multidisciplinario que asegura el cumplimiento con las disposiciones de leyes y
+reglamentos del Departamento de Salud y otras agencias gubernamentales referentes a la
+manufactura, empaque y distribución de medicamentos en Puerto Rico, excepto las
+empresas que se dedican a la manufactura, empaque y distribución de oxígeno y cualquier
+otro gas médico, en cuyo caso como requisito de personal podrá seleccionar entre un
+farmacéutico autorizad, o un químico. La industria notificará al Departamento de Salud la
+identificación del farmacéutico regente independientemente del número de farmacéuticos
+que laboren en su equipo multidisciplinario.
 2. Pagar los derechos establecidos por esta Ley para la operación de una industria
 farmacéutica.
 
@@ -1774,18 +1879,18 @@ Artículo 5.08. — Distribución al por mayor. (20 L.P.R.A. § 410f)
 de medicamentos sin receta y distribuidor al por mayor de medicamentos veterinarios deberá
 solicitar y obtener del Secretario una licencia que le autorice a realizar la actividad correspondiente
 en Puerto Rico.
-
 (b) Los distribuidores al por mayor de medicamentos de receta y droguerías, deberán contar con
 los servicios profesiones de por lo menos un (1) farmacéutico para que supervise los controles en
 la distribución de los medicamentos. Por supervisión se entenderá la intervención del farmacéutico
 en el desarrollo, revisión, aprobación y mantenimiento de los procedimientos operacionales
 estándares relacionados con el almacenaje y distribución de los medicamentos según determine
 mediante reglamentación el Secretario. Uno de los farmacéuticos será el farmacéutico regente.
+
 En el caso de aquellas empresas que se dedican exclusivamente a la distribución al por mayor de
 oxígeno y cualquier otro gas médico, podrá seleccionar como requisito de personal entre un
 farmacéutico autorizado o un químico certificado.
-(c) Deberán cumplir con los requisitos que se establezcan por reglamento y pagar los derechos que
-correspondan. Asimismo deberán tener vigentes todos los permisos, licencia o autorizaciones
+(c) Deberán cumplir con los requisitos que se establezcan por reglamento y pagar los derechos
+que correspondan. Asimismo deberán tener vigentes todos los permisos, licencia o autorizaciones
 requeridas por cualquier otra ley relacionada con el uso de las estructuras, instalaciones o predios
 del establecimiento en que se lleve a cabo la actividad para la cual se solicite la licencia y los
 exigidos por cualesquiera otras leyes para desarrollar dicha actividad.
@@ -1826,39 +1931,58 @@ Artículo 5.11. — Farmacia. (20 L.P.R.A. § 410i)
 como tal, incluyendo adquirir, vender o dispensar medicamentos y artefactos, según lo dispuesto
 en esta Ley. Esta licencia le permitirá participar dentro de cualquier modalidad de prestación de
 servicios de salud en Puerto Rico.
+
 (b) Para la obtención de la licencia de farmacia se deberá:
-
 1. Cumplir con las normas y procedimientos que por reglamento el Secretario de Salud
-determine que son necesarios para la protección de la salud, seguridad y bienestar público, que
-incluirán, sin que se entienda como limitación, los siguientes:
-
+determine que son necesarios para la protección de la salud, seguridad y bienestar público,
+que incluirán, sin que se entienda como limitación, los siguientes:
 a. Medidas de seguridad para el manejo y almacenamiento de los medicamentos;
-b. Equipo mínimo y libros o fuentes electrónicas de referencia, que deben tenerse para la
-prestación de servicios farmacéuticos;
-c. Procedimientos para el traspaso o disposición de medicamentos, recetas, expedientes
-farmacéuticos de pacientes y otros documentos, al momento en que la farmacia cambie de
-dueño o cese operaciones;
-d. Contar con los servicios de por lo menos un (1) farmacéutico mientras esté abierta al
-público y designar al farmacéutico regente, independientemente de que sea el único
-farmacéutico que labore en la farmacia, a cuyo cargo y responsabilidad estará el recetario;
+b. Equipo mínimo y libros o fuentes electrónicas de referencia, que deben tenerse
+para la prestación de servicios farmacéuticos;
+c. Procedimientos para el traspaso o disposición de medicamentos, recetas,
+expedientes farmacéuticos de pacientes y otros documentos, al momento en que la
+farmacia cambie de dueño o cese operaciones;
+d. Contar con los servicios de por lo menos un (1) farmacéutico mientras esté
+abierta al público y designar al farmacéutico regente, independientemente de que
+sea el único farmacéutico que labore en la farmacia, a cuyo cargo y responsabilidad
+estará el recetario;
 e. Contar con los permisos requeridos para el uso de estructuras o edificaciones y
-prestación de otros servicios públicos indispensables, al igual que con cualquier patente,
-licencia, permiso o autorización que otras leyes requieran para la operación de un
-establecimiento de farmacia o para la venta de determinados productos;
-f. Reservar y mantener un espacio físico para la dispensación de medicamentos de receta
-que se conocerá como recetario. El área de recetario será diseñada, construida y organizada
-en forma tal que permita la orientación confidencial al paciente y el cierre del mismo en
-caso de ausencia del farmacéutico. El Secretario determinará los requisitos mínimos de
-facilidades físicas que deberá reunir esa área. El área de recetario estará restringida al
-personal autorizado por ley a dispensar medicamentos de receta, sin que se limite la entrada
-al dueño o administrador de la farmacia en períodos de tiempo limitados para llevar a cabo
-funciones administrativas necesarias.
-(c) Toda farmacia estará atendida en todo momento en que esté abierta al público por los
+prestación de otros servicios públicos indispensables, al igual que con cualquier
+patente, licencia, permiso o autorización que otras leyes requieran para la operación
+de un establecimiento de farmacia o para la venta de determinados productos;
+f. Reservar y mantener un espacio físico para la dispensación de medicamentos
+de receta que se conocerá como recetario. El área de recetario será diseñada,
+construida y organizada en forma tal que permita la orientación confidencial al
+paciente y el cierre del mismo en caso de ausencia del farmacéutico. El Secretario
+determinará los requisitos mínimos de facilidades físicas que deberá reunir esa área.
+El área de recetario estará restringida al personal autorizado por ley a dispensar
+medicamentos de receta, sin que se limite la entrada al dueño o administrador de la
+farmacia en períodos de tiempo limitados para llevar a cabo funciones
+administrativas necesarias.
+
+(c) Todo recetario estará atendido en todo momento en que esté abierto al público por los
 farmacéuticos y técnicos de farmacia que sean necesarios para proveer servicios farmacéuticos en
-forma segura y adecuada. La ausencia de farmacéutico sólo podrá ocurrir en caso de emergencia.
-Durante esa ausencia se colocará un rótulo en forma visible informando al público sobre tal
-ausencia. Mientras dure la ausencia no se entregarán medicamentos de receta y el recetario
-permanecerá cerrado al público.
+forma segura y adecuada. La ausencia de farmacéutico solo podrá ocurrir en caso de emergencia.
+Durante esa ausencia se colocará un rótulo en forma visible informando al público de tal ausencia.
+Mientras dure la ausencia, los técnicos de farmacia podrán permanecer en el recetario, pero solo
+podrán recibir recetas y entregar medicamentos de recetas que hayan sido debidamente procesadas
+y verificadas anteriormente por un farmacéutico, y solo en los casos de pacientes que hayan
+renunciado expresamente y por escrito a recibir orientación por el farmacéutico y a la entrega de
+sus medicamentos por el farmacéutico. Bajo ningún concepto se entenderá bajo los preceptos de
+esta Ley, que se está autorizando el establecimiento del concepto de “farmacéutico virtual” dentro
+de la jurisdicción de Puerto Rico.
+
+Se considerará como ausencia por emergencia aquella que obedezca a una necesidad urgente,
+inesperada, e impostergable durante la cual el farmacéutico no es sustituido por otro. El dueño,
+representante o encargado de la farmacia registrará inmediatamente la ausencia en el Registro de
+Ausencias del Farmacéutico, incluyendo la fecha y hora en que comenzó la misma. El farmacéutico
+tendrá veinticuatro (24) horas desde que ocurre la emergencia para completar el Registro y
+validarlo con su firma. Las páginas del Registro deben estar enumeradas y debidamente
+
+encuadernadas. En los casos de ausencia del farmacéutico por emergencia, el recetario solo podrá
+permanecer abierto hasta un máximo de dos (2) horas cumpliendo con lo dispuesto en este inciso
+para realizar los correspondientes trámites de sustitución del farmacéutico. Se documentarán las
+gestiones realizadas durante este periodo en el Registro de Ausencias.
 (d) Un farmacéutico podrá supervisar con relación a la dispensación de medicamentos en un
 mismo horario a no más de cinco (5) técnicos de farmacia, o a un (1) interno de farmacia o interno
 de técnico de farmacia y cuatro (4) técnicos de farmacia, para un máximo de cinco (5) personas
@@ -1867,7 +1991,6 @@ practicar cualquiera de las funciones del farmacéutico. Los internos de técnic
 practicar funciones técnicas o administrativas que no requieran juicio profesional del farmacéutico,
 requiriendo de su supervisión directa para practicar funciones relacionadas con dispensación de
 recetas según permitido al técnico de farmacia en el Artículo 2.04 de esta Ley. Se entenderá por
-
 supervisión directa la presencia física del farmacéutico en el ámbito del recetario o área inmediata
 de trabajo, y el cotejo personal de la labor realizada. En caso de que el interno sea un estudiante
 matriculado en cursos de práctica supervisada en una escuela de farmacia acreditada, aplicarán los
@@ -1911,57 +2034,58 @@ o radicar el Registro Trienal de Medicamentos o Registro Trienal de Medicamentos
 en Oficina Médica o Institución de educación superior, según corresponda, como sigue:
 
 1. Licencia de botiquín de institución — para todo botiquín ubicado en asilos, casas de
-convalecencia, dispensario en fábricas, instituciones que prestan servicios de salud en el hogar,
-instituciones penales o establecimientos similares, mediante la cual podrá adquirir y conservar
-medicamentos única y exclusivamente para ser administrados a los pacientes en dichas
-instituciones, o en caso de las instituciones que prestan servicios de salud en el hogar, para ser
-
-administrados en el hogar del paciente, prohibiéndose el despacho o entrega para uso posterior
-por los pacientes.
+convalecencia, dispensario en fábricas, instituciones que prestan servicios de salud en el
+hogar, instituciones penales o establecimientos similares, mediante la cual podrá adquirir
+y conservar medicamentos única y exclusivamente para ser administrados a los pacientes
+en dichas instituciones, o en caso de las instituciones que prestan servicios de salud en el
+hogar, para ser administrados en el hogar del paciente, prohibiéndose el despacho o entrega
+para uso posterior por los pacientes.
 2. Licencia de botiquín de ambulancia — para todo botiquín ubicado en una estación de
 ambulancia Categoría III, mediante la cual se podrá adquirir y conservar medicamentos
 necesarios para ser administrados a pacientes como tratamiento inmediato durante una
-emergencia, mediante orden médica o siguiendo protocolos de tratamiento médico establecido.
+emergencia, mediante orden médica o siguiendo protocolos de tratamiento médico
+establecido.
 3. Licencia de botiquín de institución educativa — para todo botiquín ubicado en
-instituciones de educación superior, mediante la cual podrá adquirir y conservar medicamentos
-necesarios única y exclusivamente para ser utilizados en la enseñanza o investigación. Se
-exime del requisito de solicitud de licencia de botiquín a las instituciones educativas que
-almacenen y administren medicamentos que sean parte de un ensayo clínico aprobado por la
-Food and Drug Administration como parte del proceso de análisis de algún medicamento. En
-su lugar, las instituciones exentas obtendrán un Certificado de Registro Trienal de
-Medicamentos para Ensayos Clínicos en Institución de Educación Superior, o Registro Trienal
-de Medicamentos y Productos Biológicos para Ensayos Clínicos en Institución de Educación
-Superior al radicar por escrito en forma electrónica o en las oficinas de la División de
-Medicamentos y Farmacia cada tres (3) años en o antes del 15 de febrero.
+instituciones de educación superior, mediante la cual podrá adquirir y conservar
+medicamentos necesarios única y exclusivamente para ser utilizados en la enseñanza o
+investigación. Se exime del requisito de solicitud de licencia de botiquín a las instituciones
+educativas que almacenen y administren medicamentos que sean parte de un ensayo clínico
+aprobado por la Food and Drug Administration como parte del proceso de análisis de algún
+medicamento. En su lugar, las instituciones exentas obtendrán un Certificado de Registro
+Trienal de Medicamentos para Ensayos Clínicos en Institución de Educación Superior, o
+Registro Trienal de Medicamentos y Productos Biológicos para Ensayos Clínicos en
+Institución de Educación Superior al radicar por escrito en forma electrónica o en las
+oficinas de la División de Medicamentos y Farmacia cada tres (3) años en o antes del 15
+de febrero.
 4. Certificado de Registro Trienal de Medicamentos en Oficina Médica o Registro Trienal
-de Medicamentos y Productos Biológicos en Oficina Médica — para todo botiquín ubicado en
-oficinas de médicos, dentistas o podiatras, mediante el cual se podrá adquirir y conservar
+de Medicamentos y Productos Biológicos en Oficina Médica — para todo botiquín ubicado
+en oficinas de médicos, dentistas o podiatras, mediante el cual se podrá adquirir y conservar
 medicamentos o biológicos, según permita el registro, única y exclusivamente para ser
 administrados a pacientes en dichas oficinas, según sea necesario en el curso normal de la
 práctica profesional, para la prevención, diagnóstico, tratamiento, alivio o manejo de la
-condición del paciente, prohibiéndose su despacho o entrega para uso posterior del paciente,
-con excepción de las muestras médicas en su envase y rotulación original, así identificadas por
-el manufacturero, y de los medicamentos bajo protocolo de investigación por la
-Administración de Alimentos y Drogas (F.D.A.) suplidos por el manufacturero al médico,
-dentista o podiatra para ser entregados por éste gratuitamente al paciente participante en la
-investigación.
+condición del paciente, prohibiéndose su despacho o entrega para uso posterior del
+paciente, con excepción de las muestras médicas en su envase y rotulación original, así
+identificadas por el manufacturero, y de los medicamentos bajo protocolo de investigación
+por la Administración de Alimentos y Drogas (F.D.A.) suplidos por el manufacturero al
+
+médico, dentista o podiatra para ser entregados por éste gratuitamente al paciente
+participante en la investigación.
 (b) Junto con la solicitud de la licencia de botiquín, o al radicar el registro trienal de medicamentos,
 o el registro trienal de medicamentos y productos biológicos; se someterá la siguiente información
 y documentos según aplique:
 1. Nombre y apellidos del médico, dentista o podiatra, dirección física y horarios de
-oficina, número de licencia profesional, fecha de expiración de colegiación, número de registro
-profesional y especialidad; copia de licencia del profesional médico, dentista o podiatra,
-certificado de registro profesional y certificado de especialidad expedido por la junta
-examinadora correspondiente;
+oficina, número de licencia profesional, fecha de expiración de colegiación, número de
+registro profesional y especialidad; copia de licencia del profesional médico, dentista o
+podiatra, certificado de registro profesional y certificado de especialidad expedido por la
+junta examinadora correspondiente;
 2. copia de documentos de acreditación como institución de educación superior;
 3. lista de los medicamentos que se tendrá en el botiquín y las cantidades necesarias de
-acuerdo con el curso normal de la práctica profesional, especialidad del médico o del tipo de
-institución, entendiéndose que estos medicamentos serán adquiridos conforme a lo dispuesto
-en esta Ley.
+acuerdo con el curso normal de la práctica profesional, especialidad del médico o del tipo
+de institución, entendiéndose que estos medicamentos serán adquiridos conforme a lo
+dispuesto en esta Ley.
 (c) El Certificado de Registro Trienal de Medicamentos en Oficina Médica y el Certificado de
 Registro Trienal de Medicamentos y Productos Biológicos en Oficina Médica se obtendrán
 mediante la radicación de un formulario preparado por el Secretario de Salud a esos efectos, que
-
 será radicado cada tres (3) años por todo médico, dentista o podiatra que adquiera, conserve y
 administre medicamentos y/o productos biológicos en su oficina médica, durante el mes de su
 nacimiento del año en que le corresponda renovar su licencia profesional. Como parte de la
@@ -1988,6 +2112,7 @@ tratamiento, alivio o manejo de la condición del paciente, prohibiéndose el de
 para uso posterior por el paciente, con excepción de las muestras médicas en su envase y rotulación
 original, así identificadas por su manufacturero. Todo médico, dentista o podiatra que adquiera y
 conserve medicamentos en su oficina deberá radicar el registro trienal de medicamentos, certificar
+
 el almacenaje y manejo adecuado de los medicamentos y pagar el arancel dispuesto por ley. La
 Secretaría Auxiliar para la Reglamentación y Acreditación de Facilidades de Salud (S.A.R.A.F.S.)
 otorgará un certificado de registro trienal de medicamentos al momento del registro, de forma
@@ -2007,7 +2132,6 @@ profesionales, según autorizados en la Ley Núm. 194 de 4 de agosto de 1979, se
 de los médicos veterinarios con base en dicha instalación.
 (b) La instalación veterinaria deberá cumplir con los requisitos de permiso de uso, patente
 municipal, y cualesquiera otros requeridos por las leyes y reglamentos aplicables.
-
 (c) La instalación veterinaria estará a cargo de un médico veterinario quien será responsable de
 asegurar el fiel cumplimiento de las medidas necesarias para la adecuada preservación,
 administración y despacho de medicamentos y artefactos que se utilizan en esa instalación.
@@ -2060,18 +2184,18 @@ Para los efectos de este Artículo, “dispositivo médico” significa todo ins
 herramienta especializada, máquina, artefacto, implante, reactivo “in vitro”, u otro artículo similar
 o relacionado, incluyendo un componente, parte o accesorio, que es:
 
-1. reconocido en el “National Formulary” Oficial, o en el “United States Pharmacopoeia”,
-o en cualquier otro suplemento o actualización de ellos;
-2. que sea concebido para su uso en el diagnóstico de enfermedades u otras condiciones, o en
-la cura, mitigación, tratamiento, o prevención de enfermedades, ya sea en el ser humano o en
-animales; o
-3. que sea concebido para afectar la estructura o cualquier función del cuerpo del ser humano
-o de animales, y que no alcanza sus efectos primarios propuestos a través de una acción
-química dentro o sobre el cuerpo de un ser humano o de animales; y el cual no depende de que
-el mismo sea metabolizado para lograr cualesquiera de sus propósitos primarios proyectados;
-o
-4. que el mismo se encuentre reglamentado y aprobado por la Administración de Alimentos y
-Drogas Federal ("F.D.A") y registrado en su página electrónica (“Web”)
+1. reconocido en el “National Formulary” Oficial, o en el “United States
+Pharmacopoeia”, o en cualquier otro suplemento o actualización de ellos;
+2. que sea concebido para su uso en el diagnóstico de enfermedades u otras condiciones,
+o en la cura, mitigación, tratamiento, o prevención de enfermedades, ya sea en el ser
+humano o en animales; o
+3. que sea concebido para afectar la estructura o cualquier función del cuerpo del ser
+humano o de animales, y que no alcanza sus efectos primarios propuestos a través de una
+acción química dentro o sobre el cuerpo de un ser humano o de animales; y el cual no
+depende de que el mismo sea metabolizado para lograr cualesquiera de sus propósitos
+primarios proyectados; o
+4. que el mismo se encuentre reglamentado y aprobado por la Administración de
+Alimentos y Drogas Federal ("F.D.A") y registrado en su página electrónica (“Web”)
 
 Artículo 5.16. — Vigencia y derechos de licencias, certificados y autorizaciones. (20 L.P.R.A.
 § 410n)
@@ -2081,6 +2205,7 @@ tendrán dos (2) años de vigencia desde la fecha de su expedición y se renovar
 escalonada, previo el cumplimiento de los requisitos y procedimientos que se establezcan por
 reglamento y el pago de los correspondientes derechos; con excepción de los certificados de
 registros de medicamentos y/o productos biológicos para oficinas médicas, dentales y podiátricas,
+
 y para ensayos clínicos en instituciones de educación superior u oficinas médicas, que tendrán tres
 (3) años de vigencia, y se obtendrán mediante radicación del registro según la fecha de renovación
 de licencia profesional del médico, dentista o podiatra, cuando corresponda. Además, será deber
@@ -2101,7 +2226,6 @@ se declare que la información expuesta en dicho documento es correcta y le cons
 personal conocimiento; so pena de imposición de multas o penalidades por el incumplimiento con
 lo establecido en esta Ley; y cuyas multas o penalidades serán establecidas por el Departamento
 de Salud mediante reglamentación a estos efectos.
-
 (c) Toda persona que opere más de un establecimiento de los definidos en esta Ley, deberá solicitar
 y obtener una licencia, certificado o autorización separada para cada uno de los establecimientos.
 (d) Las licencias, certificados y autorizaciones no serán transferibles.
@@ -2119,17 +2243,18 @@ dosificación)
 3. Licencia de distribuidor al por mayor de medicamentos- $350.00
 4. Licencia de droguería- $350.00
 5. Actualización del Registro de Medicamentos- $250.00, más $25.00 por cada nuevo
-medicamento, por cada cambio de la forma de dosificación de alguno previamente notificado,
-o por el cambio de agente representante
+medicamento, por cada cambio de la forma de dosificación de alguno previamente
+notificado, o por el cambio de agente representante
 6. Licencia de distribuidor al por mayor de medicamentos sin receta- $100.00
 7. Licencia de distribuidor al por menor de medicamentos sin receta- $50.00
 8. Licencia de distribuidor al por mayor de medicamentos veterinarios sin receta- $100.00
 9. Licencia de distribuidor al por mayor de medicamentos veterinarios de receta- $100.00
 10. Licencia de distribuidor al por menor de medicamentos veterinarios sin receta- $75.00
 11. Licencia de instalación veterinaria - $100.00
+
 12. Licencia de farmacia- $100.00
-13. Autorización para distribuir y dispensar medicamentos radioactivos, productos biológicos,
-o medicamentos parenterales estériles- $25.00
+13. Autorización para distribuir y dispensar medicamentos radioactivos, productos
+biológicos, o medicamentos parenterales estériles- $25.00
 14. Licencia de botiquín - $50.00
 15. Licencia para distribuir y dispensar productos biológicos- $75.00
 16. Certificado de Registro Trienal de Medicamentos- $75.00
@@ -2148,28 +2273,30 @@ certificados o autorizaciones. (20 L.P.R.A. § 410o)
 (a) Se faculta al Secretario con el poder exclusivo para otorgar, denegar, suspender, cancelar o
 revocar cualquiera de las licencias, certificados o autorizaciones requeridas en el Capítulo V de
 esta Ley.
-
 (b) El Secretario podrá suspender, cancelar o revocar una licencia, certificado o autorización de
 cualquier establecimiento dedicado a la manufactura, distribución, dispensación y venta de
 medicamentos o de medicamentos veterinarios o de cualquier botiquín cuando se determine que
 el mismo:
 
-1. No cumple con los requisitos y condiciones dispuestos en esta Ley y sus reglamentos o en
-cualquier otra Ley de Puerto Rico o de los Estados Unidos que le aplique en lo relativo al
-manejo, control, conservación, distribución y dispensación de medicamentos, artefactos y de
-productos veterinarios;
+1. No cumple con los requisitos y condiciones dispuestos en esta Ley y sus reglamentos
+o en cualquier otra Ley de Puerto Rico o de los Estados Unidos que le aplique en lo relativo
+al manejo, control, conservación, distribución y dispensación de medicamentos, artefactos
+y de productos veterinarios;
 2. Incurre en violación a cualquier Ley que aplique a la manufactura, distribución y
 dispensación de medicamentos en Puerto Rico;
-3. Opera sin la presencia y supervisión de una farmacéutico en los casos en que así se requiere;
-4. Dispensa medicamentos de receta sin la supervisión directa e inmediata de un farmacéutico;
-5. Se niega injustificada y reiteradamente a tomar determinadas medidas o a corregir cualquier
-deficiencia señalada por los farmacéuticos inspectores y/o por los inspectores..
+3. Opera sin la presencia y supervisión de una farmacéutico en los casos en que así se
+requiere;
+4. Dispensa medicamentos de receta sin la supervisión directa e inmediata de un
+farmacéutico;
+5. Se niega injustificada y reiteradamente a tomar determinadas medidas o a corregir
+cualquier deficiencia señalada por los farmacéuticos inspectores y/o por los inspectores..
 (c) El Secretario ordenará el cierre de los establecimientos a quienes se les haya suspendido,
 cancelado o revocado una licencia, certificado o autorización y de aquellos que operen sin la
 licencia, certificado o autorización requerida por esta Ley.
 (d) Todo procedimiento de otorgación, denegación, suspensión, cancelación o revocación de
 licencias, certificados o autorizaciones, se regirá por las disposiciones de procedimientos
 adjudicativos establecidos en la Ley Núm. 170 del 12 de agosto de 1988, según enmendada,
+
 conocida como la Ley de Procedimiento Adjudicativo Uniforme [Nota: Derogada y sustituida por la Ley
 38-2017].
 
@@ -2193,7 +2320,6 @@ podrá iniciar cualquier investigación o procedimiento administrativo contra un
 técnico de farmacia por violación a las disposiciones de esta Ley o de los reglamentos adoptados
 en virtud de la misma. Asimismo podrá solicitar de las autoridades pertinentes que se investigue
 a cualquier persona que pretenda ser, se anuncie o se haga pasar como farmacéutico o como técnico
-
 de farmacia, y que se procese, si de la investigación resulta que ésta no posee licencia o certificado
 para ejercer como tal.
 (b) Todos los procedimientos de investigación y adjudicación que surjan ante la Junta se regirán
@@ -2228,19 +2354,19 @@ entre otras las siguientes funciones:
 1. Examinar récords, documentos, inventarios, bienes, locales, predios, transacciones,
 negocios o cualesquiera otros materiales o actividades relacionadas con la manufactura,
 distribución y dispensación de medicamentos sujeto a las disposiciones de esta Ley;
-2. Decomisar o embargar todo medicamento que no esté registrado de acuerdo con esta Ley o
-que no esté apto para su consumo;
-3. Levantar las pruebas necesarias para el procesamiento de los violadores de esta Ley y de
-sus reglamentos, con el fin de que sean procesados en el foro administrativo o judicial
+2. Decomisar o embargar todo medicamento que no esté registrado de acuerdo con esta
+Ley o que no esté apto para su consumo;
+3. Levantar las pruebas necesarias para el procesamiento de los violadores de esta Ley y
+de sus reglamentos, con el fin de que sean procesados en el foro administrativo o judicial
 correspondiente.
 4. Citar testigos, tomar juramentos y certificar declaraciones u otros documentos.
-5. Requerir a los distribuidores al por mayor de medicamentos de receta un informe anual de
-las compras realizadas por instituciones y médicos, dentistas y podiatras que posean un registro
-trienal de medicamentos y productos biológicos a la División de Medicamentos y Farmacia
-adscrita a la Secretaría Auxiliar de Reglamentación y Acreditación de Facilidades de Salud.
+5. Requerir a los distribuidores al por mayor de medicamentos de receta un informe anual
+de las compras realizadas por instituciones y médicos, dentistas y podiatras que posean un
+registro trienal de medicamentos y productos biológicos a la División de Medicamentos y
+Farmacia adscrita a la Secretaría Auxiliar de Reglamentación y Acreditación de Facilidades
+de Salud.
 (c) Todo documento cuyo examen resulte pertinente a la luz de las disposiciones de esta Ley, y
 que esté relacionado con la manufactura, importación, distribución, compra, dispensación, venta o
-
 expendio de medicamentos en Puerto Rico estará disponible para inspección del Secretario.
 Asimismo, toda persona poseedora de una licencia, certificado o autorización al amparo de esta
 Ley, deberá facilitar cualquier inspección que requiera el Secretario. El hecho de que el dueño o
@@ -2286,14 +2412,13 @@ de Farmacia de Puerto Rico.
 una persona que no posea la licencia o certificado de la Junta.
 4. Dispense, venda o entregue medicamentos en un establecimiento que no tenga la
 licencia, certificado o autorización correspondiente.
-
 5. Dispense, despache o entregue medicamentos de receta sin ser un farmacéutico, a
-menos que sea un técnico de farmacia, un interno de farmacia o interno de técnico de farmacia
-y participe de tal función bajo la directa e inmediata supervisión del farmacéutico.
+menos que sea un técnico de farmacia, un interno de farmacia o interno de técnico de
+farmacia y participe de tal función bajo la directa e inmediata supervisión del farmacéutico.
 6. Dispense una receta o repetición de receta expedida por una persona que no sea un
-prescribiente médico, odontólogo, dentista, podiatra o médico veterinario autorizado a ejercer
-en Puerto Rico o en cualquier Estado de los Estados Unidos de América, según dispuesto por
-esta Ley.
+prescribiente médico, odontólogo, dentista, podiatra o médico veterinario autorizado a
+ejercer en Puerto Rico o en cualquier Estado de los Estados Unidos de América, según
+dispuesto por esta Ley.
 7. Siendo un prescribiente autorizado por esta Ley, entregue al paciente o a su
 representante cualquier medicamento, excepto muestras médicas en su envase y rotulación
 original, así identificadas por su manufacturero.
@@ -2303,51 +2428,52 @@ pacientes a una farmacia en la cual tenga interés financiero; o que siendo una 
 establezca una relación contractual o negociación que promueva o permita esta práctica.
 9. Establezca, dirija, administre u opere una industria farmacéutica, botiquín, farmacia,
 droguería, o cualquier establecimiento que se dedique a distribuir, dispensar, expender o
-vender al por mayor o al detal medicamentos, sin poseer la licencia, certificado o autorización
-requerido en esta Ley.
+
+vender al por mayor o al detal medicamentos, sin poseer la licencia, certificado o
+autorización requerido en esta Ley.
 10. Se presente, haga pasar, anuncie o actúe como agente representante sin poseer la
 licencia requerida en esta Ley.
 11. Venda medicamentos a establecimientos que no tengan la licencia, certificado o
 autorización correspondiente bajo esta Ley para adquirirlos, venderlos, administrarlos o
 dispensarlos.
 12. Venda, entregue, cambie o regale medicamentos de receta sin que medie la respectiva
-receta expedida por un médico, odontólogo, podiatra o médico veterinario autorizado a ejercer
-en Puerto Rico.
+receta expedida por un médico, odontólogo, podiatra o médico veterinario autorizado a
+ejercer en Puerto Rico.
 13. Exhiba un rótulo en el exterior o interior de un establecimiento, se anuncie en
 periódicos, por radio o televisión, hojas sueltas o a través de cualesquiera otros medios de
-promoción o de otra manera promocione dicho establecimiento con un nombre que incluya las
-palabras "farmacia", "droguería", "botica", "apotecario", o las palabras en inglés "drug",
-"pharmacy", "drugstore" o una combinación de éstas, o cualquier palabra o frase relacionada
-en cualquier idioma; o exhiba símbolo, insignia o emblema alguno utilizado tradicionalmente
-para identificar una farmacia, que tienda a indicar o insinuar al público que el establecimiento
-es una farmacia o droguería; o anuncie la venta de medicamentos de receta, o la prestación de
-cualquier servicio farmacéutico, a menos que el establecimiento posea una licencia para operar
-una farmacia o droguería.
+promoción o de otra manera promocione dicho establecimiento con un nombre que incluya
+las palabras "farmacia", "droguería", "botica", "apotecario", o las palabras en inglés "drug",
+"pharmacy", "drugstore" o una combinación de éstas, o cualquier palabra o frase
+relacionada en cualquier idioma; o exhiba símbolo, insignia o emblema alguno utilizado
+tradicionalmente para identificar una farmacia, que tienda a indicar o insinuar al público
+que el establecimiento es una farmacia o droguería; o anuncie la venta de medicamentos
+de receta, o la prestación de cualquier servicio farmacéutico, a menos que el
+establecimiento posea una licencia para operar una farmacia o droguería.
 14. Al intercambiar un medicamento se apartare de lo dispuesto en esta Ley para el
 intercambio de medicamentos bioequivalentes.
 15. Siendo un plan de seguro de servicios de salud, incluya en su cubierta de medicamentos
 disposiciones contrarias a las dispuestas en el Artículo 5.03 de esta Ley.
 16. Administre vacunas sin cumplir con los requisitos establecidos en esta Ley o lleve a
-cabo cualquier actividad relacionada con inmunización que se encuentre fuera del alcance de
-la misma.
+cabo cualquier actividad relacionada con inmunización que se encuentre fuera del alcance
+de la misma.
 17. Siendo médico, grupo de médicos, corporación de médicos, o sociedad de médicos,
-administradora de beneficios de farmacia, manufactureros o distribuidor de medicamentos, o
-
-compañía de seguros de salud, promueva o reciba incentivos económicos a cambio de
-prescribir determinados medicamentos bioequivalentes o genéricos, biosimilares, de marca o
-cualquier otro tipo de medicamentos, contrario a los criterios médicos de calidad o prestación
-de servicios reconocidos mediante las leyes y reglamentos federales y estatales, aplicables a la
-dispensación de medicamentos.
+administradora de beneficios de farmacia, manufactureros o distribuidor de medicamentos,
+o compañía de seguros de salud, promueva o reciba incentivos económicos a cambio de
+prescribir determinados medicamentos bioequivalentes o genéricos, biosimilares, de marca
+o cualquier otro tipo de medicamentos, contrario a los criterios médicos de calidad o
+prestación de servicios reconocidos mediante las leyes y reglamentos federales y estatales,
+aplicables a la dispensación de medicamentos.
 (b) Incurrirá en delito grave y, de resultar convicta, será sancionada con pena de reclusión de un
 año, toda persona que:
 (1) Obstruya o impida, ya sea ejerciendo fuerza o intimidación, el que los farmacéuticos
 inspectores y los inspectores realicen sus funciones de inspección y examen, tanto de la
-documentación como de los establecimientos y actividades sujetas a las licencias, certificados
-y autorizaciones especiales establecidas en esta Ley.
+documentación como de los establecimientos y actividades sujetas a las licencias,
+certificados y autorizaciones especiales establecidas en esta Ley.
 (c) En los casos de reincidencia la persona convicta será penalizada, además, con la suspensión de
 su licencia profesional por un período no mayor de sesenta días. Disponiéndose que cualquier
 persona natural o jurídica cuyo interés económico o de otra índole, sea menoscabado con las
 prácticas proscritas en esta ley tendrá legitimación para instar cualquier causa de acción en
+
 cualquier foro con jurisdicción para la resolución de controversias surgidas al amparo de esta ley.
 El concepto “persona jurídica” incluirá el de asociación, sociedad o corporación en representación
 de ella misma o de sus componentes, miembros o matrícula.
@@ -2420,7 +2546,6 @@ de las disposiciones de la Ley Núm. 282 de 15 de mayo de 1945, según enmendada
 reglamentos. Todos los reglamentos promulgados en virtud de dicha Ley continuarán con toda su
 fuerza y vigor hasta que sean enmendados o derogados, siempre y cuando no estén en conflicto
 con la presente Ley.
-
 (b) Los reglamentos necesarios para hacer viable los propósitos de esta Ley se promulgarán por la
 Junta y por el Secretario dentro de un término no mayor de seis (6) meses a partir de la fecha de
 aprobación de esta Ley.
@@ -2433,69 +2558,23 @@ farmacia, autorización para internado, licencia de establecimiento para manufac
 dispensar medicamentos, permiso para actuar como agente vendedor y todo procedimiento, acción
 o reclamación pendiente ante la Junta de Farmacia, ante el Secretario o ante el Tribunal General
 de Justicia a la fecha de aprobación de esta Ley, se continuará tramitando conforme con las
+
 disposiciones de la Ley Núm. 282 de 15 de mayo de 1945, según enmendada y los reglamentos en
 vigor hasta que recaiga una determinación final sobre dichos trámites.
 
 Artículo 7.05. — Derogación y enmiendas. (20 L.P.R.A. § 407 nota)
 
 (a) Se deroga en su totalidad la Ley Núm. 282 de 15 de mayo de 1945, según enmendada.
-(b) Se derogan los incisos (e), (f), (h), (I i) y (l); y se redesignan los demás incisos respectivamente
+(b) Se derogan los incisos (e), (f), (h), (i) y (l); y se redesignan los demás incisos respectivamente
 del Artículo 3 de la Ley Núm. 11 de 23 de junio de 1976, según enmendada.
 (c) Se deroga el inciso (10) y se reenumeran los demás incisos respectivamente, del Artículo 6 de
 la Ley Núm. 11 de 23 de junio de 1976, según enmendada.
 (d) Se derogan los Artículos 21, 22, 23, 24, 25, 27, 28 y 29 de la Ley Núm. 11 de 23 de junio de
 1976, según enmendada.
-(e) Se enmienda el Artículo 35 de la Ley Núm. 11 de 23 de junio de 1976, según enmendada, para
-que lea como sigue:
-
-“Artículo 35. — Penalidades
-
-(b) Toda persona que con el propósito de obtener un pago por servicios prestados, presentare
-a la Administración, al Departamento de Salud o al Consejo, información o documentos falsos
-o que ayudare a otras personas en la consecución de tal propósito, será culpable de delito grave
-y convicta que fuere, será castigada con multa no menor de quinientos (500) dólares ni mayor
-de mil (1,000) dólares, o con pena de reclusión por un término no menor de seis (6) meses ni
-mayor de un (1) año, o ambas penas a discreción del Tribunal.
-(c) Toda persona que luego de haber sido debidamente requerida por la Administración, el
-Departamento o el Consejo o cualquiera de los organismos creados por este capítulo, se negare
-sin justa causa a suministrar información, datos, documentos o informes que sean necesarios
-para lograr los propósitos de este capítulo, o que suministrare información, datos, documentos
-o informes falsos, será culpable de delito menos grave y convicta que fuere, será castigada con
-multa máxima de quinientos (500) dólares o con pena de reclusión por un término máximo de
-seis (6) meses o ambas penas a discreción del Tribunal.
-(d) Toda persona que voluntariamente y a sabiendas violare cualquiera de las disposiciones de
-los Artículos 9 al 20 de esta Ley, o los reglamentos que a tenor con los mismos se promulguen,
-será culpable de delito menos grave y convicta que fuere, será castigada con multa que no
-
-excederá de quinientos (500) dólares o con pena de reclusión por un término máximo de seis
-(6) meses, o ambas penas a discreción del Tribunal.
-(e) Toda persona que voluntariamente violare cualquier otra disposición de esta Ley, será
-culpable de delito menos grave y convicta que fuere, será castigada con multa no menor de
-cien (100) dólares ni mayor de quinientos (500) dólares o con pena de reclusión por un término
-no menor de un (1) mes ni mayor de seis (6) meses, o ambas penas a discreción del Tribunal.”
-
-(f) Se enmienda el Artículo 36 de la Ley Núm. 11 de 23 de junio de 1976, según enmendada, para
-que lea como sigue:
-
-“Artículo 36. — Reglas y reglamentos
-
-Todo reglamento que se adopte en virtud de esta ley, que no sea de carácter interno,
-deberá aprobarse conforme al siguiente procedimiento, además de cumplir con la Ley Núm.
-112 de 30 de junio de 1957.
-
-Antes de recomendar la aprobación final del Secretario de Salud, el Consejo o la Junta
-Examinadora concernida celebrará vistas públicas. Con no menos de veintiún (21) días de
-antelación a la celebración de una vista, publicará en dos periódicos de circulación general un
-aviso al público con la fecha, sitio y naturaleza de dicha vista y además el lugar y manera de
-obtener información adicional relacionada con el asunto objeto de la vista.
-
-Toda persona interesada podrá solicitar copias del proyecto de reglamento y/o de las
-enmiendas propuestas y tendrá oportunidad razonable para someter, oralmente o por escrito,
-datos, opiniones o argumentos sobre dicho proyecto de reglamento o enmiendas.
-
-El Consejo o la Junta Examinadora concernida solicitará participación, en las vistas, de
-grupos, entidades o individuos de reconocida capacidad en la comunidad o en los sectores
-afectados por el reglamento o la enmienda.”
+(e) Omitido. [Se enmienda el Artículo 35 de la Ley Núm. 11 de 23 de junio de 1976, según
+enmendada]
+(f) Omitido. [Se enmienda el Artículo 36 de la Ley Núm. 11 de 23 de junio de 1976, según
+enmendada]
 
 Artículo 7.06. — Separabilidad. (20 L.P.R.A. § 407 nota)
 
@@ -2513,7 +2592,7 @@ Tabla de Contenido
 Capítulo I. — Disposiciones Generales………………………………………………………
 Capítulo II. — La Profesión de Farmacia…………………………………………………….
 Capítulo III. — Junta de Farmacia de Puerto Rico…………………………………………….
-Capítulo IV. — Reglamentación del Farmaceutico y del Técnico de Farmacia……………….
+Capítulo IV. — Reglamentación del Farmacéutico y del Técnico de Farmacia……………….
 Capítulo V. — Manufactura, Distribución, y Dispensación de Medicamentos……………….
 Capítulo VI. — Disposiciones Administrativas y Penalidades…………………………………
 Capítulo VII. — Disposiciones Transitorias, Separabilidad y Vigencia…………………………
@@ -2523,7 +2602,8 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato (email: biblioteca OGP). En el mismo se han incorporado todas las
+
+conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
 enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
 de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
 corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
