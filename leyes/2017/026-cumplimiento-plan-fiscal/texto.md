@@ -27,8 +27,11 @@ Ley Núm. 8 de 16 de junio de 2021
 Ley Núm. 9 de 7 de marzo de 2022
 Ley Núm. 61 de 18 de julio de 2022
 Ley Núm. 117 de 23 de diciembre de 2022
-Ley Núm. 119 de 23 de diciembre de 2022
-Ley Núm. 29 de 13 de enero de 2023)
+Ley Núm. 29 de 13 de enero de 2023
+Ley Núm. 129 de 13 de noviembre de 2023)
+
+[Enmiendas No Incorporadas:
+Ley Núm. 119 de 23 de diciembre de 2022 (Nota: Véase el ME 1-2024 de la OATRH)]
 
 Para crear la “Ley de Cumplimiento con el Plan Fiscal”, a los fines de tomar las medidas
 necesarias para atemperar el marco legal y jurídico existente para dar el más fiel
@@ -44,10 +47,10 @@ Ley 125 de 10 de junio de 1967, según enmendada, suspender la vigencia del Art�
 Sección 10.2 de la Ley 8-2017, conocida como “Ley para la Administración y
 Transformación de los Recursos Humanos en el Gobierno de Puerto Rico”; reenumerar los
 actuales Artículos 10 al 20 como Artículos 9 al 19; derogar la Ley 89-2016, conocida como
+
 “Ley de Empleo Temporal en el Servicio Público”; enmendar los Artículos 3, 6 y 7 de la
 Ley 253-1995, según enmendada, conocida como la “Ley de Seguro de Responsabilidad
 Obligatorio para Vehículos de Motor”; a los fines de ampliar la cubierta del seguro de
-
 responsabilidad obligatorio de cuatro mil dólares ($4,000) a cuatro mil quinientos dólares
 ($4,500); facultar para la revisión de las primas antes del 30 de junio de 2017; permitir la
 declaración de un dividendo extraordinario a los miembros de la Asociación de Suscripción
@@ -1298,497 +1301,563 @@ un adecuado balance entre las necesidades de servicio, las necesidades del emple
 utilización responsable de los recursos disponibles. A fin de mantener una administración de
 recursos humanos uniforme, responsable, razonable, equitativa y justa, se establecen a
 continuación los beneficios marginales que podrán disfrutar los funcionarios o empleados
-públicos, unionados o no unionados, del Gobierno de Puerto Rico, incluyendo las corporaciones
-públicas, sujeto a lo dispuesto en el Artículo 2.03 de esta Ley.
-
-Los beneficios marginales de los empleados de la Rama Ejecutiva serán los siguientes:
+públicos, unionados o no unionados, del Gobierno, incluyendo las corporaciones públicas, sujeto
+a lo dispuesto en el Artículo 2.03 de esta Ley. Los beneficios marginales de los empleados de la
+Rama Ejecutiva serán los siguientes:
 1. Licencia de vacaciones
 
-a. A partir de la vigencia de esta Ley, todo empleado público tendrá derecho a acumular
-licencia de vacaciones, a razón de dos (2) días por cada mes de servicio. Esta disposición no
-será de aplicación a los empleados docentes y directores escolares, a excepción del personal
-gerencial y administrativo del Departamento de Educación, a los empleados docentes de
-cualquier entidad educativa del Gobierno de Puerto Rico, a los maestros certificados del
-Departamento de Corrección y Rehabilitación, y de la Administración de Rehabilitación
-Vocacional, a los agentes del orden público del Negociado de la Policía de Puerto Rico, a los
-empleados que pertenecen al Cuerpo de Oficiales de Custodia del Departamento de Corrección
-y Rehabilitación, a los empleados que prestan servicios en el sistema de rango del Cuerpo de
-Bomberos de Puerto Rico, los empleados que integran el Cuerpo de Vigilantes del
-Departamento de Recursos Naturales y Ambientales y a los empleados que prestan servicios
-operacionales del Negociado del Cuerpo de Emergencias Médicas de Puerto Rico, que seguirán
-acumulando la licencia por vacaciones que disfrutaban antes de aprobarse la presente Ley.
+(Nota: Para interpretar este Artículo véase además el ME 1-2024 de la OATRH)
 
-El empleado tendrá derecho a disfrutar de su licencia de vacaciones por un periodo de
-veinticuatro (24) días laborables durante cada año natural. De esos veinticuatro (24) días
-laborales, el empleado estará obligado a agotar nueve (9) días anualmente debido a que si no
-los agota los perderá y no se contabilizarán para efectos de su acumulación.
-b. La licencia por vacaciones se comenzará a acumular una vez el empleado cumpla los tres
-(3) meses en el empleo y será retroactiva a la fecha de comienzo del empleo. Los empleados a
-jornada regular reducida o a jornada parcial acumularán licencia de vacaciones de forma
-proporcional al número de horas en que presten servicios regularmente.
+a. A partir de la vigencia de esta Ley, todo empleado público tendrá derecho a acumular
+licencia de vacaciones, a razón de uno y un cuarto (1 ¼ ) días por cada mes de servicio.
+Esta disposición no será de aplicación a los empleados docentes y directores escolares,
+a excepción del personal gerencial y administrativo del Departamento de Educación, a
+los empleados docentes de cualquier entidad educativa del Gobierno de Puerto Rico, a
+los maestros certificados del Departamento de Corrección y Rehabilitación, y de la
+Administración de Rehabilitación Vocacional, a los agentes del orden público del
+Negociado de la Policía de Puerto Rico, a los empleados que pertenecen al Cuerpo de
+Oficiales de Custodia del Departamento de Corrección y Rehabilitación, a los
+empleados que prestan servicios en el sistema de rango del Cuerpo de Bomberos de
+Puerto Rico, los empleados que integran el Cuerpo de Vigilantes del Departamento de
+Recursos Naturales y Ambientales y a los empleados que prestan servicios
+operacionales del Negociado del Cuerpo de Emergencias Médicas de Puerto Rico, que
+seguirán acumulando la licencia por vacaciones que disfrutaban antes de aprobarse la
+presente Ley.
+El empleado tendrá derecho a disfrutar de su licencia de vacaciones por un
+periodo de veinticuatro (24) días laborables durante cada año natural. De esos
+veinticuatro (24) días laborales, el empleado estará obligado a agotar nueve (9) días
+anualmente debido a que si no los agota los perderá y no se contabilizarán para efectos
+de su acumulación.
+
+b. La licencia por vacaciones se comenzará a acumular una vez el empleado cumpla los
+tres (3) meses en el empleo y será retroactiva a la fecha de comienzo del empleo. Los
+empleados a jornada regular reducida o a jornada parcial acumularán licencia de
+vacaciones de forma proporcional al número de horas en que presten servicios
+regularmente.
+
 c. La licencia por vacaciones se podrá acumular hasta un máximo de sesenta (60) días
 laborables al finalizar cualquier año natural.
-d. La licencia de vacaciones se concede al empleado para proporcionarle un período
-razonable de descanso anual. Como norma general, deberá ser disfrutada durante el año natural
-en que fue acumulada. Cada agencia o instrumentalidad pública viene obligada a formular un
-plan de vacaciones, por cada año natural, en coordinación con los supervisores y los
-empleados, que establezca el período dentro del cual cada empleado disfrutará de sus
-vacaciones, en la forma más compatible con las necesidades del servicio. Dicho plan deberá
-establecerse no más tarde del 31 de diciembre de cada año para que entre en vigor el primero
-de enero de cada año siguiente. Será responsabilidad de las agencias, instrumentalidades
 
-públicas y de todos los empleados dar cumplimiento estricto al referido plan. Sólo podrá
-hacerse excepción por necesidad clara e inaplazable del servicio, debidamente certificada.
-e. La agencia o instrumentalidad pública viene obligada a, de forma diligente y con estricto
-cumplimiento de lo establecido en la presente Ley, formular y administrar el plan de
-vacaciones de modo que los empleados no pierdan licencia de vacaciones al finalizar el año
-natural y disfruten de su licencia regular de vacaciones.
-f. Todo empleado tendrá derecho a disfrutar de su licencia de vacaciones por un período de
-veinticuatro (24) días laborables durante cada año natural de los cuales no menos de doce (12)
-días deberán ser disfrutados de manera consecutiva.
-g. Los empleados que no puedan disfrutar de licencia de vacaciones durante determinado año
-natural por necesidades del servicio, evidenciada de forma escrita y a requerimiento de la
-agencia o instrumentalidad pública, están exceptuados de las disposiciones del inciso (e) de
-este Artículo. En este caso, la agencia o instrumentalidad pública viene obligada a realizar los
-ajustes necesarios para que el empleado disfrute de por lo menos, el exceso de licencia
-acumulada sobre el límite de sesenta (60) días, en la fecha más próxima posible, dentro del
-término de los primeros tres (3) meses del siguiente año natural.
+d. La licencia de vacaciones se concede al empleado para proporcionarle un período
+razonable de descanso anual. Como norma general, deberá ser disfrutada durante el año
+natural en que fue acumulada. Cada agencia o instrumentalidad pública viene obligada
+a formular un plan de vacaciones, por cada año natural, en coordinación con los
+supervisores y los empleados, que establezca el período dentro del cual cada empleado
+
+disfrutará de sus vacaciones, en la forma más compatible con las necesidades del
+servicio. Dicho plan deberá establecerse no más tarde del 31 de diciembre de cada año
+para que entre en vigor el primero de enero de cada año siguiente. Será responsabilidad
+de las agencias, instrumentalidades públicas y de todos los empleados dar
+cumplimiento estricto al referido plan. Sólo podrá hacerse excepción por necesidad
+clara e inaplazable del servicio, debidamente certificada.
+e. La agencia o instrumentalidad pública viene obligada a, de forma diligente y con
+estricto cumplimiento de lo establecido en la presente Ley, formular y administrar el
+plan de vacaciones de modo que los empleados no pierdan licencia de vacaciones al
+finalizar el año natural y disfruten de su licencia regular de vacaciones.
+f. Todo empleado tendrá derecho a disfrutar de su licencia de vacaciones por un período
+de veinticuatro (24) días laborables durante cada año natural de los cuales no menos de
+doce (12) días deberán ser disfrutados de manera consecutiva.
+g. Los empleados que no puedan disfrutar de licencia de vacaciones durante determinado
+año natural por necesidades del servicio, evidenciada de forma escrita y a requerimiento
+de la agencia o instrumentalidad pública, están exceptuados de las disposiciones del
+inciso (e) de este Artículo. En este caso, la agencia o instrumentalidad pública viene
+obligada a realizar los ajustes necesarios para que el empleado disfrute de por lo menos,
+el exceso de licencia acumulada sobre el límite de sesenta (60) días, en la fecha más
+próxima posible, dentro del término de los primeros tres (3) meses del siguiente año
+natural.
 h. La agencia o instrumentalidad pública vendrá obligada a proveer para el disfrute de la
-licencia de vacaciones acumulada, previo al trámite de cualquier separación que constituya una
-desvinculación total y absoluta del servicio y al trámite de un cambio para pasar a prestar
-servicios en otra agencia o instrumentalidad pública.
-i. Normalmente, no se concederá licencia de vacaciones por un período mayor de veinticuatro
-(24) días laborables por cada año natural. No obstante, la agencia o instrumentalidad pública
-podrá conceder licencia de vacaciones en exceso de veinticuatro (24) días laborables, hasta un
-máximo de cuarenta y ocho (48) días, en cualquier año natural, a aquellos empleados que
-tengan licencia acumulada. Al conceder dicha licencia, se tomarán en consideración las
-necesidades del servicio y otros factores tales como los siguientes:
+licencia de vacaciones acumulada, previo al trámite de cualquier separación que
+constituya una desvinculación total y absoluta del servicio y al trámite de un cambio
+para pasar a prestar servicios en otra agencia o instrumentalidad pública.
+i. Normalmente, no se concederá licencia de vacaciones por un período mayor de
+veinticuatro (24) días laborables por cada año natural. No obstante, la agencia o
+instrumentalidad pública podrá conceder licencia de vacaciones en exceso de
+veinticuatro (24) días laborables, hasta un máximo de cuarenta y ocho (48) días, en
+cualquier año natural, a aquellos empleados que tengan licencia acumulada. Al
+conceder dicha licencia, se tomarán en consideración las necesidades del servicio y
+otros factores tales como los siguientes:
 
 1. la utilización de dicha licencia para actividades de mejoramiento personal del
 empleado, tales como viajes, estudios, etc.;
-2. enfermedad prolongada del empleado después de haber agotado el balance de licencia
-de enfermedad;
+
+2. enfermedad prolongada del empleado después de haber agotado el balance de
+licencia de enfermedad;
+
 3. problemas personales del empleado que requieran su atención personal;
-4. si ha existido cancelación del disfrute de licencia por necesidades del servicio y a
-requerimiento de la agencia;
+4. si ha existido cancelación del disfrute de licencia por necesidades del servicio
+
+y a requerimiento de la agencia;
 5. total de licencia acumulado que tiene el empleado.
 j. Por circunstancias especiales, se podrá anticipar licencia de vacaciones a los empleados
-regulares que hayan prestado servicios al Gobierno de Puerto Rico por más de un (1) año,
-cuando se tenga la certeza de que el empleado se reintegrará al servicio. La licencia de
-vacaciones así anticipada no excederá de quince (15) días laborables. La concesión de licencia
-de vacaciones anticipada requerirá en todo caso aprobación previa por escrito de la Autoridad
-Nominadora. Todo empleado a quien se le hubiere anticipado licencia de vacaciones y se
-separe del servicio, voluntaria o involuntariamente, antes de prestar servicios por el período
-necesario requerido para acumular la totalidad de la licencia que le fue anticipada, vendrá
-obligado a reembolsar al Gobierno de Puerto Rico cualquier suma de dinero que le haya sido
-pagada por concepto de tal licencia anticipada.
+regulares que hayan prestado servicios al Gobierno de Puerto Rico por más de un (1)
+año, cuando se tenga la certeza de que el empleado se reintegrará al servicio. La licencia
+de vacaciones así anticipada no excederá de quince (15) días laborables. La concesión
 
+de licencia de vacaciones anticipada requerirá en todo caso aprobación previa por
+escrito de la Autoridad Nominadora. Todo empleado a quien se le hubiere anticipado
+licencia de vacaciones y se separe del servicio, voluntaria o involuntariamente, antes
+de prestar servicios por el período necesario requerido para acumular la totalidad de la
+licencia que le fue anticipada, vendrá obligado a reembolsar al Gobierno de Puerto Rico
+cualquier suma de dinero que le haya sido pagada por concepto de tal licencia
+anticipada.
 k. En el caso en que a un empleado se le conceda una licencia sin sueldo, no será menester
-que éste agote la licencia de vacaciones que tenga acumulada antes de comenzar a utilizar la
-licencia sin sueldo.
+que éste agote la licencia de vacaciones que tenga acumulada antes de comenzar a
+utilizar la licencia sin sueldo.
 l. Cuando se autorice el disfrute de licencia de vacaciones acumulada o anticipada a un
-empleado, se podrá autorizar el pago por adelantado de los sueldos correspondientes al período
-de licencia, siempre que el empleado lo solicite con suficiente anticipación. Tal autorización
-deberá hacerse inmediatamente después de la aprobación de la licencia.
-m. Uno o más empleados públicos podrán ceder, excepcionalmente, a otro empleado público
-que trabaje en la misma entidad gubernamental días acumulados de vacaciones, hasta un
-máximo de cinco (5) días, según lo dispuesto en la Ley 44-1996, según enmendada, conocida
-como “Ley de Cesión de Licencia por Vacaciones”, cuando:
+empleado, se podrá autorizar el pago por adelantado de los sueldos correspondientes al
+período de licencia, siempre que el empleado lo solicite con suficiente anticipación. Tal
+autorización deberá hacerse inmediatamente después de la aprobación de la licencia.
+m. Uno o más empleados públicos podrán ceder, excepcionalmente, a otro empleado
+público que trabaje en la misma entidad gubernamental días acumulados de vacaciones,
+hasta un máximo de cinco (5) días, según lo dispuesto en la Ley 44-1996, según
+enmendada, conocida como “Ley de Cesión de Licencia por Vacaciones”, cuando:
 
-1. El empleado cesionario haya trabajado continuamente, el mínimo de un (1) año, con
-cualquier entidad gubernamental;
-2. El empleado cesionario no haya incurrido en un patrón de ausencias injustificadas,
-faltando a las normas de la entidad gubernamental;
+1. El empleado cesionario haya trabajado continuamente, el mínimo de un (1) año,
+con cualquier entidad gubernamental;
+
+2. El empleado cesionario no haya incurrido en un patrón de ausencias
+injustificadas, faltando a las normas de la entidad gubernamental;
+
 3. El empleado cesionario hubiere agotado la totalidad de las licencias a que tiene
-derecho, como consecuencia de una emergencia; salvo en el caso que el empleado
-cesionario sea un empleado docente adscrito al Departamento de Educación, quien deberá
-haber agotado solamente la totalidad de la licencia por enfermedad a que tiene derecho
-como consecuencia de una emergencia.;
-4. El empleado cesionario o su representante evidencie, fehacientemente, la emergencia
-y la necesidad de ausentarse por días en exceso a las licencias ya agotadas;
-5. El empleado cedente haya acumulado un mínimo de quince (15) días de licencias por
-vacaciones en exceso de la cantidad de días de licencia a cederse;
-6. El empleado cedente haya sometido por escrito a la entidad gubernamental, en la cual
-trabaja, una autorización accediendo a la cesión, especificando el nombre del cesionario;
-7. El empleado cesionario o su representante acepte, por escrito, la cesión propuesta.
+derecho, como consecuencia de una emergencia; salvo en el caso que el
+empleado cesionario sea un empleado docente adscrito al Departamento de
+Educación, quien deberá haber agotado solamente la totalidad de la licencia por
+enfermedad a que tiene derecho como consecuencia de una emergencia.;
+
+4. El empleado cesionario o su representante evidencie, fehacientemente, la
+emergencia y la necesidad de ausentarse por días en exceso a las licencias ya
+agotadas;
+
+5. El empleado cedente haya acumulado un mínimo de quince (15) días de
+licencias por vacaciones en exceso de la cantidad de días de licencia a cederse;
+
+6. El empleado cedente haya sometido por escrito a la entidad gubernamental, en
+la cual trabaja, una autorización accediendo a la cesión, especificando el
+nombre del cesionario;
+
+7. El empleado cesionario o su representante acepte, por escrito, la cesión
+propuesta.
+
 2. Licencia por enfermedad
-a. Todo empleado que haya sido contratado en el Gobierno de Puerto Rico antes de entrar en
-vigor la Ley 8-2017, conocida como “Ley para la Administración y Transformación de los
-Recursos Humanos en el Gobierno de Puerto Rico” tendrá derecho a acumular licencia por
-enfermedad a razón de un día y medio (1 ½) por cada mes de servicio.
-b. Todo empleado que haya sido contratado en el Gobierno de Puerto Rico después de entrar
-en vigor la Ley 8-2017, conocida como “Ley para la Administración y Transformación de los
-Recursos Humanos en el Gobierno de Puerto Rico” tendrá derecho a acumular licencia por
-enfermedad a razón de un día y medio (1 ½) por cada mes de servicio.
+a. Todo empleado que haya sido contratado en el Gobierno de Puerto Rico antes de entrar
+en vigor la Ley 8-2017, conocida como “Ley para la Administración y Transformación
+de los Recursos Humanos en el Gobierno de Puerto Rico” tendrá derecho a acumular
+licencia por enfermedad a razón de un día y medio (1 ½) por cada mes de servicio.
+b. Todo empleado que haya sido contratado en el Gobierno de Puerto Rico después de
+entrar en vigor la Ley 8-2017, conocida como “Ley para la Administración y
+
+Transformación de los Recursos Humanos en el Gobierno de Puerto Rico” tendrá
+derecho a acumular licencia por enfermedad a razón de un día y medio (1 ½) por cada
+mes de servicio.
 c. Los empleados a jornada regular reducida o a jornada parcial acumularán licencia por
-enfermedad en forma proporcional al número de horas que presten servicios regularmente.
+enfermedad en forma proporcional al número de horas que presten servicios
+regularmente.
 d. La licencia por enfermedad se utilizará cuando el empleado se encuentre enfermo,
-incapacitado o expuesto a una enfermedad contagiosa que requiera su ausencia del trabajo para
-la protección de su salud o la de otras personas.
+incapacitado o expuesto a una enfermedad contagiosa que requiera su ausencia del
+trabajo para la protección de su salud o la de otras personas.
 e. Todo empleado podrá disponer de hasta un máximo de cinco (5) días al año de los días
-acumulados por enfermedad, siempre y cuando mantenga un balance mínimo de doce (12)
-días, para solicitar una licencia especial con el fin de utilizar la misma en:
+acumulados por enfermedad, siempre y cuando mantenga un balance mínimo de doce
+(12) días, para solicitar una licencia especial con el fin de utilizar la misma en:
 
 1. El cuidado y atención por razón de enfermedad de sus hijos o hijas.
-2. Enfermedad o gestiones de personas de edad avanzada o con impedimentos dentro del
-núcleo familiar, entiéndase cuarto grado de consanguinidad, segundo de afinidad, o
-personas que vivan bajo el mismo techo o personas sobre las que se tenga custodia o tutela
-legal.
+2. Enfermedad o gestiones de personas de edad avanzada o con impedimentos
 
-Disponiéndose que las gestiones a realizarse deberán ser cónsonas con el propósito de
-la licencia de enfermedad; es decir, al cuidado y la atención relacionada a la salud de las
-personas aquí comprendidas.
+dentro del núcleo familiar, entiéndase cuarto grado de consanguinidad, segundo
+de afinidad, o personas que vivan bajo el mismo techo o personas sobre las que
+se tenga custodia o tutela legal.
 
-a) “Persona de edad avanzada” significará toda aquella persona que tenga sesenta (60)
-años o más;
-b) “Personas con impedimentos” significará toda persona que tiene un impedimento
-físico, mental o sensorial que limita sustancialmente una o más actividades esenciales
-de su vida.
+Disponiéndose que las gestiones a realizarse deberán ser cónsonas con
+el propósito de la licencia de enfermedad; es decir, al cuidado y la atención
+relacionada a la salud de las personas aquí comprendidas.
+
+a) “Persona de edad avanzada” significará toda aquella persona que tenga
+sesenta (60) años o más;
+
+b) “Personas con impedimentos” significará toda persona que tiene un
+impedimento físico, mental o sensorial que limita sustancialmente una
+o más actividades esenciales de su vida.
+
 3. Primera comparecencia de toda parte peticionaria, víctima o querellante en
-procedimientos administrativos y/o judiciales ante todo Departamento, Agencia,
-Corporación o Instrumentalidad Pública del Gobierno de Puerto Rico, en casos de
-peticiones de pensiones alimentarias, violencia doméstica, hostigamiento sexual en el
-empleo o discrimen por razón de género. El empleado presentará evidencia expedida por
-la autoridad competente acreditativa de tal comparecencia.
+procedimientos administrativos y/o judiciales ante todo Departamento,
+Agencia, Corporación o Instrumentalidad Pública del Gobierno de Puerto Rico,
+en casos de peticiones de pensiones alimentarias, violencia doméstica,
+hostigamiento sexual en el empleo o discrimen por razón de género. El
+empleado presentará evidencia expedida por la autoridad competente
+acreditativa de tal comparecencia.
+
 f. La licencia por enfermedad se podrá acumular hasta un máximo de noventa (90) días
-laborables al finalizar cualquier año natural. La licencia por enfermedad se comenzará a
-acumular una vez el empleado cumpla los tres (3) meses en el empleo y será retroactiva a la
-fecha de comienzo del empleo.
-g. La agencia o instrumentalidad pública viene obligada a, de forma diligente y con estricto
-cumplimiento de lo establecido en la presente Ley, realizar todos los ajustes necesarios para
-que el empleado pueda hacer uso de la totalidad de la licencia por enfermedad que tenga
-acumulada durante cualquier año natural en el momento en que la necesite. El empleado podrá
-hacer uso de toda la licencia por enfermedad que tenga acumulada durante cualquier año
-natural.
-h. Cuando un empleado se ausente del trabajo por enfermedad por más de tres (3) días, se le
-podrá exigir un certificado médico, acreditativo:
-1. que estaba realmente enfermo, expuesto a una enfermedad contagiosa o impedido para
-trabajar durante el periodo de ausencia;
+laborables al finalizar cualquier año natural. La licencia por enfermedad se comenzará
+a acumular una vez el empleado cumpla los tres (3) meses en el empleo y será
+retroactiva a la fecha de comienzo del empleo.
+
+g. La agencia o instrumentalidad pública viene obligada a, de forma diligente y con
+estricto cumplimiento de lo establecido en la presente Ley, realizar todos los ajustes
+necesarios para que el empleado pueda hacer uso de la totalidad de la licencia por
+enfermedad que tenga acumulada durante cualquier año natural en el momento en que
+la necesite. El empleado podrá hacer uso de toda la licencia por enfermedad que tenga
+acumulada durante cualquier año natural.
+
+h. Cuando un empleado se ausente del trabajo por enfermedad por más de tres (3) días, se
+le podrá exigir un certificado médico, acreditativo:
+
+1. que estaba realmente enfermo, expuesto a una enfermedad contagiosa o
+impedido para trabajar durante el periodo de ausencia;
+
 2. sobre la enfermedad de sus hijos o hijas;
-3. sobre la enfermedad de personas de edad avanzada o con impedimentos dentro del
-núcleo familiar, entiéndase cuarto grado de consanguinidad, segundo de afinidad, o
-personas que vivan bajo el mismo techo o personas sobre las que se tenga custodia o tutela
-legal.
-Además del certificado médico, se podrá corroborar la inhabilidad del empleado para
-asistir al trabajo por razones de enfermedad por cualquier otro medio apropiado. Lo anterior
-no se aplicará o interpretará de forma que se vulnere la Ley ADA ni la “Ley de Licencia
-Familiar y Médica de 1993” (LLFM).
-i. En casos de enfermedad en que el empleado no tenga licencia por enfermedad acumulada,
-se le podrá anticipar hasta un máximo de dieciocho (18) días laborables, a cualquier empleado
+3. sobre la enfermedad de personas de edad avanzada o con impedimentos dentro
 
-regular que hubiere prestado servicios al Gobierno de Puerto Rico por un periodo no menor de
-un (1) año, cuando exista certeza razonable de que éste se reintegrará al servicio. Cualquier
-empleado a quien se le hubiera anticipando licencia por enfermedad y se separe del servicio,
-voluntaria o involuntariamente, antes de haber prestado servicios por el periodo necesario
-requerido para acumular la totalidad de la licencia que le fue anticipada, vendrá obligado a
-reembolsar al Gobierno de Puerto Rico cualquier suma de dinero que quedare al descubierto
-que le haya sido pagada por concepto de dicha licencia.
+del núcleo familiar, entiéndase cuarto grado de consanguinidad, segundo de
+afinidad, o personas que vivan bajo el mismo techo o personas sobre las que se
+tenga custodia o tutela legal.
+Además del certificado médico, se podrá corroborar la inhabilidad del
+empleado para asistir al trabajo por razones de enfermedad por cualquier otro medio
+apropiado. Lo anterior no se aplicará o interpretará de forma que se vulnere la Ley
+ADA ni la “Ley de Licencia Familiar y Médica de 1993” (LLFM).
+i. En casos de enfermedad en que el empleado no tenga licencia por enfermedad
+acumulada, se le podrá anticipar hasta un máximo de dieciocho (18) días laborables, a
+cualquier empleado regular que hubiere prestado servicios al Gobierno de Puerto Rico
+por un periodo no menor de un (1) año, cuando exista certeza razonable de que éste se
+reintegrará al servicio. Cualquier empleado a quien se le hubiera anticipando licencia
+por enfermedad y se separe del servicio, voluntaria o involuntariamente, antes de haber
+prestado servicios por el periodo necesario requerido para acumular la totalidad de la
+licencia que le fue anticipada, vendrá obligado a reembolsar al Gobierno de Puerto Rico
+cualquier suma de dinero que quedare al descubierto que le haya sido pagada por
+concepto de dicha licencia.
 j. En casos de enfermedad prolongada, una vez agotada la licencia por enfermedad, los
-empleados podrán hacer uso de toda licencia de vacaciones que tuvieren acumulada, previa
-autorización del supervisor inmediato. Si el empleado agotase ambas licencias y continuare
-enfermo, se le podrá conceder licencia sin sueldo.
-k. Uno o más empleados públicos podrán ceder, excepcionalmente, a otro empleado público
-que trabaje en cualquier Entidad Gubernamental días acumulados de enfermedad, hasta un
-máximo de cinco (5) días al mes, según lo dispuesto en la Ley 44-1996, conocida como “Ley
-de Cesión de Licencia por Vacaciones y Enfermedad”, cuando:
+empleados podrán hacer uso de toda licencia de vacaciones que tuvieren acumulada,
+previa autorización del supervisor inmediato. Si el empleado agotase ambas licencias
+y continuare enfermo, se le podrá conceder licencia sin sueldo.
+k. Uno o más empleados públicos podrán ceder, excepcionalmente, a otro empleado
+público que trabaje en cualquier Entidad Gubernamental días acumulados de
+enfermedad, hasta un máximo de cinco (5) días al mes, según lo dispuesto en la Ley
+44-1996, conocida como “Ley de Cesión de Licencia por Vacaciones y Enfermedad”,
+cuando:
+1. El empleado cesionario haya trabajado continuamente, el mínimo de un (1) año,
+con cualquier entidad gubernamental;
+2. El empleado cesionario no haya incurrido en un patrón de ausencias
+injustificadas, faltando a las normas de la entidad gubernamental;
+3. El empleado cesionario hubiere agotado la totalidad de las licencias a que tiene
+derecho, como consecuencia de una emergencia; salvo en el caso que el
+empleado cesionario sea un empleado docente adscrito al Departamento de
+Educación, quien deberá haber agotado solamente la totalidad de la licencia por
+enfermedad a que tiene derecho como consecuencia de una emergencia.
+4. El empleado cesionario o su representante evidencie, fehacientemente, la
+emergencia y la necesidad de ausentarse por días en exceso a las licencias ya
+agotadas;
+5. El empleado cedente haya acumulado un mínimo de doce (12) días de licencia
+por enfermedad en exceso de la cantidad de días de licencia a cederse; y
 
-1. El empleado cesionario haya trabajado continuamente, el mínimo de un (1) año, con
-cualquier entidad gubernamental;
-2. El empleado cesionario no haya incurrido en un patrón de ausencias injustificadas,
-faltando a las normas de la entidad gubernamental;
-3. El empleado cesionario hubiere agotado la totalidad de las licencias a que tiene derecho,
-como consecuencia de una emergencia; salvo en el caso que el empleado cesionario sea un
-empleado docente adscrito al Departamento de Educación, quien deberá haber agotado
-solamente la totalidad de la licencia por enfermedad a que tiene derecho como
-consecuencia de una emergencia.
-4. El empleado cesionario o su representante evidencie, fehacientemente, la emergencia y
-la necesidad de ausentarse por días en exceso a las licencias ya agotadas;
-5. El empleado cedente haya acumulado un mínimo de doce (12) días de licencia por
-enfermedad en exceso de la cantidad de días de licencia a cederse; y
-6. El empleado cedente haya sometido por escrito a la entidad gubernamental, en la cual
-trabaja, una autorización accediendo a la cesión, especificando el nombre del cesionario.
+6. El empleado cedente haya sometido por escrito a la entidad gubernamental, en
+la cual trabaja, una autorización accediendo a la cesión, especificando el
+nombre del cesionario.
+
 3. Licencia de maternidad
-a. La licencia de maternidad comprenderá el periodo de descanso prenatal y post-partum a
-que tiene derecho toda empleada embarazada. Igualmente comprenderá el periodo a que tiene
-derecho una empleada que adopte un menor, de conformidad con la legislación aplicable.
-b. Toda empleada en estado grávido tendrá derecho a un periodo de descanso de cuatro (4)
-semanas antes del alumbramiento y cuatro (4) semanas después. Disponiéndose que la
-empleada podrá disfrutar consecutivamente de cuatro (4) semanas adicionales para la atención
-y el cuido del menor.
-
-Alumbramiento significará el acto mediante el cual la criatura concebida es expelida
-del cuerpo materno por vía natural, o extraída legalmente de éste mediante procedimientos
-quirúrgicos-obstétricos. Comprenderá asimismo, cualquier alumbramiento prematuro, el
-malparto o aborto involuntario, inclusive en este último caso, aquellos inducidos legalmente
-por facultativos médicos, que sufriere la madre en cualquier momento durante el embarazo.
-
+a. La licencia de maternidad comprenderá el periodo de descanso prenatal y post-partum
+a que tiene derecho toda empleada embarazada. Igualmente comprenderá el periodo a
+que tiene derecho una empleada que adopte un menor, de conformidad con la
+legislación aplicable.
+b. Toda empleada en estado grávido tendrá derecho a un periodo de descanso de cuatro
+(4) semanas antes del alumbramiento y ocho (8) semanas después. Disponiéndose que
+la empleada podrá disfrutar consecutivamente de cuatro (4) semanas adicionales para
+la atención y el cuido del(la) menor.
+Alumbramiento significará el acto mediante el cual la criatura concebida es
+expelida del cuerpo materno por vía natural, o extraída legalmente de éste mediante
+procedimientos quirúrgicos-obstétricos. Comprenderá asimismo, cualquier
+alumbramiento prematuro, el malparto o aborto involuntario, inclusive en este último
+caso, aquellos inducidos legalmente por facultativos(as) médicos(as), que sufriere la
+madre en cualquier momento durante el embarazo.
 c. La empleada podrá optar por tomar hasta sólo una (1) semana de descanso prenatal y
-extender hasta siete (7) las semanas de descanso post-partum a que tiene derecho o hasta once
-(11) semanas, de incluirse las cuatro (4) semanas adicionales para el cuido y atención del
-menor. En estos casos, la empleada deberá someter a la agencia una certificación médica
-acreditativa de que está en condiciones de prestar servicios hasta una semana antes del
-alumbramiento.
-d. Durante el periodo de la licencia de maternidad la empleada devengará la totalidad de su
-sueldo.
-e. En el caso de una empleada con status transitorio, la licencia de maternidad no excederá del
-periodo de nombramiento.
+extender hasta once (11) las semanas de descanso post-partum a que tiene derecho o
+hasta quince (15) semanas, de incluirse las ocho (8) semanas adicionales para el cuido
+y atención del(la) menor. En estos casos, la empleada deberá someter a la agencia una
+certificación médica acreditativa de que está en condiciones de prestar servicios hasta
+una semana antes del alumbramiento.
+d. Durante el periodo de la licencia de maternidad la empleada devengará la totalidad de
+su sueldo.
+e. En el caso de una empleada con status transitorio, la licencia de maternidad no excederá
+del periodo de nombramiento.
 f. De producirse el alumbramiento antes de transcurrir las cuatro (4) semanas de haber
-comenzado la empleada embarazada a disfrutar de su descanso prenatal, o sin que hubiere
-comenzado a disfrutar éste, la empleada podrá optar por extender el descanso posterior al parto
-por un periodo de tiempo equivalente al que dejó de disfrutar de descanso prenatal.
+comenzado la empleada embarazada a disfrutar de su descanso prenatal, o sin que
+hubiere comenzado a disfrutar éste, la empleada podrá optar por extender el descanso
+posterior al parto por un periodo de tiempo equivalente al que dejó de disfrutar de
+descanso prenatal.
 g. Cuando se estime erróneamente la fecha probable del alumbramiento y la mujer haya
-disfrutado de las cuatro (4) semanas de descanso prenatal, sin sobrevenirle el alumbramiento,
-tendrá derecho a que se extienda el periodo de descanso prenatal, a sueldo completo, hasta que
-sobrevenga el parto. En este caso, la empleada conservará su derecho a disfrutar de las cuatro
-(4) semanas de descanso posterior al parto a partir de la fecha del alumbramiento y las cuatro
-(4) semanas adicionales para el cuido y atención del menor.
-h. En casos de parto prematuro, la empleada tendrá derecho a disfrutar de las ocho (8) semanas
-de licencia de maternidad a partir de la fecha del parto prematuro y las cuatro (4) semanas
-adicionales para el cuido y atención del menor.
-i. La empleada que sufra un aborto podrá reclamar hasta un máximo de cuatro (4) semanas de
-licencia de maternidad. Sin embargo, para ser acreedora a tales beneficios, el aborto debe ser
-de tal naturaleza que le produzca los mismos efectos fisiológicos que regularmente surgen
-como consecuencia del parto, de acuerdo al dictamen y certificación del médico que la atiende
-durante el aborto.
-j. En el caso que a la empleada le sobrevenga alguna complicación posterior al parto (post-
-partum) que le impida regresar al trabajo al terminar el disfrute del periodo de descanso post-
-partum y las cuatro (4) semanas adicionales para el cuido y la atención del menor, la agencia
-deberá concederle licencia por enfermedad.
+disfrutado de las cuatro (4) semanas de descanso prenatal, sin sobrevenirle el
+alumbramiento, tendrá derecho a que se extienda el periodo de descanso prenatal, a
+sueldo completo, hasta que sobrevenga el parto. En este caso, la empleada conservará
+su derecho a disfrutar de las ocho (8) semanas de descanso posterior al parto a partir de
+la fecha del alumbramiento y las cuatro (4) semanas adicionales para el cuido y atención
+del(la) menor.
+h. En casos de parto prematuro, la empleada tendrá derecho a disfrutar de las doce (12)
+semanas de licencia de maternidad a partir de la fecha del parto prematuro y las cuatro
+(4) semanas adicionales para el cuido y atención del(la) menor.
 
-En estos casos, se requerirá certificación médica indicativa de la condición de la
-empleada y del tiempo que se estime durará dicha condición. De ésta no tener licencia por
-enfermedad acumulada, se le concederá licencia de vacaciones. En el caso de que no tenga
-acumulada la licencia por enfermedad o de vacaciones, se le podrá conceder licencia sin sueldo
-por el término que recomiende su médico.
-k. La empleada que adopte a un menor de edad preescolar, entiéndase un menor de cinco (5)
-años o menos, que no esté matriculado en una institución escolar, a tenor con la legislación y
-procedimientos legales vigentes en Puerto Rico o cualquier jurisdicción de los Estados Unidos,
-tendrá derecho a los mismos beneficios de licencia de maternidad a sueldo completo de que
-goza la empleada que tiene un alumbramiento. En el caso que adopte a un menor de seis (6)
-años en adelante, tendrá derecho a la licencia de maternidad a sueldo completo por el término
+i. La empleada que sufra un aborto podrá reclamar hasta un máximo de cuatro (4)
+semanas de licencia de maternidad. Sin embargo, para ser acreedora a tales beneficios,
+el aborto debe ser de tal naturaleza que le produzca los mismos efectos fisiológicos que
+regularmente surgen como consecuencia del parto, de acuerdo al dictamen y
+certificación del médico que la atiende durante el aborto.
 
-de cinco (5) semanas. Esta licencia comenzará a contar a partir de la fecha en que se reciba al
-menor en el núcleo familiar, lo cual deberá acreditarse por escrito.
-l. La licencia de maternidad no se concederá a empleadas que estén en disfrute de cualquier
-otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a las empleadas a
-quienes se les haya autorizado licencia de vacaciones o licencias por enfermedad y a las
-empleadas que estén en licencia sin sueldo por efecto de complicaciones previas al
-alumbramiento.
+j. En el caso que a la empleada le sobrevenga alguna complicación posterior al parto
+(post-partum) que le impida regresar al trabajo al terminar el disfrute del periodo de
+descanso post-partum y las cuatro (4) semanas adicionales para el cuido y la atención
+del menor, la agencia deberá concederle licencia por enfermedad.
+En estos casos, se requerirá certificación médica indicativa de la condición de
+la empleada y del tiempo que se estime durará dicha condición. De ésta no tener licencia
+por enfermedad acumulada, se le concederá licencia de vacaciones. En el caso de que
+no tenga acumulada la licencia por enfermedad o de vacaciones, se le podrá conceder
+licencia sin sueldo por el término que recomiende su médico.
+
+k. La empleada que adopte a un menor de edad preescolar, entiéndase un menor de cinco
+(5) años o menos, que no esté matriculado en una institución escolar, a tenor con la
+legislación y procedimientos legales vigentes en Puerto Rico o cualquier jurisdicción
+de los Estados Unidos, tendrá derecho a los mismos beneficios de licencia de
+maternidad a sueldo completo de que goza la empleada que tiene un alumbramiento.
+En el caso que adopte a un menor de seis (6) años en adelante, tendrá derecho a la
+licencia de maternidad a sueldo completo por el término de cinco (5) semanas. Esta
+licencia comenzará a contar a partir de la fecha en que se reciba al menor en el núcleo
+familiar, lo cual deberá acreditarse por escrito.
+
+l. La licencia de maternidad no se concederá a empleadas que estén en disfrute de
+cualquier otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a las
+empleadas a quienes se les haya autorizado licencia de vacaciones o licencias por
+enfermedad y a las empleadas que estén en licencia sin sueldo por efecto de
+complicaciones previas al alumbramiento.
+
 m. La empleada embarazada o que adopte un menor tiene la obligación de notificar con
-anticipación a la agencia sobre sus planes para el disfrute de su licencia de maternidad y sus
-planes de reintegrarse al trabajo.
+anticipación a la agencia sobre sus planes para el disfrute de su licencia de maternidad
+y sus planes de reintegrarse al trabajo.
+
 n. La agencia podrá autorizar el pago por adelantado de los sueldos correspondientes al
 periodo de licencia de maternidad, siempre que la empleada lo solicite con anticipación
-correspondiente. De la empleada reintegrarse al trabajo antes de expirar el período de descanso
-posterior al parto, vendrá obligada a efectuar el reembolso del balance correspondiente a la
-licencia de maternidad no disfrutada.
-o. En caso de muerte del recién nacido previo a finalizar el periodo de licencia de maternidad,
-la empleada tendrá derecho a reclamar exclusivamente aquella parte del periodo post-partum
-que complete las primeras ocho (8) semanas de licencia de maternidad no utilizada.
-Disponiéndose que el beneficio de las cuatro (4) semanas adicionales para el cuido del menor,
-cesará a la fecha de ocurrencia del fallecimiento del (de la) niño(a). En estos casos, la empleada
-podrá acogerse a cualquier otra licencia a la cual tenga derecho.
-p. La empleada podrá solicitar que se le reintegre a su trabajo antes de expirar el periodo de
-descanso post-partum, siempre y cuando presente a la agencia certificación médica acreditativa
-de que está en condiciones de ejercer sus funciones. En este caso se entenderá que la empleada
-renuncia al balance correspondiente de licencia de maternidad sin disfrutar al que tendría
-derecho.
+correspondiente. De la empleada reintegrarse al trabajo antes de expirar el período de
+descanso posterior al parto, vendrá obligada a efectuar el reembolso del balance
+correspondiente a la licencia de maternidad no disfrutada.
+
+o. En caso de muerte del recién nacido previo a finalizar el periodo de licencia de
+maternidad, la empleada tendrá derecho a reclamar exclusivamente aquella parte del
+periodo post-partum que complete las primeras doce (12) semanas de licencia de
+maternidad no utilizada. Disponiéndose que el beneficio de las cuatro (4) semanas
+adicionales para el cuido del(la) menor, cesará a la fecha de ocurrencia del
+fallecimiento del (de la) niño(a). En estos casos, la empleada podrá acogerse a cualquier
+otra licencia a la cual tenga derecho.
+
+p. La empleada podrá solicitar que se le reintegre a su trabajo antes de expirar el periodo
+de descanso post-partum, siempre y cuando presente a la agencia certificación médica
+acreditativa de que está en condiciones de ejercer sus funciones. En este caso se
+entenderá que la empleada renuncia al balance correspondiente de licencia de
+maternidad sin disfrutar al que tendría derecho.
+
 4. Licencia de paternidad
-a. La licencia por paternidad comprenderá el periodo de quince (15) días laborables a partir
-de la fecha del nacimiento del hijo o hija.
-b. Al reclamar este derecho, el empleado certificará que está legalmente casado o que cohabita
-con la madre del menor y que no ha incurrido en violencia doméstica. Dicha certificación se
-realizará mediante la presentación del formulario requerido por la agencia a tales fines, el cual
-contendrá además, la firma de la madre del menor.
-c. El empleado solicitará la licencia por paternidad y a la mayor brevedad posible someterá el
-certificado de nacimiento.
-d. Durante el periodo de la licencia por paternidad, el empleado devengará la totalidad de su
-sueldo.
-e. En el caso de un empleado con status transitorio, la licencia por paternidad no excederá del
-periodo de nombramiento.
-f. La licencia por paternidad no se concederá a empleados que estén en disfrute de cualquier
-otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a los empleados a
-quienes se les haya autorizado licencia de vacaciones o licencia por enfermedad.
-g. El empleado que, junto a su cónyuge o persona con quien cohabita, adopte a un menor de
-edad, a tenor con la legislación y procedimientos legales vigentes en Puerto Rico o cualquier
+a. La licencia por paternidad comprenderá el periodo de quince (15) días laborables a
+partir de la fecha del nacimiento del hijo o hija.
+b. Al reclamar este derecho, el empleado certificará que está legalmente casado o que
+cohabita con la madre del menor y que no ha incurrido en violencia doméstica. Dicha
+certificación se realizará mediante la presentación del formulario requerido por la
+agencia a tales fines, el cual contendrá además, la firma de la madre del menor.
+c. El empleado solicitará la licencia por paternidad y a la mayor brevedad posible
+someterá el certificado de nacimiento.
+d. Durante el periodo de la licencia por paternidad, el empleado devengará la totalidad de
+su sueldo.
+e. En el caso de un empleado con status transitorio, la licencia por paternidad no excederá
+del periodo de nombramiento.
+f. La licencia por paternidad no se concederá a empleados que estén en disfrute de
+cualquier otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a los
+empleados a quienes se les haya autorizado licencia de vacaciones o licencia por
+enfermedad.
+g. El empleado que, junto a su cónyuge o persona con quien cohabita, adopte a un menor
+de edad, a tenor con la legislación y procedimientos legales vigentes en Puerto Rico o
+cualquier jurisdicción de los Estados Unidos, tendrá derecho a una licencia de
+paternidad que comprenderá el periodo de quince (15) días, a contar a partir de la fecha
+en que reciba al menor en el núcleo familiar, lo cual debe acreditarse por escrito. Al
+reclamar este derecho, el empleado certificará que está legalmente casado, en los casos
+en que aplique, y que no ha incurrido en violencia doméstica, delito de naturaleza
+sexual o maltrato de menores. Dicha certificación se realizará mediante la presentación
+del formulario requerido por la agencia a tales fines, el cual contendrá, además, la firma
+de su cónyuge.
+Aquel empleado que individualmente adopte a un menor de edad preescolar,
+entiéndase un menor de cinco (5) años o menos que no esté matriculado en una
+institución escolar, a tenor con la legislación y procedimientos legales vigentes en
+Puerto Rico o cualquier jurisdicción de los Estados Unidos, tendrá derecho a una
+licencia de paternidad que comprenderá el periodo de ocho (8) semanas, a contar a
+partir de la fecha en que se reciba al menor en el núcleo familiar, lo cual debe
+acreditarse por escrito. En el caso que adopte a un menor de seis (6) años en adelante,
+tendrá derecho a la licencia de paternidad a sueldo completo por el término de quince
+(15) días.
+Al reclamar este derecho el empleado certificará que no ha incurrido en
+violencia doméstica, ni delito de naturaleza sexual, ni maltrato de menores.
 
-jurisdicción de los Estados Unidos, tendrá derecho a una licencia de paternidad que
-comprenderá el periodo de quince (15) días, a contar a partir de la fecha en que reciba al menor
-en el núcleo familiar, lo cual debe acreditarse por escrito. Al reclamar este derecho, el
-empleado certificará que está legalmente casado, en los casos en que aplique, y que no ha
-incurrido en violencia doméstica, delito de naturaleza sexual o maltrato de menores. Dicha
-certificación se realizará mediante la presentación del formulario requerido por la agencia a
-tales fines, el cual contendrá, además, la firma de su cónyuge.
-
-Aquel empleado que individualmente adopte a un menor de edad preescolar, entiéndase
-un menor de cinco (5) años o menos que no esté matriculado en una institución escolar, a tenor
-con la legislación y procedimientos legales vigentes en Puerto Rico o cualquier jurisdicción de
-los Estados Unidos, tendrá derecho a una licencia de paternidad que comprenderá el periodo
-de ocho (8) semanas, a contar a partir de la fecha en que se reciba al menor en el núcleo
-familiar, lo cual debe acreditarse por escrito. En el caso que adopte a un menor de seis (6)
-años en adelante, tendrá derecho a la licencia de paternidad a sueldo completo por el término
-de quince (15) días.
-
-Al reclamar este derecho el empleado certificará que no ha incurrido en violencia
-doméstica, ni delito de naturaleza sexual, ni maltrato de menores.
-
-Los subincisos (d), (e) y (f) del presente inciso serán de igual aplicación en los casos
-en que el empleado solicite los beneficios de la licencia establecida en los párrafos anteriores.
-h. El empleado podrá solicitar que se le reintegre a su trabajo antes de expirar el periodo de
-licencia de paternidad a la que tiene derecho. En este caso, se entenderá que el empleado
-renuncia al balance correspondiente de licencia de paternidad sin disfrutar al que tendría
-derecho.
+Los subincisos (d), (e) y (f) del presente inciso serán de igual aplicación en los
+casos en que el empleado solicite los beneficios de la licencia establecida en los
+párrafos anteriores.
+h. El empleado podrá solicitar que se le reintegre a su trabajo antes de expirar el periodo
+de licencia de paternidad a la que tiene derecho. En este caso, se entenderá que el
+empleado renuncia al balance correspondiente de licencia de paternidad sin disfrutar al
+que tendría derecho.
 5. Licencia especial con paga para la lactancia
 a. Se concederá tiempo a las madres lactantes para que después de disfrutar su licencia de
-maternidad tengan oportunidad para lactar a sus criaturas, durante una (1) hora dentro de cada
-jornada de tiempo completo, que podrá ser distribuida en dos (2) periodos de treinta (30)
-minutos cada uno o en tres (3) periodos de veinte (20) minutos, para acudir al lugar en donde
-se encuentra la criatura a lactarla, en aquellos casos en que la empresa o el patrono tenga un
-centro de cuido en sus facilidades o para extraerse la leche materna en el lugar habilitado a
-estos efectos en su taller de trabajo. Dichos lugares deberán garantizar a la madre lactante
-privacidad, seguridad e higiene. El lugar debe contar con tomas de energía eléctrica y
-ventilación. Si la empleada está trabajando una jornada de tiempo parcial y la jornada diaria
-sobrepasa las cuatro (4) horas, el periodo concedido será de treinta (30) minutos por cada
-periodo de cuatro (4) horas consecutivas de trabajo.
-b. Dentro del taller de trabajo, el periodo de lactancia tendrá una duración máxima de doce
-(12) meses, contados a partir de la reincorporación de la empleada a sus funciones.
+maternidad tengan oportunidad para lactar a sus criaturas, durante una (1) hora dentro
+de cada jornada de tiempo completo, que podrá ser distribuida en dos (2) periodos de
+treinta (30) minutos cada uno o en tres (3) periodos de veinte (20) minutos, para acudir
+al lugar en donde se encuentra la criatura a lactarla, en aquellos casos en que la empresa
+o el patrono tenga un centro de cuido en sus facilidades o para extraerse la leche
+materna en el lugar habilitado a estos efectos en su taller de trabajo. Dichos lugares
+deberán garantizar a la madre lactante privacidad, seguridad e higiene. El lugar debe
+contar con tomas de energía eléctrica y ventilación. Si la empleada está trabajando una
+jornada de tiempo parcial y la jornada diaria sobrepasa las cuatro (4) horas, el periodo
+concedido será de treinta (30) minutos por cada periodo de cuatro (4) horas
+consecutivas de trabajo.
+b. Dentro del taller de trabajo, el periodo de lactancia tendrá una duración máxima de
+doce (12) meses, contados a partir de la reincorporación de la empleada a sus funciones.
 c. Las empleadas que deseen hacer uso de este beneficio deberán presentar al patrono una
-certificación médica, durante el periodo correspondiente al cuarto (4to.) y octavo (8vo.) mes
-de edad del infante, donde se acredite y certifique que está lactando a su bebé. Dicha
-certificación deberá presentarse no más tarde de cinco (5) días antes de cada periodo.
-Disponiéndose que el patrono designará un área o espacio físico que garantice a la madre
-lactante privacidad, seguridad e higiene, sin que ello conlleve la creación o construcción de
-estructuras físicas u organizacionales, supeditado a la disponibilidad de recursos de las
-
-entidades gubernamentales. Las agencias, instrumentalidades, departamentos y corporaciones
-públicas del Gobierno de Puerto Rico deberán establecer un reglamento sobre la operación de
-estos espacios para la lactancia.
+certificación médica, durante el periodo correspondiente al cuarto (4to.) y octavo (8vo.)
+mes de edad del infante, donde se acredite y certifique que está lactando a su bebé.
+Dicha certificación deberá presentarse no más tarde de cinco (5) días antes de cada
+periodo. Disponiéndose que el patrono designará un área o espacio físico que garantice
+a la madre lactante privacidad, seguridad e higiene, sin que ello conlleve la creación o
+construcción de estructuras físicas u organizacionales, supeditado a la disponibilidad
+de recursos de las entidades gubernamentales. Las agencias, instrumentalidades,
+departamentos y corporaciones públicas del Gobierno de Puerto Rico deberán
+establecer un reglamento sobre la operación de estos espacios para la lactancia.
 6. Licencias sin paga
 a. En el caso que cese la causa por la cual se concedió la licencia, el empleado deberá
-reintegrarse inmediatamente a su empleo o notificar a la agencia o instrumentalidad pública
-sobre las razones por las que no está disponible, o su decisión de no reintegrarse al empleo que
-ocupaba.
-b. Además de las licencias sin paga que puedan otorgarse por cada agencia o instrumentalidad
-pública mediante reglamento, se podrán conceder las siguientes:
+reintegrarse inmediatamente a su empleo o notificar a la agencia o instrumentalidad
+pública sobre las razones por las que no está disponible, o su decisión de no reintegrarse
+al empleo que ocupaba.
+b. Además de las licencias sin paga que puedan otorgarse por cada agencia o
+instrumentalidad pública mediante reglamento, se podrán conceder las siguientes:
 
-1. A empleados de carrera con status regular, para prestar servicios en otras agencias del
-Gobierno de Puerto Rico o entidad privada.
-2. A empleados de carrera con status regular, para proteger el status o los derechos a que
-pueden ser acreedores en casos de:
+1. A empleados de carrera con status regular, para prestar servicios en otras
+agencias del Gobierno de Puerto Rico o entidad privada.
 
-a) Una reclamación de incapacidad ante el Sistema de Retiro del Gobierno de Puerto
-Rico u otra entidad, y el empleado hubiere agotado su licencia por enfermedad y de
+2. A empleados de carrera con status regular, para proteger el status o los derechos
+a que pueden ser acreedores en casos de:
+
+a) Una reclamación de incapacidad ante el Sistema de Retiro del Gobierno
+de Puerto Rico u otra entidad, y el empleado hubiere agotado su licencia
+por enfermedad y de vacaciones.
+
+b) Haber sufrido el empleado un accidente de trabajo y estar bajo
+tratamiento médico con la Corporación del Fondo del Seguro del Estado
+o pendiente de cualquier determinación final respecto a su accidente, y
+éste hubiere agotado su licencia por enfermedad y licencia de
 vacaciones.
-b) Haber sufrido el empleado un accidente de trabajo y estar bajo tratamiento médico
-con la Corporación del Fondo del Seguro del Estado o pendiente de cualquier
-determinación final respecto a su accidente, y éste hubiere agotado su licencia por
-enfermedad y licencia de vacaciones.
-3. A empleados que así lo soliciten luego del nacimiento de un(a) hijo(a). Disponiéndose
-que ese tipo de licencia sin paga podrá concederse por un periodo de tiempo que no
-excederá de seis (6) meses, a partir de que ésta sea autorizada.
-4. A empleados con status regular que pasen a prestar servicios como empleado de
-confianza en la Oficina del Gobernador o en la Asamblea Legislativa, mientras estuviese
-prestando dichos servicios.
-5. A empleados con status regular que han sido electos en las elecciones generales o sean
-seleccionados para cubrir las vacantes de un cargo público electivo en la Rama Ejecutiva
-o Legislativa, incluyendo los cargos de Comisionado Residente en los Estados Unidos y
-Alcalde, mientras estuviere prestando dichos servicios.
-7. Licencias especiales
-Se concederán a los funcionarios o empleados públicos, sean unionados o no unionados, las
-siguientes licencias especiales por causa justificada, con o sin paga, según fuera el caso.
-Disponiéndose que las referidas licencias se regirán por las leyes especiales que las otorgan.
-a. licencia para servir como testigo - Se prohíbe a todo patrono que pueda descontar del salario
-o de la licencia de vacaciones o por enfermedad de sus empleados, los días y horas que un
-empleado debidamente citado por el Ministerio Fiscal o por un tribunal, emplee en comparecer
-como testigo en un caso criminal.
-b. licencia para servicio de jurado - Todo empleado que sea citado a comparecer como jurado
-tendrá derecho a disfrutar de una licencia con paga y a recibir compensación de su patrono por
-alimentación y millaje, conforme a la reglamentación establecida en cada agencia,
-instrumentalidad o corporación pública, como si se tratara de una gestión oficial de tal
-empleado o funcionario.
 
+3. A empleados que así lo soliciten luego del nacimiento de un(a) hijo(a).
+Disponiéndose que ese tipo de licencia sin paga podrá concederse por un
+periodo de tiempo que no excederá de seis (6) meses, a partir de que ésta sea
+autorizada.
+
+4. A empleados con status regular que pasen a prestar servicios como empleado
+de confianza en la Oficina del Gobernador o en la Asamblea Legislativa,
+mientras estuviese prestando dichos servicios.
+
+5. A empleados con status regular que han sido electos en las elecciones generales
+o sean seleccionados para cubrir las vacantes de un cargo público electivo en la
+Rama Ejecutiva o Legislativa, incluyendo los cargos de Comisionado Residente
+en los Estados Unidos y Alcalde, mientras estuviere prestando dichos servicios.
+
+7. Licencias especiales
+Se concederán a los funcionarios o empleados públicos, sean unionados o no
+
+unionados, las siguientes licencias especiales por causa justificada, con o sin paga, según
+fuera el caso. Disponiéndose que las referidas licencias se regirán por las leyes especiales
+que las otorgan.
+a. licencia para servir como testigo - Se prohíbe a todo patrono que pueda descontar del
+
+salario o de la licencia de vacaciones o por enfermedad de sus empleados, los días y
+horas que un empleado debidamente citado por el Ministerio Fiscal o por un tribunal,
+emplee en comparecer como testigo en un caso criminal.
+b. licencia para servicio de jurado - Todo empleado que sea citado a comparecer como
+jurado tendrá derecho a disfrutar de una licencia con paga y a recibir compensación de
+su patrono por alimentación y millaje, conforme a la reglamentación establecida en
+cada agencia, instrumentalidad o corporación pública, como si se tratara de una gestión
+oficial de tal empleado o funcionario.
 c. fines judiciales - Todo empleado citado oficialmente para comparecer ante cualquier
 Tribunal de Justicia, Fiscalía, organismo administrativo, gubernamental o agencias de
-gobierno, tendrá derecho a disfrutar de licencia con paga, por el tiempo que estuviese ausente
-de su trabajo con motivo de tales citaciones.
-d. licencia para donar sangre – Se concede una licencia con paga, por un periodo de cuatro
-(4) horas al año para acudir a donar sangre, a todo empleado del Gobierno de Puerto Rico, sus
-instrumentalidad y corporaciones públicas.
-e. licencia para asistir a la escuela de sus hijos(as) – Todo empleado del Gobierno de Puerto
-Rico, sus intrumentalidades y corporaciones públicas, tendrá derecho a cuatro (4) horas
-laborables, sin reducción de paga ni de sus balances de licencias, durante el comienzo de cada
-semestre escolar y cuatro (4) horas laborables al final de cada semestre escolar para comparecer
-a las instituciones educativas donde cursan estudios sus hijos y conocer sobre el
-aprovechamiento escolar de éstos. No obstante a lo anterior, todo empleado cuyos hijos se
-encuentren registrados en el Programa de Educación Especial del Departamento de Educación
-tendrá hasta diez (10) horas por semestre para que puedan acudir a realizar gestiones
-relacionadas con sus hijos.
+gobierno, tendrá derecho a disfrutar de licencia con paga, por el tiempo que estuviese
+ausente de su trabajo con motivo de tales citaciones.
+d. licencia para donar sangre – Se concede una licencia con paga, por un periodo de
+cuatro (4) horas al año para acudir a donar sangre, a todo empleado del Gobierno de
+Puerto Rico, sus instrumentalidad y corporaciones públicas.
+e. licencia para asistir a la escuela de sus hijos(as) – Todo empleado del Gobierno de
+Puerto Rico, sus intrumentalidades y corporaciones públicas, tendrá derecho a cuatro
+(4) horas laborables, sin reducción de paga ni de sus balances de licencias, durante el
+comienzo de cada semestre escolar y cuatro (4) horas laborables al final de cada
+
+semestre escolar para comparecer a las instituciones educativas donde cursan estudios
+sus hijos y conocer sobre el aprovechamiento escolar de éstos. No obstante a lo
+anterior, todo empleado cuyos hijos se encuentren registrados en el Programa de
+Educación Especial del Departamento de Educación tendrá hasta diez (10) horas por
+semestre para que puedan acudir a realizar gestiones relacionadas con sus hijos.
 f. licencia deportiva sin sueldo – Se concede una licencia deportiva sin sueldo para todo
 empleado público que esté debidamente seleccionado y certificado por la Junta para el
-Desarrollo del Atleta Puertorriqueño de Alto Rendimiento a Tiempo Completo como atleta en
-entrenamiento y entrenador para juegos Olímpicos, Paralímpicos, Panamericanos,
-Centroamericanos y Campeonatos Regionales o Mundiales. Esta licencia tendrá una duración
-de hasta un (1) año con derecho a renovación siempre y cuando tenga la aprobación de la Junta
-y le sea notificado al patrono en o antes de treinta (30) días de su vencimiento. Mediante esta
-licencia los atletas y entrenadores elegibles podrán ausentarse de sus empleos sin pérdida de
-tiempo y garantizándole el empleo sin que se le afecten los beneficios y derechos adquiridos
-durante el periodo en que estuviera participando en dichos entrenamientos y/o competencias.
+Desarrollo del Atleta Puertorriqueño de Alto Rendimiento a Tiempo Completo como
+atleta en entrenamiento y entrenador para juegos Olímpicos, Paralímpicos,
+Panamericanos, Centroamericanos y Campeonatos Regionales o Mundiales. Esta
+licencia tendrá una duración de hasta un (1) año con derecho a renovación siempre y
+cuando tenga la aprobación de la Junta y le sea notificado al patrono en o antes de
+treinta (30) días de su vencimiento. Mediante esta licencia los atletas y entrenadores
+elegibles podrán ausentarse de sus empleos sin pérdida de tiempo y garantizándole el
+empleo sin que se le afecten los beneficios y derechos adquiridos durante el periodo en
+que estuviera participando en dichos entrenamientos y/o competencias.
 
 Durante el periodo de la licencia la Junta será responsable de los salarios de los
 participantes. Por lo tanto, vendrá obligada a hacer llegar al patrono aquella cantidad
-correspondiente a las deducciones legales que hasta ese momento se le hacía al empleado de
-manera que el patrono pueda continuar cubriendo los pagos correspondientes a dichas
-aportaciones.
-g. licencia deportiva especial - Se establece una licencia especial para todo empleado público
-que esté debidamente certificado por el Comité Olímpico de Puerto Rico como deportista para
-representar a Puerto Rico en Juegos Olímpicos, Juegos Paralímpicos, Juegos Panamericanos,
-Centroamericanos o en campeonatos regionales o mundiales. La licencia deportiva especial
-tendrá una duración acumulativa que no será mayor de treinta (30) días laborables por año
-natural.
-h. licencia para renovar la licencia de conducir – todo empleado podrá utilizar hasta dos (2)
-horas de su jornada de trabajo, sin cargo a licencia alguna y con paga, para renovar su licencia
-de conducir, siempre que la posesión de ésta sea indispensable para su trabajo por la naturaleza
-del mismo.
+correspondiente a las deducciones legales que hasta ese momento se le hacía al
+empleado de manera que el patrono pueda continuar cubriendo los pagos
+correspondientes a dichas aportaciones.
+g. licencia deportiva especial - Se establece una licencia especial para todo empleado
+público que esté debidamente certificado por el Comité Olímpico de Puerto Rico como
+deportista para representar a Puerto Rico en Juegos Olímpicos, Juegos Paralímpicos,
+Juegos Panamericanos, Centroamericanos o en campeonatos regionales o mundiales.
+La licencia deportiva especial tendrá una duración acumulativa que no será mayor de
+treinta (30) días laborables por año natural.
+h. licencia para renovar la licencia de conducir – todo empleado podrá utilizar hasta dos
+(2) horas de su jornada de trabajo, sin cargo a licencia alguna y con paga, para renovar
+su licencia de conducir, siempre que la posesión de ésta sea indispensable para su
+trabajo por la naturaleza del mismo.
 i. licencia voluntaria de servicios de emergencia – Todo empleado que sea un voluntario
-certificado en servicios de desastres de la Cruz Roja Americana, podrá ausentarse de su trabajo
-con una licencia con paga por un período que no exceda treinta (30) días calendario en un
+certificado en servicios de desastres de la Cruz Roja Americana, podrá ausentarse de
+su trabajo con una licencia con paga por un período que no exceda treinta (30) días
+calendario en un período de doce (12) meses para participar en funciones especializadas
+de servicios de desastre de la Cruz Roja Americana.
 
-período de doce (12) meses para participar en funciones especializadas de servicios de desastre
-de la Cruz Roja Americana.
+La Licencia se otorgará siempre y cuando los servicios del funcionario sean
+solicitados por la Cruz Roja Americana y luego de la aprobación de la agencia,
+instrumentalidad o corporación pública donde se desempeñe el funcionario. La Cruz
+Roja Americana expedirá al empleado una certificación de los servicios prestados y el
+tiempo de duración de esa prestación. Esa certificación la presentará el empleado a la
+agencia, instrumentalidad o corporación pública donde trabaja.
+j. licencia militar - Todo empleado que pertenezca a la Guardia Nacional de Puerto Rico
+o a las Reservas Organizadas de las Fuerzas Armadas de los Estados Unidos tendrá
 
-La Licencia se otorgará siempre y cuando los servicios del funcionario sean solicitados
-por la Cruz Roja Americana y luego de la aprobación de la agencia, instrumentalidad o
-corporación pública donde se desempeñe el funcionario. La Cruz Roja Americana expedirá al
-empleado una certificación de los servicios prestados y el tiempo de duración de esa prestación.
-Esa certificación la presentará el empleado a la agencia, instrumentalidad o corporación
-pública donde trabaja.
-j. licencia militar - Todo empleado que pertenezca a la Guardia Nacional de Puerto Rico o a
-las Reservas Organizadas de las Fuerzas Armadas de los Estados Unidos tendrá derecho a que
-se le conceda hasta un máximo de treinta (30) días de licencia con sueldo cada año cuando
-estuvieren prestando servicio militar, como parte de entrenamiento o para que asista a los
-campamentos y ejercicios que le sean requeridos.
+derecho a que se le conceda hasta un máximo de treinta (30) días de licencia con sueldo
+cada año cuando estuvieren prestando servicio militar, como parte de entrenamiento o
+para que asista a los campamentos y ejercicios que le sean requeridos.
 
 Todo funcionario y empleado del Gobierno de Puerto Rico o sus subdivisiones
-políticas, agencias y corporaciones públicas, que sea miembro de las Fuerzas Militares de
-Puerto Rico y que sea llamado por el Gobernador de Puerto Rico al Servicio Militar Activo
-Estatal por cualquier situación de emergencia, desastre natural o situaciones provocadas por el
-hombre, tendrá derecho a licencia militar con paga durante el primer mes de cada periodo de
-activación. De extenderse el periodo de activación por un término mayor de treinta (30) días
-se concederá licencia militar sin paga por todo el periodo en que permanezca activo. Así
-también conservará, durante el periodo de activación, todos los beneficios marginales que
-habían sido concedidos por el patrono y que estuviere disfrutando al momento de la activación.
-Estos beneficios se retendrán bajo los mismos términos y condiciones existentes, previas a
-dicha activación.
-k. licencia para vacunar a sus hijos - Se concede hasta un máximo de dos (2) horas a todo(a)
-empleado(a) que así lo solicite, para vacunar a sus hijos(as) en una institución gubernamental
-o privada, cada vez que sea necesaria la vacunación, según se indica en la tarjeta de
-inmunización del (de la) hijo(a). El (la) empleado(a) debe presentar una certificación del lugar,
-fecha y hora en que sus hijos(as) fueron vacunados, con el fin de justificar el tiempo utilizado,
-según se establece para este tipo de licencia. De lo contrario, el tiempo utilizado se cargará a
-tiempo compensatorio, licencia de vacaciones o se descontará del sueldo.
-l. Nada de lo dispuesto en esta Ley afectará los derechos del Federal and Medical Leave Act
-(FMLA) de los empleados públicos que por ley federal estén cobijados por sus disposiciones
-en la actualidad.
+políticas, agencias y corporaciones públicas, que sea miembro de las Fuerzas Militares
+de Puerto Rico y que sea llamado por el Gobernador de Puerto Rico al Servicio Militar
+Activo Estatal por cualquier situación de emergencia, desastre natural o situaciones
+provocadas por el hombre, tendrá derecho a licencia militar con paga durante el primer
+mes de cada periodo de activación. De extenderse el periodo de activación por un
+término mayor de treinta (30) días se concederá licencia militar sin paga por todo el
+periodo en que permanezca activo. Así también conservará, durante el periodo de
+activación, todos los beneficios marginales que habían sido concedidos por el patrono
+y que estuviere disfrutando al momento de la activación. Estos beneficios se retendrán
+bajo los mismos términos y condiciones existentes, previas a dicha activación.
+k. licencia para vacunar a sus hijos - Se concede hasta un máximo de dos (2) horas a
+todo(a) empleado(a) que así lo solicite, para vacunar a sus hijos(as) en una institución
+gubernamental o privada, cada vez que sea necesaria la vacunación, según se indica en
+la tarjeta de inmunización del (de la) hijo(a). El (la) empleado(a) debe presentar una
+certificación del lugar, fecha y hora en que sus hijos(as) fueron vacunados, con el fin
+de justificar el tiempo utilizado, según se establece para este tipo de licencia. De lo
+contrario, el tiempo utilizado se cargará a tiempo compensatorio, licencia de vacaciones
+o se descontará del sueldo.
+l. Nada de lo dispuesto en esta Ley afectará los derechos del Federal and Medical Leave
+Act (FMLA) de los empleados públicos que por ley federal estén cobijados por sus
+disposiciones en la actualidad.
 
 Artículo 2.05. — Días Feriados. (3 L.P.R.A. § 9475)
 
@@ -1800,27 +1869,29 @@ públicos:
 1. Día de Año Nuevo, que se celebrará el 1 de enero.
 2. Día de Reyes, que se celebrará el 6 de enero.
 3. Natalicio de Martin Luther King, Jr., que se celebrará el tercer lunes de enero.
+4. Día de Jorge Washington, Día de los Presidentes y el Día de las Mujeres y Hombres
 
-4. Día de Jorge Washington, Día de los Presidentes y el Día de las Mujeres y
-Hombres Próceres de Puerto Rico, en honor a la vida y obra de: Teniente Augusto
-Rodríguez, Eugenio María de Hostos, José de Diego, Luis Muñoz Rivera, José Celso
-Barbosa, Ramón Emeterio Betances, Román Baldorioty de Castro, Luis Muñoz Marín,
-Ernesto Ramos Antonini, Luis A. Ferré Aguayo, Lola Rodríguez de Tió, Nilita Vientós
-Gastón, Julia de Burgos, Mariana Bracetti, Ana Roqué de Duprey, Luisa Capetillo,
-María Luisa Arcelay, Sor Isolina Ferré, Felisa Rincón de Gautier, María Libertad
-Gómez, Roberto Clemente Walker y Rafael Hernández Colón, que se celebrará el tercer
-lunes de febrero.
+Próceres de Puerto Rico, en honor a la vida y obra de: Teniente Augusto Rodríguez,
+Eugenio María de Hostos, José de Diego, Luis Muñoz Rivera, José Celso Barbosa,
+Ramón Emeterio Betances, Román Baldorioty de Castro, Luis Muñoz Marín, Ernesto
+Ramos Antonini, Luis A. Ferré Aguayo, Lola Rodríguez de Tió, Nilita Vientós Gastón,
+Julia de Burgos, Mariana Bracetti, Ana Roqué de Duprey, Luisa Capetillo, María Luisa
+Arcelay, Sor Isolina Ferré, Felisa Rincón de Gautier, María Libertad Gómez, Roberto
+Clemente Walker y Rafael Hernández Colón, que se celebrará el tercer lunes de febrero.
 5. Día de la Ciudadanía Americana, que se celebrará el 2 de marzo.
+
 6. Día de Abolición de la Esclavitud, que se celebrará el 22 de marzo.
 7. Viernes Santo, cuya celebración es en fechas movibles.
 8. Día de la Conmemoración de los Muertos en la Guerra (Memorial Day) que se
+
 celebrará el último lunes de mayo.
 9. Día de la Independencia de los Estados Unidos, que se celebrará el 4 de julio.
 10. Día de la Constitución de Puerto Rico, que se celebrará el 25 de julio.
 11. Día de José Celso Barbosa, que se celebrará el 27 de julio.
 12. Día del Trabajo, que se celebrará el primer lunes de septiembre.
-13. Día de la Raza (Descubrimiento de América), que se celebrará el segundo lunes
-de octubre.
+13. Día de la Raza (Descubrimiento de América), que se celebrará el segundo lunes de
+
+octubre.
 14. Día del Veterano, que se celebrará el 11 de noviembre.
 15. Día de la Puertorriqueñidad, que se celebrará el 19 de noviembre.
 16. Día de Acción de Gracias, que se celebrará el cuarto jueves de noviembre.
@@ -1845,7 +1916,6 @@ a los ahorros proyectados en el Plan Fiscal, la diferencia se logrará mediante 
 igualar las aportaciones del Gobierno al plan médico. Solo entonces, a partir del 1 de julio de 2018,
 todo funcionario o empleado público, unionado o no unionado, que trabaje para alguna
 Corporación Pública, excluyendo a la Universidad de Puerto Rico, tendrá derecho a una aportación
-
 patronal que será determinada por el Comité de Cumplimiento con el Plan Fiscal utilizando como
 base las métricas establecidas en el Plan Fiscal, pero que nunca será menor de la aportación
 patronal mínima de cien dólares ($100) establecida por Ley para los empleados del Gobierno
@@ -1855,6 +1925,7 @@ privadas o bajo cubierta pública para la elección del empleado en el Gobierno 
 médico requerirá que AAFAF ofrezca una cubierta de plan médico más económica a esos
 empleados públicos. No obstante, todo empleado de corporación pública o dependiente que
 actualmente se encuentre inscrito en el plan médico y que padezca de una enfermedad catastrófica,
+
 crónica o terminal prexistente mantendrá la aportación patronal vigente para su seguro médico
 de manera inalterada, durante todo el tiempo que permanezca vinculado en el servicio público.
 
@@ -1873,43 +1944,43 @@ bonificaciones a los efectos de esta Ley.
 Artículo 2.09. — Remuneración del Trabajo en Exceso a la Jornada Regular: (3 L.P.R.A. §
 9479)
 
-1. El programa de trabajo de cada agencia o instrumentalidad pública se formulará de tal
-manera que se reduzca al mínimo la necesidad de trabajo en exceso de jornada regular establecida
-en la agencia o instrumentalidad pública para los empleados. No obstante, por razón de la
+1. El programa de trabajo de cada agencia o instrumentalidad pública se formulará de tal manera
+que se reduzca al mínimo la necesidad de trabajo en exceso de jornada regular establecida en
+la agencia o instrumentalidad pública para los empleados. No obstante, por razón de la
 naturaleza especial de los servicios a prestarse, la necesidad de los servicios para proteger y
 preservar la vida y propiedad de los ciudadanos, por cualquier situación de emergencia, por
 eventos de fuerza mayor, disturbios atmosféricos, situaciones imprevistas o de mantenimiento
 necesarias para dar continuidad a un servicio esencial, se podrá requerir a los empleados que
-presten servicios en exceso de su jornada de trabajo, diaria o semanal, o en cualquier día en que se
-suspendan los servicios sin cargo a licencia por el Gobernador. En estos casos, deberá mediar una
-autorización previa del supervisor del empleado, la cual deberá ser aprobada por la autoridad
-nominadora o por aquel funcionario en quien éste delegue. Los supervisores deberán tomar
-medidas para que cuando un empleado permanezca trabajando sea siempre a virtud de una
-autorización expresa.
+presten servicios en exceso de su jornada de trabajo, diaria o semanal, o en cualquier día en
+que se suspendan los servicios sin cargo a licencia por el Gobernador. En estos casos, deberá
+mediar una autorización previa del supervisor del empleado, la cual deberá ser aprobada por
+la autoridad nominadora o por aquel funcionario en quien éste delegue. Los supervisores
+deberán tomar medidas para que cuando un empleado permanezca trabajando sea siempre a
+virtud de una autorización expresa.
 
-2. Los empleados tendrán derecho a recibir tiempo compensatorio, a razón de tiempo y
-medio, por los servicios prestados en exceso de su jornada regular, diaria o semanal, hora de tomar
-alimentos y por los servicios prestados en los días feriados, en los días de descanso, o en los días
-en que se suspendan los servicios sin cargo a licencia por el Gobernador. El tiempo compensatorio
+2. Los empleados tendrán derecho a recibir tiempo compensatorio, a razón de tiempo y medio,
+por los servicios prestados en exceso de su jornada regular, diaria o semanal, hora de tomar
+alimentos y por los servicios prestados en los días feriados, en los días de descanso, o en los
+días en que se suspendan los servicios sin cargo a licencia por el Gobernador. El tiempo
+compensatorio deberá ser disfrutado por el empleado dentro del período de seis (6) meses a
+partir de la fecha en que haya realizado el trabajo extra. Si por necesidad del servicio esto no
+fuera posible, se le podrá acumular el tiempo compensatorio hasta un máximo de doscientas
+cuarenta (240) horas. En los casos de empleados que ejerzan funciones de seguridad pública,
+respuestas a emergencia o actividades de temporadas, según estos términos se definen en la
+“Ley Federal de Normas Razonables del Trabajo”, salvo por lo dispuesto en el Artículo 10 de
+la Ley 53-1996 y el Artículo 2.09 de la Ley 20-2017, se podrán acumular hasta cuatrocientas
+ochenta (480) horas. La compensación de tiempo extra en tiempo compensatorio no procede
+para las horas que el empleado acumule en exceso de los límites mencionados. No obstante,
 
-deberá ser disfrutado por el empleado dentro del período de seis (6) meses a partir de la fecha en
-que haya realizado el trabajo extra. Si por necesidad del servicio esto no fuera posible, se le podrá
-acumular el tiempo compensatorio hasta un máximo de doscientas cuarenta (240) horas. En los
-casos de empleados que ejerzan funciones de seguridad pública, respuestas a emergencia o
-actividades de temporadas, según estos términos se definen en la “Ley Federal de Normas
-Razonables del Trabajo”, salvo por lo dispuesto en el Artículo 10 de la Ley 53-1996 y el Artículo
-2.09 de la Ley 20-2017, se podrán acumular hasta cuatrocientas ochenta (480) horas. La
-compensación de tiempo extra en tiempo compensatorio no procede para las horas que el empleado
-acumule en exceso de los límites mencionados. No obstante, en el caso de los policías, según
-dispone el Artículo 2.09 de la Ley 20-2017, a estos se les pagará a tiempo y medio y tendrán la
-opción de escoger la paga de estas horas sin tener que acumularla como tiempo compensatorio y
-dicho pago por horas extras no estará incluido en el ingreso bruto y no tributará. Esto no aplicará
-a los empleados de las corporaciones públicas quienes tendrán derecho al pago de horas extras a
-razón de tiempo y medio desde la primera hora acumulada al tiempo establecido en esta Ley, salvo
-el convenio colectivo aplicable disponga para la acumulación de tiempo compensatorio.
-
-3. Está excluido de las disposiciones del apartado (2) precedente cualquier empleado que
-realice funciones de naturaleza administrativa, ejecutiva o profesional, conforme estos términos se
+en el caso de los policías, según dispone el Artículo 2.09 de la Ley 20-2017, a estos se les
+pagará a tiempo y medio y tendrán la opción de escoger la paga de estas horas sin tener que
+acumularla como tiempo compensatorio y dicho pago por horas extras no estará incluido en el
+ingreso bruto y no tributará. Esto no aplicará a los empleados de las corporaciones públicas
+quienes tendrán derecho al pago de horas extras a razón de tiempo y medio desde la primera
+hora acumulada al tiempo establecido en esta Ley, salvo el convenio colectivo aplicable
+disponga para la acumulación de tiempo compensatorio.
+3. Está excluido de las disposiciones del apartado (2) precedente cualquier empleado que realice
+funciones de naturaleza administrativa, ejecutiva o profesional, conforme estos términos se
 definen en la “Ley Federal de Normas Razonables del Trabajo”.
 
 Artículo 2.10. — Liquidación de días en exceso de vacaciones y licencia por enfermedad:
@@ -1939,7 +2010,6 @@ solamente tendrá derecho al pago de una liquidación final de los días que ten
 concepto de licencia de vacaciones al momento del cese de servicios, lo cual nunca podrá ser
 mayor de sesenta (60) días. El empleado podrá autorizar para que se destine dicho balance y/o
 exceso preexistente a la aprobación de esta Ley a su Sistema de Retiro para que cotice como tiempo
-
 trabajado. En el caso de los empleados participantes del Sistema de Retiro para Maestros, estos
 podrán autorizar que se le destine el balance y/o exceso preexistente de la licencia por enfermedad
 a su Sistema de Retiro para que cotice como tiempo trabajado, luego de haber utilizado la totalidad
@@ -1984,7 +2054,6 @@ un convenio colectivo, acuerdo, acuerdo suplementario, reglamento, orden adminis
 circular y/o carta contractual, en las disposiciones en que otorgue a los funcionarios o empleados
 públicos unionados o no unionados del Gobierno, incluyendo a todo empleado unionado o no
 unionado de las Corporaciones Públicas del Gobierno de Puerto Rico, mayores beneficios
-
 marginales a los autorizados en la presente Ley. La adopción de cualquier medida autorizada para
 cumplir con lo anterior por cualquier agencia o corporación pública del Gobierno de Puerto Rico
 no constituirá una violación a los convenios colectivos existentes. Tampoco constituirá una
@@ -1995,23 +2064,30 @@ Artículo 2.20. — Relación con otras leyes. (3 L.P.R.A. § 9483)
 Se mantienen en pleno vigor las siguientes leyes en relación a las disposiciones que no entren
 en conflicto con la presente Ley:
 a. Ley 62 de 23 de junio de 1969, según enmendada, conocida como “Código Militar de Puerto
+
 Rico”.
 b. Ley 122-1996, según enmendada, conocida como “Ley de comparecencia de empleados como
+
 testigos en casos criminales” [sic].
 c. Ley 44-1996, según enmendada, conocida como “Ley de Cesión de Licencias por Vacaciones”.
 d. Ley 203-2007, según enmendada, conocida como “Carta de Derechos del Veterano
+
 Puertorriqueño del Siglo XXI”.
 e. Ley 58-1994, según enmendada, conocida como “Ley de Licencia Voluntaria de Servicios de
+
 Emergencias”.
 f. Ley 122 del 12 de julio de 1986, según enmendada, conocida como “Ley de comparecencia de
+
 empleados como testigos en casos criminales”.
 g. Ley 281-2003, según enmendada, conocida como “Ley para la Administración del Servicio de
+
 Jurado de Puerto Rico”.
 h. Ley 24-2002, según enmendada.
 i. Ley 49 de 27 de junio de 1987, según enmendada.
 j. Ley 134-1998, según enmendada.
 k. Ley 154-2000, según enmendada.
 l. En lo relativo a los Municipios, continúa en pleno vigor y sin menoscabo alguno las
+
 disposiciones de la Ley 81-1991, según enmendada, conocida como “Ley de Municipios
 Autónomos de Puerto Rico”. Las disposiciones de la presente Ley le aplicarán a cualquier
 Municipio que así lo determine al aprobar una Ordenanza Municipal a esos efectos.
@@ -2070,7 +2146,6 @@ métricas del Plan Fiscal certificado por la Junta de Supervisión Fiscal.
 
 Esta Ley tendrá supremacía sobre cualquier ley que establezca cualquier cargo, derecho, tarifa,
 arancel, honorario, prima o cualquier ingreso de similar naturaleza y se le autoriza al comité a
-
 revisar, aumentar o disminuir la cuantía aun cuando la misma esté dispuesta en Ley. El comité
 tendrá facultad de revisar, aumentar o disminuir estos ingresos sin sujeción a las disposiciones de
 cualquier Ley, reglamento u orden administrativa que establezca una cuantía particular a estos
@@ -2078,6 +2153,7 @@ ingresos.
 
 Cualquier disposición de ley, reglamento, orden administrativa, resolución corporativa, o
 cualquier otro documento de similar naturaleza, que restrinja o reduzca los fondos que puedan ser
+
 transferidos por una corporación pública, agencia o instrumentalidad del Gobierno de Puerto Rico
 al Fondo General según dispuesto en este Capítulo queda suspendida.
 
@@ -2136,17 +2212,19 @@ Artículo 5.02. — Definiciones. (3 L.P.R.A. § 9501)
 
 Para fines de este Capítulo las siguientes palabras tendrán los siguientes significados:
 A. Bienes Inmuebles – Aquellos que no pueden moverse por sí mismos ni ser trasladados de un
+
 lugar a otro como la tierra, los edificios, etcétera; así como todos los que estén unidos a un
-inmueble de una manera fija, de suerte que no pueda separarse de éste sin quebrantamiento de la
-materia o deterioro del objeto; y que pertenezcan a las agencias, dependencias, instrumentalidades
-y corporaciones públicas de la Rama Ejecutiva del Gobierno de Puerto Rico.
+inmueble de una manera fija, de suerte que no pueda separarse de éste sin quebrantamiento de
+la materia o deterioro del objeto; y que pertenezcan a las agencias, dependencias,
+instrumentalidades y corporaciones públicas de la Rama Ejecutiva del Gobierno de Puerto
+Rico.
 B. Comité – Se refiere al Comité de Evaluación y Disposición de Propiedades Inmuebles.
 C. Disposición – Proceso mediante el cual, el Gobierno de Puerto Rico cede el título de propiedad,
 posesión, uso o disfrute de bienes inmuebles para su mejor utilización.
 D. Subasta Pública a Viva Voz – Proceso donde se reúnen físicamente varios licitadores en un
-lugar y hora previamente acordada a hacer oferta directa por determinada bien inmueble anunciada
-previa a la subasta. La oferta se hace a viva voz, donde los restantes licitadores escuchan y conocen
-las ofertas.
+lugar y hora previamente acordada a hacer oferta directa por determinada bien inmueble
+anunciada previa a la subasta. La oferta se hace a viva voz, donde los restantes licitadores
+escuchan y conocen las ofertas.
 E. Subasta Pública en Sobre Sellado – Proceso de subasta donde los licitadores hacen su oferta
 secreta en un sobre sellado, cuyo procedimiento se establecerá por reglamento.
 F. Venta Directa – Proceso para disponer de una propiedad con una parte que ha cumplido con
@@ -2160,6 +2238,7 @@ todas las facultades necesarias, que no sean contrarias a esta o cualquier otra 
 disposición de bienes inmuebles de la Rama Ejecutiva del Gobierno de Puerto Rico.
 
 El Comité estará compuesto por los siguientes funcionarios públicos:
+
 a. El Director Ejecutivo de la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico
 (AAFAF).
 
@@ -2189,24 +2268,28 @@ Artículo 5.05. — Facultades del Comité. (3 L.P.R.A. § 9504)
 
 El Comité tendrá las siguientes facultades:
 a. Aprobar las reglas, reglamentos, cartas circulares y normas que sean necesarias para el
+
 ejercicio de sus funciones y deberes.
 b. Adoptar un sello oficial y alterar el mismo a su conveniencia.
 c. Demandar y ser demandado bajo su propio nombre.
 d. Negociar, otorgar contratos, tramitar la disposición de propiedad inmueble de la Rama
+
 Ejecutiva del Gobierno de Puerto Rico y todos aquellos otros instrumentos y acuerdos con
-cualquier persona natural o jurídica necesarios o convenientes para ejercer los poderes y funciones
-conferidas en esta Ley.
+cualquier persona natural o jurídica necesarios o convenientes para ejercer los poderes y
+funciones conferidas en esta Ley.
 e. Entablar cualquier acción judicial para proteger o poner en vigor la política pública establecida
 en esta Ley.
 f. Nombrar aquellos oficiales, agentes y empleados que sean necesarios para el adecuado
 cumplimiento de los fines y propósitos para los cuales se ha creado y para fijar sus poderes,
-facultades y deberes y los términos y condiciones de trabajo que establece esta Ley. Disponiéndose
-que los nombramientos deberán realizarse de conformidad con lo dispuesto en la Ley 8-2017.
+facultades y deberes y los términos y condiciones de trabajo que establece esta Ley.
+Disponiéndose que los nombramientos deberán realizarse de conformidad con lo dispuesto en
+la Ley 8-2017.
 g. Contratar para llevar a cabo las subastas públicas a viva voz, conforme a las disposiciones de
 este Capítulo y los reglamentos a esos fines.
+
 h. Crear fideicomisos de inversión en bienes raíces de naturaleza similar a los fideicomisos
-definidos en la Sección 1082.01(a) de la Ley 1-2011, según enmendada, conocida como “Código
-de Rentas Internas para un Nuevo Puerto Rico”.
+definidos en la Sección 1082.01(a) de la Ley 1-2011, según enmendada, conocida como
+“Código de Rentas Internas para un Nuevo Puerto Rico”.
 
 i. Aportar bienes inmuebles a cualquier fideicomiso de inversión en bienes raíces creado a tenor
 con el Artículo 5.05 (h) de esta Ley. La empresa que aporte conforme a este inciso el Gobierno
@@ -2217,27 +2300,28 @@ Artículo 5.06. — Deberes y Obligaciones del Comité. (3 L.P.R.A. § 9505)
 Con el fin de ejecutar la política pública aquí establecida, el Comité tendrá los siguientes
 deberes:
 a. Deberá establecer mediante reglamento un procedimiento uniforme, eficiente y efectivo para
+
 la disposición y transferencias de los bienes inmuebles de la Rama Ejecutiva del Gobierno de
 Puerto Rico, ya sea mediante subasta pública a viva voz, subasta pública en sobre sellado o
-mediante venta directa. Dicho procedimiento deberá proveer un sistema justo de competencia que
-garantice el interés público. El Comité deberá disponer claramente cuándo se podrá hacer una
-venta directa.
+mediante venta directa. Dicho procedimiento deberá proveer un sistema justo de competencia
+que garantice el interés público. El Comité deberá disponer claramente cuándo se podrá hacer
+una venta directa.
 b. Deberá coordinar, junto con la Junta Revisora de Propiedad Inmueble creada en virtud de la
-Ley 235-2014, la preparación y/o actualización de un inventario oficial de todas las propiedades
-inmuebles de todas las agencias, dependencias, instrumentalidades, y corporaciones públicas de la
-Rama Ejecutiva del Gobierno de Puerto Rico, excluyendo las propiedades de la Universidad de
-Puerto Rico.
+Ley 235-2014, la preparación y/o actualización de un inventario oficial de todas las
+propiedades inmuebles de todas las agencias, dependencias, instrumentalidades, y
+corporaciones públicas de la Rama Ejecutiva del Gobierno de Puerto Rico, excluyendo las
+propiedades de la Universidad de Puerto Rico.
 c. Deberá obtener por parte de la Junta Revisora de Propiedad Inmueble, una certificación en la
 que se incluyan todas las propiedades inmuebles que están disponibles para su disposición por
-razón de no ser necesitadas para ser habilitadas por alguna agencia, dependencia, instrumentalidad
-o corporación pública de la Rama Ejecutiva del Gobierno de Puerto Rico.
+razón de no ser necesitadas para ser habilitadas por alguna agencia, dependencia,
+instrumentalidad o corporación pública de la Rama Ejecutiva del Gobierno de Puerto Rico.
 d. Deberá evaluar toda solicitud de compraventa, arrendamiento, u otra forma de traspaso de
-posesión, de propiedad inmueble que le sea sometida por cualquier persona natural o jurídica, con
-o sin fines de lucro, incluyendo municipios, y asegurarse que cumpla con esta Ley y todas las
-normas y reglamentos que sean aprobados por el Comité.
+posesión, de propiedad inmueble que le sea sometida por cualquier persona natural o jurídica,
+con o sin fines de lucro, incluyendo municipios, y asegurarse que cumpla con esta Ley y todas
+las normas y reglamentos que sean aprobados por el Comité.
 e. Realizar cualquier tipo de estudio, inspección, análisis, u otra gestión sobre las propiedades
-inmuebles, incluyendo el asegurarse que estén debidamente inscritas en el Registro de la Propiedad
-y que tengan el título y cualquier otro requerimiento exigido por ley al corriente.
+inmuebles, incluyendo el asegurarse que estén debidamente inscritas en el Registro de la
+Propiedad y que tengan el título y cualquier otro requerimiento exigido por ley al corriente.
 f. Tasar los bienes inmuebles objeto de disposición. Para ello podrá requerir y utilizar el personal
 necesario, utilizando el mecanismo establecido en la Ley 8-2017.
 
@@ -2401,32 +2485,32 @@ aprobación.
 
 TABLA DE CONTENIDO
 
-Exposición de Motivos
+Exposición de Motivos…………………………………………………………………………
 
 CAPÍTULO 1. — DISPOSICIONES INICIALES
 
-Artículo 1.01. — Título.
-Artículo 1.02. — Primacía de esta Ley
-Artículo 1.03. — Terminación de las medidas fiscales
+Artículo 1.01. — Título………………………………………………………………………
+Artículo 1.02. — Primacía de esta Ley………………………………………………………
+Artículo 1.03. — Terminación de las medidas fiscales………………………………………
 
 CAPÍTULO 2. — BENEFICIOS MARGINALES DE LOS FUNCIONARIOS O EMPLEADOS
 PÚBLICOS DEL GOBIERNO DE PUERTO RICO
 
-Artículo 2.01. — Aplicabilidad
-Artículo 2.02. — Municipios
-Artículo 2.03. — Declaración de Política Pública
-Artículo 2.04. — Beneficios Marginales
-Artículo 2.05. — Días Feriados.
-Artículo 2.06. — Centros de Cuidado Diurno:
-Artículo 2.07. — Aportación patronal uniforme para plan médico para los empleados de las corporaciones
+Artículo 2.01. — Aplicabilidad………………………………………………………………
+Artículo 2.02. — Municipios…………………………………………………………………
+Artículo 2.03. — Declaración de Política Pública……………………………………………
+Artículo 2.04. — Beneficios Marginales…………………………………………………….
+Artículo 2.05. — Días Feriados………………………………………………………………
+Artículo 2.06. — Centros de Cuidado Diurno:………………………………………………
+Artículo 2.07. — Aportación patronal uniforme para plan médico para los empleados
 
-públicas:
-Artículo 2.08. — Bonificaciones.
-Artículo 2.09. — Remuneración del Trabajo en Exceso a la Jornada Regular:
+de las corporaciones públicas: …………………………………………….
+Artículo 2.08. — Bonificaciones……………………………………………………………..
+Artículo 2.09. — Remuneración del Trabajo en Exceso a la Jornada Regular:………………
 Artículo 2.10. — Liquidación de días en exceso de vacaciones y licencia por enfermedad:
-Artículo 2.11. — Liquidación final de licencia de vacaciones acumulada en caso de desvinculación del
+Artículo 2.11. — Liquidación final de licencia de vacaciones acumulada en caso de
 
-empleado del servicio público:
+desvinculación del empleado del servicio público:………………………..
 Artículo 2.11(a). — [Enmienda la Ley Núm. 125 de 10 de junio de 1967, según enmendada]
 Artículo 2.12. — [Enmienda la Ley 8–2017]
 Artículo 2.13. — [Enmienda la Ley 8–2017]
@@ -2434,10 +2518,10 @@ Artículo 2.14. — [Enmienda la Ley 8–2017]
 Artículo 2.15. — [Enmienda la Ley 8–2017]
 Artículo 2.16. — [Enmienda la Ley 8–2017]
 Artículo 2.17. — [Enmienda la Ley 8–2017]
-Artículo 2.18. —
-Artículo 2.19. — Nulidad
-Artículo 2.20. — Relación con otras leyes
-Artículo 2.21. — Derogación. [Deroga la Ley 89-2016]
+Artículo 2.18. — ……………………………………………………………………………
+Artículo 2.19. — Nulidad……………………………………………………………………
+Artículo 2.20. — Relación con otras leyes…………………………………………………..
+Artículo 2.21. — Derogación. [Deroga la Ley 89-2016]……………………………………
 
 CAPÍTULO 3. — ASOCIACIÓN DE SUSCRIPCIÓN CONJUNTA DEL SEGURO DE
 RESPONSABILIDAD OBLIGATORIO
@@ -2451,22 +2535,22 @@ INSTRUMENTALIDADES AL FONDO GENERAL; CREACIÓN DEL COMITÉ Y AJUSTES DE
 
 CARGOS, DERECHOS Y TARIFAS.
 
-Artículo 4.01. — Transferencia de Sobrantes
-Artículo 4.02. — Comité
-Artículo 4.03. — Exclusiones
-Artículo 4.04. — Cláusula de Cumplimiento
+Artículo 4.01. — Transferencia de Sobrantes……………………………………………………..
+Artículo 4.02. — Comité…………………………………………………………………………..
+Artículo 4.03. — Exclusiones……………………………………………………………………..
+Artículo 4.04. — Cláusula de Cumplimiento……………………………………………………..
 
 CAPÍTULO 5. — DISPOSICIÓN DE BIENES INMUEBLES DEL GOBIERNO.
 
-Artículo 5.01. — Política Pública.
-Artículo 5.02. — Definiciones.
-Artículo 5.03. — Comité de Evaluación y Disposición de Bienes Inmuebles.
-Artículo 5.04. — Director Ejecutivo.
-Artículo 5.05. — Facultades del Comité.
-Artículo 5.06. — Deberes y Obligaciones del Comité.
-Artículo 5.07. — Disposición de Bienes Inmuebles.
-Artículo 5.08. — Conflicto de Interés.
-Artículo 5.09. — Cláusula de Salvedad.
+Artículo 5.01. — Política Pública………………………………………………………………….
+Artículo 5.02. — Definiciones……………………………………………………………………..
+Artículo 5.03. — Comité de Evaluación y Disposición de Bienes Inmuebles…………………….
+Artículo 5.04. — Director Ejecutivo……………………………………………………………….
+Artículo 5.05. — Facultades del Comité…………………………………………………………..
+Artículo 5.06. — Deberes y Obligaciones del Comité……………………………………………..
+Artículo 5.07. — Disposición de Bienes Inmuebles. ………………………………………………
+Artículo 5.08. — Conflicto de Interés………………………………………………………………
+Artículo 5.09. — Cláusula de Salvedad…………………………………………………………….
 
 CAPÍTULO 6. — LEY DE CONTABILIDAD DEL GOBIERNO DE PUERTO RICO.
 
@@ -2494,15 +2578,17 @@ Artículo 8.09. — [Enmienda la Ley 1-2011, según enmendada]
 Artículo 8.10. — Disposiciones transitorias
 
 CAPÍTULO 9. — FONDO DE EMERGENCIA
-Artículo 9.01. — [Enmienda la Ley Núm. 91 de 21 de julio de 1966, según enmendada,
+
+Artículo 9.01. — [ Enmienda la Ley Núm. 91 de 21 de julio de 1966, según enmendada,
 
 CAPÍTULO 10. — DISPOSICIONES FINALES
-Artículo 10.01. — Inmunidad en cuanto a pleitos y foros.
-Artículo 10.02. — Normas de Interpretación.
-Artículo 10.03. — Incompatibilidad.
-Artículo 10.04. — Supremacía.
-Artículo 10.05. — Separabilidad
-Artículo 10.06. — Vigencia
+
+Artículo 10.01. — Inmunidad en cuanto a pleitos y foros……………………………………..
+Artículo 10.02. — Normas de Interpretación…………………………………………………..
+Artículo 10.03. — Incompatibilidad. …………………………………………………………..
+Artículo 10.04. — Supremacía. ………………………………………………………………..
+Artículo 10.05. — Separabilidad……………………………………………………………….
+Artículo 10.06. — Vigencia…………………………………………………………………….
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley de Cumplimiento con el Plan Fiscal”,
 se incluye aquí para la facilidad de los usuarios de este documento.
