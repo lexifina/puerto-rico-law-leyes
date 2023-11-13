@@ -19,7 +19,10 @@ Ley Núm. 230 de 17 de Octubre de 2018
 Ley Núm. 176 de 16 de Diciembre de 2019
 
 Ley Núm. 36 de 9 de Abril de 2020
-Ley Núm. 95 de 31 de Octubre de 2022)
+Ley Núm. 95 de 31 de Octubre de 2022
+Ley Núm. 103 de 8 de Noviembre de 2022
+Ley Núm. 119 de 23 de Diciembre de 2022
+Ley Núm. 129 de 13 de Noviembre de 2023)
 
 Para adoptar la “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”, y a su vez instituir al Gobierno como Empleador Único y
@@ -45,6 +48,7 @@ El 3 de agosto de 2004, se aprueba la Ley Núm. 184, según enmendada, conocida 
 Asociado de Puerto Rico”, con el propósito de reformar el Sistema de Administración de Recursos
 Humanos en el Gobierno de Puerto Rico. A través de los años y al convertir las agencias en
 administradores individuales, hemos visto un crecimiento desproporcional del aparato
+
 gubernamental, descentralización, burocracia excesiva y duplicidad en los servicios que ofrecen
 las agencias al Pueblo de Puerto Rico, lo que eleva el gasto gubernamental y hace cada vez más
 difícil la obtención de los servicios públicos por parte de la ciudadanía.
@@ -59,9 +63,9 @@ movilidad, se puede garantizar el ofrecimiento de servicios a nuestros ciudadano
 conlleve despidos de empleados públicos.
 
 Esta Asamblea Legislativa reconoce los esfuerzos realizados para estructurar y atemperar el
-sistema de administración pública. No obstante, la realidad de los tiempos y la crisis fiscal que
-hoy atraviesa Puerto Rico requiere de nuestro más amplio sentido de responsabilidad. Luego de
-un análisis exhaustivo de diversos escritos y estudios realizados por especialistas en el tema de
+sistema de administración pública. No obstante, la realidad de los tiempos y la crisis fiscal que hoy
+atraviesa Puerto Rico requiere de nuestro más amplio sentido de responsabilidad. Luego de un
+análisis exhaustivo de diversos escritos y estudios realizados por especialistas en el tema de
 Administración de los Recursos Humanos dentro del Gobierno de Puerto Rico y estudiado las
 mejores prácticas en otras jurisdicciones, entendemos que ha llegado el momento de enmarcar el
 Sistema de Administración de los Recursos Humanos dentro de la realidad histórica y fiscal del
@@ -95,10 +99,10 @@ mejor utilización de los recursos humanos donde exista una necesidad apremiante
 movilidad, sin que el empleado tenga que renunciar al puesto que ocupa y comenzar de nuevo en
 otra jurisdicción gubernamental en principio y eventualmente hasta en otras jurisdicciones no
 gubernamentales. Es necesario fomentar la movilidad para la continuidad de los servicios públicos
+
 que los distintos componentes gubernamentales y no gubernamentales puedan ofrecer y que el
 reclutamiento interno para cumplir con las plazas vacantes sea la prioridad. Queremos garantizar
 la continuidad de los empleos de cada servidor público en el servicio de carrera. Mediante la
-
 movilidad se pretende reforzar el entendimiento de lo que significa el equilibrio entre la fuerza
 laboral y la prestación de servicios públicos.
 
@@ -121,8 +125,8 @@ sus servicios, inclusive se ha considerado la posibilidad de cerrar recintos. An
 establecerán alianzas con la Universidad de Puerto Rico (UPR) y otras universidades para brindar
 oportunidades de crecimiento académico y técnico a nuestros servidores. De esta forma, el
 Gobierno se podrá ahorrar millones de dólares que se utilizan actualmente en capacitación de
-empleados, podrá allegar parte de los mismos y fondos federales para la institución universitaria
-y a su vez se logra maximizar los esfuerzos de profesionalización de nuestros empleados de manera
+empleados, podrá allegar parte de los mismos y fondos federales para la institución universitaria y
+a su vez se logra maximizar los esfuerzos de profesionalización de nuestros empleados de manera
 permanente.
 
 Por otro lado, según datos provistos por el Departamento del Tesoro, Puerto Rico sufre una
@@ -143,10 +147,13 @@ millones e incluye 18 emisores distintos los cuales están en precario estado fi
 de la deuda asciende a un promedio de $3,500 millones y consume más de una cuarta parte de las
 fuentes de ingresos. Los sistemas de retiro están prácticamente insolventes con una deuda de
 $50,000 millones de dólares. La anterior se agrava por la reducción poblacional ocasionada por la
+
 ola migratoria que comenzó en el 2006 y que se convierte en uno de los retos para encaminarnos
+
 hacia la recuperación.
 
 Ante este tétrico cuadro, es hora de dejar atrás la filosofía del “me vale”, enrollarnos las mangas
+
 y trabajar arduamente por el bienestar de Puerto Rico. Nos corresponde construir un nuevo Puerto
 
 Rico e implementar una administración y política pública que deje de improvisar y administrar las
@@ -228,15 +235,10 @@ la Isla. Específicamente en las páginas 79 a la 81 nos comprometimos con estab
 como Empleador Único.
 
 Cumpliendo dicho compromiso y los requerimientos de la JSF, la presente Ley tiene como
-
 propósito reformar, transformar y hacer más eficiente el Gobierno para mejorar la calidad de los
-
 servicios esenciales que se proveen, a un costo mucho menor. Esta legislación atiende y faculta al
-
 Gobierno para la adopción de criterios no tradicionales en la prestación de servicios en el sector
-
 de gobierno como alternativa a la retención de empleados, a través de la movilidad y una mejor
-
 utilización de los recursos en el Gobierno. Igualmente el estatuto establecerá el marco de su
 jurisdicción y alcance y garantiza la retención de miles de empleados que de continuar
 administrando el país como hasta el presente, estarían prestos para ser cesanteados del servicio
