@@ -1,0 +1,25 @@
+# Título y exposición de motivos
+
+(R. C. de la C. 413)
+
+RESOLUCIÓN CONJUNTA
+
+Para ordenar al Departamento de Recreación y Deportes de Puerto Rico a transferir libre de costo al Municipio de San Juan, los terrenos y las estructuras que comprenden el Parque, ubicado entre las calles 4, 6 y 8 de la Urbanización Quintas de Cupey en el Municipio de San Juan. FINCA: #7841, inscrita al folio 209 del tomo 302 de Monacillos Este y el 5, Registro de la Propiedad de San Juan, Sección V.; Descripción: Urbana/Rústica/Rural: Parcela de terreno de forma irregular, radicada en la Urbanización Quintas de Cupey Norte, del barrio Monacillos Este y el 5, sito en Río Piedras, del término municipal de San Juan. Con una cabida superficial de 8387.02m2, equivalente a 2.133886cds. En lindes: NORTE: en 92.28M, formando un arco con la calle #8, de la Urbanización Quintas de Cupey; SUR: en 117.40M y un arco de curva de 7.09M, con la Calle #6, de la Referida Urbanización; ESTE: en 75.71M con los solares 17 y 16 del Bloque S-7 de la misma Urbanización, OESTE en varias alineaciones y arcos que totalizan 106.00M, con la Calle #4 de la referida Urbanizacion. y al Departamento de Transportación y Obras Públicas de Puerto Rico, a transferir libre de costo al municipio de San Juan, el solar colindante al Parque ubicado en la calle 12 de la Urbanización El Remanso, FINCA: #5786, inscrita al folio 200 del tomo 183, de Monacillos Este y el 5, Registro de la Propiedad de San Juan, SecciónV; Descripción: Urbana/Rústica/Rural: Parcela de terreno radicada en el barrio Monacillos del término municipal de Río Piedras, (hoy San Juan) Puerto Rico, con cabida de 3588.08m2. En lindes: NORTE: en 49.00m, con la Calle #12 de la Urbanización El Remanso; SUR: en 35.97M, con Parcela B, área dedicada a parque activo y pasivo de la Urbanización El Remanso; ESTE: en 80.21 M con la Parcela B, área dedicada a parque activo y pasivo y con la Parcela C, área dedicada a Centro Cultural de la Urbanización el Remanso; OESTE: en 82.68M, con remanente de la finca principal de la Urbanización El Remanso y con terrenos dedicados a la escuela de la urbanización Quintas de Cupey y con la calle que da acceso a la urbanización Quintas de Cupey.; TRACTO: Es segregación de la finca 4289, inscrita al folio 3 del tomo 140, de Monacillos Este y el 5; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+El Municipio Autónomo de San Juan ha solicitado el traspaso de unos terrenos que están dentro de las urbanizaciones que componen los parques de la Urbanización Quintas de Cupey y en la Urbanización El Remanso. Luego de los análisis correspondientes a las titularidades de las referidas propiedades, se desprendió que son varios los titulares de tales terrenos y propiedades, entre los que se destacan: el Departamento de Transportación y Obras Públicas y el Departamento de Recreación y Deportes de Puerto Rico.
+
+El Departamento de Transportación y Obras Públicas de Puerto Rico, es el titular del terreno que comprende el área de juego al oeste del centro comunal y de cuatro canchas de tenis, las cuales se encuentran localizadas en los predios del Parque ubicado en la Urbanización El Remanso.
+
+Por su parte, el municipio de San Juan es el titular del terreno que comprende las áreas verdes al Este del centro comunal y la cancha de baloncesto localizados en las áreas comprendidas en los predios del Parque ubicado en la Urbanización El Remanso; así como el parque pasivo y de juegos para niños, ubicado en la calle 5 de la Urbanización Quintas de Cupey.
+
+Mientras que el Departamento de Recreación y Deportes de Puerto Rico (antes la Administración de Parques y Recreos Públicos de Puerto Rico) ostenta la titularidad del Parque Quintas del Señorial con dos canchas de baloncesto, áreas de juegos y cancha de tenis localizados en las áreas comprendidas en los predios del Parque que está ubicado entre las calles 4, 6 y 8 de la Urb. Urbanización Quintas de Cupey del municipio de San Juan.
+
+La titularidad de los parques que se encuentran dentro de las urbanizaciones antes mencionadas recae tanto en instalaciones de dominio municipal como en dos agencias del Gobierno del Estado Libre Asociado de Puerto Rico. Además, el centro comunal ubica en un remanente de la finca principal 4289, lo que complica que la Comunidad pueda realizar gestiones de conservación y tramitar ayudas.
+
+El municipio de San Juan ha mostrado interés en hacerse cargo de las mencionadas facilidades a los fines de desarrollar, mantener y preservar las áreas recreativas para el disfrute de los residentes de las comunidades: El Remanso, Alturas del Remanso, Quintas de Cupey, Villas de Paraná, El Escorial y Quintas de Cupey Gardens.
+
+Por tal razón, es meritorio la transferencia de los terrenos y las estructuras que están localizados dentro de las urbanizaciones antes mencionadas y que pertenecen al Departamento de Transportación y Obras Públicas y al Departamento de Recreación y Deportes de Puerto Rico, al municipio de San Juan.
+
+RESUÉLVESE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
