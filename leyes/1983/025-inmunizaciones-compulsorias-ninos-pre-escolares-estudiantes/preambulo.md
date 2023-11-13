@@ -3,7 +3,11 @@
 Ley de las Inmunizaciones Compulsorias a los Niños Pre-escolares y Estudiantes en
 el Estado Libre Asociado de Puerto Rico
 
-Ley Núm. 25 del 25 de septiembre de 1983
+Ley Núm. 25 del 25 de septiembre de 1983, según enmendada
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 128 de 13 de Noviembre de 2023)
+Ley Núm. 23 de 16 de enero de 2024)
 
 Para establecer todo lo relacionado con las inmunizaciones compulsorias a los niños pre-escolares
 y estudiantes en el Estado Libre Asociado de Puerto Rico y para derogar la Ley Núm. 235
