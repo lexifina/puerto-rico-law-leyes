@@ -1,6 +1,6 @@
-# Ley Núm. 45 de 23 de mayo de 1995: Para declarar la tercera semana del mes de febrero de cada año como la "Semana Rotaria" en Puerto Rico.
+# Ley Núm. 45 de 23 de mayo de 1995: Semana Rotaria
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFiles/anejos_conv/od/files/docs/{E2DE76C5-ABC7-438C-B304-4AD518E39948}.doc>
-- Date: 1995-05-23 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ................................... Presidente del Senado ..................................... Presidente de la Cámara ----------------------- 2"; aprobada el 1995-05-23; en vigor el 23 de mayo de 1995)
-- Text layer: PDF text layer (publisher)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430203710 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/45-1995.pdf>
+- Date: 2023-11-13 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 131 de 13 de noviembre de 2023; fecha de aprobación de esa última enmienda (13 de noviembre de 2023); ley original aprobada el 23 de mayo de 1995; en vigor el 13 de noviembre de 2023)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 3
