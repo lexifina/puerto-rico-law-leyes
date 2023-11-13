@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 128 de 13 de noviembre de 2023
+
+Para enmendar el Artículo 2 de la Ley 35-1994, según enmendada, a los fines de disponer que no se le podrá negar servicios médico hospitalarios a cualquier persona que esté sufriendo una condición de emergencia médica o a una mujer que esté de parto, que acuda a la sala de emergencia de un hospital público o privado, por razón de raza, color, sexo, edad, religión, nacimiento, origen o identificación étnica o nacional, ideología política, incapacidad física o mental presente o futura, condición socioeconómica, identidad de género, orientación sexual o estatus migratorio; enmendar el Artículo 3 de la Ley Núm. 25 de 25 de septiembre de 1983, según enmendada, con el fin de prohibir que ninguna escuela pública o privada en Puerto Rico podrá discriminar contra estudiantes que no cuentan con su certificado de vacunación al día a causa de su estatus migratorio y ordenar, a su vez, que la institución educativa haga todas las gestiones pertinentes con el Departamento de Salud para que ese niño o niña reciba la vacunación requerida, irrespectivamente del estatus migratorio del estudiante o de sus progenitores, tutor o guardián; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Constitución del Estado Libre Asociado de Puerto Rico en su Artículo II, Sección 7, reconoce de forma expresa el derecho fundamental del ser humano a la vida. Además, en su Artículo II, Sección 20, reconoce el derecho de toda persona a la protección social en la enfermedad y el derecho de toda mujer en estado grávido a recibir cuidados y ayudas especiales.
+
+A la misma vez, la Sección 1 del Artículo II de la Constitución del Estado Libre Asociado de Puerto Rico declara que “[l]a dignidad del ser humano es inviolable” y que “[t]odos los hombres son iguales ante la ley”. Dicha disposición también establece que “[n]o podrá establecerse discrimen alguno por motivo de raza, color, sexo, nacimiento, origen o condición social, ni ideas políticas o religiosas”. Además, la Constitución dispone, en la Sección 7 de su Artículo II, que en Puerto Rico no se negará a persona alguna la igual protección de las leyes.
+
+Todo lo anterior consagra la igual protección de las leyes como uno de los principios fundamentales de la igualdad humana dentro del ordenamiento jurídico puertorriqueño. El deber de cumplir con los preceptos constitucionales de igualdad ante la ley y dignidad del ser humano imponen al Gobierno del Estado Libre Asociado de Puerto Rico la responsabilidad indelegable de asegurar igualdad de condiciones en el acceso a servicios médicos para todos los habitantes de Puerto Rico, particularmente cuando está en juego el derecho fundamental del ser humano a la vida.
+
+Es esa responsabilidad la que provocó que se aprobara la Orden Ejecutiva OE-2013-009 el 21 de febrero de 2013 y asegurar que toda persona habitante en Puerto Rico que acuda a una institución médico-hospitalaria para recibir asistencia en una emergencia médica sea atendida conforme a la legislación federal y local vigente, independientemente de su estatus migratorio.
+
+En el ejercicio del deber de esta Asamblea Legislativa por proteger los derechos básicos de todas las personas, parte de esta medida convierte en Ley lo ordenado en la mencionada Orden. Al mismo tiempo, garantiza que a ningún habitante le sean negados servicios de salud por ninguna otra razón, ya sea raza, color, sexo, edad, religión, nacimiento, origen o identificación étnica o nacional, ideología política, incapacidad física o mental presente o futura, condición socioeconómica u orientación sexual.
+
+Asimismo, es deber de la Asamblea Legislativa garantizar en cuanto a la situación migratoria de los menores de edad en etapas escolares y preescolar que la falta de documentación sobre la inmunización de este menor, y/o su progenitor, tutor o guardián, no sea impedimento para la educación de estas personas. Con ello se persigue fomentar la política pública del Estado Libre Asociado de Puerto Rico de garantizar el derecho a la educación sin importar consideraciones relacionadas con el estatus migratorio del estudiante y su(s) representante(s) legal(es), y asimismo proteger la salud de los estudiantes al salvaguardar una vacunación adecuada.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
