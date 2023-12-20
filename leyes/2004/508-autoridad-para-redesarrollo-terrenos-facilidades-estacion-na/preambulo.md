@@ -7,7 +7,8 @@ Ley Núm. 508 de 29 de septiembre de 2004, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 158 de 18 de septiembre de 2014
-Ley Núm. 141 de 10 de julio de 2018)
+Ley Núm. 141 de 10 de julio de 2018
+Ley Núm. 135 de 20 de diciembre de 2023)
 
 Para crear la Ley de la Autoridad para el Redesarrollo de los Terrenos y Facilidades de la
 Estación Naval Roosevelt Roads, establecer sus poderes y deberes, establecer
@@ -45,8 +46,8 @@ Marina ha producido hasta el momento en cuanto a la cantidad de empleados, milit
 que serán afectados hasta el final de este año fiscal, pues, a pesar de que la Marina ha expresado
 que las acciones anunciadas se efectuarían en un periodo de 24 meses, a partir de abril de 2003,
 se sabe que la meta es terminar el proceso de reducción en o antes del término de este año fiscal.
-Las demás dependencias que actualmente operan en la Estación Naval, tales como el Centro
 
+Las demás dependencias que actualmente operan en la Estación Naval, tales como el Centro
 Comercial, Comisaría, Estación de Gasolina y el Hospital Naval continuarán operando, pues la
 información oficial disponible no indica lo contrario.
 
@@ -96,8 +97,8 @@ entorno regional. Igualmente, tiene que hacerse de una forma integrada y que max
 oportunidades de desarrollo económico del área. Asimismo, los proyectos que sean promovidos
 deben surgir de un proceso de análisis profundo y específico, con el insumo de todos los sectores
 concernidos a nivel municipal, de distrito, regional y nacional. Finalmente, toda acción y esfuerzo
-debe realizarse enmarcada en las leyes federales aplicables a la operación de la Base y
 
+debe realizarse enmarcada en las leyes federales aplicables a la operación de la Base y
 estableciendo canales de comunicación continuos y efectivos con las autoridades competentes del
 Gobierno de los Estados Unidos.
 
