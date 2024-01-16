@@ -1,6 +1,6 @@
-# Ley Núm. 19 de 16 de enero de 2024: Ley para que Todo Agente del Negociado de la Policía se Certifique con un
+# Ley Núm. 19 de 16 de enero de 2024: Ley para establecer que todo agente del Negociado de la Policía de Puerto Rico deberá certificarse con un curso de primeros auxilios o salvamiento inmediato en el Cuerpo de Emergencias Médicas de Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240812093201 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/19-2024.pdf>
-- Date: 2024-01-16 (fecha de aprobación: "Ley Núm. 19 de 16 de Enero de 2024"; en vigor el 16 de enero de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024019.htm>
+- Date: 2024-01-16 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2024-01-16; en vigor el 16 de enero de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 2
