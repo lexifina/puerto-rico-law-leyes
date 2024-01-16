@@ -5,7 +5,8 @@
 Ley Núm. 213 de 26 de agosto de 2012, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 212 de 12 de agosto de 2018)
+Ley Núm. 212 de 12 de agosto de 2018
+Ley Núm. 22 de 16 de enero de 2024)
 
 Para crear la “Ley Habilitadora para el Desarrollo de la Educación Alternativa de Puerto Rico”,
 con el propósito de reconocer la educación alternativa como una corriente dentro del
@@ -43,8 +44,8 @@ tasa de deserción en Puerto Rico para el año académico 2010-2011 fluctuó ent
 medida esta tasa en función del cohorte (grupo de estudiantes) que entró al noveno grado en el
 2007-2008. En 2010, se estimó que habían 46,242 jóvenes entre las edades de 16 a 19 años que
 no estaban matriculados en la escuela (esto representa el 19.7% de la población en ese rango de
-edades). Por otro lado, se estiman en 28,218 los jóvenes entre 16 y 19 años que no están en la
 
+edades). Por otro lado, se estiman en 28,218 los jóvenes entre 16 y 19 años que no están en la
 fuerza laboral ni estudiando (“idleness”, para efectos del más reciente Estudio de Comunidad para
 Puerto Rico de la Oficina del Censo de Estados Unidos – año 2010). Esto representa el 12% de
 los jóvenes entre esas edades.
@@ -79,9 +80,10 @@ reciban una educación de calidad, que les permita desarrollar sus talentos y ca
 es menester reconocer y promover prácticas educativas exitosas y diferenciadas, así como métodos
 innovadores de enseñanza que logren retener a nuestros jóvenes en las instituciones educativas.
 La educación alternativa representa una herramienta en esa dirección.
-La filosofía de esta corriente educativa reside en que, para lograr que la educación resulte eficaz,
-es requisito reconocer las realidades particulares y necesidades urgentes de cada estudiante y
-ofrecerle un sistema integrado de apoyo para manejarlas. Es por ello, que este modelo educativo
+
+La filosofía de esta corriente educativa reside en que, para lograr que la educación resulte
+eficaz, es requisito reconocer las realidades particulares y necesidades urgentes de cada estudiante
+y ofrecerle un sistema integrado de apoyo para manejarlas. Es por ello, que este modelo educativo
 trasciende el concepto de la escuela tradicional y se enfoca en la formación cabal de los jóvenes.
 El proceso educativo en estos centros procura trascender el componente académico y repercutir en
 la transformación personal de los estudiantes para que éstos sean ciudadanos productivos,
@@ -93,9 +95,9 @@ causas, han ido quedando al margen del sistema de educación tradicional.
 
 De la misma manera que en Estados Unidos se define la educación alternativa en función de
 la población servida y por vía de la distinción, en Puerto Rico esta educación se caracteriza,
+
 además, por la formación integral de los jóvenes participantes. El modelo de educación alternativa
 se centra en las necesidades particulares de cada estudiante, partiendo de la premisa de que todas
-
 las facetas de nuestra vida están interconectadas y de que existe una serie de factores que impactan
 el proceso de aprendizaje.
 
@@ -143,6 +145,7 @@ empleo de la población, así como su inserción calificada en el mercado labora
 capacidad de autogestión, priorizando aquellas acciones dirigidas a la superación social,
 económica y participación ciudadana de los mismos; 5) requerir el establecimiento de estándares
 de calidad y mecanismos de rendición de cuentas para la educación alternativa; y 6) contribuir a
+
 la documentación, investigación y evaluación de la educación alternativa en Puerto Rico y al
 acopio de estadísticas relacionadas para el sistema educativo de Puerto Rico.
 
