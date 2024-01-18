@@ -6,7 +6,8 @@ Instituciones Escolares Públicas y Privadas de Puerto Rico”
 Ley Núm. 199 de 4 de diciembre de 2015, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 212 de 12 de agosto de 2018)
+Ley Núm. 212 de 12 de agosto de 2018
+Ley Núm. 31 de 18 de enero de 2024)
 
 Para crear y establecer la “Ley para la Atención de los Estudiantes con Diabetes Tipo 1 y Tipo
 2 en las Instituciones Escolares Públicas y Privadas de Puerto Rico”, a los fines de
@@ -45,8 +46,8 @@ Vivir con diabetes no es tarea fácil, mucho menos cuando el paciente es una per
 edad y no tiene el cuidado necesario en las escuelas. El tratamiento requerido para obtener un
 control adecuado de la glucosa hace que las actividades curriculares y extracurriculares de estos
 menores sean más complicadas que la del resto de sus compañeros que no padecen de la condición.
-Los estudiantes que padecen de Diabetes Tipo 1 y Tipo 2 pasan la mayor parte de su día en su
 
+Los estudiantes que padecen de Diabetes Tipo 1 y Tipo 2 pasan la mayor parte de su día en su
 escuela, y allí también necesitan seguir sus tratamientos para mantenerse controlados y evitar
 mayores complicaciones a corto y largo plazo. Un control inadecuado de glucosa, no sólo puede
 ocasionar problemas serios de salud tales como cetoacidósis diabética, problemas en la vista, del
