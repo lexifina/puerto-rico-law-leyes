@@ -7,7 +7,8 @@ Ley Núm. 7 de 24 de septiembre de 1979, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 6 de 1 de mayo de 2005
 
-Ley Núm. 152 de 8 de agosto de 2006)
+Ley Núm. 152 de 8 de agosto de 2006
+Ley Núm. 39 de 18 de enero de 2024)
 
 Para requerir a todo fabricante o manufacturero de vehículos de motor que extienda a Puerto Rico
 en igualdad de condiciones la garantía de fábrica que se otorga en los Estados Unidos
@@ -50,7 +51,6 @@ o vendedor y finalmente por el consumidor.
 
 Durante el 1978 los manufactureros y fabricantes de vehículos de motor derivaron
 sustanciales beneficios económicos de nuestro mercado, ya que se importaron durante ese año en
-
 Puerto Rico 68,001 vehículos de motor nuevos. Esto quiere decir que el consumidor pagó
 anticipadamente al fabricante o manufacturero por la garantía de fábrica de esos 68,001 vehículos
 de motor nuevos que se importaron en Puerto Rico.
