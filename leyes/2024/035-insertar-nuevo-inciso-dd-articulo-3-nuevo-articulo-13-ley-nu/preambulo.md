@@ -1,83 +1,29 @@
 # Título y exposición de motivos
 
-Resolución Conjunta para Designar el Parque de Bombas “Comandante
-Abelsaín Coreano Cruz” en el Municipio de Cataño
+Ley Núm. 35 de 18 de enero de 2024
 
-Resolución Conjunta No. 35 de 8 de abril de 2024
-
-Para denominar el Parque de Bombas, adscrito al Negociado de Bomberos de Puerto Rico,
-ubicado en la Calle Olivo Edificio Número 1 Marginal Carretera PR-165 del Municipio
-Autónomo de Cataño, con el nombre “Comandante Abelsaín Coreano Cruz”; y para otros
-fines relacionados.
+Para insertar un nuevo inciso (DD) en el Artículo 3 y un nuevo Artículo 13 en la Ley 430-2000, según enmendada, conocida como “Ley de Navegación y Seguridad Acuática de Puerto Rico”, a los fines de definir lo que constituye una embarcación o vehículo de navegación abandonada; establecer un procedimiento para la disposición de tales embarcaciones y medios de transportación acuática; renumerar los Artículos 13, 14, 15 y 15[bis] como los nuevos Artículos 14, 15, 16 y 17, respectivamente; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
-Abelsaín Coreano Cruz, nació el 16 de enero de 1943 en Aguas Buenas, Puerto Rico y falleció
-el 30 de noviembre de 2022 en el Municipio de Cataño. Al excomandante del Negociado de
-Bomberos de Puerto Rico, Coreano Cruz, q.e.p.d., le sobrevive su esposa, la enfermera Elena
-Guzmán Ortiz, y sus tres hijos: Mary, Carlos y Héctor.
+El abandono de las embarcaciones y los vehículos de navegación, además de presentar una situación que atenta contra la seguridad y el disfrute de las personas que utilizan los cuerpos de agua de Puerto Rico, tienen un efecto negativo en la industria del turismo y provocan un serio problema de contaminación en el ecosistema marino del país, mayormente en las costas. Así lo han reseñado y denunciado los medios de comunicación del país, quienes han recopilado situaciones ocurridas en diversos cuerpos de agua, evidenciando la problemática existente con este tipo de embarcaciones abandonadas. Por otra parte, como resultado de una petición de información del Senado de Puerto Rico sobre las embarcaciones abandonadas, la Autoridad de los Puertos de Puerto Rico informó que al 30 de agosto de 2022 había identificado doce (12) embarcaciones abandonadas en las aguas territoriales del área del Canal San Antonio del Municipio de San Juan. Conforme a la información brindada por la Autoridad de los Puertos, en un área que representa una pequeña fracción de lo que conforman las costas de Puerto Rico, actualmente se encuentran, al menos, una docena de embarcaciones abandonadas. El Departamento de Recursos Naturales y Ambientales, además, informó que ha podido identificar alrededor de cien (100) embarcaciones abandonadas, contando solamente las que son visibles, sin tomar en consideración las que se encuentran hundidas sin poder ser identificadas. Lo que justifica la atención a la situación de las embarcaciones o vehículos de navegación abandonados.
 
-Su vida laboral la inició en el Municipio Autónomo de Cataño como chofer de ambulancia del
-hospital de área de Cataño. En el año 1972 comenzó a trabajar en el Cuerpo de Bomberos de
-Puerto Rico, en la Estación de Cataño. En el año 1974, obtuvo la posición de Cabo, ascendiendo
-al puesto de Sargento en el 1978. Continuó laborando en Cataño hasta el año 1985 cuando fue
-ascendido a Teniente y trasladado a la Estación de Betances en Bayamón, laborando allí hasta el
-año 1993 cuando fue ascendido a Capitán. Coreano Cruz realizó estudios universitarios
-convirtiéndose en paramédico, lo que le ayudó en su desempeño en la protección de vida y
-propiedad. Como servidor público, se adiestró en distintas áreas administrativas, académicas y
-éticas que lo llevaron a ascender al puesto de Comandante de Zona del área metropolitana, en el
-año 1993.
+Las embarcaciones y los vehículos de navegación en estado de abandono que se mantienen flotantes o semihundidos, en su mayoría no cuentan con luces nocturnas y, como cuestión de hecho, algunos están amarrados ilegalmente a boyas con el riesgo de que se suelten, encallen o provoquen accidentes. En otras ocasiones, tales sistemas o equipos de transportación acuática abandonados se convierten en depósitos de basura y desperdicios que, además de contaminar, desmerecen el paisaje y la belleza escénica de las costas de Puerto Rico. Algunas veces, las personas utilizan las embarcaciones abandonadas -que en su mayoría están deterioradas- como objeto de recreación para lanzarse al mar o para pescar, tales usos conllevan un riesgo para la salud, seguridad y el bienestar. De igual forma, las embarcaciones y vehículos de navegación abandonadas que por el transcurso del tiempo se han hundido, representan un peligro. Ello, debido a que estas pueden obstruir los canales de navegación y provocar accidentes o producirle daños a embarcaciones que naveguen en los cuerpos de agua del país.
 
-Estuvo destacado entonces en la Estación de Puerta de Tierra hasta el año 2002.
-Posteriormente, asumió la posición de Jefe Auxiliar del Negociado de Extinción de Incendios. En
-diciembre de 2001 se desempeñó como Jefe Interino de la Agencia donde fungió como facilitador
-y encargado del proceso de transición del Cuerpo de Bomberos. En esencia, Coreano Cruz ocupó
-todos los puestos dentro del Negociado del Cuerpo de Bomberos de Puerto Rico.
+De igual modo y particularmente importante, la embarcación o vehículo de navegación abandonada, al igual que los pedazos y escombros de esta, impactan de manera negativa a los organismos y ecosistemas marinos importantes, como son: los corales, las hierbas marinas y manglares. Consecuentemente, el desgaste de las embarcaciones abandonadas puede provocar la liberación de combustible, lubricantes, aceite, químicos o materiales que contaminan el agua y perjudican el ambiente marino. Lo anterior, debido a que las comunidades naturales de especies marinas no están adaptadas para manejar la contaminación. A su vez, afecta de manera significativa las especies marinas en peligro de extinción.
 
-A lo largo de 32 años de servicio en el Cuerpo de Bomberos, participó de las labores para
-extinguir incendios de grandes proporciones, fuegos de residencias, autos, edificios y pastizales,
-así como en diversas activaciones de emergencias en toda el área metro, este y oeste de Puerto
-Rico. Sus ejecutorias, fueron reconocidas por su compromiso y colaboración tanto en su entrega
-para atender las situaciones de emergencias provocadas por los incendios, como en la supervisión
-de personal y la administración de las estaciones de bomberos. Fungió como Coordinador de
-Logística en la Fiesta de Reyes de La Fortaleza. Fue voluntario en el recogido de fondos para el
-Telemaratón de la Distrofia Muscular, así como Supervisor de Actividades Educativas y
-Preventivas de la comunidad, Líder de los Bomberitos y enlace con otras agencias
-gubernamentales.
+Cónsono con lo anteriormente expuesto, el abandono de las embarcaciones y vehículos de navegación provoca un serio impacto negativo social y ambiental. Afecta las actividades socioeconómicas como el turismo náutico, la pesca comercial y recreativa, las actividades de buceo y snorkeling y desfavorece el paisaje costero. Al mismo tiempo que amenaza la seguridad de las personas que disfrutan del entorno natural y promueve la destrucción de los ecosistemas marinos. La situación empeora en la temporada de huracanes, ya que tales fenómenos atmosféricos provocan que las embarcaciones y vehículos de navegación abandonados se hundan, encallen, provoquen obstrucciones, colisiones o se conviertan en objetos que amenacen la vida y la propiedad de las personas, además de provocar una probable destrucción del ecosistema costero. Tras el paso de los huracanes Irma y María, allá para el 2018, fueron removidas de las costas de Puerto Rico más de 350 embarcaciones que se encontraban hundidas o encalladas.
 
-Entre sus reconocimientos más significativos, está la designación de héroe en el año 1976,
-otorgado por el Municipio Autónomo de Cataño y su entonces Alcalde José Álvarez Brunet. Dicha
+La Ley 430-2000, según enmendada, conocida como la “Ley de Navegación y Seguridad Acuática de Puerto Rico”, establece como política pública del Estado Libre Asociado el garantizar la seguridad y el disfrute de las playas, lagos y cuerpos de agua dulce que son frecuentados y utilizados por la ciudadanía. Todo ello dentro de un marco de seguridad que atiende el control de las embarcaciones, naves y vehículos de navegación. La Ley 430-2000, supra, reconoce la necesidad de la protección de los recursos naturales y ambientales que se exponen en el uso de tales cuerpos de agua, así como la necesidad de crear conciencia de que el disfrute de los escenarios naturales conlleva la responsabilidad de protegerlos. Por esto, dicha pieza legislativa reconoce la responsabilidad del Gobierno de propiciar la conservación y la protección de los recursos naturales y ambientales que se utilicen en el disfrute de estos cuerpos de agua.
 
-Resolución Conjunta para Designar el Parque de Bombas “Comandante Abelsaín Coreano Cruz”
-en el Municipio de Cataño [RC 35-2024]
+Conforme a ello, la Ley 430-2000, supra, establece las facultades del Departamento de Recursos Naturales y Ambientales relacionadas a su ejecución y administración, así como la implantación de la política pública, las funciones y los deberes del Comisionado de Navegación, disposiciones sobre la seguridad marítima y acuática, el registro de medios de transportación y lo correspondiente a la numeración, inscripción y certificación de las embarcaciones, entre otras disposiciones. No obstante, la referida Ley actualmente no contempla un procedimiento que atienda la problemática que presentan las embarcaciones y vehículos de navegación que son abandonados.
 
-designación obedeció a su hazaña heroica al exponer su vida para salvar a personal de Obras
-Públicas Municipal que laboraban en el Centro Cultural de Bay View en Cataño, durante un
-incendio. Coreano Cruz recibió quemaduras de segundo grado en la cara y extremidades
-superiores, marcas físicas que evidenciaban esta gesta, y le honraban en su labor como bombero,
-que no fueron obstáculo para continuar con su propósito profesional y personal de salvar vidas y
-propiedades.
+Es en reconocimiento de lo antes expuesto y para la conservación y preservación de los recursos naturales, así como la seguridad de la ciudadanía, que se promulga esta Ley. Ello, ya que es menester mitigar y evitar posibles daños ambientales y situaciones de potencial peligro a la vida y seguridad de las personas que disfrutan del turismo náutico.
 
-En el año 1987 fue reconocido por el Estado Libre Asociado de Puerto Rico por su
-participación para auxiliar y proveer ayuda en la trágica situación que afectó y aún afecta a Puerto
-Rico de manera profunda y que, lamentablemente, significó pérdidas de vidas y propiedad, en el
-fuego del Hotel Dupont Plaza. En el año 1997 fue reconocido como uno de los héroes que
-trabajaron durante la impactante y destructiva explosión de Río Piedras, que inició en la tienda
-Humberto Vidal. Sin lugar a dudas, los eventos históricos antes descritos, marcaron su vida por
-siempre y le ganó el seudónimo “Comandante Apaga Fuego”, por sus ejecutorias y compromiso.
+Con la enmienda propuesta a la Ley 430-2020, supra, se pretende añadir una definición de lo que constituye una embarcación o vehículo de navegación abandonado, para así facilitar y promover el manejo, remoción y posterior disposición de tales sistemas o equipos de transportación acuática. De igual forma, se establece un procedimiento para identificar y disponer efectivamente de las embarcaciones. Este procedimiento inicia con la localización de la ubicación de la embarcación o vehículo de navegación abandonado, identificación del dueño y la correspondiente notificación mediante un “aviso público de notificación” al dueño, previo a la remoción e incautación de la embarcación o vehículo de navegación en ciertos escenarios. Cónsono con ello, se propone un mecanismo para colocar una notificación de abandono de embarcación, tipo pegatina, en la embarcación o vehículo de navegación en cuestión.
 
-Abelsaín Coreano Cruz fue un bombero comprometido, audaz, valiente, enérgico, con rectitud
-e integridad en el desempeño de su vocación como rescatista, que arriesgó su vida en el auxilio de
-las personas, animales y propiedades. De igual forma por su calidad humana se distinguió y hoy
-le dedicamos esta frase: “Los bomberos nunca mueren, simplemente arden en el corazón de las
-personas que salvaste y que te conocieron”.
+A su vez, con esta medida se establece un procedimiento para que, cuando una persona privada encuentra una embarcación o vehículo de navegación abandonada, que no tenga forma de ser identificada, se encuentra en condición de deterioro notablemente avanzada como chatarra, sustancialmente dañado o desmantelado, o que está varada, hundida o parcialmente hundida, este pueda apropiarse condicionalmente de la embarcación para luego removerla, siempre que no se pueda localizar al propietario anterior y que no se haya denunciado la pérdida o el robo de dicha embarcación o vehículo de navegación. Una vez se determine que la propiedad está abandonada, esta pierde el permiso para estar en las aguas de Puerto Rico y el nuevo propietario tiene la obligación de removerla con los permisos correspondientes para tal efecto provistos por parte del Departamento de Recursos Naturales y Ambientales.
 
-La presente Resolución Conjunta tiene el fin de rendir honor y reconocer un servidor público
-que por muchos años le sirvió de manera desprendida a los ciudadanos de Cataño con todo su
-compromiso, empeño, dedicación y esfuerzo. Es por tal razón, que la Asamblea Legislativa
-entiende meritorio, y más que justo, designar con el nombre de “Comandante Abelsaín Coreano
-Cruz” al Parque de Bombas ubicado en la Calle Olivo Edificio Número 1 Marginal Carretera PR-
-165 del Municipio Autónomo de Cataño, como legado perpetuo y en justo reconocimiento por la
-gesta llevada a cabo como servidor público.
+Esta Ley pretende incentivar que los dueños de embarcaciones y vehículos de navegación sean responsables en el uso, cuidado y disposición de su propiedad, tomen acción preventiva y eviten incurrir en cualquier gasto de salvamento, remoción o de multas en los que puedan incurrir debido al abandono o uso negligente de sus embarcaciones y vehículos de navegación. Por todo lo anterior, esta Asamblea Legislativa entiende meritorio promulgar esta política pública.
 
-Resuélvese por la Asamblea Legislativa de Puerto Rico:
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
