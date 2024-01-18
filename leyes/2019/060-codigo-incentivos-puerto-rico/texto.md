@@ -13,6 +13,8 @@ Ley Núm. 47 de 28 de abril de 2020
 Ley Núm. 106 de 13 de agosto de 2020
 Ley Núm. 169 de 30 de diciembre de 2020
 Ley Núm. 172 de 30 de diciembre de 2020
+
+Ley Núm. 51 de 22 de octubre de 2021
 Ley Núm. 60 de 4 de noviembre de 2021
 
 Ley Núm. 52 de 30 de junio de 2022
@@ -21,7 +23,10 @@ Ley Núm. 6 de 12 de enero de 2023
 Ley Núm. 52 de 17 de marzo de 2023
 Ley Núm. 70 de 26 de junio de 2023
 Ley Núm. 106 de 30 de agosto de 2023
-Ley Núm. 108 de 30 de agosto de 2023)
+Ley Núm. 108 de 30 de agosto de 2023
+Ley Núm. 1 de 10 de enero de 2024
+Ley Núm. 9 de 10 de enero de 2024
+Ley Núm. 32 de 18 de enero de 2024)
 
 Para adoptar el “Código de Incentivos de Puerto Rico”; consolidar las decenas de decretos,
 incentivos, subsidios, reembolsos, o beneficios contributivos o financieros existentes;
@@ -42,11 +47,11 @@ conocida como la “Exención de Contribuciones a la Corporación Industria Lech
 Rico, Inc.”; enmendar el Artículo 9 de la Ley Núm. 126 de 28 de junio de 1966, según
 enmendada, conocida como la “Ley de Transportación de Carga por Mar”; derogar la Ley
 Núm. 42 de 19 de junio de 1971, según enmendada, conocida como la ”Ley del Bono Anual a
+
 los Trabajadores Agrícolas”; enmendar la Sección 8 de la Ley Núm. 54 de 21 de junio de 1971,
 según enmendada, mejor conocida como la “Exención Contributiva a la Producción Comercial
 de Flores y Plantas Ornamentales”; enmendar el Artículo 12 de la Ley Núm. 47 de 26 de junio
 de 1987, según enmendada, conocida como la “Ley de Coparticipación del Sector Público y
-
 Privado para la Nueva Operación de Vivienda”; derogar la 6060.04; enmendar el Artículo 24
 de la Ley 272-2003, según enmendada, conocida como la “Ley del Impuesto sobre el Canon
 por Ocupación de Habitación del Estado Libre Asociado de Puerto Rico”; enmendar el
@@ -87,11 +92,11 @@ m) Filmación de película Primal, cuya producción generará 737 empleos direct
 n) Acuerdos de energía renovable con Tesla;
 o) La llegada de barcos cruceros al puerto de Ponce;
 p) El barco Freedom of the Seas establece su puerto base en San Juan;
+
 q) Acuerdo con AirBNB para promocionar la isla;
 r) Reuniones del Gobernador con ejecutivos de Google, Linkedin, Gap, Facebook, Uber
 y otras multinacionales para incentivar inversión en Puerto Rico.
 s) Ley 120-2018 que promueve la transformación de la Autoridad de Energía Eléctrica;
-
 t) Sobre 6 Alianzas Público Privadas adelantadas para comenzar a operar pronto;
 u) La disminución estable de la tasa de desempleo en Puerto Rico durante los pasados
 meses;
@@ -132,11 +137,11 @@ huracán María y los fondos de recuperación que Puerto Rico ha de recibir de l
 como resultado. No cabe duda que una de las herramientas a la disposición del Gobierno de Puerto
 Rico para contrarrestar tal contracción económica es proveer incentivos a industrias, tanto locales
 como extranjeras, de alto rendimiento y cuya actividad primordial se enfoque en la exportación de
+
 bienes o servicios, de forma que incentivemos traer capital nuevo a Puerto Rico a través de dichas
 exportaciones. Asimismo, el consecuente aumento de la deuda pública y la precariedad de la
 situación fiscal de Puerto Rico hacen imperativo que se lleve a cabo una evaluación de los
 incentivos que históricamente se han concedido para determinar cuáles tienen el mayor
-
 rendimiento, y cuáles producen un rendimiento negativo. Armados con esa información, Puerto
 Rico contará con las herramientas para redirigir nuestros limitados recursos hacia aquellas
 actividades que verdaderamente incentiven el crecimiento económico de nuestra economía, eleven
@@ -179,12 +184,12 @@ componen de:
 (a) Costo de Oportunidad – Son ingresos que el Gobierno deja de recibir por las tasas
 preferenciales que se conceden sobre el ingreso sujeto a contribuciones y, por lo tanto, el
 Gobierno no presupuesta su costo.
+
 (b) Reembolsos y Subsidios – Es el efectivo que se otorga por actividades de estímulo
 económico, tales como la creación de empleos, la inversión en infraestructura y los pagos
 de utilidades.
 (c) Crédito Contributivo – Aportación mediante un crédito a un Negocio Exento o una
 Persona Elegible para promover su desarrollo empresarial, sujeto a los límites y términos
-
 establecidos en este Código y el Reglamento de Incentivos y que se otorga mediante un
 contrato de incentivos.
 (d) Deducciones Especiales – Son las deducciones que se incluyen en la planilla que se
@@ -224,12 +229,12 @@ por cuya razón era beneficioso interpretarlos restrictivamente. Por el contrari
 interpretarse [liberalmente] en forma consonante con su propósito creador.” Textile Dye Works,
 Inc. v. Secretario de Hacienda, 95 DPR 708, 713 (1968). Véase también Pfizer Pharm. V. Mun.
 de Vega Baja, 182 DPR 267, 286 (2011). Además, este Código mantiene el principio rector de que
+
 los incentivos aquí dispuestos: “no son una gracia, en el viejo sentido de la frase, que el Gobierno
 de Puerto Rico confiere sino que es un instrumento que utiliza Puerto Rico, para fomentar la
 industria y la inversión productiva”. Id. Al mismo tiempo, esta Asamblea Legislativa interesa dejar
 claro que las exenciones contributivas concedidas en este Código de Incentivos se consideran que
 constituyen un contrato entre el Gobierno de Puerto Rico, el Negocio Exento y sus accionistas,
-
 socios o dueños, por lo cual, le aplican las normas generales relativas a los contratos. Y, por ende,
 “sobre éstos aplica el principio de la autonomía de la voluntad de las partes, quienes pueden
 establecer los pactos, cláusulas y condiciones que tengan por conveniente, siempre que no sean
@@ -278,7 +283,6 @@ a las necesidades de la economía de Puerto Rico, para medir la eficacia del pro
 los informes anuales que someten los beneficiarios. El análisis de los informes permitirá que se
 mejoren los programas de estímulos, y asegurará que los incentivos se asignen y se utilicen para
 maximizar el impacto económico en la isla. Asimismo, la evaluación facilitará que se fiscalice el
-
 cumplimiento con los términos y las condiciones de los incentivos que se otorguen, incluyendo la
 medición del riesgo y del rendimiento sobre la inversión de tales estímulos, afín con la política
 pública de desarrollo económico. Otro de los cambios que se contemplan en el Código de
@@ -323,6 +327,7 @@ fiscales.
 Otra de las prioridades del Gobierno al adoptar un nuevo Código de Incentivos es facilitar la
 transición para que la mayor parte del proceso esté automatizado y centrado en un sistema que
 permita que los múltiples usuarios, tales como proponentes, proveedores de servicio, agencias y
+
 otras partes interesadas, tengan acceso a la información pública y puedan realizar las transacciones
 eficientemente.
 
@@ -330,7 +335,6 @@ El Código de Incentivos también incorpora formalmente la participación del se
 el proceso mediante la creación de las figuras del Promotor Cualificado y el Profesional
 Certificado, que asistirán al Gobierno en la atracción de empresas a la Isla y la facilitación de los
 procesos de solicitud y cumplimiento. Finalmente, es imperativo que, para lograr los propósitos
-
 del nuevo Código de Incentivos, se contemple una transición adecuada con directrices precisas de
 manejo de cambio para cada organismo gubernamental que administra la ley particular y para los
 beneficiarios, presentes y futuros.
@@ -350,22 +354,18 @@ leyes provean estímulo para esos sectores, como sigue:
 8. Industrias Creativas
 9. Empresarismo
 10. Otras
-
 También se armonizan en lo posible las tasas contributivas a través de las industrias, para
 proveer una serie de beneficios contributivos que como norma general apliquen a todos los
 sectores, proveyendo una guía sencilla sobre qué se ofrece y a quién. Se establecen beneficios
 adicionales para pequeñas y medianas empresas (PYMES) y para Negocios Exentos establecidos
 en Vieques y Culebra.
-
 En el área agrícola, incorporamos la participación del Secretario de Agricultura en la concesión
 de incentivos agrícolas. También permanecen los beneficios originales de incentivo salarial y bono
 a trabajadores agrícolas.
-
 También, en reconocimiento de una industria reciente y emergente a nivel global, se añade
 mercancías (commodities), monedas, y cualquier activo digital basado en la tecnología de cadenas
 de bloques (blockchain), como elegibles al incentivo aplicable a ganancias de capital de Individuos
 Residentes Inversionistas (antigua Ley 22).
-
 El Código de Incentivos también incorpora el mecanismo de créditos contributivos los cuales,
 serán distribuidos por el Secretario del DDEC para maximizar el rendimiento de los incentivos
 sujeto a parámetros de sana administración establecidos mediante reglamento. De ninguna manera
@@ -373,15 +373,14 @@ este Código limita la facultad del Estado en otorgar créditos contributivos ta
 en la Sección 208(b)(1) de la Ley Federal PROMESA. De igual modo, esta Asamblea Legislativa
 se reserva el poder establecer controles adicionales, a los aquí dispuestos, en la utilización de los
 créditos contributivos que impactan al Fondo General.
-
 También se estandariza el término de los decretos de exención contributiva para que todos
 tengan un término de 15 años con una posible renegociación por un término adicional de 15 años.
+
 De igual manera, se incorpora el uso de decretos para todos los beneficios de exención
 contributiva, incluyendo la Ley 185 de Fondos de Capital Privado, entre otros.
 
 Se centraliza la facultad de otorgación de decretos y la reglamentación del Código de
 Incentivos en el DDEC disponiéndose que materias fiscales y contributivas se trabajarán en
-
 conjunto con el Departamento de Hacienda. Todos los cambios establecidos por este Código de
 Incentivos son de carácter prospectivo y no afectan a las empresas o individuos con decretos,
 créditos, o incentivos concedidos previo a su aprobación.
@@ -991,7 +990,7 @@ según enmendada, 115 Stat. 272 (2001).
 (71) Valores. — significa cualquier nota, bono, pagaré, evidencia de deuda, opciones,
 contratos de futuros, los llamados forwards, acciones, y cualquier otro instrumento similar o
 con características similares incluyendo instrumentos derivados según dispuestos mediante
-carta circular, determinación administrativa, reglamento o cualquier otro pronunciamento
+carta circular, determinación administrativa, reglamento o cualquier otro pronunciamiento
 conjunto entre el Secretario de Hacienda y el Secretario del DDEC.
 
 Sección 1020.02. — Definiciones Aplicables a Actividades de Individuos. — (13 L.P.R.A. §
@@ -2197,10 +2196,21 @@ Secretario de Agricultura, la cual certifique que durante dicho año se dedicó 
 de una actividad que cualifica como un negocio agroindustrial, según dicha actividad se
 describe en el párrafo (2) del apartado (a) de la Sección 2081.01, y que derive el cincuenta y
 un por ciento (51%) o más de su ingreso bruto de un negocio agroindustrial como operador,
-dueño o arrendatario, según conste en su planilla de contribución sobre ingresos o cincuenta y
-
+dueño o arrendatario, segun conste en su planilla de contribución sobre ingresos o cincuenta y
 un por ciento (51%) del valor de la producción y/o inversión de un negocio agroindustrial como
-operador, dueño o arrendatario.
+
+operador, dueño o arrendatario. La certificación de agricultor bonafide será expedida por el
+Secretario de Agricultura y tendrá una vigencia de cuatro (4) años. Se condiciona la posesión
+de esta certificacion a la presentación anual de la planilla de contribución sobre ingresos ante
+el Secretario de Agricultura. Si de una evaluación llevada a cabo por el Secretario de
+Agricultura se determinara que se ha incumplido con alguna de las disposiciones de esta Ley,
+la certificación sera revocada inmediatamente.
+
+Cualquier persona a quien se le revoque una certificación de agricultor bonafide estará
+impedida de solicitar la certificación por el término fijo de un (1) año. Las deducciones,
+beneficios o exenciones reconocidas en esta Ley que hayan sido obtenidas ilegalmente serán
+devueltas a la agencia, corporación, departamento, instrumentalidad, municipio o negociado
+que las haya otorgado.
 (2) Trabajadores Agrícolas. — Toda persona que trabaje mediante remuneración en labores
 que conduzcan a la producción agrícola o pecuaria, el mantenimiento de una finca o sus
 dependencias directas que incida en el almacenamiento, la transportación, la distribución y el
@@ -2235,6 +2245,7 @@ tierra.
 (4) Fianza. — Significa una carta de crédito contingente e irrevocable emitida por una
 Institución Financiera autorizada a hacer negocios en Puerto Rico, una garantía de una
 compañía de fianzas o seguros, o una garantía emitida por una Persona con un buen historial
+
 crediticio, en cada caso aceptable para el Secretario de Hacienda o el Secretario del DDEC,
 según sea el caso, a efectos de que se completará un Proyecto Fílmico dentro de los términos
 y parámetros propuestos. En el caso de Proyectos Fílmicos, el término “Fianza” incluirá una
@@ -2244,7 +2255,6 @@ Proyecto Fílmico. El término no incluirá preproducción ni postproducción.
 (6) Gastos de Producción. — Significa aquellos gastos de desarrollo, preproducción,
 producción y postproducción incurridos directamente en la producción de un Proyecto Fílmico.
 Sólo se incluirán los gastos atribuibles al desarrollo de un Proyecto Fílmico cuando no menos
-
 del cincuenta por ciento (50%) de la Fotografía Principal del Proyecto Fílmico se lleve a cabo
 en Puerto Rico. Los gastos atribuibles a preproducción, producción y postproducción no
 tendrán que cumplir con el requisito de cincuenta por ciento (50%) de la Fotografía Principal
@@ -2282,6 +2292,7 @@ relacionados;
 color, efectos visuales y otros relacionados, incluyendo el alquiler de las salas
 especializadas y los equipos de postproducción dentro de las mismas;
 (E) alquiler de facilidades y equipo;
+
 (F) alquiler de vehículos, incluso aviones o embarcaciones, siempre y cuando el avión
 o la embarcación a alquilarse esté registrado en, y tenga como puerto principal Puerto
 Rico, y el alquiler esté limitado a viajes dentro de Puerto Rico, su espacio aéreo y aguas
@@ -2290,7 +2301,6 @@ territoriales;
 (H) pasajes de avión, siempre y cuando se compren a través de una agencia o compañía
 de viajes basada en Puerto Rico para realizar viajes hacia y desde Puerto Rico, o dentro
 de Puerto Rico, directamente atribuibles al Proyecto Fílmico;
-
 (I) cobertura de un seguro o Fianza, siempre y cuando sea adquirida a través de un
 productor de seguros autorizado a hacer negocios en Puerto Rico; y
 (J) otros costos directamente atribuibles al Proyecto Fílmico, conforme a la práctica
@@ -2327,6 +2337,7 @@ o un Estudio de postproducción.
 y es responsable del financiamiento y de la producción del Proyecto Fílmico; y
 (ii) directa o indirectamente, individualmente o junto a otros productores Personas
 Domésticas, tiene derecho a recibir no menos del treinta por ciento (30%) de las ganancias
+
 netas del Proyecto Fílmico a ser distribuidas entre los productores del Proyecto Fílmico,
 luego del repago del financiamiento y demás obligaciones económicas.
 (11) Proyecto Fílmico. — Significa una o más de las actividades contempladas en el párrafo
@@ -2374,6 +2385,7 @@ disposiciones del Capítulo 3 del Subtítulo B.
 disposiciones de Capítulo 6 del Subtítulo B.
 (3) Todo decreto otorgado bajo las disposiciones de otra Sección o capítulo de este Código
 no tendrá un requisito de creación de empleos.
+
 (c) Para propósitos de esta Sección, un “empleado directo” es todo individuo residente de Puerto
 Rico que el Negocio Exento ha contratado como empleado, sea a tiempo completo, parcial o
 temporero, para participar directamente en las actividades cubiertas por el decreto. Para propósito
@@ -2382,7 +2394,6 @@ Exento durante el año contributivo, se deberá sumar el total de horas trabajad
 empleados directos de éste durante el año y dividir la cantidad resultante por dos mil ochenta
 (2,080). El resultado, sin tomar en cuenta números decimales, será el número de empleados
 directos durante dicho año contributivo. Para estos propósitos, las horas de vacaciones y otras
-
 licencias autorizadas podrán tomarse en cuenta como horas trabajadas. No obstante, las horas de
 tiempo extra, en exceso de 40 horas semanales, no podrán considerarse.
 
@@ -2420,13 +2431,13 @@ requeridos, se entenderá que cumplió con dicho requisito. Esta excepción no p
 en más de tres (3) ocasiones durante la vigencia del Decreto.
 (2) Si el Negocio Exento no cumplió con por lo menos el ochenta por ciento (80%) de los
 empleos requeridos, deberá solicitar al Secretario que le permita cumplir con dicho requisito
+
 con la cantidad mantenida durante el año. Dicha solicitud contendrá las razones para el
 incumplimiento, las medidas correctivas que el Negocio Exento tomará para cumplir con el
 requisito y cualquier otra información que el Secretario requiera mediante reglamento u otra
 publicación de carácter general. Disponiéndose que el cumplimiento del requisito de empleos
 mediante este párrafo no podrá ser utilizado en más de dos (2) ocasiones durante la vigencia
 del Decreto.
-
 (3) Se faculta al Secretario a conceder las excepciones dispuestas en los párrafos (1) o (2) de
 este apartado en exceso de los años allí dispuestos si sirve a los mejores intereses de Puerto
 Rico.
@@ -2461,15 +2472,14 @@ Exento bajo este Código estará sujeto a una tasa fija preferencial de contribu
 de un cuatro por ciento (4%), en lugar de cualquier otra contribución sobre ingresos, si alguna,
 dispuesta por el Código de Rentas Internas de Puerto Rico o cualquier otra ley. Para propósito
 de esta exención, los fondos provenientes de una póliza de seguros por concepto de
+
 interrupción de negocio (business interruption) que cubra las actividades elegibles de un
 Negocio Exento, serán considerados Ingreso Exento.
-
 (b) Distribuciones. —
 (1) Los accionistas o socios de una corporación o sociedad que es un Negocio Exento que
 posea un Decreto otorgado bajo este Código no estarán sujetos a contribución sobre ingresos
 sobre distribuciones de dividendos o beneficios del Ingreso Exento de tal Negocio Exento, o
 en el caso de un Negocio Exento que no sea una corporación doméstica, sobre distribuciones
-
 de dividendos o beneficios del ingreso de fuentes fuera de Puerto Rico devengado por el
 Negocio Exento, según se dispone en el Código de Rentas Internas de Puerto Ricov.
 (2) Imputación de Distribuciones Exentas. —
@@ -2507,6 +2517,7 @@ aplicables tales deducciones, podrá deducir la pérdida contra su Ingreso de De
 Industrial de la operación que incurrió la pérdida.
 (3) Deducción por Arrastre de Pérdidas de Años Anteriores. — Se concederá una deducción
 por arrastre de pérdidas incurridas en años anteriores, según se dispone a continuación:
+
 (i) El exceso sobre las pérdidas deducibles bajo el párrafo (2) de este apartado podrá
 arrastrarse contra el Ingreso Exento de años contributivos subsiguientes. Las pérdidas se
 arrastrarán en el orden en que se incurrieron.
@@ -2515,7 +2526,6 @@ contributiva flexible que se dispone en la Sección 2011.05 de este Código est�
 podrá arrastrarse solamente contra el Ingreso Exento generado por el Negocio Exento, bajo
 el Decreto bajo el cual se hizo la elección de la Sección 2011.05 de este Código. Las
 pérdidas se arrastrarán en el orden en que se incurrieron.
-
 (iii) Una vez vencido el período de exención para propósitos de contribución sobre
 ingresos, las pérdidas netas incurridas en la operación declarada exenta bajo este Código,
 así como cualquier exceso de la deducción permitida bajo las Secciones 2062.06 y 2072.07,
@@ -2552,42 +2562,45 @@ Sección 2011.04. — Contribuciones Municipales. — (13 L.P.R.A. § 45034)
 
 (a) El ingreso de actividades elegibles de un Negocio Exento bajo este Código tendrá un cincuenta
 por ciento (50%) de exención en las contribuciones municipales, entiéndase sobre las patentes
+
 municipales, arbitrios municipales y otras contribuciones municipales impuestas por cualquier
-ordenanza municipal.
+ordenanza municipal. Los municipios podrán extender una exención mayor a la aquí dispuesta
+según lo establecido en los artículos 2.109, 2,110 y 7.239 de la Ley 107-2020, conocida como
+“Código Municipal de Puerto Rico”, con excepción de la Contribución Municipal sobre la
+Propiedad, que se regirá según lo dispuesto en el Libro VII, Capítulo II de la Ley 107-2020.
 (b) Tipo contributivo. — La porción tributable del volumen de negocios estará sujeta, durante el
 término del Decreto, al tipo contributivo que esté vigente a la fecha de la firma del Decreto,
 independientemente de cualquier enmienda posterior realizada al mismo.
 (c) Exención del primer semestre. — El Negocio Exento que posea un Decreto otorgado bajo el
 Código gozará de exención total sobre las patentes municipales aplicables al volumen de negocios
 de dicho Negocio Exento durante el semestre del Año Fiscal del Gobierno en el cual el Negocio
-
-Exento comience operaciones en cualquier municipio, a tenor con lo dispuesto en la “Ley de
-Patentes Municipales”.
-(d) Período de prescripción para la tasación y cobro de la patente. — Todo Negocio Exento bajo
-este Código o bajo Leyes de Incentivos Anteriores podrá renunciar al beneficio del descuento de
-cinco por ciento (5%) por pronto pago dispuesto en la Sección 11 de la “Ley de Patentes
-Municipales”, y realizar el pago total de su patente municipal en la fecha dispuesta por dicha ley.
+Exento comience operaciones en cualquier municipio, a tenor con lo dispuesto en el "Código
+Municipal de Puerto Rico".
+(d) Periodo de prescripción para la tasación y cobro de la patente. — Todo Negocio Exento bajo
+este Código o bajo leyes de incentivos anteriores podrá renunciar al beneficio del descuento de
+cinco por ciento (5%) por pronto pago dispuesto en el Artículo 7.208 del "Código Municipal de
+Puerto Rico", y realizar el pago total de su patente municipal en la fecha dispuesta por dicha ley.
 Disponiéndose, que en el caso de los Negocios Exentos que opten por realizar el pronto pago y
-renunciar al descuento, el período de prescripción para la tasación y cobro de la patente impuesta
-bajo la “Ley de Patentes Municipales” será de tres (3) años a partir de la fecha en que se rinda la
-Declaración sobre el Volumen de Negocios, en lugar de los términos dispuestos en los apartados
-(a) y (b) de la Sección 19 de la “Ley de Patentes Municipales”.
+renunciar al descuento, el periodo de prescripción para la tasación y cobro de la patente impuesta
+bajo el "Código Municipal de Puerto Rico" será de tres (3) años a partir de la fecha en que se rinda
+la Declaración sobre el Volumen de Negocios, en lugar de los términos dispuestos en los apartados
+(a) y (b) del Artículo 7.216 del "Código Municipal de Puerto Rico".
 (e) Ganancias de capital. — Las ganancias netas de capital, así como cualquier otra ganancia neta
 obtenida en la venta de cualquier activo o propiedad utilizada en las operaciones exentas estarán
 sujetas a contribuciones municipales (patentes), en la porción tributable, solamente en cuanto al
-monto de la ganancia neta, si alguna, en lugar de los términos dispuestos en la “Ley de Patentes
-Municipales”.
+monto de la ganancia neta, si alguna, en lugar de los términos dispuestos en el "Código Municipal
+de Puerto Rico", sujeto a lo dispuesto en el inciso (a) de esta Sección.
 (f) Arbitrios de construcción. — Un Negocio Exento que posea un Decreto otorgado bajo este
 Código y sus contratistas y subcontratistas estarán setenta y cinco por ciento (75%) exentos de
 cualquier contribución, impuesto, derecho, licencia, arbitrios de construcción, arbitrio, tasa o tarifa
 impuesta por cualquier ordenanza municipal sobre la construcción de obras a ser utilizadas por
 dicho Negocio Exento en sus operaciones, sin que se entienda que dichas contribuciones incluyen
 la patente municipal impuesta sobre el volumen de negocios del contratista o subcontratista del
-Negocio Exento. En aquellos Decretos bajo este Código o Leyes de Incentivos Anteriores en donde
+Negocio Exento. En aquellos Decretos bajo este Código o leyes de incentivos anteriores en donde
 sea aplicable la exención dispuesta en este apartado, se entenderá que: (1) una obra de construcción
 será utilizada por un Negocio Exento en la medida que se lleve a cabo dentro de los predios donde
 ubica la operación y para facilitar la operación del Negocio Exento, independientemente de si el
-Negocio Exento posee dichos predios o cualquier parte de éste a título propietario, arrendamiento
+Negocio Exento posee dichos predios o cualquier parte de este a título propietario, arrendamiento
 o cualquier otro modo, y (2) a tales fines, ni el Negocio Exento para cuyo beneficio se lleva a cabo
 una obra de construcción, ni sus contratistas o subcontratistas, tendrán que presentar una
 certificación emitida por un municipio como evidencia de haber pagado los arbitrios de
@@ -2649,7 +2662,6 @@ Sección 2013.02. — Beneficios Contributivos. — (13 L.P.R.A. § 45052)
 El Ingreso Exento generado por las actividades llevadas a cabo por un Negocio Exento en las
 islas municipio de Vieques y Culebra estará sujeto a una tasa fija de contribución sobre ingresos
 de dos por ciento (2%) por un periodo de cinco (5) años, y cuatro por ciento (4%) por el periodo
-
 remanente del Decreto. Además, el Negocio Exento gozará de un cien por ciento (100%) de
 exención en contribuciones sobre la propiedad mueble e inmueble, así como de contribuciones
 municipales por los primeros cinco (5) años del Decreto de Exención. El período remanente de
@@ -2679,12 +2691,13 @@ Sección 2014.01. — Proyectos Estratégicos. — (13 L.P.R.A. § 45061)
 El Secretario del DDEC, con el endoso favorable del Secretario de Hacienda, tendrá la facultad
 de designar mediante el Reglamento de Incentivos aquellas actividades y proyectos que se
 considerarán estratégicos para fines de este Código. Además, como parte de la reforma de capital
+
 humano del Gobierno, el Secretario del DDEC, con el endoso favorable del Secretario de
 Hacienda, a través del Fondo de Incentivos Económicos u otras fuentes, tendrá la potestad de
 otorgar incentivos que promuevan el desarrollo y creación de empleos en industrias de alto impacto
 que se consideren Proyectos Estratégicos. El Secretario del DDEC y el Secretario de Hacienda se
-asegurarán de que los incentivos estén basado en el mejor interés y para el bienestar económico y
-social de Puerto Rico.
+asegurarán de que los incentivos estén basados en el mejor interés y para el bienestar económico
+y social de Puerto Rico.
 
 Sección 2014.02. — Actividad Novedosa Pionera. — (13 L.P.R.A. § 45062)
 
@@ -2694,7 +2707,6 @@ anterioridad a los doce (12) meses que terminan en la fecha en que se solicita l
 actividad novedosa pionera, y que ésta posee características, atributos o cualidades especiales e
 impactantes para el beneficio del desarrollo socioeconómico de Puerto Rico, incluyendo un perfil
 de los empleos a ser creados por la referida actividad novedosa pionera.
-
 (b) Determinación de Actividad Novedosa Pionera. — Para determinar si una actividad constituye
 una actividad económica novedosa pionera, el Secretario del DDEC considerará el impacto
 económico que dicha actividad representará para Puerto Rico, a base de factores prioritarios, en
@@ -2801,6 +2813,7 @@ Residente Inversionista vivía fuera de Puerto Rico. Para años contributivos po
 diciembre de 2016, la ganancia de capital se considerará ingreso de fuentes fuera de Puerto Rico
 para propósitos de la contribución sobre ingresos que dispone el Código de Rentas Internas de
 Puerto Rico.
+
 (b) Apreciación después de convertirse en Individuo Residente de Puerto Rico. — La totalidad de
 la ganancia neta de capital que genere un Individuo Residente Inversionista relacionada con
 cualquier apreciación que tuvieran Valores u Otros Activos, luego de éste convertirse en Individuo
@@ -2825,7 +2838,6 @@ ingresos según dispuesto en el Código de Rentas Internas de Puerto Rico. Los s
 en exceso de cien mil dólares ($100,000) estarán totalmente exentos del pago de contribución
 sobre ingresos, incluyendo la contribución básica alterna dispuesta en el Código de Rentas Internas
 de Puerto Rico.
-
 (b) Para recibir este beneficio contributivo por concepto de salarios devengados, el Profesional de
 Difícil Reclutamiento tendrá que ocupar un puesto a Tiempo Completo en un Negocio Exento con
 un Decreto vigente, según se establece en este Código. Además, para acogerse a los beneficios
@@ -2847,11 +2859,13 @@ acuerdo con los términos y condiciones del mismo y este Código.
 (1) Contribución sobre ingresos. —
 (i) Los Ingresos Elegibles devengados por Médicos Cualificados que posean un Decreto
 bajo este Código estarán sujetos, en lugar de cualquier otra contribución sobre ingresos
+
 dispuesta por el Código de Rentas Internas de Puerto Rico o cualquier otra ley, a una tasa
 fija preferencial de contribución sobre ingresos de cuatro por ciento (4%). El Ingreso
 Elegible será aquel generado al ofrecer Servicios Médicos Profesionales durante todo el
 período del Decreto, a partir su fecha de efectividad. La fecha de efectividad se fijará como
 sigue:
+
 (A) La fecha de efectividad de un Decreto será el 1 de enero del Año Contributivo en
 el cual el Médico Cualificado presente la solicitud de Decreto.
 (B) Cuando el Decreto corresponda a un Médico Cualificado que no sea un Individuo
@@ -2871,7 +2885,6 @@ Puerto Rico, y se convierta en un Individuo Residente de Puerto Rico.
 (ii) Exención aplicable al ingreso por concepto de dividendos devengados. — Los
 Dividendos Elegibles de Médicos Cualificados estarán exentos de retención de
 contribución sobre ingresos en el origen y del pago de contribuciones sobre ingresos de
-
 Puerto Rico, incluyendo la contribución básica alterna provista por el Código, hasta un tope
 de doscientos cincuenta mil dólares ($250,000) por Año Contributivo.
 (c) Período de Exención. — Todo Médico Cualificado que posea un Decreto de exención bajo
@@ -2891,12 +2904,14 @@ podrá ser base para que el Médico Cualificado solicite al Secretario una dispe
 con el requisito de servicio a tiempo completo como Médico Cualificado para que no se le revoque
 el Decreto. El Secretario evaluará la solicitud utilizando, como mínimo, los mismos requisitos
 dispuestos en este apartado para la evaluación de extensión de un Decreto.
+
 (e) Cirujanos Cardiovasculares — El Secretario del Departamento de Desarrollo Económico y
-Comercio podrá otorgar los Decretos dispuestos en esta Sección, luego del 30 de junio de 2022,, a
+Comercio podrá otorgar los Decretos dispuestos en esta Sección, luego del 30 de junio de 2022, a
 cirujanos cardiovasculares, sean residentes o no residentes de Puerto Rico, siempre y cuando el
 Secretario del Departamento de Salud, haya emitido una Certificación de que rinden o rendirán
 servicios como cirujanos a tiempo completo al Centro Cardiovascular, durante la vigencia de su
 Decreto.
+
 El Decreto otorgado bajo la presente disposición contendrá todos los beneficios y requisitos
 dispuestos en esta Ley, aplicables a Médicos Cualificados. Todo Decreto, antes de su otorgación,
 deberá contar con la aprobación del Secretario de Hacienda. Todo Cirujano Cardiovascular
@@ -2910,6 +2925,7 @@ disposición. El Secretario del Departamento de Salud no podrá considerar solic
 recibida luego del 31 de diciembre de 2024. No obstante, esta fecha no será impedimento para que
 el Secretario del Departamento de Desarrollo Económico y Comercio pueda otorgar los decretos
 dispuestos en esta sección luego de dicha fecha.
+
 Sólo se entenderá como cirujanos cardiovasculares elegibles bajo esta disposición, aquellos
 cirujanos cardiovasculares que presten servicios a tiempo completo al Centro Cardiovascular, o
 que estén contratados para prestar servicios a tiempo completo al Centro Cardiovascular, durante
@@ -2936,6 +2952,7 @@ prestados a otras personas, naturales o jurídicas, que no sean la Universidad d
 Institución de Educación Superior.
 (b) Se provee una exención de contribución sobre ingresos para la compensación que reciba un
 Investigador o Científico Elegible por servicios que preste por concepto de actividades de
+
 investigación y desarrollo de ciencia y tecnología que se lleven a cabo en el distrito establecido en
 el Artículo 7 de la Ley 214-2004, según enmendada, hasta la cantidad de doscientos cincuenta mil
 dólares ($250,000). Para propósitos de este párrafo, el término “Investigador o Científico Elegible”
@@ -2961,7 +2978,6 @@ Reválida de Medicina Dental o los requisitos de licenciamiento aplicable a vete
 aplique, que se comprometan a establecer su práctica médica, de odontología, veterinaria o de
 investigación científica en el área de la salud, y permanecer en Puerto Rico por un periodo de siete
 (7) años consecutivos. El Secretario del DDEC deberá dar prioridad a aquellos médicos, dentistas,
-
 veterinarios o investigadores que cursaron sus estudios básicos de medicina, medicina dental,
 veterinaria o de investigación científica en el área de la salud en Puerto Rico. La subvención podrá
 ser de hasta un máximo de sesenta y cinco mil dólares ($65,000) para sufragar su deuda estudiantil
@@ -2981,6 +2997,7 @@ un cinco por ciento (5%) por año hasta finalizar término de siete (7) años.
 cantidades máximas y los términos bajo los cuales se otorgará este beneficio, entre los cuales se
 podrán considerar, sin que se entienda como una limitación, los siguientes criterios: (i)
 especialidades o subespecialidades médicas, de odontología, veterinarias o de investigación
+
 científica en el área de la salud para las cuales existe escasez de médicos; (ii) áreas geográficas
 con escasez de médicos primarios, dentistas, veterinarios o investigadores científicos en el área de
 la salud y (iii) áreas geográficas en las que el médico, dentista, veterinario o investigador científico
@@ -3006,7 +3023,6 @@ contribución sobre ingresos bajo el Código de Rentas Internas. En tal caso la 
 cualquier partida de ingreso, ganancia, pérdida, deducción o crédito incluida en el ingreso
 atribuible al fideicomitente bajo el Código de Rentas Internas se determinará como si tal partida
 fuese realizada directamente de la fuente de la cual fue realizada por el fideicomiso, o devengada
-
 en la misma manera que fue devengada por el fideicomiso. Una elección realizada bajo este inciso,
 una vez realizada, solo podrá ser revocada mediante el procedimiento que a dichos efectos
 establezca el Secretario de Hacienda.
@@ -3026,6 +3042,7 @@ a dichos Fideicomisos con posterioridad a la terminación de las exenciones conc
 Código siempre y cuando el Decreto no hubiese sido revocado a tenor con la Sección 6020.09(a).
 (d) Todo Individuo Residente Inversionista al cual se le emita un Decreto bajo las disposiciones
 de este Código podrá transferir o donar libremente en vida, y a su entera discreción, todo o parte
+
 de sus bienes a los fideicomisos descritos en esta Sección, irrespectivamente de que se trate de
 bienes muebles o inmuebles, tangibles o intangibles, de la localización de dichos bienes, y de
 cualquier disposición legal o reglamentaria en Puerto Rico que resulte contraria o inconsistente
@@ -3051,7 +3068,6 @@ Puerto Rico.
 (c) Todo Individuo Residente Inversionista comenzando el segundo Año Contributivo de haber
 recibido su Decreto, junto con los informes anuales deberá incluir evidencia de haber realizado
 una aportación anual de por lo menos diez mil dólares ($10,000) a entidades sin fines de lucro que
-
 operen en Puerto Rico y estén certificadas bajo la Sección 1101.01 del Código de Rentas Internas
 de Puerto Rico, que no sea controlada por la misma persona que posee el Decreto ni por sus
 descendientes o ascendientes. La evidencia de la aportación anual a entidades sin fines de lucro
@@ -3070,6 +3086,7 @@ especialidad de la odontología a Tiempo Completo;
 que le aplique;
 (5) prestar las horas de servicio comunitario según se establece en el párrafo (1) del apartado
 (b) de esta Sección;
+
 (6) Práctica médica. —
 (i) Cuando el solicitante sea un Médico Cualificado que se encuentre cursando estudios de
 residencia como parte de un programa acreditado sea o no un Individuo Residente de
@@ -3084,9 +3101,10 @@ Puerto Rico, si la determinación del Secretario del DDEC es favorable, se podr�
 Decreto y el Médico Cualificado tendrá un término de ciento veinte (120) días para
 establecer su residencia en Puerto Rico y comenzar su práctica médica o dental en el área
 geográfica que indicó en su solicitud.
-(7) Cumplir con cualquier otro requisito que se establezca en el Decreto.
 
+(7) Cumplir con cualquier otro requisito que se establezca en el Decreto.
 (b) Requisitos. —
+
 (1) Servicios Comunitarios. —
 (A) Todo Médico Cualificado que posea un Decreto concedido bajo este Código cumplirá
 con el equivalente a ciento ochenta (180) horas anuales de servicios comunitarios sin
@@ -3097,7 +3115,6 @@ y en escuelas de medicina en la educación de estudiantes de medicina, planes de
 intramural de escuelas de medicina, médicos residentes y otros profesionales de la salud;
 (ii) prestar servicios médicos en regiones que el Colegio de Médicos de Puerto Rico o el
 Colegio de Cirujanos Dentistas de Puerto Rico, según aplique, en conjunto a el
-
 Departamento de Salud de Puerto Rico determinen que carecen de ciertos servicios
 médicos o dentales especializados; (iii) proveer servicios de guardia en hospitales
 seleccionados por el Colegio de Médicos de Puerto Rico en conjunto a el Departamento de
@@ -3105,24 +3122,29 @@ Salud de Puerto Rico; (iv) ofrecer seminarios sobre prevención y otros temas de
 comunidad o para el adiestramiento o la educación continua de los estudiantes y
 profesionales médicos o dentales de Puerto Rico; (v) prestar Servicios Médicos
 Profesionales a poblaciones desventajadas a través de entidades sin fines de lucro.
+
 En la alternativa, un Médico Cualificado podrá cumplir con el requisito de este apartado al
 prestar servicios médicos o dentales como parte de un contrato de servicios con el Plan de Salud
 del Gobierno de Puerto Rico. En esta modalidad del Plan de Salud del Gobierno, el Médico
 Cualificado deberá cumplir con los requisitos de las ciento ochenta (180) horas, pero la labor no
 se tendrá que ofrecer gratuitamente y se podrá ofrecer como empleado o contratista independiente
 de la persona o entidad contratante con el Plan de Salud del Gobierno de Puerto Rico.
+
 El Secretario del DDEC podrá establecer mediante el Reglamento de Incentivos, carta circular
 o determinación administrativa, los requisitos de servicios comunitarios que se requieren en este
 Código. El Secretario del DDEC solicitará y considerará las propuestas del Colegio de Médicos.
 En las normas que se adopten, se establecerán los métodos de fiscalización necesarios para
+
 asegurar el cumplimiento del Médico Cualificado con su obligación de brindar servicios
 comunitarios.
 (c) Criterios para evaluar las solicitudes de Decreto sometidas por Médicos Cualificados. —
+
 (1) Previo a conceder un Decreto bajo este Código, el Secretario del DDEC deberá determinar
 que éste resulta en beneficio de los mejores intereses económicos y sociales del pueblo de
 Puerto Rico.
 (2) Los criterios para determinar si la concesión del Decreto resulta en beneficio para los
 mejores intereses económicos y sociales del pueblo de Puerto Rico son los siguientes:
+
 (i) Impacto económico de la concesión del Decreto.
 (ii) Las especialidades o subespecialidades que el médico solicitante posee o que se
 encuentra en proceso de obtener como parte de un programa de residencia acreditado.
@@ -3142,7 +3164,6 @@ una necesidad apremiante que requiere la concesión del incentivo.
 Sección 1010.01(a)(30) del Código de Rentas Internas para un Nuevo Puerto Rico, y que
 soliciten un Decreto en o antes del 30 de junio de 2020, al amparo de la Sección 2021.03
 de este Código, podrán no estar sujetos a los requisitos establecidos en este apartado (c),
-
 según lo disponga el Secretario del DDEC mediante el Reglamento de Incentivos, orden
 administrativa, carta circular o cualquier otro comunicado de carácter general.
 
@@ -3159,9 +3180,9 @@ de la Sección 2023.02 de este Código o cese de ser un Individuo Residente de P
 (iii) cese de ejercer su profesión a Tiempo Completo en Puerto Rico;
 (iv) no cumpla con proveer las horas anuales de servicios comunitarios que se requieren en
 la Sección 2023.02(b) de este Código; o
+
 (v) no cumpla con cualquier otro requisito establecido en este Código o mediante el
 Reglamento de Incentivos, carta circular o determinación administrativa.
-
 (b) De ser revocado un Decreto por las razones antes establecidas, el individuo vendrá obligado a
 remitirle al Departamento de Hacienda una suma equivalente a todas las contribuciones no pagadas
 por concepto de ingresos sobre los Ingresos Elegibles y sobre los Dividendos Elegibles de Médicos
@@ -3187,7 +3208,6 @@ iniciativas, internados y primeras experiencias de empleo para jóvenes, así co
 promuevan la creación de microempresas o el desarrollo, autosustento y cultura emprendedora en
 nuestros jóvenes, que no se circunscriban a la enseñanza formal en el aula. A través de estos
 programas, se brindará a los Jóvenes experiencias de desarrollo que propulsen una cultura de
-
 emprendimiento e innovación que permitan que los Jóvenes se inserten en el mercado laboral con
 las mejores destrezas y/o tengan el apoyo suficiente para convertirse en nuevos empresarios.
 
@@ -3207,6 +3227,7 @@ matriculados en instituciones debidamente acreditadas. De la misma forma, el Sec
 DDEC establecerá mediante el Reglamento de Incentivos los criterios y requisitos aplicables a
 primeras experiencias de empleo y otras iniciativas que promuevan el empresarismo, una cultura
 emprendedora y la innovación, así como su alcance y funcionamiento.
+
 (d) Los fondos para el programa descrito en esta Sección provendrán del Fondo de Incentivos
 Económicos.
 
@@ -3233,7 +3254,6 @@ Sección 2026.01. — Cuenta Mi Futuro. — (13 L.P.R.A. § 45181)
 (a) A los efectos de este subcapítulo, el término “Cuenta Mi Futuro” significará un fideicomiso
 creado u organizado por el Gobierno de Puerto Rico bajo las leyes del Gobierno de Puerto Rico
 para el beneficio exclusivo de estudiantes del sistema de educación pública del Gobierno de Puerto
-
 Rico que cumplan con los siguientes requisitos, los cuales deberán hacerse constar en el documento
 constitutivo del fideicomiso:
 
@@ -3252,6 +3272,7 @@ párrafo deberá cumplir con los requisitos aquí expuestos.
 (3) Los fondos en las Cuentas Mi Futuro se invertirán conforme a la Ley 113 de 1995 y de
 manera consistente con los objetivos de este programa para asegurar su viabilidad y
 sostenimiento a largo plazo.
+
 (4) El Gobierno realizará una aportación inicial de mil dólares ($1,000) por cada beneficiario
 elegible. Disponiéndose que cualquier otra persona podrá realizar aportaciones adicionales a
 la Cuenta Mi Futuro, incluyendo personas naturales, relacionadas o no al beneficiario,
@@ -3278,7 +3299,6 @@ la totalidad de los fondos en la cuenta, la Cuenta Mi Futuro quedará inactiva y
 disponible se distribuirá a las personas que contribuyen, prorrata en función a sus
 correspondientes aportaciones; disponiéndose que el dinero aportado por el Gobierno de Puerto
 Rico revertirá al Fondo General para uso en el programa de Cuentas Mi Futuro de esta Sección.
-
 (9) La titularidad de la cuenta mi futuro será del beneficiario elegible para el cual se creó. No
 obstante, el Gobierno de Puerto Rico y cualquier persona que haya aportado a la misma retiene
 los derechos que se estipulan en el párrafo (i) de este inciso (a), con respecto a las devoluciones
@@ -3297,6 +3317,7 @@ de Rentas Internas referentes las distribuciones de activos de la cuenta, la Sec
 Código de Rentas Internas, referente al tratamiento contributivo de las cuentas y la Sección
 1033.15(a)(8) del Código de Rentas Internas, referente a la deducción contributiva por
 aportaciones a la cuenta. Igualmente, los fiduciarios de las Cuentas Mi Futuro deberán cumplir
+
 con los requisitos establecidos por el Comisionado de Instituciones Financieras y aplicables a
 fiduciarios de cuentas de ahorro educativo bajo la Sección 1081.05 del Código de Rentas Internas.
 (d) El Secretario del DDEC, en consulta con el Secretario de Hacienda y el Director Ejecutivo de
@@ -3322,7 +3343,6 @@ humanos, informática y auditoría;
 (5) Industrias Creativas según definidas por la Sección 1020.09 de este Código, incluyendo la
 venta de taquillas fuera de Puerto Rico o la venta de taquillas que sean compradas por turistas
 en Puerto Rico, así como los ingresos relacionados a la transmisión o la venta de derechos de
-
 una grabación para audiencias fuera de Puerto Rico, de espectáculos y producciones musicales
 y eventos de eSports y Fantasy Leagues a ser llevados a cabo en Puerto Rico.
 (6) producción de planos de construcción, servicios de ingeniería y arquitectura, y gerencia de
@@ -3341,6 +3361,7 @@ parte de una red de bloque (blockchain) y los ingresos provenientes del licencia
 suscripciones del programa o cargos por servicio;
 (12) telecomunicación de voz, video, audio y data a personas localizadas fuera de Puerto Rico;
 (13) centro de llamadas (call centers);
+
 (14) centro de servicios compartidos (shared services) que incluyen, pero no se limitan a,
 contabilidad, finanzas, contribuciones, auditoría, mercadeo, ingeniería, control de calidad,
 recursos humanos, comunicaciones, procesamiento electrónico de datos y otros servicios
@@ -3366,7 +3387,6 @@ exhibición de productos y servicios; y/o
 Hacienda, determine que debe tratarse como un servicio elegible por entender que tal
 tratamiento es en el mejor interés y para el bienestar económico y social de Puerto Rico,
 tomando en consideración la demanda que pudiera existir por esos servicios fuera de Puerto
-
 Rico, el total de empleos que se crearán, la nómina, la inversión que el proponente haría en
 Puerto Rico, o cualquier otro factor que merezca consideración especial.
 (b) Un servicio se considerará que es un Servicio de Exportación cuando tal servicio se preste para
@@ -3386,9 +3406,11 @@ circular o cualquier otro comunicado de carácter general, cualquier otro criter
 condición para que un servicio se considere un servicio para exportación, tomando en
 consideración la naturaleza de los servicios prestados, los beneficiarios directos o indirectos y
 cualquier otro factor que sea pertinente para lograr los objetivos de este capítulo.
+
 (c) Se considerará que los servicios, incluyendo los Servicios de Exportación, tienen un Nexo con
 Puerto Rico cuando éstos tengan alguna relación con Puerto Rico, incluyendo servicios
 relacionados con lo siguiente:
+
 (1) actividades de negocios o para la producción de ingresos que han sido o serán llevadas a
 cabo en Puerto Rico;
 (2) el asesoramiento sobre las leyes y los reglamentos de Puerto Rico, así como sobre
@@ -3411,7 +3433,6 @@ la naturaleza de los servicios que se presten, los beneficiarios directos o indi
 y cualquier otro factor que sea pertinente para lograr los objetivos de este Código.
 (e) Los Servicios de Promotor se pueden tratar como Servicios de Exportación,
 independientemente de que tales servicios tengan un Nexo con Puerto Rico.
-
 (f) Un Negocio Elegible que presta Servicios de Exportación o Servicios de Promotor podrá,
 además, dedicarse a cualquier otra actividad o industria o negocio, siempre que mantenga en todo
 momento un sistema de libros, registros, documentación, contabilidad y facturación que
@@ -3431,6 +3452,7 @@ cualquier solicitante que reciba, o haya recibido, beneficios o incentivos contr
 enmendada, la Ley Núm. 8 de 24 de enero de 1987, según enmendada, cualquier otra ley de
 incentivos contributivos anterior o posterior, o cualquier otra ley especial del Gobierno de Puerto
 Rico, que provea beneficios o incentivos similares a los provistos en este Capítulo, según
+
 determine el Secretario del DDEC, en consulta con el Secretario de Hacienda, se considerará un
 Negocio Elegible.
 
@@ -3456,7 +3478,6 @@ pertenecen a terceras personas (hubs);
 (6) de la distribución comercial y mercantil de productos que se manufacturen o cultiven en
 Puerto Rico para jurisdicciones fuera de Puerto Rico;
 (7) de operaciones de ensamblaje, embotellado y empaque de productos para exportación;
-
 (8) cualquier otra actividad de tráfico comercial internacional que se incluya en el Reglamento
 de Incentivos, tomando en consideración la naturaleza de las actividades que se lleven a cabo,
 los beneficios directos o indirectos de la actividad comercial para Puerto Rico, y cualquier otro
@@ -3477,6 +3498,7 @@ de esta Sección, cualquier solicitante que reciba o haya recibido beneficios o 
 contributivos para la exportación de bienes y servicios similares a los provistos en esta Sección
 bajo Leyes de Incentivos Anteriores o posteriores a la Ley 20-2012, según enmendada, la Ley 73-
 2008, según enmendada, la Ley 135-1997, según enmendada, la Ley 8 de 24 de enero de 1987,
+
 según enmendada, o cualquier otra ley especial del Gobierno de Puerto Rico, según determine el
 Secretario del DDEC, se considerará un Negocio Elegible.
 
@@ -3521,6 +3543,7 @@ Reglamento de Incentivos, un método de reconocimiento de tales partidas en aque
 que las condiciones que aplicarían a una Entidad que sea Afiliada, según dicho termino se define
 en la Sección 1020.01 de este Código, se cumplan después del Año Contributivo en el cual el
 ingreso sería de otro modo reconocido en el Código de Rentas Internas.
+
 (d) Limitación de Beneficios. — Si a la fecha de la presentación de la solicitud de Decreto,
 conforme a las disposiciones de este Código, un Negocio Exento estuviera dedicado a proveer
 Servicios de Exportación o Servicios de Promotor para los cuales se conceden los beneficios de
@@ -3530,6 +3553,7 @@ tres (3) Años Contributivos anteriores a la fecha de someter la solicitud, el c
 que dispone el apartado (a) de esta Sección, únicamente en cuanto al incremento del ingreso neto
 de la actividad que genere sobre el ingreso neto promedio del “período base”, el cual se denomina
 como “ingreso de período base”, para fines de este Subcapítulo.
+
 (1) A los fines de determinar el ingreso de período base, se tomará en cuenta el ingreso neto
 de cualquier negocio antecesor del negocio solicitante. Para estos propósitos, “negocio
 antecesor” incluirá cualquier operación, actividad, industria o negocio llevado a cabo por otro
@@ -3545,7 +3569,6 @@ provenientes de tal ingreso no calificará para el tratamiento dispuesto en este
 ciento (25%) anualmente, hasta que se reduzca a cero (0) para el cuarto Año Contributivo de
 aplicación de los términos del Decreto del Negocio Exento según lo que se dispone en este
 Capítulo.
-
 (e) Distribuciones de utilidades y beneficios. —
 (1) Regla General. — Los accionistas, socios o miembros de un Negocio Elegible que posea
 un Decreto otorgado conforme a este Capítulo no estarán sujetos a contribución sobre ingresos
@@ -3554,19 +3577,20 @@ de Exportación de Servicios del Negocio Elegible. Las distribuciones subsiguien
 de Servicios de Exportación que lleve a cabo cualquier corporación o Entidad que tribute como
 corporación o cualquier sociedad también estarán exentas de toda tributación.
 (2) Las distribuciones que se describen en el párrafo (1) anterior se excluirán también del:
+
 (i) ingreso neto sujeto a contribución básica alterna de un individuo, para propósitos del
 Código de Rentas Internas de Puerto Rico;
 (ii) ingreso neto alternativo mínimo de una corporación, para propósitos del Código de
 Rentas Internas de Puerto Rico; e
 (iii) ingreso neto ajustado, según libros de una corporación, para propósitos del Código de
 Rentas Internas de Puerto Rico.
-
 (f) Imputación de distribuciones exentas. — La distribución de dividendos o beneficios que
 realice un Negocio Exento conforme a las disposiciones de este Capítulo, aun después de vencido
 su Decreto, se considerará realizada de su Ingreso de Servicios de Exportación si a la fecha de la
 distribución ésta no excede del balance no distribuido de las utilidades y los beneficios
 acumulados, provenientes de su Ingreso de Exportación de Servicios, a menos que tal Negocio, al
 momento de la declaración, elija distribuir el dividendo o beneficio, total o parcialmente, de otras
+
 utilidades o beneficios. La cantidad, el año de acumulación y el carácter de la distribución hecha
 de las utilidades y los beneficios provenientes del Ingreso de Exportación de Servicios será la
 designada por tal Negocio mediante notificación enviada con el pago de ésta a sus accionistas,
@@ -3638,7 +3662,6 @@ Exento que tenga la obligación de realizar pagos a personas no residentes por c
 uso en Puerto Rico de Propiedad Intangible relacionada con la operación exenta bajo este
 Capítulo, deducirá y retendrá en el origen una contribución igual a aquella impuesta en el
 inciso (i) anterior.
-
 (c) Limitación de beneficios. —
 (1) En el caso de que a la fecha de la presentación de la solicitud de Decreto, conforme a las
 disposiciones de este Código, un Negocio Elegible estuviera dedicado a la actividad de
@@ -3654,6 +3677,7 @@ para fines de este apartado.
 cuenta el ingreso neto de cualquier Negocio Antecesor del negocio solicitante. Para estos
 propósitos “Negocio Antecesor” incluirá cualquier operación, actividad, industria o negocio
 que lleve a cabo otro negocio y que haya sido transferido, o de otro modo adquirido, por el
+
 negocio solicitante, y sin considerar si estaba en operaciones bajo otro nombre legal, o bajo
 otros dueños.
 (3) El ingreso atribuible al Ingreso de Período Base de Comercio de Exportación estará sujeto
@@ -3664,7 +3688,6 @@ para el tratamiento dispuesto en el apartado (c) de esta Sección.
 cantidad por un veinticinco por ciento (25%) anualmente, hasta que sea reducido a cero (0)
 para el cuarto año contributivo de aplicación de los términos del decreto del negocio exento
 bajo este Código.
-
 (d) Distribuciones de utilidades y beneficios. —
 (1) Regla General: Los accionistas, socios o miembros de un Negocio Exento que posea un
 Decreto otorgado conforme a este Capítulo no estarán sujetos a contribución sobre ingresos
@@ -3673,19 +3696,18 @@ de Comercio de Exportación del Negocio Exento. Las distribuciones subsiguientes
 de Comercio de Exportación que efectúe cualquier corporación o Entidad que tribute como
 corporación o cualquier sociedad también estarán exentas de toda tributación.
 (2) Las distribuciones que se describen en este apartado serán excluidas también del:
+
 (i) ingreso neto sujeto a contribución básica alterna de un individuo, para propósitos del
 Código de Rentas Internas de Puerto Rico;
 (ii) ingreso neto alternativo mínimo de una corporación, para propósitos del Código de
 Rentas Internas de Puerto Rico; e
 (iii) ingreso neto ajustado, según libros de una corporación, para propósitos del Código de
 Rentas Internas de Puerto Rico.
-
-(e) Imputación de distribuciones exentas. — La distribución de dividendos o beneficios que realice
-un Negocio Exento que posea un Decreto otorgado bajo este Capítulo, aun después de vencido su
-Decreto, se considerará realizada de su Ingreso de Comercio de Exportación si a la fecha de la
-distribución ésta no excede del balance no distribuido de las utilidades y los beneficios
+(e) Imputación de distribuciones exentas. — La distribución de dividendos o beneficios que
+realice un Negocio Exento que posea un Decreto otorgado bajo este Capítulo, aun después de
+vencido su Decreto, se considerará realizada de su Ingreso de Comercio de Exportación si a la
+fecha de la distribución ésta no excede del balance no distribuido de las utilidades y los beneficios
 acumulados, provenientes de su Ingreso de Comercio de Exportación, a menos que tal Negocio
-
 Exento, al momento de la declaración, elija distribuir el dividendo o beneficio, total o parcialmente,
 de otras utilidades o beneficios. La cantidad, el año de acumulación y el carácter de la distribución
 hecha de las utilidades y los beneficios provenientes del Ingreso de Comercio de Exportación será
@@ -3698,10 +3720,10 @@ realicen a partir de tal fecha se considerarán hechas del balance no distribuid
 o beneficios, pero una vez éste quede agotado por virtud de tales distribuciones, se aplicarán las
 disposiciones de este apartado.
 (g) Deducción y arrastre de pérdidas netas en operaciones. —
-
 (1) Deducción por pérdidas corrientes en las que se incurran en actividades no cubiertas por
 un Decreto. — Si un Negocio Exento que posea un Decreto otorgado bajo este capítulo incurre
 en una pérdida neta en operaciones que no sea atribuible a la operación cubierta por el Decreto,
+
 ésta no se podrá utilizar contra los ingresos de operaciones cubiertas por un Decreto conforme
 a este Capítulo, y se regirá por las disposiciones del Código de Rentas Internas de Puerto Rico.
 (2) Deducción por pérdidas corrientes incurridas en la operación del Negocio Elegible. — Si
@@ -3732,7 +3754,6 @@ Sección 2032.03. — Contribución Sobre la Propiedad. — (13 L.P.R.A. § 4524
 (a) Regla general. — La propiedad mueble e inmueble de un Negocio Exento que se utilice en los
 Servicios de Exportación, Servicios de Promotor o Comercio de Exportación cubiertos por un
 Decreto otorgado bajo este Capítulo, gozarán de un setenta y cinco por ciento (75%) de exención
-
 sobre las contribuciones municipales y estatales sobre la propiedad durante el período de quince
 (15) años de la exención.
 
@@ -3777,7 +3798,6 @@ del DDEC determina que el Promotor cumple con los criterios establecidos y ha pa
 derechos correspondientes, emitirá una notificación al Promotor. El Secretario del DDEC
 mantendrá un registro electrónico de Promotores Cualificados que será público y accesibles en
 el Portal.
-
 (3) El Secretario del DDEC, en colaboración con Invest Puerto Rico Inc., establecerá mediante
 el Reglamento de Incentivos los requisitos para ser Promotor Cualificado. El Promotor
 Cualificado deberá cumplir con, al menos, los siguientes requisitos:
@@ -3790,6 +3810,7 @@ derecho, economía, ciencias, ingeniería, bienes raíces u otros campos afines)
 relacionadas con el establecimiento de negocios en Puerto Rico;
 (iv) someter una certificación de antecedentes penales en la que no se refleje la comisión
 de delitos graves o delitos menos graves que atenten contra la moral y el orden público.
+
 (4) El Promotor Cualificado no podrá recibir los beneficios de este Capítulo por la promoción
 de un Nuevo Negocio en el que tenga cualquier participación, como socio o miembro.
 (5) El Promotor Cualificado no podrá recibir los beneficios de este Capítulo por promover un
@@ -3798,6 +3819,7 @@ decisiones, incluyendo el ser miembro de una Junta de Directores o accionista co
 voto.
 (6) El Promotor Cualificado no podrá emitir ningún tipo de pago, directa o indirectamente
 relacionado con los incentivos que éste haya recibido, a las siguientes personas:
+
 (i) Negocio Nuevo en Puerto Rico, o sus Afiliadas, conforme a las disposiciones del Código
 de Rentas Internas de Puerto Rico.
 (ii) Cualquier oficial, director o empleado de tal Negocio Nuevo en Puerto Rico o de sus
@@ -3821,7 +3843,6 @@ Nuevo en Puerto Rico.
 (9) Invest Puerto Rico Inc. desembolsará el incentivo mediante un acuerdo de servicios entre
 el Promotor Cualificado e Invest Puerto Rico Inc. en un período que no excederá treinta (30)
 días desde que se reciban los fondos del Fondo de Incentivos Económicos.
-
 (10) Invest Puerto Rico Inc. podrá distribuir el incentivo total en diversas etapas y a varios
 Promotores Cualificados que hayan intervenido en el proceso de promoción del Negocio
 Nuevo en Puerto Rico de acuerdo con lo establecido mediante el Reglamento de Incentivos.
@@ -3872,6 +3893,7 @@ Sección 2042.01. — Entidades Financieras Internacionales. — (13 L.P.R.A. §
 conforme a este Capítulo, procedente de las actividades o transacciones permisibles, según
 dispuesto en este Capítulo, estará sujeto a una tasa fija preferencial de contribución sobre
 ingresos de cuatro por ciento (4%), en lugar de cualquier otra contribución sobre ingresos, si
+
 alguna, dispuesta por el Código de Rentas Internas de Puerto Rico o cualquier otra ley, excepto
 por lo dispuesto en el párrafo (2) de esta Sección.
 (2) En el caso de una Entidad Financiera Internacional que opere como una Unidad de un
@@ -3907,7 +3929,6 @@ sociedades provenientes de la “Ley del Centro Financiero Internacional”.
 (7) No estará sujeto a la contribución impuesta por el inciso (A) del párrafo (1) del apartado
 (a) de la Sección 1092.01 del Código de Rentas Internas de Puerto Rico, el ingreso derivado
 por una corporación o sociedad extranjera, que conste de los intereses, cargos por
-
 financiamiento, dividendos o participación en beneficio de sociedades provenientes Entidades
 Financieras Internacionales que posean un Decreto bajo este Código y que cumplan con las
 disposiciones de la “Ley del Centro Financiero Internacional”.
@@ -3917,6 +3938,7 @@ Capítulo y que cumpla con las disposiciones de la “Ley del Centro Financiero 
 (9) Toda Persona Doméstica que sea accionista o socio de una Entidad Financiera Internacional
 que posea un Decreto bajo este Capítulo y que cumpla con las disposiciones de la “Ley del
 Centro Financiero Internacional”, estará sujeta a una contribución sobre ingresos de seis por
+
 ciento (6%) sobre distribuciones de dividendos o beneficios del ingreso neto de tal Entidad
 Financiera Internacional, incluyendo la contribución básica alterna y la contribución
 alternativa mínima, en la medida en que hayan estado sujetos a la tasa fija de contribución
@@ -3951,7 +3973,6 @@ como si el Plan de Activos Segregados fuera un Asegurador Internacional. El Secr
 Hacienda establecerá por reglamento, carta circular, u otra determinación o comunicación
 administrativa de carácter general, cuáles formularios o planillas se deberán presentar con tales
 contribuciones. En el caso de Aseguradores Internacionales con Planes de Activos Segregados
-
 sujetos a contribución, corresponderá al Asegurador Internacional declarar y pagar la
 contribución adeudada por cada uno de tales Planes de Activos Segregados.
 (3) Excepto por lo dispuesto en los párrafos (1) y (2) de este apartado, el ingreso derivado por
@@ -3962,6 +3983,7 @@ de contribuciones impuestas a tenor con las Secciones 1000.01 et seq. del Códig
 Internas de Puerto Rico. El ingreso que derive el Asegurador Internacional o la Compañía
 Tenedora del Asegurador Internacional que cumpla con el Artículo 61.040 del Código de
 Seguros, por razón de la liquidación o disolución de las operaciones en Puerto Rico, se
+
 considerará como un ingreso derivado de las operaciones que se permiten tanto en este
 Capítulo como en la “Ley del Asegurador Internacional”, por lo que tendrá el mismo
 tratamiento y no se incluirá en el ingreso bruto de dichas Entidades.
@@ -3996,7 +4018,6 @@ imponen la obligación de deducir y retener en el origen las contribuciones sobr
 concepto de los pagos realizados a, Personas Extranjeras que sean individuos, no serán
 aplicables a la cantidad de cualesquiera beneficios o intereses recibidos con arreglo a un
 contrato de seguro de vida o de anualidad, ni a los intereses (incluyendo el descuento por
-
 originación, cartas de créditos y otras garantías financieras), dividendos, participaciones en las
 ganancias de sociedades, distribuciones en liquidación total o parcial, u otras partidas de
 ingresos similares a éstos, que se reciba de un Asegurador Internacional o de una Compañía
@@ -4007,6 +4028,7 @@ en Puerto Rico.
 imponen la obligación de deducir y retener en el origen contribuciones sobre ingreso por
 concepto de la participación atribuible al accionista que sea una Persona Extranjera en el
 ingreso de una corporación de individuo, no serán aplicables respecto a la participación
+
 atribuible al accionista, que sea una Persona Extranjera de un Asegurador Internacional o de
 una Compañía Tenedora del Asegurador Internacional que cumpla con el Artículo 61.040 del
 Código de Seguros.
@@ -4040,7 +4062,6 @@ del Código de Rentas Internas de Puerto Rico.
 impuesta por la Sección 1092.02 del Código de Rentas Internas de Puerto Rico.
 (13) Ninguna de las disposiciones de este apartado se interpretará como una limitación a los
 poderes del Secretario de Hacienda de aplicar las disposiciones de la Sección 1040.09 del
-
 Código de Rentas Internas a un Asegurador Internacional o a una Compañía Tenedora del
 Asegurador Internacional que cumpla con el Artículo 61.040 del Código de Seguros.
 (14) Las disposiciones de las Secciones 1111.01 a 1111.11 del Código de Rentas Internas de
@@ -4052,6 +4073,7 @@ seguro de vida o de anualidad a una Persona Extranjera que sea un individuo, est
 las contribuciones sobre caudales relictos y sobre donaciones que impongan esas Secciones.
 Cualesquiera certificados de Acciones o participaciones de un socio en un Asegurador
 Internacional o en una Compañía Tenedora de un Asegurador Internacional que cumpla con el
+
 Artículo 61.040 del Código de Seguros que sean propiedad de una Persona Extranjera que sea
 un individuo, y cualesquiera bonos, pagarés u otras obligaciones de deuda de un Asegurador
 Internacional o de una Compañía Tenedora de un Asegurador Internacional que cumpla con el
@@ -4098,6 +4120,7 @@ participación distribuible en el ingreso del Fondo de Capital Privado o del Fon
 Privado de Puerto Rico, con excepción del Banco de Desarrollo Económico, que estará exento
 de tributación si así lo dispone su ley orgánica. En los casos de Inversionistas Acreditados que
 no sean Inversionistas Acreditados Residentes, el Fondo de Capital Privado o el Fondo de
+
 Capital Privado de Puerto Rico retendrá en su origen la contribución correspondiente y la
 remitirá al Departamento de Hacienda. En ambos casos la contribución se pagará de acuerdo
 con las siguientes reglas:
@@ -4130,7 +4153,6 @@ a la Sección 1071.02 del Código de Rentas Internas de Puerto Rico.
 Inversionistas Acreditados del Fondo de Capital Privado o del Fondo de Capital Privado
 de Puerto Rico en la venta de su interés propietario en tales fondos estarán sujetas a
 contribución sobre ingresos a una tasa fija de un cinco por ciento (5%) en el Año
-
 Contributivo en que ocurra la venta o se perciba el ingreso en lugar de cualquier otra
 contribución dispuesta por el Código de Rentas Internas de Puerto Rico. En aquellas
 instancias en que, dentro de noventa (90) días contados a partir de la venta, el Inversionista
@@ -4144,6 +4166,7 @@ distribuible de los Inversionistas Acreditados en las pérdidas netas de capital
 incurra el Fondo de Capital Privado o el Fondo de Capital Privado de Puerto Rico, se podrá
 tomar como una deducción por los Inversionistas Acreditados Residentes de tales fondos
 proporcionalmente a la participación en las pérdidas de estos fondos siempre y cuando tales
+
 pérdidas sean atribuibles a una corporación, compañía de responsabilidad limitada o
 sociedad, doméstica o extranjera, que derive no menos del ochenta por ciento (80%) de su
 ingreso bruto durante los tres (3) últimos años por concepto de ingresos de fuentes de
@@ -4176,7 +4199,6 @@ una contribución sobre ingresos que se computará a base de una tasa fija de do
 por ciento (2.5%) en lugar de cualquier otra contribución impuesta por el Código de Rentas
 Internas de Puerto Rico, en el Año Contributivo en que ocurre la venta, incluyendo la
 contribución básica alterna y la contribución alternativa mínima, las cuales no serán
-
 aplicables a los Inversionistas Acreditados del Fondo de Capital Privado o del Fondo de
 Capital Privado de Puerto Rico. Éstas se informarán por separado al Inversionista,
 conforme a la Sección 1071.02 del Código de Rentas Internas de Puerto Rico.
@@ -4190,6 +4212,7 @@ Privado o del Fondo de Capital Privado de Puerto Rico, pagará una contribución
 ingresos que se computará utilizando una tasa fija de cinco por ciento (5%) en lugar de
 cualquier otra contribución impuesta por el Código de Rentas Internas de Puerto Rico,
 incluyendo la contribución básica alterna y la contribución alternativa mínima. Los gastos
+
 de operación del Fondo de Capital Privado o del Fondo de Capital Privado de Puerto Rico
 serán asignados a las distintas clases de ingresos del Fondo (excepto las ganancias de
 capital) en proporción al monto del ingreso bruto de cada clase.
@@ -4219,7 +4242,6 @@ Municipal sobre la Propiedad de 1991”.
 de Puerto Rico, así como las distribuciones que tales Entidades hagan a sus Inversionistas
 Acreditados, no se considerarán “ingreso bruto” ni estarán comprendidas en la definición de
 “volumen de negocio” para propósitos de la “Ley de Patentes Municipales”.
-
 (2) Los Fondos de Capital Privado y los Fondos de Capital Privado de Puerto Rico estarán
 exentos de la radicación de la correspondiente planilla de volumen de negocios que dispone la
 “Ley de Patentes Municipales”.
@@ -4227,7 +4249,6 @@ exentos de la radicación de la correspondiente planilla de volumen de negocios 
 (1) A partir de que un Fondo de Capital Privado o un Fondo de Capital Privado de Puerto Rico
 haya cumplido con los requisitos de inversión que se proveen en este Capítulo, todo
 Inversionista Acreditado Residente que invierta en:
-
 (i) Un Fondo de Capital Privado podrá tomar una deducción hasta un máximo del treinta
 por ciento (30%) de la base ajustada de su Inversión de Capital Privado, según se determine
 tal base ajustada bajo el Código de Rentas Internas de Puerto Rico. El Inversionista
@@ -4236,6 +4257,7 @@ invertido en todo o en parte tal inversión y por los diez (10) años siguientes
 invierte parcialmente la Inversión de Capital Privado, los diez (10) años relacionados con
 tal porción se contarán a partir del año en que ésta se invirtió. En los casos en que la
 inversión se haga luego de finalizado un Año Contributivo, pero antes de rendir la planilla
+
 de contribución sobre ingresos para dicho año, según dispuesto por el Código de Rentas
 Internas de Puerto Rico, incluyendo cualquier prórroga que conceda el Secretario de
 Hacienda para rendirla, el Inversionista Acreditado Residente podrá reclamar la deducción
@@ -4265,7 +4287,6 @@ contribución básica alterna aplicable a individuos y la contribución alternat
 aplicable a corporaciones. En el caso de cónyuges que vivan juntos, rindan planilla conjunta y
 se acojan al cómputo opcional de la contribución que provee la Sección 1021.03 del Código
 de Rentas Internas de Puerto Rico, éstos podrán, a su discreción, asignarse entre ellos el monto
-
 total de la deducción reclamable por concepto de la inversión por cada uno de ellos para cada
 período contributivo.
 
@@ -4280,6 +4301,7 @@ en el Subtítulo F de este Código.
 (b) Cualquier persona podrá solicitar los beneficios de este Capítulo siempre y cuando cumpla con
 los requisitos de elegibilidad del Subcapítulo A de este Capítulo, y con cualquier otro criterio que
 el Secretario del DDEC establezca, mediante el Reglamento de Incentivos, orden administrativa,
+
 carta circular o cualquier otro comunicado de carácter general, incluyendo como criterio de
 evaluación la aportación que tal Negocio Elegible hará al desarrollo económico de Puerto Rico.
 
@@ -4325,12 +4347,13 @@ de su función supervisora cuando el Secretario del DDEC entienda que es en el m
 público. En tal caso, la información se entregará bajo un acuerdo obligatorio con el DDEC con
 el fin de mantener el carácter confidencial de tal información. Esta excepción no se extenderá
 en ningún caso a información sobre los clientes de la Entidad Financiera Internacional; o
-(3) En cualquier otro caso, según lo requiera la “Ley del Centro Financiero Internacional”.
 
+(3) En cualquier otro caso, según lo requiera la “Ley del Centro Financiero Internacional”.
 (i) El Secretario del DDEC podrá, además, divulgar la información en aquellos casos en
 los cuales la divulgación se hace con el propósito de ayudar al Secretario del DDEC, al
 Comisionado de Instituciones Financieras u otra autoridad en el desempeño de sus
 funciones reguladoras.
+
 (4) En lo relacionado a esta Sección, el Reglamento de Incentivos se preparará en consulta con
 el Comisionado de Instituciones Financieras.
 (5) El Secretario del DDEC podrá delegar en el Comisionado de Instituciones Financieras
@@ -4355,7 +4378,6 @@ los beneficios que se disponen en este Capítulo.
 presente Capítulo y con el Reglamento de Incentivos, deberá mantenerse confidencial, excepto:
 
 (1) Cuando la divulgación de la información se requiera por ley u orden judicial; o
-
 (2) Por requerimiento formal de una agencia gubernamental doméstica o foránea en el ejercicio
 de su función supervisora cuando el Secretario del DDEC entienda que es en el mejor interés
 público. En tal caso, la información se entregará bajo un acuerdo obligatorio con el DDEC con
@@ -4400,11 +4422,9 @@ política.
 (3) emplear a uno o a más de un ADIR, por lo menos uno de los cuales deberá:
 (i) ser una Persona Doméstica o Persona Foránea;
 (ii) establecer y mantener una oficina de negocios en Puerto Rico; y
-
 (iii) dedicarse a industria o negocio en Puerto Rico de conformidad con las disposiciones
 del Código de Rentas Internas de Puerto Rico y registrada con las entidades reglamentarias
 pertinentes incluyendo, pero sin limitarse a la OCIF, el SEC y la SBA, según aplique.
-
 Un ADIR que cumpla con todos los requisitos de este párrafo (3) podrá subcontratar a
 un asesor de inversiones que no cumpla con dichos requisitos. No obstante, un ADIR que
 no cumpla con tales requisitos no podrá subcontratar a un asesor de inversiones.
@@ -4413,6 +4433,7 @@ contados a partir de la fecha de su organización y al cierre de cada Año Fisca
 más del cincuenta por ciento (50%) de su capital pagado podrá estar invertido en un mismo
 negocio; disponiéndose, sin embargo, que las fluctuaciones en el valor de las inversiones del
 fondo o la venta, liquidación u otra disposición de cualquiera de los Activos del Fondo a tenor
+
 con su estrategia u objetivo de inversión no serán tomadas en consideración en la
 determinación de si el Fondo se encuentra en cumplimiento con este requisito. Para determinar
 el límite del cincuenta por ciento (50%) de inversión en un solo negocio, un grupo de Afiliadas,
@@ -4427,6 +4448,7 @@ los intereses propietarios de una Entidad en la cual haya invertido o esté invi
 y, por lo tanto, no se considerará que una Entidad se convierte en Afiliada, según se define en
 el inciso (i) de este párrafo, para propósitos de dicho requisito de diversificación cuando la
 totalidad o una mayoría de sus intereses propietarios sean adquiridos por un fondo;
+
 (i) Para propósitos de este párrafo (4), el término “Afiliada” significa, respecto a una
 Entidad, cualquier otra persona o Entidad, excluyendo al fondo, que directa o
 indirectamente a través de uno o varios intermediarios controle, sea controlada por o esté
@@ -4446,20 +4468,18 @@ y derivar por lo menos el ochenta por ciento (80%) de su ingreso bruto por conce
 de fuentes de Puerto Rico o ingreso relacionado o tratado como realmente relacionado con la
 explotación de una industria o negocio en Puerto Rico, a tenor con las disposiciones del Código
 de Rentas Internas de Puerto Rico.
-
 (b) Un Fondo de Capital Privado se considerará un Fondo de Capital Privado de Puerto Rico
 siempre que cumpla con los incisos (2) al (7) del apartado (a) de esta Sección y con los siguientes
 requisitos de elegibilidad:
-
 (1) No más tarde de cuatro (4) años, contados a partir de la fecha de su organización y al cierre
 de cada Año Fiscal subsiguiente, deberá mantener un mínimo de sesenta por ciento (60%) del
 capital contribuido al fondo por sus Inversionistas Acreditados (paid-in capital) (excluyendo
 de dicho capital el dinero que el fondo mantenga en cuentas de banco y otras inversiones que
 se consideren equivalentes a dinero en efectivo) invertido en alguno de los siguientes:
-
 (i) pagarés, bonos, Acciones, notas (incluyendo préstamos generados o adquiridos con y
 sin colateral e incluyendo dicha colateral), o cualquier otro valor de naturaleza similar
 emitidos por Entidades dedicadas a industria o negocio de forma activa (Entidad Emisora)
+
 que, al momento de adquirirse, no se coticen o se trafiquen en los mercados de valores
 públicos de los Estados Unidos o países extranjeros, y se hayan emitido por (A) una
 corporación doméstica, compañía de responsabilidad limitada doméstica o sociedad
@@ -4492,7 +4512,6 @@ comenzando el primer día del mes siguiente a la transferencia de las operacione
 Rico y períodos de doce (12) meses subsiguientes, derive no menos de ochenta por ciento
 (80%) de su ingreso bruto por concepto de ingresos de fuentes de Puerto Rico o ingreso
 realmente relacionado o tratado como realmente relacionado con la explotación de una
-
 industria o negocio en Puerto Rico, a tenor con las disposiciones del Código de Rentas
 Internas de Puerto Rico.
 (c) En el caso de Fondos de Capital Privado o Fondos de Capital Privados de Puerto Rico, cualquier
@@ -4504,6 +4523,7 @@ responsabilidad limitada podrá elegir ser tratada como un solo fondo, sin impor
 series, si el fondo cumple con dichos requisitos de elegibilidad; en la alternativa, una o varias series
 de dicha compañía de responsabilidad limitada podrán elegir ser tratadas individualmente o en
 conjunto como un fondo si cumplen con dichos requisitos de elegibilidad en cuyo caso la referida
+
 solicitud de Decreto se hará no más tarde del último día del tercer (3er) mes a partir de la fecha de
 creación de dicha serie o series.
 (d) Nada de lo dispuesto en este Capítulo aplicable a los fondos se podrá entender como una
@@ -4527,17 +4547,18 @@ año en que se descalificó.
 (f) Los Fondos están exentos de cumplir con las disposiciones de la “Ley de Compañías de
 Inversiones de Puerto Rico” y la “Ley de Compañías de Inversión de Puerto Rico de 2013”.
 (g) Divulgación de información. —
+
 (1) Toda oferta de participación o inversión en un Fondo deberá ser registrada o notificada en
 OCIF y cumplir con todas las disposiciones de la Ley Federal de Valores de los Estados Unidos
 y de Puerto Rico, según aplique en lo que respecta a divulgación e incluyendo registración de
 ser necesario.
 (2) Todo Fondo deberá:
+
 (i) Informar a sus Inversionistas los resultados de su operación de forma trimestral (no
 auditada) y anual auditada por una firma de Contaduría Pública Autorizada con licencia
 vigente en Puerto Rico para que el Inversionista pueda determinar que el Fondo se gestiona
 conforme a las políticas, prácticas y acuerdos comunicados durante su formación. El detalle
 del informe anual auditado deberá incluir: Cómputo de Rendimiento Interno (IRR),
-
 Desglose de Comisiones y Gastos de la Sociedad, Resumen de Solicitudes de Aportes de
 Capital (Capital Calls), Resumen de Endeudamiento y una Carta a los Inversionistas de
 parte del Socio Gestor.
@@ -4548,6 +4569,7 @@ materiales incluyendo, sin limitarse a: fraude, incumplimiento material de deber
 fiduciario, incumplimiento material de acuerdo, mala fe y negligencia crasa.
 (B) Certificado de Cumplimiento del fondo juramentado por el principal oficial
 ejecutivo con las disposiciones de este Código.
+
 (iii) Convocar anualmente a una Reunión Anual General de Socios en la que el Socio
 General comparta información respecto a la operación con sus Inversionistas o Socios
 Limitados.
@@ -4582,7 +4604,6 @@ Vacacionales, las hospederías que pertenezcan al programa “Posadas de Puerto 
 certificadas como Bed and Breakfast (B&B) y cualquier otra que de tiempo en tiempo
 formen parte de programas que promueva la Oficina de Turismo. No se considerará una
 Actividad Turística la titularidad del derecho de Multipropiedad o derecho Vacacional o
-
 ambas por sí, a menos que el titular sea un Desarrollador creador o Desarrollador sucesor,
 según tales términos se definen en la Ley 204-2016, conocida como “Ley de Propiedad
 Vacacional de Puerto Rico”; o
@@ -4592,6 +4613,7 @@ campos de golf comprendidos dentro de un destino o complejo turístico (resort),
 Turísticas, facilidades en áreas portuarias para fines turísticos, Agroturismo, Turismo
 Náutico (sin embargo, se dispone que toda Marina en las Islas Municipios de Vieques y
 Culebra se considerará como Marina Turística para propósitos de este Capítulo), Turismo
+
 Médico y otras facilidades o actividades que, debido al atractivo especial derivado de su
 utilidad como fuente de entretenimiento activo, pasivo o de diversión, sean un estímulo al
 turismo interno o externo, y cualquier otro sector de turismo, siempre y cuando el
@@ -4628,7 +4650,6 @@ alguna, dispuesta por el Código de Rentas Internas de Puerto Rico o cualquier o
 un Decreto otorgado conforme a este Capítulo no estarán sujetos a contribución sobre ingresos
 sobre distribuciones de dividendos de las utilidades y los beneficios provenientes del Ingreso
 de Desarrollo Turístico del Negocio Exento. Las distribuciones subsiguientes del Ingreso de
-
 Desarrollo Turístico que lleve a cabo cualquier Entidad que tribute como corporación o
 cualquier sociedad también estarán exentas de toda tributación.
 (2) Las distribuciones que se describen en el párrafo (1) anterior se excluirán también de:
@@ -4639,6 +4660,7 @@ Internas de Puerto Rico;
 Rentas Internas de Puerto Rico;
 (iii) contribución adicional a corporaciones y sociedades para propósitos del Código de
 Rentas Internas de Puerto Rico
+
 (iv) el ingreso neto ajustado, según libros de una corporación, para propósitos del Código
 de Rentas Internas de Puerto Rico.
 (3) Imputación de distribuciones exentas. — La distribución de dividendos o beneficios que
@@ -4674,7 +4696,6 @@ estando dedicada a una Actividad Turística después de tal venta por un períod
 veinticuatro (24) meses:
 (1) Durante el período de exención, la ganancia o pérdida que resulte de tal venta o permuta se
 reconocerá en la misma proporción que los Ingresos de Desarrollo Turístico del Negocio
-
 Exento que estén sujetos al pago de contribuciones sobre ingresos, y la base de tales Acciones
 o Activos involucrados en la venta o permuta se determinará, para propósitos de establecer las
 ganancias o pérdidas, de conformidad con las disposiciones aplicables del Código de Rentas
@@ -4684,6 +4705,7 @@ o permuta de Acciones se reconocerán en la forma provista por el párrafo (1) d
 pero únicamente hasta el valor total de las Acciones en los libros de la corporación, la sociedad
 o compañías de responsabilidad limitada a la fecha de vencimiento de la exención (reducida
 por la cantidad de cualquier distribución exenta que se reciba sobre las mismas Acciones luego
+
 de esa fecha) menos la base de las Acciones. El remanente, si alguno, de las ganancias o
 pérdidas será reconocido de conformidad con las disposiciones del Subtítulo A del Código de
 Rentas Internas de Puerto Rico. Las ganancias o pérdidas en la venta o permuta de los Activos
@@ -4720,7 +4742,6 @@ impuesta por el Código de Rentas Internas de Puerto Rico, sobre el monto recibi
 concepto de regalías, cánones o derechos por concepto de uso en Puerto Rico de cualquier
 Propiedad Intangible relacionada con la actividad exenta bajo este Capítulo, por toda
 corporación extranjera, sociedad extranjera o persona no dedicada a industria o negocio en
-
 Puerto Rico, procedente exclusivamente de fuentes dentro de Puerto Rico, una contribución
 de doce por ciento (12%).
 (ii) Todo Negocio Exento que tenga la obligación de realizar pagos de regalías, cánones o
@@ -4730,6 +4751,7 @@ relacionada a la actividad exenta bajo esta Capítulo, deducirá y retendrá en 
 contribución igual a aquella impuesta en el inciso (i) del párrafo (1) de este apartado.
 (2) La contribución correspondiente deberá ser retenida en el origen por un Negocio Exento
 que realice pagos por regalías, cánones o derechos por concepto de uso en Puerto Rico de
+
 cualquier Propiedad Intangible relacionada a la actividad exenta bajo este Capítulo y que se
 derivan de fuentes en Puerto Rico.
 (g) Exención a individuos, sucesiones, corporaciones, sociedades, compañías de responsabilidad
@@ -4761,11 +4783,11 @@ Turística, la pérdida se podrá deducir hasta una cantidad igual al por ciento
 de Desarrollo Turístico hubieran sido tributables.
 (3) Se concederá una deducción por arrastre de pérdidas incurridas en años anteriores, según
 se dispone a continuación:
+
 (i) El exceso de las pérdidas deducibles bajo el párrafo (2) de este apartado podrá ser
 arrastrado contra la porción tributable de los Ingresos de Desarrollo Turístico, según lo
 dispuesto y sujeto a las limitaciones provistas en esa Sección. Las pérdidas serán
 arrastradas en el orden en que se incurrieron.
-
 (ii) Cualquier pérdida neta incurrida en un año en que la elección del apartado (d) de esta
 Sección esté en vigor, podrá ser arrastrada solamente contra Ingresos de Desarrollo
 Turístico generados por el Negocio Exento en un año en el cual se hizo la elección del
@@ -4775,6 +4797,7 @@ incurridas.
 Internas de Puerto Rico, de los socios de una sociedad especial a tomar una deducción por su
 parte distribuible de la pérdida de la sociedad especial contra ingresos de otras fuentes sujeto
 a las limitaciones del Código de Rentas Internas de Puerto Rico.
+
 (i) Base o base ajustada. Para propósitos de este Código, con la exención del apartado (d)
 de la Sección 3010.01, cualquier referencia al término “base” o la frase “base ajustada”,
 requerirá el cómputo de la misma según se establece en las Secciones 1034.02, 1071.05 o
@@ -4817,6 +4840,7 @@ Sección 2052.04. — Contribuciones sobre artículos de uso y consumo. — (13 
 de las contribuciones impuestas bajo los Subtítulos C, D y DDD del Código de Rentas Internas de
 Puerto Rico respecto a aquellos artículos adquiridos y utilizados por un Negocio Exento con
 relación a una Actividad Turística.
+
 (b) La exención que provee esta Sección incluye los artículos adquiridos por un contratista o
 subcontratista para ser utilizados única y exclusivamente por un Negocio Exento en obras de
 construcción relacionadas con una Actividad Turística de tal Negocio Exento.
@@ -4854,7 +4878,6 @@ estar dedicada a un programa de arrendamiento integrado por al menos nueve (9) m
 (d) Cantidad a ser tomada como exención en el caso de Condohoteles. — La cantidad tomada
 como exención en el caso de un Condohotel por razón de este apartado será fraccionada y asignada
 en cuanto a cada unidad del Condohotel, de acuerdo con la proporción del interés de cada una de
-
 ellas en los elementos comunes del régimen, cuando todas las unidades del Condohotel estén
 dedicadas a un sólo régimen de propiedad horizontal o régimen según la “Ley de Condohoteles de
 Puerto Rico”, o utilizando cualquier método de prorrateo aceptable al Secretario del DDEC cuando
@@ -4863,6 +4886,7 @@ las unidades estén dedicadas a más de un régimen de propiedad horizontal.
 (1) La exención se tomará completa para el año en que se requiera satisfacer la correspondiente
 obligación contributiva por la construcción. Sin embargo, se entenderá que los contribuyentes
 tendrán derecho a tomar como exención una centésima vigésima parte de la cantidad disponible
+
 como exención asignada a prorrata con relación a cada unidad durante cada mes consecutivo
 que éstas sean dedicadas desde su construcción a un programa de arrendamiento integrado. La
 exención que se tome al momento de la construcción y el desarrollo del Condohotel será
@@ -4899,7 +4923,6 @@ de adición respecto a cualquier contribución, impuesto, derecho, licencia, arb
 tarifa, cuya cantidad sea requerida, de conformidad con las disposiciones de este párrafo,
 por razones surgidas antes o al momento de determinarse que no procede en todo o en parte
 la exención.
-
 (iii) Al calcular el número de meses que tal unidad se dedicó durante cada año a un
 programa de arrendamiento integrado, las fracciones de meses se redondearán al mes
 anterior.
@@ -4909,6 +4932,7 @@ contribución, impuesto, derecho, licencia, arbitrio, tasa o tarifa sobre la con
 Condohotel, o de aquellas personas que tengan un interés propietario en dichos contribuyentes
 de ser éstos Entidades de cualquier tipo, una garantía o Fianza por medio de la cual se asegure
 el pago de cualquier cantidad a ser adeudada como contribución conforme a este párrafo.
+
 (5) El operador del programa de arrendamiento integrado de un Condohotel deberá rendirle un
 informe anual al director de finanzas del municipio o municipios donde esté ubicado el
 Condohotel, de éstos imponer cualquier contribución, impuesto, derecho, licencia, arbitrio,
@@ -4952,6 +4976,7 @@ exención. — (13 L.P.R.A. § 45457)
 (1) Contribución sobre ingresos. — Las exenciones de este Capítulo comenzarán respecto a
 contribuciones sobre los Ingresos de Desarrollo Turístico de un Negocio Exento, a partir del
 día en que comience su Actividad Turística, pero nunca antes del primer día del Año
+
 Contributivo durante el cual se completó la debida radicación de una solicitud para acogerse a
 los beneficios de este Código y el pago correspondiente de dicha solicitud.
 (2) Contribuciones sobre propiedad mueble e inmueble. — Las exenciones de este Capítulo
@@ -4981,24 +5006,22 @@ contratistas y subcontratistas comenzarán a gozar de la exención desde la radi
 Desarrollador de una solicitud de Concesión matriz donde describa la naturaleza del proyecto
 y que cumpla con aquellos requisitos adicionales que a tales fines establezca el Secretario del
 DDEC.
-
 (b) Un Negocio Exento tendrá la opción de posponer cada una de las fechas de comienzo
 mencionadas, mediante notificación a tal efecto al Secretario del DDEC. Las notificaciones
 deberán radicarse en o antes de la fecha que se disponga mediante reglamento promulgado a tales
 efectos. Las fechas de comienzo no podrán posponerse por un período mayor de treinta y seis (36)
 meses siguientes a las fechas establecidas en esta Sección. El Secretario del DDEC emitirá una
 orden para fijar las fechas de comienzo de los períodos de exención bajo este Código, de
-
 conformidad con la solicitud del Negocio Exento y a tenor con los reglamentos promulgados para
 estos propósitos.
 (c) Nada de lo dispuesto en esta Sección dará derecho al reintegro de aquellas contribuciones
 tasadas, impuestas y pagadas con anterioridad a las fechas que se establecen como comienzo de
 operaciones para propósitos de las exenciones provistas por este Capítulo.
-
 (1) El Secretario del DDEC seguirá los procedimientos descritos en este Capítulo y determinará
 si la exención es esencial para el desarrollo de la industria turística, tomando en consideración
 los hechos presentados, y en vista de la naturaleza de las facilidades físicas, el número de
 empleos, la totalidad de la nómina, la totalidad de la inversión, la localización del proyecto, su
+
 impacto ambiental, la reinversión en el Negocio Exento de parte o toda la depreciación tomada
 como deducción contributiva, u otros factores que, a su juicio, ameriten tal determinación.
 
@@ -5035,7 +5058,6 @@ disponibilidad de éstos en Puerto Rico, el Secretario del DDEC podrá eximirle 
 y emitir una dispensa particular a estos efectos.
 (5) Transferencia de conocimiento. — El Negocio Exento debe adquirir sus servicios de
 profesionales o empresas con presencia en Puerto Rico. No obstante, de esto no ser posible por
-
 criterios de disponibilidad, experiencia, especificidad, destreza o cualquier otra razón válida
 que reconozca el Secretario del DDEC, el Negocio Exento podrá adquirir tales servicios a
 través de un intermediario con presencia en Puerto Rico, el cual contratará directamente con
@@ -5047,6 +5069,7 @@ otros por reglamento, la contratación de trabajos de:
 
 (A) agrimensura, la producción de planos de construcción, así como diseños de ingeniería,
 arquitectura y servicios relacionados;
+
 (B) construcción y todo lo relacionado con este sector;
 (C) consultoría económica, ambiental, tecnológica, científica, gerencial, de mercadeo,
 recursos humanos, informática y de auditoría;
@@ -5081,7 +5104,6 @@ circunstancias del caso ameritan tal aprobación, tomando en cuenta los mejores 
 Rico y los propósitos de desarrollo turístico de este Código. Toda solicitud de transferencia bajo
 esta Sección deberá ser aprobada o denegada dentro de los sesenta (60) días siguientes a su
 radicación. Cualquier solicitud de transferencia que no sea aprobada o denegada dentro de este
-
 período se considerará aprobada. La denegación a una solicitud de transferencia deberá hacerse
 por escrito y detallará las razones por las cuales ésta se deniega.
 (b) Excepciones. — Las siguientes transferencias se autorizarán sin necesidad de consentimiento
@@ -5091,6 +5113,7 @@ previo:
 legado o herencia;
 (2) La transferencia de las Acciones del Negocio Exento cuando dicha transferencia no resulte
 directa o indirectamente en un cambio en el dominio o Control del Negocio Exento;
+
 (3) La prenda o hipoteca otorgada en el curso ordinario de los negocios con el propósito de
 proveer una garantía de una deuda bona fide. Cualquier transferencia de Control, título o interés
 por virtud de dicho contrato estará sujeta a las disposiciones del apartado (a) de esta Sección.
@@ -5137,6 +5160,7 @@ propiedad mueble a Negocios Exentos.
 inscripción, anotación, cancelación, liberación, restricción, constitución, modificación,
 extensión, rectificación, limitación, creación o renovación de cualquier derecho real o
 contractual que tenga acceso al Registro de la Propiedad y que se relacione a una propiedad
+
 inmueble cubierta al amparo de este Capítulo, estarán exentas del noventa por ciento (90%)
 del pago de: (i) sellos de rentas internas, asistencia legal o cualesquiera otros requeridos por
 ley o reglamento para su otorgamiento, expedición de cualquier copia certificada, parcial o
@@ -5181,6 +5205,7 @@ aportación a la Entidad concesionaria, por las deudas y obligaciones de ésta, 
 patrimonio de la Entidad no alcance para cubrirlas. La responsabilidad limitada beneficiará a los
 socios o accionistas en cuanto a todas las actividades de la Entidad jurídica, incluyendo, pero sin
 limitarse a: (i) reclamaciones provenientes de las actividades turísticas objeto de la mencionada
+
 Concesión; (ii) actividades relacionadas con la liquidación y terminación de dicha actividad; (iii)
 actividades relacionadas con la disposición y Traspaso de los bienes utilizados en la misma; y (iv)
 actividades relacionadas con la operación de cualquier Casino que opere bajo una franquicia
@@ -5214,7 +5239,6 @@ Código.
 este Capítulo, pero que, por motivos de la competencia de otras jurisdicciones por razón de
 bajos costos de producción, entre otros factores, no le es económicamente viable realizar en
 Puerto Rico la operación fabril completa, por lo que se requiere que lleve a cabo parte del
-
 proceso o elaboración del producto fuera de Puerto Rico. A los fines de este párrafo, el
 Secretario del DDEC, previo endoso del Secretario de Hacienda, podrá determinar que tal
 Unidad Industrial puede considerarse como Negocio Elegible bajo este Capítulo, en
@@ -5259,7 +5283,6 @@ exporten el material procesado o producto para su ulterior uso o reciclaje.
 (ii) Actividades de Reciclaje Total. — La transformación en artículos de comercio de
 materiales reciclables que hayan sido recuperados principalmente en Puerto Rico, sujeto a
 que tal actividad contribuya al objetivo de fomentar la industria de reciclaje en Puerto Rico.
-
 (9) Las siembras y cultivos verticalmente integradas con procesos de valor añadido, tales como
 el proceso de nutricultura (hydroponics), así como el cultivo intensivo de moluscos, crustáceos,
 peces u otros organismos acuáticos mediante el proceso de acuacultura (aquaculture), el
@@ -5270,6 +5293,7 @@ aquellas operaciones exclusivamente dedicadas al empaque, envase, preservación,
 clasificación o procesamiento de productos agropecuarios.
 (10) Actividades de valor añadido relacionadas con la operación del Puerto de las Américas,
 el puerto localizado en la antigua Base Roosevelt Roads, y los puertos de Mayagüez, Yabucoa,
+
 San Juan, Guayama y cualquier otro puerto designado por el Secretario del DDEC mediante
 reglamento u otra comunicación oficial tales como: almacenaje, consolidación de mercancía y
 despacho de la misma, reempaque de productos consolidados para el embarque desde tales
@@ -5306,7 +5330,6 @@ embarcaciones marítimas, así como sus partes y componentes.
 (b) Excepto por lo dispuesto en el Subtítulo F de este Código, sobre renegociaciones y
 conversiones, cualquier solicitante que reciba beneficios o incentivos contributivos bajo cualquier
 otra ley especial del Gobierno de Puerto Rico que sean similares a los provistos en este Código,
-
 según determine el Secretario del DDEC, no podrán ser considerados como Negocio Elegible bajo
 este Capítulo, respecto a la actividad por la cual disfruta de tales beneficios o incentivos
 contributivos.
@@ -5317,6 +5340,7 @@ Sección 2062.01. — Contribución Sobre Ingresos. — (13 L.P.R.A. § 45561)
 
 (a) Tasa Fija de Contribución sobre Ingresos. — Los Negocios Exentos que posean un Decreto
 bajo este Capítulo estarán sujetos a una tasa fija de contribución sobre su Ingreso de Desarrollo
+
 Industrial durante todo el período de exención, a partir de la fecha de comienzo de operaciones, en
 lugar de cualquier otra contribución sobre ingresos, si alguna, según se dispone en el Código de
 Rentas Internas de Puerto Rico.
@@ -5353,7 +5377,6 @@ cualquier disposición sustituta o sucesora, o (II) cuyo promedio de entradas br
 manufacturada o producida, total o parcialmente por el Negocio Exento en Puerto Rico,
 y los servicios prestados por el Negocio Exento en Puerto Rico, exceda setenta y cinco
 millones de dólares ($75,000,000), estarán sujetos a una tasa de contribución sobre
-
 ingresos de diez y medio por ciento (10.5%) sobre su ingreso de desarrollo industrial
 por las ventas de productos o servicios, en lugar de cualquier otra contribución, si
 alguna, provista en ley. En ausencia de disposición en contrario, dicha contribución se
@@ -5364,6 +5387,7 @@ en los apartados (a)(3) y (b)(4) de esta Sección, ningún miembro de un grupo
 controlado del Negocio Exento, según definido en la Sección 1123(h)(3) del Código de
 Rentas Internas de Puerto Rico de 1994, según enmendado, estará sujeto a las reglas de
 la Sección 1123(f)(4)(B) ni a las Secciones 2101 a 2016 del Código de Rentas Internas
+
 de Puerto Rico de 1994, según enmendado, cualquier disposición sucesora o análoga
 del Código de Rentas Internas de Puerto Rico de 2011, según enmendado, o cualquier
 disposición sustituta o sucesora. Una solicitud de Decreto bajo este párrafo (3) será
@@ -5399,7 +5423,6 @@ el Código de Rentas Internas de los Estados Unidos de 1986, según enmendado
 I. Comenzando con el primer año contributivo del negocio exento que coincida
 con el primer año contributivo en que las enmiendas al Código de Rentas Internas
 de los Estados Unidos de 1986, entren en vigor y para todos los años contributivos
-
 subsiguientes, aplicará una tasa de quince por ciento (15%), en sustitución de la tasa
 de diez y medio por ciento (10.5%) establecida en el inciso (i) de este párrafo (3),
 y
@@ -5410,6 +5433,7 @@ subsiguientes, un negocio exento que genere un promedio de ingreso de fomento
 industrial en los tres años contributivos previos menor a seiscientos millones de
 dólares ($600,000,000) y que realiza operaciones de manufactura cubiertas por el
 decreto en al menos cuatro municipios en Puerto Rico al 30 de junio de 2022, la
+
 exención establecida en el inciso (A) de la Sección 2062.01(a)(3)(v) será de setenta
 por ciento (70%), para cada año contributivo en que el promedio de ingresos de
 fomento industrial generado durante el período de tres años previos a dicho año
@@ -5455,6 +5479,7 @@ el negocio exento esté sujeto a la tasa de quince por ciento (15%) establecida
 en el inciso (ii) de este párrafo (3), será elegible para la exención establecida en
 este inciso con un promedio de empleo de cien (100) empleados directos o más,
 en lugar de cumplir con mil (1,000) empleados directos o más.
+
 (B) Excepto por lo dispuesto en las cláusulas (C), y (D), el sesenta y siete
 por ciento (67%) del ingreso de desarrollo industrial de todo negocio exento
 que tenga un promedio de empleo de mil (1,000) empleados directos o más, y
@@ -5489,17 +5514,16 @@ fomento industrial del negocio exento para dicho año contributivo.
 por el Código de Rentas Internas de Puerto Rico, en el caso de pagos que efectúen los Negocios
 Exentos que posean un Decreto bajo este Capítulo, a Personas Extranjeras, no dedicadas a industria
 o negocio en Puerto Rico, por concepto del uso o privilegio de uso en Puerto Rico de Propiedad
-
 Intangible relacionada con la operación declarada exenta bajo este Capítulo, y sujeto a que tales
 pagos sean considerados totalmente de fuentes dentro de Puerto Rico, estarán sujetos a las
 siguientes reglas:
-
 (1) En General. — Se impondrá, cobrará y pagará, en lugar de cualquier otra contribución
 impuesta por el Código de Rentas Internas, sobre el monto de tales pagos recibidos o
 implícitamente recibidos, por toda Persona Extranjera, no dedicada a industria o negocio en
 Puerto Rico, procedente exclusivamente de fuentes dentro de Puerto Rico, una tasa de doce
 por ciento (12%) en el caso de los Negocios Exentos que estén sujetos a la contribución sobre
 ingresos dispuesta en el párrafo (1) del apartado (a) de esta Sección.
+
 (2) Imposición Alterna. — El Secretario del DDEC podrá autorizar a que los pagos que se
 describen en este apartado (b) de esta Sección estén sujetos a una tasa de dos por ciento (2%),
 en lugar de la tasa impuesta por el párrafo (1) anterior.
@@ -5536,7 +5560,6 @@ Código de Rentas Internas de Puerto Rico o su ley sucesora, según sea el caso.
 disposiciones del crédito de la Sección 2062.01(h) de este Código, según enmendada, no serán
 aplicables a los pagos sujetos a la contribución establecida en este párrafo (4) ni contra la
 contribución sobre ingresos establecida en la Sección 2062.01(a)(3) de esta Ley. Los pagos
-
 por el uso, o privilegio de uso de patentes, derechos de autor, fórmulas, conocimientos técnicos
 y otra propiedad similar en Puerto Rico relacionada con la operación declarada exenta bajo
 esta Ley, y sujeto a que dichos pagos sean considerados totalmente de fuentes dentro de Puerto
@@ -5546,6 +5569,7 @@ otra contribución, si alguna, impuesta por ley, a una tasa de trece por ciento 
 términos de su decreto de exención contributiva. Comenzando con el año contributivo en que
 los pagos sujetos a la contribución sobre ingresos del párrafo (4) de este apartado (b) realizados
 por los negocios exentos que disfruten de la exención provista en el inciso (D) de la Sección
+
 2062.01(a)(3)(v) de esta Ley aumenten por al menos diez por ciento (10%), en comparación
 con el promedio pagado en el año contributivo por concepto de pagos sujetos a la contribución
 sobre ingresos del párrafo (4) de este apartado (b), o pagada bajo cualquier disposición
@@ -5582,7 +5606,6 @@ Negocio Exento que posea un Decreto otorgado bajo este Capítulo que se efectúe
 su período de exención y que hubiera estado sujeta a contribución sobre ingresos bajo el
 Código de Rentas Internas de Puerto Rico, estará sujeta a una contribución de cuatro por
 ciento (4%) sobre el monto de la ganancia realizada, si alguna, en lugar de cualquier otra
-
 contribución impuesta por el Código de Rentas Internas de Puerto Rico. Cualquier pérdida
 en la venta o permuta de dichas Acciones o activos se reconocerá de acuerdo con las
 disposiciones del Código de Rentas Internas de Puerto Rico.
@@ -5592,6 +5615,7 @@ estará sujeta a la contribución dispuesta en el inciso (i) anterior, pero sól
 del valor de las Acciones o de sustancialmente todos los activos en los libros de la
 corporación a la fecha de terminación del período de exención reducido por el importe de
 distribuciones exentas recibidas sobre las mismas Acciones después de dicha fecha, menos
+
 la base de tales Acciones o de sustancialmente todos los activos. Cualquier remanente de
 la ganancia o cualquier pérdida, si alguna, se reconocerá de acuerdo con las disposiciones
 del Código de Rentas Internas de Puerto Rico vigente a la fecha de la venta o permuta.
@@ -5627,7 +5651,6 @@ revocado previo a su vencimiento de conformidad con lo dispuesto en la Sección 
 Subtítulo F de este Código con relación a las revocaciones permisibles, el sobrante acumulado
 de Ingreso de Desarrollo Industrial a la fecha en que sea efectiva la revocación podrá
 transferirse a la cesionaria en cualquier momento posterior, sujeto a lo dispuesto en el párrafo
-
 (1) de este apartado. En casos de revocación mandatoria, el sobrante acumulado estará sujeto
 a tributación de conformidad con el Código de Rentas Internas de Puerto Rico.
 (3) Liquidaciones Posteriores al vencimiento del Decreto. — Después de vencido el Decreto
@@ -5638,6 +5661,7 @@ dispuesto en el párrafo (1) de este apartado.
 cedente lleve a cabo actividades exentas y no exentas, ésta podrá transferir a la cesionaria el
 sobrante de Ingreso de Desarrollo Industrial acumulado bajo este Capítulo y la Propiedad
 Dedicada a Desarrollo Industrial bajo este Capítulo como parte de su liquidación total, sujeto
+
 a lo dispuesto en el párrafo (1) de este apartado. El sobrante acumulado que no sea de Ingreso
 de Desarrollo Industrial y la propiedad que no sea dedicada a desarrollo industrial serán
 distribuidos de acuerdo con las disposiciones del Código de Rentas Internas de Puerto Rico.
@@ -5673,7 +5697,6 @@ este Código, un Negocio Elegible estuviera dedicado a la actividad para la cual
 los beneficios de este Capítulo, el Negocio Elegible podrá disfrutar de la tasa fija de
 contribución sobre Ingresos de Desarrollo Industrial que dispone esta Sección, únicamente en
 cuanto al incremento del ingreso neto de dicha actividad que genere sobre el ingreso neto
-
 promedio de los últimos tres (3) Años Contributivos anteriores a la fecha de someter la
 solicitud, el cual se denomina como “ingreso de período base”, para fines de este párrafo.
 (2) A los fines de determinar el período base, se tomará en cuenta la producción y venta de
@@ -5683,6 +5706,7 @@ anteriormente, y sin considerar si estaba en operaciones bajo otro nombre legal,
 dueños.
 (3) El ingreso atribuible al período base estará sujeto a las tasas de contribución sobre ingresos
 que dispone el Código de Rentas Internas de Puerto Rico.
+
 (4) El ingreso de período base será ajustado, reduciendo dicha cantidad por un veinticinco por
 ciento (25%) anualmente, hasta que se reduzca a cero (0) para el cuarto Año Contributivo de
 aplicación a los términos del Decreto del Negocio Exento bajo este Código. A estos fines, se
@@ -5718,7 +5742,6 @@ en las Secciones 3020.01 y 3030.01 de este Código, según sea el caso.
 3020.01 y 3030.01 de este Código, según aplique cada uno de éstos y sujeto a las limitaciones
 aplicables a cada crédito, y que el Negocio Exento reclame, será reducido de la obligación
 contributiva computada en el párrafo (1) de este apartado (i).
-
 (3) Contribución Mínima. — La contribución determinada sobre el Ingreso de Desarrollo
 Industrial computada luego de aplicar los créditos conforme al párrafo (2) de este apartado,
 respecto al año contributivo, nunca será menor que:
@@ -5729,6 +5752,7 @@ según tales términos se define en las Secciones 1010.04 y 1010.05 del Código 
 Internas, de menos de diez millones (10,000,000.00) de dólares durante los tres (3) años
 contributivos anteriores, el uno por ciento (1%) del Ingreso de Desarrollo Industrial del
 Negocio Exento;
+
 ii. En el caso de un negocio de inversión local, tres por ciento (3%) del Ingreso de
 Desarrollo Industrial del Negocio Exento; para propósitos de este apartado, un negocio de
 inversión local significa todo Negocio Exento que pertenezca directamente en al menos un
@@ -5764,7 +5788,6 @@ durante el año y se dividirá la cantidad resultante por dos mil ochenta (2,080
 tomar en cuenta números decimales, será el número de empleados directos durante dicho año
 contributivo. Para estos propósitos, las horas de vacaciones y otras licencias autorizadas podrán
 tomarse en cuenta como horas trabajadas. No obstante, las horas de tiempo extra, en exceso de 40
-
 horas semanales, no podrán considerarse. Para determinar el promedio de empleos directos, el
 negocio exento sumará el total de empleados directos en cada trimestre del año contributivo
 inmediatamente anterior al año contributivo entre la suma del total de trimestres para el año
@@ -5774,6 +5797,7 @@ promedio de empleados directos y la cantidad de empleos directos se determinará
 número agregado de empleados directos de todos los miembros del grupo controlado que sean
 negocios exentos, y para propósitos de las cláusulas (A), (B), (C), y (D) de la Sección
 6020.01(a)(3)(iv), según sea el caso, el ingreso de desarrollo industrial del negocio exento, y la
+
 cantidad de pagos sujetos a la contribución sobre ingreso del párrafo (4) del apartado (b) esta
 sección del negocio exento, se determinará considerando el ingreso de desarrollo industrial y los
 pagos sujetos a la contribución sobre ingreso del párrafo (4) del apartado (b) de esta sección
@@ -5818,11 +5842,11 @@ Capítulo, que se haya utilizado en el desarrollo, la organización, construcci�
 u operación de la actividad cubierta bajo el Decreto, gozará de un setenta y cinco (75%) de
 exención sobre las contribuciones municipales y estatales sobre la propiedad mueble durante
 el período de exención.
+
 (2) La propiedad inmueble del Negocio Exento que posea un Decreto concedido bajo este
 Capítulo, que se haya utilizado en su desarrollo, organización, construcción, establecimiento u
 operación, gozará de un setenta y cinco (75%) de exención sobre las contribuciones
 municipales y estatales sobre la propiedad durante el período de exención.
-
 (b) Período de Construcción. — La propiedad inmueble de un Negocio Exento que posea un
 Decreto concedido bajo este Capítulo estará un setenta y cinco por ciento (75%) exenta durante el
 período autorizado por el Decreto para que lleve a cabo la construcción o el establecimiento de tal
@@ -5836,7 +5860,6 @@ total establecido en este apartado, comenzará la exención parcial provista en 
 (c) Las Inversiones Elegibles estarán totalmente exentas del pago de la contribución sobre la
 propiedad.
 (d) Método de Auto Tasación Opcional. —
-
 (1) Un Negocio Exento bajo este Capítulo podrá utilizar el método de auto tasación dispuesto
 en este párrafo para determinar la clasificación y la contribución sobre la propiedad inmueble
 sobre propiedad que no haya sido tasada en virtud de la Ley 83-1991. En dichos casos, el
@@ -5867,6 +5890,7 @@ Vida útil Costo
 
 (4) El Negocio Exento también gozará de la exención establecida en el apartado (a) de esta
 Sección sobre el valor tasado conforme a lo dispuesto en el párrafo (3) de este apartado. Las
+
 disposiciones de la “Ley de la Contribución Municipal sobre la Propiedad”, aplicarán en cuanto
 a la tasa, fecha y método de pagos de esta contribución como si se tratara de una contribución
 tasada al amparo de dicha ley.
@@ -5911,6 +5935,7 @@ sobre las contribuciones municipales o patentes municipales aplicables al volume
 tal Negocio Exento durante el semestre del Año Fiscal del Gobierno en el cual el Negocio Exento
 comience operaciones en cualquier municipio, a tenor de lo dispuesto en la “Ley de Patentes
 Municipales”. Además, el Negocio Exento que posea un Decreto otorgado bajo este Capítulo
+
 estará totalmente exento de las contribuciones o patentes municipales sobre el volumen de
 negocios atribuible a dicho municipio durante los dos (2) semestres del Año Fiscal o años fiscales
 del Gobierno siguientes al semestre en que comenzó operaciones en el municipio.
@@ -5944,7 +5969,6 @@ otorgado bajo este Capítulo.
 (1) Cualquier materia prima para usarse en Puerto Rico en la elaboración de productos
 terminados, excluyendo cemento hidráulico, petróleo crudo, productos parcialmente
 elaborados y productos terminados del petróleo y cualquier otra mezcla de hidrocarburos.
-
 Disponiéndose, sin embargo, que el gas natural o gas propano usado para la generación de
 energía eléctrica y/o térmica distribuida se considerará como materia prima para los efectos de
 este Código. A los fines de este apartado y de las disposiciones de los Subtítulos C y D del
@@ -5957,6 +5981,7 @@ extractivas;
 terminado; y
 (iii) el azúcar a granel o en unidades de cincuenta (50) libras o más, para utilizarse
 exclusivamente en la fabricación de productos.
+
 (2) La maquinaria, equipo y accesorios de éstos que se usen exclusivamente en el proceso de
 manufactura, o en la construcción, o reparación de embarcaciones, dentro o fuera de los predios
 de una planta manufacturera, maquinaria, camiones, o montacargas que se utilicen
@@ -5990,7 +6015,6 @@ usadas.
 posea un Decreto concedido bajo este Capítulo independientemente del área o predio donde se
 encuentren o de su uso, no se considerarán materia prima, maquinaria o equipo para propósitos de
 los párrafos (1), (2), (3) y (4) del apartado (a) de esta Sección;
-
 (1) todo material de construcción y las edificaciones prefabricadas;
 (2) todo material eléctrico y los tubos de agua empotrados en las edificaciones;
 (3) los lubricantes, las grasas, las ceras y las pinturas no relacionados con el proceso de
@@ -6002,6 +6026,7 @@ Sección 2062.05. — Períodos de Exención Contributiva (13 L.P.R.A. § 45565)
 
 (a) Exención. — Un Negocio Exento que posea un Decreto otorgado bajo este Capítulo, disfrutará
 de exención contributiva por un período de quince (15) años.
+
 (b) Disposiciones Aplicables a Exención Contributiva de Negocios de Propiedad Dedicada a
 Desarrollo Industrial. —
 
@@ -6036,7 +6061,6 @@ que al momento en que tal propiedad advino disponible al Negocio Exento, sus due
 conocimiento de los hechos que luego motivaron la revocación.
 (c) Establecimiento de Operaciones en otros Municipios. — Un Negocio Exento, que posea un
 Decreto concedido bajo este Capítulo podrá establecer unidades industriales adicionales como
-
 parte de las operaciones cubiertas por un Decreto de exención vigente, en el mismo municipio
 donde está establecida la oficina principal, o en cualquier otro municipio de Puerto Rico, sin tener
 que solicitar un nuevo Decreto de exención, siempre y cuando notifique a la Oficina de Incentivos
@@ -6048,6 +6072,7 @@ otorgado bajo este Capítulo haya cesado operaciones y posteriormente desee rean
 que estuvo sin operar no se le descontará del período de exención correspondiente que le
 corresponda, y podrá gozar del período restante de exención mientras esté vigente su Decreto de
 exención contributiva, siempre y cuando el Secretario del DDEC determine que el cese de
+
 operaciones fue por causas justificadas y que la reapertura del Negocio Exento redundará en los
 mejores intereses sociales y económicos de Puerto Rico.
 (e) Fijación de las Fechas de Comienzo de Operaciones y de los Períodos de Exención. —
@@ -6081,7 +6106,6 @@ posponerse por un período no mayor de dos (2) años a partir de esa fecha.
 (5) El Negocio Exento que posea un Decreto concedido bajo este Capítulo deberá comenzar
 operaciones a escala comercial dentro del término de un (1) año a partir de la fecha de la firma
 de la Concesión. Este término se podrá prorrogar a solicitud del negocio por causa justificada
-
 para ello, pero no se concederán prórrogas que extiendan la fecha de comienzo de operaciones
 por un término mayor de cinco (5) años desde la fecha de la aprobación de la Concesión.
 
@@ -6138,6 +6162,7 @@ una solicitud al Secretario del DDEC conforme a lo dispuesto en el Subtítulo F 
 (g) Cualquier persona podrá solicitar los beneficios de este Capítulo, siempre y cuando cumpla
 con los requisitos de elegibilidad del Subcapítulo A de este Capítulo, y con cualquier otro criterio
 que el Secretario del DDEC establezca mediante reglamento, orden administrativa, carta circular
+
 o cualquier otro comunicado de carácter general, incluyendo como criterio de evaluación la
 aportación que el Negocio Elegible hará al desarrollo económico de Puerto Rico.
 
@@ -6171,7 +6196,6 @@ o más y estén siendo, o se hayan utilizado por la unidad principal o el Negoci
 Antecesor de Manufactura. No obstante lo anterior, el Secretario del DDEC podrá determinar,
 previa recomendación de las agencias que rinden informes sobre exención contributiva, que la
 utilización de facilidades físicas, o la adquisición de cualquier Unidad Industrial de un Negocio
-
 Exento Antecesor de Manufactura que esté o estuvo en operaciones, resulte en los mejores
 intereses económicos y sociales de Puerto Rico, en vista de la naturaleza de tales facilidades,
 el número de empleos, el monto de la nómina, la inversión, la localización del proyecto, o los
@@ -6184,6 +6208,7 @@ Exento Antecesor de Manufactura se mantenga, o equivalga al empleo anual que el 
 Exento Antecesor de Manufactura debe mantener. La asignación aquí dispuesta no estará
 cubierta por el Decreto del Negocio Sucesor, pero éste gozará, respecto a la parte asignada, los
 beneficios provistos por este Capítulo, si alguno, que gozaría el Negocio Exento Antecesor de
+
 Manufactura sobre ésta, como si hubiese sido su propia producción anual. Si el período de
 exención del Negocio Exento Antecesor de Manufactura hubiera terminado, el Negocio
 Sucesor pagará las contribuciones correspondientes sobre la parte de su producción anual que
@@ -6226,6 +6251,7 @@ siguientes actividades elegibles:
 reestructuración o nueva construcción en solares baldíos en las Zonas Históricas de Puerto Rico,
 y los alquileres de tales edificios localizados en tales zonas una vez hayan sido mejorados,
 restaurados, reconstruidos, restructurados o construidos, según sea el caso;
+
 (2) Construcción o rehabilitación de Viviendas de Interés Social para la venta o el arrendamiento
 a Familias de Ingresos Bajos o Moderados y Viviendas de Clase Media;
 (3) Personas dedicadas a la construcción, alquiler o arrendamiento de propiedades a Personas de
@@ -6257,7 +6283,6 @@ añadió este nuevo inciso (9a)]
 
 (10) Durante los primeros cinco (5) años contados a partir de la fecha de vigencia de este Código,
 un negocio establecido, o que será establecido, en Puerto Rico por una Persona, organizado o no
-
 bajo un nombre común, podrá solicitar un Decreto para llevar a cabo las siguientes actividades
 elegibles:
 
@@ -6305,7 +6330,6 @@ Código consistentes con la definición de “Vida Asistida”. Cuando por neces
 interés de su seguridad, éste necesite un cuidado personal o médico distinto al dispuesto en la
 presente Ley, no estará cubierto por las disposiciones de este Código y por ende, la residencia
 no podrá cobijar a dicha persona al amparo de esta Ley. La residencia tomará esta
-
 determinación en aquellos casos en que la seguridad, bienestar o comodidad de la persona
 pueda verse afectada adversamente por el hecho de no poder atender adecuadamente sus
 necesidades específicas por no ser conformes al marco conceptual de “Vida Asistida” ni lograr
@@ -6322,6 +6346,7 @@ cumplan con los requisitos aplicables a su actividad elegible:
 Avanzada.
 (c) Ingreso por concepto de la venta de CERs. — Para propósitos contributivos la compra, venta,
 cesión o transferencia de los CERs tendrá los siguientes efectos:
+
 (1) Base contributiva. — La base contributiva de cada CER para un negocio dedicado a la
 producción de Energía Verde que genere CERs de su operación en Puerto Rico, será igual a
 sus costos de emisión y de tramitación, a tenor con la Sección 2074.01 de este Código. La base
@@ -6352,7 +6377,6 @@ compra, cesión o transferencia con el propósito de fomentar el desarrollo de f
 Verde, podrá tomar como deducción contra su ingreso ordinario el costo de adquisición del
 CER o la base adquirida en la cesión o transferencia de éste. Esta deducción no estará
 disponible hasta que el CER sea retirado o cancelado.
-
 (5) Ingreso de fuente dentro de Puerto Rico. — La ganancia en la venta o disposición fuera de
 Puerto Rico de un CER, generado de la operación de un proyecto de Energía Verde localizado
 en Puerto Rico realizada por Personas Extranjeras no dedicada a industria o negocio en Puerto
@@ -6369,6 +6393,7 @@ por el Código de Rentas Internas de Puerto Rico o cualquier otra ley.
 dispuesto en el Código de Rentas Internas de Puerto Rico, en el caso de pagos efectuados por
 Negocios Exentos que poseen un Decreto bajo este Capítulo, a Personas Extranjeras, no
 dedicadas a industria o negocio en Puerto Rico, por concepto del uso o privilegio de uso en
+
 Puerto Rico de Propiedad Intangible relacionada con la operación declarada exenta bajo este
 Capítulo, y sujeto a que tales pagos se consideren totalmente de fuentes dentro de Puerto Rico,
 se observarán las siguientes reglas:
@@ -6396,8 +6421,8 @@ entidades anteriormente descritas, estarán sujetas a las disposiciones del inci
 párrafo (3) al llevarse a cabo la venta, permuta u otra disposición, y toda distribución
 subsiguiente de tales ganancias, ya sea como dividendo o como distribución en liquidación,
 estará exenta de tributación adicional.
-
 (ii) Venta o Permuta de Acciones o Activos. —
+
 A. Durante el período de exención. — La ganancia en la venta o permuta de Acciones
 en una Entidad, o de sustancialmente todos los activos de un Negocio Exento, que se
 efectúe durante su período de exención y que hubiese estado sujeta a contribución sobre
@@ -6415,13 +6440,13 @@ en los libros de la corporación o sociedad, a la fecha de terminación del per�
 exención, reducido por el importe de distribuciones exentas recibidas sobre estas
 Acciones de la Entidad después de dicha fecha, menos la base de tales Acciones, o de
 sustancialmente todos los activos. Cualquier remanente de la ganancia o cualquier
+
 pérdida, si alguna, se reconocerá de acuerdo con las disposiciones del Código de Rentas
 Internas de Puerto Rico que esté vigente a la fecha de la venta o permuta.
 C. Permutas exentas. — Las permutas de Acciones de Entidades que no resulten en
 eventos tributables por tratarse de reorganizaciones exentas se tratarán de acuerdo a las
 disposiciones del Código de Rentas Internas de Puerto Rico vigentes a la fecha de la
 permuta.
-
 (iii) Determinación de bases en venta o permuta. — La base de Acciones o los activos de
 Negocios Exentos bajo esta Sección en la venta o permuta, se determinará de conformidad
 con las disposiciones aplicables del Código de Rentas Internas de Puerto Rico vigente al
@@ -6442,7 +6467,6 @@ vencimiento de su Decreto, siempre y cuando se cumpla con los siguientes requisi
 A. Toda la propiedad distribuida en liquidación fue recibida por la cesionaria de
 acuerdo con un plan de liquidación en o antes de la fecha de vencimiento del
 Decreto, y
-
 B. la distribución en liquidación por la cedente, de una vez o de tiempo en tiempo,
 fue hecha por la cedente en cancelación o en redención completa de todo su capital
 social.
@@ -6461,6 +6485,7 @@ iii. Liquidaciones posteriores al vencimiento del Decreto. — Después de venci
 Decreto de la cedente, ésta podrá transferir a la cesionaria el sobrante acumulado de su
 Ingreso de Energía Verde o Altamente Eficiente devengado durante el período de vigencia
 del Decreto, sujeto a lo dispuesto en el inciso (i) de este párrafo (4).
+
 iv. Liquidación de cedentes con actividades exentas y no exentas. — En el caso de que la
 cedente lleve a cabo actividades exentas y no exentas, ésta podrá transferir a la cesionaria
 el sobrante de su Ingreso de Energía Verde o Altamente Eficiente acumulado bajo este
@@ -6487,7 +6512,6 @@ rehabilitación de, o las mejoras a un negocio que posea un Decreto otorgado baj
 condicionando que el uso de los fondos se utilicen en su totalidad para desarrollo, construcción o
 rehabilitación de, o mejoras al negocio cubierto por el Decreto otorgado bajo este Capítulo, o al
 pago de deudas existentes del negocio que posea un Decreto otorgado bajo este Capítulo, siempre
-
 y cuando los fondos provenientes de esas deudas existentes se hayan utilizado originalmente para
 el desarrollo, la construcción o rehabilitación de, o mejoras al negocio cubierto por el Decreto
 otorgado bajo este Capítulo. Los gastos incurridos por una persona que lleve a cabo una inversión
@@ -6506,6 +6530,7 @@ exenta por el período descrito en el apartado (a) de la Sección 2072.04 de est
 (1) En General. — Estarán exentas del pago de contribución sobre la propiedad en un cien por
 ciento (100%) las unidades de Vivienda de Proyectos Multifamiliares que se alquilen a
 Familias de Ingresos Bajos o Moderados, según tal actividad elegible se describe en el párrafo
+
 (2) de la Sección 2071.01, durante el período de exención dispuesto en el apartado (b) de la
 Sección 2072.04, sujeto a que:
 
@@ -6551,6 +6576,7 @@ proyecto de vivienda bajo el Proyecto de Vivienda de “Vida Asistida” podrá 
 exenciones provistas en el apartado (a) de esta Sección.
 (d) Los Negocios Exentos que se describen en los párrafos (6), (7), (8), (9) y (10) de la Sección
 2071.01 gozarán de un cincuenta por ciento (50%) de exención sobre las patentes municipales,
+
 arbitrios municipales y otras contribuciones municipales impuestas por cualquier ordenanza
 municipal, durante los períodos cubiertos en el Decreto según lo establecido en el apartado (e) de
 la Sección 2072.04, independientemente de cualquier enmienda posterior que se realice al Decreto
@@ -6575,7 +6601,6 @@ entrada y la escalera principal, si los hubiera.
 edificio carente de valor histórico o arquitectónico para adecuarlo al entorno de la Zona
 Histórica donde se ubique.
 (3) Diez (10) años: cuando se haya realizado una restauración total del edificio.
-
 (4) Diez (10) años: cuando ocurra una reestructuración total en la que se incorpore más de un
 cincuenta por ciento (50%) de elementos de nueva construcción a edificios que carecen de
 valor histórico o arquitectónico para adecuarlos a su entorno tradicional y en casos de nueva
@@ -6597,6 +6622,7 @@ de Ingresos Bajos o Moderados.
 (c) La exención contributiva que se concede en el párrafo (1) del apartado (b) de la Sección 2072.01
 de este Código, y en el apartado (b) de la Sección 2072.03 de este Código estará vigente mientras
 las unidades de Vivienda sobre las que se reclame estén ocupadas por Personas de Edad Avanzada,
+
 pero no podrá exceder de un término mayor a quince (15) años, a partir del 1 de enero del año
 siguiente a la fecha de ocupación de la unidad de Vivienda por una Persona de Edad Avanzada.
 (d) La exención contributiva que se concede en el párrafo (5) apartado (a) de la Sección 2072.01,
@@ -6605,10 +6631,11 @@ Vivienda de “Vida Asistida” cumpla con todos los requisitos establecidos en 
 provisiones que se establezcan en el Reglamento de Incentivos, pero no podrá exceder quince (15)
 años, a partir del 1 de enero del año siguiente a la fecha de certificación como Negocio Elegible
 para Proyecto de Vivienda de “Vida Asistida”.
-(e) Períodos de exención contributiva para negocios de Energía Verde o Altamente Eficientes . —
+(e) Períodos de exención contributiva para negocios de Energía Verde o Altamente Eficientes. —
 Los períodos de exención contributiva aplicables a Entidades cuyos Negocios Elegibles están
 cubiertas bajo los párrafos (6), (7), (8), (9) y (10) de la Sección 2071.01 de este Código se describen
 a continuación.
+
 (1) Exención. — Un Negocio Exento que posea un Decreto otorgado bajo este Capítulo,
 disfrutará de exención contributiva por un período de quince (15) años.
 (2) Exención Contributiva Flexible. — Los Negocios Exentos tendrán la opción de escoger los
@@ -6619,7 +6646,6 @@ de Puerto Rico para rendir su planilla de contribución sobre ingresos para dich
 Contributivo, incluyendo las prórrogas concedidas para este propósito. Una vez el Negocio
 Exento opte por este beneficio, su período de exención se extenderá por el número de años
 contributivos que no haya disfrutado bajo el Decreto de exención.
-
 (3) Disposiciones aplicables a exención contributiva de negocios de Propiedad Dedicada a la
 Producción de Energía Verde y propiedad dedicada a la Generación Altamente Eficiente. —
 
@@ -6643,6 +6669,7 @@ Propiedad Dedicada a la Producción de Energía Verde o propiedad dedicada a la
 Generación Altamente Eficiente, notifique por escrito al Secretario del DDEC la fecha en
 que la propiedad se arriende por primera vez a un Negocio Exento y la fecha en que la
 propiedad se desocupe y se vuelva a ocupar por otro Negocio Exento.
+
 (iii) En caso de que la exención del Negocio Exento que posea un Decreto como Propiedad
 Dedicada a la Producción de Energía Verde o propiedad dedicada a la Generación
 Altamente Eficiente venza mientras está siendo utilizada bajo arrendamiento por un
@@ -6665,7 +6692,6 @@ los Negocios Exentos a los cuales le aplique la exención incluida en el apartad
 Sección 2062.02 estará totalmente exenta durante el período autorizado por el Decreto para
 que se lleve a cabo la construcción o el establecimiento del Negocio Exento y durante el primer
 Año Fiscal del Gobierno en que el Negocio Exento hubiera estado sujeto a contribuciones
-
 sobre la propiedad por haber estado en operaciones al 1 de enero anterior al comienzo de dicho
 Año Fiscal, a no ser por la exención aquí provista. Asimismo, la propiedad inmueble del
 Negocio Exento que esté directamente relacionada con cualquier expansión del Negocio
@@ -6674,7 +6700,6 @@ autorice el Decreto para realizar la expansión. Una vez venza el período de ex
 establecido en este párrafo, comenzará la exención parcial provista en el apartado (f) de la
 Sección 2072.02.
 (5) Exención Municipal y Establecimiento de operaciones en otros municipios. —
-
 (i) El período de la exención contributiva concedida en este apartado. El Negocio Exento
 que posea un Decreto otorgado bajo este Capítulo gozará de exención total sobre las
 contribuciones municipales o patentes municipales aplicables al volumen de negocios del
@@ -6689,6 +6714,7 @@ parte de las operaciones cubiertas por un Decreto de exención vigente en el mis
 municipio donde esté establecida la oficina principal, o en cualquier otro municipio de
 Puerto Rico, sin tener que solicitar un nuevo Decreto de exención o enmendar el Decreto
 vigente, siempre y cuando notifique a la Oficina de Incentivos dentro de los treinta (30)
+
 días del comienzo de la operación o instalación adicional. En virtud de tal notificación, la
 unidad, operación o instalación adicional se dará por incluida en el Decreto de exención y
 disfrutará de las exenciones y los beneficios que se disponen en este Código por el
@@ -6711,7 +6737,6 @@ primera nómina para adiestramiento o producción del Negocio Exento, o cualquie
 dentro de un período de dos (2) años posterior a la fecha de la primera nómina.
 (ii) El Negocio Exento podrá posponer la aplicación de la tasa de contribución fija provista
 en este Código y establecida mediante Decreto por un período no mayor de dos (2) años
-
 desde la fecha de comienzo de operaciones fijada bajo el inciso (i) de este párrafo. Durante
 el período de posposición, el Negocio Exento estará sujeto a la tasa contributiva aplicable
 bajo el Subtítulo A del Código de Rentas Internas de Puerto Rico.
@@ -6733,6 +6758,7 @@ Leyes de Incentivos Anteriores, y que hayan estado operando antes de solicitar a
 los beneficios de este Código, la fecha de comienzo de operaciones para fines de la tasa
 fija de contribución sobre ingresos provista en el apartado (d) de la Sección 2072.01 de
 este Código será la fecha de presentación de una solicitud con la Oficina de Incentivos,
+
 pero la fecha de comienzo podrá posponerse por un período no mayor de dos (2) años a
 partir de esa fecha.
 (vi) El Negocio Exento deberá comenzar operaciones dentro del término de un (1) año a
@@ -6779,8 +6805,10 @@ a las disposiciones del Reglamento de Incentivos.
 (2) Excepciones. —
 Los siguientes artículos de uso y consumo usados por el Negocio Exento que posea un
 Decreto concedido bajo este Capítulo, independientemente del área o predio donde se
+
 encuentren o de su uso, no se considerarán materia prima, maquinaria o equipo para propósitos
 del párrafo (1) de este apartado:
+
 (i) Todo material de construcción y las edificaciones prefabricadas;
 (ii) todo material eléctrico y los tubos de agua empotrados en las edificaciones;
 (iii) los lubricantes, las grasas, las ceras y las pinturas no relacionados con el proceso de
@@ -6803,7 +6831,6 @@ Puerto Rico, y
 (2) se utilicen exclusivamente en las actividades que se describen en los párrafos (6), (7), (8),
 (9) y (10) de la Sección 2071.01 de este Código, por las cuales se le concedieron los beneficios
 provistos bajo este Código.
-
 (b) La deducción provista en esta Sección no será adicional a cualquier otra deducción provista
 por ley sino meramente una aceleración de la deducción de los gastos descritos anteriormente.
 Disponiéndose que, en el caso de maquinaria y equipo previamente utilizada fuera de Puerto Rico,
@@ -6849,7 +6876,6 @@ se realizará, primordialmente, tomando en consideración los aspectos ambiental
 geográficos, físicos, así como los materiales y productos disponibles y abundantes del lugar
 donde se desarrollará. Se velará por el desarrollo seguro para prevenir daños catastróficos por
 desastres naturales probables.
-
 (3) Compromiso con la actividad económica. — El Negocio Exento adquirirá materia prima y
 Productos Manufacturados en Puerto Rico para la construcción, el mantenimiento, la
 renovación o la expansión de sus instalaciones físicas. Si la compra de esos productos no se
@@ -6896,7 +6922,6 @@ encargado de verificar y garantizar el cumplimiento de los Negocios Exentos con 
 de elegibilidad dispuestos en esta Sección y este Capítulo relacionados a las actividades
 elegibles de los párrafos (6), (7), (8), (9) y (10) de la Sección 2071.01 de este Código,
 disponiéndose que para aquellos casos relacionados a las actividades elegibles de los incisos
-
 (1), (2), (3), (4) y (5) de la Sección 2071.01 de este Código, el Secretario del DDEC actuará en
 consulta con el Secretario de Vivienda. Si el Negocio Exento cumple parcialmente con los
 requisitos dispuestos en esta Sección, le corresponderá al Secretario del DDEC establecer una
@@ -6917,6 +6942,7 @@ el Secretario una solicitud de exención y cumpla con los siguientes requisitos:
 (1) Demuestre mediante la presentación de los documentos y récords que por reglamento se
 requieran que el capital invertido en la construcción o la rehabilitación del Proyecto
 Multifamiliar, según sea el caso, es producto de una transacción bona fide.
+
 (2) El canon de arrendamiento de las unidades de Vivienda alquiladas no exceda la cantidad
 que el Secretario del DDEC, en consulta con el Secretario de la Vivienda, determinen es
 adecuado para que el dueño de las unidades de Vivienda cubra los gastos de administración y
@@ -6943,7 +6969,6 @@ Sección 2072.03, el apartado (c) de la Sección 2072.04 de este Código, siempr
 comenzado con posterioridad a la fecha de vigencia de este Código.
 (2) El canon de arrendamiento de las unidades de Vivienda arrendadas no exceda la cantidad
 que el Secretario del DDEC, en consulta con el Secretario de la Vivienda, determine como
-
 adecuada para que el dueño de las unidades de Vivienda cubra los gastos de administración y
 mantenimiento de la propiedad arrendada, reciba un rendimiento sobre su inversión de capital
 y cubra sus demás obligaciones como propietario, según los parámetros que se establezcan en
@@ -6963,6 +6988,7 @@ con posterioridad a la fecha de vigencia de esta Ley.
 comienzo de las obras de construcción o rehabilitación.
 (3) El comprador de la unidad de Vivienda sea una Familia de Ingresos Bajos o Moderados o
 una Familia de Clase Media, según se definen en este Código, y que sea certificada como
+
 elegible por el acreedor hipotecario que origine el financiamiento hipotecario permanente de
 la Vivienda.
 (4) Como regla general, en el caso de Viviendas de Interés Social y de Clase Media, para venta
@@ -7006,6 +7032,7 @@ proyecto, el promotor o solicitante deberá informar al Secretario del DDEC con 
 Secretario de Vivienda por escrito de su intención de solicitar la certificación requerida e
 indicar en los materiales promocionales o de publicidad que el proyecto promocionado no ha
 completado el proceso de certificación por el Secretario del DDEC.
+
 (3) El Secretario del DDEC, en conjunto con el Secretario de la Vivienda determinará mediante
 el Reglamento de Incentivos toda aquella información o procedimiento adicional que sea
 necesario para la certificación de Proyectos de Vivienda de “Vida Asistida”.
@@ -7036,7 +7063,6 @@ Sección 2072.04 de este Código, aplicables a dichos negocios, siempre que:
 
 (1) La construcción o rehabilitación de las unidades de Vivienda para el alquiler comience con
 posterioridad a la fecha de vigencia de este Código;
-
 (2) El dueño someta un desglose por partidas de costos aprobado por el Secretario del DDEC
 previo al comienzo de las obras de construcción o rehabilitación;
 (3) El arrendatario de la unidad de Vivienda sea una Persona de Edad Avanzada y certificada
@@ -7052,6 +7078,7 @@ a) En proyectos de Viviendas de Interés Social aprobado y subsidiado total o pa
 Gobierno de Puerto Rico, su Desarrollador deberá reservar un cinco por ciento (5%) del total de
 Viviendas a fin de destinarlas como residencias para Personas de Edad Avanzada o Personas con
 Impedimentos que cualifiquen para adquirirlas. Si al momento de terminarse el proyecto de
+
 Vivienda, estas unidades no se han vendido, el Desarrollador estará autorizado a venderlas en el
 libre mercado.
 
@@ -7082,7 +7109,6 @@ Verde, a menos que por Fuerza Mayor no se pueda mantener el promedio.
 (3) El empleo del Negocio Sucesor de Energía Verde, luego de su primer año de operaciones,
 sea mayor al veinticinco por ciento (25%) del empleo anual promedio del Negocio Exento
 Antecesor de Infraestructura a que se refiere el párrafo (2) de este apartado.
-
 (4) El Negocio Sucesor de Energía Verde no utilice facilidades físicas, incluyendo terrenos,
 edificios, maquinaria, equipo, inventario, suministros, marcas de fábrica, patentes, facilidades
 de distribución (marketing outlets) que tengan un valor de cincuenta mil dólares ($50,000.00)
@@ -7127,7 +7153,6 @@ hubiera disfrutado el Negocio Exento Antecesor de Energía Verde respecto a la p
 inversión en dichas facilidades físicas que para efectos de este párrafo declara como no cubierta
 por su Decreto, si las facilidades las hubiera utilizado para producir su Ingreso de Energía
 Verde o Altamente Eficiente.
-
 (3) El Secretario del DDEC determine que la operación del Negocio Sucesor de Energía Verde
 resulta en los mejores intereses económicos y sociales de Puerto Rico, en vista de la naturaleza
 de las facilidades físicas, del número de empleos, del monto de la nómina, de la inversión, de
@@ -7143,6 +7168,7 @@ Sección 2074.03. — Venta de Energía a la Autoridad de Energía Eléctrica. �
 Los Negocios Elegibles que lleven a cabo alguna de las actividades elegibles dispuestas en los
 párrafos (6), (7), (8), (9) y (10) de la Sección 2071.01 y que estén totalmente desconectados del
 sistema eléctrico de la Autoridad de Energía Eléctrica de Puerto Rico, no estarán obligados a
+
 vender la energía producida a ésta para obtener o mantener un Decreto bajo este Código,
 independientemente de cualquier otra disposición legal en contrario.
 
@@ -7172,7 +7198,6 @@ utilizadas para alimentos de seres humanos, o materias primas para otras industr
 la crianza de caballos de paseo.
 (iv) Las operaciones agroindustriales o agropecuarias que compren la materia prima que se
 produce en Puerto Rico, siempre que ésta esté disponible.
-
 (v) Los productores, elaboradores o esterilizadores de leche y sus agentes, siempre y
 cuando la leche que se utilice se extraiga del ordeño hecho en Puerto Rico.
 (vi) Operaciones dedicadas al empaque, envase o clasificación de productos agrícolas
@@ -7187,6 +7212,7 @@ para estos fines.
 (x) La elaboración de granos para el consumo de las empresas pecuarias por asociaciones
 compuestas de Agricultores Bona Fide.
 (xi) La crianza de gallos de pelea y para la reproducción de espuelas.
+
 (xii) Cualquier otro negocio que, previa recomendación de elegibilidad del Secretario de
 Agricultura, el Secretario del DDEC mediante el Reglamento de Incentivos y en consulta
 con el Secretario de Agricultura considere como negocio agropecuario o agroindustrial,
@@ -7194,7 +7220,7 @@ siempre que éste no vaya en contra del propósito de este Código.
 
 SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS
 
-Sección 2082.01. — Exenciones Contributivas—Industria Lechera de Puerto Rico, Inc. . —
+Sección 2082.01. — Exenciones Contributivas—Industria Lechera de Puerto Rico, Inc.. —
 (13 L.P.R.A. § 45771)
 
 (a) En General. — Se exime a la Industria Lechera de Puerto Rico, Inc. del pago de contribuciones
@@ -7217,7 +7243,6 @@ apartado (a) de la Sección 2081.01 de este Código.
 (b) Se exime del pago de contribución sobre ingresos todos los intereses sobre bonos, pagarés y
 otros instrumentos de deuda emitidos a partir del 1 de enero de 1996, por Agricultores Bona Fide
 y cualquier Institución Financiera según se define el término en la Ley Núm. 4 de 11 de octubre
-
 de 1985, según enmendada, conocida como “Ley del Comisionado de Instituciones Financieras”,
 o emitidos en transacciones autorizadas por el Comisionado de Instituciones Financieras,
 relacionadas al financiamiento de los negocios agropecuarios o agroindustriales.
@@ -7232,6 +7257,7 @@ Sección 2082.03. — Contribuciones sobre la propiedad mueble e inmueble. — (
 
 Los Agricultores Bona Fide que se dediquen a las actividades que se disponen en el párrafo (2)
 del apartado (a) de la Sección 2080.01 de este Código, y que a su vez posean un Decreto otorgado
+
 bajo este Código, estarán exentas de la imposición de contribuciones sobre la propiedad que
 impone la “Ley de Contribución Municipal sobre la Propiedad”, incluyendo los bienes muebles e
 inmuebles, tangibles e intangibles, como lo son los terrenos, edificios, equipos, accesorios y
@@ -7261,7 +7287,6 @@ abejas o ganado;
 (2) Ordeñadores, incluyendo ordeñadores eléctricos, llenadores de silos y tanques para uso de
 los ganaderos en la conservación de la leche en las fincas o ganaderías;
 (3) Plantas generadoras de corriente eléctrica;
-
 (4) Equipo, artefactos u objetos cuyo funcionamiento dependa únicamente de la energía solar,
 eólica, hidráulica o de cualquier otro tipo de energía, excluyendo la energía producida por el
 petróleo y sus derivados;
@@ -7278,6 +7303,7 @@ ornamentales, pasto o yerba de alimento para ganado, farináceos, frutas, gandul
 ganadería, horticultura, cunicultura, porcinocultura, avicultura, apicultura, acuicultura y pesca;
 de crianza de vacas o cabros para carne o leche; de producción, elaboración, pasteurización o
 esterilización de leche o sus productos derivados; de crianza de caballos de paseo locales,
+
 caballos de pura sangre nativos y de caballos de paso fino puros de Puerto Rico, la crianza de
 gallos de pelea y para la producción de espuelas, y cualquier otra actividad que el Secretario
 del DDEC, previa recomendación del Secretario de Agricultura, determine;
@@ -7307,7 +7333,6 @@ este párrafo por el término que reste hasta completar los cuatro (4) años de 
 originalmente concedida.
 (12) El gas oil o diesel oil para uso exclusivo en la operación de maquinaria y vehículos
 agrícolas, ganaderos, avícolas o para la crianza de caballos de pura sangre nativos o de caballos
-
 de paso fino puros de Puerto Rico, o en la operación de maquinaria o vehículos de productores,
 elaboradores, pasteurizadores o esterilizadores de leche o sus productos derivados, así como
 otro equipo utilizado en otras operaciones agroindustriales o agropecuarias;
@@ -7323,6 +7348,7 @@ materiales para embarques, materiales para bancos de propagación, materiales de
 tiestos, canastas y bandejas, materiales para soporte de plantas (estacas de madera o bambú),
 cubiertas plásticas (plastic mulch o ground cover), viveros de acero, aluminio o madera tratada,
 plásticos de polietileno sarán (shade cloth) o fibra de vidrio (fiberglass) para techar viveros;
+
 (16) Equipo, maquinaria y materiales que se utilicen en el tratamiento de mango para
 exportación mediante el proceso de agua caliente;
 (17) Sistemas, equipo y materiales que se utilicen para el control ambiental que requieran las
@@ -7352,7 +7378,6 @@ evaluación la aportación que dicho Negocio Elegible hace al desarrollo económ
 (c) Un Agricultor Bonafide que al momento de presentar una solicitud de Decreto conforme lo
 dispuesto en el Subtítulo F de este Código, cuente con una certificación vigente de agricultor
 Bonafide expedida por el Secretario de Agricultura, será acreedor de los beneficios contributivos
-
 contenidos en las secciones 2082.02, 2082.03, 2082.04, 2082.05, a partir del primer día del Año
 Contributivo durante el cual presentó la aludida solicitud de Decreto, aun cuando la solicitud se
 encuentre en etapa de evaluación ante la Oficina de Incentivos. En caso de que el Secretario del
@@ -7362,11 +7387,12 @@ penalidades correspondientes, según aplique por virtud de ley, reglamentación,
 documento legal análogo.
 
 Sección 2083.02. — Requisitos para la Exención Contributiva de la Industria Lechera de
-Puerto Rico, Inc. . — (13 L.P.R.A. § 45782)
+Puerto Rico, Inc. — (13 L.P.R.A. § 45782)
 
 (a) En General. — La Industria Lechera de Puerto Rico, Inc. podrá obtener los beneficios de este
 Capítulo mientras el total de las Acciones de capital de la corporación pertenezcan al Fondo para
 el Fomento de la Industria Lechera creado por la Ley Núm. 34 de 11 de junio de 1957.
+
 (b) Cuando todas o parte de las Acciones pasen al dominio de personas privadas, quedará sin efecto
 la exención contributiva que se haya concedido y, a partir de esa fecha, las propiedades y los
 ingresos de la corporación tributarán en idéntica forma que las propiedades y los ingresos de
@@ -7396,7 +7422,6 @@ modo contribuye, el producto del financiamiento a un negocio agroindustrial, el 
 intermediario no constituirá un préstamo elegible para propósitos de esta exención. El término
 “intermediario” incluye, pero no se limita, a personas relacionadas conforme a los criterios
 establecidos en las Secciones 1010.04 y 1010.05 del Código de Rentas Internas de Puerto Rico.
-
 (b) En caso de que el negocio agroindustrial se descalifique como tal, los intereses que generen
 los instrumentos de deuda no se considerarán elegibles para la exención dispuesta en la Sección
 2082.02 de este Código.
@@ -7406,12 +7431,13 @@ exención de contribución sobre ingresos sobre los intereses de bonos, pagarés
 de deuda no aplica a al refinanciamiento.
 
 Sección 2083.05. — Requisito para la Exención de Arbitrios Estatales e Impuestos sobre
-Ventas y Uso (IVU) . — (13 L.P.R.A. § 45785)
+Ventas y Uso (IVU). — (13 L.P.R.A. § 45785)
 
 (a) El Agricultor Bona Fide que desee acogerse a las exenciones enumeradas en la Sección 2082.05
 de este Código deberá cumplir con las disposiciones de Agricultor Bona Fide establecidas por el
 Secretario de Agricultura de conformidad con las disposiciones de este Código y acreditar,
 mediante los mecanismos a ser establecidos por el Secretario del DDEC, en consulta con el
+
 Secretario de Agricultura que se dedica a la explotación u operación de un negocio agroindustrial,
 y que usará el artículo sobre el cual reclama la exención en la operación y en el desarrollo del
 negocio.
@@ -7441,7 +7467,6 @@ L.P.R.A. § 45801)
 Se exime al Agricultor Bona Fide del pago de sellos de Rentas Internas y aranceles registrales
 en el otorgamiento de documentos e inscripción en el Registro de la Propiedad de Puerto Rico,
 incluyendo, pero no limitado, a las opciones, segregaciones, compraventa, cesión, permuta,
-
 donación, usufructo o arrendamiento de bienes muebles o inmuebles para el uso de su negocio
 agroindustrial, así como a la cesión, constitución, ampliación, modificación, liberación o
 cancelación de gravámenes sobre bienes muebles o inmuebles, para el financiamiento de su
@@ -7487,7 +7512,6 @@ menos veinticinco mil dólares ($25,000.00).
 
 (A) Películas de largometraje
 (B) Películas de cortometraje
-
 (C) Documentales o producciones de espectáculos en vivo cuya distribución incluya
 mercados fuera de Puerto Rico durante la transmisión en vivo, tales como certámenes
 de belleza, producciones de premios, o espectáculos de naturaleza similar.
@@ -7501,6 +7525,7 @@ queden acumulados en un solo contrato u orden de compra con Gastos de Producció
 de Puerto Rico agregados de al menos cien mil dólares ($100,000.00), que cumplan
 individualmente con los demás requisitos establecidos en este Subcapítulo, excepto el
 de gasto mínimo dispuesto en el inciso (iii) del párrafo uno (1) de este apartado, y
+
 cumplan con cualesquiera otros requisitos que establezca el Secretario del DDEC
 mediante el Reglamento de Incentivos o carta circular.
 (F) Videojuegos
@@ -7531,7 +7556,6 @@ párrafo (1);
 publicidad corporativa interna o cualquier otra producción similar; o
 7. cualquier otro proyecto que determine el Secretario del DDEC mediante el
 Reglamento de Incentivos o carta circular.
-
 (v) Un Proyecto Fílmico podrá:
 (A) Utilizar como fuente imágenes reales, así como animación o imágenes generadas
 electrónicamente;
@@ -7542,7 +7566,6 @@ futuro. La forma de grabar y reproducir imágenes y sonido podrá ser análoga, 
 cualquier otra forma que se desarrolle en el futuro; o
 (C) ser difundido en cualquier medio, incluso los medios electrónicos de transmisión
 de información.
-
 (2) Operadores de Estudios o Estudios Postproducción que directamente o a través de un
 concesionario endosado, según la definición provista, operen adecuadamente un Estudio o un
 Estudio de Postproducción, así como los componentes requeridos con el fin de prestar los
@@ -7578,7 +7601,6 @@ las actividades elegibles bajo este Capítulo y cubiertas en el Decreto, estará
 contributiva fija preferencial del cuatro por ciento (4%) en lugar de cualquier otra contribución, si
 alguna, que disponga el Código de Rentas Internas de Puerto Rico o cualquier otra ley de Puerto
 Rico.
-
 (b) Operadores de Estudios. — Un Operador de un Estudio estará sujeto a una tasa contributiva
 fija preferencial sobre su ingreso neto derivados de la explotación de las actividades cubiertas por
 el Decreto del cuatro por ciento (4%) que se dispone en el apartado (a) de esta Sección.
@@ -7593,6 +7615,7 @@ cualquier interés en dicha propiedad, incluyendo rentas por usar propiedad mueb
 siempre y cuando dicha propiedad sea utilizada de forma directa o indirecta en actividades
 elegibles bajo este Capítulo. Disponiéndose, sin embargo, que para disfrutar de la exención
 concedida en este apartado, el Concesionario deberá someter ante el Departamento de Hacienda y
+
 el Secretario del DDEC para aprobación una certificación que acredite que la propiedad mueble
 no estaba disponible en Puerto Rico para ser utilizada de forma directa o indirecta en actividades
 elegibles bajo este Capítulo.
@@ -7624,7 +7647,6 @@ de Puerto Rico, o cualquier disposición que las sustituya o que esté contenida
 ley y sea de naturaleza similar. Esta retención del veinte por ciento (20%), según dispuesto en
 este párrafo (1), será aplicable aun en los casos que el individuo Persona Extranjera o Entidad
 que contrate los servicios de una Persona Extranjera para prestar servicios en Puerto Rico opte
-
 por rendir una planilla de contribución sobre ingresos y estar sujeto a la contribución impuesta
 bajo el Código de Rentas Internas de Puerto Rico.
 (2) Incumplimiento con la Obligación de Retener. — Si el agente retenedor, en contravención
@@ -7639,6 +7661,7 @@ no retenida mediante la presentación de una planilla dentro del término dispue
 las disposiciones de la Sección 1061.17 del Código de Rentas Internas de Puerto Rico. Aunque
 la persona que reciba el pago pague la contribución correspondiente, el agente retenedor estará
 sujeto a las penalidades dispuestas en el párrafo (5) de este apartado.
+
 (3) Responsabilidad Contributiva. — Toda Persona obligada a descontar y retener la
 contribución del veinte por ciento (20%) impuesta por el apartado (c) de esta Sección, deberá
 responder al Secretario de Hacienda por el pago de dicha contribución y no tendrá que
@@ -7670,7 +7693,6 @@ cine o actividades educativos dirigidas a la capacitación y desarrollo de la in
 (1) Para disfrutar de esta deducción especial, los donativos no podrán exceder de cien mil
 dólares ($100,000.00) por Proyecto Fílmico. Los donativos podrán ser deducidas en las
 planillas de las personas privadas hasta veinticinco por ciento (25%) de su responsabilidad
-
 contributiva total en Puerto Rico. Los donantes no podrán tener vínculo con el Proyecto
 Fílmico o recibir beneficio alguno por su producción. El Secretario de Desarrollo Económico
 y Comercio establecerá condiciones adicionales del programa mediante reglamento.
@@ -7729,6 +7751,7 @@ tendrán un término de quince (15) años.
 contributivos específicos a ser cubiertos en cuanto a su contribución sobre ingreso, patente o
 contribución sobre la propiedad cuando así lo notifique al Secretario de Hacienda, al Municipio o
 al CRIM, según corresponda, y al Secretario del DDEC, no más tarde de la fecha dispuesta por ley
+
 para rendir su planilla de contribución sobre ingresos para tal Año Contributivo, declaración de
 volumen de negocios o planilla de contribución sobre la propiedad mueble, incluyendo las
 prórrogas concedidas para este propósito. En el caso de contribución sobre la propiedad inmueble,
@@ -7760,7 +7783,6 @@ requeridos por ley o reglamento para el otorgamiento, la emisión de cualquier c
 parcial o completa, la presentación, la inscripción o cualquier otra operación en el Registro de la
 Propiedad de Puerto Rico. La exención estará sujeta a la aprobación previa del Secretario del
 DDEC en cada caso. La aprobación del Secretario del DDEC será evidenciada por una
-
 certificación emitida por éste, copia de la cual se (i) deberá remitir al Notario, al Registrador de la
 Propiedad de Puerto Rico, al Tribunal de Justicia o a cualquier otra Entidad ante la cual se reclamen
 las exenciones aquí establecidas; y (ii) acompañará toda escritura pública o documento presentado
@@ -7774,6 +7796,7 @@ Rico; incluso, pero no limitado a, (A) servidumbres legales, reales o personales
 equidad; (B) constitución de regímenes de propiedad horizontal, en tiempo compartido, club
 vacacional o Condohotel; (C) derechos de superficie o de construcción, y cualquier otro
 reconocimiento de construcción o certificado de terminación de construcción o mejora, la
+
 inscripción de la cual se solicita en el Registro de la Propiedad de Puerto Rico; (D) arrendamientos;
 (E) hipotecas; (F) compraventas; (G) permutas; (H) donaciones; (I) derechos de tanteo, retracto y
 retroventa y censos; (J) derechos de toma de agua privados; (K) concesiones administrativas; (L)
@@ -7804,7 +7827,6 @@ desarrollos relacionados a tenor con los propósitos y las disposiciones de este
 independientemente de quién sea su dueño. En aquellos casos en que la titularidad de la parcela o
 parcelas de terreno sea de una persona privada o un municipio, solo se podrá designar como
 Distrito de Desarrollo de Industrias Creativas, con la anuencia del titular o municipio.
-
 (b) Las parcelas de terrenos designados o a ser designadas como parte de los Distritos de
 Desarrollo de Industrias Creativas que sean propiedad del Gobierno de Puerto Rico podrán ser
 traspasadas por la suma y conforme a los términos y las condiciones que establezcan el dueño de
@@ -7818,6 +7840,7 @@ propiedad inmueble que forme parte de los Distritos de Desarrollo de Industrias 
 condiciones que considere consistentes con los fines de adelantar el desarrollo, la construcción, la
 expansión o la operación de Distritos de Desarrollo de Industrias Creativas y fomentar los
 propósitos de este Código.
+
 (c) Una vez designadas los Distritos de Desarrollo de Industrias Creativas, el Secretario del
 DDEC, con el Presidente de la Junta de Planificación de Puerto Rico, en conformidad con la “Ley
 Orgánica de la Junta de Planificación de Puerto Rico”, la Ley Núm. 75 de 24 de junio de 1975,
@@ -7849,7 +7872,6 @@ Este apartado no será de aplicación a las propiedades cuya titularidad sea de 
 (f) Por la presente, se crea un gravamen legal para garantizar el cobro de contribuciones y cargos
 fijados o impuestos sobre parcelas en los Distritos de Desarrollo de Industrias Creativas. Dicho
 gravamen tendrá prioridad sobre cualquier otro gravamen, excepto el gravamen que garantiza
-
 deudas contributivas cedidas pendientes de pago, conforme a las disposiciones de la Ley 21-1997,
 según enmendada, conocida como la “Ley de Venta de Deudas Contributivas”; el gravamen a
 favor del CRIM que garantiza el cobro de impuestos sobre propiedad inmueble; el gravamen que
@@ -7863,6 +7885,7 @@ Luego del primer Traspaso de cualquier parcela de terreno en los Distritos de De
 Industrias Creativas, un cesionario voluntario será responsable solidariamente por cualquier
 impuesto o cargo pendiente de pago en ese momento. El cesionario voluntario tendrá derecho a
 ser reembolsado por el vendedor por cualquier cantidad que haya pagado para satisfacer cualquier
+
 impuesto o cargo pendiente de pago hasta e incluyendo el día del cierre del Traspaso en cuestión.
 Este apartado no será de aplicación a las propiedades cuya titularidad sea de un Municipio.
 (g) El Secretario del DDEC podrá otorgar contratos para el desarrollo y la operación de los
@@ -7893,7 +7916,6 @@ i. Los Accionistas de un Negocio Exento que posea un Decreto bajo las disposicio
 apartado (a) de esta Sección, estarán sujetos a la contribución sobre ingresos que se dispone
 en el Código de Rentas Internas de Puerto Rico sobre las distribuciones de dividendos o
 beneficios del ingreso neto de tal Negocio Exento.
-
 (2) Contribución sobre la propiedad mueble. — Los negocios nuevos que operen conforme a
 esta Sección disfrutarán de exención total sobre la contribución sobre la propiedad mueble del
 negocio nuevo durante el período de exención descrito en esta Sección.
@@ -7907,6 +7929,7 @@ operaciones, según establecido en el Decreto de exención contributiva.
 no se concederán, aunque el solicitante cumpla con los requisitos, si está acogido a cualquier
 ley o cualquier Capítulo bajo este Código, que otorgue incentivos contributivos o económicos.
 Si durante la vigencia del Acuerdo, el Joven Empresario se acoge a cualquier ley que otorgue
+
 incentivos contributivos o económicos, incluyendo los incentivos provistos en este Código, se
 entenderá que renuncia a los beneficios dispuestos en este Capítulo.
 (c) Requisitos. —
@@ -7952,6 +7975,7 @@ de lucro.
 (b) El DDEC explorará las formas de estimular la expansión de incubadoras de negocios en Puerto
 Rico mediante la adopción de los incentivos contenidos en este Código para fortalecer la
 autogestión empresarial en la Isla y procurando la capacitación necesaria para la creación de
+
 negocios sustentables que generen nuevos empleos. A estos fines, el Secretario podrá otorgar
 incentivos para:
 
@@ -7996,8 +8020,10 @@ correspondiente.
 (2) Contribución sobre la Propiedad Mueble e Inmueble. —
 (i) En General. — Los porteadores públicos de servicios de transporte aéreo estarán exentos
 de toda contribución estatal, local y municipal, de cualquier nombre o naturaleza que ésta
+
 sea, sobre todas sus propiedades muebles o inmuebles que actualmente posea o adquiera
 en lo sucesivo, incluyendo todos los impuestos o arbitrios sobre equipo o materiales.
+
 (A) Los aviones y el equipo relacionado con éstos, arrendados y poseídos por un
 porteador público dedicado al servicio de trasporte aéreo estarán exentos del pago de
 la contribución sobre la propiedad mueble, siempre que establezca, a satisfacción del
@@ -8010,7 +8036,6 @@ propulsión de vehículos de transportación aérea y toda mezcla de gasolina co
 cualquier producto combustible para uso o consumo en la propulsión de vehículos de
 transportación aérea, destinados a consumirse en viajes por aire entre Puerto Rico y
 otros lugares, o en viajes por aire dentro de los límites territoriales de Puerto Rico.
-
 (3) Impuestos Municipales. —
 (i) En General. — Los contratistas y subcontratistas de los porteadores públicos dedicados
 a la transportación aérea estarán exentos de cualquier contribución, impuesto, derecho,
@@ -8043,6 +8068,7 @@ ingresos durante todo el período de exención.
 (i) Las distribuciones de dividendos o beneficios que realice una corporación o sociedad
 acogida a las disposiciones de este Subcapítulo, que no haya gozado o no esté gozando de
 exención contributiva industrial, y que a la fecha del comienzo de operaciones de embarque
+
 exentas tenga acumulado un superávit tributable, se considerarán hechas del balance no
 distribuido de dicho superávit, pero una vez que éste quede agotado por virtud de tales
 distribuciones, se aplicarán las disposiciones del inciso (iii) de este párrafo (2).
@@ -8067,7 +8093,6 @@ tomar como deducción del ingreso o como crédito contra la contribución pagade
 dicho país sobre los dividendos o beneficios derivados de una corporación o sociedad
 exenta bajo este Código, la contribución que se les impondría en Puerto Rico sobre
 tales dividendos o beneficios; o
-
 (D) Personas Extranjeras que, debido a las leyes del país donde residen, solo pueden
 tomar parcialmente como deducción del ingreso o como crédito contra la contribución
 pagadera en dicho país sobre los dividendos o beneficios derivados de una corporación
@@ -8089,10 +8114,12 @@ inmueble durante el término de vigencia del Decreto.
 (4) Contribuciones Municipales. — Los negocios elegibles no estarán sujetos al pago de
 patentes, arbitrios, y otras contribuciones municipales impuestas por cualquier ordenanza de
 cualquier municipalidad durante el término de vigencia del Decreto.
+
 (c) Requisitos. — En la evaluación, el análisis, la consideración, la otorgación, la renegociación y
 la revisión de cualquier incentivo o beneficio que se otorgue en esta Sección, el Secretario del
 DDEC determinará qué tal exención es necesaria y conveniente para el fomento de la economía y
 bienestar del Pueblo de Puerto Rico porque:
+
 (1) proveerá mayores facilidades de Transportación de Carga por Mar entre puertos situados
 en Puerto Rico y puertos situados en países extranjeros; y
 (2) proveerá aquellos servicios específicos que el Gobierno de Puerto Rico determine son
@@ -8113,7 +8140,6 @@ y municipios de Puerto Rico, y en todas las islas de su archipiélago (Vieques, 
 (5) fomentar el consumo en la Isla por parte de los pasajeros y tripulación, incluyendo los
 gastos de adquisición de provisiones y los gastos de operación de los barcos cruceros que nos
 visitan;
-
 (6) generar y aumentar los beneficios que reciben diferentes segmentos económicos de Puerto
 Rico vinculados directa e indirectamente a la industria de barcos cruceros; y
 (7) ofrecer incentivos equitativos a todas las líneas de cruceros y crear una alianza con cada
@@ -8160,7 +8186,6 @@ visita número cincuenta y tres (53) en el Año Fiscal de la compañía de barco
 por pasajero a las compañías u operadores de barcos cruceros que utilicen cualquier
 puerto en la jurisdicción de Puerto Rico como home port durante los días lunes a
 viernes, inclusive.
-
 (D) Además de los incentivos arriba indicados, todo barco crucero que utilice cualquier
 puerto en la jurisdicción de Puerto Rico como home port y, además, visite uno o más
 puertos en la jurisdicción de Puerto Rico en la misma semana, recibirá cincuenta
@@ -8181,6 +8206,7 @@ cruceros elegible (el “Programa de Mercadeo”) con el propósito de posiciona
 Rico como el puerto base del Caribe e incentivar demanda a nivel mundial. Se aportará a
 cada Programa de Mercadeo la cantidad de un dólar ($1.00) por pasajero en barcos cruceros
 cuyos viajes originen en cualquier puerto en la jurisdicción de Puerto Rico durante el
+
 período de un Año Fiscal a partir del Año Fiscal 2019-2020, disponiéndose que para
 cualificar para dicho incentivo, la compañía de barco crucero deberá aportar a su Programa
 de Mercadeo un porcentaje de la cantidad del incentivo que reclama, según disponga el
@@ -8204,7 +8230,6 @@ Se ofrecerá un cinco por ciento (5%) adicional por compras de Productos Manufac
 en Puerto Rico, según certificados por la Compañía de Fomento Industrial de Puerto Rico,
 o productos agrícolas de Puerto Rico, según certificados por el Departamento de
 Agricultura.
-
 (ii) Los servicios contemplados por este inciso excluyen aquellos servicios de atraque
 requeridos por el barco crucero en cada uno de los puertos que visite.
 (iii) Los dueños u operadores de un barco crucero que cumplan con lo aquí dispuesto
@@ -8226,9 +8251,11 @@ presentadas las facturas, según su correspondiente reglamento. De haber discrep
 DDEC y la Autoridad de los Puertos de Puerto Rico sobre algún renglón de la factura presentada,
 ello no será impedimento para el pago de todo aquel otro renglón que no esté en disputa. Asimismo,
 el DDEC tendrá la responsabilidad de notificar en dicho período de treinta (30) días cualquier
+
 objeción a un renglón de pago en la que se detallan las razones que sustentan la objeción a la
 Entidad solicitante.
 (e) Incentivos a Organizaciones Autorizadas a Ofrecer Transportación Turística en Muelles. —
+
 (1) Toda empresa de excursión turística autorizada por el DDEC a ofrecer excursiones o
 transportación turística en los muelles de Puerto Rico, en donde recoge o deja pasajeros, tendrá
 derecho a ofrecer sus servicios y a contratar directamente con las compañías de barcos cruceros
@@ -8268,6 +8295,7 @@ podrá, sin que se entienda como una limitación, incluir los siguientes criteri
 establecidos;
 (2) la disponibilidad de fondos y los compromisos financieros ya logrados con Inversionistas
 que evidencien la viabilidad financiera del proyecto;
+
 (3) los permisos ya obtenidos para iniciar el proyecto o la actividad propuesta que evidencien
 la viabilidad reglamentaria del proyecto;
 (4) el nivel de Crédito Contributivo solicitado como porciento de la inversión o gasto
@@ -8294,7 +8322,6 @@ crédito podrá elegir, a su opción, ceder todo o parte del crédito contributi
 Puerto Rico a través del Departamento de Hacienda a cambio de un reintegro del ochenta y
 cinco por ciento (85%) del valor nominal (face value) de los créditos contributivos. Para poder
 ejercer la elección dispuesta en este apartado, el Negocio Exento tendrá que notificar por
-
 escrito al Secretario de Hacienda de su intención en o antes de finalizar el último día de su año
 contributivo para el cual elige la cesión.
 2. El Secretario de Hacienda, tomando en consideración la naturaleza del crédito
@@ -8313,6 +8340,7 @@ publicación.
 3. El Secretario de Hacienda aplicará el crédito contributivo contra cualquier
 responsabilidad contributiva del Negocio Exento de años anteriores o contribución
 determinada para el año contributivo que solicita la cesión.
+
 4. El Secretario de Hacienda, considerando el tope máximo de reintegros disponible para
 cada año fiscal, dentro de un término de sesenta (60) días, tendrá la potestad de rechazar o
 aceptar total o parcialmente dicha elección por parte del Negocio Exento de ceder el crédito
@@ -8339,7 +8367,6 @@ negocios ba jo el Código de Rentas Internas de Puerto Rico o la “Ley de Paten
 por el reintegro de los créditos contributivos autorizado en esta Sección.
 9. Para propósitos de este apartado (d), el término “otorgado” o “crédito contributivo
 otorgado” se define como créditos contributivos para los cuales el Negocio Exento haya
-
 cumplido con todos los requisitos de este Código o de las Leyes de Incentivos Anteriores y
 tiene derecho al uso del crédito de acuerdo a las condiciones y limitaciones dispuestas por este
 Código o bajo las Leyes de Incentivos Anteriores.
@@ -8359,6 +8386,7 @@ contribución básica alterna aplicable a individuos y la contribución alternat
 aplicable a corporaciones, así como cualquier contribución sobre ingresos impuesta por este
 Código respecto a las actividades que dieron base al crédito contributivo, o cualquier otra
 contribución sobre ingresos que se fije mediante ley especial o cualquier combinación de éstas.
+
 Además, los créditos contributivos podrán utilizarse contra la responsabilidad contributiva de
 cualquier planilla no vencida, incluyendo bajo prórroga válida, aunque sea de un año anterior
 al del otorgamiento del crédito contributivo.
@@ -8385,7 +8413,6 @@ Negocio Exento luego de finalizada la construcción y desarrollo de la totalidad
 de Turismo y determinado el monto final del crédito contributivo por inversión turística,
 mediante una certificación a tales efectos que emitirá el Secretario del DDEC. No obstante lo
 anterior y sujeto a las términos y condiciones dispuestas por el Secretario del DDEC en el
-
 Decreto emitido al Negocio Exento, el Secretario del DDEC podrá autorizar al Negocio Exento
 ceder, vender o traspasar la parte del crédito establecido en la Sección 3010.01(a)(1)(i) de este
 Código en el año que el Negocio Exento obtuvo el financiamiento necesario para la
@@ -8403,6 +8430,7 @@ Rentas Internas estará sujeto a las disposiciones del apartado (d) de dicha sec
 procesos para la concesión de los créditos contributivos autorizados por el apartado (a) de esta
 Sección, los cuales estarán sujetos a los mismos principios establecidos en los apartados (a) y (b)
 de la Sección 3000.01.
+
 (c) Se autoriza al Secretario del DDEC a regular las disposiciones del apartado (b) de esta Sección,
 así como a imponer reglas o limitaciones adicionales que estime pertinente respecto a los créditos
 contributivos autorizados bajo el apartado (a) de esta Sección mediante el Reglamento de
@@ -8429,7 +8457,6 @@ reciba su primer huésped que pague por su estadía (paying guest), y el balance
 en los dos (2) años subsiguientes en partes iguales. El Secretario de DDEC podrá exigir
 una fianza que garantice el recobro del adelanto de diez por ciento (10%) en caso de que
 el Negocio Exento no lleve a cabo el proyecto propuesto.
-
 (2) un cuarenta por ciento (40%) de su Inversión Elegible Turística, según se define en este
 Código, hecha después de la fecha de efectividad de este Código. El Negocio Exento podrá
 tomar el Crédito Contributivo en tres (3) plazos: la primera tercera parte del Crédito
@@ -8447,6 +8474,7 @@ ciento (40%) del Costo Total del Proyecto de Turismo respecto a los Créditos Co
 otorgados bajo el apartado (a)(2) de esta Sección, según lo determine el Secretario del DDEC.
 (c) Toda Inversión Elegible Turística hecha dentro del Año Contributivo calificará para el Crédito
 Contributivo por Inversión Elegible Turística provisto en esta Sección.
+
 (d) Ajuste de base y recobro. —
 (1) La base de los Activos que comprenden toda Inversión Elegible Turística se reducirá por
 la cantidad que se reclame del Crédito Contributivo, pero nunca podrá reducirse a menos de
@@ -8474,7 +8502,6 @@ arrendamiento. Para propósitos de este párrafo, el hecho de que un Inversionis
 Condohotel deje de cumplir con algún requisito establecido en la Concesión que se le haya
 concedido para tales fines o se le revoque por cualquier razón, se considerará que dejó de
 dedicar las unidades de Condohotel cubiertas bajo dicha Concesión a un programa de
-
 arrendamiento integrado. En aquellos casos en que la unidad se retire del programa de
 arrendamiento integrado para dedicarse a alguna otra Actividad Turística que sea Negocio
 Exento bajo este Código por no menos del tiempo que le restaba del período de quince (15)
@@ -8491,6 +8518,7 @@ comienzo de dicha obra.
 (5) Notificación del Comienzo de operaciones. — El Negocio Exento notificará la fecha de
 comienzo de operaciones, mediante una declaración jurada dentro de un término de noventa
 (90) días del comienzo de operaciones.
+
 (e) El producto de la venta de un Crédito Contributivo por Inversión Turística deberá utilizarse en
 el siguiente orden; primero, para el repago del financiamiento provisto por cualquier institución
 financiera o entidad gubernamental, incluyendo, pero sin limitarse a, la Compañía de Turismo de
@@ -8517,7 +8545,6 @@ Sección 3020.01. — Créditos Contributivos para las Entidades dedicadas a la 
 (a) Crédito Contributivo para Compras de Productos Manufacturados en Puerto Rico. —
 (1) Si un Negocio Exento bajo este Código o Leyes de Incentivos Anteriores compra Productos
 Manufacturados en Puerto Rico, incluyendo componentes y accesorios, o compre o utilice
-
 productos transformados en artículos de comercio hechos de materiales reciclados, o con
 materia prima de materiales reciclados o recolectados o reacondicionados por Negocios
 Exentos a los que se les haya concedido un Decreto bajo el párrafo (8) del apartado (a) de la
@@ -8534,6 +8561,7 @@ el cual certificará las compras elegibles y el monto del Crédito Contributivo 
 Negocio Exento bajo esta Sección.
 (4) No obstante lo dispuesto en el apartado (a) (6) de la Sección 3000.02, en el caso de créditos
 contributivos otorgados bajo esta Sección, los mismos serán intransferibles, excepto en el caso
+
 de una reorganización exenta. El monto del crédito contributivo no utilizado por el Negocio
 Exento en un año contributivo podrá ser arrastrado a años contributivos subsiguientes, hasta
 tanto se utilice en su totalidad, sujeto a las disposiciones del apartado (h) de la Sección 1051.16
@@ -8560,7 +8588,6 @@ Anteriores podrá reclamar, sujeto a la aprobación del Secretario del DDEC, un 
 Contributivo por inversión de hasta un cincuenta por ciento (50%) de la Inversión Elegible
 Especial hecha en Puerto Rico dentro del Año Contributivo después de la aprobación de este
 Código, sujeto a los límites, términos y condiciones establecidas por el Secretario del DDEC.
-
 (2) Todo Negocio Exento que interese reclamar un Crédito Contributivo bajo las disposiciones
 de este apartado deberá solicitar un certificado acreditativo emitido anualmente por el DDEC,
 el cual certificará que las actividades de investigación y desarrollo realizadas en Puerto Rico
@@ -8577,6 +8604,7 @@ Procedures) realizado por un Contador Público Autorizado con licencia vigente e
 Rico, y el monto del Crédito Contributivo otorgado para cada Año Contributivo.
 (3) Para propósito del Crédito Contributivo provisto en esta Sección, el término “Inversión
 Elegible Especial” se define en la Sección 1020.01 de este Código.
+
 (4) Utilización del Crédito Contributivo. — Excepto lo dispuesto en el inciso (i), el Crédito
 Contributivo que sea otorgado se podrá́ tomar en dos (2) o más plazos: el cincuenta por ciento
 (50%) Crédito Contributivo se podrá́ tomar en el Año Contributivo en que se realice la
@@ -8605,7 +8633,6 @@ de la Inversión Elegible Especial sobre la cual tome o haya tomado la deducció
 en el apartado (b) de las Secciones 2062.02 y 2072.02 de este Código o deducción especial
 análoga bajo Leyes de Incentivos Anteriores. Este Crédito Contributivo no generará un
 reintegro.
-
 (8) En el caso de un Negocio Exento cuyo Decreto haya sido otorgado bajo una de las Leyes
 de Incentivos Anteriores, el Crédito Contributivo provisto bajo este apartado no estará
 disponible, y no se concederá Crédito Contributivo alguno bajo este apartado para el Año
@@ -8648,7 +8675,6 @@ documentales en las cuales un Productor Doméstico esté a cargo del Proyecto F�
 director, el cinematógrafo, el editor, el diseñador de producción, el supervisor de post-
 producción, o el productor de línea sean Personas Domésticas, hasta un máximo de cuatro
 millones ($4,000,000) de crédito contributivo por Proyecto Fílmico bajo este renglón.
-
 (iv) No obstante a lo dispuesto en este párrafo (1), la cantidad de créditos contributivos
 estará sujeta a un límite anual de cien millones de dólares ($100,000,000) por año fiscal.
 (v) El Secretario del DDEC distribuirá los créditos contributivos de manera justa y
@@ -8663,6 +8689,7 @@ dos (2) o más plazos. El cincuenta por ciento (50%) del Crédito Contributivo s
 en el Año Contributivo durante el cual comiencen las actividades cubiertas por el Decreto,
 sujeto a la entrega de una Fianza aceptable al Secretario del DDEC o a la Certificación del
 Auditor según se dispone en el apartado (d) de esta Sección, y el balance de dicho Crédito
+
 Contributivo en los años subsiguientes, sujeto a las disposiciones del apartado (h) de la Sección
 1051.16 del Código de Rentas Internas de Puerto Rico, si aplican.
 (3) Los Créditos Contributivos concedidos en este apartado (c) por pagos a Personas
@@ -8691,7 +8718,6 @@ documentos necesarios para la evaluación del caso.
 Exento estará exento de contribuciones sobre ingresos según lo dispuesto en el Código de Rentas
 Internas de Puerto Rico. Además, estará exento de contribuciones municipales, incluyendo la
 contribución sobre el volumen de negocios (Patente).
-
 (h) Los Créditos Contributivos podrán otorgarse de manera multi-anual a un Concesionario
 mediante convocatorias competitivas y conforme lo establezca el Secretario del DDEC mediante
 el Reglamento de Incentivos.
@@ -8735,7 +8761,6 @@ Trabajo en Puerto Rico”.
 (1) Los patronos de los Trabajadores Agrícolas pagarán de su propio pecunio los salarios
 garantizados, vía subsidio, en esta Sección, o aquellos fijados directamente por obligaciones
 contractuales, legislación, Decretos, cualesquiera de ellos que resulte más alto. El Gobierno de
-
 Puerto Rico, a través del Departamento de Agricultura, establecerá mediante reglamento el
 subsidio salarial a remesar a los patronos de los Trabajadores Agrícolas que cumplan con las
 disposiciones de esta Sección.
@@ -8753,6 +8778,7 @@ Agricultura deba tomarse en consideración. El Secretario de Agricultura fijará
 salarial a pagar considerando el número de horas que trabajan semanalmente los obreros en
 relación con cultivos y actividades agrícolas estacionales y no estacionales, tomando en
 consideración las diferentes necesidades de trabajo humano requeridas para producir cada clase
+
 de cosecha a base del grado de mecanización alcanzado por cada empresa y cada grupo de
 empresarios, los salarios que se paguen en Puerto Rico en cada clase de actividad agrícola, y
 cualquier otro factor que a juicio del Secretario de Agricultura, deba tomarse en consideración.
@@ -8797,6 +8823,7 @@ computar el monto del bono provisto por esta Sección.
 (d) En los casos en que lo considere necesario, el Secretario proveerá un formulario en el que los
 patronos de los Trabajadores Agrícolas deberán indicar el nombre de cada trabajador, el número
 de Seguro Social, el total de horas trabajadas y el ingreso devengado por su trabajo dentro de cada
+
 periodo especificado, así como cualquier otra información que el Secretario de Agricultura
 determine pertinente para tales propósitos.
 (e) Ni el Gobierno de Puerto Rico, ni el Departamento de Agricultura serán responsables de pagar
@@ -8819,7 +8846,6 @@ Sección 5010.01. — Fondo de Incentivos Económicos. — (13 L.P.R.A. § 48001
 (a) A los fines de ejecutar los propósitos de desarrollo económico de este Código, se crea el Fondo
 de Incentivos Económicos. El Secretario de Hacienda establecerá una cuenta bajo su custodia y
 segregará en ella los fondos que se disponen en esta Sección.
-
 (b) En la cuenta denominada Fondo de Incentivos Económicos, ingresará el diez por ciento (10%)
 tanto de los recaudos provenientes de la contribución sobre ingresos que paguen todos los
 Negocios Exentos con un Decreto bajo este Código o leyes de incentivos anteriores, como de los
@@ -8839,6 +8865,7 @@ se destinará anualmente a la entidad denominada Invest Puerto Rico Inc. de conf
 disposiciones de la Ley 13-2017, según enmendada.
 (f) El Secretario del DDEC establecerá mediante reglamento los criterios que se utilizarán para la
 otorgación y el desembolso del remanente de los dineros del Fondo de Incentivos Económicos, un
+
 modelo para el cálculo del estimado de Retorno de Inversión del programa de incentivos, y las
 circunstancias y los requisitos que deberá cumplir un solicitante para beneficiarse de cada uno de
 los incentivos que provea el DDEC. Toda asignación y desembolso de dineros del Fondo de
@@ -8864,7 +8891,6 @@ la Ley 27-2011, según enmendada;
 (6) los Fondos del Programa de Incentivos Industriales conforme a las disposiciones del
 Artículo 21 de la Ley Núm. 188 de 11 de mayo de 1942, según enmendada y la Ley 203-1997,
 según enmendada;
-
 (7) los fondos transferidos a la Compañía de Fomento Industrial para el Programa de Rones de
 Puerto Rico establecido por la Ley 108-2014;
 (8) el Fondo para la Promoción de Empleos y Actividad Económica establecido por la Ley 73-
@@ -8885,6 +8911,7 @@ Rico. — (13 L.P.R.A. § 48002)
 
 (a) Los objetivos primordiales de este incentivo serán desarrollar la Industria Cinematográfica de
 Puerto Rico, proveyendo herramientas para financiar, fomentar, desarrollar y estimular la
+
 producción de películas puertorriqueñas para salas de cine y con distribución adicional vía
 televisión, internet, plataformas de ventanas alternas o medios digitales, conforme a las
 condiciones que fije mediante reglamento el Secretario de DDEC, y con el objetivo de aumentar
@@ -8910,7 +8937,6 @@ con las disposiciones del Subtítulo C de este Código.
 un Proyecto Fílmico y no podrán exceder el veinticinco por ciento (25%) del costo total de un
 Proyecto Fílmico o ciento veinticinco mil dólares ($125,000.00), lo que sea menor. Dicha
 inversión es considerada reintegrable, por lo cual vendrá asociada con un porcentaje,
-
 establecido mediante reglamento, de todos los ingresos del Proyecto Fílmico los cuales serán
 dirigidos hacia el Fondo de Incentivos.
 (2) El recibir beneficios bajo esta Sección no limitará que el Proyecto Fílmico obtenga el
@@ -8930,6 +8956,7 @@ Persona que se dedique a exponer y/o producir eventos musicales será elegible p
 incentivo dispuesto en esta Sección, disponiéndose que en cuanto a las demás Industrias Creativas,
 serán elegibles aquellas Personas que operen dentro de Distritos de Desarrollo de Industrias
 Creativas que sean designados de conformidad con la Sección 2094.01 de este Código. Las
+
 Personas que reciban los incentivos dispuestos en las Secciones 3050.01 y/o 5010.02 de este
 Código no serán elegibles para los incentivos de esta Sección.
 (b) Los fondos requeridos para conceder los Incentivos para las Industrias Creativas dispuestos en
@@ -8957,7 +8984,6 @@ que este material fácilmente reciclable termine en los vertederos de Puerto Ric
 esta política pública, se creará un programa para fomentar el reciclaje de chatarra de aluminio en
 Puerto Rico que permita transformarlo en materia prima y promueva la manufactura local con
 productos de aluminio reciclado en Puerto Rico.
-
 (b) Los fondos requeridos para conceder los incentivos dispuestos en esta Sección 5010.04
 provendrán del Fondo de Incentivos Económicos y serán administrados por el Secretario del
 DDEC.
@@ -8981,6 +9007,7 @@ demás actividades que capitalizan dicho Fondo.
 compañías que reciban incentivos provenientes del Fondo. La información a publicar
 seguirá las disposiciones de publicación de información de beneficiarios de incentivos
 económicos establecidas en este Código.
+
 (d) Elegibilidad:
 (1) Solamente serán elegibles para los beneficios del Fondo de Incentivos Económicos:
 (i) Planta de extrusión: Toda planta que extruda perfiles de aluminio recibirá un
@@ -9023,6 +9050,7 @@ incentivos y documentos relacionados, de manera que se agilice la evaluación de
 los procesos en general;
 (2) Mantener una base de datos pública. La información provista por el solicitante, al igual que
 comentarios formales provistos por las entidades gubernamentales, estarán disponibles en la
+
 base de datos de la Oficina de Incentivos desde su radicación para que tanto el solicitante como
 las entidades gubernamentales puedan tener acceso a la información intercambiada a través del
 sistema. El contenido específico de la base de datos será establecido por el Secretario del
@@ -9068,6 +9096,7 @@ cualquier enmienda a dicho incentivo, para mantener dicho incentivo. La falta de
 del Certificado de Cumplimiento equivaldrá a la suspensión inmediata del decreto, hasta tanto
 se satisfagan los requerimientos y sea expedida, o de no expedirse, a la terminación definitiva
 del referido decreto.
+
 (3) El Certificado de Cumplimiento incluirá la disposición especifica de esta ley que ofrece el
 incentivo o beneficio, la naturaleza del incentivo o beneficio, cualquier variante respecto la
 cantidad concedida del beneficio o incentivo que se trate, toda aquella información pertinente,
@@ -9089,7 +9118,6 @@ crédito contributivo:
 (iv) el número en el registro de comerciante;
 (v) la cuenta relacionada del negocio según requerida en el Código de Rentas
 Internas de Puerto Rico;
-
 (vi) el seguro social patronal; y
 (vii) la información requerida por la Ley 216-2014, mejor conocida como la “Ley
 del Control de Información Fiscal y de Permisos.
@@ -9136,7 +9164,6 @@ se le asigne, o que de no asignársele expresamente, se considere conveniente y 
 administrar y cumplir con los propósitos de este Código.
 (c) Cualquier reglamento que rija la operación de la Oficina de Exención Contributiva Industrial
 o cualquier reglamento relacionado a la concesión de los incentivos establecidos en este Código
-
 que esté vigente a la fecha en que tenga efectividad la transferencia autorizada aquí y que no sea
 contrario a los propósitos de este Código, continuará en vigor hasta que se adopte el Reglamento
 de Incentivos.
@@ -9157,9 +9184,9 @@ El Profesional de Cumplimiento deberá evaluar, cada dos (2) años luego de emit
 Concesión, las operaciones del Concesionario para confirmar la información suministrada por
 éste, verificar la observancia con las condiciones establecidas en el decreto y de ser así emitir
 la correspondiente Certificación de Cumplimiento, y recomendar multas o penalidades en caso
+
 de incumplimiento, así como la suspensión, revocación o nulidad de la Concesión, según
 corresponda al Secretario del DDEC.
-
 (b) Evaluación de las Solicitudes y Determinación de Concesión de Incentivos. —
 (1) El procedimiento de evaluación y aprobación de una solicitud ante la Oficina de Incentivos
 se hará conforme a lo dispuesto en el Capítulo 2 del Subtítulo F de este Código.
@@ -9182,7 +9209,6 @@ Exentos en comparación con los empleos que dichos negocios se comprometieron en
 (6) El monto total de la inversión en propiedad, planta y equipo realizada en Puerto Rico por
 los Negocios Exentos en comparación con la inversión que dichos negocios se comprometieron
 en invertir.
-
 (7) El valor de las importaciones, las compras locales y las exportaciones que llevó a cabo el
 Negocio Exento.
 (8) Un estimado del Retorno de Inversión de cada programa de incentivo comprendido en este
@@ -9226,7 +9252,6 @@ solicitud.
 (3) Al momento de la presentación, el Secretario del DDEC cobrará los derechos por concepto
 del trámite correspondiente, los cuales serán pagados mediante transferencia electrónica en el
 Portal establecido para esto por la Oficina de Incentivos. El Secretario del DDEC establecerá
-
 mediante reglamento, los derechos a cobrarse por concepto del trámite. Disponiéndose que
 dicho reglamento, deberá ser revisado cada tres (3) años luego de su aprobación.
 (c) Evaluación de las Solicitudes. —
@@ -9251,6 +9276,7 @@ atenderá internamente en la Oficina de Incentivos, y no requerirá la consulta 
 agencias del Gobierno de Puerto Rico. La Oficina de Incentivos deberá evaluar la solicitud y
 emitir una recomendación al Secretario del DDEC en un término no mayor de treinta (30) días.
 No obstante, el Secretario del DDEC, previo a tomar una determinación final, solicitará el
+
 endoso del Secretario de Hacienda y, a su entera discreción y cuando lo estime necesario. Podrá
 también consultar con otras agencias del Gobierno de Puerto Rico y sus municipios. En estos
 casos se seguirá el procedimiento establecido en el apartado (e) de esta Sección.
@@ -9271,7 +9297,6 @@ casos, se seguirá el procedimiento establecido en el apartado (g) de esta Secci
 (f) Procedimiento Expedito. —
 (1) Se provee un Procedimiento Expedito para cualquier Persona que someta una solicitud de
 concesión de incentivos bajo esta Sección, que cualifique para el trámite ordinario y que
-
 incluya con ésta un informe de pre-elegibilidad preparado por un Profesional Certificado,
 según se define en el inciso (3) de este apartado.
 (2) Aquel solicitante que cumpla con los requisitos establecidos en el Procedimiento Expedito
@@ -9297,6 +9322,7 @@ directores; o
 (D) sea o haya sido el Promotor Cualificado del mismo Concesionario.
 
 (4) La inscripción en el Registro será válida mientras ésta no se retire, suspenda o revoque.
+
 (5) El Secretario del DDEC preparará los procedimientos y adoptará las reglas necesarias para
 el cumplimiento de lo dispuesto en este apartado, lo cual formará parte del Reglamento de
 Incentivos u otro reglamento a ser promulgado por el Secretario del DDEC.
@@ -9319,7 +9345,6 @@ contenga:
 1. Una afirmación desglosando cada uno de los documentos presentados para la
 obtención del Decreto y que los mismos fueron debidamente obtenidos de las
 autoridades pertinentes.
-
 2. una afirmación expresa de que cumple con las cualificaciones requeridas en el inciso
 (c) de la Sección 2100.01de este Código; y
 3. una declaración, so pena de perjurio, de que todo lo declarado es cierto y fehaciente.
@@ -9343,6 +9368,7 @@ laborables, contados a partir de la fecha en que se completó el proceso de soli
 de incentivos.
 (2) Cada agencia notificada, al igual que los municipios y el CRIM, tendrá un término de veinte
 (20) días laborables para someter sus comentarios, contados a partir de la fecha que reciba la
+
 solicitud de concesión de incentivos. Los comentarios deberán de ser sometidos al Secretario
 del DDEC mediante el Portal.
 (3) Pasados los veinte (20) días laborables indicados en el párrafo (2) de este apartado, la
@@ -9364,7 +9390,6 @@ municipios que sean consultadas y podrá solicitarles a éstas información adic
 suplemente la incluida al momento de emitir su recomendación. Toda aprobación o denegación
 de la solicitud de concesión de incentivos será de la discreción del Secretario del DDEC, sujeto
 al endoso del Departamento de Hacienda.
-
 (3) Una vez el Secretario del DDEC emita su determinación sobre la concesión de incentivo,
 la publicará en la cuenta del solicitante en el Portal.
 (4) Para propósitos de su determinación final, el Secretario del DDEC podrá pedir al solicitante
@@ -9388,6 +9413,7 @@ para lo cual debe emitirse una notificación escrita a esos efectos. Una vez aco
 de reconsideración, el Secretario del DDEC evaluará la misma y podrá aceptar cualquier
 consideración ofrecida a beneficio de Puerto Rico y requerir y disponer cualquier otro término
 o condición que sea necesario para asegurar que las concesiones de incentivos redunden en los
+
 mejores intereses de Puerto Rico y los propósitos de desarrollo económico. Una vez culminado
 el proceso de evaluación de una solicitud de reconsideración que haya sido acogida, el
 Secretario del DDEC notificará al solicitante sobre su determinación final.
@@ -9408,7 +9434,6 @@ incumplimiento.
 los términos y las condiciones establecidas en un Decreto al momento de renegociar o aprobar
 una enmienda al Decreto. Si el Concesionario no está en cumplimiento con los términos y las
 condiciones del Decreto no podrá ser considerado hasta tanto haya subsanado las condiciones
-
 de incumplimiento, obtenido el Certificado de Cumplimiento y haber satisfecho, a juicio del
 Secretario del DDEC, las penalidades y sanciones pertinentes del Reglamento de Incentivos.
 (k) Todas las decisiones y determinaciones del Secretario del DDEC bajo este Código, en cuanto
@@ -9435,6 +9460,7 @@ corporaciones públicas, a menos que dichos accionistas no residentes o corporac
 fuesen o sean miembros de un grupo controlado del Negocio Exento, según se define en la Sección
 1123 (h)(3) del Código de Rentas Internas de Puerto Rico de 1994, cualquier disposición sucesora
 o análoga del Código de Rentas Internas de Puerto Rico de 2011, o cualquier disposición sustituta
+
 o sucesora, y estaban o están sujetos a las reglas de la Sección 1123 (f)(4)(B) o las Secciones 2101
 a 2106 del Código de Rentas Internas de Puerto Rico de 1994, cualquier disposición sucesora o
 análoga del Código de Rentas Internas de Puerto Rico de 2011, o cualquier disposición sustituta o
@@ -9480,6 +9506,7 @@ la renegociación de un Decreto bajo este Código.
 que, a través de todo su período de exención, haya cumplido con los requisitos o las condiciones
 establecidos en el Decreto, y que demuestre al Secretario del DDEC que la extensión de su Decreto
 redundará en los mejores intereses económicos y sociales del pueblo de Puerto Rico, podrá solicitar
+
 al Secretario una extensión de su Decreto por quince (15) años adicionales, para un total de treinta
 (30) años.
 
@@ -9497,7 +9524,6 @@ operaciones, podrán solicitar convertir los mismos, a discreción del Secretari
 el remanente del período de tiempo otorgado originalmente en tal decreto, en cuyo caso, de
 aprobarse la conversión, se le ajustará su exención según los beneficios concedidos bajo este
 Código.
-
 (2) Los Negocios Exentos cuyos Decretos se otorgaron en o antes de la fecha de vigencia de
 este Código y que no hubieran estado disfrutando de exención antes de dicha fecha podrán
 solicitar convertir los mismos según los beneficios concedidos bajo este Código.
@@ -9526,6 +9552,7 @@ Sección 6020.05. — Denegación de Solicitudes. — (13 L.P.R.A. § 48525)
 (a) Denegaciones. —
 (1) El Secretario del DDEC podrá denegar cualquier solicitud cuando determine que la
 concesión no resulta en los mejores intereses económicos y sociales de Puerto Rico, luego de
+
 considerar la naturaleza de las facilidades físicas, el número de empleos, el montante de la
 nómina y la inversión, la localización del proyecto, su impacto ambiental, los recursos
 disponibles u otros factores que a su juicio ameritan tal determinación, así como las
@@ -9533,7 +9560,6 @@ recomendaciones de las agencias que rinden informes sobre exención contributiva
 (2) El peticionario, luego de ser notificado electrónicamente de la denegación, podrá solicitar
 al Secretario del DDEC, una reconsideración de conformidad con las disposiciones de la
 Sección 6020.01(h) de este Código.
-
 (b) Denegación por Conflicto con el Interés Público
 (1) El Secretario del DDEC podrá denegar cualquier solicitud cuando determinare, a base de
 los hechos presentados a su consideración, que la solicitud está en conflicto con el interés
@@ -9542,7 +9568,6 @@ fide con carácter permanente, o en vista de la reputación moral o financiera d
 que lo constituyen, los planes y métodos para obtener financiamiento, o cualquier otro factor
 que pueda indicar que existe una posibilidad razonable de que la concesión de exención
 resultará en perjuicio de los intereses económicos y sociales de Puerto Rico.
-
 (2) El peticionario, luego de ser notificado electrónicamente de la denegación, podrá solicitar
 al Secretario del DDEC, una reconsideración de conformidad con las disposiciones de la
 Sección 6020.01(h) de este Código.
@@ -9587,7 +9612,6 @@ este Código.
 (i) La transferencia de los bienes de un causante a su haber hereditario o la transferencia
 por legado o herencia.
 (ii) La transferencia dentro de las disposiciones de este Código.
-
 (iii) La transferencia de Acciones cuando tal transferencia no resulte directa o
 indirectamente en un cambio en el dominio o control de un Negocio Exento que posea un
 Decreto concedido bajo este Código.
@@ -9603,6 +9627,7 @@ Código.
 a un síndico o fiduciario. Cualquier transferencia subsiguiente a una tercera persona que
 no sea el mismo deudor o quebrado anterior estará sujeta a las disposiciones del
 procedimiento establecido en esta Sección.
+
 (c) Notificación. —
 (1) Toda transferencia incluida en las excepciones del apartado (b) de esta Sección será
 informada, por el Negocio Exento que posea un Decreto concedido bajo este Código, al
@@ -9616,6 +9641,7 @@ Sección 6020.08. — Naturaleza de las Concesiones. — (13 L.P.R.A. § 48528)
 (a) En General. — Las concesiones de beneficios contributivos bajo este Código se considerarán
 un contrato entre el Concesionario, sus Accionistas y el Gobierno de Puerto Rico, y dicho contrato
 será la ley entre las partes. Por lo cual, será la obligación de toda agencia o instrumentalidad
+
 gubernamental, corporación pública o municipio, honrar y respetar tales obligaciones
 contractuales en todo foro administrativo o judicial. Dicho contrato se interpretará liberalmente,
 de manera cónsona con el propósito de este Código de promover el desarrollo socioeconómico de
@@ -9678,13 +9704,11 @@ Anteriores, anualmente radicará electrónicamente con la Oficina de Incentivos,
 del quince (15) de noviembre siguiente al cierre del año natural, en el caso de Negocios Exentos
 con un año natural o el decimoquinto (15to) día del undécimo (11mo) mes siguiente al cierre
 del año contributivo, en el caso de Negocio Exento, un informe de cumplimiento.
-
 (4) Todo Negocio Exento que posea un Decreto bajo este Código, anualmente radicará
 electrónicamente con la Oficina de Incentivos, no más tarde de treinta (30) días después de la
 fecha prescrita por ley para la radicación de la correspondiente planilla de contribución sobre
 ingresos, incluyendo las prórrogas concedidas para este propósito, un informe de
 cumplimiento.
-
 (i) El informe deberá contener una relación de datos que reflejen el cumplimiento de las
 condiciones establecidas en el Decreto para el Año Contributivo inmediatamente anterior
 a la fecha de radicación, conforme a la naturaleza de su Negocio Exento y las actividades
@@ -9704,6 +9728,7 @@ Incentivos. La información ofrecida en este informe anual será utilizada para 
 estadísticas y estudios económicos, así como para la evaluación que deberá realizar el
 Profesional de Cumplimiento cada dos (2) años para conceder o denegar el Certificado de
 Cumplimiento relacionado.
+
 (iii) Este informe se radicará electrónicamente en el Portal electrónico que para estos
 propósitos establecerá la Oficina de Incentivos.
 (iv) El Secretario del DDEC establecerá mediante reglamento, orden administrativa o
@@ -9712,29 +9737,30 @@ requiera para completar este informe.
 (b) Los informes anuales que requiere este Código para Negocios Exentos bajo la Sección 2021.01
 deberán estar acompañados con evidencia de una aportación anual mínima de diez mil dólares
 (10,000), que serán destinados a entidades sin fines de lucro operando en Puerto Rico bajo la
-Sección 1101.01 del Código de Rentas Internas de Puerto Rico, que no sea controlada por la misma
-persona, ni por su descendientes o ascendientes, cónyuges o socios. Independientemente de la
-cantidad aportada sobre el mínimo dispuesto en este apartado, cinco mil dólares ($5,000) estarán
-destinados a entidades sin fines de lucro que tengan servicios dirigidos a atender la erradicación
-de la pobreza infantil, que operen en la jurisdicción de Puerto Rico bajo la Sección 1101.01 del
-Código de Rentas Internas, que no sea controlada por la misma persona, ni por su descendientes o
-ascendientes, cónyuges o socios, y que se encuentre en la lista que publicará la “Comisión Especial
-Conjunta de Fondos Legislativos para Impacto Comunitario” en o antes del 31 de diciembre de
-cada año de conformidad con las disposiciones de este Código. Nada impedirá que el cien por
-ciento (100%) de la aportación anual sea destinada a las entidades sin fines de lucro que se
-encuentren en la citada lista. Toda aportación en exceso de los cinco mil dólares ($5,000),
-mencionados en la oración anterior, podrá ser destinada a cualquier otra entidad sin fines de lucro
-
+Sección 1101.01 del Código de Rentas Internas de Puerto Rico, incluyendo al Fondo Especial para
+la Igualdad Social, que no sea controlada por la misma persona, ni por su descendientes o
+ascendientes, cónyuges o socios. Independientemente de la cantidad aportada sobre el mínimo
+dispuesto en este apartado, cinco mil dólares ($5,000) estarán destinados a entidades sin fines de
+lucro que tengan servicios dirigidos a atender la erradicación de la pobreza infantil, que operen en
+la jurisdicción de Puerto Rico bajo la Sección 1101.01 del Código de Rentas Internas, que no sea
+controlada por la misma persona, ni por su descendientes o ascendientes, cónyuges o socios, y que
+se encuentre en la lista que publicará la “Comisión Especial Conjunta de Fondos Legislativos para
+Impacto Comunitario” en o antes del 31 de diciembre de cada año de conformidad con las
+disposiciones de este Código. Nada impedirá que el cien por ciento (100%) de la aportación anual
+sea destinada a las entidades sin fines de lucro que se encuentren en la citada lista. Dos mil
+quinientos (2,500) dólares deberán ser destinados a cualquier otra entidad sin fines de lucro
 operando en Puerto Rico bajo la Sección 1101.01 del Código de Rentas Internas de Puerto Rico,
-que no sea controlada por la misma persona, ni por su descendientes o ascendientes, cónyuges o
-socios y que no se encuentre en la lista publicada por la Comisión Especial Conjunta de Fondos
-Legislativos para Impacto Comunitario. El Negocio Exento tendrá que evidenciarle a la Oficina
-de Exención que la entidad sin fines de lucro seleccionada es una entidad que brinda servicios
-directos a la comunidad. La aportación se realizará de forma directa a la entidad sin fines de lucro
-seleccionada por el Negocio Exento bajo la Sección 2021.01 que realiza la aportación anual. No
-obstante, la Oficina de Exención enviará, no más tarde de treinta (30) días, a la Comisión Especial
-de Fondos Legislativos para Impacto Comunitario un informe detallado de las entidades sin fines
-de lucro que reciban la aportación.
+incluyendo al Fondo Especial para la Igualdad Social, que no sea controlada por la misma persona,
+ni por su descendientes o ascendientes, cónyuges o socios y que no se encuentre en la lista
+publicada por la Comisión Especial de Fondos Legislativos para Impacto Comunitario. El
+Negocio Exento tendrá que evidenciarle a la Oficina de Exención que la entidad sin fines de lucro
+seleccionada es una entidad que brinda servicios directos a la comunidad. La aportación se
+realizará de forma directa a la entidad sin fines de lucro seleccionada por el Negocio Exento bajo
+la Sección 2021.01 que realiza la aportación anual. No obstante, la Oficina de Exención enviará,
+no más tarde de treinta (30) días a la Comisión Especial de Fondos Legislativos para Impacto
+Comunitario un informe detallado de las entidades sin fines de lucro que reciban la aportación.
+Los restantes dos mil quinientos (2,500) dólares deberán ser destinados al Fondo Especial para la
+Igualdad Social.
 (c) En lo que concierne al Individuo Residente Inversionista, deberá someter evidencia de haber
 adquirido, como único dueño, o en conjunto con su cónyuge, por compra, dentro de los dos (2)
 años después de la obtención del Decreto bajo las disposiciones de este Código, la titularidad de
@@ -9747,6 +9773,7 @@ forma exclusiva o junto a su cónyuge, durante toda la vigencia del Decreto.
 2021.01 de este Código, o bajo la Ley 22-2012, según enmendada, conocida como la “Ley Para
 Incentivar el Traslado de Individuos Inversionistas a Puerto Rico”, estará sujeta a un cargo anual
 de cinco mil (5,000) dólares, de los cuales trescientos (300) dólares serán pagaderos a favor del
+
 Secretario de Hacienda y nutrirán un Fondo Especial administrado por el DDEC, y cuatro mil
 setecientos (4,700) dólares serán pagaderos a favor del Secretario de Hacienda que serán
 destinados al Fondo General del Gobierno de Puerto Rico.
@@ -9791,6 +9818,7 @@ el endoso u otorgación de los mismos.
 (1) La solicitud del Créditos Contributivos que se requiere en este apartado (a) se radicará
 electrónicamente en el Portal que para estos propósitos establecerá la Oficina de Incentivos. El
 término para su presentación se establecerá mediante el Reglamento de Incentivos.
+
 (2) De ser necesario que se certifique alguna partida que se incluya en la solicitud, el
 proponente deberá sustentar la misma presentando ante la Oficina de Incentivos un documento
 de Procedimientos Acordados (Agreed Upon Procedures) realizado por un Contador Público
@@ -9845,7 +9873,6 @@ Procedimientos Acordados (Agreed Upon Procedures) realizado por un Contador Púb
 Autorizado con licencia vigente en Puerto Rico.
 (c) El Secretario del DDEC establecerá mediante el Reglamento de Incentivos, carta circular u
 orden administrativa la información y documentación que requerirá la propuesta.
-
 (d) Al momento de la radicación, el Secretario del DDEC cobrará los derechos por concepto del
 trámite correspondiente, los cuales se pagarán mediante transferencia electrónica en el Portal que
 establezca la Oficina de Incentivos para tales propósitos.
@@ -9871,6 +9898,7 @@ seis (6) meses adicionales.
 de la operación de la Oficina de Exención Contributiva Industrial y, en la concesión de los
 incentivos dispuestos en este Código, el Secretario podrá usar como guía los Reglamentos que
 operaban bajo las leyes análogas previas excepto en la medida en que sean incompatibles con este
+
 Código. Igualmente, continuarán vigentes los reglamentos o normativas del Departamento de
 Hacienda aplicables a la evaluación de las solicitudes de incentivos hasta tanto sean expresamente
 sustituidos, enmendados o derogados.
@@ -9888,7 +9916,6 @@ agente retenedor, será facultad exclusiva del Secretario de Hacienda.
 (d) El Secretario del DDEC estará facultado para delegar aquellas funciones, según estime
 necesario, a otros funcionarios. No obstante, el Secretario del DDEC no podrá delegar la firma de
 aprobación de los Decretos de exención contributiva ni la concesión de Créditos Contributivos.
-
 (e) El Secretario del DDEC tendrá la autoridad para crear incentivos o beneficios adicionales para
 fomentar el desarrollo económico de Puerto Rico sujeto siempre a que los fondos necesarios estén
 disponibles.
@@ -9925,22 +9952,23 @@ radicado bajo dichas leyes y que, a la fecha de efectividad de este Código, no 
 o aprobado, podrán tramitarse, a elección del solicitante, bajo las disposiciones equivalentes de
 este Código.
 
-Sección 6060.05. — Ley de Transición del Programa Impulso a la Vivienda [Nota: La Ley 169-2020
-
-añadió este artículo]
+Sección 6060.05. — Ley de Transición del Programa Impulso a la Vivienda. — (13 L.P.R.A.
+§ 48575) [Nota: Esta Sec. fue añadida por la Ley 169-2020 y enmendada por la Ley 1-2024]
 
 (a) Las disposiciones de la Ley 216-2011, según enmendada, conocida como “Ley de Transición
 del Programa Impulso a la Vivienda”, se hacen formar parte integral de este Código.
 (b) Los beneficios dispuestos por la Ley 216-2011, según enmendada, incorporada a este Código,
 conocida como “Ley de Transición del Programa Impulso a la Vivienda”, tendrán vigencia hasta
 el 31 de diciembre de 2030. No obstante lo anterior, los beneficios dispuestos en los artículos 5 (a)
-
 y 5 (b) no podrán ser disfrutados luego del 31 de diciembre de 2025, indistintamente de la fecha
 en que los haya solicitado.
 (c) Los beneficios dispuestos bajo el Programa de Impulso de la Vivienda, creado originalmente
 mediante la Ley 216-2011, según enmendada, conocida como “Ley de Transición del Programa
-Impulso a la Vivienda”, no serán aplicables ni reconocidos para las propiedades adquiridas por un
-precio de compraventa que exceda los trescientos mil dólares ($300,000.00).
+Impulso a la Vivienda”, no serán aplicables ni reconocidos cuando el reclamante, adquiriente,
+dueño, comprador o solicitante del beneficio sea, a su vez, beneficiario de los incentivos provistos
+bajo la Sección 2022.1 de este Código. Propiedades adquiridas por un precio de compraventa que
+exceda el 150% de límite de la Federal Housing Administration (FHA), aplicable al municipio
+donde ubique dicha unidad.
 
 CAPÍTULO 7 — DISPOSICIONES FINALES
 
@@ -9950,260 +9978,79 @@ Código. — (13 L.P.R.A. § 48581)
 A partir del 1ro de enero de 2020, no se aceptarán solicitudes de decretos al amparo de las
 leyes que se mencionan en las Secciones 6070.02 a 6070.21 de este Código.
 
-Sección 6070.02. — Se añade una nueva Sección 5 a la Ley Núm. 135 de 9 de mayo de 1945,
-según enmendada, conocida como la “Exención Contributiva a Porteadores Públicos de Servicios
-de Transporte Aéreo”, para que lea como sigue:
+Sección 6070.02. — Omitida. [Se añade una nueva Sección 5 a la Ley Núm. 135 de 9 de mayo
+de 1945, según enmendada, conocida como la “Exención Contributiva a Porteadores Públicos de
+Servicios de Transporte Aéreo”].
 
-“Sección 5.-Término para Solicitar
+Sección 6070.03. — Omitida. [Se enmienda el Artículo 8 de la Ley Núm. 7 de 4 de marzo de
+1955, según enmendada, conocida como la “Exención Contributiva de Zonas Históricas”].
 
-Los beneficios otorgados por esta Ley podrán ser reclamados durante años
-contributivos comenzados antes del 1 de enero de 2020.”
+Sección 6070.04. — Omitida. [Se enmienda el Artículo 6 de la Ley Núm. 72 de 21 de junio de
+1962, según enmendada, conocida como la “Exención de Contribuciones a la Corporación
+Industria Lechera de Puerto Rico, Inc.”].
 
-Sección 6070.03. — Se enmienda el Artículo 8 de la Ley Núm. 7 de 4 de marzo de 1955, según
-enmendada, conocida como la “Exención Contributiva de Zonas Históricas”, para que lea como
-sigue:
+Sección 6070.05. — Omitida. [Se enmienda el Artículo 9 de la Ley Núm. 126 de 28 de junio de
+1966, según enmendada, conocida como la “Ley de Transportación de Carga por Mar”].
 
-“Artículo 8.-Vigencia
+Sección 6070.06. — Omitida. [Se enmienda la Sección 8 de la Ley Núm. 54 de 21 de junio de
+1971, según enmendada, mejor conocida como la “Exención Contributiva a la Producción
+Comercial de Flores y Plantas Ornamentales”].
 
-Esta Ley comenzará a regir inmediatamente. Los beneficios otorgados por esta Ley
-podrán ser reclamados durante años contributivos comenzados antes del 1 de enero de 2020.”
+Sección 6070.07. — Omitida. [Se enmienda el Artículo 12 de la Ley Núm. 47 de 26 de junio de
+1987, según enmendada, conocida como la “Ley de Coparticipación del Sector Público y Privado
+para la Nueva Operación de Vivienda”].
 
-Sección 6070.04. — Se enmienda el Artículo 6 de la Ley Núm. 72 de 21 de junio de 1962, según
-enmendada, conocida como la “Exención de Contribuciones a la Corporación Industria Lechera
-de Puerto Rico, Inc.”, para que lea como sigue:
+Sección 6070.08. — Omitida. [Se enmienda el Artículo 8 a la Ley 165-1996, según enmendada,
+conocida como el “Programa de Alquiler de Vivienda para Personas de Edad Avanzada con
+Ingresos Bajos”].
 
-“Artículo 6.-Vigencia
+Sección 6070.09. — Omitida. [Se añade un nuevo Artículo 7 a la Ley 213-2000, según
+enmendada, mejor conocida como la “Vivienda de Interés Social para Personas con Impedimentos
+o de Edad Avanzada”].
 
-Esta Ley comenzará a regir inmediatamente después de su aprobación. Los beneficios
-otorgados por esta Ley podrán ser reclamados durante años contributivos comenzados antes
-del 1 de enero de 2020.”
+Sección 6070.10. — Omitida. [Se enmienda el Artículo 2.3 de la Ley 140-2001, según
+enmendada, conocida como la “Ley de Créditos Contributivos por Inversión en la Construcción o
+Rehabilitación de Vivienda para Alquiler a Familias de Ingresos Bajos o Moderados y de Créditos
+Contributivos por Inversión en la Adquisición, Construcción o Rehabilitación de Vivienda
+Asequible para Alquilar a las Personas de Edad Avanzada”]
 
-Sección 6070.05. — Se enmienda el Artículo 9 de la Ley Núm. 126 de 28 de junio de 1966, según
-enmendada, conocida como la “Ley de Transportación de Carga por Mar”, para que lea como
-sigue:
+Sección 6070.11. — Omitida. [Se añade un nuevo Artículo 23 a la Ley 244-2003, según
+enmendada, conocida como la “Ley para la Creación de Proyectos de Vivienda de “Vida Asistida”
+para Personas de Edad Avanzada en Puerto Rico”].
 
-“Artículo 9.-Vigencia. –
+Sección 6070.12. — Omitida. [Se enmienda la Sección 5 de la Ley 73-2008, según enmendada,
+conocida como la “Ley de Incentivos Económicos para el Desarrollo de Puerto Rico”].
 
-Las disposiciones de este subcapítulo serán de aplicación a años contributivos
-comenzados después del 31 de diciembre de 1966 y antes del 1 de enero de 2020. Este
-subcapítulo comenzará a regir inmediatamente después de su aprobación.”
+Sección 6070.13. — Omitida. [Se enmienda la Sección 20 de la Ley 73-2008, según enmendada,
+conocida como la “Ley de Incentivos Económicos para el Desarrollo de Puerto Rico”].
 
-Sección 6070.06. — Se enmienda la Sección 8 de la Ley Núm. 54 de 21 de junio de 1971, según
-enmendada, mejor conocida como la “Exención Contributiva a la Producción Comercial de Flores
-y Plantas Ornamentales”, para que lea como sigue:
+Sección 6070.14. — Omitida. [Se enmienda la Sección 15 de la Ley 74-2010, según enmendada,
+conocida como la “Ley de Desarrollo Turístico de Puerto Rico de 2010”].
 
-“Sección 8.-
+Sección 6070.15. — Omitida. [Se enmienda el Artículo 3.6 de Ley 83-2010, según enmendada,
+conocida como la “Ley de Incentivos de Energía Verde de Puerto Rico”].
 
-Esta Ley comenzará a regir inmediatamente después de su aprobación, pero las
-disposiciones de la misma serán de aplicación a años contributivos comenzados después del
-31 de diciembre de 1970 y antes del 1 de enero de 2020.”
+Sección 6070.16. — Omitida. [Se enmienda el Artículo 19 de la Ley 118-2010, conocida como
+la “Ley de Incentivos para el Desarrollo Económico y Turístico Municipal”].
 
-Sección 6070.07. — Se enmienda el Artículo 12 de la Ley Núm. 47 de 26 de junio de 1987, según
-enmendada, conocida como la “Ley de Coparticipación del Sector Público y Privado para la Nueva
-Operación de Vivienda”, para que lea como sigue:
+Sección 6070.17. — Omitida. [Se enmienda el Artículo 9.7 de la Ley 27-2011, conocida como la
+“Ley de Incentivos Económicos para la Industria Fílmica de Puerto Rico”].
 
-“Artículo 12.- Vigencia. -
+Sección 6070.18. — Omitida. [Se enmienda el Artículo 20 de la Ley 20-2012, según enmendada,
+conocida como la “Ley para Fomentar la Exportación de Servicios”].
 
-Esta Ley entrará en vigor inmediatamente después de su aprobación, excepto en cuanto
-respecta a las exenciones contributivas sobre la propiedad, la cual comenzará a regir a partir
-del año contributivo que comienza el lro. de enero de 1988.
+Sección 6070.19. — Omitida. [Se enmienda el Artículo 12 de la Ley 22-2012, según enmendada,
+conocida como la “Ley Para Incentivar el Traslado de Individuos Inversionistas a Puerto Rico”].
 
-Los beneficios otorgados por esta Ley podrán ser reclamados durante años
-contributivos comenzados antes del 1 de enero de 2020.”
+Sección 6070.20. — Omitida. [Se enmienda el Artículo 17 de la Ley 135-2014, según enmendada,
+conocida como “Ley de incentivos y financiamiento para jóvenes empresarios,].
 
-Sección 6070.08. — Se enmienda el Artículo 8 a la Ley 165-1996, según enmendada, conocida
-como el “Programa de Alquiler de Vivienda para Personas de Edad Avanzada con Ingresos Bajos”,
-para que lea como sigue:
-
-“Artículo 8.- Vigencia. -
-
-Esta Ley entrará en vigor inmediatamente después de su aprobación, excepto las
-exenciones contributivas sobre la propiedad que comenzarán a partir del 1ro de enero de 1997.
-Los beneficios otorgados por esta Ley podrán ser reclamados durante años contributivos
-comenzados antes del 1 de enero de 2020.”
-
-Sección 6070.09. — Se añade un nuevo Artículo 7 a la Ley 213-2000, según enmendada, mejor
-conocida como la “Vivienda de Interés Social para Personas con Impedimentos o de Edad
-Avanzada”, que lea como sigue:
-
-“Artículo 7.-
-
-Los beneficios otorgados por esta Ley podrán ser reclamados durante años
-contributivos comenzados antes del 1 de enero de 2020.”
-
-Sección 6070.10. — Se enmienda el Artículo 2.3 de la Ley 140-2001, según enmendada, conocida
-como la “Ley de Créditos Contributivos por Inversión en la Construcción o Rehabilitación de
-Vivienda para Alquiler a Familias de Ingresos Bajos o Moderados y de Créditos Contributivos por
-Inversión en la Adquisición, Construcción o Rehabilitación de Vivienda Asequible para Alquilar
-a las Personas de Edad Avanzada”, para que lea como sigue:
-
-“Artículo 2.3.- Solicitud de Certificado de Cualificación; Requisitos; Derechos
-
-...
-
-(d) Término para Solicitar. - El Director Ejecutivo no podrá aceptar solicitudes respecto a, ni
-otorgar los créditos y otros beneficios contributivos descritos en el Artículo 2.2 de esta Ley
-luego del 31 de diciembre de 2019.”
-
-Sección 6070.11. — Se añade un nuevo Artículo 23 a la Ley 244-2003, según enmendada,
-conocida como la “Ley para la Creación de Proyectos de Vivienda de “Vida Asistida” para
-Personas de Edad Avanzada en Puerto Rico”, que lea como sigue:
-
-“Artículo 23.-
-
-Los beneficios otorgados por el Artículo 15 de esta Ley podrán ser reclamados durante
-años contributivos comenzados antes del 1 de enero de 2020.”
-
-Sección 6070.12. — Se enmienda la Sección 5 de la Ley 73-2008, según enmendada, conocida
-como la “Ley de Incentivos Económicos para el Desarrollo de Puerto Rico”, para que lea como
-sigue:
-
-“Sección 5.-Créditos
-
-(a) ...
-(b) ...
-(c) Crédito por Inversión en Investigación y Desarrollo, Pruebas Clínicas, Pruebas
-Toxicológicas, Infraestructura, Energía Renovable o Propiedad Intangible. -
-
-(1) Cualquier negocio exento que posea un decreto otorgado bajo esta Ley o bajo leyes de
-incentivos anteriores podrá reclamar un crédito por inversión igual al cincuenta por ciento
-
-(50%) de la inversión elegible especial hedía en Puerto Rico después de la aprobación de
-esta Ley por dicho negocio exento o por cualquier entidad afiliada del mismo. Toda
-inversión elegible especial hecha con anterioridad a la fecha para la radicación de la planilla
-de contribución sobre ingresos, según dispuesto por el Código de Rentas internas de Puerto
-Rico, incluyendo cualquier prórroga otorgada por el Secretario de Hacienda para la
-radicación de la misma, cualificará para el crédito contributivo de este párrafo en el año
-contributivo para el cual se está radicando la planilla antes mencionada. Dicho crédito
-podrá aplicarse, a opción del negocio exento, contra la contribución sobre ingresos de
-desarrollo industrial provista en el apartado (a) de la Sección 3 de esta Ley o la contribución
-sobre ingresos aplicable bajo la ley de incentivos anterior bajo la cual se otorgó el decreto
-al negocio exento y/o contra los costos operacionales del negocio exento relacionados a
-energía eléctrica, agua y alcantarillado.
-
-Todo negocio exento que reclame un crédito bajo las disposiciones de este
-apartado deberá solicitar un certificado acreditativo emitido anualmente por la Compañía
-de Fomento Industrial de Puerto Rico el cual certifica las actividades de un proyecto de
-investigación y desarrollo realizadas en Puerto Rico son elegibles a solicitar el crédito
-contributivo dispuesto en la Sección 5(c) de esta Ley. En caso de que el Secretario del
-DDEC no decida extender el término aquí dispuesto, evaluando caso a caso, tomando en
-cuenta el beneficio de los mejores intereses económicos y sociales de Puerto Rico, dicho
-certificado deberá ser solicitado en o antes de la fecha para la radicación de la planilla de
-contribución sobre ingresos correspondiente al año contributivo en que se llevó a cabo la
-inversión elegible, según dispuesto por el Código de Rentas internas de Puerto Rico,
-incluyendo cualquier prórroga otorgada por el Secretario de Hacienda para la radicación
-de la misma. Dicha certificación deberá ser incluida con la planilla como requisito para
-otorgar el crédito reclamado.
-
-...
-(2) ...
-...
-(d) ...
-...
-...”
-
-Sección 6070.13. — Se enmienda la Sección 20 de la Ley 73-2008, según enmendada, conocida
-como la “Ley de Incentivos Económicos para el Desarrollo de Puerto Rico”, para que lea como
-sigue:
-
-“Sección 20.- Decretos Otorgados bajo Leyes Anteriores. -
-
-No se recibirán nuevas solicitudes de decretos de exención bajo la Ley 135-1997, según
-enmendada, después de la fecha de vigencia de esta Ley. No obstante, los decretos otorgados
-bajo la misma, o leyes similares anteriores, podrán ser enmendados de conformidad con sus
-respectivas disposiciones. Las solicitudes de decretos nuevos radicadas bajo dicha ley que no
-hayan sido concedidas antes de la fecha de vigencia de esta Ley, podrán tramitarse, a elección
-del solicitante, bajo la presente Ley.
-
-A partir del 1 de enero de 2020, no se aceptarán nuevas solicitudes de decreto bajo esta
-Ley.”
-
-Sección 6070.14. — Se enmienda la Sección 15 de la Ley 74-2010, según enmendada, conocida
-como la “Ley de Desarrollo Turístico de Puerto Rico de 2010”, para que lea como sigue:
-
-“Sección 15.- Incentivos bajo la “Ley de Desarrollo Turístico de 1993”, según
-enmendada y bajo esta Ley.
-
-No se concederán decretos bajo la “Ley de Desarrollo Turístico de 1993”, según
-enmendada, luego del 10 de julio de 2010. Toda solicitud para concesión de beneficios bajo la
-“Ley de Desarrollo Turístico de 1993”, según enmendada, ya radicada a la fecha de aprobación
-de esta Ley, se considerará radicada bajo esta Ley, y el peticionario deberá someter cualquier
-información adicional necesaria para completar una solicitud debidamente radicada bajo esta
-Ley. Se recibirán solicitudes de nuevos decretos bajo esta Ley hasta el 31 de diciembre de
-2019.”
-
-Sección 6070.15. — Se enmienda el Artículo 3.6 de Ley 83-2010, según enmendada, conocida
-como la “Ley de Incentivos de Energía Verde de Puerto Rico”, para que lea como sigue:
-
-“Artículo 3.6.- Vigencia. -
-
-Esta Ley entrará en vigor inmediatamente después de su aprobación. Se recibirán
-solicitudes de incentivos y exención bajo esta Ley hasta el 31 de diciembre de 2019. Las
-imposiciones contributivas provistas por esta Ley permanecerán en vigor durante el término
-en que las concesiones de exención contributiva otorgadas bajo la misma permanezcan
-vigentes.”
-
-Sección 6070.16. — Se enmienda el Artículo 19 de la Ley 118-2010, conocida como la “Ley de
-Incentivos para el Desarrollo Económico y Turístico Municipal”, para que lea como sigue:
-
-“Artículo 19.- Vigencia. - Esta Ley comenzará a regir inmediatamente después de su
-aprobación. Se recibirán solicitudes de nuevos decretos bajo esta Ley hasta el 31 de diciembre
-de 2019.”
-
-Sección 6070.17. — Se enmienda el Artículo 9.7 de la Ley 27-2011, conocida como la “Ley de
-Incentivos Económicos para la Industria Fílmica de Puerto Rico”, para que lea como sigue:
-
-“Artículo 9.7. -Vigencia.
-
-Esta Ley comenzará a regir inmediatamente después de su aprobación. Las solicitudes
-de beneficios amparadas en esta Ley serán recibidas por el Secretario del Departamento de
-Desarrollo Económico y Comercio hasta el 31 de diciembre de 2019. No obstante, los Decretos
-otorgados bajo esta ley podrán ser enmendados de conformidad con sus disposiciones. Las
-
-contribuciones impuestas y exención dispuestas por esta Ley, permanecerán en vigor durante
-el término que rijan los Decretos emitidos en virtud de esta Ley.”
-
-Sección 6070.18. — Se enmienda el Artículo 20 de la Ley 20-2012, según enmendada, conocida
-como la “Ley para Fomentar la Exportación de Servicios”, para que lea como sigue:
-
-“Artículo 20.- Cláusula de Vigencia.
-
-Esta Ley entrará en vigor inmediatamente después de su aprobación. Se recibirán
-solicitudes de nuevos decretos hasta el 31 de diciembre de 2019. Las imposiciones
-contributivas provistas por esta Ley permanecerán en vigor durante el término en que los
-decretos otorgados permanezcan vigentes.”
-
-Sección 6070.19. —Se enmienda el Artículo 12 de la Ley 22-2012, según enmendada, conocida
-como la “Ley Para Incentivar el Traslado de Individuos Inversionistas a Puerto Rico”, para que lea
-como sigue:
-
-“Artículo 12.-Vigencia. - Esta Ley comenzará a regir inmediatamente después de su
-aprobación. Se recibirán solicitudes de nuevos decretos hasta el 31 de diciembre de 2019.”
-
-Sección 6070.20. — Se enmienda el Artículo 17 de la Ley 135-2014, según enmendada, conocida
-como “Ley de incentivos y financiamiento para jóvenes empresarios”, para que lea como sigue:
-
-“Artículo 17.-Vigencia.
-
-Esta Ley comenzará a regir inmediatamente después de su aprobación y será efectiva
-para los años contributivos comenzados luego del 31 de diciembre de 2013 y antes del 1ro de
-enero de 2020.”
-
-Sección 6070.21. — Se enmienda el Artículo 20 de la Ley 14-2017, según enmendada, conocida
-como “Ley de Incentivos Para La Retención y Retorno de Profesionales Médicos”, para que lea
-como sigue:
-
-“Artículo 20.- Vigencia.
-
-Esta Ley comenzará a regir sesenta (60) días después de su aprobación con excepción
-de lo dispuesto en el Artículo 16 el cual tendrá vigencia inmediata. Se recibirán solicitudes de
-nuevos decretos bajo esta Ley hasta el 30 de junio de 2019. Las solicitudes posteriores se
-considerarán a tenor con lo dispuesto en el Código de Incentivos de Puerto Rico.”
+Sección 6070.21. — Omitida. [Se enmienda el Artículo 20 de la Ley 14-2017, según enmendada,
+conocida como “Ley de Incentivos Para La Retención y Retorno de Profesionales Médicos”].
 
 Sección 6070.22. — Derogaciones. —
 
 (a) Se deroga:
-
 (1) El Artículo 61.240 de la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida
 como “Código de Seguros de Puerto Rico”;
 (2) La Ley Núm. 42 de 19 de junio de 1971, según enmendada, conocida como la “Ley del
@@ -10223,6 +10070,7 @@ Rentas Internas para un Nuevo Puerto Rico”;
 la Inversión en Facilidades de Reducción Disposición y/o Tratamientos de Desperdicios
 Sólidos”;
 (10) La Ley 1-2013, según enmendada, conocida como “Ley de Empleos Ahora”;
+
 (11) La Ley 95-2013, según enmendada, conocida como “Ley del Programa de Incentivos de
 Incubadoras de Negocios”;
 (12) Los Artículos 5, 6 y 7 de la Ley 73-2014, según enmendada, y se renumeran los restantes
@@ -10238,1035 +10086,107 @@ conformidad.
 (16) La Ley 21-2019, según enmendada conocida como “Ley de Desarrollo de Zonas de
 Oportunidad de Desarrollo Económico de Puerto Rico 2019”.
 
-Sección 6070.23. — Se enmienda el Artículo 8 de la Ley Núm. 74 de 21 de junio de 1956, según
-enmendada, conocida como la “Ley de Seguridad de Empleo de Puerto Rico”, para que diga como
-sigue:
+Sección 6070.23. — Omitida. [Se enmienda el Artículo 8 de la Ley Núm. 74 de 21 de junio de
+1956, según enmendada, conocida como la “Ley de Seguridad de Empleo de Puerto Rico”].
 
-“Artículo 8.
+Sección 6070.24. — Omitida. [Se enmienda el Artículo 24 de la Ley 272-2003, según enmendada,
+conocida como la “Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado
+Libre Asociado de Puerto Rico”].
 
-(a) ...
-...
-(h) Contribución especial. — A partir del 1ro de enero de 1992 todo patrono, excepto las
-agencias e instrumentalidades del Gobierno y sus subdivisiones políticas, sujeto al pago de
+Sección 6070.25. — Omitida. [Se enmienda el apartado (b) de la Sección 2 de la Ley 132-2010,
+según enmendada, conocida como la “Ley de Estímulo al Mercado de Propiedades Inmuebles”].
 
-contribuciones bajo las disposiciones de este Capítulo, pagará una contribución especial
-equivalente al uno por ciento (1%) de los salarios tributables pagados por él. Disponiéndose,
-que aquellos patronos a quienes se les fijare una tasa contributiva mayor de (4.4%) pagarán la
-diferencia entre (5.4%) y dicha tasa. Esta contribución especial ingresará al Fondo General del
-Gobierno de Puerto Rico.
-(i) ...
-...”
+Sección 6070.26. — Omitida. [Se enmienda la Sección 1023.10 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-Sección 6070.24. — Se enmienda el Artículo 24 de la Ley 272-2003, según enmendada, conocida
-como la “Ley del Impuesto sobre el Canon por Ocupación de Habitación del Estado Libre
-Asociado de Puerto Rico”, para que diga como sigue:
+Sección 6070.27. — Omitida. [Se enmienda la Sección 1031.02 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-“Artículo 24. — Impuesto.
+Sección 6070.28. — Omitida. [Se enmienda la Sección 1031.06 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-A. ...
-...
-F. ...
-G. ...”
+Sección 6070.29. — Omitida. [Se enmienda el párrafo (5) del apartado (b) de la Sección 1033.14
+de la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo
+Puerto Rico”].
 
-Sección 6070.25. — Se enmienda el apartado (b) de la Sección 2 de la Ley 132-2010, según
-enmendada, conocida como la “Ley de Estímulo al Mercado de Propiedades Inmuebles”, para que
-lea como sigue:
+Sección 6070.30. — Omitida. [Se enmienda la Sección 1033.15 de la Ley Núm. 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-“Sección 2.-Exención Contributiva Aplicable al Ingreso Devengado por Concepto de Renta de
-Propiedad Residencial
+Sección 6070.31. — Omitida. [Se añade un párrafo (11) al apartado (u) de la Sección 1034.04 de
+la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo
+Puerto Rico”].
 
-(a) ...
-(b) Término de la Exención. - La exención contributiva aquí provista sólo aplicará por un
-periodo de hasta quince (15) años contributivos, comenzando el 1 de enero de 2011 y
-terminando el 31 de diciembre de 2025.
-...
-...”
+Sección 6070.32. — Omitida. [Se enmienda el apartado (d) de la Sección 1040.02 de la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-Sección 6070.26. —Se enmienda la Sección 1023.10 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que diga como
-sigue:
-
-“Sección 1023.10. — Imposición de contribución adicional sobre ingreso bruto.
-
-(a) ...
-...
-(g) Definiciones. — Para fines de la contribución impuesta por esta Sección, los siguientes
-términos tendrán el significado que se indica a continuación:
-
-(1) ...
-(A) ...
-...
-(F) Todos los contribuyentes. - El ingreso bruto excluirá las siguientes partidas
-incluyendo cuando estas sean parte de la participación distribuible en el ingreso bruto
-determinada de acuerdo a las Secciones 1071.02, 1114.06 y 1115.04, según sea el caso:
-(i) ...
-(ii) Reservado.
-(iii) ...
-
-(2) ...”
-
-Sección 6070.27. — Se enmienda la Sección 1031.02 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que diga como
-sigue:
-
-“Sección 1031.02.- Exenciones del Ingreso Bruto
-
-Las siguientes partidas de ingreso estarán exentas de tributación bajo este Subtítulo:
-
-(1) ...
-...
-(6) Incentivos recibidos por agricultores. —
-
-(A) ...
-(B) Estos incentivos se considerarán una reducción de los costos o gastos, según sea el
-caso, incurridos por el agricultor. El Secretario de Agricultura y/o el Secretario del
-Departamento de Desarrollo Económico y Comercio, según aplique, deberá someter al
-Secretario anualmente, en o antes del 31 de enero del año siguiente al año natural en que
-se otorgaron los referidos incentivos, una relación conteniendo la siguiente información:
-
-(i) ...
-(ii) ...
-(7) ...
-...
-(26) Reservado
-(27) Reservado.
-(28) Reservado.
-(29) ...
-...”
-
-Sección 6070.28. — Se enmienda la Sección 1031.06 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 1031.06.- Reglas especiales para ganancias de capital invertidas en un fondo de
-oportunidad elegible.
-
-(a) En general. -
-(1) Tratamiento de las ganancias de capital. - En el caso de una ganancia derivada de la
-venta o la permuta de un activo de capital entre un contribuyente y una persona no
-relacionada después del 7 de noviembre de 2018, a la elección del contribuyente-
-(A) ...
-(B) ...
-(C) ...
-(2) ...
-(3) ...
-
-(b) ...
-(c) ...
-(d) ...
-(e) ...
-(f) Efectividad. - Esta Sección será aplicable para años contributivos terminados después del 7
-de noviembre de 2018.”
-
-Sección 6070.29. — Se enmienda el párrafo (5) del apartado (b) de la Sección 1033.14 de la Ley
-1-2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto
-Rico”, para que lea como sigue:
-
-“Sección 1033.14. – Deducción por Pérdida Neta de Operaciones.
-
-(a) ...
-(b) Monto a Arrastrarse. –
-
-(1) ...
-...
-(5) Para las reglas relacionadas al arrastre de pérdidas netas en operaciones después de
-ciertos cambios de control, para años contributivos comenzados antes del 1 de enero de
-2019, ver la Sección 1034.04(u)
-(c) ...
-
-...”
-
-Sección 6070.30. — Se enmienda la Sección 1033.15 de la Ley Núm. 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 1033.15.-Deducciones Aplicables a Contribuyentes que sean Individuos.
-
-(a) Para fines de esta Sección, el contribuyente podrá reclamar como deducciones las siguientes
-partidas:
-
-(1) ...
-
-...
-
-(8) Ahorros para Educación. -
-
-(A) Deducciones permitidas. - En el caso de un individuo, se permitirá como deducción
-la aportación en efectivo de éste a una Cuenta Mi Futuro, conforme a lo dispuesto en
-la Sección 2026.01 del Código de Incentivos, y/o a una cuenta de aportación educativa,
-siempre y cuando el beneficiario de dichas cuentas sea un hijo o pariente hasta el tercer
-grado de consanguinidad o segundo por afinidad conforme a lo dispuesto en la Sección
-1081.05 de este Subtítulo.
-...
-...”
-
-Sección 6070.31. — Se añade un párrafo (11) al apartado (u) de la Sección 1034.04 de la Ley 1-
-2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto
-Rico”v, para que lea como sigue:
-
-“Sección 1034.04. — Reconocimiento de Ganancia o Pérdida.
-
-(a) ...
-...
-(u) Limitación en Arrastre de Pérdidas Netas en Operaciones Luego de un Cambio en Control.
-
-(1) ...
-...
-
-(11) Las disposiciones de este aparatado (u) serán aplicables para años contributivos
-comenzados antes del 1 de enero de 2019.”
-
-Sección 6070.32. — Se enmienda el apartado (d) de la Sección 1040.02 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
-
-“Sección 1040.02.- Regla General para Métodos de Contabilidad
-
-(a) ...
-...
-(d) Limitación del Uso del Método de Recibido y Pagado —
-
-(1) No obstante lo dispuesto en el apartado (c), el uso del método de recibido y pagado será
-permisible únicamente si se cumple con las siguientes dos (2) condiciones:
-
-(A) …
-(B) cuando el negocio tenga un promedio de ingresos brutos anuales (determinados a
-base de los últimos tres (3) años de operaciones del negocio) un millón (1,000,000) de
-dólares o menos, para años contributivos comenzados antes del 1 de enero de 2019 y
-tres millones (3,000,000) de dólares o menos, para años contributivos comenzados
-luego del 31 de diciembre de 2018.
-
-(i) Disponiéndose que, aquellos contribuyentes que, para su último año contributivo
-comenzado antes del 1 de enero de 2019, utilicen el método de acumulación y
-deseen, para su primer año contributivo comenzado luego del 31 de diciembre de
-2018, acogerse al método de recibido y pagado, ya que cualifican bajo el nuevo
-promedio de ingresos brutos anuales, podrán acorge al mismo sin tener que solicitar
-una determinación del Secretario para cambiar su método de contabilidad. A estos
-efectos, el Secretario establecerá mediante reglamento, determinación
-administrativa, carta circular o boletín informativo de carácter general el efecto
-contributivo del cambio de método de contabilidad establecida en este inciso.
-(2) ...
-
-...”
-
-Sección 6070.33. — Se enmienda el apartado (e) de la Sección 1040.05 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
-
-“Sección 1040.05.- Ventas a Plazos
-
-(a) ...
-...
-(e) Ganancia o Pérdidas en la Disposición de Obligaciones a Plazos. –
-
-(1) ...
-
-...
-
-(5) No obstante lo dispuesto en este apartado (e), en el caso de obligaciones a plazos entre
-miembros de un grupo de entidades relacionadas o personas relacionadas, según definido
-en la Sección 1010.05, si la obligación a plazos deja de existir a consecuencia de una
-confusión de derecho como parte de una reorganización entre dichas entidades, tanto el
-deudor como el acreedor no reconocerán ganancia o pérdida, excepto como se dispone en
-este párrafo.
-
-(A) El acreedor calculará la ganancia o pérdida generada en la condonación de la deuda
-de la venta a plazos conforme al párrafo (1)(B) de este apartado. Sin embargo, cualquier
-ganancia o pérdida generada no se reconocerá hasta tanto el deudor disponga de la
-propiedad. Para estos propósitos, un cambio en control en el deudor que cause que el
-acreedor y deudor no pertenezcan a un mismo grupo de entidades relacionadas o
-personas relacionadas, se entenderá como una disposición de la propiedad.
-(B) El deudor no reconocerá ingreso en la condonación de la deuda. No obstante, la
-base de la propiedad adquirida mediante la venta a plazos deberá ser reducida, pero no
-a menos de cero (0), por una cantidad igual al ingreso no reconocido bajo las
-disposiciones de este inciso.”
+Sección 6070.33. — Omitida. [Se enmienda el apartado (e) de la Sección 1040.05 de la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
 Sección 6070.34. — Reservada (13 L.P.R.A. § 48582)
 
-Sección 6070.35. — Se añade un nuevo párrafo (4) y se reenumera y enmienda el párrafo (4) como
-el párrafo (5) del apartado (a) de la Sección 1061.20 de la Ley 1-2011, según enmendada, conocida
-como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lean como sigue:
+Sección 6070.35. — Omitida. [Se añade un nuevo párrafo (4) y se reenumera y enmienda el
+párrafo (4) como el párrafo (5) del apartado (a) de la Sección 1061.20 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-“Sección 1061.20. — Obligación de Pagar Contribución Estimada por Individuos.
+Sección 6070.36. — Omitida. [Se enmienda el apartado (c) de la Sección 1062.03 de la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(a) ...
-(1) ...
-(2) ...
-(3) aquellos individuos cuyo ingreso bruto proviene única y exclusivamente de
-remuneración por servicios prestados en trabajo agrícola no sujeta a la retención en el
-origen bajo dicha la Sección 1062.01 del Código;
-(4) aquellos individuos que además de los ingresos dispuestos en los párrafos (1), (2) y (3)
-de este apartado, reciban ingreso proveniente de Distribuciones por razón de un Desastre
-Declarado por el Gobernador de Puerto Rico, conforme a las Secciones 1081.01(b)(1)(D)
-y 1081.02(d)(1)(I); o
-(5) ...
+Sección 6070.37. — Omitida. [Se añade el inciso (A) al párrafo (1) y se añade un párrafo (3) al
+apartado (a) de la Sección 1062.05 de la Ley 1-2011, según enmendada, conocida como “Código
+de Rentas Internas para un Nuevo Puerto Rico”].
 
-(b) ...
-...”
+Sección 6070.38. — Omitida. [Se enmienda el apartado (a) de la Sección 1062.07 de la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-Sección 6070.36. — Se enmienda el apartado (c) de la Sección 1062.03 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
+Sección 6070.39. — Omitida. [Se enmienda el apartado (a) de la Sección 1063.01 de la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”,]
 
-“Sección 1062.03.-Retención en el Origen Sobre Pagos por Servicios Prestados
+Sección 6070.40. — Omitida. [Se añade la Sección 1063.16 a la Ley 1-2011, según enmendada,
+conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(a) ...
-(b) Reglas Especiales. - La obligación de deducción y retención dispuesta en el apartado (a) de
-esta Sección no aplicará a:
+Sección 6070.41. — Omitida. [Se enmienda el apartado (c) y se añade un nuevo apartado (e) a la
+Sección 1071.02 de la Ley 1-2011, según enmendada, conocida como el Código de Rentas Internas
+para un Nuevo Puerto Rico].
 
-(1) ...
-...
+Sección 6070.42. — Omitida. [Se añade la Sección 1071.10 a la Ley 1-2011, según enmendada,
+conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(8) Pagos por servicios a individuos, corporaciones y sociedades durante los primeros tres
-(3) años del comienzo de una actividad de prestación de servicios. Esta exención podrá ser
-disfrutada por el contribuyente bajo las disposiciones del párrafo (4) del apartado (g) de
-esta Sección.
-(9) ...
-...
-(16) Pagos efectuados por una persona dedicada al ejercicio de una actividad de industria
-o negocio o para la producción de ingresos en Puerto Rico a otra persona dedicada al
-ejercicio de una actividad de industria o negocio o para la producción de ingresos en Puerto
-Rico y que forma parte de un grupo controlado de corporaciones o de un grupo de entidades
-relacionadas, según definido en las Secciones 1010.04 y 1010.05 de este Código.
+Sección 6070.43. — Omitida. [Se añade un Subcapítulo G al Capítulo 7 del Subtítulo A de la Ley
+1-2011, según enmendada, conocida como el Código de Rentas Internas para un Nuevo Puerto
+Rico].
 
-(c) Responsabilidad del Pagador. - Salvo que se disponga lo contrario, toda persona que venga
-obligada a deducir y retener cualquier contribución bajo las disposiciones de esta Sección será
-responsable al Secretario del pago de dicha contribución y no será responsable a persona otra
-alguna por el monto de cualesquiera de dichos pagos. Toda persona que al momento de rendir
-su planilla de contribución sobre ingresos no haya remitido al Departamento de Hacienda la
-totalidad del monto retenido sobre pagos descritos en el apartado (a) de esta Sección y no haya
-radicado ante el Departamento de Hacienda las declaraciones informativas requeridas en los
-apartados (h), (i) y (j) de esta Sección, no podrá reclamar dichos pagos como gastos de
-operación. Disponiéndose que, en el caso de personas bajo el método de acumulación o con un
-año económico, podrán reclamar la deducción aunque la cantidad no se refleje en una
-declaración informativa, siempre y cuando presenten junto a su planilla una reconciliación
-entre el gasto reclamado y la cantidad informada en la declaración. No obstante, no se requerirá
-que las personas bajo el método de acumulación o con un año económico sometan junto con
-su planilla una reconciliación entre el gasto reclamado y la cantidad informada en la
-declaración para que puedan reclamar la deducción aunque la cantidad no se refleje en una
-declaración informativa, cuando dicha persona radique junto con su planilla de contribución
-sobre ingresos el estado financiero auditado conforme a lo dispuesto en la Sección
-1061.15(a)(3) o (4) y radique la Información Suplementaria requerida en la Sección
-1061.15(b).
-(d) ...
+Sección 6070.44. — Omitida. [Se enmiendan los apartados (a) y (c) de la Sección 1082.01 de la
+Ley 1-2011, según enmendada, conocida como el “Código de Rentas Internas para un Nuevo
+Puerto Rico”].
 
-...
+Sección 6070.45. — Omitida. [Se enmienda el apartado (d) de la Sección 1082.02 de la Ley 1-
+2011, según enmendada, conocida como el Código de Rentas Internas para un Nuevo Puerto
+Rico,].
 
-(g) Relevos. -
-(1) ...
-(2) En el caso de entidades según dicho término se define en la Sección 1010.05(c), con
-volumen de negocios de un millón (1,000,000) de dólares o más que estén al día con sus
-responsabilidades contributivas y sometan estados financieros acompañados por un
-Informe de Auditor, sujeto a lo dispuesto en la Sección 1061.15, en lugar de la retención
-dispuesta en el apartado (a), no se hará retención alguna por concepto de pagos por
-servicios prestados por estas entidades.
-(3) En el caso de individuos y entidades no incluidas en el párrafo (2) de este apartado, con
-volumen de negocios de un millón (1,000,000) de dólares o más, que estén al día con sus
-responsabilidades contributivas y sometan estados financieros acompañados por un
-Informe de Auditor, sujeto a lo dispuesto en la Sección 1061.15, el porciento de retención
-aplicable será seis (6) por ciento, en lugar de la retención dispuesta en el apartado (a).
-(4) ...
-(5) En el caso de individuos o entidades que, para un año contributivo particular opten por
-tributar sus ingresos bajo la contribución opcional establecida en las Sección 1021.06 o
-1022.07 y el total de ingreso bruto basado en la planilla del año contributivo anterior no
-exceda de cien mil (100,000) podrán obtener un relevo parcial para que la retención
-dispuesta en el apartado (a) de esta Sección sea seis (6) por ciento en lugar de la cantidad
-dispuesta en el apartado (a) de esta Sección. Todo individuo que obtenga este relevo parcial
-de retención se obliga a tributar bajo la contribución opcional dispuesta en la Sección
+Sección 6070.46. — Omitida. [Se enmienda la Sección 1114.16 de la Ley 1-2011, según
+enmendada, conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-1021.06 para el año contributivo para el cual se solicitó dicho relevo, siempre y cuando
-durante dicho año contributivo cumpla con los requisitos de la Sección 1021.06 o 1022.07.
-(h) Planilla Trimestral de reconciliación.- Toda persona obligada a deducir y retener cualquier
-contribución bajo esta Sección deberá, en o antes del último día del mes siguiente al cierre de
-cada uno de los trimestres terminados el treinta y uno (31) de marzo, treinta (30) de junio,
-treinta (30) de septiembre y treinta y uno (31) de diciembre de cada año, rendir una planilla en
-la que detalle los pagos efectuados, la contribución retenida y depositada durante el trimestre
-y pague aquella parte de la misma que no haya sido pagada o depositada conforme se establece
-en la forma y manera dispuesta en el Subtítulo F. Dicha planilla contendrá aquella información,
-y será hecha en aquella forma que el Secretario establezca mediante reglamento al efecto. El
-Secretario podrá requerir que la planilla trimestral de reconciliación, así como cualquier
-balance adeudado con esta se sometan únicamente a través de medios electrónicos.
-Disponiéndose que la Planilla Trimestral aquí dispuesta no deberá contener información sobre
-los pagos a proveedores de servicios de telecomunicaciones, servicios de acceso a internet,
-servicios de televisión por cable o satélite, anuncios o primas de seguro.
-(i) ...
+Sección 6070.47. — Omitida. [Se añade una Sección 1115.11 a la Ley 1-2011, según enmendada,
+conocida como el Código de Rentas Internas para un Nuevo Puerto Rico].
 
-...”
+Sección 6070.48. — Omitida. [Se enmienda la Sección 4010.01 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-Sección 6070.37. — Se añade el inciso (A) al párrafo (1) y se añade un párrafo (3) al apartado (a)
-de la Sección 1062.05 de la Ley 1-2011, según enmendada, conocida como “Código de Rentas
-Internas para un Nuevo Puerto Rico”, para que lea como sigue:
+Sección 6070.49. — Omitida. [Se enmienda la Sección 4050.09 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”]
 
-“Sección 1062.05.— Requisito de Pago Estimado de la Contribución sobre Ingresos de la
-Participación Proporcional en el Ingreso de una Corporación de Individuos.
+Sección 6070.50. — Omitida. [Se enmienda el apartado (a) de la Sección 6030.25 a la Ley 1-
+2011, según enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(a) Obligación de Retener. — La corporación o cualesquiera otras personas en quienes se haya
-delegado la obligación de entregar a los accionistas el informe descrito en el apartado (b) de la
-Sección 1061.07 deberá determinar y remitir la cantidad que resulte mayor entre el párrafo (1)
-y (2) o, en casos donde la corporación se acogerá a las disposiciones de la Sección 1115.11, el
-párrafo (3) de este apartado menos el monto retenido, de acuerdo con las Secciones 1062.02 y
-1062.03:
+Sección 6070.51. — Omitida. [Se enmienda la Sección 6041.11 de la Ley 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(1) el treinta (30) por ciento del monto estimado de la participación proporcional de un
-accionista en la partida de ingreso de una corporación de individuos, descrita en la Sección
-1115.04(b)(10) más el por ciento de contribución aplicable a aquellas partidas de ingresos
-o ganancias derivadas por la corporación de individuos que estén sujetas a contribución a
-una tasa preferencial, conforme a lo establecido en el Subcapítulo C del Capítulo 2 del
-Subtítulo A o ley especial aplicable;
+Sección 6070.52. — Omitida. [Se enmienda la Sección 1081.05 de la Ley Núm. 1-2011, según
+enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”].
 
-(A) Disponiéndose que, para años contributivos comenzados luego del 31 de diciembre
-de 2018, la corporación de individuos estará exenta de retener la contribución dispuesta
-en este párrafo, en aquellos casos que:
-
-(i) el accionista posea pérdidas o créditos contributivos, incluyendo su participación
-en las retenciones realizadas a la corporación de individuos, que satisfagan
-cualquier contribución sobre ingresos que pudiera generar su participación
-distribuible en la corporación de individuos. A estos efectos, el accionista tendrá
-
-que someter una declaración jurada a la entidad en la cual incluya una afirmación
-de que estima de buena fe que cuenta con pérdidas o créditos suficientes para
-satisfacer cualquier responsabilidad contributiva resultante de su participación
-distribuible.
-(ii) La corporación de individuo se acoja a la Contribución Opcional, conforme a
-la Sección 1115.11.
-(2) la cantidad resultante del cómputo dispuesto en la sección 1023.10 por la participación
-distribuible en el ingreso bruto de los accionistas, durante los períodos especificados en el
-apartado (b) de esta Sección, o
-(3) Para años contributivos comenzados luego del 31 de diciembre de 2018, la cantidad de
-la Contribución Opcional no cubierta por la retención dispuesta en la Sección 1062.03.
-Solamente aquellas corporaciones de individuos cuyo ingreso bruto provenga
-sustancialmente de la prestación de servicios podrán realizar el pago estimado bajo las
-disposiciones de este párrafo (3).
-(b) ...
-...”
-
-Sección 6070.38. — Se enmienda el apartado (a) de la Sección 1062.07 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
-
-“Sección 1062.07. — Requisito de Pago Estimado de la Contribución sobre Ingresos
-Atribuibles a la Participación Distribuible de un Socio en una Sociedad o a un Miembro de una
-Compañía de Responsabilidad Limitada, sujeta a las Disposiciones del Capítulo 7 del Subtítulo
-A de este Código.
-
-(a) Obligación de Retener. — El socio o miembro en quien se haya delegado la administración
-de una sociedad o compañía de responsabilidad limitada, sujeta a las disposiciones del Capítulo
-7 de este Subtítulo, o cualesquiera otras personas a quienes se les haya delegado la obligación
-de entregar a los socios directos de dicha sociedad el informe descrito en el apartado (b) de la
-Sección 1061.03, o entregar a los miembros directos de una compañía de responsabilidad
-limitada, sujeta a las disposiciones del Capítulo 7 de este Subtítulo, el informe descrito en el
-apartado (b) de la Sección 1061.04, deberá determinar y remitir la cantidad que resulte mayor
-entre el párrafo (1) y (2) o, en el caso de sociedades que se acojan a las disposiciones de la
-Sección 1071.10, el párrafo (3) de este apartado menos el monto retenido, de acuerdo con las
-Secciones 1062.02 y 1062.03:
-
-(1) el treinta (30) por ciento del monto estimado de la participación distribuible de un socio
-o miembro en las partidas descritas en los párrafos (1) al (3), (10) y (11), según aplique del
-apartado (a) de la Sección 1071.02; más el por ciento de contribución aplicable a aquellas
-partidas de ingresos o ganancias derivadas de la sociedad o compañía de responsabilidad
-limitada, sujeta a las disposiciones del Capítulo 7 de este Subtitulo que estén sujetas a
-contribución a una tasa preferencial, conforme a lo establecido en el Subcapítulo C del
-Capítulo 2 del Subtitulo A o ley especial aplicable; o
-
-(A) Disponiéndose, que en el caso de socios o miembros que sean corporaciones
-extranjeras, la sociedad o compañía de responsabilidad limitada podrá, a elección de
-dicho socio o miembro, retener la tasa contributiva máxima para las corporaciones más
-un diez (10) por ciento adicional sobre el monto equivalente a dividendo, conforme a
-la Sección 1092.02, resultante de su participación distribuible.
-(B) Para años contributivos comenzados luego del 31 de diciembre de 2018, la sociedad
-o compañía de responsabilidad limitada estará exenta de determinar y remitir la
-contribución dispuesta en este párrafo, en aquellos casos que:
-
-(i) El socio posea pérdidas o créditos contributivos, incluyendo su participación en
-las retenciones realizadas a la sociedad o compañía de responsabilidad limitada,
-que satisfagan cualquier contribución sobre ingresos que pudiera generar su
-participación distribuible en la sociedad o compañía de responsabilidad limitada. A
-estos propósitos, el socio tendrá que someter una declaración jurada a la entidad en
-la cual incluya una afirmación de que estima de buena fe que cuenta con pérdidas
-o créditos suficientes para satisfacer cualquier responsabilidad contributiva
-resultante de su participación distribuible.
-(ii) La sociedad o compañía de responsabilidad limitada se acoja a la Contribución
-Opcional dispuesta en la Sección 1071.10.
-(2) ...
-(3) Para años contributivos comenzados luego del 31 de diciembre de 2018, la cantidad de
-la Contribución Opcional no cubierta por la retención dispuesta en la Sección 1062.03.
-Solamente aquellas sociedades cuyo ingreso bruto provenga sustancialmente de la
-prestación de servicios podrán realizar el pago estimado bajo las disposiciones de este
-párrafo (3).
-(b) ...
-
-...”
-
-Sección 6070.39. — Se enmienda el apartado (a) de la Sección 1063.01 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
-
-“Sección 1063.01.-Información en el Origen
-
-(a) Pagos de Ingresos Fijos o Determinables de Quinientos (500) Dólares o Más.- Todas las
-personas, dedicadas a industria o negocio en Puerto Rico, incluyendo arrendatarios o deudores
-hipotecarios de propiedad mueble o inmueble, fiduciarios y patronos que hicieren pagos a
-individuos, fideicomisos o entidades, según dicho término está definido en la Sección
-1010.05(c), por rentas, salarios, jornales, primas, anualidades, servicios, compensaciones,
-remuneraciones, emolumentos u otras ganancias, beneficios e ingresos fijos o determinables
-que no sean los pagos descritos en las Secciones 1063.05 o 1063.06 de este Subtítulo, de
-quinientos (500) dólares o más, o que hicieren pagos de quinientos (500) dólares o más a
-individuos por intereses en cualquier año contributivo, excepto los intereses exentos del pago
-de contribuciones bajo este Subtítulo, sin incluir los intereses contemplados en la Sección
-
-1031.02(a)(3), (o en el caso en que tales pagos sean hechos por el Gobierno de Puerto Rico o
-por cualquier instrumentalidad o subdivisión política del mismo, los funcionarios o empleados
-que tuvieren información en cuanto a dichos pagos y que vinieren obligados a rendir
-declaraciones con respecto a los mismos bajo los reglamentos para los cuales más adelante se
-provee) rendirán, en o antes del 28 de febrero del año siguiente, una declaración fiel y exacta
-al Secretario bajo aquellos reglamentos, de aquel modo y manera y en aquella extensión que
-él disponga, en la que conste el monto de dichas ganancias, beneficios e ingresos y el nombre,
-dirección y número de cuenta del receptor de tales pagos. Toda persona que al momento de
-rendir su planilla de contribución sobre ingresos no haya radicado ante el Departamento de
-Hacienda las declaraciones informativas requeridas en este apartado, no podrá reclamar dichos
-pagos como gastos de operación, en los casos en que los pagos sean gastos de la operación
-llevada a cabo por el pagador. Sin embargo, en el caso de personas bajo el método de
-acumulación o con un año económico, podrán reclamar la deducción aunque la cantidad no se
-refleje en una declaración informativa, siempre y cuando presenten junto a su planilla una
-reconciliación entre el gasto reclamado y la cantidad informada en la declaración. No obstante,
-no se requerirá que las personas bajo el método de acumulación o con un año económico
-sometan junto con su planilla una reconciliación entre el gasto reclamado y la cantidad
-informada en la declaración para que puedan reclamar la deducción aunque la cantidad no se
-refleje en una declaración informativa, cuando dicha persona radique junto con su planilla de
-contribución sobre ingresos el estado financiero auditado conforme a lo dispuesto en la Sección
-1061.15(a)(3) o (4) y radique la Información Suplementaria requerida en la Sección
-1061.15(b).
-
-Disponiéndose que, para poder deducir el pago para propósitos de la determinación del
-ingreso neto sujeto a contribución básica alterna, en el caso de individuos, o contribución
-alternativa mínima en el caso de corporaciones, todo pago deberá ser informado en una
-declaración informativa, aunque la cantidad a informar sea menor de quinientos (500) dólares.
-(b) ...
-...”
-
-Sección 6070.40. — Se añade la Sección 1063.16 a la Ley 1-2011, según enmendada, conocida
-como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 1063.16.- Declaración Informativa sobre Anuncios, Primas de Seguro, Servicios de
-Telecomunicaciones, Acceso a Internet y Televisión por Cable o Satélite
-
-(a) Para pagos recibidos luego del 31 de diciembre de 2018, toda entidad dedicada a proveedor
-servicios de telecomunicaciones, según dicho término se define en la Sección 4010.01(kk),
-servicios de acceso a internet o servicios de televisión por cable o satélite en Puerto Rico o que
-reciba pagos por anuncios o primas de seguro vendrá obligada a rendir una declaración
-informativa anual, según se dispone en el apartado (b) de esta Sección a todo cliente, sea un
-cliente comercial o residencial. El original de dicha declaración deberá ser suministrado al
-pagador, en o antes del 28 de febrero siguiente al año natural para el cual la copia de la
-declaración ha de ser radicada ante el Secretario.
-
-(b) Declaración Informativa sobre Servicios de Telecomunicaciones, Acceso a Internet,
-Televisión por Cable o Satélite, anuncios o primas de seguro. A los fines de esta Sección, la
-declaración informativa se preparará y rendirá ajustándose a la forma que el Secretario
-prescriba y contendrá, sin limitar, la siguiente información:
-
-(1) nombre, dirección y número de seguro social o número de identificación patronal de la
-persona de quien se reciban los pagos descritos en el apartado (a),
-(2) la cantidad de los pagos recibidos de dicha persona durante el año natural, y
-(3) cualquier otra información que el Secretario prescriba mediante reglamento.
-(c) La declaración informativa requerida en esta Sección deberá ser sometida tanto al pagador
-como al Secretario por medios electrónicos.”
-
-Sección 6070.41. — Se enmienda el apartado (c) y se añade un nuevo apartado (e) a la Sección
-1071.02 de la Ley 1-2011, según enmendada, conocida como el Código de Rentas Internas para
-un Nuevo Puerto Rico, para que lea como sigue:
-
-“Sección 1071.02. — Ingresos y Créditos de Socios.
-
-(a) ...
-(b) ...
-(c) Ingreso Bruto de un Socio. — En cualquier caso que sea necesario determinar el ingreso
-bruto de un socio para propósitos de este Subtítulo, dicho ingreso bruto incluirá su
-participación distribuible en el ingreso bruto de la sociedad.
-(d) ...
-(e) Contribución Opcional. – Las disposiciones de esta Sección no aplicarán a socios de
-sociedades que se hayan acogido a la Contribución Opcional de la Sección 1071.10 para dicho
-año contributivo.”
-
-Sección 6070.42. — Se añade la Sección 1071.10 a la Ley 1-2011, según enmendada, conocida
-como el “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 1071.10. — Contribución Opcional a sociedades que presten servicios.
-
-(a) En el caso de sociedades cuya fuente de ingresos provenga sustancialmente de la prestación
-
-de servicios, podrán optar por una contribución opcional, de la siguiente forma:
-
-Si el ingreso bruto fuere: La contribución será:
-
-No mayor de $100,000 6 por ciento
-
-En exceso de $100,000 pero 10 por ciento
-no mayor de $200,000
-
-En exceso de $200,000 pero 13 por ciento
-no mayor de $300,000
-
-En exceso de $300,000 pero 15 por ciento
-no mayor de $400,000
-
-En exceso de $400,000 pero 17 por ciento
-no mayor de $500,000
-
-En exceso de $500,000 20 por ciento
-
-(b) Los socios de una sociedad que se acoja a las disposiciones de esta Sección no serán
-responsables por el pago de la contribución sobre ingresos de dicha sociedad para el año de la
-elección, incluyendo las contribuciones impuestas por las Secciones 1021.01, 1021.02,
-1022.01, 1022.02 o 1022.03. A estos efectos, la participación distribuible que reciba el socio
-se considerará una exclusión del ingreso bruto, pero la misma será considerada para determinar
-la base contributiva de la participación del socio en la sociedad.
-(c) La elección de la sociedad bajo esta Sección no exime a la misma de informar el resultado
-de sus operaciones a los socios conforme a la Sección 1061.03 o 1061.04 para propósitos de
-estos determinar la base de su participación, conforme a la Sección 1071.05.
-(d) La sociedad podrá acogerse a la contribución dispuesta en el apartado (a) de esta Sección
-siempre y cuando se cumplan con los siguientes requisitos:
-
-(1) Al menos ochenta (80) porciento del ingreso bruto de la sociedad para el año
-contributivo en el cual opta tributar bajo lo dispuesto en el apartado (a) de esta Sección,
-proviene de ingresos por concepto de servicios prestados; y
-(2) Al menos el total de la contribución opcional resultante fue retenido en el origen
-conforme a la Sección 1062.03 o fue cubierto mediante el pago estimado dispuesto en la
-Sección 1062.07.
-(e) Aquella sociedad elegible que opte por esta contribución opcional determinará su
-contribución a pagar aplicando la tasa dispuesta en el apartado (a) de esta Sección sobre el
-ingreso bruto, sin considerar los ingresos exentos, y no podrá reclamar gastos o deducciones y
-no estará sujeta a los informes requeridos en la Sección 1061.15 del Código, si cumple con lo
-allí dispuesto.
-(f) El Secretario establecerá mediante reglamento, determinación administrativa, carta circular
-o boletín informativo de carácter general las condiciones bajo las cuales una sociedad puede
-optar por esta contribución opcional, establecida en esta Sección.
-(g) Las disposiciones de esta Sección serán efectivas para años contributivos comenzados
-después del 31 de diciembre de 2018. Disponiéndose que mientras el Secretario no establezca
-las condiciones bajo las cuales un proveedor de servicios pueda optar por esta contribución
-opcional, dicho proveedor de servicios deberá presentar al agente retenedor copia de una
-declaración jurada indicando nombre, dirección, número de cuenta patronal, una afirmación
-de que estima de buena fe que su ingreso bruto durante el año contributivo será igual o menor
-de cien mil (100,000) dólares y una afirmación de que el pago recibido está sujeto a una
-retención en el origen conforme a las disposiciones de esta Sección en lugar de la retención
-dispuesta en la Sección 1062.03 de este Código.”
-
-Sección 6070.43. — Se añade un Subcapítulo G al Capítulo 7 del Subtítulo A de la Ley 1-2011,
-según enmendada, conocida como el Código de Rentas Internas para un Nuevo Puerto Rico, para
-que lea como sigue:
-
-SUBCAPÍTULO G – REORGANIZACIONES ENTRE ENTIDADES CONDUCTOS
-
-Sección 1077.01. – Elección o Conversión a Sociedad.
-
-(a) Entidades con una elección de sociedad especial o corporación de individuos. - En el caso
-de sociedades o compañías de responsabilidad limitada que tengan en vigor una elección como
-sociedad especial, bajo la Sección 1114.12, o como corporación de individuos, bajo la Sección
-1115.02, estas podrán solicitar conversión a una sociedad bajo las disposiciones de este
-Capítulo.
-(b) Bajo la conversión dispuesta en el apartado (a), la sociedad recibirá los activos y pasivos
-con las mismas bases contributivas, periodo de posesión de dichos activos y atributos
-contributivos de la sociedad especial o corporación de individuos, en una transacción exenta
-de contribuciones. No obstante, la sociedad estará sujeta a la Sección 1115.08 bajo los mismos
-términos y condiciones a los cuales estaba sujetos la sociedad o compañía de responsabilidad
-limitada inmediatamente antes de la conversión.
-(c) Aquella sociedad o compañía de responsabilidad limitada con elección de sociedad especial
-o corporación de individuos que desee ejercer la opción de convertirse en una sociedad para
-propósitos contributivos deberá solicitar dicha conversión mediante el formulario que el
-Secretario determine mediante publicación de carácter general. Dicha solicitud deberá
-someterse en o antes de la fecha de radicación de la planilla requerida en la Sección 1061.03
-del año contributivo para el cual se solicita la conversión, incluyendo prorroga.
-
-Sección 1077.02. – Reorganizaciones
-
-(a) Las disposiciones de la Sección 1077.01 aplicaran a transacciones entre una sociedad y una
-sociedad especial o una sociedad y una corporación de individuos, siempre y cuando la misma
-cumpla con la definición de reorganización bajo la Sección 1034.04(g) si ambas entidades
-fueran corporaciones. Además, las disposiciones de la Sección 1077.01 también aplicarán en
-una liquidación de una sociedad especial o corporación de individuos con la subsiguiente
-aportación a una sociedad nueva o preexistente.
-(b) Aquella sociedad, sociedad especial o corporación de individuos que interese que una
-transacción cualifique bajo las disposiciones de esta Sección, deberá radicar una solicitud de
-determinación administrativa ante el Secretario. El Secretario establecerá mediante
-publicación de carácter general la información que deberá contener la solicitud de
-determinación administrativa.
-
-Sección 6070.44. — Se enmiendan los apartados (a) y (c) de la Sección 1082.01 de la Ley 1-2011,
-según enmendada, conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico”,
-para que lea como sigue:
-
-“Sección 1082.01. – Definición de Inversiones en Bienes Raíces.
-
-(a) En General. – Para propósitos de este Subcapítulo, el término “fideicomiso de inversiones
-en bienes raíces” significa una corporación, sociedad, fideicomiso o asociación que satisfaga
-los siguientes requisitos:
-
-(1) ...
-...
-(5) sus acciones o certificados de participación son poseídos por no menos de veinte (20)
-personas. Disponiéndose que para propósitos de este párrafo se contarán como accionistas
-del fideicomiso de inversiones en bienes raíces:
-
-(A) los accionistas o poseedores de certificados de participación de un fideicomiso de
-inversión exenta que se acoja a la Sección 1112.02;
-(B) los accionistas, socios, miembros o poseedores de certificados de participación de
-cualquier entidad creada u organizada bajo las leyes de los Estados Unidos de América,
-o las de cualquier Estado de los Estados Unidos de América y que durante el año
-contributivo cualifique como una compañía inscrita de inversiones o fideicomiso de
-inversiones en bienes raíces bajo el Código de Rentas Internas de 1986 de los Estados
-Unidos, según enmendado; y
-(C) los accionistas, socios, miembros o poseedores de certificados de participación de
-cualquier entidad que, por motivo de una elección o disposición de ley o reglamento
-bajo el Código de Rentas Internas de 1986 de los Estados Unidos, según enmendado,
-o disposición análoga de un país extranjero, se trate como una entidad ignorada
-(disregarded entity) o sociedad, o cuyos ingresos y gastos se atribuyan a sus miembros
-para propósitos de la contribución sobre ingresos federal o del país extranjero;
-(6) en ningún momento durante la última mitad de su año contributivo más de cincuenta
-(50) por ciento del valor total de sus acciones emitidas y en circulación son poseídas
-(tomando como base las reglas de atribución establecidas por la Sección 1033.17(b)(2))
-por o para no más de cinco (5) individuos, pero para propósitos de este párrafo se contarán
-como accionistas del fideicomiso de inversiones en bienes raíces a individuos descritos en
-las cláusulas (A), (B) y (C) del párrafo (5) de este apartado;
-(7) ...
-...
-(c) Limitaciones. — Una corporación, compañía, sociedad, fideicomiso, o asociación no será
-considerada un fideicomiso de inversiones en bienes raíces para determinado año contributivo
-a menos que:
-(1) ...
-(7) Para propósitos de este Subcapítulo:
-(A) ...
-(D) El término “propiedad inmueble” significa terrenos localizados en Puerto Rico o
-las mejoras efectuadas en éstos que sean utilizadas como:
-
-(i) ...
-...
-(x) facilidades y centros comerciales, incluyendo almacenes;
-(xi) ...
-
-...
-...
-...”
-
-Sección 6070.45. — Se enmienda el apartado (d) de la Sección 1082.02 de la Ley 1-2011, según
-enmendada, conocida como el Código de Rentas Internas para un Nuevo Puerto Rico, para que lea
-como sigue:
-
-“Sección1082.02. —Tributación de un Fideicomiso de Inversiones en Bienes Raíces y sus
-Beneficiarios.
-
-(a) ...
-...
-(d) Tributación de los Accionistas o Beneficiarios de un Fideicomiso de Inversiones de Bienes
-Raíces. —
-
-(1) Residentes de Puerto Rico o ciudadanos de los Estados Unidos. —Todo individuo
-residente de Puerto Rico o ciudadano de los Estados Unidos y toda corporación o sociedad
-doméstica, o corporación o sociedad extranjera dedicada a industria o negocio en Puerto
-Rico, sujeta a tributación—
-
-(A) ...
-(B) incluirá en su ingreso bruto y tributará a una tasa contributiva de diez (10) por
-ciento en lugar de cualquiera otra contribución impuesta por este subtítulo:
-
-(i) ...
-(ii) en lugar de la cantidad incluible bajo la cláusula (i), el total de dichos
-dividendos, más la parte proporcional correspondiente al beneficiario de
-cualesquiera contribuciones sobre ingresos y beneficios excesivos pagados a los
-Estados Unidos, a cualquier estado, posesión o a cualquier otra parte de los Estados
-Unidos o a cualquier país extranjero, por el fideicomiso de inversiones en bienes
-raíces con respecto a los beneficios de los cuales se considera que se han pagado
-tales dividendos. Si un accionista o beneficiario eligiere incluir en el ingreso bruto
-tales dividendos más tales contribuciones asignables a los mismos, dicho
-beneficiario tendrá derecho a acreditar la contribución impuesta con el monto de
-dichas contribuciones asignables, sujeto a las limitaciones de la Sección 1051.01,
-excepto que al aplicarse dicha sección los extranjeros residentes de Puerto Rico
-serán tratados de la misma manera que los residentes de Puerto Rico que son
-ciudadanos de los Estados Unidos.
-(C) ...
-(2) ...
-(3) Individuos extranjeros y corporaciones y sociedades extranjeras. —
-(A) Todo individuo extranjero no residente de Puerto y toda corporación o sociedad
-extranjera no dedicada a industria o negocio en Puerto Rico sujeta a tributación
-tributará a una tasa contributiva de diez (10) por ciento, en lugar de cualquiera otra
-contribución impuesta por este subtítulo, sobre el monto de los dividendos tributables,
-según se definen en el inciso (C) del párrafo (4) de este apartado.
-
-(B) Todo fideicomiso de inversiones en bienes raíces que pague dividendos a un
-accionista o beneficiario sujetos a la tasa contributiva del diez (10) por ciento impuesta
-por el inciso (A) de este párrafo deberá, sujeto a las limitaciones de la Sección 1051.01,
-deducir y retener dicha contribución de acuerdo con las disposiciones bajo las
-Secciones 1062.08 y 1062.11, y acreditar dicha contribución con la parte proporcional
-correspondiente a dicho accionista de las contribuciones sobre ingresos y beneficios
-excesivos pagados a los Estados Unidos, a cualquier estado, posesión o cualquier otra
-parte de los Estados Unidos o cualquier país extranjero, por tal fideicomiso de
-inversiones en bienes raíces sobre o con respecto a los beneficios de los cuales se
-considere que se han pagado tales dividendos. Para los fines de determinar la cantidad
-bruta de la contribución que se requiere deducir y retener con anterioridad a tal crédito,
-los dividendos pagados durante el año contributivo por el fideicomiso de inversiones
-en bienes raíces al beneficiario se considerarán:
-
-(i) ...
-(ii) como que incluyen el total real y efectivo de todos los demás dividendos, más
-la parte proporcional correspondiente al beneficiario de cualesquiera
-contribuciones sobre ingresos y beneficios excesivos pagados a los Estados Unidos,
-a cualquier estado, posesión o a cualquier parte de los Estados Unidos o a cualquier
-país extranjero, por el fideicomiso de inversiones en bienes raíces sobre o con
-respecto a los beneficios de los cuales se considere que se han pagado tales
-dividendos.
-(4) ...
-(5) ...
-(6) Cuando se demuestre a satisfacción del Secretario, o el propio Secretario determine,
-que la retención dispuesta en el párrafo (2) o el inciso (b) del párrafo (3) ocasionará
-contratiempos indebidos sin conducir a fin práctico alguno, debido a que las cantidades así
-retenidas tendrán que ser reintegradas a los contribuyentes, o que dicha retención resultará
-excesiva, el Secretario podrá, bajo aquellas reglas y reglamentos que promulgue, relevar al
-agente retenedor de realizar tal retención en todo o en parte.
-
-(7) El Secretario está autorizado a disponer por reglamento, carta circular o cualquier otro
-método de información general, bajo aquellas condiciones y hasta el límite que lo crea
-conveniente, los requisitos y documentación necesaria para establecer que un accionista o
-beneficiario es una entidad que no está sujeta a tributación.
-
-...”
-Sección 6070.46. — Se enmienda la Sección 1114.16 de la Ley 1-2011, según enmendada,
-conocida como el “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como
-sigue:
-
-“Sección 1114.16. — Trato de la Participación Distribuible a Socios no Residentes.
-
-La participación en el ingreso de una sociedad especial distribuible a un socio que sea
-un extranjero no residente o corporación o sociedad extranjera no residente de Puerto Rico,
-
-según reducida, hasta el monto permitido por el párrafo (5) o (6), según aplique, del apartado
-(e) de la Sección 1033.02, por la participación distribuible de dicho socio en pérdidas de la
-sociedad especial no admitidas como deducción a dicho socio para años contributivos
-anteriores bajo la Sección 1033.02(e), se considerará como una distribución efectuada al
-finalizar el año contributivo de la sociedad especial y la misma se regirá por las disposiciones
-de las Secciones 1062.08, 1062.10, 1062.11, 1091.01 y 1092.01. No obstante, el monto de la
-contribución retenida bajo dichas disposiciones será remitido al Departamento no más tarde
-del decimoquinto (15to.) día del tercer mes siguiente al cierre del año contributivo de la
-sociedad especial o del decimoquinto (15to.) día del cuarto mes siguiente a dicho cierre cuando
-se haya concedido una prórroga de acuerdo a lo dispuesto en la Sección 1061.06(c)(3).”
-
-Sección 6070.47. — Se añade una Sección 1115.11 a la Ley 1-2011, según enmendada, conocida
-como el Código de Rentas Internas para un Nuevo Puerto Rico, para que lea como sigue:
-
-“Sección 1115.11. — Contribución Opcional a corporaciones de individuos que presten
-servicios.
-
-(a) En el caso de corporaciones de individuos cuya fuente de ingresos provenga
-sustancialmente de la prestación de servicios, podrán optar por una contribución opcional, de
-la siguiente forma:
-
-Si el ingreso bruto fuere: La contribución será:
-
-No mayor de $100,000 6 por ciento
-
-En exceso de $100,000 pero 10 por ciento
-no mayor de $200,000
-
-En exceso de $200,000 pero 13 por ciento
-no mayor de $300,000
-
-En exceso de $300,000 pero
-
-no mayor de $400,000 15 por ciento
-
-En exceso de $400,000 pero
-
-no mayor de $500,000 17 por ciento
-
-En exceso de $500,000 20 por ciento
-
-(b) Los accionistas de una corporación de individuos que se acoja a las disposiciones de esta
-Sección no serán responsables por el pago de la contribución sobre ingresos de dicha
-corporación de individuos para el año de la elección, incluyendo las contribuciones impuestas
-por las Secciones 1021.01 y 1021.02. A estos efectos, la participación distribuible que reciba
-
-el socio se considerará una exclusión del ingreso bruto, pero la misma será considerada para
-determinar la base contributiva de la participación del socio en la sociedad.
-(c) La elección de la corporación de individuos bajo esta Sección no exime a la misma de
-informar el resultado de sus operaciones a sus accionistas conforme a la Sección 1061.07 para
-propósitos de estos determinar la base de su participación, conforme a la Sección 1115.05.
-(d) La corporación de individuos podrá acogerse a la contribución dispuesta en el apartado (a)
-de esta Sección siempre y cuando se cumplan con los siguientes requisitos:
-
-(1) Al menos ochenta (80) por ciento del ingreso bruto de la corporación de individuos para
-el año contributivo en el cual opta tributar bajo lo dispuesto en el apartado (a) de esta
-Sección, proviene de ingresos por concepto de servicios prestados; y
-(2) Al menos el total de la contribución opcional resultante fue retenido en el origen
-conforme a la Sección 1062.03 o fue cubierto mediante el pago estimado dispuesto en la
-Sección 1062.05.
-(e) Aquella corporación de individuos elegible que opte por esta contribución opcional
-determinará su contribución a pagar aplicando la tasa dispuesta en el apartado (a) de esta
-Sección sobre el ingreso bruto, sin considerar los ingresos exentos, y no podrá reclamar gastos
-o deducciones y no estará sujeta a los informes requeridos en la Sección 1061.15 del Código,
-si cumple con lo allí dispuesto.
-(f) El Secretario establecerá mediante reglamento, determinación administrativa, carta circular
-o boletín informativo de carácter general las condiciones bajo las cuales una corporación de
-individuos puede optar por esta contribución opcional, establecida en esta Sección.
-(g) Las disposiciones de esta Sección serán efectivas para años contributivos comenzados
-después del 31 de diciembre de 2018. Disponiéndose que mientras el Secretario no establezca
-las condiciones bajo las cuales un proveedor de servicios pueda optar por esta contribución
-opcional, dicho proveedor de servicios deberá presentar al agente retenedor copia de una
-declaración jurada indicando nombre, dirección, número de cuenta patronal, una afirmación
-de que estima de buena fe que su ingreso bruto durante el año contributivo será igual o menor
-de cien mil (100,000) dólares y una afirmación de que el pago recibido está sujeto a una
-retención en el origen conforme a las disposiciones de esta Sección en lugar de la retención
-dispuesta en la Sección 1062.03 de este Código.”
-
-Sección 6070.48. — Se enmienda la Sección 4010.01 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 4010.01.-Definiciones Generales
-
-Para fines de este Subtítulo los siguientes términos, palabras y frases tendrán el
-significado general que a continuación se expresa, excepto cuando el contexto claramente
-indique otro significado.
-(a) ...
-...
-(l) ...
-(ee) ...
-...
-
-(ll) Servicios Profesionales Designados. — Significa servicios legales y los siguientes servicios
-profesionales, según regulados por sus respectivas Juntas Examinadoras adscritas al
-Departamento de Estado de Puerto Rico, de ser aplicable:
-
-(1) ...
-…
-
-(10) Servicios profesionales designados, según definidos en este apartado, si los mismos
-son prestados por una persona no residente a una persona localizada en Puerto Rico,
-independientemente del lugar donde se haya prestado el servicio, siempre y cuando dicho
-servicio guarde relación directa o indirectamente con las operaciones o actividades llevadas
-a cabo en Puerto Rico por dicha persona
-(11) Servicios de educación continua, prestados por entidades con fines de lucro, que sean
-certificados por alguna agencia del Gobierno de Puerto Rico, el Gobierno de los Estados
-Unidos, el Tribunal Supremo de Puerto Rico o alguna organización privada sin fines de
-lucro para ser ofrecido a los profesionales que brinden servicios profesionales designados,
-según descritos en este apartado.
-(12) No obstante lo dispuesto en este apartado, los servicios profesionales designados no
-estarán sujetos a la tasa dispuesta en las Secciones 4210.01(c) y 4210.02(c) de este Código
-cuando:
-
-(A) ...’’
-
-Sección 6070.49. — Se enmienda la Sección 4050.09 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 4050.09. — Creación del Fondo de Mejoras Municipales.
-
-(a) Creación del Fondo. - Se crea un “Fondo de Mejoras Municipales” bajo la custodia de una
-o más instituciones financieras privadas designadas por la Corporación de Financiamiento
-Municipal:
-
-(1) Para periodos anteriores al 1 de julio de 2014, el Fondo de Mejoras Municipales se
-nutrirá de un fondo especial a ser creado por el Gobierno de Puerto Rico, y
-(2) para periodos comenzados a partir del 1 de julio de 2014, el Fondo de Mejoras
-Municipales se nutrirá conforme a las disposiciones, términos y otras condiciones
-dispuestas en la Ley del Fondo de Administración Municipal.
-
-Los dineros en el Fondo de Mejoras Municipales serán distribuidos a los municipios
-mediante legislación por la Asamblea Legislativa de Puerto Rico para ser asignados a
-proyectos de obras y mejoras permanentes públicas en los municipios, tales como:
-
-(1) Mejoras a escuelas del sistema de educación pública, ya sean del Estado o de los
-municipios.
-(2) Obras y mejoras permanentes en comunidades de escasos recursos económicos.
-(3) Obras y mejoras permanentes en residenciales públicos estatales o municipales.
-(4) Obras y mejoras permanentes en facilidades recreativas y deportivas.
-(5) Obras y mejoras permanentes.
-(6) Obras de rehabilitación o construcción de viviendas para personas de escasos
-recursos económicos, entre los proyectos de obras y mejoras permanentes.
-
-(7) Adquisición y mantenimiento de equipos muebles, materiales escolares para
-escuelas del sistema de educación pública e instituciones sin fines de lucro.
-(8) Se podrá distribuir hasta un máximo de un quince por ciento (15%) de los recursos
-del Fondo de Mejoras Municipales para atender situaciones relacionadas con servicios
-directos y esenciales a la ciudadanía, tales como: servicios dirigidos a atender a la
-población de niños, jóvenes y envejecientes, así como adquisición y mantenimiento de
-equipos muebles, materiales escolares y deportivos y servicios directos ofrecidos
-mediante organizaciones sin fines de lucro o mediante programas para mejorar la
-calidad de la vida de los residentes en comunidades desventajadas.
-
-Sección 6070.50. — Se enmienda el apartado (a) de la Sección 6030.25 a la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea
-como sigue:
-
-“Sección 6030.25.- Asignación de pagos
-
-(a) Regla General. - Cuando un contribuyente hiciere pagos voluntarios al Secretario, y este
-adeudare contribuciones, deficiencias, intereses, recargos o penalidades para uno o varios
-periodos contributivos, el Secretario acreditará dichos pagos a la deuda exigible más
-antiguamente tasada por orden riguroso de vencimiento. Si las cantidades adeudadas para un
-periodo contributivo particular exceden el monto del pago parcial, el Secretario acreditará
-dicho pago parcial contra el principal, el interés, la penalidad, y el recargo (en dicho orden),
-hasta que la cantidad adeudada en dicho periodo sea satisfecha en su totalidad.
-(b) ...
-(c) ...”
-
-Sección 6070.51. — Se enmienda la Sección 6041.11 de la Ley 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 6041.11. —Penalidad Por Dejar de Rendir Ciertas Declaraciones Informativas,
-Planillas y Estados de Reconciliación, Informes de Transacciones, Declaraciones de
-Corredores o Negociantes de Valores.
-
-(a) Las penalidades establecidas en el apartado (b) aplicarán en caso de que se dejare de rendir
-en la fecha prescrita (considerando cualquier prórroga concedida) o que no se rindiere en la
-forma y manera prescrita por el Secretario, incluyendo radicación mediante medios
-electrónicos cuando así fuere requerido:
-
-(1) ...
-...
-(9) la declaración informativa sobre condonaciones de deudas requerida en la Sección
-1063.14,
-(10) la declaración informativa sobre pagos recibidos por Anuncios, Primas de Seguro,
-Servicios de Telecomunicaciones, Acceso a Internet y Televisión por Cable o Satélite
-requerida en la Sección 1063.16, o
-
-(11) cualquier otra declaración informativa requerida por el Subtítulo A de este Código,
-que no esté incluida en los párrafos (1) al (10) de este apartado (a).
-(b) ...
-(1) por cada declaración requerida por las Secciones 1062.01(n)(2), 1062.08, 1062.11,
-1063.01(a), 1063.02, 1063.03, 1063.04, 1063.05(a), 1063.06, 1063.12, 1063.13, 1063.14 y
-1063.16, quinientos (500) dólares;
-(2) ...
-...”
-
-Sección 6070.52. — Se enmienda la Sección 1081.05 de la Ley Núm. 1-2011, según enmendada,
-conocida como “Código de Rentas Internas para un Nuevo Puerto Rico”, para que lea como sigue:
-
-“Sección 1081.05.-Cuenta de Aportación Educativa.
-
-(a) ...
-...
-
-(c) Distribución de Activos de Cuentas de Aportación Educativa. -
-(1) Tributación de pagos o distribuciones de una cuenta de aportación educativa. -
-(A) El tratamiento contributivo de las distribuciones totales o parciales de una cuenta
-de aportación educativa se determinará de conformidad con las disposiciones vigentes
-en la Sección 1081.02(d)(1) de este Subtítulo; disponiéndose que cualquier
-“distribución cualificada” en el caso de Cuentas Mi Futuro no se incluirá como ingreso
-bruto y estará exenta de tributación. Para propósitos de esta Sección, el término
-“distribución cualificada” significa cualquier pago o distribución para sufragar costos
-de estudios universitarios, técnicos o vocacionales, o como capital inicial para su propio
-negocio del beneficiario de la cuenta, según definido mediante reglamento emitido
-conforme a la Sección 2026.01 del Código de Incentivos.
-
-...”
-
-Sección 6070.53. — Se enmienda y se renumera el Artículo 115 como el Artículo 102, de la Ley
-187-2015, según enmendada, conocida como “Ley del Portal Interagencial de Validación para la
-Concesión de Incentivos para el Desarrollo Económico de Puerto Rico”, para que lea como sigue:
-
-“Artículo 102.- Término para el cumplimiento de las Agencias Emisoras-Certificantes
-y las Agencias Receptoras-Otorgantes con los requisitos relacionados a la Certificación de
-Cumplimiento.
-
-No obstante lo dispuesto en esta Ley, toda agencia, dependencia o instrumentalidad del
-Gobierno de Puerto Rico, municipio o corporación pública, que sea considerada como una
-Agencia Emisora-Certificante o una Agencia Receptora-Otorgante, estará relevada de cumplir
-con los Artículos 1 al 99 de esta Ley indefinidamente, en todo aquello que esté relacionado a
-la Certificación de Cumplimiento.”
+Sección 6070.53. — Omitida. [Se enmienda y se renumera el Artículo 115 como el Artículo 102,
+de la Ley 187-2015, según enmendada, conocida como “Ley del Portal Interagencial de Validación
+para la Concesión de Incentivos para el Desarrollo Económico de Puerto Rico”].
 
 [ZONAS DE OPORTUNIDAD DE DESARROLLO ECONÓMICO]
 
@@ -11582,8 +10502,8 @@ Turístico de Puerto Rico de 2010”, la Ley 83-2010, según enmendada, conocida
 de Incentivos de Energía Verde de Puerto Rico”, y bajo la Ley 273-2012, según enmendada,
 conocida como la “Ley Reguladora del Centro Financiero Internacional”, la Ley 399-2004,
 según enmendada, conocida como la “Ley de Aseguradores y Reaseguradores de Seguros
-Internacionales de Puerto Rico” [Nota: Capítulo 61 del Código de Seguros] o cualquier ley sucesora
-o análoga a las anteriormente descritas.
+Internacionales de Puerto Rico” [Nota: Incorporada al Código de Seguros en el Capítulo 61 del Código
+de Seguros] o cualquier ley sucesora o análoga a las anteriormente descritas.
 
 (2) Arrastre de crédito. — Todo crédito por inversión no utilizado en un año contributivo podrá
 ser arrastrado a años contributivos subsiguientes hasta tanto sea utilizado en su totalidad, sujeto
@@ -12509,7 +11429,7 @@ Enjuiciamiento Civil de 1933.
 proyecto que sea objeto de controversia en el caso y en donde esté envuelto un daño sustancial.
 (k) Para propósitos de esta Sección, el término Proyectos Prioritarios en Zonas de Oportunidad
 incluirá proyectos acordados en un Contrato de Alianza de conformidad con la Ley 29-2009, según
-enmendada, conocida como la “Ley para las Alianzas Público Privadas de Puerto Rico”.
+enmendada, conocida como la “Ley para las Alianzas Público-Privadas de Puerto Rico”.
 
 Sección 6070.70. — Supremacía de este Código. — (13 L.P.R.A. § 48599)
 
@@ -12558,157 +11478,168 @@ presentada al amparo de las disposiciones de esta Ley.
 
 Tabla de Contenido
 
-Exposición de Motivos……………………………………………………………………………………
+Página
+
+Exposición de Motivos
 
 SUBTÍTULO A — DISPOSICIONES GENERALES
 
-Sección 1000.01. — Título………………………………………………………………………..
-Sección 1000.02. — Clasificación de las Disposiciones………………………………….............
-Sección 1000.03. — Principios Rectores del Código de Incentivos………………………………
+Sección 1000.01. — Título…………………………………………………………… 10
+Sección 1000.02. — Clasificación de las Disposiciones…………………………….. 10
+Sección 1000.03. — Principios Rectores del Código de Incentivos…………………. 10
 Sección 1000.04. — Carta de Derechos de los Concesionarios y sus Accionistas
 
-(Bill of Rights for Decree Holders) ……………………………………….
-CAPÍTULO 1. — Declaración de Política Pública
+(Bill of Rights for Decree Holders) …………………………… 12
+CAPÍTULO 1. — Declaración de Política Pública ………………………………………… 14
 CAPÍTULO 2. — Definiciones
 
-Sección 1020.01. — Definiciones Generales……………………………………………………….
-Sección 1020.02. — Definiciones Aplicables a Actividades de Individuos………………………..
-Sección 1020.03. — Definiciones Aplicables a Actividades de Exportación de Bienes y Servicios
-Sección 1020.04. — Definiciones Aplicables a Actividades de Finanzas, Inversiones y Seguros
-Sección 1020.05. — Definiciones Aplicables a Actividades de Economía del Visitante…………..
-Sección 1020.06. — Definiciones Aplicables a Actividades de Manufactura………………………
-Sección 1020.07. — Definiciones Aplicables a Actividades de Infraestructura y de Energía Verde
+Sección 1020.01. — Definiciones Generales………………………………………… 15
+Sección 1020.02. — Definiciones Actividades de Individuos………………………. 22
+Sección 1020.03. — Definiciones Actividades de Exportación de Bienes y Servicios 24
+Sección 1020.04. — Definiciones Actividades de Finanzas, Inversiones y Seguros… 26
+Sección 1020.05. — Definiciones Actividades de Economía del Visitante………….. 30
+Sección 1020.06. — Definiciones Aplicables a Actividades de Manufactura………. 37
+Sección 1020.07. — Definiciones Actividades de Infraestructura y de Energía Verde
 
-o Altamente Eficiente…………………………………………………………
-Sección 1020.08. — Definiciones Aplicables a Actividades de Agroindustrias……………………
-Sección 1020.09. — Definiciones Aplicables a Actividades de Industrias Creativas………………
-Sección 1020.10. — Definiciones Aplicables a Actividades de Otras Industrias…………………..
+o Altamente Eficiente…………………………………………. 42
+Sección 1020.08. — Definiciones Aplicables a Actividades de Agroindustrias……. 48
+Sección 1020.09. — Definiciones Aplicables a Actividades de Industrias Creativas. 49
+Sección 1020.10. — Definiciones Aplicables a Actividades de Otras Industrias…… 52
 
 SUBTÍTULO B — INCENTIVOS DE DESARROLLO ECONÓMICO
 
 CAPÍTULO 1. — Incentivos de Aplicación General
-SUBCAPÍTULO A — REGLA GENERAL…………………………………………………..............
-SUBCAPÍTULO B — PEQUEÑAS Y MEDIANAS EMPRESAS (PYMES)………………..............
-SUBCAPÍTULO C — VIEQUES Y CULEBRA………………………………………………………
-SUBCAPÍTULO D — OTROS INCENTIVOS………………………………………………………..
+SUBCAPÍTULO A — REGLA GENERAL……………………………………………… 54
+SUBCAPÍTULO B — PEQUEÑAS Y MEDIANAS EMPRESAS (PYMES)…………… 58
+SUBCAPÍTULO C — VIEQUES Y CULEBRA………………………………………… 59
+SUBCAPÍTULO D — OTROS INCENTIVOS………………………………………….. 59
 
 CAPÍTULO 2. — Individuos
-SUBCAPÍTULO A — ELEGIBILIDAD……………
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………………………
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……………………
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
-SUBCAPÍTULO E — PROGRAMAS PARA JÓVENES, INTERNADOS ESTUDIANTILES
-EMPRESARISMO Y PRIMERAS EXPERIENCIAS DE EMPLEO PARA
-JÓVENES, Y PROGRAMAS PARA PERSONAS DE EDAD AVANZADA..
-SUBCAPÍTULO F — CUENTA MI FUTURO………………………………………………………..
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 61
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 62
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 68
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………….. 70
+SUBCAPÍTULO E — PROGRAMAS PARA JÓVENES, INTERNADOS
+ESTUDIANTILES EMPRESARISMO Y PRIMERAS
+EXPERIENCIAS DE EMPLEO PARA JÓVENES, Y
+PROGRAMAS PARA PERSONAS DE EDAD AVANZADA.. 71
+SUBCAPÍTULO F — CUENTA MI FUTURO…………………………………………. 72
 
 CAPÍTULO 3 — Exportación de Bienes y Servicios
-SUBCAPÍTULO A — ELEGIBILIDAD……………………………………………………………….
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……………………
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 74
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 78
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 84
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………… 84
 
 CAPÍTULO 4. — Finanzas, Inversiones y Seguros
-SUBCAPÍTULO A — ELEGIBILIDAD PARA EXENCIONES………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD PARA EXENCIONES………………………… 86
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………….. 86
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN………. 95
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………… 96
 
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN…………………….
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
 CAPÍTULO 5. — Economía del Visitante
-SUBCAPÍTULO A — ELEGIBILIDAD……………………………………………………………….
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN…………………….
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD…………………………………………………. 102
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS………………………………. 103
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 112
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………….. 113
+
 CAPÍTULO 6. — Manufactura
-SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………………………..
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………………………..
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN…………………….
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 116
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 118
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 136
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………….. 137
+
 CAPÍTULO 7. — Infraestructura y Energía Verde
-SUBCAPÍTULO A — ELEGIBILIDAD……………………………………………………………….
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN…………………….
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 138
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 140
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 152
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………… 157
+
 CAPÍTULO 8. — Agroindustrias
-SUBCAPÍTULO A — ELEGIBILIDAD……………………………………………………………….
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……………………
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………………………
-SUBCAPÍTULO E — DISPOSICIONES GENERALES………………………………………………
+SUBCAPÍTULO A — ELEGIBILIDAD…………………………………………………. 159
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 160
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 163
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………….. 165
+SUBCAPÍTULO E — DISPOSICIONES GENERALES……………………………….. 165
+
 CAPÍTULO 9. — Industrias Creativas (Cine)
-SUBCAPÍTULO A — ELEGIBILIDAD……………………………………………………………….
-SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS…………………………………………….
-SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……………………
-SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………………………..
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 166
+SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 168
+SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 169
+SUBCAPÍTULO D — DISPOSICIONES ESPECIALES……………………………….. 173
+
 CAPÍTULO 10. — Empresarismo
+Sección 2100.01. — Jóvenes Empresarios…………………………………………… 175
+Sección 2100.02. — Apoyo al Pequeño y Mediano Empresario mediante el
+Programa de Renta Preferencial………………………………… 176
+Sección 2100.03. — Programa de Incubadoras de Negocio………………………….. 176
 
-Sección 2100.01. — Jóvenes Empresarios………………………………………………………….
-Sección 2100.02. — Apoyo al Pequeño y Mediano Empresario mediante el Programa de Renta
-
-Preferencial……………………………………………………………………
-Sección 2100.03. — Programa de Incubadoras de Negocio………………………………………..
 CAPÍTULO 11. — Otras Industrias
-Sección 2110.01. — Exenciones a Porteadores Públicos de Servicios de Transporte Aéreo……….
-Sección 2110.02. — Exenciones a Porteadores de Servicios de Transporte Marítimo……………..
-Sección 2110.03. — Incentivo para la Industria de Barcos Cruceros de Puerto Rico………………
+Sección 2110.01. — Exenciones a Porteadores Públicos de Servicios de
+Transporte Aéreo……………………………………………….. 177
+Sección 2110.02. — Exenciones a Porteadores de Servicios de Transporte Marítimo. 178
+Sección 2110.03. — Incentivo para la Industria de Barcos Cruceros de Puerto Rico.. 180
 
 SUBTÍTULO C — ESTIMULOS MONETARIOS (“CASH GRANTS”) Ó CRÉDITOS
 CONTRIBUTIVOS
 
-CAPÍTULO 1 — Créditos Contributivos de la Economía del Visitante
-CAPÍTULO 2. — Créditos Contributivos de Manufactura
-CAPÍTULO 3. — Crédito Contributivo por Inversión en Investigación y Desarrollo
+CAPÍTULO 1 — Créditos Contributivos de la Economía del Visitante ……………….. 187
+
+CAPÍTULO 2. — Créditos Contributivos de Manufactura ……………………………. 189
+
+CAPÍTULO 3. — Crédito Contributivo por Inversión en Investigación y Desarrollo ……. 190
+
 CAPÍTULO 4. — [Reservado]
-CAPÍTULO 5. — Crédito Contributivo para Industrias Creativas
+CAPÍTULO 5. — Crédito Contributivo para Industrias Creativas ……………………….. 192
 
 SUBTÍTULO D — SUBSIDIOS Y OTROS PROGRAMAS
 
-CAPÍTULO 1. — Programa de Subsidio Salarial a los Trabajadores Agrícolas
-Sección 4010.02. — Bono Anual a los Trabajadores Agrícolas
+CAPÍTULO 1. — Programa de Subsidio Salarial a los Trabajadores Agrícolas …………. 194
+Sección 4010.02. — Bono Anual a los Trabajadores Agrícolas ……………………… 195
 
 SUBTÍTULO E — FONDOS PARA LA CONCESIÓN DE BENEFICIOS
 
-CAPÍTULO 1. — Fondos de Desarrollo Económico
+CAPÍTULO 1. — Fondos de Desarrollo Económico ………………………………………… 196
 
 SUBTÍTULO F — DISPOSICIONES ADMINISTRATIVAS
 
 CAPÍTULO 1. — Disposiciones Administrativas de Carácter General
-SUBCAPÍTULO A — OFICINA DE INCENTIVOS PARA NEGOCIOS EN PUERTO RICO…….
+SUBCAPÍTULO A — OFICINA DE INCENTIVOS PARA NEGOCIOS EN PR………. 200
 
-CAPÍTULO 2. — Disposiciones Administrativas Aplicables al Subtítulo B
-CAPÍTULO 3. — Disposiciones Administrativas Aplicables al Subtítulo C
-CAPÍTULO 4. — Disposiciones Administrativas Aplicables al Subtítulo D
-CAPÍTULO 5. — Disposiciones Administrativas Aplicables al Subtítulo E
-CAPÍTULO 6. — Disposiciones Complementarias y Transitorias
-CAPÍTULO 7. — Disposiciones Finales
+CAPÍTULO 2. — Disposiciones Administrativas Aplicables al Subtítulo B ……………… 205
+CAPÍTULO 3. — Disposiciones Administrativas Aplicables al Subtítulo C ……………… 217
+CAPÍTULO 4. — Disposiciones Administrativas Aplicables al Subtítulo D ………………. 218
+CAPÍTULO 5. — Disposiciones Administrativas Aplicables al Subtítulo E ……………… 219
+CAPÍTULO 6. — Disposiciones Complementarias y Transitorias ………………………… 219
+CAPÍTULO 7. — Disposiciones Finales ……………………………………………………… 221
 
 [ZONAS DE OPORTUNIDAD DE DESARROLLO ECONÓMICO]
 
-Sección 6070.54. — Declaración de Política Pública aplicables a las Zonas de Oportunidad……...
-Sección 6070.55. — Definiciones aplicables a las Zonas de Oportunidad. ………………………...
-Sección 6070.56. — Contribución Sobre Ingresos aplicables a las Zonas de Oportunidad………...
-Sección 6070.57. — Contribuciones sobre la Propiedad Mueble e Inmueble aplicables a las Zonas
+Sección 6070.54. — Declaración de Política Pública Zonas de Oportunidad………......... 227
+Sección 6070.55. — Definiciones aplicables a las Zonas de Oportunidad. ……………… 227
+Sección 6070.56. — Contribución Sobre Ingresos aplicables a las Zonas de Oportunidad. 230
+Sección 6070.57. — Contribuciones sobre la Propiedad Mueble e Inmueble aplicables
 
-de Oportunidad………………………………………………………………..
-Sección 6070.58. — Patentes Municipales y otros Impuestos Municipales aplicables a las Zonas
+a las Zonas de Oportunidad……………………………………. 237
+Sección 6070.58. — Patentes Municipales y otros Impuestos Municipales aplicables
 
-de Oportunidad………………………………………………………………..
-Sección 6070.59. — Periodos de Exención Contributiva aplicables a las Zonas de Oportunidad. ...
-Sección 6070.60. — Procedimientos aplicables a las Zonas de Oportunidad. ……………………..
-Sección 6070.61. — Transferencia del negocio exento aplicables a las Zonas de Oportunidad……
-Sección 6070.62. — Revocación Permisiva y Mandatoria aplicables a las Zonas de Oportunidad...
-Sección 6070.63. — Naturaleza de los Decretos, aplicables a las Zonas de Oportunidad. ………...
-Sección 6070.64. — Decisiones Administrativas aplicables a las Zonas de Oportunidad Finalidad.
-Sección 6070.65. — Informes Periódicos al Comité aplicables a las Zonas de Oportunidad………
-Sección 6070.66. — Informes Requeridos a Negocios Exentos y a sus Accionistas o Socios …….
+a las Zonas de Oportunidad…………………………………….. 239
+Sección 6070.59. — Periodos de Exención Contributiva Zonas de Oportunidad. ............ 240
+Sección 6070.60. — Procedimientos aplicables a las Zonas de Oportunidad. ………….. 242
+Sección 6070.61. — Transferencia del negocio exento Zonas de Oportunidad…………. 247
+Sección 6070.62. — Revocación Permisiva y Mandatoria Zonas de Oportunidad........... 248
+Sección 6070.63. — Naturaleza de los Decretos, aplicables a las Zonas de Oportunidad. 249
+Sección 6070.64. — Decisiones Administrativas Zonas de Oportunidad Finalidad……. 249
+Sección 6070.65. — Informes Periódicos al Comité aplicables a las Zonas de Oportunidad 250
+Sección 6070.66. — Informes Requeridos a Negocios Exentos y a sus Accionistas
 
-aplicables a las Zonas de Oportunidad……………………………………….
-Sección 6070.67. — Reglamentos aplicable a las Zonas de Oportunidad. …………………………
-Sección 6070.68. — Aplicación del Código de Rentas Internas de Puerto Rico……………………
-Sección 6070.69. — Proceso Especial para la Evaluación y Concesión de Permisos………………
-Sección 6070.70. — Supremacía de este Código…………………………………………………...
-Sección 6070.71. — Separabilidad…………………………………………………………………
-Sección 6070.72. — Vigencia ………………………………………………………………………
+o Socios aplicables a las Zonas de Oportunidad……………….. 250
+Sección 6070.67. — Reglamentos aplicable a las Zonas de Oportunidad. ………………. 251
+Sección 6070.68. — Aplicación del Código de Rentas Internas de Puerto Rico…………. 252
+Sección 6070.69. — Proceso Especial para la Evaluación y Concesión de Permisos……. 252
+Sección 6070.70. — Supremacía de este Código…………………………………………. 254
+Sección 6070.71. — Separabilidad……………………………………………………….. 254
+Sección 6070.72. — Vigencia …………………………………………………………… 255
 
 Nota: Esta Tabla de Contenido no forma parte del “Código de Incentivos de Puerto Rico”,
 se incluye aquí para la facilidad de los usuarios de este documento.
