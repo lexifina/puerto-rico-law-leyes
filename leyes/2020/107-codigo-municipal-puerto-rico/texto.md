@@ -17,7 +17,9 @@ Ley Núm. 92 de 14 de octubre de 2022
 Ley Núm. 24 de 13 de enero de 2023
 Ley Núm. 77 de 28 de julio de 2023
 Ley Núm. 91 de 8 de agosto de 2023
-Ley Núm. 124 de 6 de noviembre de 2023)
+Ley Núm. 124 de 6 de noviembre de 2023
+Ley Núm. 21 de 16 de enero de 2024
+Ley Núm. 37 de 18 de enero de 2024)
 
 Para crear el Código Municipal de Puerto Rico a los fines de integrar, organizar y actualizar
 las leyes que disponen sobre la organización, administración y funcionamiento de los
@@ -40,9 +42,9 @@ Federales del “Community Development Block Grant Program” (CDBG) entre los
 Municipios de Puerto Rico”; Ley Núm. 222 de 15 de mayo de 1938, según enmendada,
 conocida como “Ley para Autorizar a los Municipios a Adoptar Ordenanzas Relacionadas
 con la Reparación y Eliminación de Viviendas Inadecuadas”; Ley 118-2010, según
+
 enmendada, conocida como “Ley de Incentivos para el Desarrollo Económico y Turístico
 Municipal”; Ley 18-2014, según enmendada, conocida como “Ley del Fondo de
-
 Administración Municipal”; Ley 64-1996, según enmendada, conocida como “Ley de
 Financiamiento Municipal de Puerto Rico de 1996”; Ley Núm. 29 de 30 de junio de 1972,
 según enmendada, conocida como “Ley de la Agencia de Financiamiento Municipal de
@@ -86,8 +88,8 @@ del Gobierno estatal. Sin éstos, se verían afectados los servicios a la poblac
 Municipios Autónomos de 1991, fue una medida de vanguardia que estableció el marco jurídico,
 cambiando la percepción y destacando la importancia del Gobierno municipal en la prestación de
 servicios a la ciudadanía. Para ello, era necesario continuar ampliando las facultades y
-responsabilidades municipales. Dicha Ley, tan reciente como al año de su vigencia, fue enmendada
 
+responsabilidades municipales. Dicha Ley, tan reciente como al año de su vigencia, fue enmendada
 y posteriormente año tras año, se ha continuado transformando para que cumpla con las exigencias
 y necesidades actuales de los municipios y sus habitantes.
 
@@ -136,8 +138,8 @@ El nuevo Código Municipal mantiene la definición de “Municipio Autónomo” 
 Ley 81-1991, según enmendada. Se entiende por “Municipio Autónomo” aquel con “una
 demarcación geográfica con todos sus barrios, que tiene nombre particular y está regida por un
 gobierno local, compuesto de un Poder Legislativo y un Poder Ejecutivo”. Sin embargo, conforme
-a la evolución de los municipios y la ampliación de servicios a sus constituyentes, este poder
 
+a la evolución de los municipios y la ampliación de servicios a sus constituyentes, este poder
 municipal o autonomía debe ser consustancial al reconocimiento de la necesidad de éstos, de
 libertad fiscal y administrativa con el fin de materializar dicha autonomía.
 
@@ -185,8 +187,8 @@ según enmendada, conocida como “Ley de la Corporación de Financiamiento Muni
 Núm. 19 de 12 de mayo de 1977, según enmendada, conocida como “Ley de la Policía Municipal”;
 la Ley 81-2017, conocida como “Ley de Código de Orden Público”; la Ley 70-1992, según
 enmendada, conocida como “Ley para la Reducción y el Reciclaje en Puerto Rico”; la Ley 31-
-2012, conocida como la “Ley para Viabilizar la Restauración de las Comunidades de Puerto Rico”;
 
+2012, conocida como la “Ley para Viabilizar la Restauración de las Comunidades de Puerto Rico”;
 la Ley 94-2013, conocida como "Ley para Traspasar las Carreteras Terciarias del Departamento
 de Transportación y Obras Públicas del Estado Libre Asociado de Puerto Rico a los Municipios”;
 la Ley 120-2001, según enmendada, conocida como “Ley de Municipalización de Instalaciones
@@ -16740,8 +16742,10 @@ especificaciones establecidos por dicha dependencia, y que el equipo solar eléc
 garantizado por cinco (5) años o más.
 (t) La propiedad mueble e inmueble que pertenezca a una entidad bancaria internacional a la cual
 se le haya expedido una licencia bajo la “Ley Reguladora del Centro Bancario Internacional”.
-(u) Propiedades que se construyan o estén en construcción a la vigencia de este Código, y sean
-dedicadas al mercado de alquiler de vivienda, de conformidad a las siguientes normas:
+(u) Propiedades existentes que hayan estado y estén operando bajo el Programa de Rural
+Development antes de la aprobación de esta Ley, se construyan o estén en construcción a la
+vigencia de este Código, y estén o sean dedicadas al mercado de alquiler de vivienda, de
+conformidad a las siguientes normas:
 (1) La exención contributiva no excederá de quince mil (15,000) dólares (ciento cincuenta
 mil (150,000) dólares para los años económicos 2009-10, 2010-11 y 2011-12) de
 valorización por unidad de vivienda, conforme a los criterios para la clasificación y
@@ -16750,18 +16754,18 @@ tasación de la propiedad para fines contributivos según definido en este Códi
 residenciales;
 (3) la exención será concedida de manera ininterrumpida desde el año en que la propiedad
 comience a dedicarse al mercado de alquiler de vivienda y mientras la propiedad se
-mantenga en el mercado de alquiler de vivienda bajo el Plan II de las Secs. 515 o 521 de
-USDA Rural Development y opere a base de ganancias limitadas; y
-(4) el Secretario de la Vivienda del Gobierno de Puerto Rico emita una Certificación de
-Cumplimiento sobre el interés social de la vivienda bajo el programa 515 o 521 de la USDA
-Rural Development, una vez reciba documentación al efecto de dicha agencia federal. Solo
-se expedirá la exención contributiva aquí dispuesta si se presenta la debida Certificación
-de Cumplimiento vigente.
+mantenga en el mercado de alquiler de vivienda bajo el Plan II de las Secciones 515 o 521
+de USDA Rural Development, o las secciones sucesoras y opere a base de ganancias
+limitadas y (4) el Secretario de la Vivienda del Gobierno de Puerto Rico emita una
+Certificación de Cumplimiento sobre el interés social de la vivienda bajo el programa 515
+o 521 de la USDA Rural Development, una vez reciba documentación al efecto de dicha
+agencia federal. Solo se expedirá la exención contributiva aquí dispuesta si se presenta la
+debida Certificación de Cumplimiento vigente.
 (v) Toda autorización o licencia que otorgue el Negociado de Transporte y Otros Servicios
 Públicos a persona natural, como porteador público, siempre y cuando sea dicha persona la que
+
 utilice la licencia o autorización concedida y que la misma constituya su instrumento de trabajo.
 No se permitirá a una persona natural disfrutar de más de una exención bajo este inciso.
-
 (w) La propiedad mueble intangible que incluye la plusvalía, derechos de privilegios, marcas de
 fábrica, concesiones, franquicias, valor de los contratos, derechos de multipropiedad o clubes
 vacacionales creados según las disposiciones de la Ley 204-2016, conocida como “Ley de
@@ -16803,9 +16807,9 @@ debidamente acreditada conforme al Foreign Trade Zone Act de 1934, según enmend
 U.S.C. 81C(a)).
 (cc) El sesenta por ciento (60%) del valor de tasación de toda propiedad inmueble, ya sea de
 titularidad privada, que ubique dentro de una Zona a Subzona de Comercio Exterior de Puerto
+
 Rico debidamente acreditada conforme al Foreign Trade Zone Act de 1934, según enmendada, (19
 U.S.C. 81C(a)).
-
 (dd) La propiedad del Fideicomiso para Ciencia, Tecnología e Investigación de Puerto Rico
 establecido mediante escritura pública por el Secretario del Departamento de Desarrollo
 Económico y Comercio y el Presidente de la Universidad de Puerto Rico como fideicomitentes.
@@ -16846,13 +16850,38 @@ Ejecutivo del CRIM entendiese que requiere información adicional para validar l
 aparecen en la Certificación de Cumplimiento podrá solicitar dicha información al solicitante, y
 hasta tanto no satisfecha, a su juicio, no vendrá obligado a validar y otorgar el incentivo o beneficio
 contributivo solicitado.
+(gg) Por la presente quedan exonerados del pago de la contribución impuesta por los Artículos
+7.025 y 7.026 de este Código o las disposiciones sucesoras, toda propiedad inmueble existente o
+de nueva construcción, así como propiedades que sean objeto de rehabilitación substancial o que
+se conviertan en proyectos de vivienda que operen las mismas, bajo las disposiciones de la Sección
+
+8 de la Ley Pública 93-383, conocida como “Ley Nacional de Hogares de 1974” (42 U.S.C. §
+1437f), extendiéndose dicha exoneración a los años contributivos 1992 y siguientes, incluyendo
+toda adquisición de proyectos de vivienda a bajo costo hecha a partir de dicho año 1992, y
+sucesivamente; desde el comienzo de sus operaciones y mientras se mantengan operando, bajo las
+referidas disposiciones, con el propósito de proveer viviendas de alquiler con subsidio a la renta a
+las familias de ingresos bajos o moderados. Dicha exención se concederá bajo los parámetros y
+requisitos dispuestos en esta ley.
+(hh) La propiedad inmueble que pertenezca al Departamento de la Vivienda, y ha sido utilizada
+con el fin de otorgarle el título de propiedad, usufructos, entre otros, a los ciudadanos participantes
+y beneficiarios de los programas que administra la Secretaria de Gerencia y Desarrollo de
+Proyectos de Viviendas, o la entidad que el Departamento designe a cumplir tales fines y el
+ciudadano beneficiario de este programa, que recibe un título de propiedad, quedará exento de
+pagar las contribuciones que dicha propiedad adeude al Centro de Recaudaciones de Ingresos
+Municipales. El Centro de Recaudaciones de Ingresos Municipales (CRIM), vendrá obligado a
+entregarle al Departamento de la Vivienda, una certificación en la cual libra de todo gravamen las
+propiedades descritas en el párrafo anterior. De igual manera el CRIM vendrá obligado a tomar
+toda medida administrativa para cumplir con lo anterior dispuesto. Una vez ocurra el cambio de
+título de propiedad, entre el Departamento de la Vivienda y el ciudadano; el nuevo titular vendrá
+obligado a cumplir con las disposiciones de pago del CRIM correspondientes.
+
+[Enmiendas: Ley 37-2024]
 
 Artículo 7.093 — Edificios en Construcción; Equipo y Maquinaria para Instalarse o
 Utilizarse—Exención de Contribuciones sobre la Propiedad (21 L.P.R.A. § 8050)
 
 A partir del primero (1°) de julio de 1991, estará exento de la imposición y pago de toda
 contribución sobre la propiedad, todo edificio que estuviere en construcción en dicha fecha o que
-
 se empezare a construir después de la misma. También estará cubierto por esta exención todo el
 equipo, materiales y maquinaria que se adquiera para instalarse o utilizarse y se instale o se utilice
 en un edificio o parte en el solar y parte en tal edificio, o exclusivamente en un solar, pero esta
@@ -16956,6 +16985,7 @@ Año (21 L.P.R.A. § 8061)
 Con el fin de estimular el mejoramiento de su calidad, por la presente se exime del pago de
 toda contribución sobre la propiedad en todos los años fiscales siguientes al primero en que hayan
 sido depositados para envejecer, aquellos productos reconocidos por el Secretario de Hacienda que
+
 el envejecimiento mejora su calidad, su conformidad con las disposiciones de la Ley Núm. 53 de
 5 de mayo de 1945, según enmendada (13 L.P.R.A. secs. 564 et seq.).
 
@@ -16988,7 +17018,6 @@ exención contributiva dentro de los sesenta (60) días siguientes a la fecha en
 Planificación le notifique, según se dispone en este Artículo, que su propiedad ha quedado afectada
 por un proyecto de viviendas, de eliminación de arrabales o de renovación urbana, o dentro de los
 treinta (30) días siguientes a la fecha de la notificación de la imposición contributiva sobre la
-
 propiedad afectada, cuál de las dos (2) situaciones ocurra primero. En los casos en que el
 contribuyente radicare su solicitud fuera de los términos arriba indicados el CRIM le concederá
 tales beneficios prospectivamente, comenzando con el año de imposición corriente si radica la
@@ -17034,7 +17063,6 @@ Artículo 7.111 — Comienzo y Duración (21 L.P.R.A. § 8068)
 La exención concedida por los Artículos 7.105 al 7.111 de este Capítulo será efectiva
 comenzando el primero (1°) de enero del año en que la propiedad quedó total o parcialmente
 afectada según lo dispuesto en Artículo 7.105 de este Capítulo si la fecha de tal afectación ocurre
-
 antes del primero (1°) de julio de cualquier año, y durante todo el tiempo en que se mantenga en
 tales condiciones.
 
@@ -17045,6 +17073,7 @@ Por esta parte y previo al trámite que más adelante se dispone, quedan exentas
 contribución aquellas propiedades total o parcialmente afectadas por los Planos o Mapas Oficiales
 de Carreteras y Calles aprobados por la Junta de Planificación de Puerto Rico, así como aquellas
 total o parcialmente afectadas por las recomendaciones incluidas por la Junta de Planificación en
+
 el Plan de Desarrollo Integral de Puerto Rico, el Programa de Inversiones de Cuatro Años o los
 Planes de Usos de Terrenos que establecen la Ley Núm. 75 de 24 de junio de 1975, según
 enmendada, conocida como “Ley Orgánica de la Junta de Planificación de Puerto Rico”.
@@ -17080,7 +17109,6 @@ En todos los casos de solares y fincas de mayor cabida que solamente sean afecta
 parcialmente por proyectos gubernamentales y en los que el remanente del terreno puede continuar
 usándose o destinarse al uso permitido por la Junta de Planificación de Puerto Rico, la exención
 contributiva que proveen los Artículos 7.112 al 7.119 de este Capítulo se limitará exclusivamente
-
 a la tasación de la parte de la propiedad afectada, durante todo el tiempo en que se mantenga en
 las condiciones que motivaron la exención.
 
@@ -17092,6 +17120,7 @@ produciendo rentas, quedarán exentos de toda contribución sobre la propiedad e
 ciento (50%) del valor de tasación para fines contributivos sobre el solar y la edificación, mientras
 dure la imposibilidad legal de construir que motiva la exención. Excepto por las estructuras
 multipisos de nueva construcción dedicadas exclusivamente al negocio de estacionamiento de
+
 vehículos, las propiedades que produzcan rentas por estar utilizándose como solares para la venta
 de vehículos de motor nuevos o usados o como áreas de estacionamiento de vehículos, no serán
 elegibles para los beneficios de la exención aquí propuesta.
@@ -17181,6 +17210,7 @@ Igualmente se reducirá en el setenta y cinco por ciento (75%) de su cuantía la
 sobre la propiedad correspondiente al año económico 1992-93 y a cualquier año económico
 siguiente impuesta sobre cualquier propiedad poseída por cualquier organización debidamente
 legalizada bajo las leyes de Puerto Rico sin fines pecuniarios para alquilar a cualquier persona
+
 desplazada como resultado del desarrollo de cualquier proyecto de renovación urbana o de
 viviendas o cualquier acción gubernamental siempre que la propiedad sea utilizada y los cánones
 de arrendamiento fijados de acuerdo con las reglas y reglamentos promulgados por la
@@ -17207,7 +17237,6 @@ primero de julio de cualquier año, y con sujeción a las condiciones que más a
 b. La contribución cuyo pago se exime por este Artículo será únicamente la correspondiente al
 año fiscal que comienza el primero de julio con posterioridad a la compra voluntaria o
 expropiación forzosa.
-
 c. Nada de lo aquí dispuesto se entenderá como limitación al derecho del CRIM de cobrar
 cualquier contribución adeudada sobre la propiedad vendida o expropiada devengada con
 anterioridad a la exención que se concede por este Artículo.
@@ -17253,7 +17282,6 @@ y la facultad de imponer contribuciones del Gobierno de Puerto Rico o cualquier 
 el pago del principal o de los intereses sobre cualesquiera bonos o pagarés del Gobierno de Puerto
 Rico o de cualquier municipio, ni menoscaba la garantía de compromisos de tal naturaleza hechos
 de aquí en adelante de acuerdo con la ley. Si en cualquier año fiscal la Asamblea Legislativa
-
 descontinuase la asignación provista en el Artículo 7.128 de este Capítulo, la exoneración
 concedida por los Artículos 7.124 al 7.130 de este Capítulo del pago de contribuciones sobre la
 propiedad impuestas por el Gobierno y los municipios, según sea el caso, quedará suspendida por
@@ -17383,7 +17411,6 @@ planilla de contribución sobre la propiedad mueble será acompañada de:
 
 (1) Información suplementaria, subyacente a los estados financieros y otros récords
 utilizados para preparar los estados financieros y sometida a los procedimientos de
-
 auditoría aplicados en la auditoría de los estados financieros realizada por un contador
 público autorizado con licencia vigente en Puerto Rico en la cual se establezca lo siguiente:
 
@@ -17405,6 +17432,7 @@ año calendario; y contributivo de ser diferente al año calendario.
 (2) La información suplementaria será presentada únicamente en el formulario de
 recopilación de datos Data Collection Form del Departamento de Hacienda. No obstante,
 el Departamento de Hacienda deberá proveer acceso al CRIM y a los municipios a toda la
+
 información suplementaria. A tales fines, deberá garantizarle al CRIM y a cada municipio
 acceso mediante mecanismos electrónicos.
 (3) El requisito de este apartado (c) será satisfecho si el negocio, a su opción, presenta en
@@ -17450,6 +17478,7 @@ Exceso; Planilla de Oficio (21 L.P.R.A. § 8094)
 (a) Fecha para rendir la planilla o la prórroga y para el pago de contribuciones — La planilla o
 la prórroga de contribución sobre la propiedad mueble deberá rendirse al CRIM en o antes del 15
 de mayo de cada año. La misma será presentada por métodos electrónicos. Los contribuyentes
+
 tendrán derecho a un cinco por ciento (5%) de descuento de la contribución autodeterminada
 cuando cumplan con la obligación de pagar la contribución estimada del año corriente.
 (b) Prórroga automática — Se concederá a los contribuyentes prórroga automática para rendir las
@@ -17476,7 +17505,6 @@ obtener. Cualquier planilla así hecha y suscrita por el CRIM o cualquier funcio
 en quien éste delegue, será correcta prima facie y suficiente para todos los efectos legales.
 (f) Obligación de pagar la contribución estimada — Todo contribuyente sujeto al pago de
 contribución sobre la propiedad mueble deberá, en la fecha dispuesta en el inciso (h) de este
-
 Artículo, pagar una contribución estimada para el año contributivo. El pago se realizará por medios
 electrónicos, conforme al procedimiento que establezca el CRIM.
 (g) Cómputo de la contribución estimada e información requerida — El cómputo de la
@@ -17496,6 +17524,7 @@ será pagada en cuatro (4) plazos iguales. El segundo plazo será pagado en o an
 decimoquinto día del mes de noviembre, el tercer plazo será pagado en o antes del
 decimoquinto día del mes de febrero y el cuarto plazo será pagado en o antes del
 decimoquinto día del mes de mayo. Cuando la fecha de vencimiento para realizar
+
 cualquiera de los cuatro (4) plazos de la contribución estimada sobre la propiedad mueble
 sea sábado, domingo o día feriado, la fecha de vencimiento será el día hábil inmediatamente
 siguiente.
@@ -17523,7 +17552,6 @@ o disminución, en la contribución estimada por razón de tal cambio en el esti
 (i) Omisión por corporaciones de pagar la contribución estimada — En caso de que se dejare de
 pagar un plazo de la contribución estimada dentro del término prescrito o se realizare un pago
 incompleto de un plazo de la contribución estimada, se adicionará a la contribución el diez por
-
 ciento (10%) del monto no pagado de tal plazo. Para estos fines, la contribución estimada será el
 noventa por ciento (90%) de la contribución de dicho año contributivo o el total de la contribución
 determinada, según surge de la planilla de contribución sobre la propiedad mueble radicada para
@@ -17542,6 +17570,7 @@ dirección electrónica que consta en el expediente del contribuyente, conforme 
 que establezca. El contribuyente podrá dentro de los treinta (30) días siguientes a la fecha de
 depósito de la notificación o del recibo de la notificación electrónica, solicitar del CRIM, por
 escrito, reconsideración de dicha deficiencia y vista administrativa sobre la misma. Si el
+
 contribuyente no solicitare reconsideración en la forma y dentro del término aquí dispuesto, o si
 habiéndola solicitado se confirmare en todo o en parte la deficiencia notificada, el CRIM notificará,
 cualquiera que sea el caso, su determinación final al contribuyente por correo certificado o a la
@@ -17569,7 +17598,6 @@ a su aprobación.
 (d) Si el contribuyente no presentare demanda ante el Tribunal de Primera Instancia contra una
 determinación final de deficiencia, será tasada y deberá pagarse mediante notificación y
 requerimiento del CRIM o su representante.
-
 (e) En los casos en que el contribuyente presentare demanda ante el Tribunal de Primera Instancia
 contra una determinación final de deficiencia notificándole en la forma provista en este Artículo
 las sentencias finales del Tribunal de Primera Instancia dictadas en los méritos de la deficiencia,
@@ -17587,6 +17615,7 @@ determinación final a que se refiere este Artículo haya sido enviada por corre
 dirección electrónica que consta en el expediente del contribuyente, ni hasta la expiración del
 término concedido por este Capítulo al contribuyente para recurrir ante el Tribunal contra dicha
 determinación final, y si hubiere recurrido ante el Tribunal de Primera Instancia contra dicha
+
 determinación final, y si se hubiere recurrido ante el Tribunal de Primera Instancia, hasta que la
 sentencia del tribunal sea firme.
 (g) El contribuyente tendrá en cualquier momento el derecho, mediante notificación por escrito
@@ -17614,7 +17643,6 @@ a reintegrarle, con cargo a cualesquiera de sus fondos disponibles, la cantidad 
 conformidad con la sentencia del Tribunal, más los intereses anuales dispuestos por ley sobre el
 monto a reintegrarse computados desde la fecha del pago. Si el CRIM apelare de la sentencia del
 Tribunal de Primera Instancia determinando que no existe deficiencia en todo o en parte, o si
-
 habiendo apelado el contribuyente, éste no hubiere pagado la totalidad de la contribución, en
 cualquiera de dichos casos en que la sentencia final, firme e inapelable, fuere favorable al CRIM,
 la deficiencia determinada en apelación, o la parte de la misma no pagada, será tasada y deberá
@@ -17632,6 +17660,7 @@ no puede pagar la deficiencia, o que solo puede pagar parte de la misma, y que l
 envuelve una cuestión sustancial, ordenará en lugar del pago total, según sea el caso, (1) que la
 apelación siga su curso bajo la fianza prestada para acudir al Tribunal de Primera Instancia si ésta
 fuere suficiente para responder de la deficiencia que en definitiva se determine y de sus intereses;
+
 o (2) que el contribuyente preste una nueva fianza, a satisfacción del Tribunal, en cantidad
 suficiente para responder de la deficiencia y de sus intereses por un período razonable; o (3) que
 el contribuyente pague parte de la deficiencia y la parte no pagada se afiance en cualquiera de las
@@ -17676,6 +17705,7 @@ la planilla adeudara una contribución en exceso de aquella declarada en la plan
 hecho o se hará una tasación de la contribución a base de lo que debió haber sido el monto correcto
 de la contribución a no ser por el error matemático, tal notificación no será considerada, para los
 fines de este Capítulo como una notificación de deficiencia, y el contribuyente no tendrá derecho
+
 a radicar recurso ante el Tribunal de Primera Instancia contra dicha notificación, ni dicha tasación
 o el cobro estarán prohibidos por las disposiciones antes mencionadas. No obstante, el
 contribuyente podrá solicitar la revisión de dicho error matemático a través del proceso de revisión
@@ -17721,6 +17751,7 @@ ordene el cumplimiento de tal citación o requerimiento. El Tribunal de Primera 
 Rico tendrá jurisdicción exclusiva para dictar órdenes exigiendo el cumplimiento de cualquier
 citación o requerimiento expedido por el CRIM o sus agentes de acuerdo con la Ley y para exigir
 la presentación de cualquier evidencia, documental o de otra índole que el CRIM o sus agentes
+
 hayan requerido previamente. El incumplimiento de tales órdenes será constitutivo de desacato al
 Tribunal.
 (b) Ninguna persona natural o jurídica podrá negarse a cumplir una citación o requerimiento del
@@ -17809,6 +17840,7 @@ muebles que, aunque están localizados en Puerto Rico, no se puede identificar e
 están localizados, y que sean propiedad de una persona que opere o provea cualquier servicio de
 telecomunicación en Puerto Rico, serán tasados con cargo a sus dueños y el valor de tasación será
 distribuido entre los municipios de acuerdo a la forma que se dispone más adelante. Dicha regla
+
 de distribución no será aplicable a los bienes muebles que sean propiedad de una persona que opere
 o provea solamente servicios telefónicos de larga distancia intraestatal e interestatal en Puerto
 Rico.
@@ -17834,7 +17866,6 @@ mueble de dichas corporaciones que ha de someterse a contribución.
 
 En el caso de los bancos o instituciones financieras con capital en acciones incorporadas bajo
 las leyes de Puerto Rico, la contribución sobre propiedad mueble se impondrá sobre la suma del
-
 valor en el mercado de los bienes y propiedad mueble pertenecientes a dichas instituciones. La
 propiedad mueble de las instituciones bancarias que consista de cuentas de caja será tasada a base
 del balance promedio mensual que cada cuenta refleje en los libros de contabilidad de la institución
@@ -17858,6 +17889,7 @@ instrumentos, el equipo de reparación de automóviles y cualesquiera otros bien
 relacionados con el servicio de telecomunicación personal de radiolocalizadores o bípers que,
 aunque estén localizados en Puerto Rico, no se pueda identificar el municipio donde están
 localizadas, y que sean propiedad de una persona que opere o provea cualquier servicio de
+
 telecomunicación personal de radiolocalizadores o bípers en Puerto Rico, se distribuirán entre los
 municipios en la misma proporción que, a dicha fecha, (a) la suma del número de frecuencias de
 telecomunicación personal de radiolocalizadores o bípers que dicha persona tiene instaladas en
@@ -17881,7 +17913,6 @@ emitidos, su valor en el mercado y los nombres y residencias respectivas de los 
 bonos; el excedente y ganancias no divididas; todo interés, acción o participación en cualquier
 buque o embarcación, ya esté dicho buque o embarcación en puerto o fuera de él; la ganancia bruta
 y la neta durante el último año comercial; la suma total de depósitos (en caso de que se reciban en
-
 depósito dinero u otros objetos de valor); todo el dinero, y la naturaleza y valor de todas las
 franquicias y concesiones de que sean dueñas o que tengan y posean dichas instituciones,
 corporaciones o compañías. El referido presidente, director u otra persona al frente, al tiempo de
@@ -17903,6 +17934,7 @@ ellas empleada en la transacción de negocios en Puerto Rico; pero la cantidad d
 será, en ningún caso, menor que el valor de la propiedad inmueble y mueble ubicada en Puerto
 Rico perteneciente a tal corporación o compañía, incluyendo en la propiedad mueble todas las
 franquicias o concesiones otorgadas a dicha corporación o compañía con arreglo a las leyes de
+
 Puerto Rico. Todas las obligaciones impuestas a las instituciones, corporaciones o compañías,
 incorporadas con arreglo a las leyes de Puerto Rico, o señaladas a sus oficiales, respecto a llenar y
 devolver planillas, bajo declaración jurada o en otra forma, deberán igualmente comprender a las
@@ -17929,7 +17961,6 @@ Artículo 7.153 — Pago de Contribuciones Sobre Acciones de Capital (21 L.P.R.A
 Las contribuciones estatales y municipales impuestas sobre acciones, capital y propiedad de
 instituciones, corporaciones, y compañías comprendidas dentro de las prescripciones de este
 Código y sobre acciones de bancos establecidos en Puerto Rico, serán pagadas en las oficinas del
-
 CRIM o de sus representantes autorizados, quien depositará de acuerdo con la ley, la parte
 correspondiente de dichas contribuciones vencidas, en fideicomiso, para la distribución
 correspondiente al Gobierno de Puerto Rico y a los municipios. Las citadas instituciones,
@@ -17951,6 +17982,7 @@ contribuciones correspondientes a cualquier año, procederá a tasar inmediatame
 contribuciones o deficiencias y a notificar y requerir el cobro de las mismas, junto con todos los
 intereses, penalidades, cantidades adicionales y adiciones a la contribución provistos por este
 Código, no obstante a lo dispuesto en este Capítulo.
+
 (b) Fianza para suspender el cobro — Cuando una contribución o deficiencia fuere tasada de
 acuerdo con el inciso (a) de este Artículo, el contribuyente podrá, dentro de los diez (10) días
 después de la notificación y requerimiento del CRIM, para el pago de la misma, obtener la
@@ -17974,7 +18006,6 @@ el Tribunal de Primera Instancia contra la determinación final del CRIM, sobre 
 tasada bajo el inciso (a) de este Artículo, entonces, tan pronto el monto que debió tasarse sea
 determinado por sentencia firme de dicho tribunal, cualquier monto no pagado cuyo cobro hubiera
 quedado suspendido por la fianza será cobrado mediante notificación y requerimiento del CRIM,
-
 y cualquier remanente de la tasación será cancelado. Si el monto ya cobrado excediere la cantidad
 determinada como la que debió tasarse, tal exceso será acreditado o reintegrado al contribuyente,
 según se provee en este Código, sin que se tenga que radicar reclamación por dicho exceso.
@@ -17996,6 +18027,7 @@ Artículo 7.155 — Antes de Notificarse la Deficiencia (21 L.P.R.A. § 8112)
 Si una tasación en peligro fuere hecha antes de haberse notificado al contribuyente, bajo un
 proceso de deficiencia regular, alguna determinación con respecto a la deficiencia regular, el
 CRIM deberá, dentro de los treinta (30) días siguientes a la fecha de su tasación, notificar al
+
 contribuyente dicha deficiencia de conformidad con, y sujeto a, las disposiciones del Artículo
 7.138 de este Capítulo sobre las deficiencias regulares.
 
@@ -18020,7 +18052,6 @@ adicionales, ni el hecho de que se ha radicado o no un recurso ante el Tribunal 
 con relación a la deficiencia notificada. El CRIM o su representante podrá en cualquier momento
 antes de emitirse la decisión de dicho Tribunal, reducir tal tasación o cualquier parte no pagada de
 la misma hasta el límite en que él considere que la tasación es excesiva en cuanto a su monto. El
-
 CRIM notificará al Tribunal de Primera Instancia de la cantidad de tal tasación, o reducción, si el
 recurso se radicare ante dicho Tribunal antes de hacerse la tasación o es posteriormente radicado
 y el Tribunal tendrá jurisdicción para redeterminar el monto total de la deficiencia y de todas las
@@ -18043,6 +18074,7 @@ que si se cobrara a las corporaciones de cuya propiedad o negocio ellos tienen c
 
 (1) El término de prescripción para cobrar las deudas cubiertas por una petición de quiebra
 o sindicatura será suspendido por el período comprendido desde la fecha de la radicación
+
 de la quiebra, o del comienzo de la sindicatura, hasta después de la fecha de descargo y el
 cierre del caso de quiebra, lo que ocurra con posterioridad.
 (2) De igual forma, la radicación de una petición de quiebra extenderá el término de
@@ -18066,7 +18098,6 @@ CRIM interrumpirán el período para tasar deficiencias hasta tanto la controver
 sea resuelta.
 (d) Deficiencias — Toda deficiencia producto de una investigación del CRIM, que haya sido
 notificada como final al contribuyente dentro de los trescientos sesenta y cinco (365) días previos
-
 a la radicación de una petición de quiebra, o después de que el caso de quiebra haya sido radicado,
 se considerará incurrida y exigible en el año contributivo de la fecha de la notificación. De esta
 forma será reclamada y cobrada dentro del caso de quiebra.
@@ -18075,7 +18106,6 @@ cantidades adicionales o adiciones a la contribución serán presentadas ante el
 según disponga el Código de Quiebra, o el que atienda el proceso de sindicatura, no obstante la
 pendencia de procedimientos ante el Tribunal de Primera Instancia sobre la deficiencia tasada.
 (f) Reclamaciones no pagadas —
-
 (1) Después del descargo del contribuyente y cierre del procedimiento de quiebra o
 sindicatura, el CRIM podrá requerir el pago de cualquier parte de la reclamación
 confirmada por el tribunal, aceptada por el contribuyente e incluida como parte del plan
@@ -18088,6 +18118,7 @@ mayor, contados a partir del término dispuesto en el inciso (b) de esta secció
 (3) En aquellos casos en que exista una novación de la deuda con el CRIM como
 consecuencia de un plan de reorganización, éste podrá presentar procedimiento por la vía
 de apremio o mediante procedimiento en corte sin previa notificación y requerimiento.
+
 (4) Prórrogas para el pago de dichas contribuciones podrán ser concedidas por el CRIM
 cuando se demostrare a su satisfacción que el pago de las mismas en fecha prescrita para
 ello resultará en contratiempo indebido para el contribuyente. La prórroga para el pago de
@@ -18112,7 +18143,6 @@ El CRIM tendrá un término de cuatro (4) años para realizar la revisión de la
 contribución sobre la propiedad mueble, la valoración de las propiedades, el cómputo de la
 contribución hecha por el contribuyente y determinar la contribución correcta a pagarse, contados
 desde la fecha en que el contribuyente hubiere rendido su planilla, y ningún procedimiento para el
-
 cobro de dichas contribuciones tasadas por deficiencia, será comenzado después de la expiración
 de dicho período. Disponiéndose, que para fines de este Artículo una planilla rendida antes del
 último día prescrito por este Código para rendir la misma, se considerará como rendida en dicho
@@ -18132,6 +18162,7 @@ Capítulo para la revisión de la planilla de contribución sobre la propiedad m
 de las propiedades, el cómputo de la contribución hecha por el contribuyente, y para el cobro de
 dicha contribución, el CRIM y el contribuyente, hubieren acordado por escrito tasar la propiedad
 mueble y la contribución después de dicho periodo, la contribución podrá ser tasada en cualquier
+
 momento antes de que expire el período que se acuerde. El período así acordado podrá prorrogarse
 por acuerdos escritos sucesivos hechos antes de la expiración del período previamente acordado.
 
@@ -18158,7 +18189,6 @@ contribución no pagada los siguientes intereses, recargos y adiciones a la cont
 
 (1) Regla general — Cuando la cantidad determinada por el contribuyente como la
 contribución impuesta por esta parte, o cualquier parte de ésta no se pagare en o antes de
-
 la fecha prescrita para su pago, se cobrarán como parte de la contribución, intereses sobre
 la cantidad no pagada al tipo de diez por ciento (10%) anual desde la fecha prescrita para
 el pago hasta que la contribución sea satisfecha.
@@ -18178,6 +18208,7 @@ en que la deficiencia sea tasada. En el caso de una renuncia a las restricciones
 tasación y cobro de la deficiencia bajo este Capítulo, dichos intereses serán tasados,
 pagados y cobrados hasta el trigésimo día siguiente a la fecha de la radicación de dicha
 renuncia o hasta el día en que la deficiencia fuere tasada, cualesquiera de ellas que sea
+
 anterior. Si cualquier parte de la deficiencia tasada no ha de ser cobrada por razón de un
 pago anterior de la contribución se hará el debido ajuste con respecto a los intereses sobre
 dicha parte.
@@ -18203,7 +18234,6 @@ contribución y se cumpla con los términos de la misma.
 dentro del término prescrito por este Capítulo, a menos que se demostrare a satisfacción del CRIM
 que tal omisión se debió a causa razonable fuera del control del contribuyente y no a descuido
 voluntario del contribuyente, se adicionará a la contribución las siguientes partidas:
-
 (1) Cinco por ciento (5%) sobre el monto no pagado si la omisión es por no más de treinta
 (30) días; y
 (2) Cinco por ciento (5%) adicional sobre el monto no pagado por cada período o fracción
@@ -18221,6 +18251,7 @@ negligencia o a menosprecio intencional de las reglas y reglamentos, pero sin la
 defraudar, el diez por ciento (10%) del monto total de la misma (en adición a dicha deficiencia)
 será tasado, cobrado y pagado en la misma forma que si fuera una deficiencia junto con los
 intereses correspondientes.
+
 (f) Penalidad por fraude — Si la omisión de radicar la planilla, o la radicación de una falsa o
 fraudulenta se debiera a fraude, con la intención de evadir la contribución, se adicionará al monto
 de la deficiencia que tase el CRIM el cien por ciento (100%) de dicho monto.
@@ -18248,7 +18279,6 @@ de Representantes, según fuere el caso.
 (e) A solicitud de los tesoreros municipales el CRIM le suministrará a estos aquella información
 de las planillas rendidas bajo este libro, que sea necesaria para determinar la patente aplicable a un
 comerciante.
-
 (f) Siempre que una planilla estuviere sujeta a la inspección de cualquier persona se expedirá, a
 solicitud, copia certificada de la misma a dicha persona bajo las reglas y reglamentos prescritos
 por la Junta de Gobierno del CRIM, quien fijará un derecho razonable por suministrar dicha copia.
@@ -18267,6 +18297,7 @@ o su representante autorizado divulgue o dé a conocer información o datos expu
 en las planillas de contribución sobre propiedad mueble, en perjuicio de los mejores intereses del
 contribuyente o que suministre cualquier planilla o copia de la misma, así como cualquier
 información que suministre el Secretario de Hacienda o cualquiera otra agencia o instrumentalidad
+
 del Gobierno de Puerto Rico, según provee este capítulo, libro, conteniendo resumen o detalles de
 dichas planillas, sin estar autorizado por el CRIM, excepto según se provee en este Capítulo. Será
 ilegal que cualquier persona imprima o publique en forma alguna, no provista por ley, planilla o
@@ -18315,6 +18346,7 @@ Artículo 7.165 — Juramentos, Declaraciones y Pagos (21 L.P.R.A. § 8122)
 (a) Funcionarios y empleados del CRIM — Todo funcionario, empleado o representante del CRIM
 a quien se le hayan asignado funciones en relación con las disposiciones de este Código queda
 autorizado para tomar juramentos y declaraciones sobre cualquier fase del mismo, o en cualquier
+
 otro caso en que por autoridad de ley o de reglamento promulgados bajo autoridad de ley, se le
 autorice a tomar dichos juramentos y declaraciones.
 (b) Otras personas — Cualquier juramento o afirmación exigido o autorizado por este Capítulo o
@@ -18339,7 +18371,6 @@ penalidades, cantidades adicionales y adiciones a dichas contribuciones, constit
 preferente a favor del CRIM sobre todos los bienes muebles e inmuebles y derechos reales del
 contribuyente a partir de la fecha en que se requiera su pago por el CRIM o representante
 autorizado y continuará en vigor hasta que el monto adeudado sea totalmente satisfecho; siempre
-
 y cuando le requerimiento de pago se haya realizado dentro del término prescriptivo
 correspondiente.
 (b) Para que el gravamen por contribuciones adeudadas sobre la propiedad mueble, pueda
@@ -18360,6 +18391,7 @@ suministrar información, datos o particularidades, para los fines de la tasaci�
 de cualquier contribución sobre propiedad mueble por ley que voluntariamente dejare de rendir
 dicha planilla, de conservar dichas constancias, o de suministrar dicha información, datos o
 particularidades, impuestas por este Capítulo dentro del término o términos fijado por ley o por
+
 reglamentos, además de otras penalidades provistas por ley, incurrirá en delito menos grave y
 convicta que fuere será sancionado con multa de quinientos (500) dólares o pena de reclusión de
 seis (6) meses, o ambas penas a discreción del tribunal.
@@ -18384,7 +18416,6 @@ Juramento o Afirmación (21 L.P.R.A. § 8127)
 declaración u otro documento que contuviere, o estuviere autenticado mediante una declaración
 escrita al efecto de que se rinde bajo las penalidades de perjurio, la cual planilla o declaración o el
 cual documento ella no creyere ser ciertos y correctos en cuanto a todo hecho pertinente, incurrirá
-
 en un delito menos grave y convicta que fuere será sancionada con multa de quinientos (500)
 dólares o pena de reclusión de seis (6) meses o ambas penas a discreción del Tribunal.
 (b) Negativa a Prestar Juramento o Afirmación — toda persona, agente o funcionario de alguna
@@ -18429,10 +18460,8 @@ transacción, ajuste o arreglo de cualquier cargo o reclamación por cualquier v
 alegada violación de este Capítulo; o
 (8) Negligentemente o intencionalmente permitiere cualquier violación de este Capítulo
 por cualquier persona.
-
 (b) Delito menos grave
 Todo funcionario o empleado del CRIM o cualesquiera de sus representantes autorizados en
-
 quienes se delegaren funciones y que actuando por autoridad de este Capítulo, voluntariamente y
 sin excusa válida dejare de desempeñar cualesquiera de los deberes impuestos incurrirá en delito
 menos grave y convicta que fuere será sancionado con multa de quinientos (500) dólares o pena
@@ -18475,7 +18504,6 @@ el CRIM en la materialización de la venta de deudas contributivas o de las deud
 morosas transferibles. Dicho precio podrá ser a descuento o con prima. Se podrá añadir al precio
 de venta una tasa porcentual representativa de los costos incurridos por el CRIM en la
 materialización de la venta de deudas contributivas o hasta un cinco (5) por ciento del monto total
-
 de las deudas contributivas morosas transferibles para cubrir los gastos de manejo de la
 transacción, o lo que sea mayor.
 (f) El CRIM, con la previa aprobación de la AAFAF, podrá aceptar, como parte del precio de
@@ -18538,6 +18566,7 @@ ii. todos los documentos necesarios para probar que dicha persona es elegible.
 (b) Ningún comprador de deudas contributivas morosas transferibles podrá transferir o ceder de
 forma alguna las mismas a las personas identificadas en los párrafos anteriores. Dicho comprador
 hará una representación en el contrato de venta de las deudas contributivas morosas transferibles
+
 a los efectos de que no planifica vender el crédito por deuda contributiva transferida por dicho
 contrato a tercera persona alguna, natural o jurídica, que no sea elegible.
 (c) En el caso de que cualquier venta sea realizada en violación de las disposiciones de este
@@ -18567,7 +18596,6 @@ disponible en las oficinas del CRIM para inspección del público.
 
 i. En el caso de que la venta se vaya a realizar por pública subasta, la notificación
 especificará los términos y condiciones de la venta y los criterios que debe cumplir toda
-
 persona que esté interesada en licitar. El CRIM podrá rechazar a uno, varios, o a todos los
 licitadores en una subasta.
 ii. Si la venta habrá de realizarse por medio de negociación privada, la notificación deberá
@@ -18584,6 +18612,7 @@ i. una identificación de la propiedad inmueble sujeta al gravamen fiscal, si ap
 ii. la cantidad de las deudas contributivas morosas transferibles, incluyendo un desglose
 del monto de la contribución, intereses, recargos y penalidades y los años económicos a los
 que corresponden las mismas;
+
 iii. una advertencia de que si no se pagan las deudas contributivas morosas transferibles en
 el término de treinta (30) días a partir del envío de dicha notificación, se procederá con la
 venta de las mismas; y
@@ -18628,6 +18657,7 @@ comprador de las mismas, la cantidad del crédito por deudas contributivas moros
 los años económicos a los que las mismas corresponden, la cantidad sujeta al gravamen fiscal, si
 alguna, y cualquier otra información que el CRIM disponga por reglamento. El Certificado de
 Venta indicará, además, que en ninguna circunstancia se entenderá que la venta de deudas
+
 contributivas morosas transferibles constituye un préstamo al CRIM, a los municipios, al Gobierno
 de Puerto Rico, sus instrumentalidades, subdivisiones o agencias.
 (b) El Certificado de Venta será prueba fehaciente de la venta de las deudas contributivas
@@ -18656,7 +18686,6 @@ gravamen mobiliario sobre un Certificado de Venta quedará constituida y perfecc
 oponible contra tercero, al entregarse a, y mantenerse la posesión física continua del Certificado
 de Venta por el acreedor, la parte asegurada o una tercera persona autorizada a actuar en
 representación de cualquiera de ellos.
-
 (f) Una vez el crédito por deuda contributiva transferida, así como los intereses, recargos y
 penalidades aplicables hayan sido pagados al dueño del Certificado de Venta, este estará obligado
 a entregar dicho certificado al contribuyente deudor. El contribuyente deudor vendrá obligado a
@@ -18701,7 +18730,6 @@ la ley que estaba vigente al momento en que la contribución fue impuesta. Si po
 fueran depositadas en el Fondo General del Gobierno de Puerto Rico cantidades correspondientes
 a otros fondos, el Departamento de Hacienda remitirá dichas cantidades al CRIM dentro del
 término de treinta (30) días a partir del depósito de estas. En el caso de que se depositen en otros
-
 fondos cantidades correspondientes al Fondo General del Gobierno de Puerto Rico, el CRIM las
 remitirá a dicho Fondo dentro del término de treinta (30) días a partir del depósito.
 
@@ -18719,6 +18747,7 @@ Artículo, los mismos continuarán acumulando intereses mensualmente a favor del
 razón de un diez por ciento (10%) anual.
 (d) Si el CRIM recibiera pagos de contribuciones en exceso a las sumas necesarias para cubrir la
 contribución impuesta para años fiscales posteriores a la venta, el CRIM remitirá dichos pagos en
+
 exceso al comprador, y cualquier exceso después de satisfecha la deuda transferida será devuelto
 al contribuyente.
 
@@ -18746,7 +18775,6 @@ contributiva transferida, intereses, recargos y costas.
 (c) No obstante lo antes dispuesto, el dueño del Certificado de Venta no podrá proceder a la venta
 de una propiedad inmueble para cobrar un crédito por deuda contributiva transferida si la misma
 perteneciera a un contribuyente menor de dieciocho (18) años o mayor de sesenta y cinco (65)
-
 años, o que padeciera de alguna enfermedad terminal o que lo incapacite permanentemente y
 presentara la certificación médica que así lo acredite, o un contribuyente que esté activo en zona
 de combate, y siempre que se cumplan los siguientes requisitos:
@@ -18792,7 +18820,6 @@ Certificado de Venta podrá incautarse de los bienes embargados, mediante el
 procedimiento descrito a continuación. El dueño del Certificado de Venta deberá presentar
 ante el Tribunal de Primera Instancia, Sala Superior, una declaración jurada haciendo
 constar que el contribuyente o dueño de la propiedad no ha pagado el crédito por deuda
-
 contributiva transferida, intereses, y recargos, y que la reclamación se hace de buena fe, y
 deberá incluir una copia del Certificado de Venta. Una vez recibidos dichos documentos,
 el Secretario del Tribunal citará por escrito a las partes interesadas para una vista que tendrá
@@ -18811,6 +18838,7 @@ diez (10) dólares por derechos que cancelará en sellos de rentas internas.
 incurrirá en un delito grave y, convicto que fuere, será sancionado con multa de tres mil
 (3,000) dólares y restitución del justo valor en el mercado de dichos bienes o pena de
 reclusión de tres (3) años, o ambas penas a discreción del Tribunal.
+
 (e) Todo contribuyente cuya propiedad mueble le hubiere sido embargada para el cobro de
 un crédito por deuda contributiva transferida podrá recurrir ante el Tribunal de Primera
 Instancia, Sala Superior, dentro del término de diez (10) días a partir de la notificación de
@@ -18837,7 +18865,6 @@ contribuyente moroso, si se refleja dicha información en los archivos del CRIM 
 no se afectará la validez de la certificación de embargo si omite el número de seguro social
 o contiene un número de seguro social equivocado); el número de catastro de dicha
 propiedad; el importe del crédito por deuda contributiva transferida, los intereses, recargos
-
 y costas adeudados sobre el mismo; y la descripción de los bienes inmuebles embargados.
 Dicha certificación expresará, además, que el embargo será válido a favor del dueño del
 Certificado de Venta. Una vez presentada la certificación de embargo en el Registro de la
@@ -18855,6 +18882,7 @@ inciso (a) (1) y (2) de este Artículo. Además, dicha notificación informará 
 será vendida por el tipo mínimo fijado a base del valor de la equidad del contribuyente en
 la propiedad sujeta a embargo o por el valor del crédito por deuda contributiva transferida,
 intereses, recargos y costas, lo que resulte menor.
+
 (c) Si la persona a quien se le notifique el embargo no fuera dueña de la propiedad
 embargada, ni tuviera un gravamen o hipoteca sobre la misma, dicha persona vendrá
 obligada a dar aviso por escrito de tal circunstancia al dueño del Certificado de Venta
@@ -18881,10 +18909,10 @@ carta certificada;
 (iii) que ha transcurrido el término jurisdiccional para impugnar el embargo
 y el contribuyente no ha impugnado el procedimiento según se dispone en
 el inciso (d) de este Artículo; y
-
 (iv) que la reclamación se hace de buena fe y está basada en información
 obtenida del CRIM. Se deberá incluir una copia del Certificado de Venta
 con la solicitud.
+
 (2) El juez a quien se hubiese presentado la solicitud examinará en un período de
 treinta (30) días la prueba documental en que se apoya el dueño del Certificado de
 Venta y, con el resultado de ella dictará, sin necesidad de celebrar vista una orden
@@ -18901,6 +18929,7 @@ custodia y depósito de la propiedad embargada, y la cantidad equivalente a un d
 los costos del diligenciamiento del embargo, la cual se pagará al dueño del Certificado de Venta.
 (d) Si el contribuyente no estuviere conforme con la notificación del embargo realizada por el
 dueño del Certificado de Venta podrá impugnar única y exclusivamente el cumplimiento con el
+
 procedimiento de embargo o presentar todas las reclamaciones o defensas relacionadas con el pago
 de la deuda contributiva ante el Tribunal de Primera Instancia dentro del término de treinta (30)
 días a partir de la fecha que se le diligenció el embargo de conformidad con el inciso (a)(1) y (2)
@@ -18926,7 +18955,6 @@ dueño del Certificado de Venta conservará copia de dichos edictos y de los avi
 los periódicos, así como las declaraciones juradas de los administradores de los periódicos en que
 se publicaron tales avisos. Estos documentos constituirán evidencia prima facie del aviso de
 subasta.
-
 (b) Una vez avisada la subasta, según dispone el inciso (a) de este Artículo, y transcurrido el
 término de treinta (30) días a partir de la notificación de embargo sin que el contribuyente o dueño
 del bien embargado hubiera satisfecho el total del crédito por deuda contributiva transferida,
@@ -18946,6 +18974,7 @@ subasta el cincuenta por ciento (50%) del importe de la tasación.
 (c) Si la subasta no produjera remate ni adjudicación, el dueño del Certificado de Venta podrá
 adjudicarse los bienes muebles embargados por el tipo mínimo de tasación, y se extinguirá su
 crédito.
+
 (d) En caso de adjudicación de los bienes al dueño del Certificado de Venta o a una tercera persona,
 el dueño del Certificado de Venta entregará al dueño de la propiedad una cantidad igual al exceso,
 si lo hubiere, del precio o tipo mínimo de adjudicación, según sea el caso, sobre el crédito por
@@ -18970,7 +18999,6 @@ se entenderá la diferencia entre el valor real de la propiedad y la cantidad en
 hipotecada dicha propiedad. El valor real de la propiedad será determinado antes de la publicación
 del aviso de subasta, mediante tasación que para dichos fines efectuará un tasador independiente.
 El tipo mínimo será confidencial entre el dueño del Certificado de Venta y el contribuyente deudor
-
 o dueño de la propiedad, si fuera distinto. No obstante, el dueño del Certificado de Venta anunciará
 el tipo mínimo en el acto de la subasta cuando la mejor oferta no supere el tipo de mínimo.
 (b) Si un acreedor hipotecario o cualquier otra persona que tenga un gravamen sobre la propiedad
@@ -18990,6 +19018,7 @@ vendida mediante el procedimiento de apremio por una cantidad inferior al import
 por deuda contributiva transferida, intereses, recargos y costas adeudadas sobre dicha propiedad.
 (f) La persona a quien se adjudique el inmueble en la pública subasta lo adquirirá tal y como está
 y no tendrá derecho a acción de saneamiento contra el dueño del Certificado de Venta o el CRIM.
+
 (g) En caso de adjudicación de los bienes al dueño del Certificado de Venta o a una tercera persona,
 el dueño del Certificado de Venta entregará al dueño de la propiedad una cantidad igual al exceso,
 si lo hubiere, del precio o tipo mínimo de adjudicación, según sea el caso, sobre el crédito por
@@ -19034,6 +19063,7 @@ Artículo 7.193 — Certificado de Compra; Inscripción; Título (21 L.P.R.A. §
 inmueble, el dueño del Certificado de Venta entregará al comprador un certificado de compra.
 Dicho certificado de compra contendrá la siguiente información: el nombre, número de seguro
 social y dirección del comprador; la fecha de la venta; el precio de venta; el importe del crédito
+
 por deuda contributiva transferida, intereses, recargos y costas; y la descripción del bien
 incluyendo el número de finca, el folio y tomo en que aparece inscrito en el Registro de la
 Propiedad. Además, el certificado de compra hará constar que el comprador satisfizo el precio de
@@ -19058,7 +19088,6 @@ cantidad total del precio pagado más los costos de las mejoras y gastos incurri
 si alguno, junto con las costas devengadas y contribuciones vencidas hasta la fecha de la redención,
 a lo cual se le añadirá el veinte por ciento (20%) de todo lo anterior como compensación al
 comprador.
-
 (b) Para redimir una propiedad, la persona interesada deberá enviar por correo certificado con
 acuse de recibo una notificación al dueño del certificado de compra, según conste de la notificación
 cursada conforme al Artículo 7.190 de este Capítulo. El precio de redención será satisfecho en
@@ -19105,7 +19134,6 @@ Corporación de Financiamiento Municipal no promulgue la referida reglamentació
 Código, continuarán en vigor todas las reglas, reglamentos, normas y directrices que hayan sido
 emitidas anteriormente por el CRIM, la Agencia del Financiamiento Municipal y la Corporación
 de Financiamiento Municipal, siempre y cuando correspondan a disposiciones de este Código que
-
 sean similares a las disposiciones correspondientes bajo leyes predecesoras y que no estuvieren en
 conflicto con las disposiciones de este Código.
 
@@ -19150,7 +19178,6 @@ negocios que se tengan tanto en la casa principal, así como en cualquier sucurs
 aquella, en el mismo municipio, la patente se impondrá únicamente a la casa principal, pero sobre
 la base del volumen de negocios total de las industrias o negocios que se tienen en la casa principal
 y en todas sus sucursales y almacenes. Sin embargo, cuando se trate de industrias o negocios con
-
 oficina principal establecida en determinado municipio y manteniendo otras organizaciones de
 industria o negocio, oficinas, sucursales o almacenes haciendo negocios en otros municipios que
 no sea donde radica la casa principal, la patente municipal debe ser impuesta por cada municipio
@@ -19173,6 +19200,7 @@ Artículo 7.200 —Volumen de Negocios (21 L.P.R.A. § 8162)
 (a) Regla general —
 (1) Volumen de Negocios — significa los ingresos brutos que se reciben o se devengan por la
 prestación de cualquier servicio, por la venta de cualquier bien, o por cualquier otra industria
+
 o negocio en el municipio donde la casa principal realiza sus operaciones, o los ingresos brutos
 que se reciban o devenguen por la casa principal en el municipio donde esta mantenga oficinas
 o donde realice ventas ocasionales y para ello mantenga un lugar temporero de negocios y
@@ -19194,7 +19222,6 @@ promoción, feria o lugar de ventas itinerante establecido en la jurisdicción d
 Disponiéndose que lo anterior será de aplicación tanto a aquellas actividades temporeras que
 tengan establecidas una casa u oficina principal como a las que no tengan establecidas una casa
 u oficina principal.
-
 Se excluye de esta disposición a todo artesano o artesana, debidamente inscrito y con licencia
 vigente de la Oficina de Desarrollo Artesanal de la Compañía de Fomento Industrial de Puerto
 Rico.
@@ -19219,6 +19246,7 @@ entre las sucursales de acuerdo con la proporción que guarden todas las clases 
 sucursal con los depósitos totales de la organización en Puerto Rico.
 (c) Comisionistas, agentes representantes y contratistas — Cuando se trate de comisionistas,
 corredores y agentes representantes se entenderá por volumen de negocios el importe bruto de las
+
 comisiones, sin deducir partida de costo alguno. En el caso del comisionista o agente de seguro,
 se entenderá volumen de negocio la comisión recibida por parte de su representado. En el caso de
 los contratistas, aunque el contrato sea a base de costo más cantidad convenida (cost plus) el
@@ -19239,7 +19267,6 @@ el mismo municipio regido bajo el mismo número de identificación patronal, la 
 solicitarle permiso al municipio para que se considere que posee un solo comercio. Si el municipio
 autoriza la solicitud, este se considerará como que posee un solo comercio, en cuyo caso, la patente
 original estará ubicada en una de ellas y las otras ubicarán copia de la patente.
-
 (e) Sucursales en distintos Municipios — El volumen de negocios de personas que mantienen
 oficinas, almacenes, sucursales o cualquier otro tipo de organización de industrias o negocios en
 distintos municipios de la Isla se determinará en cada municipio por separado a los efectos de que
@@ -19264,6 +19291,7 @@ cuyo numerador será el número de habitantes del municipio y el denominador ser
 habitantes de los municipios por los cuales transcurre la carretera particular cubierta por la
 concesión. Para estos propósitos, la Autoridad de Carreteras y Transportación determinará y
 certificará el número de kilómetros cubiertos por cada carretera bajo la concesión y que discurre
+
 por cada municipio y el número de habitantes de los municipios concernidos, basado en el Censo.
 El pago de las patentes será la suma de las formas (1), (2) y (3) lo que constituirá la fórmula.
 (f) Estaciones de gasolina — El volumen de negocios en el caso de las estaciones de gasolina será
@@ -19286,7 +19314,6 @@ interestatal.
 (iii) Servicios de telecomunicación personal, incluyendo servicios comerciales de
 radio móvil, tales como radiolocalizadores o bípers y telefonía celular.
 (iv) Cargos de acceso al sistema de telecomunicación.
-
 (v) Servicios de directorio telefónico.
 (vi) Cualquier otra actividad relacionada con las actividades de telecomunicación
 incluidas en los apartados (i) a (v) de este subpárrafo.
@@ -19311,6 +19338,7 @@ mantenga un lugar temporero de negocios. En caso de que las operaciones de un ne
 llevadas a cabo en dos (2) o más municipios, en donde una de las actividades no se le pueda
 adjudicar volumen de negocios, el cómputo de patente se hará prorrateando el volumen de
 negocios, tomando como base el promedio del número de pies cuadrados de las áreas de los
+
 edificios utilizados en cada municipio, durante el período contributivo del año natural anterior a la
 fecha de la radicación de la patente. En el caso de los negocios de manufactura, esta fórmula se
 utilizará independientemente que la persona que opera el negocio de manufactura comience el
@@ -19331,7 +19359,6 @@ más de un municipio, el cómputo de la patente será determinado en cada munici
 a los efectos de que la oficina principal de la empresa correspondiente pague las patentes que
 corresponda al municipio donde se prestó el servicio. Cuando el servicio se haya prestado fuera de
 Puerto Rico no siendo atribuible a ningún municipio se emitirá el pago de dicha patente de
-
 conformidad con el inciso (1) de este subinciso. El cómputo de la patente se estimará prorrateando
 el volumen de negocios, y se tomará como base el número de clientes que tiene cada municipio
 durante el periodo contributivo del año natural a la fecha de radicación de la patente.
@@ -19378,7 +19405,6 @@ Artículo 7.202— Tipos de Patentes (21 L.P.R.A. § 8164)
 
 (a) Se le impondrá y cobrará a toda persona dedicada a cualquier negocio financiero una patente
 que en ningún caso podrá exceder del uno y medio por ciento (1.50%) de su volumen de negocios
-
 atribuible a operaciones en el municipio que imponga la patente autorizada, excepto cuando de
 otro modo se disponga en este Código.
 (b) Excepto para los años fiscales indicados en este Capítulo, se le impondrá y cobrará a toda
@@ -19402,6 +19428,7 @@ con carácter prospectivo y sujeto al cumplimiento de las condiciones y formalid
 Ordenanza disponga el municipio para esos fines. Disponiéndose, que la imposición de tasas
 menores o la exoneración del pago de patente será uniforme para negocios de la misma naturaleza
 dentro de cada industria y sector comercial.
+
 (d) En todos los casos cubiertos por este Artículo, el monto de la patente a cobrar será la cantidad
 que resulte del cómputo dispuesto en los incisos anteriores de este Artículo o veinticinco (25)
 dólares, lo que resulte mayor.
@@ -19448,6 +19475,7 @@ semestre. El nuevo municipio considerará el volumen de negocio reportado en el 
 de donde proviene el negocio o industria, siempre y cuando el Director de Finanzas del
 municipio original certifique mediante carta que el negocio o industria estuvo en
 cumplimiento con el municipio hasta la fecha de su cierre. En caso de que esta transferencia
+
 se hiciera en medio de un semestre el nuevo municipio le emitirá una patente como si se
 hubiese pagado el semestre en ese municipio, y le dará el derecho de cobrar los semestres
 subsiguientes.
@@ -19469,7 +19497,6 @@ concederá un crédito que se determinará en la forma que sigue:
 (1) Determine el porciento que el ingreso bruto devengado fuera de Puerto Rico representa
 del ingreso bruto total de la industria o negocio el cual esté sujeto a contribuciones en
 Puerto Rico.
-
 (2) Aplique el porciento resultante al monto de las contribuciones de la misma naturaleza
 pagadas fuera de Puerto Rico atribuibles al ingreso declarado en Puerto Rico.
 (3) El producto de tal aplicación será el crédito contra el monto de la patente a pagar en
@@ -19537,6 +19564,7 @@ utilidades netas redunde en beneficio de algún accionista o individuo particula
 (11) Ligas u organizaciones cívicas que no estén organizadas con fines de lucro sino que
 funcionen exclusivamente para la promoción del bienestar social, o asociaciones locales de
 empleados cuya matrícula esté limitada a los empleados de determinada persona o personas
+
 en un municipio en particular, y cuyas utilidades netas sean dedicadas exclusivamente a
 fines caritativos, educativos o recreativos.
 (12) Clubes organizados y administrados exclusivamente con fines de placer, recreo y otros
@@ -19558,9 +19586,9 @@ gastos, a una organización que esté a su vez exenta de la contribución impues
 (16) Asociaciones voluntarias o benéficas de empleados que provean para el pago de
 beneficios de vida, enfermedad o accidente, u otros beneficios, a los miembros de dicha
 asociación o a sus dependientes, si:
+
 (i) Ninguna parte de sus utilidades netas redunda (que no sea mediante dichos
 pagos) en beneficio de algún accionista o individuo particular.
-
 (ii) El ochenta y cinco por ciento (85%) o más de sus ingresos provienen de
 cantidades cobradas a los miembros y cantidades aportadas a la asociación por el
 patrono de los miembros para el fin exclusivo de realizar dichos pagos de beneficios
@@ -19582,6 +19610,7 @@ o de sus agencias o instrumentalidades, prestando servicios en Puerto Rico.
 mediante dichos pagos en beneficio de cualquier accionista o individuo particular.
 (19) Sujeto a los requisitos de la Ley Núm. 148 de 10 de mayo de 1948, según enmendada,
 conocida como “Ley de Exención Contributiva a Instituciones para la Enseñanza de las
+
 Bellas Artes”, cualquier institución, colegio, academia o escuela acreditada por el
 Departamento de Educación para la enseñanza de las bellas artes.
 (20) Cualquier fideicomiso que forme parte de un plan de un patrono de bonificación en
@@ -19605,7 +19634,6 @@ cuando así lo certifique el Departamento de la Vivienda de Puerto Rico.
 no exceda de cincuenta mil (50,000) dólares, cuando sean operados directamente por el
 artesano o artista en el ejercicio de su oficio, aunque tuvieren el concurso de más de un
 artesano o artista, ya se haga la venta al por mayor o al detal.
-
 (24) Una entidad bancaria internacional que ha sido debidamente autorizada bajo la Ley
 Núm. 52 de 11 de agosto de 1989, según enmendada, conocida como "Ley Reguladora del
 Centro Bancario Internacional".
@@ -19627,6 +19655,7 @@ concesionarios de exención contributiva bajo dichas leyes.
 (29) Desarrollo de proyectos de construcción o rehabilitación de vivienda de interés social,
 según dispone la Ley Núm. 47 de 26 de junio de 1987, según enmendada, conocida como
 "Ley de Coparticipación del Sector Público y Privado para la Nueva Operación de
+
 Vivienda". Los municipios tendrán la facultad de conceder dicha exención, y de otorgarse
 la misma, esta podrá ser total o parcial, según lo apruebe la Legislatura Municipal mediante
 ordenanza.
@@ -19649,7 +19678,6 @@ detal organizados según las disposiciones de la Ley Núm. 77 de 25 de junio de 
 enmendada, conocida como “Ley Antimonopolística de Puerto Rico”, y debidamente
 certificados por el Departamento de Desarrollo Económico y Comercio. Esta exención es
 únicamente a los efectos de evitar la doble tributación por concepto de patentes municipales
-
 debido a que el detallista miembro de la entidad estará tributando sobre dichos ingresos al
 momento de vender los mismos al detal.
 (33) Toda planta o industria que se dedique al procesamiento de atún cuando estas tengan
@@ -19671,6 +19699,7 @@ ley federal aquí citada.
 (36) El ingreso por condonación de un préstamo otorgado al contribuyente bajo el programa
 conocido como “Programa de Protección de Nómina” autorizado bajo la Sección 1102 del
 Título I de la División A de la ley federal titulada “Ley de Ayuda, Alivio y Seguridad
+
 Económica por Coronavirus”(CARES Act), Ley Pública 116-136 (27 de marzo de 2020),
 a tenor con la Sección 1106 del Título I de la División A del CARES Act.
 
@@ -19680,6 +19709,14 @@ Artículo 7.207 — Radicación de Declaración (21 L.P.R.A. § 8169)
 (1) Regla general — Toda persona sujeta al pago de patente o su agente autorizado estará
 obligada a rendir una declaración de volumen de negocio, según se dispone en este Código,
 en o antes de los cinco (5) días laborables siguientes al 15 de abril de cada año contributivo.
+Para años contributivos comenzados luego del 31 de diciembre de 2021, si el Secretario de
+Hacienda emite una Determinación Administrativa conforme a lo dispuesto en la Secciones
+6080.12(e) o 6051.11 del Código de Rentas Internas de Puerto Rico, cada municipio vendrá
+obligado a posponer la fecha de radicación de Declaración. La posposición para la
+radicación de la Declaración deberá ser por el mismo tiempo de la posposición de la planilla
+de contribución sobre ingresos establecida por el Secretario de Hacienda, dicha fecha
+pospuesta mediante Determinación Administrativa será considerada la fecha de radicación
+original para todos los propósitos de este Código.
 (2) Toda persona sujeta al pago de la patente o su agente autorizado estará obligado a rendir
 una declaración en la forma o modelo que establezca la Oficina de Gerencia y Presupuesto
 mediante la reglamentación que apruebe al efecto donde se certifique que lo contenido en
@@ -19695,7 +19732,6 @@ Entidad Ignorada, según definido en la Sección 1010.01 de la Ley 1-2011, segú
 conocida como “Código de Rentas Internas de Puerto Rico de 2011”, se presentará la copia de las
 páginas o anejos correspondientes del contribuyente que reconoció el ingreso de dicho negocio.
 Estos documentos deberán estar acompañados de una certificación del contribuyente de que los
-
 mismos son una copia fiel y exacta de los radicados ante el Departamento de Hacienda en la
 planilla de contribución sobre ingresos. La referida certificación, que se acompañará junto con la
 declaración sobre volumen de negocios, deberá realizarse en un formulario diseñado y aprobado
@@ -19711,6 +19747,7 @@ persona que tenga acceso a dicha información.
 
 (1) Todo negocio que venga obligado, conforme a la Sección 1061.15 de la Ley 1-2011,
 según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011”, a
+
 someter, o que voluntariamente presente ante el Secretario de Hacienda, estados financieros
 auditados por un contador público autorizado con licencia expedida por el Gobierno de
 Puerto Rico, deberá presentar los mismos junto a su declaración de volumen de negocios.
@@ -19743,7 +19780,6 @@ Las disposiciones de este inciso (2) del apartado (c) relacionado a la obligaci�
 someter información suplementaria aplicará únicamente en aquellos casos en que dicho
 informe suplementario sea requerido conforme a la Sección 1061.15 de la Ley 1-2011,
 según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011.”
-
 (d) Prórroga. —El Director de Finanzas concederá una prórroga automática para rendir la
 declaración mediante aquellas reglas y reglamentos que la Oficina de Gerencia y Presupuesto
 establezca. El Director de Finanzas se reserva el derecho de revocar la prórroga concedida dentro
@@ -19757,12 +19793,13 @@ patente que deberá al momento de radicar la declaración de volumen de negocios
 evidencia de que está al día en el pago de la contribución sobre la propiedad mueble e inmueble o
 que tiene un plan de pago vigente. Además, que ha radicado la planilla de bienes muebles
 debidamente cumplimentada si se tratara de un bien de esta naturaleza.
+
 (f) A quién rendir las declaraciones — Las declaraciones deberán ser rendidas al Director de
 Finanzas en donde está localizada la casa u oficina principal y una copia de dicha declaración
 deberá ser rendida al Director de Finanzas de cada municipio en donde la persona haya recibido o
 devengado ingresos sujetos a la patente impuesta por autorización de este Capítulo.
 
-[Enmiendas: Ley 52-2022, Art. 77]
+[Enmiendas: Ley 52-2022, Art. 77; Ley 21-2024]
 
 Artículo 7.208 — Pago de la Patente (21 L.P.R.A. § 8170)
 
@@ -19777,9 +19814,19 @@ sujetos a patente).
 
 Cuando el pago total se efectúe al momento de radicar la planilla, según se dispone en este
 Capítulo, se concederá un descuento de cinco por ciento (5%) sobre el monto total de la patente a
-pagar. No se cobrará patente alguna a negocio o industria en los semestres subsiguientes a aquél
+pagar. No se cobrará patente alguna a negocio o industria en los semestres subsiguientes a aquel
 en que cesare de operar. Las patentes vencerán en plazos semestrales el primero (1ro) de julio y el
 2 de enero de cada año.
+
+Para años contributivos comenzados luego del 31 de diciembre de 2021, si el Secretario de
+Hacienda emite una Determinación Administrativa conforme a lo dispuesto en las Secciones
+6080.12(e) o 6051.11 del Código de Rentas Internas de Puerto Rico, cada municipio vendrá
+obligado a posponer la fecha de pago de patente. La posposición para el pago de patente deberá
+ser por el mismo tiempo de la posposición de la planilla de contribución sobre ingresos establecida
+por el Secretario de Hacienda, dicha fecha pospuesta mediante Determinación Administrativa será
+considerada la fecha de pago original para todos los propósitos de este Código.
+
+[Enmiendas: Ley 21-2024]
 
 Artículo 7.209 — Certificado y Pago de Patente (21 L.P.R.A. § 8171)
 
@@ -19790,7 +19837,6 @@ funcionario por él designado, como evidencia de que la persona está debidament
 registro de patentes del municipio correspondiente. Dicha patente deberá fijarse en sitio visible en
 la oficina del establecimiento o negocio que corresponda. Si la persona no cumpliere con lo antes
 dispuesto incurrirá en delito menos grave y podrá ser condenada a una multa de quinientos (500)
-
 dólares o cárcel por un período no mayor de seis (6) meses, o ambas, a discreción del Tribunal
 independientemente de todas las penalidades que se puedan imponer bajo otras secciones de este
 Código.
@@ -19843,6 +19889,7 @@ Artículo 7.211— Autorización para Suministrar Información (21 L.P.R.A. § 8
 El Secretario de Hacienda y cualesquiera otras agencias o instrumentalidades del Gobierno de
 Puerto Rico quedan autorizados para facilitar al Director de Finanzas o al Recaudador Oficial, a
 instancias de estos, aquella información de las planillas de la contribución sobre ingresos o de
+
 cualquier otra documentación que sea necesaria para determinar la patente que se autoriza imponer
 y cobrar por este Código.
 
@@ -19885,12 +19932,12 @@ deficiencia notificada, el Director de Finanzas notificará por correo certifica
 casos, su determinación final a la persona con expresión del monto de la fianza que deberá
 prestar la persona si deseare recurrir ante el Tribunal de Primera Instancia contra dicha
 determinación de deficiencia. Tal fianza no deberá exceder del monto de la patente, más
-
 intereses sobre la deficiencia computados por el periodo de un año adicional al nueve por
 ciento (9%) anual.
 (2) Cuando una persona no estuviere conforme con una determinación final de deficiencia
 notificada por el Director de Finanzas en la forma provista en el párrafo (1), dicha persona
 podrá recurrir contra esa determinación ante el Tribunal de Primera Instancia, radicando
+
 demanda en la forma provista por ley dentro del término de treinta (30) días a partir de la
 fecha del depósito en el correo de la notificación de la determinación final, previa
 prestación de fianza a favor del Director de Finanzas, ante este, y sujeta a su aprobación
@@ -19929,13 +19976,13 @@ Tribunal las objeciones que tuviere contra dicha solicitud de la persona, despu�
 el Tribunal celebrará una audiencia y oirá a las partes sin entrar en los méritos de la
 deficiencia notificada y dictará resolución, bien sosteniendo el monto de la fianza,
 reduciendo el mismo, bien exonerando a la persona de la prestación de la fianza, o bien
-
 aprobando la fianza que rechazó el Director de Finanzas u ordenando a la persona que
 preste otra.
 (5) Si la persona hubiere prestado fianza por el monto requerido y antes de radicar su
 demanda dicha fianza no hubiere sido desaprobada, el Director de Finanzas tendrá un
 término de treinta (30) días a partir de la fecha en que fuere notificado de la demanda para
 radicar ante el Tribunal, con notificación a la persona, las objeciones que tuviere contra la
+
 fianza así prestada, y si dichas objeciones no fueren hechas dentro del término de treinta
 (30) días antes mencionado o de cualquier prórroga que a tal fin le concede el Tribunal se
 entenderá que la fianza ha sido aprobada por el Director de Finanzas. Si el Director de
@@ -19973,7 +20020,6 @@ incidente de fianza, así como sus decisiones conociendo o negándose a conocer 
 por alegado incumplimiento por parte de la persona de los requisitos establecidos en este
 inciso para que el Tribunal pueda conocer del asunto, serán inapelables, pero cualquier
 parte afectada podrá dentro de diez (10) días a partir de la fecha en que fuere notificada de
-
 dicha decisión, solicitar revisión de la misma por el Tribunal Supremo mediante recurso de
 certiorari.
 (9) Las sentencias finales del Tribunal de Primera Instancia dictadas en los méritos de la
@@ -19981,6 +20027,7 @@ deficiencia podrán ser apeladas al foro apelativo con facultad para conocer en 
 apelación de acuerdo y conforme a lo dispuesto en la Ley 201-2003, según enmendada,
 conocida como “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003”,
 debiendo hacerse tal apelación en la forma y dentro del término provisto por las reglas
+
 adoptadas para tales fines, con sujeción, además, a los requisitos impuestos por el inciso
 (b) de este Artículo. En los casos que la sentencia del Tribunal de Primera Instancia
 determine que existe una deficiencia, se ordenará la radicación de un cómputo de la patente
@@ -20018,7 +20065,6 @@ conocida como “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico d
 de facultad para conocer de la apelación en sus méritos. Si el foro apelativo resolviere que
 no existe la deficiencia determinada por el Tribunal de Primera Instancia o parte de la
 misma, y la persona hubiere pagado total o parcialmente dicha deficiencia al apelar, el
-
 Director de Finanzas procederá a reintegrarle con cargo a cualesquiera fondos disponibles
 en el municipio, la cantidad que procede de conformidad con la sentencia del foro
 apelativo, más intereses al seis por ciento (6%) anual sobre el monto a reintegrarse
@@ -20026,6 +20072,7 @@ computados desde la fecha del pago. Si el Director de Finanzas apelare de la sen
 Tribunal de Primera Instancia determinando que no existe deficiencia en todo o en parte, o
 si habiendo apelado la persona esta no hubiere pagado la totalidad de la patente, en
 cualquiera de dichos casos en que la sentencia del foro apelativo fuere favorable al Director
+
 de Finanzas, la deficiencia determinada en apelación, o la parte de la misma no pagada,
 será tasada y deberá pagarse mediante notificación y requerimiento del Director de
 Finanzas.
@@ -20064,13 +20111,13 @@ Instancia a tales efectos, y el pago de la deficiencia, o de la parte determinad
 prestación de fianza dentro de dicho término, perfeccionarán la apelación a todos los fines
 de ley. Si dentro de dicho término de treinta (30) días la persona no efectuare el pago, o no
 prestare la fianza requerida, o si habiendo prestado una fianza que no fuere aceptada no
-
 prestare otra dentro del término que le concediere el Tribunal de Primera Instancia, el foro
 apelativo no tendrá facultad para conocer de la apelación en los méritos y será desestimada.
 Las resoluciones del Tribunal de Primera Instancia dictadas bajo las disposiciones de los
 párrafos (3) y (4) de este inciso no serán apelables, pero cualquier parte podrá, dentro de
 diez (10) días a partir de la fecha en que fuere notificada de cualquiera de dichas
 resoluciones, solicitar revisión de la misma al foro apelativo que corresponda de acuerdo a
+
 la Ley 201-2003, según enmendada, conocida como “Ley de la Judicatura del Estado Libre
 Asociado de Puerto Rico de 2003”, mediante recurso de certiorari.
 (c) En ausencia de recurso. — Si la persona no presentare demanda ante el Tribunal de Primera
@@ -20109,13 +20156,13 @@ considerará aquellos pagos hechos relacionados con las patentes para otros año
 según fuere necesario para determinar correctamente el monto de dicha deficiencia pero al así
 hacerlo no tendrá facultad para resolver si la patente para cualquier otro año de contabilidad ha
 sido pagada en exceso o de menos.
-
 (h) Prórroga para el pago de deficiencia. — Cuando se demostrare a satisfacción del Director de
 Finanzas que el pago de una deficiencia en la fecha prescrita para ello resultará en contratiempo
 indebido para la persona, el Director de Finanzas podrá conceder una prórroga para el pago de
 dicha deficiencia por un período que no exceda de dieciocho (18) meses y, en casos excepcionales,
 por un período adicional que no exceda de doce (12) meses. Si se concediere una prórroga, el
 Director de Finanzas podrá requerir de la persona que preste fianza por aquella cantidad, no mayor
+
 del doble del monto de la deficiencia y con aquellos fiadores que el Director de Finanzas juzgue
 necesario para asegurar el pago de la deficiencia de acuerdo con los términos de la prórroga. No
 se concederá prórroga alguna si la deficiencia se debiere a negligencia, a menosprecio intencional
@@ -20155,13 +20202,13 @@ dicha deficiencia determinado por la sentencia del Tribunal.
 (2) Cantidad tasable antes de emitirse opinión por el Tribunal de Primera Instancia — La
 tasación a que se refiere el inciso (a) podrá ser hecha respecto a una deficiencia mayor o
 menor que aquella que haya sido notificada a la persona bajo el inciso (a) del Artículo 7.213
-
 (Tasación y cobro de deficiencia- Procedimiento en general) de este Capítulo sin considerar
 las disposiciones del inciso (f) del Artículo 7.213 que prohíbe la determinación de
 deficiencias adicionales, ni el hecho de si se ha radicado o no un recurso ante el Tribunal
 de Primera Instancia con relación a la deficiencia notificada. El Director de Finanzas o su
 representante podrá, en cualquier momento antes de emitirse la decisión de dicho tribunal,
 reducir tal tasación o cualquier parte no pagada de la misma hasta el límite en que él
+
 considere que la tasación es excesiva en cuanto a su monto. El Director de Finanzas
 notificará al Tribunal de Primera Instancia de la cantidad de tal tasación, o reducción, si el
 recurso se radicare ante dicho tribunal antes de hacerse la tasación o es posteriormente
@@ -20199,13 +20246,13 @@ de este Código después de deducir cualesquiera créditos que el municipio teng
 sin que se tenga que radicar reclamación por dicho exceso.
 (g) En caso de apelación — Las disposiciones aplicables del Artículo 7.213 (b) (Tasación y cobro
 de deficiencia—Procedimiento en general) de este Capítulo regirán en caso de apelación por la
-
 persona de la sentencia del Tribunal de Primera Instancia sobre los méritos de una deficiencia que
 hubiere sido tasada bajo el apartado (a).
 (h) En ausencia de recurso — Si la persona no presentare demanda ante el Tribunal de Primera
 Instancia contra la determinación final del Director de Finanzas sobre una deficiencia tasada bajo
 el Artículo 7.213 (a), cualquier monto no pagado cuyo cobro hubiera quedado suspendido por la
 fianza deberá pagarse mediante notificación y requerimiento del Director de Finanzas junto con
+
 intereses al doce por ciento (12%) anual computados desde la fecha de la tasación hecha bajo el
 Artículo 7.213 (a) hasta la fecha de la notificación y requerimiento que se haga bajo este apartado.
 
@@ -20244,7 +20291,6 @@ Excepto lo provisto en este Capítulo:
 tasado dentro de los cuatro (4) años después de haberse rendido la declaración y ningún
 procedimiento en el tribunal sin tasación para el cobro de dichas patentes será comenzado después
 de la expiración de dicho período.
-
 (b) Omisión de volumen de negocios — Si la persona omitiere de su volumen de negocios una
 cantidad propiamente incluible en el mismo que excediere del veinticinco por ciento (25%) del
 monto del volumen de negocios declarado en la declaración, la patente podrá ser tasada, o un
@@ -20289,12 +20335,12 @@ L.P.R.A. § 8181)
 (a) En el caso que se dejare de rendir cualquier declaración requerida por este Código dentro del
 término prescrito por ley o prescrito por el Director de Finanzas de conformidad con este Capítulo,
 a menos que se demuestre que tal omisión se debe a causa razonable y que no se debe a descuido
-
 voluntario, se adicionará a la patente: cinco por ciento (5%), si la omisión es por no más de treinta
 (30) días y cinco por ciento (5%) adicional por cada período o fracción de período adicional de
 treinta (30) días mientras subsista la omisión, sin que se exceda de veinticinco por ciento (25%)
 del total. La cantidad así adicionada a cualquier patente será cobrada al mismo tiempo y en la
 misma forma y como parte de la patente, a menos que ésta haya sido pagada con anterioridad al
+
 descubrimiento de la omisión, en cuyo caso la cantidad así adicionada será cobrada en la misma
 forma que la patente.
 (b) Regla General — Cuando una persona, según definida en el Artículo 7.215 (a)(2), sujeta al
@@ -20305,14 +20351,14 @@ orden riguroso de vencimiento. Si las cantidades adeudadas para un periodo contr
 exceden el monto del pago parcial, el Director de Finanzas acreditará dicho pago parcial contra el
 principal, el interés, la penalidad, y el recargo (en dicho orden), hasta que la cantidad adeudada en
 dicho periodo sea satisfecha en su totalidad.
-(c) Pago Voluntario Designado — Cuando una persona, según definida en el Artículo 7.215 (a)(2),
-hiciere pagos parciales al Director de Finanzas, y este adeudare patentes, deficiencias, intereses,
-recargos o penalidades para uno o varios periodos contributivos, el Director de Finanzas acreditará
-dichos pagos conforme a las instrucciones escritas que el contribuyente provea en conjunto al pago
-parcial. El Director de Finanzas establecerá la forma y manera en que una persona podrá solicitar
-hacer un pago voluntario designado mediante reglamento, determinación administrativa, carta
-circular, boletín informativo o cualquier otro pronunciamiento o documento oficial de carácter
-general.
+(c) Pago Voluntario Designado — Cuando una persona, según definida en el Artículo 7.215
+(a)(2), hiciere pagos parciales al Director de Finanzas, y este adeudare patentes, deficiencias,
+intereses, recargos o penalidades para uno o varios periodos contributivos, el Director de Finanzas
+acreditará dichos pagos conforme a las instrucciones escritas que el contribuyente provea en
+conjunto al pago parcial. El Director de Finanzas establecerá la forma y manera en que una persona
+podrá solicitar hacer un pago voluntario designado mediante reglamento, determinación
+administrativa, carta circular, boletín informativo o cualquier otro pronunciamiento o documento
+oficial de carácter general.
 (d) Efectividad — Las disposiciones de esta sección serán efectivas para pagos efectuados luego
 del primero (1ero) de enero de 2021; disponiéndose, que nada de lo dispuesto en este Artículo se
 considerará una amnistía al pago de patentes, deficiencias, intereses, recargos o penalidades.
@@ -20334,7 +20380,6 @@ Artículo 7.221 — Adiciones a la Patente en Caso de Deficiencia (21 L.P.R.A. �
 Negligencia — Si cualquier parte de cualquier deficiencia se debiere a negligencia o a
 menosprecio intencional de las reglas y reglamentos, pero sin la intención de defraudar, el cinco
 por ciento (5%) del monto total de la deficiencia (en adición a dicha deficiencia) será tasado,
-
 cobrado y pagado en la misma forma que si fuera una deficiencia, excepto que las disposiciones
 de este Capítulo no serán aplicables.
 (a) Fraude — Si cualquier parte de cualquier deficiencia se debiere a fraude con la intención de
@@ -20381,7 +20426,6 @@ Artículo 7.223 — Prórroga para Pagar la Patente Informada en la Declaración
 Si el término para el pago de la cantidad determinada como patente por la persona, o de
 cualquier plazo de la misma, fuere prorrogado bajo autoridad de este Capítulo, se cobrarán como
 parte de tal cantidad intereses sobre la misma al tipo del diez por ciento (10%) anual desde la fecha
-
 en que el pago debió hacerse de no haberse concedido la prórroga, hasta la expiración del término
 de la prórroga.
 
@@ -20425,7 +20469,6 @@ cobrarán, además, los siguientes recargos a partir de la fecha de dicha notifi
 (a) Por una demora en el pago de treinta (30) días o menos, no habrá recargo;
 (b) por una demora en el pago en exceso de treinta (30) días, pero que no exceda de sesenta (60)
 días, cinco por ciento (5%) del monto no pagado; o
-
 (c) por una demora en el pago en exceso de sesenta (60) días, diez por ciento (10%) del monto no
 pagado.
 
@@ -20469,12 +20512,12 @@ procedimiento en corte para el cobro de la patente o de la obligación con respe
 patente, contra la persona o contra el último cesionario anterior, respectivamente, entonces
 el periodo de prescripción para la tasación de la obligación del cesionario expirará un (1)
 año después del diligenciamiento de la ejecución en el procedimiento en el tribunal.
-
 (3) En el caso de la obligación de un fiduciario, no más tarde de un (1) año después de
 surgir la obligación, o no más tarde de la expiración del periodo para el cobro de la patente
 respecto a la cual surge dicha obligación, cualquiera de ellos que sea lo posterior.
 (4) Cuando antes de la expiración del período prescrito en el párrafo (1), (2) o (3) para tasar
 la obligación, ambos, el Director de Finanzas y cesionario o el fiduciario hubieren acordado
+
 por escrito tasar la obligación después de dicho periodo, la obligación podrá ser tasada en
 cualquier momento anterior a la expiración del periodo que se acuerde. El periodo así
 acordado podrá prorrogarse por acuerdos escritos sucesivos hechos antes de la expiración
@@ -20513,7 +20556,6 @@ este Código. Al hacerse dicha solicitud el Tribunal de Primera Instancia podrá
 presentación de todos dichos libros, papeles, documentos, correspondencia y otra evidencia, la
 producción de los cuales, a juicio del Tribunal, es necesario para permitir al cesionario determinar
 la responsabilidad de la persona o del cesionario anterior, siempre que ello no resulte en
-
 contratiempo indebido para la persona o para el cesionario anterior. Dicho examen se conducirá
 en aquella fecha y lugar que designe el Tribunal.
 
@@ -20559,9 +20601,9 @@ Artículo 7.231— Reintegros y Créditos (21 L.P.R.A. § 8193)
 (a) Autorización —
 (1) Pago en exceso — Cuando se haya hecho un pago en exceso de cualquier patente
 impuesta por autorización de este Código, el monto de dicho pago en exceso se acreditará
-
 contra cualquier patente sobre volumen de negocio o plazo de la misma entonces exigible
 a la persona, y cualquier remanente se reintegrará inmediatamente a la persona.
+
 (b) Limitaciones —
 (1) Periodo de prescripción — A menos que una reclamación de crédito o reintegro sea
 radicada por la persona dentro de cuatro (4) años desde la fecha en que la declaración fue
@@ -20573,7 +20615,6 @@ la fecha en que la patente fue pagada, a menos que antes del vencimiento de dich
 la persona radicare una reclamación por dicho crédito o reintegro.
 (2) Monto del crédito o reintegro — El monto del crédito o reintegro no excederá de la
 parte de la patente pagada—
-
 (i) Si se rindió declaración por la persona, y a la reclamación se radicó dentro de
 cuatro (4) años desde la fecha en que rindió la declaración—durante los cuatro (4)
 años inmediatamente precedentes a la radicación de la reclamación.
@@ -20604,9 +20645,9 @@ de dicho acuerdo. El monto del crédito o reintegro no excederá del total de la
 patente pagada:
 (i) Durante los tres (3) años inmediatamente precedentes a la formalización de tal
 acuerdo, o si dicho acuerdo fue formalizado dentro de cuatro (4) años desde la fecha
-
 en que se rindió la declaración durante los cuatro (4) años inmediatamente
 precedentes a la formalización de dicho acuerdo;
+
 (ii) después de la formalización del acuerdo y antes de la expiración del período
 dentro del cual el Director de Finanzas pudiere hacer una tasación conforme a tal
 acuerdo o de cualquier prórroga de dicho periodo, y
@@ -20647,11 +20688,11 @@ Tribunal de Primera Instancia tendrá facultad para determinar el monto de dicho
 y dicho monto será, cuando la decisión del Tribunal de Primera Instancia sea firme, acreditado o
 reintegrado a la persona. No se hará tal crédito o reintegro de parte alguna de la persona a menos
 que el Tribunal de Primera Instancia determine en su decisión:
-
 (1) Que dicha parte fue pagada:
 (i) Dentro de tres (3) años antes de radicarse la reclamación, del envío por correo
 de la notificación de deficiencia o de la formalización de un acuerdo entre el
 Director de Finanzas y la persona conforme a la Artículo 7.209 de este Código para
+
 prorrogar más allá del período prescrito en el Artículo 7.208 el periodo dentro del
 cual el Director de Finanzas pudiere tasar la patente, cualquiera que fuere lo
 anterior; o
@@ -20696,6 +20737,7 @@ Artículo 7.234 — Examen de Libros y de Testigos (21 L.P.R.A. § 8196)
 (a) Para determinar responsabilidad de la persona — Con el fin de determinar la corrección de
 cualquier declaración o con el fin de preparar una declaración cuando ninguna se hubiere rendido,
 el Recaudador Oficial podrá, por conducto de cualquier funcionario o empleado de la División de
+
 Recaudaciones del municipio, examinar cualesquiera libros, papeles, constancias o memorándums
 pertinentes a las materias que deben incluirse en la declaración y podrá requerir la comparecencia
 de la persona que rinde la declaración o la de cualquier oficial o empleado de dicha persona o la
@@ -20734,7 +20776,6 @@ Artículo 7.237 — Declaraciones de Oficio (21 L.P.R.A. § 8199)
 (a) Facultad del Director de Finanzas — Si cualquier persona dejare de rendir una declaración en
 la fecha prescrita por ley, el Director de Finanzas hará la declaración por la información que él
 tenga y por aquella otra información que pueda obtener mediante testimonio o de otro modo.
-
 (b) Validez de la declaración — Cualquier declaración así hecha y suscrita por el Director de
 Finanzas, o por cualquier funcionario o empleado de la División de Recaudaciones Municipal, será
 prima facie correcta y suficiente para todos los fines legales.
@@ -20780,11 +20821,11 @@ formalizar cualquier acuerdo final, voluntariamente:
 (1) Ocultación de propiedad — Ocultare de cualquier funcionario o empleado de los
 municipios del Gobierno de Puerto Rico cualquier propiedad perteneciente a la persona o
 de otra persona responsable respecto a la patente, u ocultación de propiedad.
-
 (2) Supresión, falsificación y destrucción de evidencia— Recibiere, destruyere, mutilare o
 falsificare cualquier libro, documento o constancia, o hiciere bajo juramento cualquier
 declaración falsa, relativa al caudal o a la condición financiera de la persona o de otra
 persona responsable respecto a la patente, será culpable de delito menos grave y castigada
+
 con multa no mayor de quinientos (500) dólares o reclusión por no más de seis (6) meses
 en la institución penal que designe el Secretario de Justicia, o ambas penas.
 
@@ -20825,11 +20866,11 @@ el pago definitivo de las mismas hasta que dicho cheque certificado, cheque del
 gerente o cheque del cajero, o giro, así recibido, haya sido debidamente pagado.
 (ii) Cheque o giro no pagado — Si cualquier cheque o giro así recibido no fuere
 debidamente pagado, un municipio del Gobierno de Puerto Rico tendrá además su
-
 derecho a obtener el pago del deudor de la patente un gravamen por el monto de
 dicho cheque sobre todo el activo del banco contra el cual estuviere librado o por el
 monto de dicho giro sobre todo el activo del librador del mismo; y dicho monto será
 pagado de su activo con preferencia a cualesquiera o a todas las otras reclamaciones
+
 de cualquier clase contra dicho banco o librador, excepto los desembolsos y gastos
 de administración necesarios.
 (b) Otros cheques —
@@ -20871,11 +20912,11 @@ inicie el proceso de embargo, conforme al procedimiento de apremio, bienes inmue
 reales de la persona para asegurar o hacer efectivo el pago de dichas patentes, incluyendo intereses,
 penalidades, cantidades adicionales y adiciones a las mismas. El Registrador de la Propiedad
 anotará dicho embargo en el Registro de Embargo de Bienes Inmuebles a favor del municipio
-
 correspondiente y, además, tomará nota del mismo al margen o a continuación de las inscripciones
 de los bienes inmuebles o derechos reales del contribuyente. Si el municipio correspondiente se
 adjudicare para el cobro de dichas patentes y demás cantidades adicionales una propiedad
 inmueble o derecho real sujeto a un gravamen preferente anterior, el dueño de tal gravamen podrá
+
 ejecutarlo contra dicha propiedad haciendo al municipio correspondiente parte demandada en el
 procedimiento que se siga.
 
@@ -20916,12 +20957,12 @@ declaración o el cual documento ella no creyere ser ciertos y correctos en cuan
 hecho pertinente, será culpable de delito menos grave y castigada con multa no mayor de
 quinientos (500) dólares o reclusión por no más de seis (6) meses en la institución penal
 que designe el Secretario de Justicia, o ambas penas.
-
 (2) Firma que se presume auténtica — El hecho de que el nombre de un individuo aparezca
 firmado en una declaración u otro documento radicado será prueba prima facie, para todos
 los fines, de que efectivamente él firmó la declaración u otro documento.
 (3) Declaración en lugar de juramento — La Oficina de Gerencia Municipal, bajo
 reglamentos prescritos, podrá exigir que cualquier declaración u otro documento que deba
+
 rendirse bajo cualquier disposición de este Código contenga o sea autenticado mediante
 una declaración escrita de que la declaración u otro documento se ha rendido bajo las
 penalidades de perjurio, y dicha declaración sustituirá a cualquier juramento de otro modo
@@ -20961,13 +21002,13 @@ recibiere cualquier honorario, compensación o gratificación, excepto según se
 por ley, por el desempeño de cualquier deber; o
 (2) que voluntariamente dejare de desempeñar cualquiera de los deberes impuestos por este
 Código, o
-
 (3) que negligentemente o intencionalmente permitiere cualquier violación de este Código
 por cualquier persona, o
 (4) que directa o indirectamente solicitare o intentare cobrar como pago, regalo o en
 cualquier otra forma, cualquier cantidad de dinero u otra cosa de valor por la transacción,
 ajuste o arreglo de cualquier cargo o reclamación por cualquier violación o alegada
 violación de este Código, incurrirá en delito menos grave y será castigado con multa no
+
 menor de cien (100) dólares ni mayor de quinientos (500) dólares y con reclusión por no
 menos de un (1) mes ni más de seis (6) meses en la institución penal que designe el
 Secretario de Justicia.
@@ -21049,7 +21090,6 @@ pagarés en anticipación de bonos de los municipios, concediendo amplios podere
 para comprar y llevar a cabo dicha política pública del Gobierno de Puerto Rico. Se declara,
 además, de interés público y como política del Gobierno de Puerto Rico, que este pueda separar
 fondos para establecer reservas autorizadas bajo este Código para el pago de principal e intereses
-
 de los bonos de dicha agencia para así proveer garantía y seguridad a los tenedores de dichos
 bonos.
 
@@ -21057,6 +21097,7 @@ Artículo 7.253— Creación de la Agencia (21 L.P.R.A. § 8222)
 
 (a) Por la presente se crea y establece una entidad corporativa y política que constituye una
 corporación pública e instrumentalidad gubernamental del Gobierno de Puerto Rico con el nombre
+
 de Agencia de Financiamiento Municipal de Puerto Rico. La Agencia se constituye como una
 instrumentalidad del Gobierno de Puerto Rico para ejercer funciones gubernamentales públicas y
 esenciales, y el ejercicio por la Agencia de los poderes concedidos por este Código se considerarán
@@ -21094,7 +21135,6 @@ este Código u otra ley, para el manejo de sus asuntos y negocios, para el nombr
 de los miembros de la Junta y el poder que dichos comités tendrán, el título, cualificaciones,
 términos, compensación, nombramientos, separación y obligaciones de los oficiales y empleados.
 Disponiéndose, sin embargo, que dichos reglamentos no serán alterados, enmendados, o
-
 derogados, a menos que las propuestas alteraciones, enmiendas o derogaciones hayan sido
 notificadas por escrito a todos los miembros de la Junta por lo menos con una (1) semana de
 antelación a la reunión en que se haya de considerar el asunto.
@@ -21143,6 +21183,7 @@ Artículo 7.255 — Compra de Bonos Municipales (21 L.P.R.A. § 8224)
 La Agencia queda autorizada para comprar bonos municipales o pagarés municipales en
 anticipación de bonos, con cualesquiera fondos de la misma disponibles para tal propósito en venta
 pública o privada por el precio y sujeto a aquellos términos que ella determine. La Agencia podrá
+
 comprometer, para el pago de los intereses y principal de cualesquiera bonos o pagarés en
 anticipación de bonos de la Agencia, todo o cualquier parte de los bonos municipales o pagarés
 municipales en anticipación de bonos que así compre, incluyendo el pago de principal e intereses
@@ -21183,12 +21224,12 @@ entrega. Todos los bonos emitidos bajo las disposiciones de este Código tendrá
 por la presente se declara que tienen, entre los tenedores futuros de los mismos, todas las
 características e incidencias de instrumentos negociables bajo la ley de instrumentos negociables
 de Puerto Rico, Ley 208-1995, según enmendada, conocida como "Ley de Transacciones
-
 Comerciales". Los bonos pueden emitirse en forma de cupones o registrables o en ambas formas
 según lo determine la Agencia, y se puede disponer para el registro de bonos de cupones en cuanto
 al principal solamente así como en cuanto al principal e intereses y para la reconversión de bonos
 registrados en cuanto a principal e intereses, en bonos de cupones. La Agencia podrá vender tales
 bonos en la forma, bien a través de pública subasta o en venta privada, y por aquel precio
+
 determinado que es para los mejores intereses de la misma. El producto de la venta de tales bonos
 será desembolsado para los propósitos para los cuales fueron emitidos y sujeto a aquellas
 restricciones, si alguna, provista en la resolución autorizando los mismos o según dispuesto en el
@@ -21227,13 +21268,13 @@ cualquier parte de los fondos de la Agencia disponibles para tales propósitos, 
 limitación:
 (a) El pago de principal e intereses sobre bonos municipales o pagarés municipales en anticipación
 de bonos;
-
 (b) el producto de la venta de tales bonos municipales o pagarés municipales en anticipación de
 bonos, y
 (c) cualesquiera fondos asignados o transferidos a la Agencia por el Gobierno de Puerto Rico. Tal
 contrato de fideicomiso o resolución autorizando la emisión de tales bonos puede proveer para el
 establecimiento y operación de aquellas reservas que la Agencia determine que son apropiadas, y
 puede incluir estipulaciones en cuanto a los deberes de la Agencia en relación con la adquisición
+
 de bonos municipales, o pagarés municipales en anticipación de bonos, la sustitución de
 cualesquiera bonos municipales o pagarés municipales en anticipación de bonos como garantía al
 pago de los bonos de la Agencia, y el cobro del principal y los intereses de cualesquiera bonos
@@ -21270,7 +21311,6 @@ pagarés municipales en anticipación de bonos, cualquier municipio puede vender
 municipales o pagarés municipales en anticipación de bonos a la Agencia sin límite en cuanto a la
 denominación de tales bonos y los mismos pueden ser plenamente registrados, registrables en
 cuanto a principal solamente o pueden ser al portador y pueden devengar aquel tipo o tipos de
-
 interés según provisto en este Artículo, pueden ser evidenciados en tal forma y contener otras
 disposiciones no inconsistentes con este Código, pueden ser vendidos a la Agencia sin necesidad
 de un anuncio a un precio no menor del autorizado por ley más intereses acumulados, todo según
@@ -21318,13 +21358,13 @@ Con el fin de asegurar aún más el mantenimiento de dichos fondos de reserva pa
 servicio de la deuda al nivel requerido, deberá separarse y pagarse anualmente a la Agencia para
 ser depositado en cada uno de los fondos de reserva para el pago del servicio de la deuda, aquella
 cantidad, si alguna, que el Presidente de la Agencia certifique al Secretario de Hacienda como
-
 necesaria para restablecer dichos fondos de reserva a una cantidad equivalente a la reserva
 requerida para el pago del servicio de la deuda. El Presidente deberá anualmente en o antes del
 primero (1ero) de diciembre preparar y enviar al Secretario de Hacienda su certificación
 determinando dicha cantidad, si alguna, que sea requerida para establecer cada uno de dichos
 fondos de reserva al nivel requerido para el pago del servicio de la deuda, y la cantidad o cantidades
 así certificadas, si algunas, serán separadas y pagadas a la Agencia de cualesquiera fondos
+
 disponibles o fondos no comprometidos en el fondo general del Tesoro Público durante el entonces
 año fiscal corriente del Gobierno de Puerto Rico, y si no hubiese fondos disponibles, el Secretario
 de Hacienda deberá solicitar la cantidad así certificada al Director de la Oficina de Gerencia y
@@ -21363,7 +21403,6 @@ Artículo 7.263 — Exención Contributiva (21 L.P.R.A. § 8232)
 Por la presente se determina y declara que los propósitos para los cuales la Agencia se establece
 y ha de ejercer sus poderes son en todos sus aspectos fines públicos para beneficio del Gobierno
 de Puerto Rico, y que por lo tanto, la Agencia no vendrá obligada a pagar ninguna clase de
-
 contribución, arbitrio o impuesto sobre sus propiedades o los que estén bajo su jurisdicción, control
 o posesión, ni sobre los ingresos que derive de sus actividades y propiedades.
 
@@ -21410,6 +21449,7 @@ las finanzas municipales.
 Se declara como política pública del Gobierno de Puerto Rico que los municipios quedan
 autorizados a contratar empréstitos, a contraer obligaciones garantizadas con el producto de los
 ingresos o recursos derivados del impuesto municipal sobre ventas y uso al detal, y a emitir bonos
+
 o pagarés de obligación general, bonos de rentas, bonos de obligación especial y bonos de
 refinanciamiento, según se dispone en este Código.
 
@@ -21451,9 +21491,9 @@ Bonos, Pagarés o Instrumentos de Refinanciamiento, y el mantenimiento de aquell
 requeridas por dichos Bonos, Pagarés o Instrumentos de Refinanciamiento. Salvo otra cosa que
 disponga la AAFAF mediante reglamento, los municipios no podrán autorizar Bonos, Pagarés o
 Instrumentos de Refinanciamiento a menos que el valor presente del agregado del principal y de
-
 los intereses sobre los Bonos, Pagarés o Instrumentos de Refinanciamiento sea menor que el valor
 presente del agregado del principal y de los intereses sobre los Bonos, Pagarés o Instrumentos
+
 vigentes a ser refinanciados. La AAFAF establecerá mediante reglamento el método de computar
 el valor presente.
 (e) Pagarés en Anticipación de Bonos para cualesquiera de los propósitos para los cuales se pueden
@@ -21779,6 +21819,7 @@ Secretario Municipio de ________________
 
 (b) Excepto en casos de emergencia, según se dispone en este Capítulo, ninguna ordenanza o
 resolución autorizando al municipio a incurrir en una obligación al amparo de este Código, será
+
 efectiva antes de transcurrido un término de diez (10) días a partir de la fecha de publicación del
 Aviso de Aprobación.
 
@@ -21821,9 +21862,9 @@ y serán pagaderos en la moneda de curso legal de Estados Unidos de América que
 pago sea utilizada para el pago de deudas públicas y privadas, según se disponga en la ordenanza
 o en la resolución que autoriza los bonos o pagarés o en una resolución posterior de la Legislatura.
 La Legislatura está autorizada a delegar, mediante ordenanza o resolución, en el Alcalde o en la
-
 AAFAF la autoridad para establecer los términos de los bonos o pagarés incluyendo, sin limitarse
 a, la determinación de la tasa o tasas de interés o de la fórmula o fórmulas para determinar la tasa
+
 o tasas de interés y las fechas de vencimiento del principal y los intereses sobre los bonos o pagarés
 a ser emitidos.
 (b) Los demás instrumentos de crédito autorizados bajo las disposiciones de este Código serán de
@@ -22679,6 +22720,7 @@ Artículo 7.304— Utilización del Fondo de COFIM (21 L.P.R.A. § 8293)
 
 (a) El depósito de la COFIM será depositado directamente en el Fondo de Redención de la COFIM
 y se utilizará exclusivamente para pagar o refinanciar, directa o indirectamente, toda o parte de las
+
 obligaciones de la COFIM para cumplir con los propósitos establecidos en el Artículo 7.302 de
 este Código. Por la presente, se autoriza a la COFIM a pignorar o de otra forma comprometer, todo
 o parte del depósito de la COFIM únicamente para el pago:
@@ -22716,7 +22758,6 @@ del municipio, según corresponda; disponiéndose que, a partir del °1 de julio
 ni la Autoridad Fiscal tendrán autorización alguna de hacer adelantos pagaderos de la
 Transferencia Municipal; disponiéndose además, que cualquier adelanto insoluto hecho por la
 AAFAF antes del 1° de julio de 2016 será pagado según se provee en este Código.
-
 (c) Los bonos y otras obligaciones de la COFIM no constituirán una obligación o deuda del
 Gobierno de Puerto Rico, ni de sus otras instrumentalidades. Tampoco será responsable el
 Gobierno de Puerto Rico, ni sus otras instrumentalidades, por el pago de dichos bonos u
@@ -22763,13 +22804,13 @@ documentación autorizando los bonos de la COFIM; o
 (2) no limitará o restringirá los poderes que por la presente se confieren en este Código o
 los derechos de la COFIM a cumplir con sus acuerdos con los tenedores de los bonos, hasta
 tanto dichos bonos, de cualquier fecha, sean conjuntamente con los intereses sobre los
-
 mismos, totalmente solventados y retirados. Ninguna enmienda a este Código menoscabará
 obligación alguna o compromisos de la COFIM.
 (d) Si el depósito de la COFIM resultare ser en cualquier momento mayor que las cantidades
 necesarias para pagar el principal de y los intereses sobre los bonos de la COFIM en circulación,
 si alguno, o hacer cualquier otro pago relacionado con otras obligaciones incurridas por la COFIM,
 incluyendo pagos bajo contratos de intercambio de tasas de interés, en relación con el dinero
+
 tomado a préstamo o los bonos emitidos por la COFIM para el pago de los cuales el depósito de
 la COFIM haya sido pignorado, dicho exceso se distribuirá inmediatamente conforme al Artículo
 7.303(b) de este Código.
@@ -25244,7 +25285,7 @@ no ha sido lotificada ni mejorada con edificaciones residenciales, comerciales e
 
 También incluye aquellas áreas a las salidas de los pueblos que están lotificadas y edificadas pero
 
-fuera de los límites fijados y clasificados por la Junta de Planificación de Puerto Rico como zona
+fuer a de los límites fijados y clasificados por la Junta de Planificación de Puerto Rico como zona
 
 urbana.
 
@@ -25282,11 +25323,11 @@ Capítulo III - Poderes y Facultades del Alcalde
 1.014 Renuncia del Alcalde y Forma de Cubrir la Vacante
 1.015 Vacante de Candidato Independiente
 1.016 Sucesión Interina del Alcalde en Vacante Permanente
-
 1.017 Destitución del Alcalde
 1.018 Facultades, Deberes y Funciones Generales del Alcalde
 1.018-A Planes para las Sentencias Finales y Firmes
 1.019 Obligaciones del Alcalde Respecto a la Legislatura Municipal
+
 Capítulo IV - Poderes y Facultades de la Legislatura Municipal
 1.020 Legislatura Municipal
 1.021 Requisitos para el Cargo de Legislador Municipal
@@ -25296,15 +25337,14 @@ Capítulo IV - Poderes y Facultades de la Legislatura Municipal
 1.025 Renuncia de Legislador Municipal
 1.026 Muerte o Incapacidad Permanente de Legislador Municipal
 1.027 Renuncia en Pleno y No Toma de Posesión de los Miembros Electos de la
-
 Legislatura Municipal
 1.028 Separación del Cargo de Legislador Municipal
 1.029 Residenciamiento de Legislador Municipal
 1.030 Procedimientos Para Cubrir Vacantes
 1.031 Procedimiento para Cubrir Vacante de Legislador Municipal Electo bajo
-
 Candidatura Independiente
 1.032 Obvenciones a los Legisladores Municipales
+
 1.033 Licencia de Legisladores Municipales
 1.034 Comité de Transición en el Año de las Elecciones Generales
 Capítulo V - Proceso Legislativo Municipal
@@ -25329,7 +25369,6 @@ Capítulo VI - Jurisdicción de los Tribunales de Justicia
 1.052 Límites de Responsabilidad por Daños y Perjuicios
 1.053 Acciones por Daños y Perjuicios No Autorizadas
 1.054 Asistencia Legal
-
 1.055 Exención de Derechos
 
 Libro II – Administración Municipal —
@@ -25352,15 +25391,16 @@ Capítulo II - Organización Administrativa Municipal
 Capítulo III - Documentos y Propiedad
 2.011 Obligación de los Municipios
 2.012 Custodia y Control de la Propiedad Municipal
+
 2.013 Traspaso de Fondos, Propiedad, Libros y Conservación de Documentos Públicos
 2.014 Contratación de Servicios
 2.015 Sobre Documentos Públicos
-
 Capítulo IV- Adquisición y Disposición de Bienes Muebles e Inmuebles
 2.016 Bienes Municipales
 2.017 Adquisición y Administración de Bienes Municipales
 2.018 Adquisición de Bienes por Expropiación Forzosa
 2.019 Autorización a los Municipios para Adquirir Bienes Inmuebles sin el Requisito de
+
 Obtener una Consulta de Transacción
 2.020 Adquisición del Gobierno Estatal al Municipio
 2.021 Enajenación de Bienes
@@ -25376,11 +25416,10 @@ Obtener una Consulta de Transacción
 2.031 Arrendamiento de Locales en Plazas de Mercado
 2.032 Cesión de Facilidades, Bienes y Fondos para Bibliotecas
 2.033 Donativos de Fondos y Propiedad y Prestación de Otras Facilidades a Entidades Sin
-Fines de Lucro
 
+Fines de Lucro
 2.034 Donativos de Fondos
 Capítulo V - Adquisición de Equipos, Suministros y Servicios
-
 2.035 Subasta Pública-Solicitud de Propuestas y Solicitud de Cualificaciones-Norma General
 2.036 Compras Excluidas de Subasta Pública
 2.037 Compra de Equipo Pesado Fuera de Puerto Rico
@@ -25399,6 +25438,7 @@ Capítulo VI - Recursos Humanos
 2.049 Proceso de Selección a Puestos de Carrera
 2.050 Ascensos, Traslados, Descensos y Adiestramientos
 2.051 Disposiciones sobre Retención
+
 2.052 Deberes y Obligaciones de los Empleados
 2.053 Acciones Disciplinarias
 2.054 Cesantías y Otras Separaciones
@@ -25424,11 +25464,9 @@ Alcohol
 2.072 Administración de Pruebas para la Detección de Sustancias Controladas y Uso de
 
 Alcohol a Funcionarios o Empleados
+2.073 Administración de Pruebas para la Detección de Sustancias Controladas y Uso de Alcohol
 
-2.073 Administración de Pruebas para la Detección de Sustancias Controladas y Uso de
-Alcohol a Funcionarios o Empleados del Orden Público o que Ocupen Puestos o Cargos
-Sensitivos
-
+a Funcionarios o Empleados del Orden Público o que Ocupen Puestos o Cargos Sensitivos
 2.074 Presunción Controvertible
 2.075 Pruebas para la Detección de Sustancias Controladas y Uso de Alcohol; Procedimiento
 2.076 Orientación, Tratamiento y Rehabilitación
@@ -25447,6 +25485,7 @@ Capítulo VIII – Finanzas Municipales
 2.088 Cobro de Deudas Registradas a Favor del Municipio
 2.089 Desembolso de Fondos
 2.090 Legalidad y Exactitud de Gastos; Responsabilidad
+
 2.091 Autorización para Incurrir en Gastos u Obligaciones en Exceso de Créditos
 2.092 Obligaciones en los Libros
 2.093 Prohibición de Pagos a Deudores
@@ -25469,7 +25508,6 @@ Capítulo IX – Presupuesto
 Capítulo X – Arbitrios y Contribuciones Municipales
 2.109 Facultades para Imponer Contribuciones, Tasas, Tarifas y Otras
 2.110 Pago del Arbitrio de Construcción - Reclamaciones y Otros
-
 2.111 Gravamen Preferente
 2.112 Contribución Adicional Especial para Instalaciones de Desperdicios Sólidos
 2.113 Exención de Contribuciones
@@ -25493,10 +25531,12 @@ Capítulo I- Control de Acceso
 3.005 Penalidades por Anuncios Engañosos la Venta de Viviendas en Urbanizaciones con
 Control de Acceso
 3.006 Excepciones para el Control de Acceso
+
 3.007 Sanciones por Incumplimiento a los Requisitos de Permisos de Control de Acceso
 3.008 Inscripción de Control de Acceso en el Registro de la Propiedad
 3.009 Cancelación por Incumplimiento de Disposiciones Control de Acceso
 3.010 Control del Tráfico de Vehículos de Motor y Uso Público en Ciertas Calle,
+
 Obligación de Contribuir Proporcionalmente; Propietarios
 3.011 Excepciones para Preferencia de Créditos
 3.012 Responsabilidad Solidaria de Adquirientes Voluntarios e Involuntarios
@@ -25505,20 +25545,18 @@ Obligación de Contribuir Proporcionalmente; Propietarios
 3.015 Derechos de Propietarios que no Autoricen Control de Acceso
 3.016 Notificación de Cambios a la Junta o Consejo
 3.017 Modificación al Control de Acceso
-
 Capítulo II - Procedimiento para Decretar Cierre de Calles y Caminos
 3.018 Cierre de Calles y Caminos
 3.019 Reparación de Vías y Facilidades Afectadas por Obras de Agencias o
-Instrumentalidades Gubernamentales
 
+Instrumentalidades Gubernamentales
 Capítulo III - Instalaciones Municipales y Suministros de Agua
+
 3.020 Reducción en Abastos de Agua; Gastos
 3.021 Mantenimiento de las Instalaciones Públicas
-
 Capítulo IV - Policía Municipal
 3.022 Facultades y Obligaciones Generales
 3.023 Comisionado Municipal; Facultades y Deberes
-
 3.024 Reglamento
 3.025 Poderes y Responsabilidades
 3.026 Nombramientos; Normas de Recursos Humanos; Período Probatorio; Rangos
@@ -25542,6 +25580,7 @@ Capítulo VI - Reciclaje y Manejo de Desperdicios Sólidos
 
 Reciclaje
 3.042 Poderes y funciones
+
 3.043 Consorcios Municipales para Reciclaje
 3.044 Separación de Desperdicios Sólidos
 3.045 Materiales Reciclables
@@ -25564,7 +25603,6 @@ Capítulo VII -Traspaso de Instalaciones Recreativas
 3.061 Documentos para Certificar
 3.062 Condiciones Restrictivas
 3.063 Traspaso de Escrituras
-
 3.064 Responsabilidades del Municipio
 3.065 Condiciones del Traspaso de las Facilidades Comunitarias
 3.066 Existencia de Otro Convenio
@@ -25591,7 +25629,7 @@ Capítulo I - Proceso de Reforma del Gobierno Municipal
 4.002 División de Asuntos de la Comunidad
 4.003 Funciones de la División de Asuntos de la Comunidad
 4.004 Establecimiento de Zonas de Mejoramiento Residencial y Distritos de Mejoramiento
-Comercial.
+Comercial
 4.005 Community Land Bank (CLB)
 4.006 Consejo Asesor Comunitario
 
@@ -25611,8 +25649,8 @@ Capítulo III - Procesos para la Reparación y Eliminación de Viviendas Inadecu
 4.017 Notificación
 4.018 Recurso Judicial
 4.019 Facultades del Funcionario Público Designado
-
 4.020 Determinación de Gastos
+
 Capítulo IV - Distribución de los Fondos Federales del Community Development Block Grant
 Program (CDBG) entre los Municipios
 
@@ -25632,6 +25670,7 @@ Capítulo I - Corporación para el Desarrollo de Municipios
 5.007 Conflicto de Intereses
 5.008 Facultades de las Corporaciones Especiales
 5.009 Miembros
+
 5.010 Bonos y Obligaciones Financieras
 5.011 Exención Contributiva
 5.012 Documentos de la Corporación
@@ -25639,7 +25678,6 @@ Capítulo I - Corporación para el Desarrollo de Municipios
 5.014 Sindicatura o Administración Judicial
 5.015 Proceso de Conversión en el Certificado de Incorporación
 5.016 Corporaciones sin Fines de Lucro
-
 Capítulo II – Reglamentación de los Negocios Ambulantes
 5.017 Propósitos Generales
 5.018 Reglamentación de Negocios Ambulantes
@@ -25649,7 +25687,6 @@ Capítulo II – Reglamentación de los Negocios Ambulantes
 5.022 Operación de Negocio Ambulante sin Licencia o en Violación a las Leyes y Reglamentos
 5.023 Contenido de la Ordenanza Municipal
 5.024 Obligaciones de las Agencias Públicas sobre Negocios Ambulantes
-
 Capítulo III - Incentivos para el Desarrollo Económico y Turístico Municipal
 5.025 Política Pública
 5.026 Alcance
@@ -25659,7 +25696,6 @@ Capítulo III - Incentivos para el Desarrollo Económico y Turístico Municipal
 5.030 Vigencia del Decreto
 5.031 Ingresos Contributivos Gubernamentales Relacionados al Decreto
 5.032 Reglas Especiales para Juegos de Azar
-
 5.033 Certificación del Concesionario
 5.034 Limitación al Trato Contributivo Preferencial
 5.035 Licencia de Juegos de Azar
@@ -25679,6 +25715,7 @@ Capítulo I – Ordenamiento Territorial
 6.006 Planes de Ordenación
 6.007 Plan Territorial
 6.008 El Memorial, El Programa y la Reglamentación del Plan Territorial
+
 6.009 Programa y Plan de Ensanche
 6.010 Plan de Área
 6.011 Elaboración, Adopción y Revisión de Planes de Ordenación
@@ -25690,9 +25727,11 @@ Capítulo I – Ordenamiento Territorial
 6.017 Decisiones en Casos Especiales
 6.018 Notificación de Decisiones de la Oficina de Permisos
 6.019 Elevación del Expediente; Anulación de Decisión o Acción Municipal; Reconsideraciones,
+
 Apelaciones y Revisiones de Decisiones del Municipio
 6.020 Facultades y Recursos Legales para el Cumplimiento de la Reglamentación Vigente
 6.021 Aprobaciones, Autorizaciones, Permisos y Enmiendas a los Planos de Ordenación
+
 Una Vez Entre en Vigencia un Plan de Ordenación y No Haya Transferencias de
 Competencias a los Municipios
 6.022 Planes Territoriales en Desarrollo a la Vigencia de este Código
@@ -25704,7 +25743,6 @@ Competencias a los Municipios
 6.028 Eslabonamientos
 6.029 Requerimiento de Instalaciones Dotacionales
 6.030 Reparcelación
-
 6.031 Reglamentación para las Nuevas Competencias
 6.032 Fondos para la Elaboración de Planes Territoriales, Planes de Área y Planes de Ensanche
 Capítulo II – Delegación de Competencias
@@ -25724,6 +25762,7 @@ Libro VII – Hacienda Municipal
 Capítulo I – Centro de Recaudación de Ingresos Municipales
 7.001 Centro de Recaudación de Ingresos Municipales (CRIM)
 7.002 Propósito y Naturaleza
+
 7.003 Facultades y Deberes Generales
 7.004 Junta de Gobierno – Integración
 7.005 Junta de Gobierno - Organización Interna
@@ -25745,12 +25784,11 @@ Capítulo I – Centro de Recaudación de Ingresos Municipales
 7.021 Inmunidad; Límite de Responsabilidad Civil
 7.022 Penalidades en lo Relativo al CRIM
 7.023 Asignación de Fondos para el Funcionamiento del CRIM
-
 Capítulo II – Contribución Municipal sobre la Propiedad
 7.024 Contribución Municipal sobre la Propiedad
 7.025 Tipo de Contribución sobre Bienes Muebles e Inmuebles – Contribución Básica,
-Propiedad No Exenta o Exonerada
 
+Propiedad No Exenta o Exonerada
 7.026 Contribución Especial para la Amortización y Redención de Obligaciones Generales del Estado
 7.027 Recaudación e Ingresos de Contribuciones en Fondos y Aplicación del Producto de las
 
@@ -25772,6 +25810,7 @@ los Agentes
 7.040 Autos y Órdenes Judiciales
 7.041 Revisión de Propiedad Inmueble; Propiedad no Tasada
 7.042 Catastro Digital de Puerto Rico. Actualización, Lotificaciones y Agrupaciones de Terrenos
+
 7.043 Registro de Tasación
 7.044 Acceso de los Municipios a los Registros de Tasación; Apelación del Municipio
 7.045 Propiedad Omitida en los Registros de Tasación
@@ -25802,10 +25841,9 @@ Cobrar la Contribución antes de su Vencimiento
 7.062 Propiedad que Garantice un Préstamo; Depósito de la Contribución con el Acreedor;
 
 Tasación Preliminar por el Acreedor Hipotecario; Autotasación por el Propietario
-
 7.063 Bienes de Fallecidos o Personas Acogidas a Procesos de Quiebra; Prelación de
-Contribuciones Adeudadas sobre Otras Deudas
 
+Contribuciones Adeudadas sobre Otras Deudas
 7.064 Pago de Contribuciones por Dueño del Gravamen, por el Inquilino o por el Arrendatario
 7.065 Procedimiento para la Revisión Administrativa e Impugnación Judicial de la
 
@@ -25824,9 +25862,10 @@ Contribución sobre la Propiedad Inmueble
 7.077 Aviso de Embargo; Anuncio de la Subasta
 7.078 Subasta; Notificación
 7.079 Venta de Bienes Inmuebles
-7.080 Subasta; Notificación y Entrega del Sobrante al Contribuyente; Efecto sobre el Derecho
 
+7.080 Subasta; Notificación y Entrega del Sobrante al Contribuyente; Efecto sobre el Derecho
 de Redención
+
 7.081 Prórroga o Posposición de la Venta
 7.082 Venta No Autorizada; Penalidad
 7.083 Compra Prohibida; Penalidad
@@ -25851,7 +25890,6 @@ de Contribuciones sobre la Propiedad
 7.098 Otras Contribuciones Deberán ser Pagadas
 7.099 Decisión del CRIM Será Final
 7.100 Materia Prima Exenta —Definición
-
 7.101 Producto Terminado, Definición
 7.102 Exención de Contribuciones sobre la Propiedad
 7.103 Reglamentación
@@ -25874,6 +25912,7 @@ Planes y Programas de la Junta de Planificación
 7.116 Bienes con Imposibilidad de Construir
 7.117 Comienzo y Duración
 7.118 Uso productivo de Bienes Exentos; Revisión de Determinaciones
+
 7.119 Revisión de Determinaciones
 7.120 Exención de Bienes de Personas Desplazadas de sus Residencias por Proyectos de
 
@@ -25899,11 +25938,9 @@ Elegibilidad
 7.136 Valoración y Cómputo de la Contribución
 7.137 Fecha para Rendir Planilla y para el Pago de Contribuciones; Pagos en Exceso;
 Planilla de Oficio
-
 7.138 Deficiencias Regulares Notificación; Recursos
 7.139 Cobro Luego de Recurso ante el Tribunal de Primera Instancia
 7.140 Jurisdicción del Tribunal de Primera Instancia; Cantidades Adicionales o Adiciones a
-
 la Contribución
 7.141 Deficiencias Adicionales
 7.142 Error Matemático
@@ -25921,6 +25958,7 @@ la Contribución
 7.154 Tasación de Contribuciones en Peligro
 7.155 Antes de Notificarse la Deficiencia
 7.156 Alcance y Monto
+
 7.157 Quiebras y Sindicaturas
 7.158 Periodo de Prescripción para la Tasación de Deficiencia Regular
 7.159 Excepciones a la Prescripción de la Tasación de Deficiencia
@@ -25947,7 +25985,6 @@ Afirmación
 7.176 Personas Elegibles para Comprar las Deudas Contributivas Morosas Transferibles
 7.177 Notificaciones Previas a la Venta de Deudas Contributivas Morosas Transferibles
 7.178 Cancelación o Posposición de la Venta
-
 7.179 Continuación de Venta
 7.180 Certificado de Venta de Deudas Contributivas Morosas Transferibles
 7.181 Notificación Posterior a la Venta de la Deuda Contributiva Morosa Transferible
@@ -25968,6 +26005,7 @@ Afirmación
 7.196 Reglas y Reglamentos
 7.197 Derechos de los Contribuyentes Bajo la Legislación Anterior
 7.198 Balances Adeudados por Anticipo de Contribuciones
+
 Capítulo III - Patentes Municipales
 7.199 Autoridad para Imponer Patentes
 7.200 Volumen de Negocios
@@ -25992,7 +26030,6 @@ Capítulo III - Patentes Municipales
 7.219 Intereses y Adiciones a la Patente - Dejar de Rendir Declaración
 7.220 Intereses sobre Deficiencias
 7.221 Adiciones a la Patente en Caso de Deficiencia
-
 7.222 Adiciones a la Patente en Caso de Falta de Pago
 7.223 Prórroga para Pagar la Patente Informada en la Declaración
 7.224 Prórroga para Pagar Deficiencia
@@ -26013,6 +26050,7 @@ Capítulo III - Patentes Municipales
 7.239 Acuerdos Finales
 7.240 Cumplimiento de Citaciones y Requerimientos
 7.241 Prohibición de Revisión Administrativa de las Decisiones del Director de Finanzas
+
 7.242 Pago por Cheques o Giros
 7.243 Gravamen y Cobro de la Patente
 7.244 Prohibición de Recursos para Impedir la Tasación o el Cobro
@@ -26037,7 +26075,6 @@ Capítulo IV – Agencia para el Financiamiento Municipal
 7.262 Bonos de la Agencia - Inversión Legal
 7.263 Exención Contributiva
 7.264 Disposiciones
-
 7.265 Custodio
 7.266 Financiamiento Municipal
 Capítulo V – Financiamiento Municipal
@@ -26057,9 +26094,8 @@ Capítulo V – Financiamiento Municipal
 7.280 Firma de los Bonos, Pagarés o Cualesquiera Otros Instrumentos
 7.281 Reemplazo de Bonos y Pagarés Mutilados, Destruidos y/o Perdidos
 7.282 Negociabilidad de los Bonos, Pagarés o Cualesquiera Otros Instrumentos
-7.283 Limitaciones sobre la Cantidad de Deuda a Ser Incurrida: Bonos, Pagarés u Otros
+7.283 Limitaciones sobre la Cantidad de Deuda a Ser Incurrida: Bonos, Pagarés u Otros Instrumentos
 
-Instrumentos
 7.284 Disposición para el Pago de Obligaciones Generales Municipales: Primer Gravamen
 7.285 Proyectos Generadores de Rentas Autoliquidables
 7.286 Disposición de los Ingresos de Proyectos Generadores de Rentas
@@ -26083,7 +26119,6 @@ Capítulo VII - Corporación de Financiamiento Municipal
 7.302 Creación de la Corporación Pública
 7.303 Fondo de Redención de la COFIM
 7.304 Utilización del Fondo de COFIM
-
 7.305 Depósitos y Desembolsos
 7.306 Ratificación de Préstamos Existentes
 
@@ -26105,6 +26140,7 @@ como “Ley del Centro de Recaudación de Ingresos Municipales (CRIM)”; Ley N�
 de julio de 1974, según enmendada, conocida como "Ley de Patentes Municipales”; Ley 19-2014,
 según enmendada, conocida como “Ley de la Corporación de Financiamiento Municipal”; Ley
 Núm. 19 de 12 de mayo de 1977, según enmendada, conocida como “Ley de la Policía Municipal”;
+
 Ley 31–2012, según enmendada, conocida como “Ley para Viabilizar la Restauración de las
 Comunidades de Puerto Rico”; la Ley 120-2001, según enmendada, conocida como “Ley de
 Municipalización de Instalaciones Recreativas y Deportivas Comunitarias”; Ley Núm. 21 de 20
@@ -26122,14 +26158,14 @@ según enmendada, conocida como “Ley de la Agencia de Financiamiento Municipal
 Rico”; Ley 114-2009, según enmendada, conocida como “Para facultar a los Gobiernos
 Municipales a Crear Centros de Cuido Diurno”.
 
-Artículo 8.004 — Separabilidad.
+Artículo 8.004 — Separabilidad. (21 L.P.R.A. § 7001 nota)
 
 Si cualquier parte, cláusula, párrafo, artículo, o sección de este Código fuere declarado
 inconstitucional, o nulo, por un Tribunal competente, la sentencia a tal efecto dictada no afectará,
 perjudicará ni invalidará el resto de la misma. El efecto de dicha sentencia quedará limitado a la
-
 cláusula, párrafo, artículo, sección o parte de la misma que así hubiere sido declarado nulo o
 inconstitucional.
+
 Artículo 8.005 — Vigencia. Este Código entrará en vigor inmediatamente después de su
 aprobación.
 
