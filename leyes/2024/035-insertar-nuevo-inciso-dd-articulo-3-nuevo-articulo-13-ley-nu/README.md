@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 35 de 8 de abril de 2024: Resolución Conjunta para Designar el Parque de Bombas “Comandante
+# Ley Núm. 35 de 18 de enero de 2024: Para insertar un nuevo inciso (DD) en el Artículo 3 y un nuevo Artículo 13 en la Ley Núm. 430 de 2000, Ley de Navegación y Seguridad Acuática de Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250423010226 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/35-2024.pdf>
-- Date: 2024-04-08 (fecha de aprobación: "Resolución Conjunta No. 35 de 8 de abril de 2024"; en vigor el 8 de abril de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
-- Units: 4
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024035.htm>
+- Date: 2024-01-18 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2024-01-18; en vigor el 18 de enero de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
+- Units: 5
