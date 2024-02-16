@@ -1,6 +1,6 @@
-# Resolución Conjunta Núm. 17 de 16 de febrero de 2024: Para designar como “Calle Marcelino Orama”, el camino que da acceso al Sector los Orama en el Barrio Jayuya Abajo ubicado en el kilómetro 1.3 de la Carretera PR-144, en la jurisdicción del Municipio de Jayuya; y para otros fines relacionados.
+# Resolución Conjunta Núm. 17 de 16 de febrero de 2024: Para designar como “Calle Marcelino Orama”, el camino que da acceso al Sector los
 
-- Source: Asamblea Legislativa de Puerto Rico, Oficina de Servicios Legislativos (SUTRA), <https://sutra.oslpr.org/SutraFilesGen/143412/RCC0428%20enrolado.doc>
-- Date: 2024-02-16 (evento de aprobación en SUTRA, medida RCC0428 (sutra.oslpr.org/medidas/143412): "Res. Conj. 17-2024 Fecha: 02/16/2024"; en vigor el 16 de febrero de 2024)
-- Text layer: Word: texto enrolado de la medida RCC0428 (documento del evento "Se dispone que sea enrolado", 01/30/2024, en SUTRA); número y fecha según el evento de aprobación
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240413224718 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/resolucionesConjuntas/PDF/0017-2024.pdf>
+- Date: 2024-02-16 (número y año según el archivo de OGP; fecha de aprobación según el evento de aprobación en SUTRA, medida RCC0428 (sutra.oslpr.org/medidas/143412): "Res. Conj. 17-2024 Fecha: 02/16/2024"; en vigor el 16 de febrero de 2024; número y fecha manuscritos en el original: tomados del archivo de OGP y de SUTRA, confirmados por la línea del proyecto (RCC0428) leída por OCR)
+- Text layer: text by OCR (Tesseract 5.4, tessdata_fast); scan (no publisher text layer)
 - Units: 4
