@@ -13,7 +13,11 @@ Ley Núm. 22 de 12 de enero de 2020
 Ley Núm. 116 de 14 de agosto de 2020
 
 Ley Núm. 150 de 18 de noviembre de 2020
-Ley Núm. 31 de 24 de agosto de 2021)
+Ley Núm. 31 de 24 de agosto de 2021
+
+Ley Núm. 107 de 16 de diciembre de 2022
+Ley No. 110 de 22 de diciembre de 2022
+Ley Núm. 48 de 19 de febrero de 2024)
 
 Para crear la “Ley de la Administración de Servicios Generales para la Centralización de las
 Compras del Gobierno de Puerto Rico de 2019”; para derogar el Plan de Reorganización
@@ -42,9 +46,9 @@ además, simplificar la estructura gubernamental y organizacional para prevenir,
 las diferentes clases de corrupción, con el propósito primordial de erradicarla y en consecuencia,
 devolverle la confianza al pueblo de Puerto Rico. Para lograr esto, se requiere la evaluación
 concienzuda de los servicios que provee el Gobierno, a fin de reestructurar estructuras ineficientes
+
 para lograr transparencia. La falta de rendición de cuentas y supervisión adecuada, así como la
 falta de tecnología, transparencia y uniformidad en los procesos de compras y contratación del
-
 Gobierno de Puerto Rico, hacen el terreno fértil para que la corrupción y malversación de fondos
 se generalice sin tener mayores consecuencias.
 
@@ -91,9 +95,9 @@ La falta de planificación estratégica en las compras gubernamentales y contrat
 relacionadas limita las oportunidades para atender responsablemente los gastos presupuestarios
 excesivos. Hoy día no existe un mecanismo efectivo de medición y análisis de datos que permita
 generar informes adecuados de los bienes adquiridos y los servicios contratados por parte del
+
 Gobierno de Puerto Rico. Otro problema existente es la falta de uniformidad en los procesos de
 compras, como resultado de la coexistencia de sobre 188 reglamentos que rigen los procedimientos
-
 de compras en las diversas entidades gubernamentales. La falta de rendición de cuentas y
 supervisión adecuada, así como la falta de tecnología, transparencia y uniformidad, hacen el
 proceso de compras un terreno fértil para que la corrupción y malversación de fondos se generalice
@@ -141,8 +145,8 @@ ABA, en sus doce (12) artículos, ofrece un enfoque flexible y eficiente que inc
 los principios y orientaciones políticas para la gestión y el control de la adquisición de suministros;
 servicios y construcción para fines públicos; recursos administrativos y judiciales para la
 resolución de controversias contractuales, y; un conjunto de normas éticas. Al día de hoy, dieciséis
-(16) estados progresistas de los Estados Unidos de América (USA), incluyendo el territorio de
 
+(16) estados progresistas de los Estados Unidos de América (USA), incluyendo el territorio de
 Guam, han elaborado códigos de contratación basados en él Código Modelo de Contratación de la
 American Bar Association para los Gobiernos Estatales y Locales.
 
