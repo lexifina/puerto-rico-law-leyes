@@ -6,7 +6,8 @@ Ley Núm. 146 de 9 de diciembre de 2013, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 186 de 10 de noviembre de 2015
-Ley Núm. 13 de 2 de abril de 2019)
+Ley Núm. 13 de 2 de abril de 2019
+Ley Núm. 50 de 21 de febrero de 2024)
 
 Para establecer la “Ley de Igualdad de Oportunidades y Acceso a la Educación Superior”; crear
 un Fondo Especial que cubra el costo de la Prueba de Evaluación y Admisión Universitaria
@@ -44,8 +45,8 @@ La Prueba de Evaluación y Admisión Universitaria (PEAU), conocida como el Coll
 Board, ha sido administrada por el College Board de Puerto Rico desde el año 1963. El propósito
 principal de esta prueba es evaluar la aptitud y aprovechamiento académico de los(as) aspirantes
 de nuevo ingreso a las universidades e instituciones postsecundarias de Puerto Rico. Los resultados
-de esta prueba son utilizados por la mayor parte de las universidades e instituciones
 
+de esta prueba son utilizados por la mayor parte de las universidades e instituciones
 postsecundarias para ubicar a los(as) estudiantes en sus cursos de primer año. Además, algunas
 instituciones usan los resultados de tales pruebas como parte de sus requisitos de admisión.
 
