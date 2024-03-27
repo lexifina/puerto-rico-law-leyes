@@ -19,7 +19,8 @@ Ley Núm. 77 de 28 de julio de 2023
 Ley Núm. 91 de 8 de agosto de 2023
 Ley Núm. 124 de 6 de noviembre de 2023
 Ley Núm. 21 de 16 de enero de 2024
-Ley Núm. 37 de 18 de enero de 2024)
+Ley Núm. 37 de 18 de enero de 2024
+Ley Núm. 58 de 27 de marzo de 2024)
 
 Para crear el Código Municipal de Puerto Rico a los fines de integrar, organizar y actualizar
 las leyes que disponen sobre la organización, administración y funcionamiento de los
@@ -41,8 +42,8 @@ Instalaciones Recreativas y Deportivas Comunitarias”; Ley Núm. 21 de 20 de ma
 Federales del “Community Development Block Grant Program” (CDBG) entre los
 Municipios de Puerto Rico”; Ley Núm. 222 de 15 de mayo de 1938, según enmendada,
 conocida como “Ley para Autorizar a los Municipios a Adoptar Ordenanzas Relacionadas
-con la Reparación y Eliminación de Viviendas Inadecuadas”; Ley 118-2010, según
 
+con la Reparación y Eliminación de Viviendas Inadecuadas”; Ley 118-2010, según
 enmendada, conocida como “Ley de Incentivos para el Desarrollo Económico y Turístico
 Municipal”; Ley 18-2014, según enmendada, conocida como “Ley del Fondo de
 Administración Municipal”; Ley 64-1996, según enmendada, conocida como “Ley de
@@ -87,8 +88,8 @@ meta inalcanzable. El tiempo demostró lo contrario. Los municipios se convirtie
 del Gobierno estatal. Sin éstos, se verían afectados los servicios a la población. La Ley de
 Municipios Autónomos de 1991, fue una medida de vanguardia que estableció el marco jurídico,
 cambiando la percepción y destacando la importancia del Gobierno municipal en la prestación de
-servicios a la ciudadanía. Para ello, era necesario continuar ampliando las facultades y
 
+servicios a la ciudadanía. Para ello, era necesario continuar ampliando las facultades y
 responsabilidades municipales. Dicha Ley, tan reciente como al año de su vigencia, fue enmendada
 y posteriormente año tras año, se ha continuado transformando para que cumpla con las exigencias
 y necesidades actuales de los municipios y sus habitantes.
@@ -137,8 +138,8 @@ todas las leyes existentes y vinculadas al funcionamiento de los gobiernos munic
 El nuevo Código Municipal mantiene la definición de “Municipio Autónomo” dispuesta en la
 Ley 81-1991, según enmendada. Se entiende por “Municipio Autónomo” aquel con “una
 demarcación geográfica con todos sus barrios, que tiene nombre particular y está regida por un
-gobierno local, compuesto de un Poder Legislativo y un Poder Ejecutivo”. Sin embargo, conforme
 
+gobierno local, compuesto de un Poder Legislativo y un Poder Ejecutivo”. Sin embargo, conforme
 a la evolución de los municipios y la ampliación de servicios a sus constituyentes, este poder
 municipal o autonomía debe ser consustancial al reconocimiento de la necesidad de éstos, de
 libertad fiscal y administrativa con el fin de materializar dicha autonomía.
@@ -186,8 +187,8 @@ de 1974, según enmendada, conocida como la "Ley de Patentes Municipales”; la 
 según enmendada, conocida como “Ley de la Corporación de Financiamiento Municipal”; la Ley
 Núm. 19 de 12 de mayo de 1977, según enmendada, conocida como “Ley de la Policía Municipal”;
 la Ley 81-2017, conocida como “Ley de Código de Orden Público”; la Ley 70-1992, según
-enmendada, conocida como “Ley para la Reducción y el Reciclaje en Puerto Rico”; la Ley 31-
 
+enmendada, conocida como “Ley para la Reducción y el Reciclaje en Puerto Rico”; la Ley 31-
 2012, conocida como la “Ley para Viabilizar la Restauración de las Comunidades de Puerto Rico”;
 la Ley 94-2013, conocida como "Ley para Traspasar las Carreteras Terciarias del Departamento
 de Transportación y Obras Públicas del Estado Libre Asociado de Puerto Rico a los Municipios”;
@@ -9293,9 +9294,13 @@ estacionamiento; ruidos excesivos e innecesarios; estorbos públicos; limpieza y
 desperdicios; animales realengos, incluyendo aquellos que por ley su posesión está prohibida; y
 escombros y chatarra en lugares públicos debidamente identificados, entre otros.
 
+En el caso de la remoción y disposición de vehículos de motor, o partes de este, declarados
+inservibles, destartalados o chatarra, todo Código de Orden Público aprobado deberá estar sujeto
+al procedimiento establecido en los artículos 6.28, 10.18, y 10.19 de la Ley 22-2000, según
+enmendada.
 (c) Penalidades en los Códigos de Orden Público; facultad para asegurar cumplimiento
-Los Códigos de Orden Público podrán conllevar la imposición de multas por su infracción,
 
+Los Códigos de Orden Público podrán conllevar la imposición de multas por su infracción,
 dirigidas a disuadir el comportamiento indeseado y motivar un cambio de actitud que logre una
 convivencia pacífica y ordenada del entorno demarcado. En estos casos, se cumplirá con lo
 establecido en el Artículo 1.009 de este Código.
@@ -9337,11 +9342,11 @@ se cumplirá con lo establecido en el Artículo 1.009 de este Código.
 (e) Todo municipio que adopte un Código de Orden Público tendrá que enviar en formato digital
 copia del Código aprobado y sus enmiendas a la Unidad de Códigos de Orden Público del
 Negociado de la Policía de Puerto Rico.
+
 (f) Todo proceso de revisión de una multa impuesta será en el Tribunal de Primera Instancia de la
 región judicial en que fue impuesta. En el caso de los municipios que tengan un Tribunal
 Administrativo Municipal podrán usar el mismo para el proceso de revisión de multas bajo este
 Capítulo, a discreción de estos. Dicho Tribunal Administrativo Municipal, deberá seguir los
-
 procedimientos establecidos en la Ley 38-2017, según enmendada, conocida como “Ley de
 Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”.
 
@@ -9362,6 +9367,8 @@ los poderes y facultades que este Código confiere a los municipios y en todo ca
 será interpretado conforme a la política pública establecida en los Artículos 1.005, 1.007 y 1.008
 de este Código.
 
+[Enmiendas: Ley 58-2024]
+
 Capítulo VI — Reciclaje y Manejo de Desperdicios Sólidos
 
 Artículo 3.041 — Declaración de Política Pública sobre la Reducción de los Desperdicios
@@ -9381,10 +9388,10 @@ sólidos:
 (b) la reutilización de materiales para el propósito para cual originalmente fueron creados o
 cualquier otro uso que no requiera su procesamiento;
 (c) el reciclaje o composta del material que no pueda ser reutilizado;
+
 (d) la recuperación de energía de desperdicios sólidos que no puedan ser reutilizados o reciclados,
 siempre y cuando la facilidad de recuperación de energía conserve la calidad del aire, agua, suelos
 y otros recursos naturales; y
-
 (e) la disposición de desperdicios sólidos que no puedan ser reutilizados, reciclados, o utilizados
 para la recuperación de energía, en vertederos que cumplan con los requisitos de las leyes y
 reglamentos federales y estatales aplicables.
@@ -9427,10 +9434,10 @@ comerciantes, industriales y público en general en torno al contenido y alcance
 (4) Formular y planificar la implementación de sistemas, proyectos y/o programas de reducción,
 reutilización y reciclaje que preserven y mejoren la calidad del aire, agua, suelos y otros recursos
 naturales del Gobierno de Puerto Rico.
+
 (5) Promover el establecimiento de sistemas regionales para la reducción y el reciclaje de
 desperdicios sólidos en Puerto Rico mediante el desarrollo de consorcios municipales, en
 coordinación con el Departamento de Recursos Naturales y Ambientales.
-
 (6) Elaborar los mecanismos para reducir el volumen de los desperdicios sólidos que se generan
 en su municipio.
 (7) Establecer los programas de separación en la fuente para reducir el volumen de los desperdicios
@@ -9471,11 +9478,11 @@ subsidiado o no por el Departamento u otra entidad pública o privada y a realiz
 gestiones para la contratación y para la compraventa de los materiales reciclables.
 (22) Cada municipio deberá designar una (1) o más personas como coordinador municipal de
 reciclaje. Dicha persona será responsable por la preparación y revisión periódica del Plan de
+
 Reciclaje, según descrito en este Artículo, y por la coordinación de esfuerzos para la
 implementación de este Capítulo en el municipio.
 (23) Cada municipio establecerá mediante Ordenanza un Plan de Reciclaje que esté de
 conformidad con este Código. Dicho plan deberá ser sometido a la consideración del
-
 Departamento de Recursos Naturales y Ambientales y este deberá emitir un dictamen final sobre
 el mismo durante los seis (6) meses posteriores a la fecha de haberse sometido. El Departamento
 de Recursos Naturales y Ambientales le prestará la asistencia técnica necesaria para la preparación
@@ -9517,11 +9524,11 @@ disponga. Este informe deberá incluir la siguiente información:
 (iii)Nivel de participación de la ciudadanía en las actividades de reciclaje.
 (iv) Una descripción de las actividades de reciclaje llevadas a cabo, sus logros y
 limitaciones.
+
 (v) Actividades de reciclaje en progreso.
 (31) El municipio podrá establecer mediante ordenanza requisitos más estrictos que los que
 establece este Capítulo para el desarrollo e implementación de las actividades de reciclaje en su
 jurisdicción.
-
 (32) Se faculta a los municipios para, de ser necesario, contratar con la empresa privada el servicio
 de recogido y transportación del material reciclable, la provisión de contenedores, así como la
 construcción y operación de las instalaciones requeridas.
@@ -9563,10 +9570,10 @@ consorcio quedan eximidos de desarrollar planes individuales.
 
 (1) La fecha de vigencia del acuerdo.
 (2) Las responsabilidades financieras y de todo tipo de cada municipio.
+
 (3) Los derechos y beneficios, económicos o de cualquier otra índole, correspondientes a
 cada municipio.
 (4) La definición de la agencia u organismo que representa al consorcio.
-
 (d) Los municipios que formen parte del acuerdo no podrán retirarse del mismo durante el término
 de vigencia.
 (e) Los municipios que no formen parte del consorcio o de empresas municipales y que interesen
@@ -9599,14 +9606,15 @@ Artículo 3.045 — Materiales Reciclables (21 L.P.R.A. § 7505)
 
 Se dispone que los materiales reciclables a ser separados y clasificados en la fuente de origen,
 de haber mercado para ellos, son:
+
 (a) Productos de papel.
 (b) Cartón corrugado.
 (c) Metales ferrosos y no ferrosos.
 (d) Artículos de vidrio.
 (e) Artículos de plástico.
-(f) Cualquier otro material o grupo de materiales que puedan ser recuperados y vendidos para
-reciclaje a un costo neto igual o menor que el de recolección y depósito o procesamiento en una
-instalación de disposición.
+(f) Cualquier otro material o grupo de materiales que puedan ser recuperados y vendidos
+para reciclaje a un costo neto igual o menor que el de recolección y depósito o
+procesamiento en una instalación de disposición.
 
 Artículo 3.046 — Contratación de Servicios Privados (21 L.P.R.A. § 7506)
 
@@ -9894,6 +9902,7 @@ General de Justicia.
 este Artículo, si alguna hubiere para con un tercero o el Departamento de Recreación y Deportes,
 será satisfecha por parte del municipio. Salvo que el Tribunal General de Justicia determine otra
 cosa.
+
 Artículo 3.063 —Traspaso de Escrituras (21 L.P.R.A. § 7535)
 
 Se faculta al Secretario de Transportación y Obras Públicas y al titular de cualquier agencia
@@ -9922,8 +9931,8 @@ de fiscalizar a los municipios para que cumplan su obligación de proveer admini
 mantenimiento, limpieza y ornato en las facilidades.
 (b) El Departamento de Recreación y Deportes pagará los servicios de agua y electricidad en las
 facilidades traspasadas durante el primer año de traspaso, el segundo año pagará el cincuenta por
-ciento (50%) de estas facturas, el tercer (3) año el municipio asumirá la responsabilidad en su
 
+ciento (50%) de estas facturas, el tercer (3) año el municipio asumirá la responsabilidad en su
 totalidad. El año se contará a partir del otorgamiento de la Certificación, según definido en este
 Capítulo.
 (c) El Departamento de Recreación y Deportes se reserva el derecho de establecer programación
@@ -10013,6 +10022,7 @@ designación de un Comité de Transición. El Comité de Transición tendrá rep
 agencia gubernamental o el Departamento que corresponda, Alcalde y de la Legislatura Municipal
 del municipio correspondiente. La representación de la agencia o Departamento y del Alcalde debe
 incluir personal relacionado con la política pública, asesoramiento legal, bienes raíces, presupuesto
+
 e infraestructura física. La representación de la Legislatura Municipal debe incluir al Presidente y
 un representante de la comisión encargada de los bienes inmuebles, obras públicas y/o adquisición
 de propiedad.
@@ -10062,7 +10072,6 @@ Cuando un municipio creara un Centro de Cuidado Diurno, auspiciado por el munici
 amparo de este Código, tendrá derecho a utilizarlo todo residente del municipio y las personas que,
 aunque no sean residentes de dicho municipio, laboren o se encuentren en programas educativos
 acreditados o de adiestramiento dentro de la demarcación territorial del mismo, y que para los fines
-
 de cumplir con las obligaciones de trabajo o estudio requieran servicios de cuidado para sus
 dependientes de edad preescolar. Disponiéndose, además, que de tener espacio suficiente, se podrá
 aceptar niños que no cumplan con los requisitos anteriormente mencionados.
@@ -10142,6 +10151,7 @@ En aquellos municipios, que por sus circunstancias particulares o limitaciones f
 necesario o resulte oneroso el establecimiento de una División de Asuntos de la Comunidad, el
 Alcalde podrá asignar la responsabilidad de implementar las disposiciones de este Capítulo a
 cualquier unidad administrativa de funciones compatibles. En tal caso, también deberá aprobarse
+
 una ordenanza estableciendo todo lo necesario para reorganizar la unidad administrativa de que se
 trate y asignarle específicamente las funciones antes mencionadas.
 
@@ -10151,7 +10161,6 @@ La División de Asuntos de la Comunidad tendrá, sin que se entienda como una li
 siguientes funciones, deberes y facultades:
 (a) Coordinar con las distintas unidades administrativas del gobierno municipal, el desarrollo de
 proyectos de obras y mejoras permanentes y programas de beneficio comunal, propuestos a
-
 iniciativa de la División, propuestas por cualquier asociación de ciudadanos, asociación de distrito
 comercial o grupo de ciudadanos.
 (b) Asesorar al Alcalde y a los Directores de las unidades administrativas de los municipios, sobre
@@ -10188,6 +10197,7 @@ deberes y facultades:
 
 (1) Asesorar al Alcalde en la formulación, revisión, y cumplimiento de las leyes y
 ordenanzas que afecten a la comunidad.
+
 (2) Asesorar a las diferentes unidades administrativas de los municipios en la evaluación
 de los programas, obras y servicios que se ofrecen.
 (3) Fomentar la participación de los ciudadanos del municipio, asociaciones de residentes,
@@ -10197,7 +10207,6 @@ como mecanismos para facilitar y estimular la participación ciudadana.
 (4) Preparar y someter al Alcalde una evaluación del nivel de eficiencia de los programas
 que el municipio promueve, en favor de solucionar los problemas y las necesidades de los
 ciudadanos.
-
 (5) Evaluar y recomendar las propuestas de obras y mejoras permanentes, para atender las
 necesidades de los ciudadanos.
 (6) La Junta de Comunidad podrá hacer sugerencias o presentar querellas, relacionadas al
@@ -10232,8 +10241,10 @@ público para solucionar o atender necesidades urgentes de la población del mun
 todo proyecto de obra o mejora permanente deberá ser conforme a las políticas públicas, leyes,
 reglamentos y otros documentos del Gobierno Estatal y Municipal relacionados con la ordenación
 territorial y la política pública ambiental.
+
 En la evaluación y adjudicación de las obras y mejoras permanentes de las propuestas de
 mejoramiento, se aplicarán los siguientes criterios:
+
 (1) que estimulen la organización de asociaciones de residentes y asociaciones de distritos
 comerciales y su participación junto al gobierno municipal en la planificación,
 financiamiento, ejecución o mantenimiento de la obra o mejora permanente que se
@@ -10242,7 +10253,6 @@ proponga;
 municipio;
 (3) que sean proyectos de obras o mejoras permanentes complementarias a otras obras del
 mismo municipio, de agencias públicas o de otros municipios;
-
 (4) que propicien desarrollos cooperativos o en sociedad con asociaciones de ciudadanos
 y asociaciones de distritos comerciales de otros municipios;
 (5) que favorezcan e incentiven otras actividades socioeconómicas y que fomenten
@@ -10278,6 +10288,7 @@ Artículo 4.005 — Community Land Bank (CLB) (21 L.P.R.A. § 7615)
 
 Se faculta a los municipios, que voluntariamente así lo decidan, a crear, mediante Ordenanza,
 una entidad corporativa sin fines de lucro, que se conocerá como Community Land Bank (CLB),
+
 de conformidad con la Ley 164-2009, según enmendada, conocida como “Ley General de
 Corporaciones”, o sus sucesoras.
 
@@ -10294,64 +10305,66 @@ neutralizar y detener el deterioro urbano en los municipios.
 
 La dirección del CLB la ejercerá la Junta de la Corporación, la cual tendrá los siguientes
 requisitos, deberes, funciones y responsabilidades:
-(a) La Junta estará compuesta por el Alcalde o su representante, y seis (6) miembros adicionales,
-de los cuales será miembro compulsorio el Director de Planificación, de existir esta unidad
-administrativa en el municipio. Dos (2) de los miembros serán nombrados por dos (2) años; dos
-(2) serán nombrados por (4) años y dos (2) serán por seis (6) años; los miembros serán residentes
-de dicho municipio. Todos los miembros serán designados por el Alcalde, y confirmados por la
-Legislatura Municipal. Al menos, tres (3) de los miembros de la Junta deberán poseer un
-Bachillerato en Administración de Empresas, Planificación, Ingeniería, Economía, Finanzas y/o
-dos (2) años de experiencia en bienes raíces e inversiones.
-(b) Los integrantes de la Junta podrán ser nombrados por términos subsiguientes. Además, se
-dispone que los miembros podrán ser removidos de sus cargos, antes de expirar el término para el
-cual fueron nombrados, por razón de abandono de sus responsabilidades, negligencia, conducta
-impropia e incompetencia en el desempeño de sus responsabilidades, que sean encontrados
-culpables por negligencia en el desempeño de sus funciones o cualquier otra causa criminal. El
-procedimiento para dicha remoción se establecerá en la Ordenanza que se apruebe para autorizar
-la creación de los Community Land Bank.
-(c) Cualquier vacante en la Junta deberá ser cubierta de la misma manera en que se efectuó el
-nombramiento. El sucesor ocupará el cargo por un nuevo término.
+
+(a) La Junta estará compuesta por el Alcalde o su representante, y seis (6) miembros
+adicionales, de los cuales será miembro compulsorio el Director de Planificación, de existir
+esta unidad administrativa en el municipio. Dos (2) de los miembros serán nombrados por
+dos (2) años; dos (2) serán nombrados por (4) años y dos (2) serán por seis (6) años; los
+miembros serán residentes de dicho municipio. Todos los miembros serán designados por
+el Alcalde, y confirmados por la Legislatura Municipal. Al menos, tres (3) de los miembros
+de la Junta deberán poseer un Bachillerato en Administración de Empresas, Planificación,
+Ingeniería, Economía, Finanzas y/o dos (2) años de experiencia en bienes raíces e
+inversiones.
+(b) Los integrantes de la Junta podrán ser nombrados por términos subsiguientes. Además,
+se dispone que los miembros podrán ser removidos de sus cargos, antes de expirar el
+término para el cual fueron nombrados, por razón de abandono de sus responsabilidades,
+negligencia, conducta impropia e incompetencia en el desempeño de sus responsabilidades,
+que sean encontrados culpables por negligencia en el desempeño de sus funciones o
+cualquier otra causa criminal. El procedimiento para dicha remoción se establecerá en la
+Ordenanza que se apruebe para autorizar la creación de los Community Land Bank.
+(c) Cualquier vacante en la Junta deberá ser cubierta de la misma manera en que se efectuó
+el nombramiento. El sucesor ocupará el cargo por un nuevo término.
 (d) Los integrantes de la Junta elegirán entre sus miembros la posición de Presidente y
 Vicepresidente.
 (e) Los integrantes de la Junta, elegirán un Director Ejecutivo y determinarán sus deberes,
-responsabilidades y fijarán su compensación, según lo establecido en el Plan de Clasificación de
-Puestos y Retribución Uniforme del municipio. El Director Ejecutivo administrará y dirigirá los
-asuntos y negocios del CLB, sujeto a la política, control y dirección de la Junta, con el
-asesoramiento del Consejo Asesor Comunitario. El Director ocupará el cargo a voluntad de la
-Junta.
-(f) Los integrantes de la Junta elegirán un secretario, determinarán sus deberes y responsabilidades
-y fijarán su compensación según lo establecido en el Plan de Clasificación de Puestos y
-Retribución Uniforme del municipio. Además, de los deberes determinados por la Junta, el
-Secretario mantendrá el récord de los procedimientos y actuaciones de la Junta de Directores y
-custodiará todos los libros, documentos y archivos, libro de actas y del sello oficial del CLB. El
-secretario, tendrá la facultad para ordenar la preparación de copias de las minutas, otros récords de
-la Junta y podrá expedir certificaciones bajo el sello oficial del CLB, de que tales copias son fieles
-y exactas.
-(g) Los integrantes de la Junta nombrarán los oficiales y empleados que estimen necesarios,
-determinarán sus deberes y fijarán su compensación, según establecido en el Plan de Clasificación
-de Puestos y Retribución Uniforme del municipio.
-(h) La mayoría de los miembros de la Junta de Directores y un miembro del Consejo Asesor
-constituirán quorum. Asimismo, las votaciones que se realicen, para prevalecer requieren la
-mayoría del quorum. Para las votaciones que lleve a cabo el Consejo Asesor se requiere igualmente
+responsabilidades y fijarán su compensación, según lo establecido en el Plan de
+Clasificación de Puestos y Retribución Uniforme del municipio. El Director Ejecutivo
+administrará y dirigirá los asuntos y negocios del CLB, sujeto a la política, control y
+dirección de la Junta, con el asesoramiento del Consejo Asesor Comunitario. El Director
+ocupará el cargo a voluntad de la Junta.
+(f) Los integrantes de la Junta elegirán un secretario, determinarán sus deberes y
+responsabilidades y fijarán su compensación según lo establecido en el Plan de
+Clasificación de Puestos y Retribución Uniforme del municipio. Además, de los deberes
+determinados por la Junta, el Secretario mantendrá el récord de los procedimientos y
+actuaciones de la Junta de Directores y custodiará todos los libros, documentos y archivos,
 
-la mayoría del quorum para prevalecer. Ninguna vacante entre los integrantes de la Junta impedirá
-que esta, una vez haya quorum, ejerza sus responsabilidades y desempeñe sus funciones.
-(i) Los nombramientos de la Junta serán confirmados por la Legislatura Municipal, no más tarde
-de los treinta (30) días siguientes a partir de la fecha de radicación del nombramiento en la
-Secretaría de la Legislatura Municipal. Cuando la Legislatura Municipal no confirme ni rechace
-los nombramientos de la Junta, dentro del término de los treinta (30) días, el Alcalde podrá someter
-nuevas designaciones.
-(j) La Junta aprobará el reglamento que regirá su funcionamiento interno. De existir fondos para
-ello, el reglamento interno incluirá el establecimiento del pago de dietas. No se autorizará el pago
-por más de una (1) reunión mensual. Dichas dietas tendrán carácter de reembolso de gastos y por
-lo tanto no serán tributables. Estas dietas no serán aplicables al Alcalde.
-
+libro de actas y del sello oficial del CLB. El secretario, tendrá la facultad para ordenar la
+preparación de copias de las minutas, otros récords de la Junta y podrá expedir
+certificaciones bajo el sello oficial del CLB, de que tales copias son fieles y exactas.
+(g) Los integrantes de la Junta nombrarán los oficiales y empleados que estimen
+necesarios, determinarán sus deberes y fijarán su compensación, según establecido en el
+Plan de Clasificación de Puestos y Retribución Uniforme del municipio.
+(h) La mayoría de los miembros de la Junta de Directores y un miembro del Consejo
+Asesor constituirán quorum. Asimismo, las votaciones que se realicen, para prevalecer
+requieren la mayoría del quorum. Para las votaciones que lleve a cabo el Consejo Asesor
+se requiere igualmente la mayoría del quorum para prevalecer. Ninguna vacante entre los
+integrantes de la Junta impedirá que esta, una vez haya quorum, ejerza sus
+responsabilidades y desempeñe sus funciones.
+(i) Los nombramientos de la Junta serán confirmados por la Legislatura Municipal, no más
+tarde de los treinta (30) días siguientes a partir de la fecha de radicación del nombramiento
+en la Secretaría de la Legislatura Municipal. Cuando la Legislatura Municipal no confirme
+ni rechace los nombramientos de la Junta, dentro del término de los treinta (30) días, el
+Alcalde podrá someter nuevas designaciones.
+(j) La Junta aprobará el reglamento que regirá su funcionamiento interno. De existir fondos
+para ello, el reglamento interno incluirá el establecimiento del pago de dietas. No se
+autorizará el pago por más de una (1) reunión mensual. Dichas dietas tendrán carácter de
+reembolso de gastos y por lo tanto no serán tributables. Estas dietas no serán aplicables al
+Alcalde.
 Las facultades, poderes y deberes, así como cualquier actuación del CLB, se ejercerán a
 beneficio de los mejores intereses de las comunidades de los municipios y deberá contar con el
 insumo y participación de su Consejo Asesor Comunitario. El CLB tendrá los siguientes poderes,
 facultades y deberes para llevar a cabo los propósitos y las disposiciones de este Capítulo,
 incluyendo, pero sin que se entienda como una limitación:
-
 (i) Adoptar reglamentos para la administración de sus asuntos y negocios; y prescribir las
 normas que regirán en el ejercicio de sus funciones y deberes.
 (ii) Adoptar un sello oficial.
@@ -10368,6 +10381,7 @@ necesarios o convenientes para el ejercicio de los poderes y funciones del CLB b
 Artículo, incluyendo: contratos con personas, departamentos, corporaciones, agencias o
 instrumentalidades designadas o establecidas por el Gobierno de Estados Unidos de
 América y del Gobierno de Puerto Rico, una de sus ramas o cualquier municipio.
+
 (vii) Adquirir mediante compra, arrendamiento, donación u otras opciones legales
 propiedades inmuebles y muebles, en cualquier condición, gravada o sin gravar, y derechos
 sobre terrenos, aunque estos sean inferiores al pleno dominio sobre los mismos, para la
@@ -10380,7 +10394,6 @@ pretendan formar parte de cualquier proyecto del CLB.
 contratos con agencias del Gobierno de Puerto Rico o instrumentalidades designadas o
 establecidas por el Gobierno de Estados Unidos de América, para la planificación,
 construcción, apertura, nivelación y cierre de calles, carreteras, caminos, callejones u otros
-
 o para que se provean los servicios de utilidades públicas u otros tipos de servicios
 relacionados con los proyectos.
 (ix) Vender, arrendar, ceder, transferir, traspasar, permutar, hipotecar o de otra forma
@@ -10412,6 +10425,7 @@ el CLB.
 propiedades o estructuras abandonadas a las agencias locales y las agencias federales
 pertinentes.
 (xix) Adquirir y mantener propiedades para futuro uso público.
+
 (xx) Restablecer las propiedades desocupadas, abandonadas o en ruinas a un estado
 contributivo productivo para el beneficio de las agencias gubernamentales de recaudación,
 en un tiempo razonable.
@@ -10425,7 +10439,6 @@ internacionales.
 (xxiv) Recibir y adquirir propiedades del HUD, del Federal Deposit lnsurance Corporation
 (FDIC), de bancos comerciales en su cumplimiento con el Community Reinvestment Act
 (CRA), de cooperativas estatales y federales, de la Administración de Veteranos federal
-
 (VA), del Neigborhood Housing Program y Fannie Mae, del Farmers Home
 Administration (FHA), así como cualquier otro programa municipal, estatal, federal,
 privado o de agencias internacionales, conforme a las leyes y las políticas públicas
@@ -10455,9 +10468,11 @@ su municipio las gestiones que están realizando y cómo se pueden beneficiar, d
 caso.
 (xxxii) Ejercer los poderes que le han sido conferidos y realizar cualquier acción necesaria,
 conveniente o deseable para llevar a cabo sus propósitos.
+
 El CLB no suscribirá ningún contrato de financiamiento si el deudor, en unión a su garante, de
 ser necesario, no es financieramente responsable y no está completamente capacitado y dispuesto
 a cumplir con sus obligaciones.
+
 Además, tendrá la facultad para efectuar emisiones de bonos para la debida rehabilitación de
 los cascos urbanos, con las garantías de los programas de las agencias federales aplicables.
 También, será el organismo financiador y entidad complementaria de las CDC, que se creen en el
@@ -10466,11 +10481,11 @@ programas federales, incluyendo al HUD, los Community Development Block Grants, 
 de bancos comerciales, donativos de los Enterprise Community Partners Program, Fannie Mae,
 así como fundaciones privadas o públicas, entre otros, conforme a las leyes y las políticas públicas
 federales y estatales vigentes.
+
 Se autoriza al CLB a emitir bonos, de tiempo en tiempo, según el procedimiento que se describe
 en este Código, por aquellas cantidades de principal que, en opinión del CLB, sean necesarias para
 proveer suficientes fondos para el pago total o parcial del costo de cualquier proyecto o proyectos
 y para el logro de sus propósitos corporativos. Incluyendo el pago de intereses sobre los bonos del
-
 CLB por aquel periodo que determine el CLB, la creación de reservas para garantizar tales bonos
 y para el pago de aquellos otros gastos del CLB, incluyendo costos de proyectos que sean
 incidentales, necesarios o convenientes para efectuar sus propósitos, poderes o deberes
@@ -10505,6 +10520,7 @@ que hayan sido comprometidos para su pago.
 Será requisito cumplir con las disposiciones de cualquier otra ley, Ordenanza o reglamento
 aplicable a la emisión de bonos y las contenidas en la Ley 2-2017, conocida como “Ley de la
 Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico” (AAFAF), que establece que
+
 la AAFAF es el agente fiscal de Puerto Rico, así como de sus corporaciones. Toda acción de
 adquisición de propiedades mediante expropiación, deberá ser llevada a cabo por el municipio
 conforme a la Constitución, leyes, ordenanzas y reglamentos vigentes. La adquisición de propiedad
@@ -10520,7 +10536,6 @@ operaciones. El municipio auditará anualmente el uso de fondos por parte del CL
 se garantice en todo momento que dichos recursos cumplan con el objetivo de procurar el bienestar
 general del municipio. Conforme a las leyes de Puerto Rico, todos los procedimientos fiscales
 relacionados con los fondos públicos deberán cumplir con los principios generalmente aceptados
-
 de contabilidad, así como todo documento relacionado, estará disponible para posterior examen
 por la Oficina de Auditoría Interna del municipio y de la Oficina del Contralor de Puerto Rico.
 
@@ -10548,33 +10563,36 @@ del CLB, se ejercen a beneficio de los mejores intereses de las comunidades.
 El Consejo estará compuesto por nueve (9) ciudadanos, residentes del municipio.
 Disponiéndose que deberán cumplir con los requisitos, deberes, funciones y facultades enumeradas
 a continuación:
-(a) Los miembros serán nombrados por el Alcalde y seleccionados de una lista producto de una
-convocatoria a tales efectos.
-(b) Los miembros deberán poseer un grado o título a nivel postsecundario y/o experiencia de
-trabajo en asuntos comunitarios y/o experiencia en servicios a la comunidad.
-(c) Los nombramientos de los miembros del Consejo Asesor serán por un término de tres (3) años.
+
+(a) Los miembros serán nombrados por el Alcalde y seleccionados de una lista producto
+de una convocatoria a tales efectos.
+(b) Los miembros deberán poseer un grado o título a nivel postsecundario y/o experiencia
+de trabajo en asuntos comunitarios y/o experiencia en servicios a la comunidad.
+(c) Los nombramientos de los miembros del Consejo Asesor serán por un término de tres
+(3) años.
+
 (d) Los integrantes del Consejo Asesor podrán ser nombrados por términos subsiguientes.
-Además, se dispone que los miembros podrán ser removidos de sus cargos, antes de expirar el
-término para el cual fueron nombrados, por razón de abandono de sus responsabilidades,
-negligencia, conducta impropia e incompetencia en el desempeño de sus responsabilidades, que
-sean encontrados culpables por negligencia en el desempeño de sus funciones o cualquier otra
-causa criminal. El procedimiento para dicha remoción se establecerá en la ordenanza que se
-apruebe para autorizar la creación de los Community Land Bank.
-(e) Las vacantes que surjan en el Consejo Asesor se cubrirán de la misma manera en que se efectuó
-el nombramiento. El sucesor ocupará el cargo por un nuevo término.
-(f) El Consejo Asesor elegirá, entre sus miembros, un representante ante la Junta del CLB. El
-representante del Consejo Asesor tendrá derecho a votar en las determinaciones que tome la Junta.
-Disponiéndose, que en los casos que deba inhibirse, conllevará la aprobación de una resolución de
-autorización del Consejo Asesor, en la cual se establecerán las razones para inhibirse. Solo dicho
-representante ante la Junta podrá recibir dieta según lo establecido en el Artículo 4.005 (j).
+Además, se dispone que los miembros podrán ser removidos de sus cargos, antes de expirar
+el término para el cual fueron nombrados, por razón de abandono de sus responsabilidades,
+negligencia, conducta impropia e incompetencia en el desempeño de sus responsabilidades,
+que sean encontrados culpables por negligencia en el desempeño de sus funciones o
+cualquier otra causa criminal. El procedimiento para dicha remoción se establecerá en la
+ordenanza que se apruebe para autorizar la creación de los Community Land Bank.
+(e) Las vacantes que surjan en el Consejo Asesor se cubrirán de la misma manera en que
+se efectuó el nombramiento. El sucesor ocupará el cargo por un nuevo término.
+(f) El Consejo Asesor elegirá, entre sus miembros, un representante ante la Junta del CLB.
+El representante del Consejo Asesor tendrá derecho a votar en las determinaciones que
+tome la Junta. Disponiéndose, que en los casos que deba inhibirse, conllevará la aprobación
+de una resolución de autorización del Consejo Asesor, en la cual se establecerán las razones
+para inhibirse. Solo dicho representante ante la Junta podrá recibir dieta según lo
+establecido en el Artículo 4.005 (j).
 (g) Coordinar con la División de Asuntos de la Comunidad cualquier asunto relacionado a
 recursos, necesidades y/o para canalizar peticiones y necesidades de las comunidades.
-
-(h) Asesorar a la Junta del CLB sobre todo aquello en lo que el CLB tenga poder, facultad o deber
-de llevar a cabo y lograr los propósitos y disposiciones de este Código.
+(h) Asesorar a la Junta del CLB sobre todo aquello en lo que el CLB tenga poder, facultad
+o deber de llevar a cabo y lograr los propósitos y disposiciones de este Código.
 (i) Asesorar al Alcalde sobre todos los asuntos relacionados a las comunidades.
-(j) Recomendar al Alcalde programas, servicios, obras y mejoras permanentes en beneficio de las
-comunidades.
+(j) Recomendar al Alcalde programas, servicios, obras y mejoras permanentes en
+beneficio de las comunidades.
 (k) Presentar al Alcalde un informe anual del trabajo realizado.
 
 Capítulo II — Restauración de las Comunidades
@@ -10582,11 +10600,12 @@ Capítulo II — Restauración de las Comunidades
 Artículo 4.007— Política Pública de la Restauración de las Comunidades (21 L.P.R.A. § 7631)
 
 En cuanto a la restauración de comunidades es política pública del pueblo de Puerto Rico:
-(a) Promover la restauración de las comunidades y vecindarios de Puerto Rico, en el orden físico,
-económico, social y cultural.
+(a) Promover la restauración de las comunidades y vecindarios de Puerto Rico, en el orden
+físico, económico, social y cultural.
 (b) Retener y aumentar la población residente en Puerto Rico.
-(c) Restaurar y ocupar las estructuras, que por sus condiciones, constituyen una amenaza a la
-salud, la seguridad y bienestar de los residentes de las comunidades donde están situadas.
+(c) Restaurar y ocupar las estructuras, que por sus condiciones, constituyen una amenaza
+a la salud, la seguridad y bienestar de los residentes de las comunidades donde están
+situadas.
 (d) Fortalecer la seguridad en esas comunidades y propiciar la mejor calidad de vida de los
 residentes.
 
@@ -10614,7 +10633,6 @@ las ordenanzas del municipio y sin que medie orden judicial previa.
 
 Luego de la notificación, ya sea personal o por el aviso el propietario, poseedor o persona con
 interés, tendrá veinte (20) días, contados desde la notificación, para oponerse a la declaración de
-
 la propiedad como estorbo público, y solicitar vista ante un Oficial Examinador, para presentar la
 prueba testifical, documental o pericial que estime conveniente.
 
@@ -10626,23 +10644,26 @@ de uno de estos para este fin e incluir los costos del mismo en los costos del p
 en un acuerdo de colaboración con otro municipio. La vista solicitada por el propietario, poseedor
 o persona con interés se celebrará ante un oficial examinador designado por el municipio, quien
 evaluará la prueba y dictará una orden a los efectos siguientes:
-(a) Si se determina que la propiedad no debe declararse como estorbo público, se concluirán los
-procedimientos, y se excluirá la propiedad de los efectos de este Capítulo.
+
+(a) Si se determina que la propiedad no debe declararse como estorbo público, se
+concluirán los procedimientos, y se excluirá la propiedad de los efectos de este Capítulo.
 (b) Si se determina que la propiedad sí debe declararse como estorbo público, pero que es
-susceptible de ser reparada, o de que se le provea limpieza y mantenimiento adecuados, expedirá
-una orden exponiendo la naturaleza de las reparaciones, o labores de limpieza y mantenimiento
-que deban realizarse, y concederá un término de tiempo razonable, que no será mayor de treinta
-(30) días, para que se concluyan las reparaciones o labores de limpieza y mantenimiento. A
-petición de parte, por razón justificada, el Oficial Examinador podrá conceder prórrogas
-adicionales, que en conjunto no excederán de un (1) año.
+susceptible de ser reparada, o de que se le provea limpieza y mantenimiento adecuados,
+expedirá una orden exponiendo la naturaleza de las reparaciones, o labores de limpieza y
+mantenimiento que deban realizarse, y concederá un término de tiempo razonable, que no
+será mayor de treinta (30) días, para que se concluyan las reparaciones o labores de limpieza
+y mantenimiento. A petición de parte, por razón justificada, el Oficial Examinador podrá
+conceder prórrogas adicionales, que en conjunto no excederán de un (1) año.
 (c) Si se determina que la propiedad sí debe declararse como estorbo público, y que no es
-susceptible de ser reparada, se ordenará su demolición y limpieza, por cuenta del propietario,
-poseedor o persona con interés, dentro de un término de tiempo razonable, que no será mayor de
-treinta (30) días. A petición de parte, por razón justificada, el Oficial Examinador podrá conceder
-una prórroga de tres (3) meses adicionales. Al concluir el término antes dispuesto, el municipio
-podrá proceder a su costo con las labores de demolición y limpieza, anotando en el Registro de la
-Propiedad correspondiente un gravamen por la cantidad de dinero utilizada en tal gestión, a no ser
-que el dueño de la propiedad le reembolse al municipio dicha cantidad.
+susceptible de ser reparada, se ordenará su demolición y limpieza, por cuenta del
+propietario, poseedor o persona con interés, dentro de un término de tiempo razonable, que
+no será mayor de treinta (30) días. A petición de parte, por razón justificada, el Oficial
+Examinador podrá conceder una prórroga de tres (3) meses adicionales. Al concluir el
+término antes dispuesto, el municipio podrá proceder a su costo con las labores de
+
+demolición y limpieza, anotando en el Registro de la Propiedad correspondiente un
+gravamen por la cantidad de dinero utilizada en tal gestión, a no ser que el dueño de la
+propiedad le reembolse al municipio dicha cantidad.
 
 Artículo 4.010 — Declaración de Estorbo Público (21 L.P.R.A. § 7634)
 
@@ -10661,7 +10682,6 @@ Una vez emitida una declaración de estorbo público sobre una propiedad inmuebl
 propietario vendrá obligado a limpiar el mismo o a ejecutar las obras necesarias para eliminar tal
 condición, dentro del término de sesenta (60) días, a partir de la notificación de la resolución. Si
 el propietario no efectuare la limpieza de la propiedad inmueble, el municipio procederá a hacerlo
-
 a su costo, pero el municipio tendrá derecho a reclamar por todos los gastos incurridos en dicha
 gestión. Los gastos incurridos y no recobrados por el municipio en la gestión de limpieza o
 eliminación de la condición nociva o perjudicial constituirán un gravamen sobre la propiedad
@@ -10686,30 +10706,32 @@ cuenta separada del Fondo General del municipio el balance restante.
 
 La declaración de estorbo público tendrá los siguientes efectos:
 (a) El municipio podrá disponer la rotulación del inmueble como estorbo público.
-(b) El municipio podrá realizar la tasación de la propiedad, a través de un tasador con licencia para
-ejercer en Puerto Rico, o solicitar la misma al CRIM para determinar su valor en el mercado.
-(c) El municipio podrá solicitar al Centro de Recaudación de Ingresos Municipales la certificación
-de deuda de contribución sobre la propiedad.
-(d) El municipio podrá expropiar el inmueble por motivo de utilidad pública. Disponiéndose que
-cuando el inmueble objeto de expropiación tenga deudas, intereses, recargos o penalidades con el
-Centro de Recaudación de Ingresos Municipales sobre la contribución a la propiedad se le restará
-la cantidad adeudada al valor de tasación al momento de calcular la justa compensación. Una vez
-se le transfiera la titularidad al municipio, toda deuda, intereses, recargo o penalidades con el
-Centro de Recaudación de Ingresos Municipales será cancelada en su totalidad.
-(e) Cuando un inmueble declarado estorbo público no tenga titular o dueño vivo alguno ni
-heredero que lo reclame, aplicarán las disposiciones respecto a la herencia ab intestato del Código
-Civil. Cuando el inmueble tenga heredero(s) que lo reclamen, pero hayan pasado más de cinco (5)
-años, luego de haber sido declarado estorbo público, sin ser reclamado, el mismo será adjudicado
-al municipio donde esté sito, mediante mandamiento judicial. A tales efectos, el municipio
-presentará una petición ex parte en el Tribunal de Primera Instancia con competencia, e incluirá la
-prueba de que se hicieron las debidas notificaciones a la última dirección conocida de la persona
-o personas titulares o con derecho hereditario sobre la propiedad. El Inventario de Propiedades
-Declaradas Estorbo Público identificará las propiedades inmuebles que sean adjudicadas a los
-municipios por herencia. Los municipios podrán vender, ceder, donar o arrendar estas propiedades
-conforme lo establece este Código. Para fines de este Artículo no se considerará un estorbo público
 
-la estructura ocupada como residencia principal de un poseedor que ejerce dominio sobre la
-propiedad.
+(b) El municipio podrá realizar la tasación de la propiedad, a través de un tasador con
+licencia para ejercer en Puerto Rico, o solicitar la misma al CRIM para determinar su valor
+en el mercado.
+(c) El municipio podrá solicitar al Centro de Recaudación de Ingresos Municipales la
+certificación de deuda de contribución sobre la propiedad.
+(d) El municipio podrá expropiar el inmueble por motivo de utilidad pública.
+Disponiéndose que cuando el inmueble objeto de expropiación tenga deudas, intereses,
+recargos o penalidades con el Centro de Recaudación de Ingresos Municipales sobre la
+contribución a la propiedad se le restará la cantidad adeudada al valor de tasación al
+momento de calcular la justa compensación. Una vez se le transfiera la titularidad al
+municipio, toda deuda, intereses, recargo o penalidades con el Centro de Recaudación de
+Ingresos Municipales será cancelada en su totalidad.
+(e) Cuando un inmueble declarado estorbo público no tenga titular o dueño vivo alguno ni
+heredero que lo reclame, aplicarán las disposiciones respecto a la herencia ab intestato del
+Código Civil. Cuando el inmueble tenga heredero(s) que lo reclamen, pero hayan pasado
+más de cinco (5) años, luego de haber sido declarado estorbo público, sin ser reclamado, el
+mismo será adjudicado al municipio donde esté sito, mediante mandamiento judicial. A
+tales efectos, el municipio presentará una petición ex parte en el Tribunal de Primera
+Instancia con competencia, e incluirá la prueba de que se hicieron las debidas notificaciones
+a la última dirección conocida de la persona o personas titulares o con derecho hereditario
+sobre la propiedad. El Inventario de Propiedades Declaradas Estorbo Público identificará
+las propiedades inmuebles que sean adjudicadas a los municipios por herencia. Los
+municipios podrán vender, ceder, donar o arrendar estas propiedades conforme lo establece
+este Código. Para fines de este Artículo no se considerará un estorbo público la estructura
+ocupada como residencia principal de un poseedor que ejerce dominio sobre la propiedad.
 
 [Enmiendas: Ley 27-2022]
 
@@ -10719,15 +10741,15 @@ Artículo 4.011— Inventario de Propiedades Declaradas como Estorbo Público (2
 Cuando el municipio no fuere a expropiar inmuebles declarados como estorbo público, por
 motivos de utilidad pública, procederá a preparar un Inventario de Propiedades Declaradas como
 Estorbo Público, que incluirá la siguiente información:
+
 (a) Localización física de la propiedad.
-(b) Descripción registral, de estar inscrita en el Registro de la Propiedad; con una relación de las
-hipotecas y otros gravámenes sobre el inmueble, incluyendo deuda de contribución sobre la
-propiedad inmueble, con el Centro de Recaudación de Ingresos Municipales (CRIM), sobre la
-propiedad objeto del procedimiento.
+(b) Descripción registral, de estar inscrita en el Registro de la Propiedad; con una relación
+de las hipotecas y otros gravámenes sobre el inmueble, incluyendo deuda de contribución
+sobre la propiedad inmueble, con el Centro de Recaudación de Ingresos Municipales
+(CRIM), sobre la propiedad objeto del procedimiento.
 (c) Número de Catastro.
 (d) Nombre del propietario, poseedor o persona con interés en la propiedad.
 (e) Valor en el mercado según tasación.
-
 El municipio mantendrá el Inventario con información actualizada, la cual estará disponible al
 público.
 
@@ -10739,51 +10761,57 @@ que esté en disposición de adquirirla para su reconstrucción y restauración 
 edificación. Para ello, el municipio tendrá que adquirir la propiedad, ya sea por compraventa o
 bien, sujetándose al procedimiento de expropiación forzosa mediante el cual viene obligado a
 pagar al titular el justo valor de la propiedad. A los efectos, observará el siguiente procedimiento:
-(a) El adquiriente le notificará al municipio de su intención de adquirir el inmueble de que se trate.
-(b) El adquiriente le suministrará al municipio una suma de dinero equivalente al valor establecido
-en el informe de tasación, más una suma equivalente al diez por ciento (10%) del valor de tasación,
-para las costas del procedimiento, incluyendo estudio de título, reembolso al municipio del costo
-de la tasación, emplazamiento, gastos notariales e inscripción de título en el Registro de la
-Propiedad. El adquiriente vendrá obligado a cubrir cualquier suma adicional que se requiera por
-el Tribunal de Primera Instancia como justa compensación. Cualesquiera sumas no utilizadas le
-serán devueltas al adquiriente cuando concluyan los procedimientos. El adquiriente será
-responsable de pagar aquellas sanciones y penalidades que imponga el Tribunal como
-consecuencia de su falta de cooperación a falta de proveer los fondos necesarios para cubrir la
-justa compensación, costas, y cualquier otro gasto del litigio necesario para el trámite del caso.
+
+(a) El adquiriente le notificará al municipio de su intención de adquirir el inmueble de que
+se trate.
+(b) El adquiriente le suministrará al municipio una suma de dinero equivalente al valor
+establecido en el informe de tasación, más una suma equivalente al diez por ciento (10%)
+del valor de tasación, para las costas del procedimiento, incluyendo estudio de título,
+reembolso al municipio del costo de la tasación, emplazamiento, gastos notariales e
+inscripción de título en el Registro de la Propiedad. El adquiriente vendrá obligado a cubrir
+cualquier suma adicional que se requiera por el Tribunal de Primera Instancia como justa
+compensación. Cualesquiera sumas no utilizadas le serán devueltas al adquiriente cuando
+concluyan los procedimientos. El adquiriente será responsable de pagar aquellas sanciones
+y penalidades que imponga el Tribunal como consecuencia de su falta de cooperación a
+falta de proveer los fondos necesarios para cubrir la justa compensación, costas, y cualquier
+otro gasto del litigio necesario para el trámite del caso.
 (c) Con anterioridad al inicio de los procedimientos de expropiación forzosa por parte del
 municipio de la propiedad declarada estorbo público, el solicitante-adquirente proveerá al
-municipio los fondos necesarios para el pago del valor de la propiedad en el mercado, según la
-tasación del municipio, más una suma equivalente al diez por ciento (10%) del valor de tasación.
-
-Cualquier gasto que exceda ese monto deberá ser facturado al solicitante-adquirente por el
-municipio.
-(d) De no ser suficiente la cantidad suministrada por el adquiriente para cubrir el justo valor de la
-propiedad, intereses, las costas del procedimiento, incluyendo estudio de título, emplazamiento,
-gastos notariales e inscripción de título en el Registro de la Propiedad, así como para cubrir
-cualquier suma adicional que se requiera por el Tribunal de Primera Instancia como justa
-compensación, será responsabilidad del adquiriente el suministrar al municipio la suma de dinero
-para cubrir la diferencia. El municipio no realizará el traspaso de la titularidad de la propiedad al
-adquiriente hasta que éste no salde cualquier suma que adeude por motivo del proceso. El
-municipio estará facultado por disposición de este Código de realizar las acciones de cobro
-pertinentes contra el adquiriente y anotarle embargo contra sus bienes.
+municipio los fondos necesarios para el pago del valor de la propiedad en el mercado, según
+la tasación del municipio, más una suma equivalente al diez por ciento (10%) del valor de
+tasación. Cualquier gasto que exceda ese monto deberá ser facturado al solicitante-
+adquirente por el municipio.
+(d) De no ser suficiente la cantidad suministrada por el adquiriente para cubrir el justo
+valor de la propiedad, intereses, las costas del procedimiento, incluyendo estudio de título,
+emplazamiento, gastos notariales e inscripción de título en el Registro de la Propiedad, así
+como para cubrir cualquier suma adicional que se requiera por el Tribunal de Primera
+Instancia como justa compensación, será responsabilidad del adquiriente el suministrar al
+municipio la suma de dinero para cubrir la diferencia. El municipio no realizará el traspaso
+de la titularidad de la propiedad al adquiriente hasta que éste no salde cualquier suma que
+adeude por motivo del proceso. El municipio estará facultado por disposición de este
+Código de realizar las acciones de cobro pertinentes contra el adquiriente y anotarle
+embargo contra sus bienes.
 (e) El adquiriente será responsable de cubrir cualquier cantidad que se imponga como justa
 compensación, intereses, costas, penalidades, sanciones, gastos del litigio y honorarios de
-abogados en aquellos casos que decida desistir de la expropiación estando el caso ya presentado.
-De igual forma, será responsabilidad del adquiriente el cubrir cualquier cantidad que se imponga
-como justa compensación, intereses, costas, penalidades, sanciones, gastos del litigio y honorarios
-de abogados en aquellos casos que por falta de su cooperación y/o por falta de proveer los fondos
-el municipio tenga que desistir del pleito de expropiación o el Tribunal desestime el mismo.
+abogados en aquellos casos que decida desistir de la expropiación estando el caso ya
+presentado. De igual forma, será responsabilidad del adquiriente el cubrir cualquier
+cantidad que se imponga como justa compensación, intereses, costas, penalidades,
+sanciones, gastos del litigio y honorarios de abogados en aquellos casos que por falta de su
+
+cooperación y/o por falta de proveer los fondos el municipio tenga que desistir del pleito
+de expropiación o el Tribunal desestime el mismo.
 (f) La demanda de expropiación se presentará por el municipio de conformidad con las
-disposiciones de la Regla 58 de Procedimiento Civil de 2009, según enmendada; disponiéndose,
-que dicha Regla, el pleito judicial, desde la contestación a la demanda o la anotación en rebeldía,
-en caso de no contestar la demanda en el tiempo estipulado por las Reglas de Procedimiento Civil,
-hasta la resolución en sus méritos, no podrá exceder de un (1) año.
-(g) Luego de dictarse sentencia, el municipio transferirá la titularidad del inmueble objeto del
-procedimiento, al adquiriente.
+disposiciones de la Regla 58 de Procedimiento Civil de 2009, según enmendada;
+disponiéndose, que dicha Regla, el pleito judicial, desde la contestación a la demanda o la
+anotación en rebeldía, en caso de no contestar la demanda en el tiempo estipulado por las
+Reglas de Procedimiento Civil, hasta la resolución en sus méritos, no podrá exceder de un
+(1) año.
+(g) Luego de dictarse sentencia, el municipio transferirá la titularidad del inmueble objeto
+del procedimiento, al adquiriente.
 (h) Cuando se trate de la transferencia de dos (2) o más inmuebles por ser susceptibles de
-agrupación, el adquirente procederá a otorgar el instrumento público para realizar la agrupación,
-y lo presentará al Registro de la Propiedad, dentro de los seis (6) meses contados a partir de la
-transferencia de la titularidad.
+agrupación, el adquirente procederá a otorgar el instrumento público para realizar la
+agrupación, y lo presentará al Registro de la Propiedad, dentro de los seis (6) meses
+contados a partir de la transferencia de la titularidad.
 
 [Enmiendas: Ley 27-2022]
 
@@ -10814,58 +10842,64 @@ Artículo 4.016 — Contenido de la Ordenanza (21 L.P.R.A. § 7652)
 Cuando se apruebe una ordenanza resolviendo que las condiciones de una vivienda no cumplen
 con los estándares establecidos por las leyes y reglamentos para considerarse aptas para habitar,
 tales ordenanzas deberán incluir las siguientes disposiciones:
-(a) Que se designe o nombre un funcionario público que ejercite los poderes prescritos por las
-ordenanzas.
-(b) Que cuando se radique una petición ante el funcionario público, por una autoridad pública, o
-por cinco (5) residentes de dicho municipio, haciendo la declaración de que determinada vivienda
-es inadecuada para ser habitada, el funcionario público vendrá obligado a realizar una
-investigación preliminar. En el caso, que de dicha investigación preliminar se concluya, que existe
-base para tales acusaciones y el funcionario procederá a formular una querella.
-(c) Que la querella será notificada al dueño de tal vivienda y a las partes con interés en la misma,
-expresando los cargos que se imputan y el derecho de radicar una contestación a la querella y de
-comparecer personalmente, o de otro modo, a una audiencia donde podrá presentar sus argumentos
-y exponer su testimonio.
-(d) Que la notificación, será conforme al Artículo 4.017, de este Código, e incluirá un aviso, a los
-efectos de, que se celebrará una audiencia ante el funcionario público, o el agente que este designe,
-y la fecha, hora y lugar de la audiencia. La audiencia será programada, en un término no menor de
-diez (10) días ni mayor de treinta (30) días laborables, posteriores a la fecha de la notificación de
-la querella.
+
+(a) Que se designe o nombre un funcionario público que ejercite los poderes prescritos por
+las ordenanzas.
+(b) Que cuando se radique una petición ante el funcionario público, por una autoridad
+pública, o por cinco (5) residentes de dicho municipio, haciendo la declaración de que
+determinada vivienda es inadecuada para ser habitada, el funcionario público vendrá
+obligado a realizar una investigación preliminar. En el caso, que de dicha investigación
+preliminar se concluya, que existe base para tales acusaciones y el funcionario procederá a
+formular una querella.
+(c) Que la querella será notificada al dueño de tal vivienda y a las partes con interés en la
+misma, expresando los cargos que se imputan y el derecho de radicar una contestación a la
+querella y de comparecer personalmente, o de otro modo, a una audiencia donde podrá
+presentar sus argumentos y exponer su testimonio.
+(d) Que la notificación, será conforme al Artículo 4.017, de este Código, e incluirá un
+aviso, a los efectos de, que se celebrará una audiencia ante el funcionario público, o el
+agente que este designe, y la fecha, hora y lugar de la audiencia. La audiencia será
+programada, en un término no menor de diez (10) días ni mayor de treinta (30) días
+laborables, posteriores a la fecha de la notificación de la querella.
 (e) Que en los casos en que el funcionario público considere, a iniciativa propia, que alguna
 vivienda es inadecuada para ser habitada, se procederá según se dispone en este Artículo.
-(f) Que si después de tales notificaciones y audiencias, el funcionario público determina que la
-vivienda en cuestión es inadecuada para ser habitada, expresará por escrito los hechos que aduzca
-en apoyo de tal determinación y expedirá una orden. Dicha orden se hará notificar al dueño de la
-vivienda, requiriéndole que repare, modifique o mejore dicha vivienda, a fin de hacerla adecuada
-para ser habitada o, a opción del dueño, para que desocupe y clausure la vivienda como habitación
-para seres humanos, en los términos y condiciones que se dispongan en dicha orden.
-(g) Que si el dueño deja de cumplir con tal orden, dentro del término prescrito, el funcionario
-público podrá hacer que la vivienda sea desocupada y clausurada; que el funcionario público podrá
-hacer que se fije a la entrada principal de cualquier vivienda así clausurada, un rótulo con la
-siguiente inscripción: “Este edificio es inadecuado para habitarse; es ilegal y queda prohibido
-su uso u ocupación como vivienda para seres humanos”. Toda persona que alquile, arriende u
+(f) Que si después de tales notificaciones y audiencias, el funcionario público determina
+que la vivienda en cuestión es inadecuada para ser habitada, expresará por escrito los
+hechos que aduzca en apoyo de tal determinación y expedirá una orden. Dicha orden se
+hará notificar al dueño de la vivienda, requiriéndole que repare, modifique o mejore dicha
+vivienda, a fin de hacerla adecuada para ser habitada o, a opción del dueño, para que
+desocupe y clausure la vivienda como habitación para seres humanos, en los términos y
+condiciones que se dispongan en dicha orden.
+(g) Que si el dueño deja de cumplir con tal orden, dentro del término prescrito, el
+funcionario público podrá hacer que la vivienda sea desocupada y clausurada; que el
+funcionario público podrá hacer que se fije a la entrada principal de cualquier vivienda así
+clausurada, un rótulo con la siguiente inscripción: “Este edificio es inadecuado para
+habitarse; es ilegal y queda prohibido su uso u ocupación como vivienda para seres
+humanos”. Toda persona que alquile, arriende u ocupe, o que permita a otra persona
+alquilar, arrendar u ocupar tal edificio para vivienda de seres humanos será responsable de
+la multa que se prescriba por las ordenanzas del municipio.
+(h) Que si después del aviso y de la audiencia, el funcionario público determina que la
+vivienda es peligrosa debido a su estado de ruina, falta de reparación, defectos de
+construcción, u otra razón o es perjudicial para la salud o seguridad del público, de los
+inquilinos de dicha vivienda, o la de los ocupantes de las viviendas vecinas, dicho
+funcionario público expedirá una orden, que hará notificar al dueño. La orden será
 
-ocupe, o que permita a otra persona alquilar, arrendar u ocupar tal edificio para vivienda de seres
-humanos será responsable de la multa que se prescriba por las ordenanzas del municipio.
-(h) Que si después del aviso y de la audiencia, el funcionario público determina que la vivienda es
-peligrosa debido a su estado de ruina, falta de reparación, defectos de construcción, u otra razón o
-es perjudicial para la salud o seguridad del público, de los inquilinos de dicha vivienda, o la de los
-ocupantes de las viviendas vecinas, dicho funcionario público expedirá una orden, que hará
-notificar al dueño. La orden será requiriéndolo para que repare, modifique o mejore dicha vivienda,
-en los términos y condiciones que se disponga en la orden, o, a opción del dueño, para que haga
-desaparecer o destruya tal vivienda. Que si el dueño deja de cumplir con tal orden dentro del
-término prescrito, el funcionario público hará que dicha vivienda sea reparada, modificada o
-mejorada de acuerdo con la orden. Que en los casos que las reparaciones, modificaciones o mejoras
-no puedan realizarse a un costo razonable, en relación con el valor de la vivienda, la Ordenanza
-fijará un por ciento de tal costo, como razonable para tal vivienda. Que el funcionario público
-podrá determinar desaparecer o demoler dicha vivienda, y el costo de tales reparaciones,
-modificaciones, mejoras, o de hacerla desaparecer o demoler, constituirá un gravamen sobre dicho
-inmueble, y se impondrá y cobrará como una contribución especial. Por otro lado, si la
-determinación de desaparecer o demoler la estructura es del funcionario público, este podrá vender
-los materiales de dicha vivienda y acreditará el producto de dicha venta al costo de los trabajos.
-Cualquier balance que resulte será depositado en el Tribunal de Primera Instancia por el
-funcionario público, garantizado en la forma que disponga dicho Tribunal y será desembolsado
-por la corte a las personas que resulten con derecho al mismo, mediante adjudicación final o
-sentencia firme del Tribunal.
+requiriéndolo para que repare, modifique o mejore dicha vivienda, en los términos y
+condiciones que se disponga en la orden, o, a opción del dueño, para que haga desaparecer
+o destruya tal vivienda. Que si el dueño deja de cumplir con tal orden dentro del término
+prescrito, el funcionario público hará que dicha vivienda sea reparada, modificada o
+mejorada de acuerdo con la orden. Que en los casos que las reparaciones, modificaciones
+o mejoras no puedan realizarse a un costo razonable, en relación con el valor de la vivienda,
+la Ordenanza fijará un por ciento de tal costo, como razonable para tal vivienda. Que el
+funcionario público podrá determinar desaparecer o demoler dicha vivienda, y el costo de
+tales reparaciones, modificaciones, mejoras, o de hacerla desaparecer o demoler,
+constituirá un gravamen sobre dicho inmueble, y se impondrá y cobrará como una
+contribución especial. Por otro lado, si la determinación de desaparecer o demoler la
+estructura es del funcionario público, este podrá vender los materiales de dicha vivienda y
+acreditará el producto de dicha venta al costo de los trabajos. Cualquier balance que resulte
+será depositado en el Tribunal de Primera Instancia por el funcionario público, garantizado
+en la forma que disponga dicho Tribunal y será desembolsado por la corte a las personas
+que resulten con derecho al mismo, mediante adjudicación final o sentencia firme del
+Tribunal.
 
 Artículo 4.017 — Notificación (21 L.P.R.A. § 7653)
 
@@ -10888,12 +10922,12 @@ lleve a cabo las disposiciones de la orden. El Tribunal, o cualquier juez de la 
 solicitud, podrá expedir una orden restringiendo al funcionario público, hasta la resolución final
 del caso. El Tribunal celebrará audiencias sobre tales solicitudes dentro de veinte (20) días, o tan
 pronto como sea posible después de este término, las cuales tendrán preferencia sobre los demás
-
 asuntos en el calendario del Tribunal. El Tribunal oirá y determinará las cuestiones que se susciten
 y dictará la orden o el decreto final que en derecho y justicia procede. En dichos procedimientos
 las decisiones del funcionario público en cuanto a hechos, si están sostenidas por la prueba, serán
 concluyentes. Las costas se impondrán a discreción del Tribunal. Los remedios que en la presente
 se proveen serán exclusivos y ninguna persona afectada por una orden del funcionario público
+
 tendrá derecho a obtener daños y perjuicios por cualquier acción que tome el funcionario público,
 conforme a tal orden o por razón de incumplimiento de la misma.
 
@@ -10902,14 +10936,15 @@ Artículo 4.019 — Facultades del Funcionario Público Designado (21 L.P.R.A. �
 La ordenanza aprobada podrá autorizar al funcionario público a ejercer los poderes que fueren
 necesarios o convenientes para ejecutar las responsabilidades y obligaciones que se le imponen en
 este Código, incluyendo los siguientes deberes, funciones y facultades:
-(a) Para investigar las condiciones de vivienda en el municipio, a fin de determinar las viviendas
-que en el mismo son inadecuadas para seres humanos;
+
+(a) Para investigar las condiciones de vivienda en el municipio, a fin de determinar las
+viviendas que en el mismo son inadecuadas para seres humanos;
 (b) para tomar juramentos y afirmaciones, examinar testigos y recibir evidencia;
-(c) para entrar en cualquier sitio con el fin de realizar inspecciones; disponiéndose, que los medios
-y formas para realizar tales inspecciones cause el menor inconveniente posible a las personas que
-los ocupen;
-(d) para solicitar los recursos, incluyendo los recursos humanos, que considere necesarios para
-llevar a cabo sus funciones; y
+(c) para entrar en cualquier sitio con el fin de realizar inspecciones; disponiéndose, que los
+medios y formas para realizar tales inspecciones cause el menor inconveniente posible a
+las personas que los ocupen;
+(d) para solicitar los recursos, incluyendo los recursos humanos, que considere necesarios
+para llevar a cabo sus funciones; y
 (e) para delegar cualquiera de las funciones y poderes, conferidas, mediante ordenanza, en
 aquellos funcionarios y agentes que él designe.
 
@@ -10931,12 +10966,12 @@ Conforme a la Ley federal, del total de la asignación de los fondos de CDBG, el
 separar un Fondo de Administración Estatal, para cubrir los gastos propios de administración y
 proveer asistencia técnica a los municipios. El Departamento de la Vivienda podrá separar fondos
 para ser utilizados en actividades que cumplan con los criterios establecidos en el Code of Federal
-
 Regulations (24 CFR 570.483), incluyendo pero sin limitarse a, actividades diseñadas para aliviar
 condiciones existentes que representan una amenaza grave e inmediata para la salud o el bienestar
 de la comunidad de reciente ocurrencia, o cuyo alivio se haya convertido en urgente recientemente,
 según estos términos son definidos por dicha regulación, y que el municipio no puede financiar
 dicha actividad con fondos propios y no tenga disponible otras fuentes de financiamiento, sujeto a
+
 los requisitos reglamentarios aplicables. Una vez el Departamento de la Vivienda Estatal deduzca
 estas partidas, los fondos disponibles se distribuirán en partes iguales entre todos los municipios
 catalogados como non-entitlement, exceptuando a los municipios de Vieques y Culebra, a los que
@@ -11024,6 +11059,7 @@ Artículo 5.002 — Creación (21 L.P.R.A. § 7732)
 Tres (3) o más personas naturales mayores de edad, residentes del municipio y que no sean
 funcionarios ni empleados del municipio, podrán presentar ante un Alcalde una solicitud para que
 se les autorice a registrar ante el Departamento de Estado una corporación especial sin fines de
+
 lucro para operar bajo las disposiciones de este Capítulo. La solicitud deberá firmarse por todos
 los incorporadores de la misma.
 
@@ -11060,33 +11096,33 @@ Artículo 5.003 — Certificado de Incorporación (21 L.P.R.A. § 7733)
 
 Además de lo exigido en la Ley General de Corporaciones, el certificado de incorporación
 deberá incluir la siguiente información:
-(a) El nombre y la dirección residencial de cada uno de los incorporadores y la afirmación o
-declaración de que ninguno es funcionario o empleado del Gobierno Municipal, ni lo ha sido
-durante el año anterior a la fecha del certificado de incorporación.
-(b) El nombre oficial de la corporación especial, el cual deberá incluir las palabras Corporación
-Especial para el Desarrollo (económico, urbano, industrial, recreativo, cultural, salud, agrícola,
-ambiental, turístico o cualquier otro que se interese desarrollar), seguido del nombre del municipio
-o municipios y de las letras C.E.D.
 
-(c) La localización de la oficina principal de la corporación y del agente residente deberá estar
-ubicada en cualquier municipio de Puerto Rico.
-(d) Los propósitos o fines públicos para los cuales se ha organizado la corporación y que no tiene
-fines de lucro.
-(e) Copia certificada de la resolución de la Legislatura Municipal autorizando la creación de la
-corporación.
+(a) El nombre y la dirección residencial de cada uno de los incorporadores y la afirmación
+o declaración de que ninguno es funcionario o empleado del Gobierno Municipal, ni lo ha
+sido durante el año anterior a la fecha del certificado de incorporación.
+(b) El nombre oficial de la corporación especial, el cual deberá incluir las palabras
+Corporación Especial para el Desarrollo (económico, urbano, industrial, recreativo,
+cultural, salud, agrícola, ambiental, turístico o cualquier otro que se interese desarrollar),
+seguido del nombre del municipio o municipios y de las letras C.E.D.
+(c) La localización de la oficina principal de la corporación y del agente residente deberá
+estar ubicada en cualquier municipio de Puerto Rico.
+(d) Los propósitos o fines públicos para los cuales se ha organizado la corporación y que
+no tiene fines de lucro.
+
+(e) Copia certificada de la resolución de la Legislatura Municipal autorizando la creación
+de la corporación.
 (f) Exponer que dicha corporación se crea al amparo de este Código.
 (g) El número de miembros de la Junta de Directores y el término de duración de los
 nombramientos.
-(h) Exponer si la corporación se constituirá bajo el sistema de miembros y en tal caso indicar el
-número de miembros y su carácter representativo de los siguientes sectores: grupos comunales,
-entidades privadas sin fines pecuniarios vinculadas a las áreas de desarrollo y personas de
-reconocido prestigio y capacidad que aporten su conocimiento y experiencia para el logro de los
-objetivos corporativos.
-(i) Autorización a todas las personas que son parte de la Junta de Directores para examinar los
-libros, documentos y récord de la corporación, previa solicitud.
+(h) Exponer si la corporación se constituirá bajo el sistema de miembros y en tal caso
+indicar el número de miembros y su carácter representativo de los siguientes sectores:
+grupos comunales, entidades privadas sin fines pecuniarios vinculadas a las áreas de
+desarrollo y personas de reconocido prestigio y capacidad que aporten su conocimiento y
+experiencia para el logro de los objetivos corporativos.
+(i) Autorización a todas las personas que son parte de la Junta de Directores para examinar
+los libros, documentos y récord de la corporación, previa solicitud.
 (j) Exponer que la organización y los asuntos internos se reglamentarán por los estatutos
 corporativos.
-
 El certificado de incorporación se radicará ante el Secretario de Estado para su evaluación y
 registro, previo el pago de los derechos correspondientes. Si este encuentra que cumplen con lo
 dispuesto en este Capítulo y con la Ley General de Corporaciones, certificará su registro y remitirá
@@ -11105,39 +11141,45 @@ La Junta de Directores será el organismo investido de los poderes otorgados a l
 La misma consistirá de un mínimo de doce (12) miembros, pero podrá ser mayor si se compone
 su número en múltiplos de tres (3), de los cuales cuatro (4) no necesariamente tendrán que ser
 residentes en el correspondiente municipio.
-(a) Los miembros iniciales de la Junta de Directores serán nombrados por los incorporadores en
-su primera reunión bajo los siguientes términos: una tercera parte (1/3) de los miembros originales
-serán nombrados por el término de un (1) año y los otros dos tercios (2/3), nombrados por el
-Alcalde, lo serán por el mismo término de la incumbencia del Alcalde que lo nombró. Los
-miembros que se nombren posteriormente, excepto los nombrados por el Alcalde, ocuparán sus
-cargos por el término de cinco (5) años y serán nombrados por los miembros de la corporación o
-por la Junta de Directores, según lo dispongan los estatutos corporativos.
 
-(b) Los miembros ocuparán sus cargos hasta tanto se nombren y tomen posesión sus sucesores. En
-caso de una vacante, el sucesor ocupará el cargo por el término no cumplido de su predecesor.
-(c) Los miembros no recibirán salario, compensación o remuneración alguna por servir como
-tales, ni por los trabajos, funciones o tareas que realicen para la corporación especial.
+(a) Los miembros iniciales de la Junta de Directores serán nombrados por los
+incorporadores en su primera reunión bajo los siguientes términos: una tercera parte (1/3)
+de los miembros originales serán nombrados por el término de un (1) año y los otros dos
+tercios (2/3), nombrados por el Alcalde, lo serán por el mismo término de la incumbencia
+del Alcalde que lo nombró. Los miembros que se nombren posteriormente, excepto los
+nombrados por el Alcalde, ocuparán sus cargos por el término de cinco (5) años y serán
+nombrados por los miembros de la corporación o por la Junta de Directores, según lo
+dispongan los estatutos corporativos.
+(b) Los miembros ocuparán sus cargos hasta tanto se nombren y tomen posesión sus
+sucesores. En caso de una vacante, el sucesor ocupará el cargo por el término no cumplido
+de su predecesor.
 
-No obstante, los miembros podrán recibir una dieta en calidad de reembolso por los gastos en
-que incurran en el ejercicio de los deberes del cargo, sujeto al monto y condiciones que determine
-la misma Junta de Directores con el voto de por los menos tres cuartas (3/4) partes de sus
-miembros. Las dietas podrán ser iguales, pero no mayores a las recibidas por los Legisladores
-Municipales al participar de las sesiones de la Legislatura Municipal.
+(c) Los miembros no recibirán salario, compensación o remuneración alguna por servir
+como tales, ni por los trabajos, funciones o tareas que realicen para la corporación especial.
 
-A los miembros de la Junta de Directores, se les podrá reembolsar o anticipar los gastos de
-adiestramiento, viaje, alojamiento y comida en que incurran por cualquier viaje al exterior para
-atender algún asunto o asistir a una actividad oficial de la corporación especial. Los gastos de viaje,
-alojamiento y comida no podrán ser mayores que los que corresponderían a cualquier funcionario
-de la Rama Ejecutiva del gobierno municipal que sea director de una entidad administrativa, según
-el reglamento que a esos efectos esté en vigor.
-(d) Dentro de los miembros nombrados por el Alcalde, éste nombrará al Director de la Junta de
-Directores. Disponiéndose, que podrá nombrar a un mismo funcionario o ciudadano como Director
-hasta un máximo de dos (2) términos consecutivos.
-(e) Los miembros de la Junta de Directores podrán ser removidos de sus puestos antes de expirar
-el término para el cual fueron nombrados, incluyendo los nombrados por el Alcalde, por razón de
-abandono de sus responsabilidades, negligencia, conducta impropia e incompetencia en el
-desempeño de sus responsabilidades de director, previa formulación de cargos, con la oportunidad
-de ser oído y con el voto de la mayoría absoluta de la Junta de Directores.
+No obstante, los miembros podrán recibir una dieta en calidad de reembolso por los
+gastos en que incurran en el ejercicio de los deberes del cargo, sujeto al monto y
+condiciones que determine la misma Junta de Directores con el voto de por los menos tres
+cuartas (3/4) partes de sus miembros. Las dietas podrán ser iguales, pero no mayores a las
+recibidas por los Legisladores Municipales al participar de las sesiones de la Legislatura
+Municipal.
+
+A los miembros de la Junta de Directores, se les podrá reembolsar o anticipar los gastos
+de adiestramiento, viaje, alojamiento y comida en que incurran por cualquier viaje al
+exterior para atender algún asunto o asistir a una actividad oficial de la corporación
+especial. Los gastos de viaje, alojamiento y comida no podrán ser mayores que los que
+corresponderían a cualquier funcionario de la Rama Ejecutiva del gobierno municipal que
+sea director de una entidad administrativa, según el reglamento que a esos efectos esté en
+vigor.
+(d) Dentro de los miembros nombrados por el Alcalde, éste nombrará al Director de la
+Junta de Directores. Disponiéndose, que podrá nombrar a un mismo funcionario o
+ciudadano como Director hasta un máximo de dos (2) términos consecutivos.
+(e) Los miembros de la Junta de Directores podrán ser removidos de sus puestos antes de
+expirar el término para el cual fueron nombrados, incluyendo los nombrados por el Alcalde,
+por razón de abandono de sus responsabilidades, negligencia, conducta impropia e
+incompetencia en el desempeño de sus responsabilidades de director, previa formulación
+de cargos, con la oportunidad de ser oído y con el voto de la mayoría absoluta de la Junta
+de Directores.
 
 Artículo 5.006 — Constitución de la Junta de Directores (21 L.P.R.A. § 7736)
 
@@ -11178,77 +11220,85 @@ Artículo 5.008 — Facultades de las Corporaciones Especiales (21 L.P.R.A. § 7
 Las corporaciones especiales además de las facultades otorgadas por su certificado de
 incorporación y por las leyes vigentes y aplicables en Puerto Rico, tendrán las siguientes
 facultades:
-(a) Hacer donaciones, sin límite de avalúo o de capital, siempre y cuando no se ponga en peligro
-el pago de sus obligaciones administrativas, el pago de sus obligaciones financieras o su estabilidad
-económica. Una corporación especial para el desarrollo de los municipios no podrá donar fondos
-públicos o propiedad municipal que le hayan sido donados, delegados o transferidos por un
-municipio o por cualquier agencia pública para alguno de los propósitos dispuestos en este
-Capítulo a otro municipio, corporación o dependencia pública o privada, excepto cuando medie la
-autorización previa del municipio que cede o transfiere los mismos.
-(b) Consolidarse o fusionarse con otra corporación sin fines de lucro creada al amparo de este
-Capítulo o de la Ley 164-2009, según enmendada, conocida como “Ley General de
-Corporaciones”, previa notificación al Alcalde y aprobación de la Legislatura Municipal mediante
-resolución u ordenanza.
 
-Cuando se trate de la fusión o consolidación de corporaciones especiales constituidas en
-distintos municipios, será necesaria la aprobación previa de los Alcaldes y las Legislaturas
-Municipales de los municipios correspondientes mediante resolución u ordenanza.
+(a) Hacer donaciones, sin límite de avalúo o de capital, siempre y cuando no se ponga en
+peligro el pago de sus obligaciones administrativas, el pago de sus obligaciones financieras
+o su estabilidad económica. Una corporación especial para el desarrollo de los municipios
+no podrá donar fondos públicos o propiedad municipal que le hayan sido donados,
+delegados o transferidos por un municipio o por cualquier agencia pública para alguno de
+los propósitos dispuestos en este Capítulo a otro municipio, corporación o dependencia
+pública o privada, excepto cuando medie la autorización previa del municipio que cede o
+transfiere los mismos.
+(b) Consolidarse o fusionarse con otra corporación sin fines de lucro creada al amparo de
+este Capítulo o de la Ley 164-2009, según enmendada, conocida como “Ley General de
+Corporaciones”, previa notificación al Alcalde y aprobación de la Legislatura Municipal
+mediante resolución u ordenanza.
 
-La corporación especial que surja de la consolidación o fusión cumplirá con los requisitos de
-este Capítulo.
-(c) Promover proyectos y actividades exclusivamente a beneficio del municipio, aun cuando estén
-fuera de sus límites territoriales. En el caso de Corporaciones Especiales creadas bajo el Artículo
-5.001 (b), las mismas podrán promover proyectos y actividades a beneficio de los municipios y
-cualquier otra jurisdicción.
+Cuando se trate de la fusión o consolidación de corporaciones especiales constituidas
+en distintos municipios, será necesaria la aprobación previa de los Alcaldes y las
+Legislaturas Municipales de los municipios correspondientes mediante resolución u
+ordenanza.
+
+La corporación especial que surja de la consolidación o fusión cumplirá con los
+requisitos de este Capítulo.
+(c) Promover proyectos y actividades exclusivamente a beneficio del municipio, aun
+cuando estén fuera de sus límites territoriales. En el caso de Corporaciones Especiales
+creadas bajo el Artículo 5.001 (b), las mismas podrán promover proyectos y actividades a
+beneficio de los municipios y cualquier otra jurisdicción.
 (d) Emitir cualquier tipo de obligación para los propósitos corporativos.
-(e) Ofrecer como garantía de pago el ingreso que se obtenga en cualquier empresa o proyecto así
-como cualquier bien que adquiera o construya, o el monto de las rentas que pueda percibir por la
-operación de cualquier empresa o facilidad; incluyéndose en la suma a garantizarse; el capital
+(e) Ofrecer como garantía de pago el ingreso que se obtenga en cualquier empresa o
+proyecto así como cualquier bien que adquiera o construya, o el monto de las rentas que
 
-principal, intereses, seguros, primas, reservas y gastos de mantenimiento y servicio, y otros
-inherentes generados por el establecimiento y otorgación de las obligaciones financieras.
-(f) Aceptar donaciones o cesiones de bienes o fondos del municipio, de cualquier agencia pública
-y del gobierno federal, sujetas a lo dispuesto en este Código, y cualesquiera otras donaciones o
-cesiones de cualquier persona natural o jurídica privada.
+pueda percibir por la operación de cualquier empresa o facilidad; incluyéndose en la suma
+a garantizarse; el capital principal, intereses, seguros, primas, reservas y gastos de
+mantenimiento y servicio, y otros inherentes generados por el establecimiento y otorgación
+de las obligaciones financieras.
+(f) Aceptar donaciones o cesiones de bienes o fondos del municipio, de cualquier agencia
+pública y del gobierno federal, sujetas a lo dispuesto en este Código, y cualesquiera otras
+donaciones o cesiones de cualquier persona natural o jurídica privada.
 
 Artículo 5.009 — Miembros (21 L.P.R.A. § 7739)
 
 La Corporación Especial podrá optar por establecer, o no, un sistema de membresía conforme
 a las normas que se dispongan en sus estatutos corporativos para ello.
-(a) Los miembros representarán los distintos grupos de interés de la comunidad, tales como:
-gobierno, instituciones afines a los objetivos corporativos, personas profesionales y técnicos,
-entidades del sector privado y personas que puedan aportar su conocimiento y experiencia para el
-logro de los propósitos corporativos.
-(b) La decisión en cuanto a la membresía de una persona se tomará estrictamente en consideración
-al beneficio que dicha persona pueda brindar al adelanto de las metas y fines corporativos y la
-búsqueda de una pluralidad de opinión entre los miembros de la corporación especial. No se podrá
-discriminar por razón de sexo, religión, edad, ideas políticas, raza o condición social o económica.
-(c) Toda solicitud de membresía será considerada por la Junta de Directores, debiendo denegarse
-o aprobarse en un término no mayor de diez (10) días laborables, contados desde la fecha de su
-presentación.
-(d) La membresía será intransferible y el ejercicio de los derechos, privilegios y deberes que esta
-conlleve será personal. Cada membresía equivaldrá a un voto en cualquier elección que se someta
-a consideración de los miembros.
+
+(a) Los miembros representarán los distintos grupos de interés de la comunidad, tales
+como: gobierno, instituciones afines a los objetivos corporativos, personas profesionales y
+técnicos, entidades del sector privado y personas que puedan aportar su conocimiento y
+experiencia para el logro de los propósitos corporativos.
+(b) La decisión en cuanto a la membresía de una persona se tomará estrictamente en
+consideración al beneficio que dicha persona pueda brindar al adelanto de las metas y fines
+corporativos y la búsqueda de una pluralidad de opinión entre los miembros de la
+corporación especial. No se podrá discriminar por razón de sexo, religión, edad, ideas
+políticas, raza o condición social o económica.
+(c) Toda solicitud de membresía será considerada por la Junta de Directores, debiendo
+denegarse o aprobarse en un término no mayor de diez (10) días laborables, contados desde
+la fecha de su presentación.
+(d) La membresía será intransferible y el ejercicio de los derechos, privilegios y deberes
+que esta conlleve será personal. Cada membresía equivaldrá a un voto en cualquier elección
+que se someta a consideración de los miembros.
 (e) Anualmente se llevará a cabo, por lo menos, una asamblea de miembros, la cual deberá
-notificarse a la última dirección conocida de los mismos, según conste en el registro de miembros
-de la corporación, con no menos de treinta (30) días de antelación a la fecha de la asamblea. En
-dicha asamblea los oficiales y directores discutirán el informe detallado de sus labores y el estado
-financiero auditado del año fiscal anterior, así como los planes y proyectos futuros. El estado
-financiero incluirá un récord de las propiedades y bienes corporativos, su localización y tasación,
-propiedades adquiridas durante el año y un desglose de ingresos, egresos, cuentas, obligaciones y
-desembolsos. Este le será enviado a los miembros en un término no mayor de ciento veinte (120)
-días después del cierre del año fiscal. Los miembros podrán inquirir sobre los asuntos incluidos en
-la agenda. También podrán enmendar la agenda con el voto mayoritario de los miembros presentes
-en la asamblea.
-(f) El Secretario de la corporación convocará a reunión de miembros en todo caso que se presente
-una petición firmada a esos efectos por no menos de una décima (1/10) parte del total de miembros
-registrados al momento de radicación de la solicitud, para discutir los asuntos que se soliciten en
-la convocatoria requerida.
-(g) Los miembros tendrán derecho a examinar los libros, cuentas y documentos de la corporación,
-previo aviso al custodio designado de los mismos, con no menos de tres (3) días de antelación a la
-fecha solicitada.
-(h) Se podrán enmendar los estatutos corporativos con la aprobación de la mayoría absoluta de los
-miembros.
+notificarse a la última dirección conocida de los mismos, según conste en el registro de
+miembros de la corporación, con no menos de treinta (30) días de antelación a la fecha de
+la asamblea. En dicha asamblea los oficiales y directores discutirán el informe detallado de
+sus labores y el estado financiero auditado del año fiscal anterior, así como los planes y
+proyectos futuros. El estado financiero incluirá un récord de las propiedades y bienes
+corporativos, su localización y tasación, propiedades adquiridas durante el año y un
+desglose de ingresos, egresos, cuentas, obligaciones y desembolsos. Este le será enviado a
+los miembros en un término no mayor de ciento veinte (120) días después del cierre del
+año fiscal. Los miembros podrán inquirir sobre los asuntos incluidos en la agenda. También
+podrán enmendar la agenda con el voto mayoritario de los miembros presentes en la
+asamblea.
+(f) El Secretario de la corporación convocará a reunión de miembros en todo caso que se
+presente una petición firmada a esos efectos por no menos de una décima (1/10) parte del
+total de miembros registrados al momento de radicación de la solicitud, para discutir los
+asuntos que se soliciten en la convocatoria requerida.
+
+(g) Los miembros tendrán derecho a examinar los libros, cuentas y documentos de la
+corporación, previo aviso al custodio designado de los mismos, con no menos de tres (3)
+días de antelación a la fecha solicitada.
+(h) Se podrán enmendar los estatutos corporativos con la aprobación de la mayoría
+absoluta de los miembros.
 
 Artículo 5.010 — Bonos y Obligaciones Financieras (21 L.P.R.A. § 7740)
 
@@ -11256,21 +11306,24 @@ La corporación especial podrá emitir bonos u obligarse financieramente para su
 corporativos sin límite de deuda. Estas obligaciones estarán sujetas a las condiciones establecidas
 por la Junta de Directores en el documento de aprobación de tales transacciones y a las que se
 establecen a continuación:
-(a) Toda obligación deberá ser aprobada por una mayoría absoluta de los miembros de la Junta de
-Directores.
-(b) Las actividades a ser financiadas por la emisión de obligaciones deberán producir rentas para
-el pago del principal, intereses y prima de redención de las obligaciones, para el pago de gastos de
-operación y conservación del proyecto financiado con tal emisión y para crear y mantener reservas
-inherentes a las obligaciones. De tiempo en tiempo se revisarán los medios o fuentes de ingresos,
-beneficios o rentas de dichos proyectos para que estos mantengan su autoliquidez.
+
+(a) Toda obligación deberá ser aprobada por una mayoría absoluta de los miembros de la
+Junta de Directores.
+(b) Las actividades a ser financiadas por la emisión de obligaciones deberán producir
+rentas para el pago del principal, intereses y prima de redención de las obligaciones, para
+el pago de gastos de operación y conservación del proyecto financiado con tal emisión y
+para crear y mantener reservas inherentes a las obligaciones. De tiempo en tiempo se
+revisarán los medios o fuentes de ingresos, beneficios o rentas de dichos proyectos para
+que estos mantengan su autoliquidez.
 (c) Los ingresos, beneficios o rentas generados por los proyectos, así como cualquier bien
 vinculado a estos, podrán gravarse para garantizar las obligaciones.
 (d) Los ingresos, rentas y beneficios generados por los proyectos se depositarán en cuentas
-especiales o en fideicomisos bajo los términos preacordados de garantía, de forma que se proceda
-al pago de las obligaciones financieras, conforme a sus balances.
-(e) Las obligaciones financieras podrán pagarse en o antes de su vencimiento, por aceleración.
-(f) Las obligaciones se emitirán a una tasa de interés efectiva que no exceda del máximo legal
-vigente al momento de emisión en Puerto Rico.
+especiales o en fideicomisos bajo los términos preacordados de garantía, de forma que se
+proceda al pago de las obligaciones financieras, conforme a sus balances.
+(e) Las obligaciones financieras podrán pagarse en o antes de su vencimiento, por
+aceleración.
+(f) Las obligaciones se emitirán a una tasa de interés efectiva que no exceda del máximo
+legal vigente al momento de emisión en Puerto Rico.
 
 Artículo 5.011 — Exención Contributiva (21 L.P.R.A. § 7741)
 
@@ -11331,6 +11384,7 @@ disposiciones de este Capítulo.
 
 Las corporaciones sin fines de lucro, creadas bajo la Ley General de Corporaciones, para
 promover algún fin público municipal, operando a la fecha de vigencia de este Código, que no
+
 opten por acogerse a las disposiciones de este Capítulo, podrán continuar funcionando
 exclusivamente bajo el régimen legal de la Ley General de Corporaciones.
 
@@ -11341,7 +11395,6 @@ este Capítulo.
 
 Toda corporación sin fines de lucro que opte por seguir funcionando conforme a la Ley General
 de Corporaciones, exclusivamente y que hubiere recibido bienes muebles o inmuebles, fondos o
-
 donaciones, estará sujeta a intervenciones periódicas del municipio y a las auditorías de la Oficina
 del Contralor de Puerto Rico quien intervendrá por lo menos cada cinco (5) años en todo aquello
 que se refiera a los fondos o propiedad pública que le hayan sido cedidos, asignados o transferidos
@@ -11379,6 +11432,7 @@ una tercera parte de su membresía.
 de Directores la participación con voz y voto del Alcalde y los funcionarios municipales que se
 autoricen a formar parte de la misma mediante resolución aprobada por dos terceras (2/3) partes
 de los miembros de la Legislatura Municipal. La participación de él o los municipios en la Junta
+
 de Directores de esta corporación no podrá exceder dos terceras (2/3) partes de los miembros que
 la compongan. La corporación sin fines de lucro podrá contratar servicios y obras con las entidades
 que la componen, siempre que la mayoría de los miembros no interesados de la Junta de Directores
@@ -11387,7 +11441,6 @@ por estas entidades a la Junta de Directores no participen en la toma de dicha d
 cuenten para efectos de quorum).
 (d) Excepto los Alcaldes o funcionarios municipales que sean miembros de la Junta de Directores,
 los directores de la Junta de Gobierno no se considerarán empleados o funcionarios del Gobierno
-
 de Puerto Rico. La corporación sin fines de lucro organizada a tenor con este Artículo tendrá
 existencia y personalidad jurídica separada del municipio o los municipios que participen y no
 estará sujeta a las disposiciones relativas a la corporación especial municipal que autoriza el
@@ -11422,28 +11475,29 @@ Artículo 5.018 — Reglamentación de Negocios Ambulantes (21 L.P.R.A. § 7762)
 Los municipios reglamentarán la ubicación y operación de negocios ambulantes dentro de sus
 respectivos límites territoriales de acuerdo a la política pública establecida por el municipio, la
 cual deberá ser cónsona con la política pública del Gobierno de Puerto Rico, sin que ello
+
 menoscabe el poder delegado a los municipios. Toda ordenanza para reglamentar los negocios
 ambulantes contendrá normas suficientes para proteger el interés público, preservando la paz,
 tranquilidad y seguridad pública, la salud, el tránsito de vehículos y peatones, la seguridad y
 estética de las vías y lugares públicos, además de proteger al consumidor velando porque se
 cumplan las normas de precios, salubridad y rotulación aplicables.
-(a) A esos fines se faculta a los municipios para expedir, denegar, suspender, revocar, enmendar
-o modificar las licencias requeridas en este Capítulo para la operación de cualquier negocio
-ambulante.
 
-(b) Asimismo, de conformidad a la facultad que se le confiere en el inciso (c) del Artículo 2.109
-de este Código, los municipios podrán imponer y cobrar una tarifa o derechos por la expedición y
-renovación de la licencia o autorización para la operación de negocios ambulantes que se requiere
-en este Capítulo. Asimismo, podrán fijar y cobrar un canon periódico por la ubicación y operación
-de un negocio ambulante en vías, aceras y facilidades públicas municipales.
-(c) Además, cada municipio dispondrá mediante ordenanza los lugares en que se podrá autorizar
-la ubicación y operación de negocios ambulantes con sujeción a las leyes y reglamentos de
-planificación y ordenación territorial, tránsito, salud, seguridad pública y otras aplicables. No
-obstante, se prohíbe su ubicación y operación en las vías públicas conocidas como autopistas de
-peaje, expresos y otras carreteras cuando así lo determine el Secretario del Departamento de
-Transportación y Obras Públicas de conformidad con la legislación del Gobierno estatal y del
-Gobierno federal aplicable.
-
+(a) A esos fines se faculta a los municipios para expedir, denegar, suspender, revocar,
+enmendar o modificar las licencias requeridas en este Capítulo para la operación de
+cualquier negocio ambulante.
+(b) Asimismo, de conformidad a la facultad que se le confiere en el inciso (c) del Artículo
+2.109 de este Código, los municipios podrán imponer y cobrar una tarifa o derechos por la
+expedición y renovación de la licencia o autorización para la operación de negocios
+ambulantes que se requiere en este Capítulo. Asimismo, podrán fijar y cobrar un canon
+periódico por la ubicación y operación de un negocio ambulante en vías, aceras y
+facilidades públicas municipales.
+(c) Además, cada municipio dispondrá mediante ordenanza los lugares en que se podrá
+autorizar la ubicación y operación de negocios ambulantes con sujeción a las leyes y
+reglamentos de planificación y ordenación territorial, tránsito, salud, seguridad pública y
+otras aplicables. No obstante, se prohíbe su ubicación y operación en las vías públicas
+conocidas como autopistas de peaje, expresos y otras carreteras cuando así lo determine el
+Secretario del Departamento de Transportación y Obras Públicas de conformidad con la
+legislación del Gobierno estatal y del Gobierno federal aplicable.
 El Departamento de Desarrollo Económico y Comercio (DDEC) asesorará a los municipios en
 todo lo relacionado con la formulación y adopción de las ordenanzas necesarias para reglamentar
 la ubicación y operación de negocios ambulantes. El DDEC orientará a los funcionarios y
@@ -11455,66 +11509,76 @@ Artículo 5.019 — Condiciones a que estará Sujeta la Concesión de Licencia (
 
 Los municipios observarán las normas que a continuación se indican en la aplicación e
 implementación de las disposiciones de este Capítulo:
-(a) Toda licencia para la operación de un negocio ambulante se concederá únicamente cuando el
-municipio determine que la concesión de la misma es conveniente y necesaria o propia para la
-conveniencia, comodidad e interés público y en todo caso previo endoso o conformidad escrita de
-las agencias públicas correspondientes.
-(b) El municipio denegará la licencia de negocio ambulante cuando el dueño del mismo o su
-operador haya sido convicto de algún delito relacionado con la distribución, tráfico, venta o
-posesión de sustancias controladas o drogas narcóticas.
-(c) Toda licencia se expedirá por el término de un (1) año. No más tarde de los treinta (30) días
-anteriores a la fecha de vencimiento de la licencia, esta podrá renovarse, siempre y cuando el
-negocio cumpla con los requisitos legales y reglamentarios correspondientes.
-(d) En caso de muerte del dueño de una licencia de negocio ambulante, sus herederos o sucesores,
-según la declaratoria de herederos, le sustituirán como poseedor de dicha licencia durante el
-período que reste para la expiración de la licencia. Tales herederos tendrán el beneficio de
-renovación de la licencia de negocio ambulante, si le son de aplicabilidad los documentos
-previamente radicados para la otorgación de la licencia original y si cumple con los requisitos
-requeridos en la correspondiente ordenanza.
-(e) Cuando el negocio ambulante vaya a operar en los predios de una vía o facilidad pública, el
-dueño del negocio ambulante deberá tener un contrato, permiso o autorización firmado por el
-principal funcionario ejecutivo de la agencia pública propietaria, arrendataria o que tenga bajo su
-control y administración la vía o facilidad pública de que se trate.
+
+(a) Toda licencia para la operación de un negocio ambulante se concederá únicamente
+cuando el municipio determine que la concesión de la misma es conveniente y necesaria o
+propia para la conveniencia, comodidad e interés público y en todo caso previo endoso o
+conformidad escrita de las agencias públicas correspondientes.
+(b) El municipio denegará la licencia de negocio ambulante cuando el dueño del mismo o
+su operador haya sido convicto de algún delito relacionado con la distribución, tráfico,
+venta o posesión de sustancias controladas o drogas narcóticas.
+(c) Toda licencia se expedirá por el término de un (1) año. No más tarde de los treinta (30)
+días anteriores a la fecha de vencimiento de la licencia, esta podrá renovarse, siempre y
+cuando el negocio cumpla con los requisitos legales y reglamentarios correspondientes.
+(d) En caso de muerte del dueño de una licencia de negocio ambulante, sus herederos o
+sucesores, según la declaratoria de herederos, le sustituirán como poseedor de dicha
+
+licencia durante el período que reste para la expiración de la licencia. Tales herederos
+tendrán el beneficio de renovación de la licencia de negocio ambulante, si le son de
+aplicabilidad los documentos previamente radicados para la otorgación de la licencia
+original y si cumple con los requisitos requeridos en la correspondiente ordenanza.
+(e) Cuando el negocio ambulante vaya a operar en los predios de una vía o facilidad
+pública, el dueño del negocio ambulante deberá tener un contrato, permiso o autorización
+firmado por el principal funcionario ejecutivo de la agencia pública propietaria,
+arrendataria o que tenga bajo su control y administración la vía o facilidad pública de que
+se trate.
 
 Artículo 5.020 — Requisitos de Licencia de Negocios Ambulantes (21 L.P.R.A. § 7764)
 
 Todo negocio ambulante deberá tener una licencia que autorice su operación en el lugar o
 lugares que se indiquen en la misma, debidamente expedida por el municipio o municipios dentro
 de cuyos límites territoriales opere.
+
 (a) Se deberá tener una licencia por cada unidad de negocio ambulante que se opere.
-(b) La licencia se expedirá a nombre del dueño del negocio ambulante de que se trate y en la misma
-se hará constar si el negocio ambulante será operado por el dueño o por un operador. Asimismo,
-deberá indicar los géneros, productos, bienes o servicios que se dedicará el negocio ambulante y
-el lugar o lugares específicos en que se autoriza su operación.
-(c) Cada municipio establecerá por ordenanza el término de vigencia de las licencias de negocios
-ambulantes, los procedimientos para su solicitud y otorgación, así como los derechos a pagarse
-por su expedición y renovación, los que serán independientes de cualquier otro cargo que pueda
-imponer el municipio por gastos de investigación y de todo canon que este pueda o deba cobrar
-cuando el negocio ambulante esté ubicado en una acera, vía o instalación pública municipal.
+(b) La licencia se expedirá a nombre del dueño del negocio ambulante de que se trate y en
+la misma se hará constar si el negocio ambulante será operado por el dueño o por un
+operador. Asimismo, deberá indicar los géneros, productos, bienes o servicios que se
+dedicará el negocio ambulante y el lugar o lugares específicos en que se autoriza su
+operación.
+(c) Cada municipio establecerá por ordenanza el término de vigencia de las licencias de
+negocios ambulantes, los procedimientos para su solicitud y otorgación, así como los
+derechos a pagarse por su expedición y renovación, los que serán independientes de
+cualquier otro cargo que pueda imponer el municipio por gastos de investigación y de todo
+canon que este pueda o deba cobrar cuando el negocio ambulante esté ubicado en una acera,
+vía o instalación pública municipal.
 
 Artículo 5.021— Obligaciones de los Dueños de Negocios Ambulantes (21 L.P.R.A. § 7765)
 
 Todo dueño u operador de un negocio ambulante deberá cumplir con las disposiciones de este
 Capítulo, las ordenanzas y reglamentos adoptados de acuerdo al mismo, así como cualquier otra
 ley, reglamento, orden o norma aplicable. Sin que se entienda como una limitación deberá:
-(a) Mantener al día el pago de la patente, contribución sobre ingresos, propiedad y cualquier otro
-arbitrio o impuesto del Gobierno estatal o del municipio. El municipio instituirá los procedimientos
-necesarios para asegurar el cumplimiento de lo anterior y en el caso de contribuciones e impuestos
-del Gobierno estatal, establecerá la coordinación necesaria a esos fines.
-(b) Dedicar el negocio ambulante únicamente a la venta al detal de los bienes y servicios que se
-indican en la correspondiente licencia y operarlo en el lugar o lugares y horas específicamente
-autorizados.
+
+(a) Mantener al día el pago de la patente, contribución sobre ingresos, propiedad y
+cualquier otro arbitrio o impuesto del Gobierno estatal o del municipio. El municipio
+instituirá los procedimientos necesarios para asegurar el cumplimiento de lo anterior y en
+el caso de contribuciones e impuestos del Gobierno estatal, establecerá la coordinación
+necesaria a esos fines.
+(b) Dedicar el negocio ambulante únicamente a la venta al detal de los bienes y servicios
+que se indican en la correspondiente licencia y operarlo en el lugar o lugares y horas
+específicamente autorizados.
 (c) Ser diligente en la renovación de la licencia del negocio ambulante.
 (d) Estar al día en el pago del canon periódico en los casos aplicables.
-(e) No ceder o traspasar su licencia ni arrendar o subarrendar el negocio ambulante a otra persona,
-excepto cuando medie una autorización por escrito del municipio correspondiente. Cualquier
-cambio, traspaso, cesión, venta, donación, arrendamiento o cualquier otra transacción que afecte
-o altere la autorización de licencia concedida previamente por el municipio será nula.
-(f) Obtener y mantener vigente la licencia, permiso o autorización que se requiera por ley en el
-caso de venta al detal de bienes o de servicios reglamentados por ley.
-(g) Observar el estricto cumplimiento de las órdenes de precios y cualquier otra reglamentación
-aplicable del Departamento de Asuntos del Consumidor, así como las órdenes y regulaciones de
-otras agencias públicas que sean de aplicación.
+
+(e) No ceder o traspasar su licencia ni arrendar o subarrendar el negocio ambulante a otra
+persona, excepto cuando medie una autorización por escrito del municipio correspondiente.
+Cualquier cambio, traspaso, cesión, venta, donación, arrendamiento o cualquier otra
+transacción que afecte o altere la autorización de licencia concedida previamente por el
+municipio será nula.
+(f) Obtener y mantener vigente la licencia, permiso o autorización que se requiera por ley
+en el caso de venta al detal de bienes o de servicios reglamentados por ley.
+(g) Observar el estricto cumplimiento de las órdenes de precios y cualquier otra
+reglamentación aplicable del Departamento de Asuntos del Consumidor, así como las
+órdenes y regulaciones de otras agencias públicas que sean de aplicación.
 
 Artículo 5.022 — Operación de Negocio Ambulante sin Licencia o en Violación a las Leyes y
 Reglamentos (21 L.P.R.A. § 7766)
@@ -11545,32 +11609,36 @@ Toda ordenanza municipal reglamentando la ubicación y operación de negocios am
 establecerá los requisitos y procedimientos para la concesión, denegación, modificación,
 alteración, suspensión, revocación y cancelación de la licencia y deberá incluir, sin que se entienda
 como una limitación:
-(a) Las áreas y lugares públicos o privados en que se prohíba la ubicación y operación de negocios
-ambulantes y las normas para su operación.
-(b) Los distintos tipos de licencia a expedirse por razón de ubicación, localización,
-funcionamiento, género de bienes o servicios, tipo de negocio ambulante, término de tiempo que
-operará y cualquier otro que se estime.
-(c) La cantidad a pagarse por la tramitación e investigación administrativa de las solicitudes de
-licencia, su renovación, si alguna, y los derechos que se pagarán, por su expedición y renovación.
-(d) El término de vigencia de cada tipo de licencia no podrá exceder de un (1) año.
-(e) Los requisitos que deberá cumplir todo solicitante de una licencia y todo dueño y operador de
-un negocio ambulante y las normas y procedimientos para la fiscalización de los mismos.
-(f) El procedimiento para la presentación de querellas contra negocios ambulantes por cualquier
-persona que se considere perjudicada por la ubicación u operación del mismo o que tenga
-conocimiento de que está operando en violación a las disposiciones de este Capítulo o de las
-Ordenanzas y reglamentos aplicables.
-(g) Los términos y procedimientos para la reconsideración y revisión judicial de las decisiones,
-resoluciones, determinaciones y órdenes emitidas por el municipio bajo este Capítulo.
 
+(a) Las áreas y lugares públicos o privados en que se prohíba la ubicación y operación de
+negocios ambulantes y las normas para su operación.
+(b) Los distintos tipos de licencia a expedirse por razón de ubicación, localización,
+funcionamiento, género de bienes o servicios, tipo de negocio ambulante, término de
+tiempo que operará y cualquier otro que se estime.
+
+(c) La cantidad a pagarse por la tramitación e investigación administrativa de las
+solicitudes de licencia, su renovación, si alguna, y los derechos que se pagarán, por su
+expedición y renovación.
+(d) El término de vigencia de cada tipo de licencia no podrá exceder de un (1) año.
+(e) Los requisitos que deberá cumplir todo solicitante de una licencia y todo dueño y
+operador de un negocio ambulante y las normas y procedimientos para la fiscalización de
+los mismos.
+(f) El procedimiento para la presentación de querellas contra negocios ambulantes por
+cualquier persona que se considere perjudicada por la ubicación u operación del mismo o
+que tenga conocimiento de que está operando en violación a las disposiciones de este
+Capítulo o de las Ordenanzas y reglamentos aplicables.
+(g) Los términos y procedimientos para la reconsideración y revisión judicial de las
+decisiones, resoluciones, determinaciones y órdenes emitidas por el municipio bajo este
+Capítulo.
 (h) Las multas administrativas y sanciones penales que se impondrán por violaciones a las
 disposiciones de las ordenanzas y reglamentos adoptados de conformidad a este Capítulo.
-(i) La unidad administrativa del municipio a la que se delegará la implantación de este Capítulo.
-Previo a la aprobación de cualquier ordenanza o resolución para reglamentar la operación y
-ubicación de negocios ambulantes, la Legislatura Municipal celebrará vistas públicas, las cuales
-se anunciarán con por lo menos diez (10) días de anticipación a la fecha de las mismas en un
-periódico de circulación general o regional que se distribuya y circule dentro de los límites
-territoriales del municipio de que se trate.
-
+(i) La unidad administrativa del municipio a la que se delegará la implantación de este
+Capítulo.
+Previo a la aprobación de cualquier ordenanza o resolución para reglamentar la operación
+y ubicación de negocios ambulantes, la Legislatura Municipal celebrará vistas públicas, las
+cuales se anunciarán con por lo menos diez (10) días de anticipación a la fecha de las
+mismas en un periódico de circulación general o regional que se distribuya y circule dentro
+de los límites territoriales del municipio de que se trate.
 El municipio deberá adoptar un procedimiento uniforme para la adjudicación de todo asunto
 relacionado con los negocios ambulantes que contenga las garantías del debido procedimiento de
 ley y sea similar al de la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
@@ -11604,7 +11672,6 @@ incentivos locales a fin de lograr que seamos un destino atractivo a la inversi�
 ayude a atraer mayores beneficios económicos a Puerto Rico mediante la creación de empleos y
 mayores ingresos por razón de la generación de una actividad comercial, de gran escala,
 incluyendo beneficios e incentivos contributivos que aseguren atraer e incentivar el desarrollo de
-
 proyectos turísticos que nos ayuden a convertir a Puerto Rico en un destino competitivo a nivel
 mundial y promover el desarrollo del turismo a nivel local.
 (d) El Gobierno de Puerto Rico debe adoptar políticas eficaces y sólidas que fomenten el desarrollo
@@ -11636,6 +11703,7 @@ todos requisitos y criterios establecidos mediante reglamentación y dará segui
 cumplimiento por el Concesionario con los mismos.
 (4) Representar al Gobierno de Puerto Rico en el procedimiento de consideración,
 aprobación, otorgamiento, seguimiento y administración del decreto. Será el representante
+
 del Gobierno de Puerto Rico en el acto de otorgar o firmar el documento conocido como
 Enmienda de Decreto o Renovación de Decreto.
 (5) Al considerar las solicitudes de renovación de decreto se asegurará que se da fiel
@@ -11650,7 +11718,6 @@ necesaria para cumplir con sus deberes y obligaciones, sin que se exceda de la a
 que aquí se le confiere.
 (b) El Comité de Selección será presidido por el Secretario de Desarrollo Económico y Comercio,
 y en su ausencia por el Director Ejecutivo.
-
 (c) Todas las reuniones del Comité de Selección deberán constar en actas numeradas en forma
 consecutiva cuyas páginas deberán seguir el mismo orden consecutivo.
 (d) El quorum para las reuniones del Comité de Selección será de (5) cinco miembros presentes.
@@ -11682,6 +11749,7 @@ siguientes condiciones:
 (1) La solicitud de decreto cumple con todos los requisitos establecidos para dichas
 solicitudes por el Comité de Evaluación, incluyendo cualquier cuota.
 (2) La Entidad Elegible está autorizada a realizar negocios en Puerto Rico.
+
 (3) La Entidad Elegible dispone de suficiente capital social o corporativo y acceso a
 suficientes recursos financieros para el desarrollo y la operación del Proyecto, a beneficio
 de Puerto Rico.
@@ -11696,7 +11764,6 @@ para solicitar la concesión de una licencia de sala de juegos o casino conforme
 disposiciones de la Ley Núm. 221 de 15 de mayo de 1948, según enmendada, conocida
 como “Ley de Juegos de Azar y Autorización de Máquinas Tragamonedas en los Casinos”;
 disponiéndose que la determinación final para la concesión de una licencia para la
-
 operación de la sala de juegos de azar será tomada por la Oficina del Comisionado de
 Instituciones Financieras, según dispone este Capítulo, la Ley Núm. 221, supra, y luego de
 las investigaciones correspondientes.
@@ -11727,6 +11794,7 @@ propuesto;
 etapa de construcción y luego durante la etapa de operación del Proyecto;
 (v) la experiencia, el conocimiento, los recursos y la reputación del Negocio
 Elegible para construir y operar un Proyecto de esta envergadura;
+
 (vi) la calidad general del Proyecto propuesto y su nivel competitivo comparado con
 desarrollos similares en otras partes del mundo;
 (vii) la necesidad y conveniencia de la ubicación del Proyecto turístico; y
@@ -11771,6 +11839,7 @@ se concederá una tasa contributiva fija de quince por ciento (15%);
 una tasa contributiva fija de diez por ciento (10%);
 (4) Por una inversión de al menos mil doscientos cincuenta millones (1,250,000,000) de
 dólares, se concederá una tasa contributiva fija de ocho por ciento (8%).
+
 (c) El decreto dispondrá que todo ingreso por concepto de juegos de azar ganado en la instalación
 durante la vigencia del decreto estará exento de las disposiciones en torno a la división de ingresos
 contenidas en la Sección 5 de la Ley Núm. 221 de 15 de mayo de 1948, según enmendada,
@@ -11784,7 +11853,6 @@ cual se notificará al Concesionario la violación y los remedios disponibles a 
 sea necesaria la aplicación de la tasa contributiva de setenta por ciento (70%), todos los ingresos
 derivados por la tasa contributiva del setenta por ciento (70%) se continuarán distribuyendo
 conforme a las disposiciones de este Código.
-
 (e) El decreto establecerá que el fracaso del Concesionario de lograr que cada uno de los tres (3)
 componentes del Proyecto estén funcionando y operacionales o de fallar al no invertir
 completamente la cantidad de inversión acordada en el decreto dentro de un período de diez (10)
@@ -11816,6 +11884,7 @@ si la tasa contributiva preferencial hubiera sido de hasta un setenta por ciento
 lugar de otra. Luego de determinar esta cantidad, el Director Ejecutivo restará la cantidad
 por concepto de contribuciones que realmente haya pagado el Concesionario sobre su
 Ingreso Neto de Juegos de Azar conforme al Decreto, previo a la determinación de que el
+
 Concesionario ha incumplido con los requisitos de inversión mínima establecidos en este
 Código. Esta cantidad neta será la cantidad de recobro posible.
 (4) El Porcentaje de recobro para cualquier año será igual a la cantidad obtenida al tomar
@@ -11831,7 +11900,6 @@ que si esta cantidad es mayor a uno (1), el Porcentaje de Recobro será igual a 
 (1).
 (g) El decreto establecerá que se impondrán las penalidades establecidas en este Artículo si el
 decreto es (1) cedido directa o indirectamente a cualquier persona o (2) si hay cualquier
-
 transferencia de interés ya sea directo, o indirecto, o cualquier cambio en el control del
 Concesionario, a menos que sea aprobado previamente por el Comité de Evaluación.
 (h) El decreto establecerá los requisitos que deben cumplirse para su renovación, incluyendo
@@ -11862,6 +11930,7 @@ propósitos:
 (a) El cuarenta por ciento (40%) del impuesto pagado por el Concesionario conforme al decreto y
 depositado en dicha cuenta especial mantenida por el Secretario del Departamento de Hacienda,
 será asignado por el Comité de Evaluación a proyectos de infraestructura a ser desarrollados dentro
+
 de municipios adyacentes al municipio en el cual fue construido un proyecto, el Comité de
 Evaluación adoptará las reglas estableciendo estándares y procedimientos para el uso de los fondos
 de la cuenta especial establecida en este inciso, pero al menos una cuarta parte (1/4) de esta porción
@@ -11906,6 +11975,7 @@ turísticas contadas desde la fecha en que las instalaciones comenzaron operacio
 de caducidad establecida en el decreto:
 (a) El Comité de Evaluación establecerá una proporción particular de máquinas tragamonedas por
 cada jugador autorizado en la Facilidad.
+
 (b) El número de jugadores autorizados por juego será establecido por un reglamento a ser
 preparado por la Compañía de Turismo de Puerto Rico aunque nunca será menos que los
 autorizados bajo la Sección 3 de la Ley Núm. 221 de 15 de mayo de 1948, según enmendada,
@@ -11921,7 +11991,6 @@ de los porcentajes teóricos del juego nuevo, y cualquier otra información que 
 de Azar y Autorización de Máquinas Tragamonedas en los Casinos”.
 (e) La instalación estará autorizada a operar veinticuatro (24) horas al día, siete (7) días a la semana
 y todos los días del año.
-
 (f) El Director Ejecutivo llevará a cabo toda fiscalización, investigación o auditoría que estime
 necesaria de las operaciones de juegos de azar en curso en la instalación para verificar que las
 mismas están en cumplimiento con las disposiciones de este Código o cualquier otra ley o
@@ -11952,6 +12021,7 @@ A más tardar el 30 de junio de cada año, el Concesionario deberá presentar an
 una certificación que acredite que el Concesionario ha cumplido sustancialmente con las
 disposiciones y obligaciones detalladas en el Decreto y que posee una licencia de juegos de azar
 vigente y válida, de conformidad con este Capítulo. El Comisionado podrá llevar a cabo las
+
 investigaciones o auditorías que considere necesarias para verificar que el Concesionario ha
 cumplido sustancialmente con los parámetros establecidos en el Decreto. El Concesionario
 cooperará con cualquier solicitud razonable de información o inspección por el Comisionado en
@@ -11996,6 +12066,7 @@ Artículo 5.037 — Violaciones por el Concesionario, sus Agentes o Empleados (2
 Además de, y sin limitación de cualquier otra consecuencia, que pueda surgir conforme a la
 Ley Núm. 221 de 15 de mayo de 1948, según enmendada, conocida como “Ley de Juegos de Azar
 y Autorización de Máquinas Tragamonedas en los Casinos”, cualquier violación por el
+
 Concesionario, sus agentes o empleados de cualquier disposición de este Código o de los
 reglamentos establecidos en virtud de las mismas, o del decreto, se considerará un incumplimiento
 al decreto y además será motivo para la posible suspensión o revocación de la licencia de juegos
@@ -12010,7 +12081,6 @@ Artículo 5.038 — Revisión Judicial (21 L.P.R.A. § 7794)
 
 Las partes en el decreto se someterán a la jurisdicción y competencia del Tribunal General de
 Justicia de Puerto Rico para resolver cualquier controversia que surja basada en, o relacionada con
-
 el decreto. No obstante, podrán acordar resolver su controversia mediante un proceso alterno de
 solución de conflictos.
 
@@ -12039,6 +12109,7 @@ servicios públicos de carácter municipal.
 Es necesario que la creación de un municipio responda a sus posibilidades de autosuficiencia
 fiscal y administrativa, fundamentada en el número de habitantes; la expansión y los niveles de
 desarrollo urbano, comercial e industrial, entre otros; y en las fuentes primarias de ingresos, a
+
 saber: contribución sobre la propiedad, patentes, lotería, otros ingresos locales y las aportaciones
 y beneficios del Gobierno federal, entre otros.
 
@@ -12103,7 +12174,6 @@ un uso juicioso y un aprovechamiento óptimo del territorio para asegurar el bie
 generaciones presentes y futuras, promoviendo un proceso de desarrollo ordenado, racional e
 integral de los mismos. El proceso de ordenación del territorio, cuando se desarrolle a nivel del
 municipio según lo dispuesto en este Capítulo, se realizará mediante Planes de Ordenación que
-
 contendrán las estrategias y las disposiciones para el manejo del suelo urbano; la transformación
 del suelo urbanizable en suelo urbano de forma funcional, estética y compacta; y la conservación,
 protección, y utilización —de forma no urbana— del suelo rústico. Una vez en vigor un Plan de
@@ -12148,7 +12218,6 @@ atender las necesidades de futuras generaciones;
 arquitectónico, cultural, y arqueológico; y
 (7) coordinación e integración de los aspectos físico-espaciales con las estrategias de
 desarrollo económico, social, y ambiental diseñadas por el municipio.
-
 (f) Ordenar el suelo urbano persiguiendo los siguientes objetivos, entre otros:
 (1) desarrollo balanceado de usos a través de la ciudad, incorporando usos diversos pero
 compatibles para lograr comunidades mixtas, donde se posibilite el acceso peatonal a los
@@ -12177,12 +12246,11 @@ los reglamentos de acceso;
 haya colindancia de suelos urbanos en los municipios;
 (11) utilización intensa del suelo urbano, incluyendo los suburbios;
 (12) proveer facilidades de recreación activa y pasiva; y
+
 (13) mejorar la estética de las comunidades y fomentar las expresiones artísticas y
 decorativas de disfrute público.
-
 (g) Establecerán un proceso claro de transformación del suelo urbanizable a suelo urbano,
 persiguiendo que los nuevos desarrollos cumplan con los siguientes objetivos, entre otros:
-
 (1) integración de nuevos desarrollos al contexto urbano existente y su posible integración
 a desarrollos futuros, enfatizando la continuidad del trazado vial tradicional y la
 continuidad de las vías locales y principales;
@@ -12195,7 +12263,6 @@ acceso peatonal a los diversos usos;
 (4) enlazar nuevos desarrollos con la ciudad existente a través del desarrollo de sistemas
 de transportación colectiva, a los fines de agilizar la comunicación y el movimiento dentro
 de la ciudad;
-
 (5) facilitar el acceso de los ciudadanos a los espacios públicos que se desarrollen,
 conforme a los reglamentos de acceso;
 (6) utilización intensa del suelo a urbanizarse; y
@@ -12227,6 +12294,7 @@ perjuicio del legítimo derecho del pueblo de Puerto Rico al libre uso y disfrut
 
 A los fines de propiciar la máxima compatibilidad de los Planes de Ordenación con las políticas
 públicas regionales y generales de Puerto Rico, el Gobierno estatal, a través de la Junta de
+
 Planificación, retendrá la facultad de aprobar inicialmente los Planes de Ordenación y de revisar
 cualquier parte de los mismos. Una vez adoptado un Plan Territorial, se faculta el traspaso
 ordenado a los municipios de ciertas facultades de ordenación territorial de la Junta de
@@ -12244,7 +12312,6 @@ Artículo 6.007— Plan Territorial (21 L.P.R.A. § 7857)
 El Plan Territorial será un instrumento de ordenación integral y estratégico de la totalidad del
 territorio municipal y abarcará, al menos, un municipio. El Plan definirá los elementos
 fundamentales de tal ordenación y establecerá el programa para su desarrollo y ejecución, así como
-
 el plazo de su vigencia. Una de sus funciones será dividir la totalidad del suelo municipal en tres
 (3) categorías básicas: suelo urbano, suelo urbanizable y suelo rústico. Este sistema de
 clasificación se utilizará para disponer la ordenación de los casos y las estructuras en estos suelos.
@@ -12275,6 +12342,7 @@ un Programa de Ensanche.
 (ii) Suelo urbanizable no programado. — Será constituido por aquel que pueda ser
 urbanizado, de acuerdo al Plan Territorial en un período previsible de entre cuatro
 (4) y seis (6) años, luego de la vigencia del Plan. La conversión de un suelo
+
 urbanizable no programado en un suelo urbanizable programado requerirá que el
 suelo urbanizable programado tenga un Plan de Ensanche aprobado, que su
 desarrollo sea inminente, y que al menos la mitad de dicho suelo tenga permisos
@@ -12290,7 +12358,6 @@ Territorial.
 especiales; y
 (5) establecer planes para el manejo de los recursos naturales y agrícolas.
 Dentro del suelo rústico el Plan Territorial establecerá dos (2) categorías:
-
 (1) Suelo rústico común. — Es aquel no contemplado para uso urbano o urbanizable en
 un Plan Territorial debido, entre otros, a que el suelo urbano o urbanizable clasificado por
 el Plan es suficiente para acomodar el desarrollo urbano esperado.
@@ -12322,6 +12389,7 @@ ambiental actual;
 (ii) el rol del municipio en su región;
 (iii) las necesidades de vivienda;
 (iv) las características y necesidades del suelo rústico; y
+
 (v) la identificación de los reglamentos, si alguno, de la Junta de Planificación o de
 la OGPe que se entienden necesarios revisar para ajustarlos a los requerimientos del
 Plan. De proponer sustituir o enmendar alguna reglamentación, se discutirán los
@@ -12336,10 +12404,8 @@ Plan.
 (b) El Programa contendrá los siguientes documentos:
 (1) Programa de proyectos generales que incluya la identificación, evaluación económica
 y financiera, y el itinerario de proyectos de desarrollo económico, social y físico para el
-
 territorio municipal. Esta identificación de proyectos vendrá acompañada de al menos los
 siguientes planos conceptuales o esquemáticos:
-
 (i) Localización y capacidad propuesta de la infraestructura, excluyendo el sistema
 vial.
 (ii) Localización y capacidad propuesta del sistema vial.
@@ -12368,6 +12434,7 @@ de los objetivos del Plan de Ordenación. La aprobación del Plan de Ordenación
 Gobernador constituirá un compromiso de naturaleza contractual entre el Estado, las
 agencias, las corporaciones públicas y el municipio, para la realización de dichos proyectos
 en las fechas programadas, disponiéndose, sin embargo, que la realización de dichos
+
 proyectos quedará sujeta en última instancia a los presupuestos anuales aprobados por la
 Legislatura de Puerto Rico.
 (c) La Reglamentación contendrá los siguientes documentos:
@@ -12381,12 +12448,10 @@ urbanizable y rústico, y podrán incorporar normas vigentes de la Junta de Plan
 de la Oficina de Gerencia de Permisos (OGPe). Las disposiciones sustantivas y procesales
 de las nuevas competencias para viabilizar la ordenación territorial que se utilicen en los
 Planes de Ordenación formarán parte de los Reglamentos y Planos de Ordenación.
-
 (d) El Plan Territorial, en su proceso de elaboración, requerirá la preparación de un Avance que
 servirá de instrumento de divulgación de las ideas del Plan, así como un medio para promover la
 participación ciudadana y de las agencias públicas concernidas. El Avance contendrá los siguientes
 documentos con relación al municipio:
-
 (1) Memorial sobre el desarrollo físico-espacial a través de la historia; la condición
 económica, social y física actualizada; el rol del municipio en su región; las necesidades de
 vivienda; y las condiciones del suelo rústico.
@@ -12417,6 +12482,7 @@ de Ensanche contendrá los siguientes documentos:
 
 (1) Plano de Ensanche que establecerá, al menos, el sistema vial, el espacio público y el
 área a desarrollarse o parcelarse.
+
 (2) Plano conceptual de la infraestructura, incluyendo las líneas y elementos principales de
 infraestructura y su capacidad.
 (3) Reglamentos y Planos de Ordenación para disponer el uso del suelo en el Plano de
@@ -12429,7 +12495,6 @@ y de las obras de infraestructura que correspondan al municipio y el plan de fin
 y de recursos para utilizarse en la ejecución de estas obras.
 (2) Programa de la ejecución de los proyectos de desarrollo y de las obras de infraestructura
 que le corresponden al municipio o a las agencias públicas.
-
 (3) Programa de Proyectos de Inversión, certificados por las agencias públicas
 correspondientes.
 (4) División general del suelo para el desarrollo en etapas, cuando éstas se determinen
@@ -12465,6 +12530,7 @@ Planes de Área para el municipio, entre los cuales podrán encontrarse, los sig
 (b) Plan de Área para la protección de áreas naturales, así como las áreas de valor agrícola.
 (c) Plan de Área de reforma interior en áreas urbanas.
 (d) Plan de Área para urbanizar extensos terrenos baldíos en el suelo urbano.
+
 (e) Plan de Área para la ordenación de asentamientos aislados.
 (f) Plan de Área para asentamientos localizados en áreas con potencial a desastres
 naturales, tales como áreas inundables o susceptibles a deslizamientos.
@@ -12513,6 +12579,7 @@ mediante convenio al efecto, previa autorización de sus correspondientes Legisl
 y el endoso de la Junta de Planificación. Dicha Junta velará porque el territorio que cubra tal Plan
 sea razonablemente contiguo, que los municipios tengan características similares, que se cumplan
 con los objetivos y requisitos dispuestos en este Capítulo y que no se afecten adversamente otros
+
 municipios. La Junta de Planificación aprobará mediante resolución aquellas disposiciones
 complementarias que sean necesarias para regir la forma y contenido de los Planes de Ordenación
 que se elaboren en forma conjunta por dos (2) o más municipios. La Junta de Planificación tendrá
@@ -12562,18 +12629,20 @@ caso de Planes de Ordenación que incluyan más de un municipio, estos deberán 
 las Legislaturas Municipales de cada uno de los municipios participantes. Si la Junta de
 Planificación no considera adecuado un Plan, expresará mediante resolución los fundamentos de
 su determinación. De no producirse un acuerdo de adopción por la Junta de Planificación, se
+
 someterá el Plan al Gobernador con las posiciones asumidas por la Junta de Planificación y el
 municipio; el Gobernador tomará la acción final que corresponda.
+
 Los Planes de Ordenación se revisarán en el plazo que se determine en los mismos o cuando
 las circunstancias lo ameriten. El Plan Territorial se revisará de forma integral por lo menos cada
 ocho (8) años.
+
 Los Planes de Ordenación podrán revisarse de forma parcial. La revisión parcial de los Planes
 de Ordenación requerirá la celebración de al menos una (1) vista pública en el municipio
 correspondiente; la aprobación por la Legislatura Municipal mediante ordenanza; su adopción por
 la Junta de Planificación; y la ratificación por el Gobernador de los elementos que se detallan más
 adelante. En el caso de planes adoptados en conjunto por más de un municipio, en cada uno de
 ellos se requerirá vista pública y la aprobación por la Legislatura Municipal de cada uno. En los
-
 casos de revisión parcial a los que hace referencia este párrafo, se requerirá la vista pública y las
 aprobaciones correspondientes para los siguientes elementos:
 (f) Plan Territorial:
@@ -12608,12 +12677,14 @@ políticas del Plan o que tiene revisión parcial. En este caso la Junta realiza
 a través de resolución y notificación de ésta al municipio. Este término podría prorrogarse por justa
 causa por un término adicional final de treinta (30) días laborables, mediante resolución de la Junta
 de Planificación donde señale las razones que motivan la extensión del término.
+
 La Junta de Planificación podrá determinar, mediante resolución, que la revisión parcial que
 solicita el municipio requiere una revisión integral del Plan de Ordenación en su totalidad, solo
 cuando dicha revisión incluye un cambio en la clasificación del suelo o cuando, aun sin incluir
 cambio en la clasificación del suelo, la revisión parcial impacta suelos rústicos comunes,
 especialmente protegidos o suelos urbanos no programados. Dicha determinación deberá estar
 debidamente explicada.
+
 El Reglamento Conjunto de Permisos regirá todos los asuntos y aspectos procesales
 relacionados a la evaluación y adjudicación de una solicitud por parte de un municipio.
 
@@ -12654,6 +12725,7 @@ o municipios solicitantes, y en la oficina central de la Junta de Planificación
 público.
 (2) La Junta de Planificación evaluará la solicitud y podrá solicitar información o estudios
 adicionales sobre aquellos asuntos que estime pertinentes, así como celebrar vistas públicas
+
 para recibir información sobre la misma. Luego de evaluar la solicitud y toda la
 información recopilada, las políticas públicas, la legislación y los reglamentos aplicables,
 la Junta podrá emitir una resolución ordenando la moratoria según solicitada por el
@@ -12663,7 +12735,6 @@ apoyo de su determinación.
 por lo menos uno (1) de los periódicos de circulación general en Puerto Rico y será
 notificada al municipio o municipios solicitantes, según sea el caso, a la Oficina de
 Gerencia de Permisos (OGPe), y a las otras agencias gubernamentales concernidas. La
-
 moratoria será puesta en vigor por la Oficina de Gerencia de Permisos (OGPe) y demás
 agencias concernidas.
 (b) Proceso para decretar moratoria cuando el municipio tiene las facultades de ordenación
@@ -12700,6 +12771,7 @@ El municipio, durante la elaboración de un Plan Territorial y previo a la celeb
 pública para considerar el documento completo del Plan Territorial, creará una Junta de
 Comunidad a tenor con lo dispuesto en este Artículo. La Junta estará compuesta por una cantidad
 no menor de siete (7) miembros ni mayor de nueve (9) miembros. Ninguno de estos podrá ser un
+
 funcionario que ocupe un cargo público electivo, ser una persona que presente proyectos de
 desarrollo al municipio o que tenga interés económico directo o indirecto en tales proyectos.
 Tampoco podrán ser miembros de la Junta de Comunidad aquellas personas que estén contratadas
@@ -12710,7 +12782,6 @@ representantes, agentes o empleados de los contratistas antes mencionados.
 El Alcalde nombrará a los miembros de la Junta de Comunidad mediante comunicación escrita
 y sin necesidad de ser confirmados por la Legislatura Municipal, por un término de dos (2) o tres
 (3) años, manteniendo en todo cambio de Junta de Comunidad no menos de un tercio (1/3) de los
-
 miembros. La Junta de Comunidad se nombrará según el procedimiento dispuesto en este Artículo.
 Los miembros desempeñarán sus cargos durante la vigencia de su nombramiento o hasta que sus
 sucesores tomen posesión de sus cargos. En caso de surgir una vacante, el sucesor será nombrado
@@ -12808,7 +12879,6 @@ este Código y se acompañará de un detalle estimado de los costos con cargo al
 municipal que conllevará la implementación de tales facultades, incluyendo aquellos relacionados
 con los recursos técnicos, económicos y humanos necesarios a tal efecto. La solicitud requerirá ser
 aprobada por la Legislatura Municipal mediante ordenanza con el voto favorable de por lo menos
-
 dos terceras (2/3) partes del total de los miembros que la componen, antes de someterse al
 Gobernador.
 (b) El municipio someterá al Gobernador una solicitud para la transferencia, la cual será evaluada
@@ -12840,6 +12910,7 @@ jerarquía, excepto por aquellas facultades reservadas por las agencias pública
 Una vez transferida la jerarquía, también se transferirán los trámites incidentales correspondientes,
 tales como consultas de conformidad, autorizaciones para demoliciones, traslados de estructuras,
 movimientos de tierra, sometimiento al Régimen de Propiedad Horizontal, y rectificaciones de
+
 cabida, entre otros. Una vez un municipio otorga una autorización o permiso de construcción en
 una jerarquía, también otorgará el permiso de uso para dicha construcción. De la misma forma, si
 la agencia pública es la que otorga una autorización o permiso de construcción, será esta agencia
@@ -12847,6 +12918,7 @@ la que otorgue el permiso de uso, excepto cuando se establezca de forma diferent
 De conformidad con lo anteriormente expresado, el municipio podrá solicitar las siguientes
 facultades sobre la ordenación territorial:
 (1) Municipios con Jerarquía I
+
 (i) Permiso de uso para estructuras o solares existentes, conforme a la reglamentación
 vigente y que no requieran excepciones o variaciones en construcción. No incluye permisos
 que requieran variación en uso o intensidad, cuya facultad se reserva por las agencias
@@ -12854,7 +12926,6 @@ públicas, según se establece más adelante en este Artículo. Se entenderá po
 uso para estructuras o solares existentes, aquel permiso que se otorga a estructuras o solares
 que habían sido ocupados anteriormente y cuyo permiso de uso no es el que se otorga
 inmediatamente después de realizarse una obra de construcción o segregación. De ser la
-
 primera vez que se otorga el permiso de uso, éste se otorgará por la entidad responsable de
 evaluar el anteproyecto o proyecto de construcción o segregación, evitando que dos (2)
 entidades distintas, una del Gobierno estatal y otra municipal, puedan analizar el mismo
@@ -12884,6 +12955,7 @@ Urbanización, y Autorización de Planos de Inscripción. Consideración de proy
 urbanización de hasta cincuenta (50) solares, conforme a la reglamentación vigente.
 (iii) Enmiendas a los Planos de Ordenación. Consideración de solares con cabida no mayor
 de dos mil (2,000) metros cuadrados.
+
 (iv) Variaciones de uso y variaciones de intensidad en construcción, uso y densidad en
 solares urbanos o urbanizables de hasta un máximo de cuatro mil (4,000) metros cuadrados.
 (3) Municipio Jerarquía III
@@ -12899,41 +12971,43 @@ En el ejercicio de estas facultades el municipio se asegurará al previo a emiti
 o permiso, que está disponible la infraestructura necesaria para servir el proyecto o que se ha
 identificado la forma efectiva y viable de mitigar los efectos del proyecto en la infraestructura. Un
 municipio no podrá otorgar un permiso de uso si no hay la infraestructura disponible.
-
 La Junta de Planificación y la Oficina de Gerencia de Permisos, no obstante, las transferencias
 realizadas, se reservarán la facultad de considerar lo siguiente:
-(a) Proyectos privados de carácter o impacto regional, no incluidos en un Plan de Ordenación y
-que sean importantes para la salud, seguridad y bienestar de la región.
+(a) Proyectos privados de carácter o impacto regional, no incluidos en un Plan de
+Ordenación y que sean importantes para la salud, seguridad y bienestar de la región.
 (b) Proyectos de las agencias públicas no incluidos en el Plan de Ordenación.
-(c) Proyectos municipales de impacto regional que no estén incluidos en el Plan de Ordenación.
-(d) Autorización de sistemas industrializados, excepto aquellos delegados por este Código a los
-municipios.
+(c) Proyectos municipales de impacto regional que no estén incluidos en el Plan de
+Ordenación.
+(d) Autorización de sistemas industrializados, excepto aquellos delegados por este Código
+a los municipios.
 
-Ningún municipio que tenga la facultad para evaluar y expedir permisos para el tipo de obra o
-proyecto, cuya facultad de consideración se retiene por las agencias públicas, podrá negarse a
-aprobar la obra o proyecto, de estar dicha obra o proyecto en conformidad con lo dispuesto por las
-agencias públicas, ni podrá modificar las condiciones impuestas por estas.
-(f) El reglamento que a estos efectos adopte la Junta de Planificación, dispondrá los procesos de
-radicación y evaluación de los proyectos cuya facultad de evaluación se reserva por las agencias
-públicas, tomando en consideración lo siguiente:
+Ningún municipio que tenga la facultad para evaluar y expedir permisos para el tipo de
+obra o proyecto, cuya facultad de consideración se retiene por las agencias públicas, podrá
+negarse a aprobar la obra o proyecto, de estar dicha obra o proyecto en conformidad con lo
+dispuesto por las agencias públicas, ni podrá modificar las condiciones impuestas por estas.
+(f) El reglamento que a estos efectos adopte la Junta de Planificación, dispondrá los
+procesos de radicación y evaluación de los proyectos cuya facultad de evaluación se reserva
+por las agencias públicas, tomando en consideración lo siguiente:
 
-(1) La agencia pública concernida considerará lo dispuesto en el Plan de Ordenación
-aplicable al evaluar la solicitud y tomará las consideraciones necesarias para armonizar, en
-lo posible, con el Plan.
-(2) La agencia pública concernida solicitará comentarios al municipio en la evaluación de
-la solicitud.
+(1) La agencia pública concernida considerará lo dispuesto en el Plan de
+Ordenación aplicable al evaluar la solicitud y tomará las consideraciones necesarias
+para armonizar, en lo posible, con el Plan.
+(2) La agencia pública concernida solicitará comentarios al municipio en la
+evaluación de la solicitud.
 (g) En los casos en que un municipio haya adquirido las transferencias para poder otorgar
-permisos, todas las solicitudes de autorización o permiso, incluyendo el cumplimiento ambiental
-para las exclusiones categóricas, según los reglamentos de la Junta de Calidad Ambiental, y las
-reservadas por la Junta de Planificación o la Oficina de Gerencia de Permisos, se radicarán a través
-del Sistema Unificado de Información, el cual lo referirá a la Oficina de Permisos del municipio.
-La Oficina de Permisos del municipio, después de examinar el expediente digital, en aquellos
-proyectos cuya facultad de consideración es de las agencias centrales, tramitará el expediente a la
-agencia correspondiente en un período que no excederá de los diez (10) días siguientes a la fecha
-de radicación de la solicitud para que ésta actúe acorde a la ley. Transcurrido dicho término sin
-que el municipio eleve la solicitud, el solicitante podrá acudir ante el tribunal con jurisdicción para
-solicitar que se ordene la inmediata elevación del expediente. El reiterado incumplimiento con la
-oportuna elevación de expedientes podrá ser razón para modificar o revocar el convenio de
+permisos, todas las solicitudes de autorización o permiso, incluyendo el cumplimiento
+ambiental para las exclusiones categóricas, según los reglamentos de la Junta de Calidad
+Ambiental, y las reservadas por la Junta de Planificación o la Oficina de Gerencia de
+Permisos, se radicarán a través del Sistema Unificado de Información, el cual lo referirá a
+la Oficina de Permisos del municipio. La Oficina de Permisos del municipio, después de
+examinar el expediente digital, en aquellos proyectos cuya facultad de consideración es de
+las agencias centrales, tramitará el expediente a la agencia correspondiente en un período
+
+que no excederá de los diez (10) días siguientes a la fecha de radicación de la solicitud para
+que ésta actúe acorde a la ley. Transcurrido dicho término sin que el municipio eleve la
+solicitud, el solicitante podrá acudir ante el tribunal con jurisdicción para solicitar que se
+ordene la inmediata elevación del expediente. El reiterado incumplimiento con la oportuna
+elevación de expedientes podrá ser razón para modificar o revocar el convenio de
 transferencia de facultades del municipio.
 Una vez transferida la facultad de otorgar permisos, el municipio asumirá toda responsabilidad
 de las acciones tomadas en el ejercicio de esa facultad. No obstante, el municipio podrá convenir
@@ -12946,7 +13020,6 @@ el cual incluye, entre otros, el Reglamento Conjunto. Los procedimientos adjudic
 y/o conducirán conforme a las disposiciones del Reglamento Conjunto de Permisos.
 Todo convenio transfiriendo a los municipios facultades sobre la ordenación territorial, deberá
 establecer las causas para su suspensión o revocación por el Gobernador.
-
 Todo procedimiento pendiente ante cualquier agencia estatal del Gobierno de Puerto Rico o
 ante cualquier tribunal a la fecha de la transferencia de las facultades de ordenación territorial a un
 municipio, se continuará tramitando ante dicho foro hasta que se tome una decisión final sobre la
@@ -12957,14 +13030,14 @@ Internos (21 L.P.R.A. § 7866)
 
 El municipio, previo o durante la elaboración de un Plan de Ordenación, creará una Oficina de
 Ordenación Territorial, cuyas funciones, serán, sin que se entienda una limitación, las siguientes:
-(a) Preparar y revisar Planes de Ordenación, y efectuar todas las actividades necesarias para la
-eficaz ejecución de estos procesos.
+
+(a) Preparar y revisar Planes de Ordenación, y efectuar todas las actividades necesarias
+para la eficaz ejecución de estos procesos.
 (b) Celebrar vistas públicas relacionadas con los Planes de Ordenación y efectuar todas las
 actividades incidentales a las mismas.
 (c) Supervisar el desarrollo y cumplimiento de los Planes de Ordenación.
 (d) Recopilar y actualizar información, así como mantener expediente, relacionados con la
 ordenación territorial del municipio.
-
 La Oficina de Ordenación Territorial será dirigida por un Director nombrado por el Alcalde y
 confirmado por la Legislatura Municipal. Dicho Director será un planificador licenciado conforme
 a la Ley 160-1996, según enmendada, conocida como “Ley para Reglamentar la Profesión de
@@ -12972,7 +13045,6 @@ Planificador en Puerto Rico” o que posea un grado de maestría en planificaci�
 de experiencia en el campo de la planificación. El municipio revisará su organigrama
 administrativo para ubicar estas oficinas y coordinar su funcionamiento con otras oficinas de
 planificación, existentes o de futura creación.
-
 El municipio, previo a recibir la transferencia de facultades de la Junta de Planificación o de
 la Oficina de Gerencia de Permisos, creará una Oficina de Permisos, cuyas funciones, entre otras,
 serán las siguientes:
@@ -12994,7 +13066,6 @@ ingeniero licenciado según la legislación aplicable, o una persona de reconoci
 conocimiento y con más de diez (10) años de experiencia en el área de permisos con un bachillerato
 en arquitectura o ingeniería. El mismo será nombrado por el Alcalde y confirmado por la
 Legislatura Municipal. El Oficial de Permisos, previo a tomar una decisión discrecional sobre una
-
 facultad que le haya sido transferida, requerirá la formación de un Comité de Permisos. El Comité
 de Permisos constará de tres (3) miembros, uno (1) de los cuales será el Director de la Oficina de
 Ordenación Territorial. Los dos (2) miembros restantes serán personas de reconocida capacidad,
@@ -13011,10 +13082,8 @@ Municipal. El Comité de Permisos evaluará las distintas autorizaciones o permi
 variaciones de construcción o de instalación de rótulos y anuncios, excepciones, o determinaciones
 sobre usos o estructuras no conformes legales, y emitirán su recomendación escrita al Oficial de
 Permisos, quien decidirá la aprobación o denegación de tal acción.
-
 El municipio establecerá en su presupuesto anual las asignaciones necesarias para el
 funcionamiento de la Oficina de Ordenación Territorial y la Oficina de Permisos.
-
 Dos (2) o más municipios en virtud de las facultades conferidas en este Código, podrán
 constituir un consorcio o cualquier tipo de alianza reconocida en este Código, en la forma dispuesta
 en este subtítulo, para establecer una Oficina de Ordenación Territorial con un mismo Director o
@@ -13024,6 +13093,7 @@ ordenación territorial, según lo establece el Artículo 6.015 de este Código.
 costos para el mantenimiento y operación de estas Oficinas serán prorrateadas entre los municipios
 participantes según disponga el acuerdo. En casos de oficinas en consorcio, los Alcaldes de los
 municipios concernidos nombrarán al Director u Oficial de las Oficinas y al Comité de Permisos.
+
 Estos nombramientos estarán sujetos a la confirmación de una mayoría del total de los miembros
 de las Legislaturas Municipales de los municipios que integren el consorcio.
 
@@ -13043,7 +13113,6 @@ Artículo 6.017 — Decisiones en Casos Especiales (21 L.P.R.A. § 7867)
 
 Cuando la Oficina de Permisos evalúe un proyecto que, aunque compatible con los Planes de
 Ordenación aprobados, presentare características tan especiales que hiciere indeseable o dañina la
-
 aplicación de los Reglamentos y Planos de Ordenación vigentes y la aprobación del proyecto
 debido a factores tales como salud, seguridad, orden, mejoras públicas, uso más adecuado de los
 suelos, o condiciones estéticas, ambientales o de belleza natural, la Oficina de Permisos podrá, en
@@ -13085,11 +13154,11 @@ de lo dispuesto en este Capítulo.
 
 Los términos, trámites, y condiciones para las solicitudes de reconsideración, de apelación o
 de revisión judicial de las decisiones del municipio, serán:
-(a) Los aplicables a las decisiones de la Oficina de Gerencia de Permisos si la competencia de que
-se trate le fue transferida de dicha agencia al municipio.
-(b) Los aplicables a las decisiones de la Junta de Planificación si la competencia le fue transferida
-de dicha agencia al municipio.
 
+(a) Los aplicables a las decisiones de la Oficina de Gerencia de Permisos si la competencia
+de que se trate le fue transferida de dicha agencia al municipio.
+(b) Los aplicables a las decisiones de la Junta de Planificación si la competencia le fue
+transferida de dicha agencia al municipio.
 El municipio no tendrá facultad para tomar decisión o acción alguna sobre los casos cuya
 facultad de evaluación se haya mantenido en las agencias públicas, aunque el caso haya sido
 radicado en un municipio. Si el municipio toma alguna decisión o acción en dichos casos la Junta
@@ -13097,7 +13166,6 @@ de Planificación, mediante resolución fundamentada, podrá anular la misma, en
 municipio podrá recurrir al Tribunal de Primera Instancia a impugnar la misma, teniendo el peso
 de demostrar que el asunto está enmarcado dentro de sus facultades conforme al convenio y a la
 ley.
-
 Estas acciones, dentro del marco legal del estatuto aplicable, se harán de acuerdo a las
 disposiciones de la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
 Administrativo Uniforme del Gobierno de Puerto Rico”.
@@ -13137,7 +13205,6 @@ representante tenga la oportunidad de interrogar a los participantes en tales vi
 
 La Junta de Planificación establecerá mediante reglamento los mecanismos y procedimientos
 adicionales que promuevan la participación efectiva de los municipios en todos los asuntos que
-
 afecten su desarrollo físico o que conlleven determinaciones que comprometan sustancialmente
 los recursos municipales. Ambas agencias tomarán las medidas necesarias para que no se dilaten
 innecesariamente los procedimientos administrativos bajo su jurisdicción.
@@ -13185,15 +13252,12 @@ entre los ciudadanos de forma eficiente, justa y equitativa. Asimismo, se resgua
 utilización del recurso del suelo y se optimizan las inversiones mediante una planificación que
 permita que los recursos limitados del municipio y del Estado se utilicen de la manera más
 provechosa para el beneficio público. El propósito de estas competencias es, además, proveer
-
 diversos mecanismos que puedan atender situaciones particulares o sectoriales y ofrecer remedios
 y opciones razonables a los ciudadanos para distribuir los costos o cargas de la obra requerida para
 el beneficio de la ciudadanía.
-
 En caso de que haya un Plan de Ordenación o un Plan de Usos del Terreno que aplique a más
 de un municipio, las competencias podrán ejercerse a través de los distintos límites municipales
 que se incluyan en dicho Plan.
-
 Las apelaciones o las solicitudes de revisión judicial sobre los requerimientos o la
 administración de las distintas competencias, una vez finalizado el proceso de solicitud de revisión
 en la agencia o instrumentalidad pública concernida, se hará directamente al Tribunal de Primera
@@ -13205,16 +13269,17 @@ Se faculta a la Junta de Planificación, a la Oficina de Gerencia de Permisos, y
 cada cual según su ámbito jurisdiccional, a disponer, administrar o requerir la dedicación de
 terrenos en pleno dominio para suplir usos dotacionales de la comunidad, municipio o región, en
 las siguientes condiciones:
-(a) en aquellos suelos urbanizables programados identificados en un Plan de Ensanche;
-(b) en aquellos terrenos no urbanizados, en suelo urbano, identificados en un Plan de Área; o
-(c) en proyectos de urbanización para urbanizar áreas abiertas identificados en un Plan de Usos
-del Terreno.
 
+(a) en aquellos suelos urbanizables programados identificados en un Plan de Ensanche;
+(b) en aquellos terrenos no urbanizados, en suelo urbano, identificados en un Plan de Área;
+o
+
+(c) en proyectos de urbanización para urbanizar áreas abiertas identificados en un Plan de
+Usos del Terreno.
 Este requerimiento se hará en el momento en que entren en vigor dichos planes y se hará en
 conformidad al reglamento que a estos efectos adopte la Junta de Planificación. Los terrenos
 dedicados podrán ser transferidos a otra agencia o instrumentalidad pública responsable del uso
 dotacional a proveerse.
-
 La dedicación de terrenos no excederá el diez por ciento (10%) en valor o en área de la totalidad
 del suelo utilizable para desarrollo que se indique en el Plan de Ordenación o en el Plan de Usos
 del Terreno. La cantidad exacta de los terrenos a dedicarse, su localización y su uso estarán
@@ -13222,7 +13287,6 @@ establecidos en estos planes. El cómputo de la cantidad del suelo utilizable pa
 dedicará a usos dotacionales, excluirá los terrenos necesarios para sistemas de infraestructura
 identificados en el Plan, incluyendo el sistema vial, así como áreas que el Plan excluya de
 desarrollo por razones económicas o de riesgo.
-
 La Junta de Planificación establecerá los procedimientos para determinar en qué casos se
 permitirá o exigirá la sustitución del terreno requerido por una aportación en dinero en efectivo, y
 los elementos sustantivos y procesales de este trámite.
@@ -13235,29 +13299,29 @@ dispuesto en el Plan de Ordenación o en el Plan de Usos del Terreno, a disponer
 requerir el cobro de una aportación a los nuevos proyectos de desarrollo para sufragar gastos por
 la provisión de usos dotacionales de dominio público, incluyendo infraestructuras tales como
 carreteras, transporte colectivo, acueductos, alcantarillados sanitarios, energía eléctrica, teléfonos,
-
 puertos y aeropuertos, fuera o dentro de los límites del proyecto, como resultado directo de tal
 proyecto. Esta facultad se ejercerá de acuerdo al reglamento que a estos efectos adopte la Junta de
 Planificación. Se considerará para exacción por impacto a un proyecto de desarrollo que tenga un
 impacto en la provisión de usos dotacionales, incluyendo la infraestructura.
 
 Las exacciones por impacto cumplirán los siguientes requisitos:
-(a) Se determinarán de manera sistemática y con las debidas justificaciones que demuestren los
-criterios utilizados para establecer la exacción. Los niveles de servicio podrán particularizarse para
-diversos tipos de área.
-(b) Se determinarán con relación a la demanda del proyecto por infraestructura y por otros usos
-dotacionales, de acuerdo al costo de satisfacer dicha demanda.
-(c) No excederán una aportación proporcional al costo incurrido o a ser incurrido para proveer la
-infraestructura u otros usos dotacionales que se requieran para satisfacer la nueva demanda.
-(d) Evitarán duplicidad, tomando en consideración otros pagos, si algunos, que se realizan para
-proveer la infraestructura u otros usos dotacionales.
-(e) Tendrán una relación entre el cobro y los beneficios recibidos y serán proporcionales a su
-impacto.
+(a) Se determinarán de manera sistemática y con las debidas justificaciones que
+demuestren los criterios utilizados para establecer la exacción. Los niveles de servicio
+podrán particularizarse para diversos tipos de área.
+(b) Se determinarán con relación a la demanda del proyecto por infraestructura y por otros
+usos dotacionales, de acuerdo al costo de satisfacer dicha demanda.
+(c) No excederán una aportación proporcional al costo incurrido o a ser incurrido para
+proveer la infraestructura u otros usos dotacionales que se requieran para satisfacer la nueva
+demanda.
+(d) Evitarán duplicidad, tomando en consideración otros pagos, si algunos, que se realizan
+para proveer la infraestructura u otros usos dotacionales.
+(e) Tendrán una relación entre el cobro y los beneficios recibidos y serán proporcionales a
+su impacto.
 (f) Pagarán por costos directos del nuevo desarrollo y no surgirán de necesidades de las
 comunidades existentes establecidas o por gastos recurrentes del municipio.
-(g) El cálculo de las exacciones y su aplicación estará documentado y justificado en un Plan de
-Ordenación o un Plan de Usos del Terreno.
 
+(g) El cálculo de las exacciones y su aplicación estará documentado y justificado en un
+Plan de Ordenación o un Plan de Usos del Terreno.
 El cobro de las exacciones se dedicará a un fondo especial para la provisión de la
 infraestructura o de otras instalaciones dotacionales relacionadas con el impacto del proyecto y no
 podrá utilizarse para sufragar gastos recurrentes del municipio o de las agencias de infraestructura.
@@ -13278,39 +13342,40 @@ adopte la Junta de Planificación.
 
 Las Transferencias de Derechos de Desarrollo podrán utilizarse en las siguientes situaciones,
 entre otras:
-(a) Preservar permanentemente estructuras y propiedades de valor histórico, arquitectónico,
-simbólico o cultural.
-(b) Preservar permanentemente terrenos abiertos para uso agrícola o de reserva natural.
-(c) Distribuir las cargas y los beneficios a los diferentes propietarios dentro del área comprendida
-por un Plan de Ordenación o un Plan de Usos del Terreno.
 
+(a) Preservar permanentemente estructuras y propiedades de valor histórico,
+arquitectónico, simbólico o cultural.
+(b) Preservar permanentemente terrenos abiertos para uso agrícola o de reserva natural.
+(c) Distribuir las cargas y los beneficios a los diferentes propietarios dentro del área
+comprendida por un Plan de Ordenación o un Plan de Usos del Terreno.
 Dicho mecanismo permitirá que un proyectista adquiera los derechos de desarrollo de otras
 propiedades, según establecido en un Plan de Ordenación o en un Plan de Usos del Terreno. Estos
 Planes establecerán las áreas entre las cuales se pueden realizar transferencias, estableciendo
 claramente las áreas que cederán los derechos de desarrollo y las áreas que tendrán la facultad de
 adquirir estos derechos. Cualquier alteración a las áreas representará una revisión al Plan.
-
 El reglamento a adoptarse para poner en vigor el mecanismo de Transferencia de Derechos de
 Desarrollo deberá cumplir con las siguientes condiciones:
-(1) La Transferencia de Derechos de Desarrollo podrá realizarse como una gestión normal de
-compraventa, entre dos (2) agentes libres. Toda transferencia deberá obtener, previo a la
-transacción final, una autorización del municipio o de la agencia pública concernida que demuestre
-el cumplimiento con el Plan de Ordenación o del Plan de Usos del Terreno, y una autorización de
-los titulares de los derechos reales inscritos, si alguno.
-(2) El que cede o compra los derechos de desarrollo podrá hacerlo a través de una (1) o varias
-transacciones.
-(3) Toda Transferencia de Derechos de Desarrollo con respecto a una (1) o más fincas, al igual
-que su modificación o gravamen, deberá inscribirse en el Registro de la Propiedad mediante la
-presentación de escritura pública acompañada de evidencia de la autorización del municipio o de
-la agencia pública concernida, así como de todos los titulares de derechos reales inscritos, si
-alguno.
-(4) Una vez vendidos o transferidos los derechos de desarrollo de una propiedad, se le extinguen
-a dicha propiedad los derechos vendidos o transferidos.
-(5) El municipio o las agencias públicas concernidas tendrán la facultad de crear un fondo especial
-de transferencias, con la capacidad de adquirir o vender los derechos de desarrollo, como un agente
-más.
-(6) La Oficina de Permisos de un municipio o la Oficina de Gerencia de Permisos mantendrán un
-inventario de los derechos de desarrollo utilizados como parte de un permiso de construcción.
+(1) La Transferencia de Derechos de Desarrollo podrá realizarse como una gestión normal
+de compraventa, entre dos (2) agentes libres. Toda transferencia deberá obtener, previo a
+la transacción final, una autorización del municipio o de la agencia pública concernida que
+demuestre el cumplimiento con el Plan de Ordenación o del Plan de Usos del Terreno, y
+una autorización de los titulares de los derechos reales inscritos, si alguno.
+(2) El que cede o compra los derechos de desarrollo podrá hacerlo a través de una (1) o
+varias transacciones.
+(3) Toda Transferencia de Derechos de Desarrollo con respecto a una (1) o más fincas, al
+igual que su modificación o gravamen, deberá inscribirse en el Registro de la Propiedad
+mediante la presentación de escritura pública acompañada de evidencia de la autorización
+
+del municipio o de la agencia pública concernida, así como de todos los titulares de
+derechos reales inscritos, si alguno.
+(4) Una vez vendidos o transferidos los derechos de desarrollo de una propiedad, se le
+extinguen a dicha propiedad los derechos vendidos o transferidos.
+(5) El municipio o las agencias públicas concernidas tendrán la facultad de crear un fondo
+especial de transferencias, con la capacidad de adquirir o vender los derechos de desarrollo,
+como un agente más.
+(6) La Oficina de Permisos de un municipio o la Oficina de Gerencia de Permisos
+mantendrán un inventario de los derechos de desarrollo utilizados como parte de un
+permiso de construcción.
 
 Artículo 6.028 — Eslabonamientos (21 L.P.R.A. § 7878)
 
@@ -13331,7 +13396,6 @@ favorecidos se beneficien del crecimiento económico del Municipio.
 El mecanismo de eslabonamientos solamente podrá imponerse a proyectos de alta rentabilidad
 y con un área de construcción mayor de dos mil quinientos (2,500) metros cuadrados. Estarán
 exentos del eslabonamiento las obras y mejoras públicas y los proyectos residenciales, excepto
-
 aquéllos cuyo precio de venta sea mayor de ciento setenta y cinco mil (175,000) dólares por unidad.
 La Junta de Planificación revisará periódicamente y por lo menos cada cinco (5) años el límite del
 precio de venta antes mencionado, tomando como base la variación en el índice general de precios
@@ -13349,6 +13413,7 @@ Se faculta al municipio, a la Junta de Planificación y a la Oficina de Gerencia
 cada cual según su ámbito jurisdiccional, a disponer, administrar o requerir la construcción de
 instalaciones, así como la dedicación de terrenos y construcciones, o a requerir las fianzas o
 aportaciones equivalentes en dinero, para servir las necesidades dotacionales internas que genere
+
 cada proyecto de construcción que se autorice. Tal facultad se ejercerá de conformidad con el
 reglamento que a estos efectos adopte la Junta de Planificación.
 
@@ -13380,7 +13445,6 @@ la propiedad, incluyendo su utilidad, superficie, accesibilidad, calidad y capac
 suelo, entre otros.
 (2) Las fincas resultantes se valorarán de acuerdo a las leyes vigentes, considerando su
 relación con el Plan de Ordenación o el Plan de Usos del Terreno, su uso y volumen
-
 edificable, así como su situación, características, grado de urbanización y uso de las
 edificaciones.
 (3) Cuando la escasa cuantía de los derechos de uno (1) o más propietarios no permita que
@@ -13426,7 +13490,6 @@ plano de reparcelación, cuya venta o enajenación genere fondos para financiar 
 la propia reparcelación o los bienes de uso dotacional necesarios para desarrollar el área.
 (h) Costos del Municipio y de la Administración de Terrenos. — El costo en que incurra un
 municipio y la Administración de Terrenos por la gestión del proyecto de reparcelación, será
-
 sufragado proporcionalmente por los comuneros de las fincas resultantes del proceso de
 reparcelación. La Junta de Planificación establecerá en el reglamento que a estos efectos adopte,
 los criterios para eximir del pago de los gastos a aquellos titulares afectados por la reparcelación
@@ -13441,6 +13504,7 @@ Artículo 6.031 — Reglamentación para las Nuevas Competencias (21 L.P.R.A. §
 Las competencias establecidas en los Artículos 6.025 al 6.029 de este Código, para ser
 ejercidas por un municipio o por una agencia pública, requerirán la elaboración y adopción o
 revisión del reglamento que a estos efectos haya adoptado la Junta de Planificación. El reglamento
+
 adoptado por la Junta de Planificación podrá determinar las condiciones para considerar
 exenciones o sustituciones a los términos establecidos para el uso de estas competencias.
 
@@ -13486,10 +13550,12 @@ implicados.
 relevantes para el adecuado desarrollo de sus respectivas funciones y cometidos.
 (d) Prestarse, en la medida que lo permitan sus estatutos orgánicos, la cooperación y
 asistencia que sea necesaria para el eficaz cumplimiento de sus respectivas funciones.
+
 Salvo que sea mandatorio en virtud de alguna ley o reglamento o que exista un convenio de
 delegación de competencias que obligue al municipio, la cooperación económica, técnica y
 administrativa entre los municipios y las agencias públicas, se desarrollará con carácter voluntario
 bajo las formas y en los términos que lo permitan las leyes aplicables y los recursos de una y otro.
+
 Con el propósito de darle al municipio la oportunidad de participar en la ejecución de obras y
 mejoras permanentes sufragadas total o parcialmente con fondos que provengan de asignaciones
 estatales o de cualquier otra fuente, todo jefe de agencia pública que se proponga realizar una obra
@@ -13505,6 +13571,7 @@ derecho de realizar la misma. Cuando los fondos provengan de asignaciones legisl
 de aplicación la obligación del jefe de agencia de notificar al municipio, pudiendo comenzar de
 inmediato con todos los procesos requeridos, incluyendo la planificación y subasta de la obra
 prevista por la asignación legislativa.
+
 Todo jefe de agencia pública, incluyendo, sin que se entienda como una limitación, la AEE, la
 AAA y la Autoridad de Carreteras y Transportación, entre otras corporaciones públicas, al
 contratar la ejecución de obras o mejoras permanentes, incluyendo obras que constituyan actividad
@@ -13531,32 +13598,37 @@ También, cualquier municipio podrá contratar con otros municipios para realiza
 conjuntamente cualquier estudio, trabajo o actividad; desarrollar cualquier proyecto, programa,
 obra o mejora pública; cumplir con cualquier función o actividad autorizada por ley; para adquirir
 conjuntamente servicios, asesoramiento, propiedad o suministros; prestarse cualesquiera otros
+
 servicios en común a residentes de sectores, barrios o comunidades de difícil acceso; o atender
 emergencias o desastres naturales, sin que esto signifique una renuncia a sus deberes y cesión de
 su territorio.
 
 Todo contrato que se otorgue de acuerdo con este Capítulo deberá cumplir con lo siguiente:
-(a) Ser aprobado por el Alcalde o en quien este delegue. Los contratos con agencias públicas serán
-aprobados por el jefe ejecutivo o en quien este delegue, con sujeción a las disposiciones de ley que
-le sean de aplicación.
-(b) Determinar el costo de la actividad objeto del contrato, la procedencia de los fondos para
-sufragarla, que podrá ser total o parcialmente con fondos municipales, estatales o federales y la
-forma, plazos o términos para transferir los fondos a la agencia o municipio, según corresponda.
-(c) Especificar los recursos humanos necesarios para llevar a cabo la ejecución o realización de la
-actividad. Tanto el municipio como las agencias podrán destacar o trasladar temporal o
-permanentemente el personal necesario para cumplir con lo convenido, sujeto a las disposiciones
-legales sobre administración de recursos humanos que le sean aplicables, y sin menoscabo de los
-derechos adquiridos de estos al momento del traslado, ni de los beneficios marginales a que tengan
-derecho por virtud de cualquier ley, ordenanza, reglamento, convenio colectivo o norma aplicable.
-(d) Disponer sobre la propiedad, equipo o cualquier otro similar, si alguno, que se transferirá
-temporal o permanentemente al municipio o agencia contratada para que realice o ejecute la
-actividad objeto del contrato y las restricciones y normas para su custodia, conservación, uso y
-disposición.
-(e) Establecer las condiciones generales a que estará sujeta la actividad a realizarse por virtud del
-contrato, las prestaciones de cada una de las partes y el término de vigencia del contrato.
-(f) Determinar el control y el grado de supervisión y fiscalización de la actividad que retendrá la
-agencia o el municipio contratante, incluyendo lo relativo a la facultad de evaluar, supervisar,
-examinar y auditar la forma en que el municipio o agencia contratada está realizando lo contratado.
+(a) Ser aprobado por el Alcalde o en quien este delegue. Los contratos con agencias
+públicas serán aprobados por el jefe ejecutivo o en quien este delegue, con sujeción a las
+disposiciones de ley que le sean de aplicación.
+(b) Determinar el costo de la actividad objeto del contrato, la procedencia de los fondos
+para sufragarla, que podrá ser total o parcialmente con fondos municipales, estatales o
+federales y la forma, plazos o términos para transferir los fondos a la agencia o municipio,
+según corresponda.
+(c) Especificar los recursos humanos necesarios para llevar a cabo la ejecución o
+realización de la actividad. Tanto el municipio como las agencias podrán destacar o
+trasladar temporal o permanentemente el personal necesario para cumplir con lo convenido,
+sujeto a las disposiciones legales sobre administración de recursos humanos que le sean
+aplicables, y sin menoscabo de los derechos adquiridos de estos al momento del traslado,
+ni de los beneficios marginales a que tengan derecho por virtud de cualquier ley, ordenanza,
+reglamento, convenio colectivo o norma aplicable.
+(d) Disponer sobre la propiedad, equipo o cualquier otro similar, si alguno, que se
+transferirá temporal o permanentemente al municipio o agencia contratada para que realice
+o ejecute la actividad objeto del contrato y las restricciones y normas para su custodia,
+conservación, uso y disposición.
+(e) Establecer las condiciones generales a que estará sujeta la actividad a realizarse por
+virtud del contrato, las prestaciones de cada una de las partes y el término de vigencia del
+contrato.
+(f) Determinar el control y el grado de supervisión y fiscalización de la actividad que
+retendrá la agencia o el municipio contratante, incluyendo lo relativo a la facultad de
+evaluar, supervisar, examinar y auditar la forma en que el municipio o agencia contratada
+está realizando lo contratado.
 
 La agencia o municipio contratante, según sea el caso, podrá solicitar en cualquier momento
 información sobre la función, obra o servicio cuya ejecución se ha contratado y formular las
@@ -13571,48 +13643,54 @@ realicen cualquier proyecto de obras públicas. Dondequiera que se use en este C
 delegación se entenderá que incluye y comprende la autorización de efectuar transferencias. La
 delegación de competencias solo podrá efectuarse previo al cumplimiento de las condiciones,
 requisitos y procedimientos dispuestos en este Capítulo y cuando:
-(a) El municipio al cual se le transfiera la competencia se obligue a ejercerla dentro del marco de
-la política pública y las disposiciones legales que rijan la misma.
-(b) Se determine que la delegación habrá de agilizar o mejorar la consecución del fin público que
-persigue o que el costo de realización, ejecución e implementación por el municipio sea igual o
-menor al que incurriría la agencia pública.
-(c) El municipio tenga los recursos humanos y un nivel de eficiencia operacional para el adecuado
-cumplimiento o ejecución de la competencia a delegarse.
+
+(a) El municipio al cual se le transfiera la competencia se obligue a ejercerla dentro del
+marco de la política pública y las disposiciones legales que rijan la misma.
+
+(b) Se determine que la delegación habrá de agilizar o mejorar la consecución del fin
+público que persigue o que el costo de realización, ejecución e implementación por el
+municipio sea igual o menor al que incurriría la agencia pública.
+(c) El municipio tenga los recursos humanos y un nivel de eficiencia operacional para el
+adecuado cumplimiento o ejecución de la competencia a delegarse.
 (d) La competencia delegada sea para implementarse o ejecutarse solo dentro de los límites
-territoriales del municipio. No obstante, si los estatutos de la competencia establecen multas
-administrativas, el municipio podrá aplicar la competencia delegada por actos realizados fuera del
-municipio cuando el resultado o efecto del acto u omisión prohibido se produzca dentro de límites
-territoriales del mismo.
-(e) El municipio implemente y fiscalice la reglamentación de que se trate con sujeción a las normas
-y guías generales adoptadas por la agencia del Gobierno estatal.
-(f) Se evite la fragmentación de las normas, procedimientos, trámites y reglamentos y se provea
-para la aplicación o ejecución uniforme de las competencias, irrespectivamente del municipio al
-cual se le deleguen o de la parte de esta que se mantenga en la agencia del Gobierno estatal.
-(g) Se mantenga la uniformidad de las multas administrativas y penalidades que fijen los estatutos
-de la competencia. Cuando las multas administrativas sean mayores a las que pueden imponer los
-municipios de acuerdo a este Capítulo, la formalización de un convenio delegando al municipio la
-competencia constituirá autorización suficiente para que imponga multas administrativas hasta los
-límites establecidos en los estatutos de la competencia delegada.
+territoriales del municipio. No obstante, si los estatutos de la competencia establecen
+multas administrativas, el municipio podrá aplicar la competencia delegada por actos
+realizados fuera del municipio cuando el resultado o efecto del acto u omisión prohibido
+se produzca dentro de límites territoriales del mismo.
+(e) El municipio implemente y fiscalice la reglamentación de que se trate con sujeción a
+las normas y guías generales adoptadas por la agencia del Gobierno estatal.
+(f) Se evite la fragmentación de las normas, procedimientos, trámites y reglamentos y se
+provea para la aplicación o ejecución uniforme de las competencias, irrespectivamente del
+municipio al cual se le deleguen o de la parte de esta que se mantenga en la agencia del
+Gobierno estatal.
+(g) Se mantenga la uniformidad de las multas administrativas y penalidades que fijen los
+estatutos de la competencia. Cuando las multas administrativas sean mayores a las que
+pueden imponer los municipios de acuerdo a este Capítulo, la formalización de un convenio
+delegando al municipio la competencia constituirá autorización suficiente para que
+imponga multas administrativas hasta los límites establecidos en los estatutos de la
+competencia delegada.
 
 Artículo 6.036 — Convenios de Delegación de Competencias (21 L.P.R.A. § 7894)
 
 Toda delegación de competencias a un municipio se hará mediante convenio, en el que se podrá
 proveer:
-(a) La delegación total o parcial de la competencia de que se trate, de modo que una u otra parte
-tenga la jurisdicción exclusiva sobre la competencia o la ejerzan concurrentemente.
-(b) Una delegación directa al municipio o mediante la asignación de un funcionario de la agencia
-pública correspondiente para que trabaje en el municipio y ejerza las funciones y facultades propias
-de la competencia delegada sobre todo o en parte de los límites territoriales del mismo.
-(c) Una delegación supervisada reteniendo el Gobierno estatal la facultad de evaluar, supervisar,
-examinar, intervenir y auditar la ejecución, implantación u operación de la competencia delegada
-en cualquier momento.
 
-(d) Modificar los deberes y obligaciones del Gobierno estatal para con los municipios, excepto las
-obligaciones de proveer determinadas aportaciones o fondos expresamente dispuestos por ley.
-(e) La transferencia de recursos humanos, fondos, propiedad y otros entre el Gobierno estatal y el
-municipio. El municipio, previa autorización del Alcalde, podrá renunciar a recibir los fondos que
-la agencia delegante tenga separados para la ejecución o implementación de la misma y realizarla
-con sus propios recursos.
+(a) La delegación total o parcial de la competencia de que se trate, de modo que una u otra
+parte tenga la jurisdicción exclusiva sobre la competencia o la ejerzan concurrentemente.
+(b) Una delegación directa al municipio o mediante la asignación de un funcionario de la
+agencia pública correspondiente para que trabaje en el municipio y ejerza las funciones y
+facultades propias de la competencia delegada sobre todo o en parte de los límites
+territoriales del mismo.
+(c) Una delegación supervisada reteniendo el Gobierno estatal la facultad de evaluar,
+supervisar, examinar, intervenir y auditar la ejecución, implantación u operación de la
+competencia delegada en cualquier momento.
+(d) Modificar los deberes y obligaciones del Gobierno estatal para con los municipios,
+excepto las obligaciones de proveer determinadas aportaciones o fondos expresamente
+dispuestos por ley.
+(e) La transferencia de recursos humanos, fondos, propiedad y otros entre el Gobierno
+estatal y el municipio. El municipio, previa autorización del Alcalde, podrá renunciar a
+recibir los fondos que la agencia delegante tenga separados para la ejecución o
+implementación de la misma y realizarla con sus propios recursos.
 
 Artículo 6.037 — Cláusulas de Convenios de Delegación de Competencias(21 L.P.R.A. §
 7895)
@@ -13620,47 +13698,49 @@ Artículo 6.037 — Cláusulas de Convenios de Delegación de Competencias(21 L.
 Las disposiciones de los convenios de delegación de competencias que se otorguen de acuerdo
 a este Capítulo serán suplementarias a las de los estatutos que rijan las competencias a delegarse
 y a este Capítulo. Todo convenio de delegación de competencias dispondrá específicamente:
-(a) Las competencias, facultades y responsabilidades específicas a delegarse, delimitando en la
-forma más precisa posible su alcance y ámbito de jurisdicción.
+
+(a) Las competencias, facultades y responsabilidades específicas a delegarse, delimitando
+en la forma más precisa posible su alcance y ámbito de jurisdicción.
 (b) La administración, operación, mecanismos, fuentes de financiamiento y los fondos que
-proveerá la agencia delegante, las restricciones y normas a que estarán sujetos dichos fondos y los
-dineros que aportará el municipio, si algunos.
+proveerá la agencia delegante, las restricciones y normas a que estarán sujetos dichos
+fondos y los dineros que aportará el municipio, si algunos.
 (c) El recurso humano del Gobierno estatal que se transferirá al municipio, si alguno, las
 funciones, normas de supervisión, derechos y beneficios que se le garantizarán, así como
-cualesquiera otros necesarios para cumplir con las disposiciones de ley aplicable a dicho recurso
-humano.
-(d) La evaluación, fiscalización, intervenciones y auditorías que efectuará el Gobierno estatal para
-determinar el nivel de cumplimiento del municipio con la política pública a la que esté vinculada
-la competencia delegada y el beneficio o utilidad pública logrado.
-(e) Las ordenanzas, resoluciones o reglamentos que deberá adoptar el municipio para que la
-delegación sea efectiva y en los casos en que se requiera por este Código o por ley estarán en
-armonía con los reglamentos o reglas que debe adoptar la agencia pública. El Departamento de
-Justicia adoptará un reglamento uniforme que regule los procedimientos que seguirán las agencias
-públicas en la delegación de competencias a los municipios, Ley 38-2017, según enmendada,
-conocida como “Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico” y
-con las otras leyes aplicables que establezcan las normas de aplicación o ejecución de la
-competencia delegada.
-(f) Los procedimientos, reglas y trámites para cualquier solicitud, petición, moción o cualquier
-otra diligencia o recurso requerido o permitido bajo la competencia delegada y el procedimiento
-para la reconsideración o revisión de las determinaciones tomadas por el municipio en el ejercicio
-de la misma. Cuando se trate de competencias sujetas a las disposiciones de la Ley 38-2017, según
-enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme del Gobierno de
-Puerto Rico”, todo trámite y procedimiento administrativo de fiscalización y adjudicación se hará
-de conformidad a ésta. Si no se aplica este Código, se tramitará en la forma que disponga la ley o
-leyes de la competencia delegada y en ausencia de tales disposiciones se proveerá para que todo
-asunto se ventile ante una unidad administrativa, oficina o dependencia municipal o ante la agencia
-pública delegante. Cuando los estatutos y reglamentos de la competencia delegada no provean para
+cualesquiera otros necesarios para cumplir con las disposiciones de ley aplicable a dicho
+recurso humano.
+(d) La evaluación, fiscalización, intervenciones y auditorías que efectuará el Gobierno
+estatal para determinar el nivel de cumplimiento del municipio con la política pública a la
+que esté vinculada la competencia delegada y el beneficio o utilidad pública logrado.
+(e) Las ordenanzas, resoluciones o reglamentos que deberá adoptar el municipio para que
+la delegación sea efectiva y en los casos en que se requiera por este Código o por ley estarán
+en armonía con los reglamentos o reglas que debe adoptar la agencia pública. El
+Departamento de Justicia adoptará un reglamento uniforme que regule los procedimientos
+que seguirán las agencias públicas en la delegación de competencias a los municipios, Ley
+38-2017, según enmendada, conocida como “Ley de Procedimiento Administrativo
+Uniforme del Gobierno de Puerto Rico” y con las otras leyes aplicables que establezcan las
+normas de aplicación o ejecución de la competencia delegada.
+(f) Los procedimientos, reglas y trámites para cualquier solicitud, petición, moción o
+cualquier otra diligencia o recurso requerido o permitido bajo la competencia delegada y
+el procedimiento para la reconsideración o revisión de las determinaciones tomadas por el
+municipio en el ejercicio de la misma. Cuando se trate de competencias sujetas a las
+disposiciones de la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
+Administrativo Uniforme del Gobierno de Puerto Rico”, todo trámite y procedimiento
+administrativo de fiscalización y adjudicación se hará de conformidad a ésta. Si no se aplica
+este Código, se tramitará en la forma que disponga la ley o leyes de la competencia
+delegada y en ausencia de tales disposiciones se proveerá para que todo asunto se ventile
+ante una unidad administrativa, oficina o dependencia municipal o ante la agencia pública
+delegante. Cuando los estatutos y reglamentos de la competencia delegada no provean para
+la reconsideración administrativa de la determinación del municipio, se dispondrá para
+recurrir directamente en revisión judicial ante un tribunal.
+(g) El término de tiempo durante el cual el municipio ejercerá la competencia o la vigencia
+del convenio, las causas para revocar o retrotraer la competencia delegada y las
+consecuencias de cualquier incumplimiento o violación del convenio por parte del
+municipio o de la agencia delegante.
 
-la reconsideración administrativa de la determinación del municipio, se dispondrá para recurrir
-directamente en revisión judicial ante un tribunal.
-(g) El término de tiempo durante el cual el municipio ejercerá la competencia o la vigencia del
-convenio, las causas para revocar o retrotraer la competencia delegada y las consecuencias de
-cualquier incumplimiento o violación del convenio por parte del municipio o de la agencia
-delegante.
-(h) El compromiso de la agencia delegante y el municipio de someterse al procedimiento de
-arbitraje para la solución de cualquier disputa relacionada con la competencia delegada, de
-conformidad a la Ley Núm. 376 de 8 de mayo de 1951, según enmendada, conocida como “Ley
-de Arbitraje de Puerto Rico”.
+(h) El compromiso de la agencia delegante y el municipio de someterse al procedimiento
+de arbitraje para la solución de cualquier disputa relacionada con la competencia delegada,
+de conformidad a la Ley Núm. 376 de 8 de mayo de 1951, según enmendada, conocida
+como “Ley de Arbitraje de Puerto Rico”.
 
 Artículo 6.038 — Propuesta de Convenio de Delegación de Competencias (21 L.P.R.A. §
 7896)
@@ -13670,14 +13750,14 @@ Legislatura Municipal para que ésta le autorice a solicitar tal delegación al 
 Rico. En su petición a la Legislatura Municipal el Alcalde expondrá toda la información, datos y
 descripción de recursos humanos y económicos, así como de instalaciones del municipio
 tendientes a demostrar que:
-(a) el municipio tiene la capacidad, sistemas, procedimientos, infraestructura y otros para ejecutar
-o implementar la competencia que solicita;
-(b) las razones de interés público que sirven de base a la petición y el beneficio general que
-recibirán los habitantes del municipio; y
-(c) que el ejercicio de la competencia del Gobierno estatal no afectará ni interrumpirá las
-funciones, actividades, gestiones, programas, servicios y operaciones de carácter o naturaleza
-municipal.
 
+(a) el municipio tiene la capacidad, sistemas, procedimientos, infraestructura y otros para
+ejecutar o implementar la competencia que solicita;
+(b) las razones de interés público que sirven de base a la petición y el beneficio general
+que recibirán los habitantes del municipio; y
+(c) que el ejercicio de la competencia del Gobierno estatal no afectará ni interrumpirá las
+funciones, actividades, gestiones, programas, servicios y operaciones de carácter o
+naturaleza municipal.
 La petición del Alcalde deberá ser aprobada por dos terceras (2/3) partes del número total de
 los miembros de la Legislatura Municipal, mediante resolución al efecto.
 
@@ -13689,45 +13769,50 @@ Municipal. El Gobernador remitirá la petición del municipio a las agencias pú
 
 El jefe de agencia determinará si aprueba la delegación de las competencias solicitadas en vista
 a los informes de dichas agencias y considerará, además, los siguientes factores:
-(a) La naturaleza y alcance de las funciones, deberes y responsabilidades que conlleva o implica
-la delegación de la competencia solicitada.
-(b) El efecto de la delegación sobre las normas, procedimientos y trámites, y si impide que se
-mantengan normas comunes o se fragmentan los procesos decisionales.
-(c) Si la delegación de la competencia a un municipio o varios municipios, reservándose el
-Gobierno estatal ejercerla en los demás municipios, puede limitar el acceso de los ciudadanos en
-igualdad de condiciones a cualesquiera programas, servicios, planes, facilidades, beneficios u otros
-que deban proveerse, prestarse o facilitarse por virtud de la competencia de que se trate.
 
-(d) La necesidad y conveniencia pública de la delegación y si tendrá el efecto de aumentar el grado
-de complejidad del sistema gubernamental en general y de crear nuevas estructuras, entidades de
-supervisión, agencias u oficinas paralelas a las del Gobierno estatal.
-(e) Las medidas que se adoptarán para reestructurar las agencias delegantes y para adecuarlas a la
-reducción de funciones y responsabilidades que implica la delegación de sus competencias o de
-parte de éstas a los municipios.
-(f) El historial económico y financiero del municipio, su capacidad gerencial y administrativa y
-las facilidades disponibles para ejercer las funciones, responsabilidades y deberes que conllevan
-las competencias a delegarse.
-(g) Los fondos que proveerá la agencia delegante, las restricciones y normas a que estarán sujetos
-dichos fondos y los dineros que aportará el municipio, si algunos, así como cualesquiera otras
-fuentes de financiamiento.
-(h) El recurso humano que se transferirá de la agencia delegante al municipio, si alguno, las
-condiciones para tal transferencia, las funciones que desempeñará, las normas de supervisión a que
-estará sujeto y los derechos y beneficios que se le garantiza.
-(i) Los mecanismos, sistemas y procedimientos del Gobierno estatal para evaluar, fiscalizar y
-realizar las intervenciones y auditorías que sean necesarias para velar que la competencia delegada
-se ejerza, ejecute o desarrolle con sujeción a la política pública y a las leyes de aplicación.
+(a) La naturaleza y alcance de las funciones, deberes y responsabilidades que conlleva o
+implica la delegación de la competencia solicitada.
+(b) El efecto de la delegación sobre las normas, procedimientos y trámites, y si impide que
+se mantengan normas comunes o se fragmentan los procesos decisionales.
+(c) Si la delegación de la competencia a un municipio o varios municipios, reservándose
+el Gobierno estatal ejercerla en los demás municipios, puede limitar el acceso de los
+ciudadanos en igualdad de condiciones a cualesquiera programas, servicios, planes,
+facilidades, beneficios u otros que deban proveerse, prestarse o facilitarse por virtud de la
+competencia de que se trate.
+(d) La necesidad y conveniencia pública de la delegación y si tendrá el efecto de aumentar
+el grado de complejidad del sistema gubernamental en general y de crear nuevas
+estructuras, entidades de supervisión, agencias u oficinas paralelas a las del Gobierno
+estatal.
+
+(e) Las medidas que se adoptarán para reestructurar las agencias delegantes y para
+adecuarlas a la reducción de funciones y responsabilidades que implica la delegación de
+sus competencias o de parte de éstas a los municipios.
+(f) El historial económico y financiero del municipio, su capacidad gerencial y
+administrativa y las facilidades disponibles para ejercer las funciones, responsabilidades y
+deberes que conllevan las competencias a delegarse.
+(g) Los fondos que proveerá la agencia delegante, las restricciones y normas a que estarán
+sujetos dichos fondos y los dineros que aportará el municipio, si algunos, así como
+cualesquiera otras fuentes de financiamiento.
+(h) El recurso humano que se transferirá de la agencia delegante al municipio, si alguno,
+las condiciones para tal transferencia, las funciones que desempeñará, las normas de
+supervisión a que estará sujeto y los derechos y beneficios que se le garantiza.
+(i) Los mecanismos, sistemas y procedimientos del Gobierno estatal para evaluar,
+fiscalizar y realizar las intervenciones y auditorías que sean necesarias para velar que la
+competencia delegada se ejerza, ejecute o desarrolle con sujeción a la política pública y a
+las leyes de aplicación.
 (j) El término de tiempo propuesto para ejercer la delegación de competencias.
-El jefe de agencia podrá modificar el convenio e imponer las condiciones, requisitos y restricciones
-que estime convenientes o necesarios para el bien del interés público. El Gobernador notificará su
-decisión sobre el convenio al Alcalde con copia a la Legislatura Municipal y cuando lo apruebe
-acompañará el documento final con todas sus modificaciones. El Alcalde lo someterá a la
-ratificación de la Legislatura Municipal, la cual deberá considerarlo en la sesión ordinaria o
-extraordinaria siguiente a la fecha de su presentación por dos terceras (2/3) partes del número total
-de sus miembros. De ratificarse, el Secretario de la Legislatura Municipal expedirá una
-certificación haciendo constar tal hecho e indicando la fecha de la ratificación y el número de votos
-a favor de la ratificación. El convenio de delegación será firmado por el jefe de agencia y el Alcalde
-y la certificación de la ratificación de la Legislatura Municipal se hará formar parte del mismo. El
-convenio será revisado cada cuatro (4) años.
+El jefe de agencia podrá modificar el convenio e imponer las condiciones, requisitos y
+restricciones que estime convenientes o necesarios para el bien del interés público. El
+Gobernador notificará su decisión sobre el convenio al Alcalde con copia a la Legislatura
+Municipal y cuando lo apruebe acompañará el documento final con todas sus
+modificaciones. El Alcalde lo someterá a la ratificación de la Legislatura Municipal, la cual
+deberá considerarlo en la sesión ordinaria o extraordinaria siguiente a la fecha de su
+presentación por dos terceras (2/3) partes del número total de sus miembros. De ratificarse,
+el Secretario de la Legislatura Municipal expedirá una certificación haciendo constar tal
+hecho e indicando la fecha de la ratificación y el número de votos a favor de la ratificación.
+El convenio de delegación será firmado por el jefe de agencia y el Alcalde y la certificación
+de la ratificación de la Legislatura Municipal se hará formar parte del mismo. El convenio
+será revisado cada cuatro (4) años.
 
 Copia del convenio de delegación de competencias será remitido a cada Cámara de la
 Asamblea Legislativa y al Departamento de Estado de Puerto Rico.
@@ -14689,12 +14774,14 @@ compensación adicional establecida en este Artículo, no será incluida en el e
 anual de los municipios, y por ende, no será incluida como parte de las remesas mensuales enviadas
 a los municipios. La compensación adicional será utilizada de la siguiente manera y en el orden en
 que se enumera a continuación:
+
 (a) Para cubrir cualquier deficiencia en la equiparación del año fiscal anterior y el vigente.
 (b) Para cubrir cualquier deficiencia en los gastos operacionales del CRIM, luego de haber
 cubierto la deficiencia en la equiparación dispuesta en el inciso (a) de este Artículo.
-(c) Cualquier balance disponible, luego de haber satisfecho las deficiencias de equiparación y de
-gastos operacionales del CRIM, será distribuido como parte de la liquidación anual de fondos
-remesados a los municipios, siguiendo las bases de distribución dispuestas en este Código.
+(c) Cualquier balance disponible, luego de haber satisfecho las deficiencias de
+equiparación y de gastos operacionales del CRIM, será distribuido como parte de la
+liquidación anual de fondos remesados a los municipios, siguiendo las bases de distribución
+dispuestas en este Código.
 
 Artículo 7.032 — Salvedad de Recursos Disponibles (21 L.P.R.A. § 7989)
 
