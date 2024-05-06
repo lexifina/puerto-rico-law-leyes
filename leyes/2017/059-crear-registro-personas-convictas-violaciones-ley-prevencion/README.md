@@ -1,6 +1,6 @@
-# Ley Núm. 59 de 1 de agosto de 2017: Para crear el “ Registro de Personas Convictas por Violaciones a la Ley de Prevención e intervención con la Violencia Doméstica
+# Ley Núm. 59 de 1 de agosto de 2017: Ley del “Registro de Personas Convictas por Violaciones a la Ley de Prevención
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2017/lexl2017059.htm>
-- Date: 2018-07-01 (cláusula de vigencia: "Esta Ley comenzará a regir el día 1 de julio de 2018."; en vigor el 1 de julio de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20240617141248 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Violencia%20Dom%C3%A9stica/59-2017.pdf>
+- Date: 2024-05-06 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 71 de 6 de mayo de 2024; fecha de aprobación de esa última enmienda (6 de mayo de 2024); ley original aprobada el 1 de agosto de 2017; en vigor el 6 de mayo de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 13
