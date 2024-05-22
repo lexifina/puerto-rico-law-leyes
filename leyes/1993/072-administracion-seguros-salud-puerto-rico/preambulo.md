@@ -2,9 +2,11 @@
 
 <english>
 
-“Ley de la Administración de Seguros de Salud de Puerto Rico”
+“Ley de la Administración de Seguros de Salud de Puerto Rico” (ASES)
 
-Ley Núm. 72 de 7 de septiembre de 1993, según enmendada
+Ley Núm. 72 de 7 de Septiembre de 1993, según enmendada
+
+{Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 1 de 8 de Enero de 1994
@@ -49,20 +51,24 @@ Ley Núm. 192 de 22 de Agosto de 2012
 Ley Núm. 65 de 19 de Julio de 2013
 Ley Núm. 134 de 20 de Noviembre de 2013
 Ley Núm. 5 de 3 de Enero de 2014
+
 Ley Núm. 76 de 1 de Julio de 2014
 Ley Núm. 62 de 4 de Mayo de 2015
-
 Ley Núm.172 de 8 de Octubre de 2015
 Ley Núm. 177 de 13 de Agosto de 2016
 Ley Núm. 253 de 6 de Diciembre de 2018
-
 Ley Núm. 29 de 23 de Mayo de 2019
 Ley Núm. 10 de 3 de Enero de 2020
 Ley Núm. 19 de 12 de Enero de 2020
 Ley Núm. 105 de 13 de Agosto de 2020
 Ley Núm. 162 de 30 de Diciembre de 2020
 Ley Núm. 69 de 27 de Diciembre de 2021
-Ley Núm. 78 de 30 de Diciembre de 2021)
+Ley Núm. 78 de 30 de Diciembre de 2021
+Ley Núm. 89 de 14 de Octubre de 2022
+Ley Núm. 40 de 22 de Febrero de 2023
+Ley Núm. 73 de 17 de Julio de 2023
+Ley Núm. 28 de 18 de Enero de 2024
+Ley Núm. 83 de 22 de Mayo de 2024)
 
 Para crear la Administración de Seguros de Salud de Puerto Rico; establecer su
 organización, propósitos, deberes funciones; establecer seguros de servicios de salud;
@@ -85,6 +91,7 @@ corporación pública con plena capacidad para desarrollar las funciones que la 
 
 La Administración tendrá la responsabilidad de implantar, administrar y negociar,
 mediante contratos con aseguradores, y/u organizaciones de Servicios de Salud, según definidas
+
 en la Ley Núm. 113 de 2 de junio de 1976, según enmendada, conocida como “Ley de
 Organizaciones de Servicios de Salud”, incorporada en el Código de Seguros de Puerto Rico (Art.
 19.020 et seq.), un sistema de seguros de salud que eventualmente le brinde a todos los residentes
@@ -93,7 +100,6 @@ económica y capacidad de pago de quien los requiera.
 
 La política pública de salud en Puerto Rico ha girado, desde principios de este siglo, en
 torno a la visión de que el Gobierno tiene la responsabilidad de prestar directamente los servicios
-
 de salud. Al amparo de esa política, se han desarrollado dos sistemas de salud notablemente
 desiguales. En términos generales, podemos afirmar que en Puerto Rico la calidad de los cuidados
 de salud ha venido a depender preponderantemente de la capacidad económica de la persona para
