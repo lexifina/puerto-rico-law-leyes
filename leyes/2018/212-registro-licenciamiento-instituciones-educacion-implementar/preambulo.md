@@ -7,7 +7,8 @@ Ley Núm. 212 de 12 de agosto de 2018, según enmendada
 {Ir a Tabla de Contenido}
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 119 de 1 de agosto de 2019)
+Ley Núm. 119 de 1 de agosto de 2019
+Ley Núm. 88 de 28 de mayo de 2024)
 
 Para implementar el Plan de Reorganización del Consejo de Educación de 2018; dar
 cumplimiento a lo dispuesto en el Artículo 2.05 de la Ley 122-2017, conocida como “Ley
@@ -43,8 +44,8 @@ hostigamiento e intimidación o “bullying” del Gobierno de Puerto Rico”; e
 Artículos 8 y 15 de la Ley 199-2015, conocida como “Ley para la Atención de los
 Estudiantes con Diabetes Tipo 1 y Tipo 2 en las Instituciones Escolares Públicas y Privadas
 de Puerto Rico”; a los fines de transferir a la nueva “Junta de Instituciones Postsecundarias”
-adscrita al Departamento de Estado funciones del Consejo de Educación para lograr un
 
+adscrita al Departamento de Estado funciones del Consejo de Educación para lograr un
 gobierno más eficiente; atemperar los estatutos vigentes a la nueva estructura
 gubernamental; crear el Fondo Permanente de Ayudas Económicas y Becas a Estudiantes
 Postsecundarios; y para otros fines relacionados.
