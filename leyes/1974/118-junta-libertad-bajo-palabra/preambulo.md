@@ -33,7 +33,8 @@ Ley Núm. 132 de 6 de Agosto de 2014
 Ley Núm. 59 de 1 de Agosto de 2017
 
 Ley Núm. 30 de 7 de Junio de 2022
-Ley Núm. 85 de 11 de Octubre de 2022)
+Ley Núm. 85 de 11 de Octubre de 2022
+Ley Núm. 85 de 28 de Mayo de 2024)
 
 Para reestructurar el sistema de libertad bajo palabra, abolir la Junta de Libertad Bajo Palabra
 creada por la Ley Núm. 59 de 19 de Junio de 1965, según enmendada, y derogar dicha ley;
