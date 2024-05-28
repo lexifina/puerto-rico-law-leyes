@@ -6,7 +6,8 @@ Cinematográficas”
 Ley Núm. 133 de 14 de junio de 1980, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 52 de 9 de junio de 1996)
+Ley Núm. 52 de 9 de junio de 1996
+Ley Núm. 84 de 28 de mayo de 2024)
 
 Para proscribir ciertos actos o prácticas injustas o engañosas en el negocio de distribución y
 exhibición de películas cinematográficas en Puerto Rico, promoviendo así la justa y libre
@@ -18,8 +19,8 @@ EXPOSICION DE MOTIVOS
 
 El negocio de distribución y exhibición de películas cinematográficas tiene un gran
 impacto en nuestra Isla, pues la mayor parte de nuestros ciudadanos lo conceptúan como el método
-de entretenimiento por excelencia. El ingreso económico por persona en Puerto Rico ha
-aumentado dramáticamente, permitiendo que se canalice una mayor cantidad de recursos hacia el
+de entretenimiento por excelencia. El ingreso económico por persona en Puerto Rico ha aumentado
+dramáticamente, permitiendo que se canalice una mayor cantidad de recursos hacia el
 entretenimiento de la familia. En la actualidad más y más personas acuden a nuestras salas de
 exhibición de películas cinematográficas, haciendo de este negocio uno sumamente lucrativo.
 
@@ -45,8 +46,8 @@ condición de libre y justa competencia en nuestra economía y con el fin especi
 los exhibidores de películas estén en igualdad de condiciones para examinar y evaluar el producto
 que se le ofrece y para contratar su exhibición en forma tal que se evite el uso del poder económico
 en forma anticompetitiva e irrazonable, la Cámara de Representantes acordó convertir en ley el
-Reglamento sobre Competencia Justa Núm. VI, aplicable al negocio de Exhibición y Distribución
 
+Reglamento sobre Competencia Justa Núm. VI, aplicable al negocio de Exhibición y Distribución
 de Películas Cinematográficas del Departamento de Justicia, Oficina de Asuntos Monopolísticos.
 Dicho Reglamento fue adoptado y promulgado de conformidad con la autoridad conferida a la
 Junta Especial sobre Prácticas Injustas de Comercio y a la Oficina de Asuntos Monopolísticos del
