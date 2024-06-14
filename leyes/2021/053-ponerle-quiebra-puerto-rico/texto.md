@@ -2,10 +2,10 @@
 
 “Ley para Ponerle Fin a la Quiebra de Puerto Rico”
 
-Ley Núm. 53 de 26 de octubre de 2021
+Ley Núm. 53 de 26 de octubre de 2021, según enmendada
 
-(PC 1003)
-(Segunda Conferencia)
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 92 de 14 de junio de 2024)
 
 {Ir a Tabla de Contenido)
 
@@ -40,7 +40,7 @@ PROMESA; cumplir con las disposiciones de la referida ley federal respecto a las
 condiciones mínimas necesarias para la culminación de la Junta de Supervisión y
 Administración Financiera; y para otros fines relacionados.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -90,7 +90,7 @@ de cinco (5) años desde el Año Fiscal 2023 al año fiscal 2027. Esta meta tien
 propósito de conservar la capacidad de la UPR para llevar a cabo su vital misión
 educativa y de asegurar los recursos necesarios para garantizar la acreditación de todos
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 sus programas y lograr un acceso justo para aquellos estudiantes que tengan
 necesidades económicas, y a la misma vez promover eficiencias.
@@ -137,7 +137,7 @@ o gastos excesivos.
 De ser ratificado por el Gobierno y los acreedores, y posteriormente confirmado por el Tribunal
 de Título III, el Plan representaría el último peldaño en el proceso de reestructuración de la deuda
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 de Puerto Rico. Este Plan incorpora los acuerdos alcanzados con las diversas clases de acreedores
 de obligaciones del Gobierno Central. Estas clases incluyen a los bonistas de obligaciones
@@ -190,7 +190,7 @@ para los municipios, y por separado para la Universidad de Puerto Rico.
 Los municipios son el ente gubernamental más cercano a nuestra población. La crisis y los
 planes fiscales han impactado a nuestros ayuntamientos. En la medida en que el Plan logre recortes
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 a la deuda estatal, una porción de estas economías estarán disponibles para medidas de recolección
 y disposición de residuos, desperdicios y para implementar programas de reciclaje en los
@@ -210,12 +210,12 @@ Decrétase por la Asamblea Legislativa de Puerto Rico:
 
 CAPÍTULO 1. — DISPOSICIONES GENERALES.
 
-ARTÍCULO 101. — TÍTULO.
+ARTÍCULO 101. — TÍTULO. (13 L.P.R.A. § 73)
 
 Esta Ley se conocerá y podrá ser citada como la “Ley para Ponerle Fin a la Quiebra de Puerto
 Rico”.
 
-ARTÍCULO 102. — DEFINICIONES.
+ARTÍCULO 102. — DEFINICIONES. (13 L.P.R.A. § 73a)
 
 (a) 5.5% del IVU: significa los ingresos y recaudos presentes y futuros generados por la
 
@@ -251,7 +251,7 @@ la Ley Núm. 56 de 19 de junio de 1958, según enmendada, o su ley sucesora.
 
 creada en virtud de la Ley Núm. 44 de 21 de junio de 1988, según enmendada, o su ley sucesora.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 (g) AMA: significa la Autoridad Metropolitana de Autobuses de Puerto Rico, creada en
 
@@ -337,7 +337,7 @@ incluyen los honorarios y gastos administrativos previos y posteriores al cierre
 
 relación a los Acuerdos Complementarios.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 (p) Entidad Gubernamental: significa cualquier agencia, departamento, oficina,
 
@@ -427,7 +427,7 @@ de Puerto Rico (o utilizado para cualquier otro propósito establecido por ley),
 
 Doscientos Cuarenta Mil Dólares ($3,240,000.00) por año fiscal.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 (bb) Ley: significa esta “Ley para Ponerle Fin a la Quiebra de Puerto Rico”.
 
@@ -515,7 +515,7 @@ Empleados del Gobierno, el Sistema de Retiro de Maestros de Puerto Rico y el Sis
 
 de la Judicatura del Estado Libre Asociado de Puerto Rico.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 (nn) SRE: significa el Sistema de Retiro de Empleados del Gobierno del Estado Libre
 
@@ -548,7 +548,7 @@ sea el caso.
 según se define en el Plan.
 
 ARTÍCULO 103. — AUTORIZACIÓN DE ACCIONES POR LAS ENTIDADES
-GUBERNAMENTALES.
+GUBERNAMENTALES. (13 L.P.R.A. § 73b)
 
 No obstante cualquier disposición, prohibición o restricción establecida en cualquier ley,
 orden, regla o reglamento del Estado Libre Asociado, cada entidad gubernamental requerida a
@@ -577,7 +577,7 @@ respectivamente; (b) proveer para la cancelación y extinción de las Reclamacio
 conforme a y de acuerdo con los términos del Plan o de una Modificación Elegible, según
 aplicable; (c) autorizar el pago de los Costos de Financiamiento de conformidad con los términos
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 del Plan; (d) aprobar la forma del Contrato de los Bonos de Obligación General, del Contrato de
 IVC, y de los otros Acuerdos Complementarios y otorgar el Contrato de los Bonos de Obligación
@@ -608,7 +608,7 @@ Representante deberán solicitar la autorización de la Asamblea Legislativa par
 posterior que sea distinta a la aquí permitida.
 
 ARTÍCULO 104. — PROTECCIÓN DE LAS PENSIONES DE LOS RETIRADOS DEL
-GOBIERNO DEL ESTADO LIBRE ASOCIADO.
+GOBIERNO DEL ESTADO LIBRE ASOCIADO. (13 L.P.R.A. § 73c)
 
 El Gobierno del Estado Libre Asociado, por la presente, declara que es la política pública de
 la más alta prioridad proteger las pensiones acumuladas de sus servidores públicos, que son uno
@@ -620,29 +620,36 @@ los Bonos de Obligación General y los IVCs, sujeto a que la JSAF radique para s
 por el Tribunal del Título III un Plan enmendado que elimine la Modificación del Beneficio
 Mensual (“Monthly Benefit Modification,” según se define en el Plan).
 
-ARTÍCULO 105. — FINANCIAMIENTO DE LA UNIVERSIDAD DE PUERTO RICO.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+ARTÍCULO 105. — FINANCIAMIENTO DE LA UNIVERSIDAD DE PUERTO RICO. (13
+L.P.R.A. § 73d)
 
 Con el propósito de adelantar el objetivo del Gobierno del Estado Libre Asociado de Puerto
 Rico de conservar la capacidad de la Universidad de Puerto Rico de llevar a cabo su vital misión
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 educativa y asegurar los recursos necesarios para garantizar la acreditación de todos sus programas
 y lograr un acceso justo para aquellos estudiantes que tengan necesidades económicas, los
 presupuestos que se le sometan a la Junta incluirán una asignación de fondos para la Universidad
-de Puerto Rico por un total de $500 millones en cada uno de los cinco años fiscales 2023 al 2027,
-disponiéndose que las asignaciones adicionales por encima de las cantidades asignadas en el plan
-fiscal del Estado Libre Asociado certificado en abril del 2021 se utilizarán para el mejoramiento
-de la experiencia y el ambiente estudiantil.
+de Puerto Rico por un total de $500 millones en cada uno de los cinco años fiscales 2023 al 2027
+para uso irrestricto en la operación diaria de la institución. Los fondos que administre la
+Universidad de Puerto Rico asignados mediante resoluciones conjuntas a entidades o servicios, no
+serán parte del presupuesto base de $500 millones para la operación diaria de la Universidad. Las
+asignaciones adicionales por encima de las cantidades asignadas en el plan fiscal del Estado Libre
+Asociado certificado en abril del 2021 se utilizarán para el mejoramiento de la experiencia y el
+ambiente estudiantil.
 
-ARTÍCULO 106. — FONDOS PARA ESTUDIO SOBRE SEGURO DE SALUD.
+[Enmiendas: Ley 92-2024]
+
+ARTÍCULO 106. — FONDOS PARA ESTUDIO SOBRE SEGURO DE SALUD. (13
+L.P.R.A. § 73e)
 
 El Departamento de Salud del Estado Libre Asociado de Puerto Rico realizará un estudio sobre
 la viabilidad de proveer o facilitar acceso a cubierta de seguro médico a aproximadamente 225,000
 ciudadanos que hoy carecen de planes médicos. Se le asigna un millón de dólares al Departamento
 de Salud para dicho estudio.
 
-ARTÍCULO 107. — DECLARACIÓN DE INTENCIÓN Y POLÍTICA PÚBLICA.
+ARTÍCULO 107. — DECLARACIÓN DE INTENCIÓN Y POLÍTICA PÚBLICA. (13
+L.P.R.A. § 73f)
 
 Por virtud de esta Ley, el Estado Libre Asociado de Puerto Rico apoya el Plan y la política
 pública que se expone en esta Ley, sujeto al mandato de PROMESA de reestablecer la
@@ -658,6 +665,9 @@ próximamente – pretende crear un fondo permanente que tenga la encomienda de 
 pobreza y la desigualdad social; otorgándole prioridad en sus asignaciones a la atención de las
 necesidades de las comunidades marginadas, el programa de educación especial, los grupos
 poblacionales más vulnerables, combatir la deserción escolar, establecer un plan integrado para
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 las personas sin hogar e incrementar, de forma gradual, las asignaciones para las entidades sin
 fines de lucro, de autogestión comunitaria y de base de fe, para ofrecer servicios directos.
 (d) Endosar la creación del Fondo de Inversión Estratégico para el Desarrollo Económico que
@@ -670,9 +680,6 @@ cooperativista de ahorro y crédito.
 iniciativa tiene el objetivo de diseñar la legislación que sea necesaria para asegurarnos que, una
 vez concluya el proceso de reestructuración de la deuda pública, el Gobierno de Puerto Rico no
 vuelva a endeudarse sin tener los recursos económicos para cumplir sus obligaciones del pago; ni
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 vuelvan a repetirse las prácticas indebidas de aprobar presupuestos desbalanceados, con estimados
 de ingresos irreales o gastos excesivos.
 
@@ -681,7 +688,8 @@ significativamente inconsistente con el Plan Fiscal.
 
 CAPÍTULO 2 — LOS BONOS DE OBLIGACIÓN GENERAL
 
-ARTÍCULO 201. — EMISIÓN DE LOS BONOS DE OBLIGACIÓN GENERAL.
+ARTÍCULO 201. — EMISIÓN DE LOS BONOS DE OBLIGACIÓN GENERAL. (13
+L.P.R.A. § 74)
 
 (a) A partir y luego de la Fecha de Efectividad, el Representante del Gobernador, estará autorizado
 para aprobar la oferta, venta y emisión de los Bonos de Obligación General, de tiempo en tiempo,
@@ -703,6 +711,9 @@ aprobados por la Orden de Confirmación, el Representante del Gobernador, como r
 del Estado Libre Asociado, determinará la forma de los Bonos de Obligación General y la manera
 de emitir los Bonos de Obligación General, y establecerá la denominación o denominaciones de
 los Bonos de Obligación General y el lugar o los lugares de pago de los mismos y sus otros
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 términos, todo de conformidad y consistente con el Plan. A discreción del Representante del
 Gobernador, los Bonos de Obligación General podrán ser emitidos en una o más series separadas.
 (c) Los Bonos de Obligación General serán obligaciones legales, válidas y vinculantes del Estado
@@ -715,9 +726,6 @@ Bonos de Obligación General, dicha firma o facsímil de la firma será, no obst
 suficiente, y se considerará para todos los propósitos como si dicho oficial hubiese permanecido
 en su cargo hasta dicha entrega. Además, cualquier Bono de Obligación General podrá contener
 la firma o facsímil de la firma de aquellas personas que, al momento de la emisión de dicho bono,
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 sean los oficiales autorizados a firmarlo, pero que, en la fecha del Bono de Obligación General, no
 ocupaban su puesto.
 (e) Los Bonos de Obligación General emitidos de conformidad con las disposiciones de esta Ley
@@ -727,7 +735,7 @@ cupón o en forma registrada, o ambos, según se establezca en el Contrato de Bo
 General.
 
 ARTÍCULO 202. — COMPROMISO DE LA BUENA FE, EL CRÉDITO Y EL PODER DE
-IMPONER CONTRIBUCIONES.
+IMPONER CONTRIBUCIONES. (13 L.P.R.A. § 74a)
 
 La buena fe, el crédito y el poder de imponer contribuciones del Estado Libre Asociado quedan
 por la presente irrevocablemente comprometidos para el pago puntual del principal e interés de los
@@ -746,8 +754,10 @@ General, y deberá establecerse en dichos Bonos de Obligación General que la bu
 y el poder de imponer contribuciones del Estado Libre Asociado de Puerto Rico están
 comprometidos para el pago de los mismos.
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 ARTÍCULO 203. — FONDO DEL SERVICIO DE LA DEUDA; GRAVAMEN
-ESTATUTARIO.
+ESTATUTARIO. (13 L.P.R.A. § 74b)
 
 (a) Se autoriza al Representante del Gobernador a establecer el Fondo de Servicio de la Deuda con
 el Fiduciario de los Bonos de Obligación General para el pago de los Bonos de Obligación General.
@@ -762,9 +772,6 @@ invertirse por el Fiduciario de los Bonos de Obligación General de conformidad 
 disposiciones del Contrato de Bonos de Obligación General.
 (b) A partir de su emisión, los Bonos de Obligación General estarán garantizados automáticamente
 por un gravamen estatutario de primer rango sobre los fondos depositados en el Fondo de Servicio
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 de la Deuda, incluyendo cualquier ingreso o recaudos generados de dichos fondos. Dicho
 gravamen estatutario de primer rango se creará, surtirá efecto y se perfeccionará automáticamente,
 y será válido y vinculante a partir y luego de la Fecha de Efectividad, sin que sea necesario acto o
@@ -776,7 +783,7 @@ vinculante y ejecutable, y estará perfeccionado contra todas las Personas que t
 de cualquier tipo de daños, contractuales, o de cualquier otro tipo contra el Estado Libre Asociado
 o sus activos independientemente de si dichas Personas fueron notificadas sobre dicho gravamen.
 
-ARTÍCULO 204. — EXENCIÓN DEL PAGO DE CONTRIBUCIONES.
+ARTÍCULO 204. — EXENCIÓN DEL PAGO DE CONTRIBUCIONES. (13 L.P.R.A. § 74c)
 
 Los Bonos de Obligación General, incluyendo, pero sin limitarse a, cualesquiera pagos o
 ingresos con relación a los Bonos de Obligación General y la transferencia de los Bonos de
@@ -788,11 +795,14 @@ Obligación General no tendrán que rendir planillas o cualquier otro reporte de
 requisito similar con relación al Estado Libre Asociado o cualquier Entidad Gubernamental por
 razón de tener, ser dueño de o transferir Bonos de Obligación General.
 
-ARTÍCULO 205. — CONVENIOS DEL ESTADO LIBRE ASOCIADO.
+ARTÍCULO 205. — CONVENIOS DEL ESTADO LIBRE ASOCIADO. (13 L.P.R.A. § 74d)
 
 El Estado Libre Asociado de Puerto Rico, con la intención de quedar contractualmente
 obligado, por la presente acuerda y pacta para el beneficio de todos los tenedores iniciales y
 subsiguientes de los Bonos de Obligación General que, hasta que todas las obligaciones
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 relacionadas a dichos bonos hayan sido completamente satisfechas, de conformidad con sus
 términos, el Estado Libre Asociado de Puerto Rico se obliga a lo siguiente:
 (a) no llevar a cabo ninguna acción que (1) impida el depósito mensual de los fondos en el Fondo
@@ -809,9 +819,6 @@ en que aplique; y
 (c) causará que cualquier Plan Fiscal del Estado Libre Asociado de Puerto Rico presentado a la
 Junta de Supervisión y Administración Financiera para Puerto Rico bajo PROMESA luego de la
 Fecha de Efectividad incluya disposiciones para el pago en cada año fiscal del principal e intereses
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 sobre los Bonos de Obligación General de conformidad con los términos del Contrato de Bonos
 de Obligación General; y
 (d) en la medida necesaria para cumplir con sus obligaciones de pagar los Bonos de Obligación
@@ -832,11 +839,14 @@ establecido anteriormente.
 
 CAPÍTULO 3 — LOS INSTRUMENTOS DE VALOR CONTINGENTE
 
-ARTÍCULO 301. — EMISIÓN DE LOS IVCS.
+ARTÍCULO 301. — EMISIÓN DE LOS IVCS. (13 L.P.R.A. § 75)
 
 (a) A partir y luego de la Fecha de Efectividad, el Representante del Gobernador estará autorizado
 para aprobar la oferta, venta y emisión, conforme a los términos del Contrato de IVC, la Orden de
 Confirmación, el Plan y los Acuerdos Complementarios, de IVCs en dos subseries – los IVCs de
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 Obligación General y los IVCs “Clawback” – hasta una cantidad agregada de $3,500,000,000 y
 $5,239,002,764, respectivamente. Cada serie de los IVCs podrá incluir una o más subseries.
 (b) Los IVCs tendrán fecha y vencerán en el tiempo o tiempos que determine el Representante del
@@ -855,9 +865,6 @@ Acuerdos Complementarios, disponiéndose que, de conformidad con el Contrato de 
 
 (1) no se hará pago alguno a los tenedores de los IVCs (a menos que sean tenedores de la
 Subserie de Reclamaciones del Arbitrio al Ron bajo las circunstancias establecidas en el
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 inciso (2) a continuación) en un año fiscal a menos que durante el año fiscal anterior ocurra
 una Condición de Rendimiento Superior del IVU;
 (2) no se hará pago alguno en un año fiscal a los tenedores de la Subserie de Reclamaciones
@@ -884,6 +891,9 @@ no hayan estado ocupando sus puestos.
 Puerto Rico para todos los propósitos y se considerarán instrumentos negociables bajo las leyes de
 Puerto Rico.
 (f) Los IVCs autorizados por esta Ley se emitirán de forma registrada.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 (g) Solamente para propósitos de calcular el servicio anual máximo de la deuda pública del Estado
 Libre Asociado de Puerto Rico conforme al Artículo VI, Sección 2 de la Constitución del Estado
 Libre Asociado, se asumirá que el servicio de la deuda pagadero bajo los IVCs en cualquier año
@@ -894,7 +904,7 @@ menoscabarán bajo concepto alguno las obligaciones y reservas creadas por la Co
 Fondo de Interés Apremiante (COFINA).
 
 ARTÍCULO 302. — COMPROMISO DE LA BUENA FE, EL CRÉDITO Y EL PODER DE
-IMPONER CONTRIBUCIONES.
+IMPONER CONTRIBUCIONES. (13 L.P.R.A. § 75a)
 
 La buena fe, el crédito y el poder de imponer contribuciones del Estado Libre Asociado de
 Puerto Rico quedan por la presente irrevocablemente comprometidos para el pago puntual de los
@@ -902,9 +912,6 @@ IVCs emitidos bajo las disposiciones de esta Ley según y cuándo venzan de conf
 términos del Contrato de IVC. El Secretario de Hacienda queda por la presente autorizado y
 dirigido a pagar los IVCs según venzan o al momento de ser redimidos de conformidad con el
 Contrato de IVC, de los recursos disponibles del Estado Libre Asociado de Puerto Rico en el año
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 fiscal en que dicho pago sea requerido, y las disposiciones de esta Ley relacionadas al pago de los
 IVCs se considerarán una obligación continua del Secretario de Hacienda para hacer los pagos en
 el año fiscal en que dicho pago sea requerido, aun si no se han hecho asignaciones específicas para
@@ -914,7 +921,7 @@ Rico con relación a los IVCs, y se establecerá en dichos IVCs que la buena fe,
 de imponer contribuciones del Estado Libre Asociado de Puerto Rico están comprometidos para
 el pago de los mismos.
 
-ARTÍCULO 303. — EXENCIÓN DEL PAGO DE CONTRIBUCIONES.
+ARTÍCULO 303. — EXENCIÓN DEL PAGO DE CONTRIBUCIONES. (13 L.P.R.A. § 75b)
 
 Los IVCs, incluyendo, pero sin limitarse a, cualesquiera pagos o ingresos con relación a los
 IVCs y la transferencia de los IVCs, estarán, en todos momentos, totalmente exentos de todo tipo
@@ -930,11 +937,14 @@ cargos cobrados por el Estado Libre Asociado de Puerto Rico o por cualquier Enti
 Gubernamental, y de cualesquiera y todas las retenciones relacionadas). Los tenedores y
 beneficiarios de los IVCs y/o de un interés en el fideicomiso que sea dueño de los IVCs no tendrán
 que rendir planillas o cualquier otro reporte de contribuciones o requisito similar con relación al
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 Estado Libre Asociado de Puerto Rico o cualquier Entidad Gubernamental por razón de tener, ser
 dueño de o transferir IVCs.
 
 ARTÍCULO 304. — CONVENIOS DEL ESTADO LIBRE ASOCIADO DE PUERTO
-RICO.
+RICO. (13 L.P.R.A. § 75c)
 
 El Estado Libre Asociado de Puerto Rico, con la intención de quedar contractualmente
 obligado, por la presente acuerda y pacta para el beneficio de todos los tenedores iniciales y
@@ -950,9 +960,6 @@ de cualesquiera acuerdos con los tenedores de los IVCs;
 (iii) limite la habilidad de los tenedores de los IVCs de monitorear el rendimiento
 del IVU Medido y de los Ingresos del Arbitrio al Ron del Estado Libre Asociado
 de Puerto Rico disponibles para el pago de los IVCs (de conformidad con el Plan y
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 según establecido en el Contrato de IVC); disponiéndose, sin embargo, que lo
 anterior no impedirá que el Estado Libre Asociado de Puerto Rico pueda ejercer su
 poder, mediante un cambio en la ley, de eliminar el IVU Medido, o reemplazar el
@@ -964,6 +971,7 @@ Rico divulgará a tiempo la información que pueda ser requerida bajo el Contrat
 IVC con relación al IVU Medido, los recaudos del impuesto sobre ventas y uso, y
 cualesquiera ajustes a los umbrales base del 5.5% del IVU realizados de
 conformidad con el Contrato de IVC;
+
 (b) causará que cualquier Plan Fiscal del Estado Libre Asociado de Puerto Rico presentado
 a la Junta de Supervisión y Administración Financiera para Puerto Rico bajo PROMESA
 luego de la Fecha de Efectividad, mientras dicha entidad esté presente y en funciones en
@@ -973,9 +981,11 @@ medida en que la Condición de Rendimiento Superior del IVU o la Condición de
 Rendimiento Superior del Arbitrio al Ron, según sean aplicables, ocurran durante el año
 fiscal anterior.
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 CAPÍTULO 4 — MUNICIPIOS
 
-ARTÍCULO 401. — FONDO EXTRAORDINARIO.
+ARTÍCULO 401. — FONDO EXTRAORDINARIO. (13 L.P.R.A. § 76)
 
 Se crea el “Fondo Extraordinario para Atender el Recogido y Disposición de Residuos,
 Desperdicios y para Implementar Programas de Reciclaje en los Municipios”, en adelante el
@@ -984,7 +994,7 @@ dispuesto en el Artículo 7.015 de la Ley 107-2020, según enmendada, pero en un
 de otros ingresos de dicho fondo, y que se utilizará para los propósitos específicos dispuestos en
 esta Ley.
 
-ARTÍCULO 402. — DECLARACIÓN DE POLÍTICA PÚBLICA.
+ARTÍCULO 402. — DECLARACIÓN DE POLÍTICA PÚBLICA. (13 L.P.R.A. § 76a)
 
 El Gobierno de Puerto Rico por la presente declara que es la política pública del Estado Libre
 Asociado de Puerto Rico el garantizar a su población el recogido y disposición eficiente de la
@@ -993,10 +1003,8 @@ para atender estos residuos, por lo que en la medida que el Plan de Ajuste de la
 reducciones en el monto de la deuda garantizada una porción de estas economías que se generarán
 deberán hacerse accesibles a los municipios para que puedan brindar estos servicios.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 ARTÍCULO 403. — REMISIÓN DE AHORROS EN EL PAGO DE DEUDA AL FONDO
-EXTRAORDINARIO.
+EXTRAORDINARIO. (13 L.P.R.A. § 76b)
 
 El Fondo Extraordinario establecido en el Artículo 401 de esta Ley se nutrirá de una asignación
 anual del Fondo General, la cual será equivalente en cada año fiscal al 42% de la cantidad cobrada
@@ -1006,7 +1014,7 @@ recibidos durante el año fiscal anterior exceden la cantidad proyectada para el
 en el plan fiscal del Gobierno de Puerto Rico certificado por la Junta de Supervisión y
 Administración Financiera para Puerto Rico en abril de 2021.
 
-ARTÍCULO 404. — PROPÓSITOS DEL FONDO EXTRAORDINARIO.
+ARTÍCULO 404. — PROPÓSITOS DEL FONDO EXTRAORDINARIO. (13 L.P.R.A. § 76c)
 
 Los municipios solo podrán acceder a los recursos económicos del Fondo Extraordinario aquí
 dispuesto, exclusiva y específicamente, para los propósitos descritos a continuación:
@@ -1016,7 +1024,10 @@ dispuesto, exclusiva y específicamente, para los propósitos descritos a contin
 (c) recogido y disposición de escombros;
 (d) implementación, recogido y disposición de reciclaje.
 
-ARTÍCULO 405. — FÓRMULA DE DISTRIBUCIÓN ENTRE MUNICIPIOS.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+ARTÍCULO 405. — FÓRMULA DE DISTRIBUCIÓN ENTRE MUNICIPIOS. (13 L.P.R.A.
+§ 76d)
 
 A fin de lograr una justa distribución de los recursos del Fondo Extraordinario, se utilizará los
 siguientes criterios para determinar las cantidades a las que pueden tener acceso los municipios:
@@ -1039,362 +1050,53 @@ metodología deberá beneficiar aquellos municipios que reciben el menor ingreso
 sobre la propiedad u otras fuentes, así como a los municipios con el mayor número de dependientes
 del Programa de Asistencia Nutricional y de mayor densidad poblacional.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 CAPÍTULO 5 — ENMIENDA Y DEROGACIÓN DE CIERTAS LEYES PARA ALLEGAR
 FONDOS AL FONDO GENERAL Y GARANTIZAR QUE TODA LEGISLACIÓN CUMPLA
 
 CON LA DISPONIBILIDAD DE FONDOS ESTABLECIDOS EN EL PLAN FISCAL.
 
-ARTÍCULO 501. — SE ENMIENDA EL INCISO (A) DEL ARTÍCULO 3 DE LA LEY NÚM.
-147 DE 18 DE JUNIO DE 1980, SEGÚN ENMENDADA, PARA QUE LEA COMO SIGUE:
+ARTÍCULO 501. — Omitido. [ENMIENDA EL INCISO (A) DEL ARTÍCULO 3 DE LA LEY
+NÚM. 147 DE 18 DE JUNIO DE 1980, SEGÚN ENMENDADA]
 
-“Artículo 3. — Facultades y Deberes de la Oficina de Gerencia y Presupuesto.
+ARTÍCULO 502. — Omitido. [ENMIENDA EL ARTÍCULO 3 DE LA LEY 44 DE 21 DE
+JUNIO DE 1988, SEGÚN ENMENDADA, CONOCIDA COMO LA LEY DE LA AUTORIDAD
+PARA EL FINANCIAMIENTO DE LA INFRAESTRUCTURA DE PUERTO RICO]
 
-(a) La Oficina de Gerencia y Presupuesto bajo las reglas, reglamentos, instrucciones y
-órdenes que el Gobernador prescribiere, asesorará al Primer Ejecutivo, a la Asamblea
-Legislativa y a los organismos gubernamentales en los asuntos de índole presupuestarios,
-programáticos y de gerencia administrativa, así como en asuntos de naturaleza fiscal
-relativos a sus funciones; llevará a cabo las funciones necesarias que permitan al
-Gobernador someter a la Asamblea Legislativa la propuesta del Presupuesto General del
-Gobierno, de conformidad con el Artículo 4 de esta Ley, incluyendo las Corporaciones
-Públicas. A su vez, velará por que la ejecución y administración del presupuesto por parte
-de los organismos públicos se conduzcan de acuerdo con las leyes y resoluciones de
-asignaciones, con las más sanas y adecuadas normas de administración fiscal y gerencial,
-y en armonía con lo dispuesto por el Plan de Crecimiento Económico y Fiscal aprobado de
-conformidad con la Ley de Responsabilidad Fiscal y de Revitalización Económica de
-Puerto Rico (el “Plan Fiscal y de Crecimiento Económico”) y con los propósitos
-programáticos para los cuales se asignan o proveen los fondos públicos. Evaluará los
-programas y actividades de los organismos públicos en términos de economía, eficiencia y
-efectividad y le someterá al Gobernador informes con recomendaciones para la
-implantación de las mismas. Además, preparará y mantendrá el control de todos aquellos
-documentos fiscales y presupuestarios que sean necesarios para la administración del
-presupuesto y efectuará los cambios, enmiendas o ajustes que se ameriten, sujeto a las
-disposiciones legales y normas establecidas por la Asamblea Legislativa, y el Gobernador.
-A estos fines, y con el propósito de que la Asamblea Legislativa pueda analizar que las
-medidas legislativas cumplen con el Plan Fiscal Certificado, la Oficina de Gerencia y
-Presupuesto tendrá el deber ministerial de proveer y enviar una certificación oficial que
-valide la disponibilidad de fondos respecto a las medidas legislativas que le sean solicitadas
-por las comisiones legislativas en un plazo de cinco (5) días laborables contados a partir
-desde que se le son requeridas. Presentará junto al Secretario de Hacienda un informe
-detallado con respecto a las proyecciones de ingresos y gastos del año fiscal siguiente y
-correspondiente al Presupuesto General propuesto ante la Asamblea Legislativa en un
-término que no excederá cinco (5) días calendario luego de la presentación de la propuesta
-de Presupuesto General del Gobierno del Estado Libre Asociado de Puerto Rico por parte
-del Gobernador. Se mantendrá atento a las nuevas corrientes y tendencias en el ámbito
-presupuestario y gerencial de la administración pública para evaluar y adaptar aquellas
-técnicas, métodos y enfoques que apliquen al campo administrativo local, tanto en la
-formulación y ejecución del presupuesto como en la evaluación de programas, el análisis
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-gerencial y la auditoría operacional y administrativa. Además, deberá proponer aquella
-legislación que se considere necesaria y conveniente para incorporar dichos enfoques y
-tendencias a nuestro proceso presupuestario y administrativo.
-(b) …”
-
-ARTÍCULO 502. — SE ENMIENDA EL ARTÍCULO 3 DE LA LEY 44 DE 21 DE JUNIO DE
-1988, SEGÚN ENMENDADA, CONOCIDA COMO LA LEY DE LA AUTORIDAD PARA EL
-FINANCIAMIENTO DE LA INFRAESTRUCTURA DE PUERTO RICO, PARA QUE LEA
-COMO SIGUE:
-
-“Artículo 3. — Definiciones
-
-Las siguientes palabras y términos, cuando sean usados o se haga referencia a los
-mismos en esta Ley, tendrán los significados que se indican a continuación, a no ser que
-del contexto se entienda claramente otra cosa:
-(a) …
-…
-(j) Fondo de Desarrollo — Significará el Fondo de Desarrollo de Infraestructura creado
-bajo el Artículo 25 de esta Ley, conforme a lo dispuesto en la Ley Núm. 54 de 4 de agosto
-de 1997 (27 L.P.R.A. § 431 et seq.)
-(k) …
-…
-(r) Cuenta del Corpus — Significará la Cuenta del Corpus del Fondo de Desarrollo según
-se establece en el inciso (a) del Artículo 25 de esta Ley. Los rendimientos de capital que
-genere esta cuenta deberán utilizarse según se establece en el Artículo 25 de esta Ley.
-(s) Cuentas adicionales — Significará cuentas creadas dentro del Fondo de Desarrollo,
-además de la Cuenta del Corpus, que sean necesarias para llevar a cabo los propósitos de
-esta Ley, según se establece en el inciso (a) del Artículo 25 de esta Ley.”
-
-ARTÍCULO 503. — SE ENMIENDA EL INCISO (M) DEL ARTÍCULO 7 DE LA LEY 44 DE
-21 DE JUNIO DE 1988, SEGÚN ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 7. – Poderes Generales.
-
-La Autoridad tendrá todos los poderes necesarios y convenientes para llevar a cabo y
-efectuar los propósitos y disposiciones de esta Ley, incluyendo, pero sin que se entienda
-como limitación, lo siguiente:
-(a) …
-…
-(m) Hipotecar o pignorar cualquier propiedad para el pago del principal de y los intereses
-sobre cualesquiera bonos emitidos por la Autoridad o bonos emitidos por una entidad
-beneficiada, y pignorar la totalidad o parte de los ingresos que la Autoridad recibiese.
-(n) …
-…”
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+ARTÍCULO 503. — Omitido. [ENMIENDA EL INCISO (M) DEL ARTÍCULO 7 DE LA LEY
+44 DE 21 DE JUNIO DE 1988, SEGÚN ENMENDADA]
 
 ARTÍCULO 504. — SE DEROGAN LOS ARTÍCULOS 25 Y 34 DE LA LEY 44 DE 21 DE
 JUNIO DE 1988, SEGÚN ENMENDADA, Y SE RENUMERAN LOS ARTÍCULOS 25-A y 35
 COMO LOS ARTÍCULOS 25 y 34, RESPECTIVAMENTE.
 
-ARTÍCULO 505. — SE ENMIENDA EL ARTÍCULO 23.01 DE LA LEY 22-2000, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
-“Artículo 23.01. — Procedimiento para el pago de derechos.
+ARTÍCULO 505. — Omitido. [ENMIENDA EL ARTÍCULO 23.01 DE LA LEY 22-2000,
+SEGÚN ENMENDADA]
 
-Todo dueño de un vehículo de motor, sujeto al pago de derechos anuales de permiso
-pagará en cualquier colecturía de rentas internas de cualquier municipio, en el lugar que
-designe el Secretario del Departamento de Hacienda, en las estaciones oficiales de
-inspección, bancos o en el lugar que designe el Secretario, los derechos que correspondan
-al vehículo para cada año, según se indican estos en la notificación que al efecto deberá
-enviarle el Secretario. Los derechos por este concepto se pagarán anticipadamente por todo
-el año excepto que cuando al momento de pagar los derechos resten menos de seis (6)
-meses para la próxima renovación, solo se requerirá el pago equivalente a los meses que
-resten por transcurrir en la fecha en que se devengan, contándose las fracciones de meses
-como un mes completo. Esta disposición aplicará a todos los vehículos de motor,
-independientemente de la cantidad que paguen por derecho de licencia por año. Al recibo
-de los derechos correspondientes, el colector expedirá el permiso para vehículo de motor
-que consistirá del formulario de notificación emitido por el Secretario, con las debidas
-anotaciones y firma del colector, indicativas de que se ha efectuado el pago de los derechos.
-Junto con el permiso, el colector entregará el correspondiente marbete o placas de número,
-según sea el caso. Solo se exhibirá un (1) marbete del vehículo de motor durante el año de
-vigencia del pago de derechos. Se autoriza al Secretario a que, previa consulta con el
-Secretario de Hacienda, adopte un Reglamento a los fines de conceder un descuento de
-hasta diez por ciento (10%) a aquellos conductores que opten por adquirir y pagar
-anticipadamente marbetes multianuales para sus vehículos. El dueño de la estación de
-inspección depositará en una cuenta especial para que el Departamento de Hacienda haga
-transferencias diarias de los marbetes expedidos. El Departamento de Hacienda aprobará
-un reglamento para estos fines, en el cual requerirá una fianza y seguros para garantizar
-que se reciban los recaudos de los marbetes vendidos. El cargo por servicio que cobre la
-estación de inspección, el banco o cualquier otro lugar que designe el Secretario de
-Hacienda no será mayor de cinco dólares ($5). En los casos referentes a derechos de
-exámenes, incluyendo licencias de aprendizaje, expedición de duplicado de licencias,
-renovación de licencias de conducir, traspaso de vehículos y todo otro cobro de derechos,
-se utilizarán comprobantes de pago, sellos de rentas internas o cualquier otro mecanismo
-de pago que establezca el Secretario de Hacienda. El importe de los derechos recaudados
-de acuerdo con los Artículos 23.01 y 23.02 de esta Ley ingresará en su totalidad en el Fondo
-General del Estado Libre Asociado de Puerto Rico.”
+ARTÍCULO 506. — Omitido. [DEROGA EL INCISO (E) Y SE RENUMERAN LOS
+ACTUALES INCISOS (F) Y (G) COMO LOS NUEVOS INCISOS (E) Y (F) DEL ARTÍCULO
+23.02 DE LA LEY 22-2000, SEGÚN ENMENDADA]
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+ARTÍCULO 507. — Omitido. [DEROGA EL INCISO (L) Y SE RENUMERAN LOS
+ACTUALES INCISOS (M), (N), (Ñ), (O), Y (P) COMO LOS NUEVOS INCISOS (L), (M), (N),
+(Ñ), Y (O), RESPECTIVAMENTE, DEL ARTÍCULO 1.03(B) DE LA LEY 351-2000, SEGÚN
+ENMENDADA]
 
-ARTÍCULO 506. — SE DEROGA EL INCISO (E) Y SE RENUMERAN LOS ACTUALES
-INCISOS (F) Y (G) COMO LOS NUEVOS INCISOS (E) Y (F) DEL ARTÍCULO 23.02 DE LA
-LEY 22-2000, SEGÚN ENMENDADA, PARA QUE LEA COMO SIGUE:
+ARTÍCULO 508. — Omitido. [ENMIENDA EL INCISO (H) DEL ARTÍCULO 2.02 DE LA
+LEY 351-2000, SEGÚN ENMENDADA]
 
-“Artículo 23.02. — Derechos a pagar.
+ARTÍCULO 509. — Omitido. [ENMIENDA EL ARTÍCULO 8 DE LA LEY 179-2002, SEGÚN
+ENMENDADA]
 
-(a)…
-…
-(d) …
-(e) …
-(f) …”
+ARTÍCULO 510. — Omitido. [SE ENMIENDA EL ARTÍCULO 31 DE LA LEY 272-2003,
+SEGÚN ENMENDADA]
 
-ARTÍCULO 507. — SE DEROGA EL INCISO (L) Y SE RENUMERAN LOS ACTUALES
-INCISOS (M), (N), (Ñ), (O), Y (P) COMO LOS NUEVOS INCISOS (L), (M), (N), (Ñ), Y (O),
-RESPECTIVAMENTE, DEL ARTÍCULO 1.03(B) DE LA LEY 351-2000, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
+ARTÍCULO 511. — Omitido. [AÑADE UN NUEVO ARTÍCULO 7A A LA LEY 103-2006,
+SEGÚN ENMENDADA]
 
-“Artículo 1.03(b). — Definiciones.
-
-Las siguientes palabras y términos, cuando sean usados o se haga referencia a los
-mismos en esta Ley, tendrán el significado indicado a continuación, a menos que del
-contexto surja otro significado:
-(a) …
-…
-(l) …
-(m) …
-(n) …
-(ñ) …
-(o) …”
-
-ARTÍCULO 508. — SE ENMIENDA EL INCISO (H) DEL ARTÍCULO 2.02 DE LA LEY 351-
-2000, SEGÚN ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 2.02 – Poderes Específicos de la Autoridad.
-
-La Autoridad tendrá las siguientes facultades y derechos:
-
-(a) …
-(h) Tomar préstamos con el propósito de financiar los costos del Centro, los proyectos de
-mejoramiento y proyectos en las parcelas privadas o el Distrito y cumplir con cualquiera
-de sus propósitos y poderes corporativos, a discreción de la Junta; hacer y emitir bonos
-negociables de la Autoridad; garantizar el pago de dichos bonos, o cualquier parte de los
-mismos, mediante la prenda, hipoteca, cesión o escritura de fideicomiso de propiedades de
-la Autoridad localizadas en o fuera del Distrito, cargos por beneficio, otros ingresos, rentas,
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-cuotas, recibos y cualquier interés en contratos, arrendamientos o subarrendamientos;
-entrar en cualesquiera acuerdos con los compradores o tenedores de dichos bonos o con
-otras personas con las cuales la Autoridad está obligada con relación a cualquier bono,
-emitido o por ser emitido, según la Autoridad considere aconsejable, los cuales constituirán
-contratos con dichos compradores o tenedores; obtener cualquier facilidad que aumente su
-capacidad para tomar dinero a préstamo o emitir deuda o que aumente su liquidez con
-relación a cualesquiera bonos en la forma en que la Autoridad determine ventajosa; y, en
-general, proveer garantías para el pago de los bonos y los derechos de los tenedores de
-estos.”
-(i)…
-…”
-
-ARTÍCULO 509. — SE ENMIENDA EL ARTÍCULO 8 DE LA LEY 179-2002, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 8. — Las agencias gubernamentales, los municipios, así como las entidades
-recipientes de asignaciones de fondos públicos los utilizarán para los fines establecidos en
-la resolución conjunta correspondiente y de ninguna manera, dispondrán de los mismos
-para otros propósitos o fines que no estén señalados de manera categórica y específica en
-la resolución conjunta aprobada.
-
-Cualquier cambio o modificación de los propósitos o fines establecidos en la resolución
-conjunta original, conllevará el inicio o repetición por la Asamblea Legislativa de todos los
-procedimientos.
-
-El cumplimiento con estas resoluciones conjuntas, asignando fondos públicos, se hará
-siguiendo las normas y procedimientos aplicables a los municipios y a las
-instrumentalidades gubernamentales. Con excepción de las personas naturales, todos los
-contratos suscritos y cualquiera otro documento legal estarán sujetos a las leyes del Estado
-Libre Asociado de Puerto Rico y serán interpretados de acuerdo a las mismas.
-
-Con el propósito de que la Asamblea Legislativa pueda analizar que las asignaciones o
-reasignaciones de fondos públicos dispuestos en esta Ley cumplen con el Plan Fiscal
-Certificado, la Oficina de Gerencia y Presupuesto tendrá el deber ministerial de proveer y
-enviar una certificación oficial que valide la disponibilidad de fondos respecto a las
-medidas legislativas que le sean solicitadas por las comisiones legislativas en un plazo de
-cinco (5) días laborables contados a partir desde que se le son requeridas.”
-
-ARTÍCULO 510. — SE ENMIENDA EL ARTÍCULO 31 DE LA LEY 272-2003, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 31. — Disposición de Fondos.
-
-La Oficina de Turismo distribuirá las cantidades recaudadas por concepto del Impuesto
-fijado en el Artículo 24 de esta Ley, luego de transferir al Fondo General del Estado Libre
-Asociado de Puerto Rico las cantidades que anteriormente se le transferían a la Autoridad
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-(según detallado en el Plan Fiscal del Estado Libre Asociado de Puerto Rico vigente en ese
-momento, si alguno), de acuerdo con el siguiente orden de prioridad:
-
-(i) dos (2) por ciento del Impuesto total recaudado ingresará mensualmente a los fondos
-generales de la Oficina de Turismo para cubrir los gastos de operación, manejo y
-distribución de los recaudos del Impuesto, o para cualquier otro uso que disponga la Oficina
-de Turismo. (ii) cinco (5) por ciento del Impuesto total recaudado ingresará mensualmente
-al Fondo General del Departamento de Hacienda para los Años Fiscales 2005-2006 y 2006-
-2007, a las arcas de la Compañía de Parques Nacionales para los Años Fiscales 2007-2008
-y 2008- 2009, y a partir del Año Fiscal 2009-2010 a las arcas de la Oficina de Turismo. A
-partir del año en que la Autoridad certifique al Departamento de Hacienda y a la Oficina
-de Turismo, el inicio de las operaciones del Centro de Convenciones, y durante los diez
-(10) años subsiguientes, este cinco por ciento (5%) estará disponible para cubrir cualquier
-déficit, si alguno, que surja de las operaciones de las facilidades que opera la Autoridad del
-Distrito del Centro de Convenciones, en reserva que mantendrá la Oficina de Turismo.
-Disponiéndose, sin embargo, que para cada año fiscal y/o cada vez que la Autoridad del
-Distrito del Centro de Convenciones proponga presentar un presupuesto que exceda el
-déficit de dos millones quinientos mil (2,500,000) dólares, el presupuesto de la Autoridad
-del Distrito del Centro de Convenciones deberá ser presentado a la Junta de Directores de
-la Autoridad a la Oficina de Turismo y al Secretario de Hacienda para los Años Fiscales
-2005-2006 y 2006-2007 y a la Junta de Directores de la Compañía de Parques Nacionales
-para los Años Fiscales 2007-2008 y 2008-2009 en una reunión específica a estos fines, y a
-la Junta de Directores de la Autoridad y a la Oficina de Turismo, comenzando el Año Fiscal
-2010-2011 en adelante. Este cinco por ciento (5%) se mantendrá disponible durante cada
-año fiscal en una cuenta de reserva especial que mantendrá la Oficina de Turismo para
-cubrir cualquier déficit en exceso de dos millones quinientos mil (2,500,000) dólares, que
-surja de la operación de las facilidades de la Autoridad del Distrito del Centro de
-Convenciones. Para cada año fiscal, cualquier sobrante, luego de cubrir dicho déficit
-operacional, si alguno, se liberará de la reserva especial y estará disponible para el uso del
-Departamento de Hacienda para los Años Fiscales 2005-2006 y 2006-2007, de la Compañía
-de Parques Nacionales para los Años Fiscales 2007-2008 y 2008-2009 y a partir del Año
-Fiscal 2010-2011 para el uso de la Oficina de Turismo. A partir del Año Fiscal 2015-2016,
-y durante los cinco (5) años subsiguientes, este cinco por ciento (5%) será transferido
-mediante aportaciones trimestrales por el Departamento a la Autoridad para cubrir los
-costos asociados exclusivamente a la operación del Centro de Convenciones de Puerto
-Rico. Disponiéndose, sin embargo, que para cada año fiscal la Autoridad del Distrito del
-Centro de Convenciones deberá presentar sus estados financieros auditados, conjuntamente
-con un informe evidenciando el uso de los fondos transferidos según establecido en los
-incisos (ii) y (iv) de este apartado a la Junta de Directores de la Autoridad y al Director de
-la Oficina de Turismo, en una reunión específica a esos efectos. Si al finalizar algún año
-fiscal tales estados financieros auditados reflejan una ganancia neta, la Autoridad del
-Distrito del Centro de Convenciones devolverá a la Oficina de Turismo la cantidad
-generada como ganancia neta sin exceder el monto total transferido por la Oficina de
-Turismo a la Autoridad del Distrito del Centro de Convenciones en ese mismo año fiscal,
-por virtud de los incisos (ii) y (iv) de este apartado. (iii) dos millones quinientos mil
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-(2,500,000) dólares serán transferidos por la Oficina de Turismo a la Autoridad del Distrito
-del Centro de Convenciones en aportaciones trimestrales de seiscientos veinticinco mil
-(625,000.00) dólares para cubrir los costos asociados exclusivamente a la operación del
-Distrito del Centro de Convenciones. Disponiéndose, sin embargo, que para cada año fiscal
-y/o cada vez que se proponga presentar un presupuesto modificado, el presupuesto de la
-Autoridad del Centro de Convenciones deberá ser presentado a la Junta de Directores de la
-Autoridad y Director Ejecutivo de la Oficina de Turismo, en una reunión específica a esos
-efectos. Esta cantidad será transferida según establecido en este apartado a partir del Año
-Fiscal 2015-2016, y por un período de cinco (5) años. (iv) hasta cuatro millones (4,000,000)
-de dólares se mantendrán disponibles durante cada año fiscal, en una cuenta de reserva
-especial que mantendrá la Oficina de Turismo para gastos operacionales dedicados a los
-asuntos especializado del sector, sus gastos y/o la fiscalización e implementación por este
-del Contrato de Servicios de Mercadeo de Destino contemplado en el Artículo 8 de la “Ley
-para la Promoción de Puerto Rico como Destino”. (v) el remanente que resulte después de
-las asignaciones y reservas dispuestas en los incisos (i), (ii), (iii) y (iv), hasta un tope de
-veinticinco millones (25,000,000) de dólares, se le asignarán a la Corporación. Los fondos
-asignados a la Corporación serán utilizados por esta para la promoción, mercadeo,
-desarrollo y fortalecimiento de la industria turística en Puerto Rico. Si el remanente
-excediera los veinticinco millones (25,000,000) de dólares, dicho exceso será utilizado por
-la Oficina de Turismo para el desempeño de sus funciones dedicados a los asuntos
-especializado del sector y sus gastos. La Oficina de Turismo del Departamento de
-Desarrollo Económico y Comercio le someterá mensualmente a la Autoridad y a la
-Corporación un desglose de los recaudos por concepto del Impuesto.”
-
-ARTÍCULO 511. — SE AÑADE UN NUEVO ARTÍCULO 7A A LA LEY 103-2006, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 7A. — Deber Ministerial de la Oficina de Gerencia y Presupuesto
-
-Con el propósito de que la Asamblea Legislativa pueda analizar que las medidas
-legislativas cumplen con el Plan Fiscal Certificado, la Oficina de Gerencia y Presupuesto
-tendrá el deber ministerial de proveer y enviar una certificación oficial que valide la
-disponibilidad de fondos respecto a las medidas legislativas que le sean solicitadas por las
-comisiones legislativas en un plazo de treinta (30) días laborables contados a partir desde
-que se le son requeridas. Dicha certificación deberá incluir la cantidad exacta disponible,
-sea mayor o menor a la dispuesta en la medida en consideración.
-
-Al emitir la certificación oficial, la Oficina de Gerencia y Presupuesto garantiza la
-disponibilidad de dichos fondos. Una certificación oficial en donde se informe que los
-fondos están comprometidos para una obra o uso específico distinto a lo dispuesto en la
-medida legislativa que se solicita deberá venir acompañada con la evidencia de la
-obligación, copia de las facturas y cualquier otra información pertinente que demuestre la
-no disponibilidad de dichos fondos.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-El proceso para requerir las certificaciones oficiales de disponibilidad de fondos por
-parte de las comisiones legislativas no requerirá de ningún formulario o trámite especial,
-solo requerirá una misiva de la comisión legislativa solicitando la certificación que se trate.
-
-Cuando cualquier comisión permanente, especial o conjunta de la Asamblea
-Legislativa de Puerto Rico presente cualquier informe recomendando la aprobación de
-alguna medida legislativa en la cual se haya solicitado una certificación oficial tendrá que
-incluir en el referido informe una sección titulada “Deber Ministerial de la Oficina de
-Gerencia y Presupuesto referente a disponibilidad de fondos”. En esta Sección, se
-aseverará el impacto fiscal, si alguno, que se estime la aprobación de la medida tendría
-sobre los presupuestos de las agencias, departamentos, organismos, instrumentalidades o
-corporaciones públicas. Si la Oficina de Gerencia y Presupuesto no emite la
-correspondiente certificación en el tiempo dispuesto en este Artículo, se incluirá en dicha
-Sección del informe el siguiente texto: “La Oficina de Gerencia y Presupuesto no
-suministró la certificación oficial de disponibilidad de fondos en el tiempo dispuesto por
-ley incumpliendo con el deber ministerial dispuesto en la Ley 103-2006, según enmendada,
-mejor conocida como “Ley para la Reforma Fiscal del Gobierno del Estado Libre Asociado
-de Puerto Rico de 2006”.
-
-ARTÍCULO 512. — SE ENMIENDA LA SECCIÓN 3060.11 DE LA LEY 1-2011, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Sección 3060.11 – Disposición de Fondos.
-
-El producto de los impuestos y derechos de licencia recaudados por virtud de este
-Subtítulo ingresará en el Fondo General del Tesoro de Puerto Rico.”
+ARTÍCULO 512. — Omitido. [ENMIENDA LA SECCIÓN 3060.11 DE LA LEY 1-2011,
+SEGÚN ENMENDADA]
 
 ARTÍCULO 513. — SE ELIMINA LA SECCIÓN 3060.11A DE LA LEY 1-2011, SEGÚN
 ENMENDADA.
@@ -1402,41 +1104,16 @@ ENMENDADA.
 ARTÍCULO 514. — SE DEROGA LA LEY NÚM. 39 DEL 13 DE MAYO DE 1976, SEGÚN
 ENMENDADA.
 
-ARTÍCULO 515. — SE ENMIENDA EL ARTÍCULO 7.018 DE LA LEY 107-2020, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
+ARTÍCULO 515. — Omitido. [ENMIENDA EL ARTÍCULO 7.018 DE LA LEY 107-2020,
+SEGÚN ENMENDADA]
 
-“Artículo 7.018 – Fondos – Fideicomisos; Distribución
-
-Los fondos en el fideicomiso general que el CRIM establece con el Fiduciario
-Designado según el inciso (c) del Artículo 7.003 de este Capítulo, serán distribuidos por el
-CRIM en el orden de prioridad que a continuación se indica:
-(a) La cantidad que corresponda a la contribución especial del 1.03% será depositado en
-el Fondo General.
-(b) …
-(c) …
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-…”
-
-ARTÍCULO 516. — SE ENMIENDA EL ARTÍCULO 7.027 DE LA LEY 107-2020, SEGÚN
-ENMENDADA, PARA QUE LEA COMO SIGUE:
-
-“Artículo 7.027 – Recaudación e Ingreso de Contribuciones en Fondos y Aplicación del
-Producto de las Contribuciones (Fondo de Redención de Bonos)
-
-El producto de las contribuciones que se imponen por los Artículos 7.025 y 7.026
-ingresará al fideicomiso general establecido por el CRIM con la Autoridad de Asesoría
-Financiera y Agencia Fiscal de Puerto Rico (AAFAF), de conformidad con el Capítulo I
-de este libro.
-(a) El producto de las contribuciones especiales sobre la propiedad impuesta por el
-Artículo 7.026 ingresará al Fondo General.
-(b) …
-(c) …
-(d) …”
+ARTÍCULO 516. — Omitido. [SE ENMIENDA EL ARTÍCULO 7.027 DE LA LEY 107-2020,
+SEGÚN ENMENDADA]
 
 ARTÍCULO 517. — Las transacciones del Plan de Ajuste no se pueden utilizar para mitigar
 causas de acción al amparo de la Ley 3-2013, según enmendada.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 ARTÍCULO 518. — DEROGACION DE CIERTAS LEYES O SECCIONES DE ESTAS.
 
@@ -1447,21 +1124,19 @@ Fondo General del Estado Libre Asociado de Puerto Rico.
 CAPÍTULO 6 — DISPOSICIONES MISCELÁNEAS
 
 Artículo 601. —Prohibición del menoscabo de las Obligaciones de la Corporación del Fondo
-de Interés Apremiante (COFINA)
+de Interés Apremiante (COFINA) (13 L.P.R.A. § 77)
 
 Se establece que los servicios de la deuda pagadero bajo los IVCs en cualquier Año Fiscal no
 menoscabarán bajo concepto alguno las obligaciones de la Corporación del Fondo de Interés
 Apremiante (COFINA), incluyendo las obligaciones y reservas creadas.
 
-Artículo 602. —Autorización al Representante del Gobernador
+Artículo 602. —Autorización al Representante del Gobernador. (13 L.P.R.A. § 77a)
 
 Las responsabilidades, facultades, deberes y autorizaciones concedidas por la presente Ley al
 Representante del Gobernador, estará limitada exclusivamente a lo dispuesto en esta Ley y no a
 futuras emisiones de deudas.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Artículo 603. — Separabilidad.
+Artículo 603. — Separabilidad. (13 L.P.R.A. § 73 nota)
 
 Si cualquier cláusula, párrafo, subpárrafo, acápite o parte de esta Ley fuera anulada o declarada
 inconstitucional, la orden a tal efecto dictada no afectará, perjudicará, ni invalidará el remanente
@@ -1478,14 +1153,17 @@ Ley, aunque se deje sin efecto, anule, invalide, perjudique o declare inconstitu
 partes, o aunque se deje sin efecto, invalide o declare inconstitucional su aplicación a alguna
 persona o circunstancia.
 
-Disponiéndose que la separabilidad de este Artículo no será de aplicación al Artículo
-605. Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que no se hagan cumplir
-las Transacciones de Reestructuración y sus respectivas autorizaciones en los Artículos 103, 201
-y 301, si se deja sin efecto, invalida o declara inconstitucional la condición suspensiva para evitar
+Disponiéndose que la separabilidad de este Artículo no será de aplicación al Artículo 605. Es
+la voluntad expresa e inequívoca de esta Asamblea Legislativa que no se hagan cumplir las
+Transacciones de Reestructuración y sus respectivas autorizaciones en los Artículos 103, 201 y
+301, si se deja sin efecto, invalida o declara inconstitucional la condición suspensiva para evitar
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 cualquier recorte de pensiones a empleados gubernamentales en el Plan de Ajuste, o las
 disposiciones del Artículo 104 de esta Ley.
 
-Artículo 604. — Supremacía.
+Artículo 604. — Supremacía. (13 L.P.R.A. § 77b)
 
 Las disposiciones de esta Ley prevalecerán sobre cualquier otra disposición general o
 específica de cualquier otra ley o reglamento del Gobierno (excluyendo leyes y reglamentos
@@ -1505,9 +1183,7 @@ enmendadas para disponer que todos los fondos transferidos o asignados por virtu
 Libre Asociado de Puerto Rico para ser desembolsados solamente según se disponga en un
 presupuesto aprobado.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Artículo 605. — Vigencia.
+Artículo 605. — Vigencia. (13 L.P.R.A. § 73 nota)
 
 Esta Ley comenzará a regir inmediatamente luego de su aprobación, excepto por el Capítulo 5
 de esta Ley, el cual comenzará a regir en la Fecha de Efectividad. La vigencia de esta Ley queda
@@ -1518,6 +1194,8 @@ Ley y cualquier transacción, emisión o gestión relacionada con la misma será
 se procede con algún recorte a las pensiones de los empleados gubernamentales en el Plan de
 Ajuste o Reestructuración. La vigencia de esta Ley queda condicionada a cero recortes en las
 pensiones.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
 Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de las últimas enmiendas aprobadas
@@ -1540,18 +1218,18 @@ Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 ENGLISH VERSION OF THIS ACT
 
 “Law to End the Bankruptcy of Puerto Rico”
 
-Act No. 53 of October 22, 2011
+Act No. 53 of October 22, 2011, as amended
+[Amendments non-incorporated:
+
+Act No. 92 of June 14, 2024 (amended Sec. 105)
 
 {Go to Table of Contents}
-
-(H.B. 1003)
-(Second Conference)
 
 LAW
 
@@ -1584,7 +1262,7 @@ aforementioned federal law with respect to the minimum conditions necessary for 
 culmination of the Financial Oversight and Management Board; and for other related
 purposes.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 STATEMENT OF MOTIVES
 
@@ -1632,11 +1310,11 @@ financial needs, while also promoting efficiencies.
 3. Support the creation of a University Scholarships Trust Fund. This initiative is
 intended to create an investment trust to preserve the capital that would be awarded for
 scholarships for UPR students.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 4. Support reasonable health plans for central government employees. This
 measure would benefit more than 60,000 Puerto Rican workers and families.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 5. Support additional funding for the municipalities. This objective aims to grant
 fiscal stability to the municipalities and the continuity of the essential services they
 offer.
@@ -1679,11 +1357,11 @@ approximately 50%. That is, the public debt would be reduced from approximately 
 $34 billion, and the General Obligations (GO) and Public Buildings Authority bonds debt would
 be reduced from $18.8 billion to $7.4 billion. In turn, the annual payment of Puerto Rico's public
 debt would be reduced from approximately $3.3 billion to $1.1 billion. Likewise, the
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 Commonwealth’s debt service would be reduced from 25% to 7.5%, a figure that represents half
 the constitutional maximum allowed. In practical terms, these reductions represent more money in
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 the government's coffers, which implies that Puerto Rico will have a new opportunity to invest in
 its people through improvements to the infrastructure, to defray the costs of the essential services
 that it is called upon to offer; and to prepare for and deal with future emergencies.
@@ -1732,17 +1410,17 @@ this process, Puerto Rico will have met half of the requirements set forth by PR
 establishes a historical, multisectoral, and consensus effort to put an end to the Fiscal Oversight
 Board.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 BE IT DECREED BY THE PUERTO RICO LEGISLATIVE ASSEMBLY:
 
 CHAPTER 1 — GENERAL PROVISIONS
 
-Article 101. — Title
+Article 101. — Title. (13 L.P.R.A. § 73)
 
 This Act shall be known and may be cited as the “Ending Puerto Rico’s Bankruptcy Act.”
 
-Article 102. — Definitions.
+Article 102. — Definitions. (13 L.P.R.A. § 73a)
 
 (a) 5.5% SUT: means the present and future revenues and collections generated by the
 
@@ -1804,11 +1482,11 @@ Revenue Code for a New Puerto Rico.”
 
 Revenues in any given Fiscal Year, calculated in accordance with and net of permitted deductions
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 contemplated by the Plan and set forth in the CVI Indenture, exceed the thresholds contemplated
 
 by the Plan and set forth in the CVI Indenture for such Fiscal Year.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
 
 (l) SUT Outperformance Condition: means that the Measured SUT or the Substitute
 
@@ -1894,11 +1572,11 @@ time) received by the Commonwealth as documented in the U.S. Department of the T
 
 monthly detailed activity report of net excise tax paid to the Commonwealth and certified by the
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 Puerto Rico Department of Treasury or in any other analogous report as established in the CVI
 
 Indenture.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
 
 (x) CVIs or Contingent Value Instruments: means, collectively, the general obligation
 
@@ -1980,13 +1658,13 @@ including the exhibits and schedules thereto, as the same may be amended, supple
 
 modified from time to time.
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 (ii) PROMESA: means the Puerto Rico Oversight, Management, and Economic Stability
 
 Act, Pub. L. No. 114-187, 130 Stat. 549 (2016), 48 U.S.C. §2101, et. seq., as it may be amended
 
 or modified.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
 
 (jj) Existing Claims: means claims against the Commonwealth, PBA, ERS, HTA, PRIFA,
 
@@ -2028,7 +1706,7 @@ of the Existing Claims pursuant to the Plan or a Qualifying Modification, as app
 
 (qq) Monthly Benefit Modification: has the meaning ascribed to such term in the Plan.
 
-Article 103. — Authorization on Actions of Government Entities.
+Article 103. — Authorization on Actions of Government Entities. (13 L.P.R.A. § 73b)
 
 Notwithstanding any provision, prohibition or restriction of any law, order, rule or regulation
 of the Commonwealth, each Government Entity required to take or perform any action necessary
@@ -2049,12 +1727,12 @@ to comply with the requirements of this Article.
 Without limiting the generality of the foregoing and notwithstanding any provision of any law
 of the Commonwealth, on and after the Effective Date, the Governor’s Designee shall be
 authorized, to the extent, if any, required after issuance of the Confirmation Order, to: (a) approve
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 the offering, sale and issuance of the GO Bonds and the CVIs as contemplated by the Plan and
 provided in Chapters 2 and 3 of this Act, respectively; (b) provide for the cancellation and
 extinguishment of the Existing Claims pursuant to and in accordance with the terms of the Plan or
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 a Qualifying Modification, as applicable; (c) authorize the payment of the Financing Costs in
 accordance with the terms of the Plan; (d) approve the form of the GO Bond Indenture, CVI
 Indenture, and other Ancillary Agreements and enter into the GO Bond Indenture, the CVI
@@ -2081,7 +1759,7 @@ Governor of Puerto Rico or his designee must request the authorization of the Le
 Assembly for any future bond issuance that is separate from the one hereby authorized.
 
 ARTICLE 104. — PUBLIC POLICY; PROTECTION OF THE PENSIONS OF THE
-RETIREES OF THE GOVERNMENT OF THE COMMONWEALTH.
+RETIREES OF THE GOVERNMENT OF THE COMMONWEALTH. (13 L.P.R.A. § 73c)
 
 The Government of the Commonwealth of Puerto Rico hereby declares that it is public policy
 of the highest priority to protect the accrued pensions of its public servants, who are one of the
@@ -2092,7 +1770,12 @@ Assembly authorizes the issuance of the General Obligation Bonds and CVIs subjec
 filing an amended Plan for confirmation by the Title III Court that eliminates the Monthly Benefit
 Modification.
 
-ARTICLE 105. — FUNDING OF THE UNIVERITY OF PUERTO RICO.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+ARTICLE 105. — FUNDING OF THE UNIVERITY OF PUERTO RICO. (13 L.P.R.A. §
+73d) [Note: Act No. 92-2024, amended this Section 105, but the official translation is not available. Please consult the Spanish
+
+version]
 
 In order to advance the goal of the Government of the Commonwealth of Puerto Rico of
 preserving the capacity of the UPR to carry out its vital educational mission and ensuring the
@@ -2100,13 +1783,10 @@ necessary resources to guarantee the accreditation of all its programs, and achi
 those students who have financial needs, the budgets submitted to the Oversight Board will
 appropriate funding to UPR totaling $500 million for each of the five fiscal years 2023 through
 2027, provided that the additional appropriations above the amounts appropriated in the
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 Commonwealth fiscal plan certified in April 2021 and the certified budget for the Commonwealth
 are to be utilized to improve the student experience and environment.
 
-ARTICLE 106 — FUNDING OF HEALTH INSURANCE STUDY.
+ARTICLE 106 — FUNDING OF HEALTH INSURANCE STUDY. (13 L.P.R.A. § 73e)
 
 The Puerto Rico Health Department shall conduct a study of the feasibility of extending and/or
 facilitating access to medical coverage to some 225,000 citizens who currently lack medical plans.
@@ -2114,7 +1794,7 @@ The Puerto Rico Health Department is hereby appropriated One Million Dollars ($1
 fund such a study.
 
 ARTICLE 107 — PUBLIC POLICY STATEMENT OF THE COMMONWEALTH
-GOVERNMENT
+GOVERNMENT. (13 L.P.R.A. § 73f)
 
 Pursuant to this law, the Commonwealth supports the Plan, along with the public policies set
 forth in this Law which, subject to PROMESA’s mandate to restore fiscal responsibility and the
@@ -2136,6 +1816,9 @@ continuous investments. This initiative proposes the creation of a Strategic Inv
 divided into four categories: (1) investments to close basic skills gaps; (2) small business
 capitalization programs; (3) the development of business growth programs through entrepreneurial
 capitalization; and (4) capitalization of the savings and credit cooperatives sector.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 (e) Establish a joint working group between the Legislative Branch and the Executive Branch.
 This initiative has the objective of designing the legislation that is necessary to ensure that, once
 the public debt restructuring process is concluded, the Government of Puerto Rico does not go into
@@ -2146,11 +1829,9 @@ excessive expenses.
 The implementation of the foregoing article shall be contingent upon the availability of funds
 and to it not being significantly inconsistent with the Fiscal Plan.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 CHAPTER 2 — THE GENERAL OBLIGATION BONDS
 
-Article 201. — Issuance of the General Obligation Bonds.
+Article 201. — Issuance of the General Obligation Bonds. (13 L.P.R.A. § 74)
 
 (a) From and after the Effective Date, the Governor’s Designee shall be authorized to approve the
 offering, sale and issuance of the GO Bonds, from time to time, pursuant to the terms of the GO
@@ -2180,31 +1861,31 @@ facsimile shall, nevertheless, be valid and sufficient, it being deemed for all 
 official had remained in office until such delivery. Furthermore, any GO Bond may bear the
 signature or facsimile of those persons who, at the time said bond is executed, are the proper
 officials to sign it, but who, on the date of the GO Bond, were not holding office.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 (e) The GO Bonds issued pursuant to the provisions of this Act shall be deemed to be negotiable
 instruments under the laws of Puerto Rico.
 (f) The GO Bonds authorized by this Act may be issued as coupon bonds or in registered form, or
 both, as determined in the GO Bond Indenture.
 
-Article 202. — Pledge of Good Faith, Credit and Taxing Power.
+Article 202. — Pledge of Good Faith, Credit and Taxing Power. (13 L.P.R.A. § 74a)
 
 The good faith, credit and taxing power of the Commonwealth are hereby irrevocably pledged
 for the prompt payment of principal and interest on the GO Bonds issued under the provisions of
 this Act as and when due in accordance with the terms of the GO Bond Indenture. The Secretary
 of the Treasury is hereby authorized and directed to pay the principal and interest on the GO Bonds
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 as they mature or upon their earlier redemption or prepayment in accordance with the GO Bond
-Indenture, from available resources (recursos disponibles) of the Commonwealth in the Fiscal Year
-in which such payment is required, and the provisions of this Act concerning the payment of the
-principal and interest on the GO Bonds shall be deemed a continuing appropriation for the
+Indenture, from available resources (recursos disponibles) of the Commonwealth in the Fiscal
+Year in which such payment is required, and the provisions of this Act concerning the payment of
+the principal and interest on the GO Bonds shall be deemed a continuing appropriation for the
 Secretary of the Treasury to make such payments, even if no specific appropriations are made for
 such purpose. The Governor’s Designee is hereby authorized and directed to include in the GO
 Bond Indenture the commitment which the Commonwealth hereby enters into with respect to the
 GO Bonds, and it shall be stated on said GO Bonds that the good faith, credit and taxing power of
 the Commonwealth are thus pledged.
 
-Article 203. — Debt Service Fund; Statutory Lien
+Article 203. — Debt Service Fund; Statutory Lien. (13 L.P.R.A. § 74b)
 
 (a) The Governor’s Designee is hereby authorized to establish the Debt Service Fund with the GO
 Bonds Trustee for the payment of the GO Bonds. Until the GO Bonds have been paid or satisfied
@@ -2225,7 +1906,9 @@ lien shall be valid, binding, perfected and enforceable against all Persons havi
 kind in tort, contract or otherwise against the Commonwealth or its assets irrespective of whether
 such Persons have notice of such lien.
 
-Article 204. — Tax Exemption.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+Article 204. — Tax Exemption. (13 L.P.R.A. § 74c)
 
 The GO Bonds, including, but not limited to, any payments or income with respect to the GO
 Bonds and the transfer of the GO Bonds, shall, at all times, be totally exempt from all kinds of
@@ -2236,9 +1919,7 @@ be subject to any tax return filing or any other tax reporting or similar requir
 the Commonwealth or any Government Entity by reason of holding, owning or transferring the
 GO Bonds.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Article 205. — Commonwealth Covenants.
+Article 205. — Commonwealth Covenants. (13 L.P.R.A. § 74d)
 
 The Commonwealth, with the intent of being contractually bound, hereby agrees and covenants
 for the benefit of all initial and subsequent holders of GO Bonds that, until all obligations with
@@ -2267,9 +1948,11 @@ Commonwealth’s General Fund, payments of principal and interest (and accreted 
 the holders of the GO Bonds from the Commonwealth’s General Fund shall be deemed to have
 been made from such proceeds, monies and resources in the order set forth above.
 
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 CHAPTER 3 — THE CONTINGENT VALUE INSTRUMENTS
 
-Article 301. — Issuance of the CVIs.
+Article 301. — Issuance of the CVIs. (13 L.P.R.A. § 75)
 
 (a) From and after the Effective Date, the Governor’s Designee shall be authorized to approve the
 offering, sale and issuance, pursuant to the terms of the CVI Indenture, the Confirmation Order,
@@ -2280,9 +1963,6 @@ Each series of CVIs may include one or more subseries.
 Governor’s Designee, as representative of the Commonwealth, and authorized in the CVI
 Indenture, provided that the GO CVIs shall mature no later than Fiscal Year 2044 and the
 Clawback CVIs shall mature no later than Fiscal Year 2052. The CVIs shall not bear interest and
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 shall be subject to redemption as may be determined by the Governor’s Designee, as representative
 of the Commonwealth, and authorized in the CVI Indenture in accordance and consistent with the
 Plan. The Governor’s Designee, as representative of the Commonwealth, shall determine the form
@@ -2314,6 +1994,9 @@ nevertheless, be valid and sufficient, it being deemed for all purposes as if su
 remained in office until such delivery. Furthermore, any CVIs may bear the signature or facsimile
 of those persons who, at the time said bond is executed, are the proper officials to sign it, but who,
 on the date of the CVIs, were not holding office.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 (e) The CVIs issued pursuant to the CVI Indenture are notes of the Commonwealth for all purposes
 and shall be deemed to be negotiable instruments under the laws of Puerto Rico.
 (f) The CVIs authorized by this Act shall be issued in registered form.
@@ -2325,9 +2008,7 @@ Year in accordance with the CVI Indenture.
 (h) The debt service payable to CVIs in any given Fiscal Year will not impair under any concept
 the debts, obligations, and reserves created by COFINA.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Article 302. — Pledge of Good Faith, Credit and Taxing Power.
+Article 302. — Pledge of Good Faith, Credit and Taxing Power. (13 L.P.R.A. § 75a)
 
 The good faith, credit and taxing power of the Commonwealth are hereby irrevocably pledged
 for the prompt payment of the CVIs issued under the provisions of this Act as and when due in
@@ -2342,7 +2023,7 @@ Indenture the commitment which the Commonwealth hereby enters into with respect 
 and it shall be stated on said CVIs that the good faith, credit and taxing power of the
 Commonwealth are thus pledged.
 
-Article 303. — Tax Exemption.
+Article 303. — Tax Exemption. (13 L.P.R.A. § 75b)
 
 The CVIs, including, but not limited to, any payments or income with respect to the CVIs and
 the transfer of the CVIs, shall, at all times, be totally exempt from all kinds of taxes (including,
@@ -2358,7 +2039,9 @@ owners of the CVIs and / or an interest in the trust that owns the CVIs shall no
 tax return filing or any other tax reporting or similar requirement in respect of the Commonwealth
 or any Government Entity by reason of holding, owning or transferring the CVIs.
 
-Article 304. — Commonwealth Covenants.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+Article 304. — Commonwealth Covenants. (13 L.P.R.A. § 75c)
 
 The Commonwealth, with the intent of being contractually bound, hereby agrees and covenants
 for the benefit of all initial and subsequent holders of CVIs that, until all obligations with respect
@@ -2372,9 +2055,6 @@ the Confirmation Order to fulfill the terms of any agreements with the holders o
 (iii)impair the ability of the holders of the CVIs to track performance of the Measured SUT
 and the Commonwealth Rum Tax Revenues available for the payment of the CVIs (in
 accordance with the Plan and as set forth in the CVI Indenture); provided, however, that
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 the foregoing shall not preclude the Commonwealth from exercising its power, through a
 change in law, to eliminate the Measured SUT, or replace the Measured SUT with a
 Substitute Measured Tax, each in accordance with the CVI Indenture, which shall protect
@@ -2392,7 +2072,7 @@ Year.
 
 CHAPTER 4 — MUNICIPALITIES
 
-ARTICLE 401. —EXTRAORDINARY FUND
+ARTICLE 401. —EXTRAORDINARY FUND. (13 L.P.R.A. § 76)
 
 The “Extraordinary Fund to Address the Collection and Disposal of Residuals, Wastes, and to
 Implement Recycling Programs in the Municipalities,” hereinafter the “Extraordinary Fund,” is
@@ -2400,30 +2080,30 @@ created, which will be within the “Municipalities Equalization Fund” provide
 Law 107-2020, as amended, but in an account separate from other income of said fund, and which
 will be used for the specific purposes provided in this Law.
 
-ARTICLE 402. — DECLARATION OF PUBLIC POLICY
+ARTICLE 402. — DECLARATION OF PUBLIC POLICY. (13 L.P.R.A. § 76a)
 
 The Government of Puerto Rico hereby declares that it is the public policy of the
 Commonwealth of Puerto Rico to guarantee to its population the efficient collection and disposal
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 of garbage, solid wastes, debris, as well as the implementation of recycling programs to address
 these residuals, thus to the extent that the Debt Adjustment Plan includes reductions in the amount
 of guaranteed debt, some portion of these savings that will be generated must be made accessible
 to the municipalities so that they can provide these services.
 
 ARTICLE 403. — REMISSION OF SAVINGS IN THE PAYMENT OF DEBT TO THE
-EXTRAORDINARY FUND
+EXTRAORDINARY FUND. (13 L.P.R.A. § 76b)
 
 The Extraordinary Fund established in Article 401 of this Law will be funded from an annual
 allocation from the General Fund, which will be equivalent in each fiscal year to 42% of the
 amount collected during the prior fiscal year on account of the 1.03% property tax. This
 appropriation may only be included in the budget for a fiscal year if the amount of Medicaid funds
 actually received during the prior fiscal year exceeds the projected amount of Medicaid funds for
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
 such prior fiscal year as set forth in the fiscal plan of the Commonwealth of Puerto Rico certified
 by the FOMB in April 2021.
 
-ARTICLE 404. — PURPOSES OF THE EXTRAORDINARY FUND
+ARTICLE 404. — PURPOSES OF THE EXTRAORDINARY FUND. (13 L.P.R.A. § 76c)
 
 The municipalities will only be able to access the economic resources of the Extraordinary
 Fund provided herein, exclusively and specifically, for the purposes described as follows:
@@ -2433,7 +2113,8 @@ Fund provided herein, exclusively and specifically, for the purposes described a
 (c) collection and disposal of debris;
 (d) implementation, collection, and disposal of recycling.
 
-ARTICLE 405. — FORMULA FOR DISTRIBUTION BETWEEN MUNICIPALITIES
+ARTICLE 405. — FORMULA FOR DISTRIBUTION BETWEEN MUNICIPALITIES. (13
+L.P.R.A. § 76d)
 
 In order to achieve a fair distribution of the resources of the Extraordinary Fund, the following
 criteria will be used to determine the amounts to which the municipalities may have access:
@@ -2452,388 +2133,71 @@ The methodology for the distribution will be determined by the parameters provid
 Article, but those parameters existing for the distribution of the resources of the Municipalities
 Equalization Fund may be incorporated, as long as they are not contrary to the purposes and
 objectives described herein by the Board of Directors of CRIM. The application of this
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 methodology should benefit those municipalities that receive the least income from property taxes
 or other sources, as well as those municipalities with the largest number of dependents in the
 Nutritional Assistance Program and with the highest population density.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
 
 CHAPTER 5 — AMENDMENT AND REPEAL OF CERTAIN LAWS FOR THE DEPOSIT OF
 FUNDS IN THE GENERAL FUND AND GUARANTEE THAT ALL LEGISLATION
 
 COMPLIES WITH THE AVAILABILITY OF FUNDS ESTABLISHED IN THE FISCAL PLAN
 
-ARTICLE 501. — SECTION (A) OF ARTICLE 3 OF LAW NO. 147 OF JUNE 18, 1980, AS
-AMENDED, IS AMENDED TO READ AS FOLLOWS:
+ARTICLE 501. — Omitted. [SECTION (A) OF ARTICLE 3 OF LAW NO. 147 OF JUNE 18,
+1980, AS AMENDED, IS AMENDED]
 
-“Article 3. — Authorities and Duties of the Office of Management and Budget.
+ARTICLE 502. — Omitted. [ARTICLE 3 OF LAW 44 OF JUNE 21, 1988, AS AMENDED,
+KNOWN AS THE LAW OF THE PUERTO RICO INFRASTRUCTURE FINANCING
+AUTHORITY, IS AMENDED]
 
-(a) The Office of Management and Budget, under the rules, regulations, instructions, and
-orders that the Governor may prescribe, will advise the Chief Executive, the Legislative
-Assembly, and the government agencies on matters of a budgetary, programmatical, and
-administrative management nature, as well as in matters of a fiscal nature related to their
-functions; it will carry out the necessary functions that allow the Governor to submit to the
-Legislative Assembly the proposal of the General Government Budget, in accordance with
-Article 4 of this Law, including the Public Corporations. At the same time, it will ensure
-that the execution and administration of the budget by the public agencies are conducted in
-accordance with the laws and allocations resolutions, with the soundest and most
-appropriate fiscal and managerial administration norms, and in harmony with the
-provisions of the Economic and Fiscal Growth Plan approved in accordance with the Puerto
-Rico Fiscal Responsibility and Revitalization Act (the “Fiscal and Economic Growth
-Plan”) and with the programmatical purposes for which public funds are allocated or
-provided. It will evaluate the programs and activities of public agencies in terms of
-economy, efficiency, and effectiveness and will submit to the Governor reports with
-recommendations for the implementation thereof. In addition, it will prepare and maintain
-control of all of those fiscal and budgetary documents that may be necessary for the
-administration of the budget and will make the changes, amendments, or adjustments that
-are warranted, subject to the legal provisions and norms established by the Legislative
-Assembly, and the Governor. To these ends, and in order for the Legislative Assembly to
-be able to analyze that the legislative measures comply with the Certified Fiscal Plan, the
-Office of Management and Budget will have the ministerial duty to provide and send an
-official certification that validates the availability of funds regarding the legislative
-measures that are requested of it by the legislative commissions within a period of five (5)
-business days from the time they are required. It will present together with the Secretary of
-the Treasury a detailed report regarding the projections of income and expenses for the
-following fiscal year and corresponding to the General Budget proposed before the
-Legislative Assembly within a term that will not exceed five (5) calendar days after the
-presentation of the proposal of the General Government Budget of the Commonwealth of
-Puerto Rico by the Governor. It will remain watchful of new tendencies and trends in the
-budgetary and managerial field of public administration to evaluate and adapt those
-techniques, methods, and approaches that apply to the local administrative field, both in
-the formulation and execution of the budget as in program evaluation, management
-analysis, and operational and administrative auditing. In addition, it must propose the
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-legislation that it considers necessary and convenient to incorporate such approaches and
-trends into our budgetary and administrative process.
-(b) …”
-
-ARTICLE 502. — ARTICLE 3 OF LAW 44 OF JUNE 21, 1988, AS AMENDED, KNOWN AS
-THE LAW OF THE PUERTO RICO INFRASTRUCTURE FINANCING AUTHORITY, IS
-AMENDED TO READ AS FOLLOWS:
-
-“Article 3. — Definitions
-
-The following words and terms, when used or referred to in this Law, will have the
-meanings indicated below, unless otherwise clearly understood from the context:
-(a) …
-…
-(j) Development Fund – Will mean the Infrastructure Development Fund created under
-Article 25 of this Law, in accordance with the provisions of Law No. 54 of August 4, 1997
-(27 L.P.R.A. § 431, et seq.)
-(k) …
-…
-(r) Corpus Account – Will mean the Development Fund Corpus Account as established in
-subsection (a) of Article 25 of this Law. The capital returns generated by this account must
-be used as established in Article 25 of this Law.
-(s) Additional accounts – Will mean accounts created within the Development Fund, in
-addition to the Corpus Account, that are necessary to carry out the purposes of this Law,
-as established in subsection (a) of Article 25 of this Law.”
-
-ARTICLE 503. — SUBSECTION (M) OF ARTICLE 7 OF LAW 44 OF JUNE 21, 1988, AS
-AMENDED, IS AMENDED TO READ AS FOLLOWS:
-
-“Article 7. – General Powers.
-
-The Authority will have all of the necessary and convenient powers to carry out and
-effect the purposes and provisions of this Law, including, but without it being construed as
-a limitation, the following:
-(a) …
-…
-(m) Mortgage or pledge any property for the payment of the principal and interest on any
-bonds issued by the Authority or bonds issued by a benefited entity, and pledge all or part
-of the income that the Authority receives.
-(n) …
-
-…”
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+ARTICLE 503. — Omitted. [SUBSECTION (M) OF ARTICLE 7 OF LAW 44 OF JUNE 21,
+1988, AS AMENDED]
 
 ARTICLE 504. — ARTICLES 25 AND 34 OF LAW 44 OF JUNE 21, 1988, AS AMENDED,
 ARE REPEALED AND ARTICLES 25-A AND 35 ARE RENUMBERED AS ARTICLES 25
 AND 34, RESPECTIVELY.
 
-ARTICLE 505. — ARTICLE 23.01 OF LAW 22-2000, AS AMENDED, IS AMENDED TO
-READ AS FOLLOWS:
+ARTICLE 505. — Omitted. [ARTICLE 23.01 OF LAW 22-2000, AS AMENDED, IS
+AMENDED]
 
-“Article 23.01. – Procedure for the Payment of Fees
+ARTICLE 506. — Omitted. [SUBSECTION (E) OF ARTICLE 23.02 OF LAW 22-2000, AS
+AMENDED, IS REPEALED AND CURRENT SUBSECTIONS (F) AND (G) ARE
+RENUMBERED AS NEW SUBSECTIONS (E) AND (F), RESPECTIVELY, TO READ AS
+FOLLOWS]
 
-Every owner of a motor vehicle, subject to the payment of annual permit fees will pay
-in any internal revenue collection office of any municipality, in the place designated by the
-Secretary of the Department of the Treasury, at official inspection stations, banks, or in the
-place designated by the Secretary, the fees corresponding to the vehicle for each year, as
-indicated in the notification that to that effect must be sent by the Secretary. The fees for
-this concept will be paid in advance for the entire year except that when at the time of
-paying the fees less than six (6) months remain for the next renewal, payment will only be
-required equivalent to the remaining months to elapse on the date they accrue, counting the
-fractions of months as a whole month. This provision will apply to all motor vehicles,
-regardless of how much they pay for license fee per year. Upon receipt of the corresponding
-fees, the collector will issue the motor vehicle permit, which will consist of the notification
-form issued by the Secretary, with the proper annotations and signature of the collector,
-indicative that the payment of the fees has been made. Together with the permit, the
-collector will deliver the corresponding tag or number plates, as the case may be. Only one
-(1) motor vehicle tag will be displayed during the year of validity of the payment of fees.
-The Secretary is authorized to, after consulting with the Secretary of the Treasury, adopt a
-Regulation for the purpose of granting a discount of up to ten percent (10%) to those drivers
-who choose to acquire and prepay multi-year tags for your vehicles. The owner of the
-inspection station will deposit in a special account for the Department of the Treasury to
-make daily transfers of the tags issued. The Department of the Treasury will approve a
-regulation to those ends, in the which he will require a bond and insurance to guarantee
-that the collections from the tags sold are received. The service fee charged by the
-inspection station, bank, or any other place designated by the Secretary of the Treasury will
-not be greater than five dollars ($ 5). In cases relating to examination fees, including
-learners permits, the issuance of duplicate licenses, driver's license renewals, the transfer
-of vehicles, and all other collection of fees, payment vouchers, internal revenue stamps, or
-any other payment mechanism established by the Secretary of the Treasury authorities will
-be used. The total amount of the proceeds of the fees collected pursuant to Articles 23.01
-and 23.02 of this law shall be deposited in the Commonwealth’s General Fund.”
-
-ARTICLE 506. — SUBSECTION (E) OF ARTICLE 23.02 OF LAW 22-2000, AS AMENDED,
-IS REPEALED AND CURRENT SUBSECTIONS (F) AND (G) ARE RENUMBERED AS NEW
-SUBSECTIONS (E) AND (F), RESPECTIVELY, TO READ AS FOLLOWS:
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-“Article 23.02. – Payment of fees.
-
-(a) …
-…
-(d) …
-(e) …
-(f) …”
-
-ARTICLE 507. — SUBSECTION (L) OF ARTICLE 1.03 (B) OF LAW 351-2000, AS
-AMENDED, IS REPEALED AND CURRENT SUBSECTIONS (M), (N), (Ñ), (O), AND (P),
+ARTICLE 507. — Omitted. [SUBSECTION (L) OF ARTICLE 1.03 (B) OF LAW 351-2000,
+AS AMENDED, IS REPEALED AND CURRENT SUBSECTIONS (M), (N), (Ñ), (O), AND (P),
 ARE RENUMBERED AS NEW SUBSECTIONS (L), (M), (N), (Ñ), AND (O),
-RESPECTIVELY, TO READ AS FOLLOWS:
+RESPECTIVELY]
 
-“Article 1.03(b). — Definitions.
+ARTICLE 508. — Omitted. [SUBSECTION (H) OF ARTICLE 2.02 OF LAW 351-2000, AS
+AMENDED, IS AMENDED]
 
-The following words and terms, when used or referred to in this Law, will have the
-meaning indicated below, unless another meaning arises from the context:
-(a) …
-…
-(l) …
-(m) …
-(n) …
-(ñ) …
-(o) …”
+ARTICLE 509. — Omitted. [ARTICLE 8 OF LAW 179-2002, AS AMENDED, IS AMENDED]
 
-ARTICLE 508. — SUBSECTION (H) OF ARTICLE 2.02 OF LAW 351-2000, AS AMENDED,
-IS AMENDED TO READ AS FOLLOWS:
+ARTICLE 510. — Omitted. [ARTICLE 31 OF LAW 272-2003, AS AMENDED, IS
+AMENDED]
 
-“Article 2.02 – Specific Powers of the Authority.
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
-The Authority will have the following authorities and rights:
-(a) …
-(h) Take loans for the purpose of financing the costs of the Center, the improvement
-projects and projects on private parcels or the District and comply with any of its corporate
-purposes and powers, at the discretion of the Board; prepare and issue negotiable bonds of
-the Authority; guarantee the payment of such bonds, or any part thereof, through the pledge,
-mortgage, assignment, or deed of trust of Authority properties located in or outside the
-District, charges for profit, other income, rents, fees, receipts, and any interest in contracts,
-leases or subleases; enter into any agreements with buyers or holders of such bonds or with
-other persons with whom the Authority is obligated in connection with any bond, issued or
-to be issued, as the Authority deems advisable, which will constitute contracts with such
-buyers or holders; obtain any facility that increases its ability to take money on loan or to
-issue debt or that increase its liquidity in connection with any bonds in the manner in which
+ARTICLE 511. — Omitted. [A NEW ARTICLE 7A IS ADDED TO LAW 103-2006, AS
+AMENDED]
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-the Authority finds advantageous; and, in general, provide guarantees for the payment of
-the bonds and the fees of the holders thereof.
-(i) …
-…”
-
-ARTICLE 509. — ARTICLE 8 OF LAW 179-2002, AS AMENDED, IS AMENDED TO READ
-AS FOLLOWS:
-
-“Article 8. — The government agencies, municipalities, as well as entities receiving
-allocations of public funds will use them for the purposes established in the corresponding
-joint resolution and in no way will they dispose of them for other purposes or ends that are
-not categorically and specifically indicated in the joint resolution approved.
-
-Any change or modification of the purposes or ends established in the original joint
-resolution will entail the commencement or repetition by the Legislative Assembly of all
-of the proceedings.
-
-Compliance with these joint resolutions, allocating public funds, will be done following
-the rules and procedures applicable to the municipalities and to the government
-instrumentalities. With the exception of natural persons, all contracts signed and any other
-legal document will be subject to the laws of the Commonwealth of Puerto Rico and will
-be interpreted in accordance therewith.
-
-In order for the Legislative Assembly to be able to analyze that the allocations or
-reallocations of public funds provided in this Law comply with the Certified Fiscal Plan,
-the Office of Management and Budget will have the ministerial duty to provide and send
-an official certification that validates the availability of funds with respect to the legislative
-measures that are requested by the legislative commissions within a period of five (5)
-business days from when they are required.”
-
-ARTICLE 510. — ARTICLE 31 OF LAW 272-2003, AS AMENDED, IS AMENDED TO
-READ AS FOLLOWS:
-
-“Article 31. – Disposition of Funds.
-
-The Tourism Office will distribute the amounts collected on account of the Tax
-established in Article 24 of this Law, after transferring to the General Fund of the
-Commonwealth the amounts that were previously transferred to the Authority (as set forth
-in the Fiscal Plan of the Commonwealth, if any, in effect at that time), in the following
-order of priority:
-
-(i) two (2) percent of the total Tax collected will be paid monthly to the general funds
-of the Office of Tourism to cover the operating, management, and distribution of tax
-collections, or for any other use provided by the Office of Tourism. (ii) five (5) percent of
-the total Tax collected will enter monthly to the General Fund of the Department of the
-Treasury for Fiscal Years 2005-2006 and 2006-2007, to the coffers of the National Parks
-Company for Years Fiscal 2007-2008 and 2008-2009, and from Fiscal Year 2009-2010 to
-the coffers of the Office of Tourism. As of the year in which the Authority certifies to the
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Department of the Treasury and the Office of Tourism, the start of operations of the
-Convention Center, and during the subsequent ten (10) years, this five percent (5%) will
-be available to cover any shortfall, if any, arising from the operations of the facilities that
-operate the Convention Center District Authority, in reserve that will maintain the Office
-of Tourism. Provided, however, that for each fiscal year and/or each time the Convention
-Center District Authority proposes to present a budget that exceeds the two million five
-hundred thousand dollars ($2,500,000) deficit, the budget of the Convention Center District
-Authority must be presented to the Board of Directors of the Authority to the Office of
-Tourism and the Secretary of the Treasury for Fiscal Years 2005-2006 and 2006-2007 and
-to the Board of Directors of the National Parks Company for Fiscal Years 2007-2008 and
-2008-2009 in a specific meeting for these purposes, and the Board of Directors of the
-Authority and to the Office of Tourism, beginning Fiscal Year 2010-2011 onwards. This
-five percent (5%) will remain available during each fiscal year in a special reserve account
-that the Office of Tourism will maintain to cover any deficit in excess of two million five
-hundred thousand dollars ($2,500,000), arising from the operation of the facilities of the
-Convention Center District Authority. For each fiscal year, any surplus, after covering said
-operational deficit, if any, will be released from the special reserve and will be available
-for use by the Department of the Treasury for the Fiscal Years 2005-2006 and 2006-2007,
-of the National Parks Company for the Fiscal Years 2007-2008 and 2008-2009, and from
-Fiscal Year 2010-2011 for use by the Office of Tourism. As of Fiscal Year 2015-2016, and
-during the subsequent five (5) years, this five percent (5%) will be transferred through
-quarterly contributions by the Department to the Authority to cover the costs associated
-exclusively with the operation of the Puerto Rico Convention Center. Provided, however,
-that for each fiscal year the Convention Center District Authority will present their audited
-financial statements, together with a report evidencing the use of the transferred funds as
-established in subsections (ii) and (iv) of this section to the Board of Directors of the
-Authority and to the Director of the Office of Tourism, at a specific meeting for that
-purpose. If at the end of a fiscal year such audited financial statements reflect a net profit,
-the Convention Center District Authority will return to the Office of Tourism the amount
-generated as net profit without exceeding the total amount transferred by the Office of
-Tourism to the Convention Center District Authority in that same fiscal year, pursuant to
-subsections (ii) and (iv) of this section. (iii) two million five hundred thousand dollars
-($2,500,000) will be transferred by the Office of Tourism to the Convention Center District
-Authority in quarterly contributions of six hundred twenty-five thousand dollars
-($625,000.00) to cover the costs associated exclusively with the operation of the
-Convention Center District. Provided, however, that for each fiscal year and/or each time
-a modified budget is intended to be presented, the budget of the Convention Center
-Authority must be presented to the Authority’s Board of Directors and the Executive
-Director of the Office of Tourism, at a specific meeting to those ends. This amount will be
-transferred as established in this section from Fiscal Year 2015-2016, and for a period of
-five (5) years. (iv) Up to four million dollars ($4,000,000) will remain available during
-each fiscal year, in a special reserve account that the Office of Tourism will maintain for
-operating expenses dedicated to the sector’s specialized matters, its expenses and/or the
-oversight and implementation by the latter of the Destination Marketing Services Contract
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-contemplated in Article 8 of the “Law for the Promotion of Puerto Rico as a Destination.”
-(v) The remainder resulting after the allocations and reserves provided in the subsections
-(i), (ii), (iii) and (iv), up to a maximum of twenty-five million dollars ($25,000,000), will
-be allocated to the Corporation. The funds allocated to the Corporation will be used by it
-for the promotion, marketing, development, and strengthening of the tourism industry in
-Puerto Rico. If the remainder exceeds twenty-five million dollars ($25,000,000), said
-surplus will be used by the Office of Tourism for the performance of its functions dedicated
-to the specialized matters of the sector and its expenses. The Office of Tourism of the
-Department of Economic Development and Commerce will submit monthly to the
-Authority and to the Corporation a breakdown of the collections for the concept of tax.”
-
-ARTICLE 511. — A NEW ARTICLE 7A IS ADDED TO LAW 103-2006, AS AMENDED, TO
-READ AS FOLLOWS:
-
-“Article 7A. — Ministerial Duty of the Office of Management and Budget
-
-In order for the Legislative Assembly to be able to analyze that the Legislative measures
-comply with the Certified Fiscal Plan, the Office of Management and Budget will have the
-ministerial duty to provide and send an official certification that validates the availability
-of funds with respect to the legislative measures that are requested by the legislative
-committees within a term of thirty (30) business days from the time that they are requested.
-Said certification must include the exact amount available, whether greater or less than that
-provided in the measure under consideration.
-
-By issuing the official certification, the Office of Management and Budget guarantees
-the availability of such funds. An official certification where it is reported that the funds
-are committed for a specific work or use other than that provided in the legislative measure
-that is requested must be accompanied by evidence of the obligation, copy of invoices, and
-any other pertinent information that shows the unavailability of such funds.
-
-The process to request the official certifications of availability of funds by the
-legislative commissions will not require any special form or procedure, it will only require
-a letter from the legislative commission requesting the certification in question.
-
-When any permanent, special, or joint committee of the Puerto Rico Legislative
-Assembly presents any report recommending the approval of any legislative measure in
-which an official certification has been requested it will have to include in the
-aforementioned report a section titled “Ministerial Duty of the Office of Management and
-Budget regarding availability of funds.” In this Section, it must assert the fiscal impact, if
-any, that it is estimated that the approval of the measure would have on the budgets of the
-agencies, departments, bodies, instrumentalities, or public corporations. If the Office of
-Management and Budget does not issue the corresponding certification within the time
-provided in this Article, the following text will be included in said Section of the report:
-"The Office of Management and Budget did not submit the official certification of
-availability of funds within the time provided by law breaching the ministerial duty
-provided in Law 103-2006, as amended, better known as the “Law for the Fiscal Reform
-of the Government of the Commonwealth of Puerto Rico of 2006.”
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-ARTICLE 512. — SECTION 3060.11 OF LAW 1-2011, AS AMENDED, IS AMENDED TO
-READ AS FOLLOWS:
-
-“Section 3060.11 - Disposition of Funds.
-
-The product of the taxes and license fees collected pursuant to this Subtitle will enter
-the General Fund of the Puerto Rico Treasury.”
+ARTICLE 512. — Omitted. [SECTION 3060.11 OF LAW 1-2011, AS AMENDED, IS
+AMENDED]
 
 ARTICLE 513. — SECTION 3060.11A OF LAW 1-2011, AS AMENDED, IS ELIMINATED.
 
 ARTICLE 514. — LAW NO. 39 OF MAY 13, 1976, AS AMENDED, IS REPEALED.
 
-ARTICLE 515. — ARTICLE 7.018 OF LAW 107-2020, AS AMENDED, IS AMENDED TO
-READ AS FOLLOWS:
+ARTICLE 515. — Omitted. [ARTICLE 7.018 OF LAW 107-2020, AS AMENDED]
 
-“Article 7.018 - Funds - Trusts; Distribution
-
-The funds in the general trust that the CRIM establishes with the Designated Trustee
-according to subsection (c) of Article 7.003 of this Chapter, will be distributed by CRIM
-in the order of priority indicated below:
-(a) The amount corresponding to the 1.03% special tax will be deposited in the General
-Fund.
-(b) …
-(c) …
-…”
-
-ARTICLE 516. — ARTICLE 7.027 OF LAW 107-2020, AS AMENDED, IS AMENDED TO
-READ AS FOLLOWS:
-
-“Article 7.027 - Collection and Entry of Taxes in Funds and Application of the Product of
-the Taxes (Bond Redemption Fund)
-
-The product of the taxes imposed by Articles 7.025 and 7.026 will enter the general
-trust established by CRIM with the Puerto Rico Financial Advisory and Fiscal Agency
-Authority (AAFAF), in accordance with Chapter I of this book.
-(a) The product of the special property taxes imposed by Section 7.026 will enter the
-General Fund.
-(b) …
-(c) …
-(d) …”
+ARTICLE 516. — Omitted. [ARTICLE 7.027 OF LAW 107-2020, AS AMENDED]
 
 ARTICLE 517. — Adjustment Plan transactions cannot be used to mitigate causes of action under
 Law 3-2013, as amended.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
 
 ARTICLE 518. — REPEAL OF CERTAIN LAWS OR PORTIONS THEREOF.
 
@@ -2844,22 +2208,25 @@ hereafter be deposited to the Commonwealth’s General Fund.
 CHAPTER 6. — MISCELLANEOUS PROVISIONS
 
 Article 601. — Prohibition of the Reduction of the Obligations of the Puerto Rico Sales Tax
-Financing Corporation (COFINA, by its Spanish acronym)
+Financing Corporation (COFINA, by its Spanish acronym) (13 L.P.R.A. § 77)
 
 It is established that the debt services payable under the IVCs in any Fiscal Year will not under
 any circumstances reduce the obligations of the Puerto Rico Sales Tax Financing Corporation
 (COFINA), including the obligations and reserves created.
 
-Article 602. — Authorization to the Governor’s Representative
+Article 602. — Authorization to the Governor’s Representative. (13 L.P.R.A. § 77a)
 
 The responsibilities, powers, duties, and authorizations granted by this Law to the Governor's
 Representative will be limited exclusively to the provisions of this Law and not to future debt
 issuances.
 
-Article 603. — Severability.
+Article 603. — Severability. (13 L.P.R.A. § 77b)
 
 If any clause, paragraph, subparagraph, heading, or part of this Law were annulled or declared
 unconstitutional, the order issued to that effect will not affect, harm, or invalidate the remainder of
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 this Law. The effect of said order will be limited to the clause, paragraph, subparagraph, sentence,
 word, letter, article, provision, section, subsection, title, chapter, subchapter, heading, or part
 thereof that has been so annulled or declared unconstitutional. If the application to a Person or to
@@ -2880,9 +2247,7 @@ not enforced, if the suspensive condition to avoid any cut of pensions to govern
 the Adjustment Plan or the provisions of Article 104 of this Law are left without effect, invalidated
 or decreed unconstitutional.
 
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
-
-Article 604. — Supremacy.
+Article 604. — Supremacy. (13 L.P.R.A. § 73 note)
 
 The provisions of this Law will prevail over any other general or specific provision of any
 other non-federal law or Government regulation that is inconsistent with this Law. This Law is
@@ -2901,29 +2266,21 @@ agency or instrumentality of the Commonwealth shall hereafter be transferred to 
 Commonwealth’s General Fund for disbursement only in accordance with an approved annual
 Budget.
 
-Article 605. — Effectiveness.
+Article 605. — Effectiveness. (13 L.P.R.A. § 73 note)
 
 This Law will take effect immediately after its enactment, except for Chapter 5 of this Law,
 which will take effect on the Date of Effectiveness. The effectiveness of this Law is conditioned
 to the FOMB filing an amended Plan for confirmation by the Title III Court that eliminates the
 Monthly Benefit Modification as defined in the Plan. For the sake of clarity, this act shall
 immediately cease to be in effect and any transactions undertaken pursuant to it if reductions to
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
 the pensions of government employees are decreed or implemented under the Debt Adjustment
 Plan or the restructuring of the debt. The continued effect of this act is contingent upon cero cuts
 to pensions.
 
-Note. This compilation was prepared by the Puerto Rico Office of Management and Budget staff who
-have striven to ensure it is complete and accurate. However, this is not an official compilation and may
-not be completely free of error. It contains all amendments incorporated for reading purposes only. For
-accuracy and exactitude please refer to the act original text and the collection of Laws of Puerto Rico
-Annotated LPRA. The state links acts are property of Legislative Services Office of Puerto Rico. The
-federal links acts are property of US Government Publishing Office GPO. Compiled by the Office of
-
-Management and Budget Library.
-
-See also the Original version Act, as approved by the Puerto Rico Legislature.
-
-“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2011]
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
 
 CAPÍTULO 1. — TABLA DE CONTENIDO
 CAPÍTULO 2 —
@@ -2951,3 +2308,16 @@ MISCELLANEOUS PROVISIONS
 
 Nota: Esta Tabla de Contenido no forma parte de la Ley 53-2021,
 se incluye aquí para la facilidad de los usuarios de este documento.
+
+“Law to End the Bankruptcy of Puerto Rico” [Act No. 53-2021, as amended]
+
+Note. This compilation was prepared by the Puerto Rico Office of Management and Budget staff who
+have striven to ensure it is complete and accurate. However, this is not an official compilation and may
+not be completely free of error. It contains all amendments incorporated for reading purposes only. For
+accuracy and exactitude please refer to the act original text and the collection of Laws of Puerto Rico
+Annotated LPRA. The state links acts are property of Legislative Services Office of Puerto Rico. The
+federal links acts are property of US Government Publishing Office GPO. Compiled by the Office of
+
+Management and Budget Library.
+
+See also the Original version Act, as approved by the Puerto Rico Legislature.
