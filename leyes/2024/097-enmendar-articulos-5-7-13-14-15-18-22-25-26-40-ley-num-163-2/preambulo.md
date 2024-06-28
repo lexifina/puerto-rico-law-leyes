@@ -1,0 +1,29 @@
+# Título y exposición de motivos
+
+Ley Núm. 97 de 28 de junio de 2024
+
+Para enmendar los Artículos 5, 7, 13, 14, 15, 18, 22, 25, 26 y 40 de la Ley 163-2016, conocida como “Ley del Programa de Licenciamiento y Supervisión de Campamentos Públicos y Privados y de Actividades Deportivas y Recreativas en Puerto Rico”, con el propósito de establecer que, como parte de la información a publicarse por el Departamento de Recreación y Deportes, con respecto a los campamentos licenciados, se incluya, el resultado adverso de cualquier investigación, petición, queja o reclamación requiriendo algún remedio o curso de acción que se genere contra un campamento ante el Departamento, cuando advenga final y firme sobre cada caso; hacer correcciones técnicas a la Ley; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Con la aprobación de la Ley 163-2016, conocida como “Ley del Programa de Licenciamiento y Supervisión de Campamentos Públicos y Privados y de Actividades Deportivas y Recreativas en Puerto Rico”, se estableció un denominado “Programa de Licenciamiento y Supervisión de Campamentos y Actividades Deportivas y de Recreación”, adscrito al Departamento de Recreación y Deportes, como el organismo que tendrá, entre otras funciones, la responsabilidad de licenciar y supervisar todos los campamentos públicos y privados, y los programas de actividades deportivas y de recreación que brinden servicios durante todo el año y que pretendan operar o que operen en la jurisdicción de Puerto Rico.
+
+En síntesis, la Ley dispone que un “campamento”, ya sea permanente o temporal, o diurno o residencial, es un establecimiento dedicado a actividades recreativas, deportivas y, cívicas variadas, dirigidas y planificadas en beneficio de los campistas o participantes, en el cual los campistas o participantes permanecen parte o las veinticuatro (24) horas del día.
+
+Hay que indicar que la Ley se promulga amparada en la premisa de que era meritorio transferir la función de licenciamiento de los campamentos del Departamento de la Familia al Departamento de Recreación y Deportes, habida cuenta de que este servicio cumple una misión recreativa y deportiva, que debe ser dirigida por la entidad gubernamental con el peritaje para la atención de la recreación como una actividad deportiva, social, educativa y cultural en Puerto Rico.
+
+Así las cosas, la Ley provee distintos mecanismos para que una persona pueda presentar ante el Departamento de Recreación y Deportes una petición, queja, reclamación, solicitud de investigación o instancia, requiriendo algún remedio o curso de acción. Una vez esta adviene final y firme, puede desembocar en la suspensión o cancelación de la licencia que ostente cualquier campamento que dejare de cumplir con los términos establecidos en la licencia o con los requisitos exigidos por ley, o en la reglamentación aprobada bajo su amparo.
+
+No obstante, aunque la Ley provee para que haya un registro público de los campamentos a los que se les ha expedido una licencia para operar, en el mismo, nada se dice sobre las querellas que se presentan en contra de estos. Básicamente, el registro que se supone mantenga en su portal cibernético el Departamento de Recreación y Deportes, incluye información sobre el (a) nombre del campamento; (b) nombre completo de la persona natural o jurídica que lo opera; (c) lugar de ubicación; (d) instalaciones físicas y servicios que ofrece a su matrícula o residentes; (e) número máximo de matrícula o residentes que puede admitir; (f) canon de servicio; (g) estatus de la licencia del auspiciador; y (h) cualesquiera otros datos que se estimen necesarios.
+
+Si bien es cierto que la publicación de la información descrita en el párrafo que antecede resulta ser sumamente importante que también fuera divulgado el resultado adverso de cualquier querella, queja o denuncia que se genere contra un campamento, cuando la determinación del Departamento de Recreación y Deportes, advenga final y firme.
+
+Esta legislación persigue expandir el beneficio que representan las nuevas tecnologías de información, para lograr un mayor apoderamiento de las familias puertorriqueñas al momento de escoger un campamento donde se realizan actividades recreativas, deportivas y, cívicas variadas, dirigidas y planificadas en beneficio de los campistas o participantes.
+
+A través de lo aquí propuesto, se mantienen informadas a todas las personas que solicitan datos sobre un campamento en particular. La información recopilada no tendría un propósito punitivo, sino que constituye un medio para garantizar la seguridad, protección y bienestar general de los menores en el País.
+
+Con esta Ley, se fortalece la clara política pública que impera en Puerto Rico, con respecto a reconocer la recreación y el deporte como derechos del pueblo; mejorar la calidad de vida en el País, propiciando un mejor uso del tiempo libre para los niños, niñas, jóvenes, adultos, población de edad avanzada y poblaciones especiales; proveer las condiciones adecuadas de seguridad para toda actividad de recreación y deportes, regulando y fiscalizando dichas actividades, organizaciones o individuos; examinar, emitir opiniones o intervenir en toda actividad o asunto relacionado con la recreación y el deporte, como parte de la responsabilidad gubernamental para garantizar el bien común y el interés público; y procurar que se provean las condiciones adecuadas para posibilitar el desarrollo de los niños y niñas que practican actividades físicas organizadas en Puerto Rico.
+
+Finalmente, se hacen ciertas correcciones técnicas a la Ley 163, antes citada, a tono con los cambios surgidos con la aprobación de la Ley del Departamento de Seguridad Pública, la Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico, y la Ley de Registro y Licenciamiento de Instituciones de Educación.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
