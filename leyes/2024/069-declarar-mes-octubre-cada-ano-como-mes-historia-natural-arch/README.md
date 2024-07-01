@@ -1,6 +1,6 @@
-# Ley Núm. 69 de 2 de mayo de 2024: Mes de la Historia Natural del Archipiélago de Puerto Rico
+# Ley Núm. 69 de 2 de mayo de 2024: Para declarar el mes de octubre de cada año como “Mes de la Historia Natural del Archipiélago de Puerto Rico.”
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250612185626 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/69-2024.pdf>
-- Date: 2024-05-02 (fecha de aprobación: "Ley Núm. 69 de 2 de mayo de 2024"; en vigor el 2 de mayo de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024069.htm>
+- Date: 2024-07-01 (cláusula de vigencia: "Esta Ley entrará en vigor el 1 de julio de 2024. ----------------------------------------------------------------------------------"; en vigor el 1 de julio de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 4
