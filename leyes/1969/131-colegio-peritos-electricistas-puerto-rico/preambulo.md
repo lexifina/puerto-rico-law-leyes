@@ -13,7 +13,8 @@ Ley Núm. 301 de 13 de diciembre de 2003
 Ley Núm. 137 de 1 de agosto de 2008
 Ley Núm. 112 de 30 de julio de 2010
 Ley Núm. 192 de 10 de diciembre de 2010
-Ley Núm. 103 de 30 de julio de 2016)
+Ley Núm. 103 de 30 de julio de 2016
+Ley Núm. 100 de 12 de julio de 2024)
 
 Para establecer el Colegio de Peritos Electricistas de Puerto Rico, determinar su organización
 y especificar sus deberes y funciones.
