@@ -25,7 +25,8 @@ Ley Núm. 117 de 13 de septiembre de 2007
 Ley Núm. 238 de 11 de diciembre de 2011
 
 Ley Núm. 94 de 30 de julio de 2016
-Ley Núm. 161 de 9 de agosto de 2016)
+Ley Núm. 161 de 9 de agosto de 2016
+Ley Núm. 102 de 15 de julio de 2024)
 
 Para crear una Junta Examinadora de Peritos Electricistas y establecer sus deberes y facultades;
 establecer los requisitos para la práctica de la profesión de perito electricista en Puerto
