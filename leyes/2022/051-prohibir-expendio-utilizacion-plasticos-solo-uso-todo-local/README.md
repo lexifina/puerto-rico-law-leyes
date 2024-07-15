@@ -1,6 +1,6 @@
-# Ley Núm. 51 de 29 de junio de 2022: Ley para prohibir el expendio y utilización de plásticos de un solo uso en todo local comercial, de venta y distribución autorizada a realizar negocios conforme a las leyes del Estado Libre Asociado de Puerto Rico
+# Ley Núm. 51 de 29 de junio de 2022: Ley para Prohibir el Expendio y Utilización de Plásticos de un Solo Uso en
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2022/lexl2022051.htm>
-- Date: 2022-06-29 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2022-06-29; en vigor el 29 de junio de 2022)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 8
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20241007014857 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/51-2022.pdf>
+- Date: 2024-07-15 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 103 de 15 de julio de 2024; fecha de aprobación de esa última enmienda (15 de julio de 2024); ley original aprobada el 29 de junio de 2022; en vigor el 15 de julio de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 9
