@@ -2,27 +2,23 @@
 
 “Ley de Extensión de Nombramientos a los Maestros con Estatus Transitorio Provisional y
 con Nombramientos Transitorios Elegibles en Cualquier Unidad Académica y los Asistentes
-de Servicios al Estudiante (T1) Adscritos a la Secretaría Asociada de Educación Especial del
+de Servicios al Estudiante (T1 y T2) Adscritos a la Secretaría Asociada de Educación Especial
 
-Departamento de Educación de Puerto Rico”
+del Departamento de Educación de Puerto Rico”
 
 Ley Núm. 56 del 21 de junio de 2019, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 2 de 18 de enero de 2022)
+Ley Núm. 2 de 18 de enero de 2022
+Ley Núm. 104 de 19 de julio de 2024)
 
-Para crear la “Ley de extensión de nombramientos a los maestros con estatus transitorio
-provisional en categorías de difícil reclutamiento bajo la Secretaría Auxiliar de Educación
-Ocupacional y Técnica del Departamento de Educación de Puerto Rico” [Nota: Renominada
-
-“Ley de Extensión de Nombramientos a los Maestros con Estatus Transitorio Provisional y con Nombramientos
-Transitorios Elegibles en Cualquier Unidad Académica y los Asistentes de Servicios al Estudiante (T1) Adscritos a la
-
-Secretaría Asociada de Educación Especial del Departamento de Educación de Puerto Rico” Ley 2-2022] , a los
-fines de disponer que a estos maestros se les extienda su nombramiento por un periodo de
-tres (3) años, mientras completan el cien (100) por ciento de los requisitos para la
-certificación docente correspondiente y obtener un estatus regular; y para otros fines
-relacionados.
+Para crear la “Ley de Extensión de Nombramientos a los Maestros con Estatus Transitorio
+Provisional y con Nombramientos Transitorios Elegibles en Cualquier Unidad Académica
+y los Asistentes de Servicios al Estudiante (T1 y T2) Adscritos a la Secretaría Asociada de
+Educación Especial del Departamento de Educación de Puerto Rico”, a los fines de
+disponer que a estos maestros se les extienda su nombramiento por un periodo de tres (3)
+años, mientras completan el cien (100) por ciento de los requisitos para la certificación
+docente correspondiente y obtener un estatus regular; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
