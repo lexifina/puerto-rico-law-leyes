@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 105 de 23 de julio de 2024
+
+Para enmendar el inciso (d) del Artículo 2 de la Ley 203-2007, según enmendada, conocida como “Carta de Derechos del Veterano Puertorriqueño del Siglo XXI”, a los fines de incluir al “U.S. Space Force” (Fuerza Espacial de los Estados Unidos) en la definición de las Fuerzas Armadas de los Estados Unidos de América, según establecida en la referida Ley; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La incorporación de la entidad de nueva creación conocida como “U.S. Space Force” (Fuerza Espacial de los Estados Unidos) dentro del concepto de fuerzas armadas ha sido una medida tomada en varios estados de Estados Unidos. El “U.S. Space Force” es una rama de las Fuerzas Armadas de los Estados Unidos encargada de la defensa espacial, la vigilancia y el mantenimiento de la infraestructura espacial de los Estados Unidos. Esta entidad fue creada en el año 2019 por la “Ley de Autorización de Defensa Nacional de 2020” y desde entonces ha sido reconocida por algunos estados como una rama de las Fuerzas Armadas a las que se les otorga los mismos derechos y beneficios que a cualquier otro veterano de ésta como de otras ramas de las Fuerzas Armadas de Estados Unidos.Uno de los estados que ha tomado la iniciativa de incluir al “U.S. Space Force” dentro del concepto de fuerzas armadas es Texas. En mayo de 2021, el gobernador de Texas, Greg Abbott, firmó una legislación que permitió que los veteranos del “U.S. Space Force” fueran elegibles para recibir beneficios y servicios de veteranos en Texas. Otro estado que adoptó una legislación similar es Colorado, cuyo gobernador, Jared Polis firmó en abril de 2021, una ley reconociendo los mismos derechos y estableciendo un fondo para ayudar a los veteranos del “U.S. Space Force” a obtener educación y capacitación para la transición a la vida civil.
+
+En Puerto Rico, la legislación vigente sobre los derechos de los veteranos se encuentra contenida en la Ley 203-2007, “Carta de Derechos del Veterano Puertorriqueño del Siglo XXI”. Esta ley establece los derechos y beneficios de los veteranos de Puerto Rico y establece la creación del Consejo de Veteranos de Puerto Rico para supervisar la implementación de esta ley. Entre los beneficios otorgados a los veteranos se encuentran la atención médica, la educación, la capacitación laboral, la vivienda y la pensión.
+
+Así las cosas, resulta importante que la legislación sobre los derechos de los veteranos en Puerto Rico se actualice para incluir a los veteranos del “U.S. Space Force” de manera tal que gocen de los mismos derechos y beneficios que los veteranos de otras ramas. La inclusión esta Rama en la legislación sobre los derechos de los veteranos en Puerto Rico también ayudará a garantizar que los veteranos del “U.S. Space Force” tengan acceso a los servicios y beneficios que necesitan para hacer la transición a la vida civil. Además, ayudará a demostrar el compromiso del Gobierno con los veteranos y a honrar su servicio y sacrificio en defensa de los Estados Unidos.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
