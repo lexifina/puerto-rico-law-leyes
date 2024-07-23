@@ -26,7 +26,11 @@ Ley Núm. 121 de 15 de Diciembre de 2017
 Ley Núm. 139 de 10 de Julio de 2018
 Ley Núm. 242 de 27 de Noviembre de 2018
 Ley Núm. 96 de 1 de Agosto de 2019
-Ley Núm. 54 de 2 de Noviembre de 2021)
+Ley Núm. 54 de 2 de Noviembre de 2021
+Ley Núm. 77 de 10 de Mayo de 2024
+Ley Núm. 86 de 28 de Mayo de 2024
+Ley Núm. 101 de 15 de Julio de 2024
+Ley Núm. 109 de 23 de Julio de 2024)
 
 Para establecer la “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003”;
 derogar el Plan de Reorganización de la Rama Judicial Núm. 1 de 28 de julio de 1994,
@@ -40,8 +44,8 @@ La fuente del Poder Judicial se encuentra en la Constitución del Estado Libre A
 Puerto Rico, aprobada en 1952, que creó el Tribunal Supremo de Puerto Rico como el tribunal de
 última instancia y estableció un sistema judicial unificado e integrado. En el orden constitucional
 se le dio al Poder Judicial la responsabilidad de mantener la confianza del pueblo y de asegurarle
-a cada puertorriqueño y puertorriqueña el disfrute pleno de sus derechos así como de sus
 
+a cada puertorriqueño y puertorriqueña el disfrute pleno de sus derechos así como de sus
 responsabilidades. Luego de la Constitución de 1952 se aprobaron diversas leyes para poner en
 vigor los principios allí consignados.
 
@@ -87,31 +91,35 @@ propósitos:
 
 a. Fortalecer a la Rama Judicial en todas sus dimensiones, otorgándole facultad sobre las
 determinaciones de las sedes y las salas de los tribunales.
+
 b. Promover una pronta solución de los casos y controversias, al permitir al Juez Presidente
 del Tribunal Supremo la revisión de las competencias de cada tribunal, asignando y
 reasignando competencias de la manera más eficiente y equitativa dirigida a una mejor
-distribución de la carga judicial y permitiéndole además designar jueces para atender asuntos
-especiales y de superior jerarquía; así como conceder compensaciones adicionales a aquellos
-jueces que demuestren su compromiso en el servicio judicial.
-c. Atender los reclamos de la ciudadanía de contar con una Judicatura altamente cualificada
-con el comportamiento y el temperamento judicial que requiere la delicada función de impartir
+distribución de la carga judicial y permitiéndole además designar jueces para atender
+asuntos especiales y de superior jerarquía; así como conceder compensaciones adicionales
+a aquellos jueces que demuestren su compromiso en el servicio judicial.
 
-justicia, adoptar Cánones de Ética Judicial que reflejen la expectativa de la sociedad respecto
-a la Judicatura, mediante el reconocimiento de la relación fiduciaria que debe existir entre el
-Juez y la comunidad, y establecer programas educativos compulsorios para los miembros de la
-Judicatura.
+c. Atender los reclamos de la ciudadanía de contar con una Judicatura altamente cualificada
+con el comportamiento y el temperamento judicial que requiere la delicada función de
+impartir justicia, adoptar Cánones de Ética Judicial que reflejen la expectativa de la
+sociedad respecto a la Judicatura, mediante el reconocimiento de la relación fiduciaria que
+debe existir entre el Juez y la comunidad, y establecer programas educativos compulsorios
+para los miembros de la Judicatura.
+
 d. Proveer a la Rama Judicial con los mecanismos necesarios para responder rápidamente a
-los cambios y procesos judiciales expeditos e institucionalizar métodos alternos en la solución
-de conflictos.
+los cambios y procesos judiciales expeditos e institucionalizar métodos alternos en la
+solución de conflictos.
+
 e. Disponer un mayor acceso efectivo a los tribunales; reconocer la necesidad de
 representación legal de oficio a personas de escasos recursos económicos; establecer
-programas de educación ciudadana y orientación a las partes, a través de materiales educativos
-que faciliten el entendimiento de las controversias legales y orientar sobre los derechos y
-responsabilidades de los ciudadanos.
+programas de educación ciudadana y orientación a las partes, a través de materiales
+educativos que faciliten el entendimiento de las controversias legales y orientar sobre los
+derechos y responsabilidades de los ciudadanos.
+
 f. Adoptar una clara y precisa política pública que reconozca la necesidad de una Rama
 Judicial independiente, eficiente, con un enfoque sensible y humanista.
-
 En virtud de la presente Ley, se reconoce y afirma que la Rama Judicial será independiente,
+
 accesible y cumplirá sus servicios de manera equitativa, rápida, económica, sensible y con un
 enfoque humanista. La Judicatura estará altamente cualificada y dispondrá de medios para su
 educación continua. También contará con un liderazgo estratégico y compartido que permita el
@@ -138,7 +146,7 @@ Decrétase por la Asamblea Legislativa de Puerto Rico:
 
 CAPITULO 1. — TITULO Y DECLARACIÓN DE PRINCIPIOS Y OBJETIVOS
 
-Artículo 1.001. — Título de la Ley (4 L.P.R.A. § 24)
+Artículo 1.001. — Título de la Ley (4 L.P.R.A. § 2)
 
 Esta Ley se conocerá y podrá ser citada como “Ley de la Judicatura del Estado Libre
 Asociado de Puerto Rico de 2003”.
@@ -146,37 +154,40 @@ Asociado de Puerto Rico de 2003”.
 Artículo 1.002. — Declaración de Principios y Objetivos (4 L.P.R.A. § 24a)
 
 Se establecen como principios y objetivos fundamentales de esta Ley que la Rama Judicial:
-(a) Será independiente y accesible a la ciudadanía; prestará servicios de manera equitativa, sensible
-y con un enfoque humanista y operará bajo sistemas para el manejo de casos de forma efectiva y
-rápida, sin menoscabar los derechos sustantivos y procesales de la ciudadanía.
+(a) Será independiente y accesible a la ciudadanía; prestará servicios de manera equitativa,
+
+sensible y con un enfoque humanista y operará bajo sistemas para el manejo de casos de
+forma efectiva y rápida, sin menoscabar los derechos sustantivos y procesales de la
+ciudadanía.
 (b) Contará con un liderazgo estratégico, que permita el desarrollo de diseños y métodos
 administrativos ágiles, así como con una infraestructura adecuada y tecnología avanzada y
 eficiente para responder a los cambios sociales.
 (c) Promoverá una sociedad menos litigiosa, fomentando otros métodos para solucionar
 controversias y una amplia participación de todos los sectores involucrados.
-(d) Establecerá y mantendrá una relación abierta con las otras ramas de gobierno y sectores de la
-sociedad civil que permita y facilite la colaboración para el desarrollo de una sociedad sana.
+(d) Establecerá y mantendrá una relación abierta con las otras ramas de gobierno y sectores de
+la sociedad civil que permita y facilite la colaboración para el desarrollo de una sociedad
+sana.
 (e) Mantendrá jueces altamente cualificados y dispondrá de medios de aprendizaje constantes.
 
 CAPITULO 2. — TRIBUNAL GENERAL DE JUSTICIA
 
 Artículo 2.001. — Poder Judicial de Puerto Rico (4 L.P.R.A. § 24b)
 
-Los Jueces del Tribunal de Primera Instancia serán nombrados por el Gobernador con el
-consejo y consentimiento del Senado. En el proceso de selección de jueces se tomarán en cuenta
-los principios y objetivos de esta Ley, de manera que los seleccionados estén altamente
-cualificados para el cargo.
+El Poder Judicial del Estado Libre Asociado de Puerto Rico constituirá un sistema judicial
+unificado en lo concerniente a jurisdicción, funcionamiento y administración. Estará compuesto
+por el Tribunal Supremo como tribunal de última instancia, el Tribunal de Apelaciones como
+tribunal intermedio y por el Tribunal de Primera Instancia, los que conjuntamente constituirán el
+Tribunal General de Justicia.
 
-El Tribunal de Primera Instancia quedará constituido por doscientos cincuenta y tres (253)
-Jueces Superiores y ochenta y cinco (85) Jueces Municipales.
+El Estado Libre Asociado de Puerto Rico estará constituido en un solo distrito judicial,
+sobre el cual el Tribunal General de Justicia ejercerá su poder y autoridad.
 
-Los Jueces Superiores deberán tener, al menos, siete (7) años de experiencia profesional
-posterior a su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y
-desempeñarán su cargo por el término de dieciséis (16) años.
+La creación, supresión de tribunales y la determinación de su competencia y organización
+se hará por la Asamblea Legislativa, a petición de la Rama Judicial.
 
-Los Jueces Municipales deberán tener, al menos, tres (3) años de experiencia profesional
-posterior a su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y
-desempeñarán su cargo por el término de doce (12) años.
+Nada de lo dispuesto en este capítulo se interpretará como que la Asamblea Legislativa
+delega, restringe, limita o condiciona sus facultades constitucionales dispuestas en el Art. V de la
+Constitución del Estado Libre Asociado de Puerto Rico.
 
 Artículo 2.002. — Facultad para adoptar Reglas (4 L.P.R.A. § 24c)
 
@@ -218,18 +229,23 @@ mejoramiento y la efectiva administración de la justicia.
 
 Artículo 2.006. — Educación Judicial (4 L.P.R.A. § 24g)
 
-El Juez Presidente del Tribunal Supremo establecerá un sistema de educación judicial con el
-objetivo de promover el mejoramiento profesional e intelectual y el desarrollo de aptitudes de los
-jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones como funcionarios
+El Juez Presidente del Tribunal Supremo establecerá un sistema de educación judicial con
+el objetivo de promover el mejoramiento profesional e intelectual y el desarrollo de aptitudes de
+los jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones como funcionarios
 sensibles, justos, eficientes y efectivos en la administración de la justicia. Entre otros, dicho
 
 sistema implantará programas educativos periódicos para jueces de nuevo nombramiento, así
-como programas dirigidos a atender las necesidades de educación jurídica continua compulsoria
+como programas dirigidos a entender las necesidades de educación jurídica continua compulsoria
 de todos los jueces. Disponiéndose, que como parte inherente del referido sistema de educación
 judicial, a los jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones se les
-requerirá que cada dos años tomen adiestramientos sobre los temas de maltrato y protección de
+requerirá que cada dos años tomen adiestramiento sobre los temas de maltrato y protección de
 menores y sobre los cambios en políticas y procedimientos relacionados a la “Ley para la
-Seguridad, Bienestar y Protección de Menores”.
+Seguridad, Bienestar y Protección de Menores”. A su vez, se les requerirá algún taller, módulo, o
+adiestramiento que incluya temas que sensibilicen el servicio hacia la comunidad de inmigrantes,
+dando a conocer las necesidades particulares de estas personas, los derechos humanos y civiles
+que les cobijan, los distintos estados migratorios que existen, las entidades del Gobierno Federal
+y local, así como del tercer sector, que proveen los servicios necesarios para estas personas, y las
+conductas de prejuicio que no se tolerarán en el servicio público.
 
 Artículo 2.007. — Licencias Sabáticas (4 L.P.R.A. § 24h)
 
@@ -262,11 +278,11 @@ Artículo 2.010. — Facultades para la Administración de Documentos Inservible
 El Juez Presidente del Tribunal Supremo o el Director Administrativo de los Tribunales
 por delegación de éste, establecerá las normas y el procedimiento para vender los documentos
 oficiales, judiciales y cualesquiera otros documentos que declare inservibles una vez destruidos e
+
 irreproducibles conforme a las Normas del Programa de Conservación y Disposición de
 Documentos de la Rama Judicial, y que tengan valor comercial en el mercado de compra y venta
 de papeles para proceder a su venta. Las normas y el procedimiento aprobado a esos fines, estará
 acorde con la política pública del Estado Libre Asociado de Puerto Rico en cuanto a la disposición
-
 de desperdicios sólidos ya sea mediante la reducción y reciclaje de éstos o mediante otros procesos
 establecidos por ley.
 
@@ -297,9 +313,8 @@ Los fondos que se generen de conformidad con esta Ley no menoscabarán en ningun
 forma la asignación de fondos en años siguientes para gastos ordinarios y de funcionamiento para
 la Rama Judicial.
 
-Artículo 2.011-A. — Fondos Depositados por las Partes en Cualquier Proceso Judicial [Nota:
-
-La Ley 54 2021 añadió este Artículo]
+Artículo 2.011-A. — Fondos Depositados por las Partes en Cualquier Proceso Judicial. (4
+L.P.R.A. § 24i-4) [Nota: La Ley 54 2021 añadió este Artículo]
 
 Los fondos depositados por las partes en cualquier proceso judicial, serán transferidos,
 depositados y mantenidos, a partir de la vigencia de esta Ley, en cuentas CIFAA y los intereses
@@ -317,7 +332,6 @@ cumplimiento de los principios y objetivos de esta Ley.
 
 A tenor con lo dispuesto por la Constitución de Puerto Rico respecto a un sistema judicial
 unificado, el Juez Presidente tendrá la facultad exclusiva de designar y asignar a los jueces
-
 administradores, conforme al Artículo 2.013 de esta Ley, y el Tribunal Supremo designará y
 asignará los jueces para celebrar sesiones en el Tribunal de Primera Instancia, y los jueces a los
 diversos paneles del Tribunal de Apelaciones de conformidad con las reglas de administración que
@@ -366,7 +380,6 @@ especial, no sujeta al Artículo 177 del Código Político, según enmendado, qu
 sueldo que por ley les corresponda y durante el término que dure tal designación. El Juez
 Presidente determinará mediante orden la cuantía de esta compensación, a tenor de lo dispuesto en
 esta Ley. Al establecer la compensación se podrán tomar en consideración las condiciones
-
 especiales de trabajo, las realidades administrativas de la Rama Judicial, del tribunal de la región
 judicial o sede de que se trate, el número de jueces y empleados bajo su supervisión, el Plan de
 Retribución vigente en la Rama Judicial, la proporción de la compensación con los sueldos de
@@ -413,7 +426,6 @@ Administrativo en caso de renuncia, ausencia temporal o incapacidad.
 
 El Director Administrativo de los Tribunales, los funcionarios y los empleados de la
 Oficina de Administración de los Tribunales, excepto los abogados de dicha oficina en relación
-
 con el desempeño de funciones oficiales o del notariado, no podrán ejercer la profesión de abogado
 ni el notariado mientras ocupen tales cargos o empleos.
 
@@ -454,21 +466,22 @@ poderes: (4 L.P.R.A. § 24o)
 
 (a) Mantener y asegurar el orden en su presencia.
 (b) Mantener el orden en los procedimientos ante su consideración o ante la consideración de
-cualquier persona comisionada por éstos para llevar a cabo una investigación o procedimiento
-judicial.
-(c) Disponer que se tramiten con arreglo a la ley los procedimientos ante su consideración y los
-seguidos ante sus funcionarios.
-(d) Hacer cumplir las sentencias, órdenes y providencias, así como las órdenes que dicte un juez
-fuera del estrado, en acciones o procedimientos pendientes ante los tribunales.
 
-(e) Dirigir en bien de la justicia, la conducta de sus funcionarios y de cualquier persona interesada
-en cualquier procedimiento ante su consideración, en cualquier asunto pertinente a dicho
-procedimiento.
-(f) Ordenar la comparecencia de personas que hayan de prestar declaración en un procedimiento
-ante su consideración.
+cualquier persona comisionada por éstos para llevar a cabo una investigación o
+procedimiento judicial.
+(c) Disponer que se tramiten con arreglo a la ley los procedimientos ante su consideración y
+los seguidos ante sus funcionarios.
+(d) Hacer cumplir las sentencias, órdenes y providencias, así como las órdenes que dicte un
+juez fuera del estrado, en acciones o procedimientos pendientes ante los tribunales.
+(e) Dirigir en bien de la justicia, la conducta de sus funcionarios y de cualquier persona
+interesada en cualquier procedimiento ante su consideración, en cualquier asunto pertinente
+a dicho procedimiento.
+(f) Ordenar la comparecencia de personas que hayan de prestar declaración en un
+procedimiento ante su consideración.
 (g) Recibir juramentos en procedimientos pendientes ante ellos y en todos los casos en que lo
 requiera el ejercicio de sus poderes y deberes.
-(h) Inspeccionar y corregir sus providencias y órdenes con el fin de ajustarlas a la ley y la justicia.
+(h) Inspeccionar y corregir sus providencias y órdenes con el fin de ajustarlas a la ley y la
+justicia.
 (i) Recibir y certificar la constancia del cumplimiento de la sentencia o fallo de un tribunal.
 (j) Castigar por desacato.
 (k) Ejercer otros poderes afines a su cargo que sean necesarios y convenientes para el
@@ -484,10 +497,16 @@ temperamento judicial, demostrar responsabilidad y habilidad para ejercer las fu
 
 Ningún juez ejercerá la profesión de abogado o el notariado.
 
-Artículo 2.019. — Vencimiento de términos (4 L.P.R.A. § 24q)
+Artículo 2.019. — Comienzo y Vencimiento de términos (4 L.P.R.A. § 24q)
+
+El término de un nombramiento para ocupar el cargo de Juez Municipal, Juez Superior o
+Juez del Tribunal de Apelaciones comenzará a transcurrir en la fecha desde que el Gobernador
+extienda el nombramiento mediante la expedición de la credencial correspondiente. El Gobernador
+notificará en un término de un (1) día laborable a la Oficina de Administración de los Tribunales
+y al Senado de Puerto Rico, la fecha en que expidió las credenciales para estos jueces.
 
 Cuando un juez fuese renominado y confirmado, el término del nuevo nombramiento
-comenzará a decursar desde la fecha en que venció el término anterior. Si la renominación no fuere
+comenzará a cursar desde la fecha en que venció el término anterior. Si la renominación no fuere
 confirmada o fuere rechazada por el Senado, el juez cesará en sus funciones inmediatamente.
 
 Si el juez continúa en funciones en violación a lo dispuesto en este Artículo, serán nulas e
@@ -506,47 +525,50 @@ Artículo 3.002. — Competencia del Tribunal Supremo (4 L.P.R.A. § 24s)
 
 El Tribunal Supremo o cada una de sus Salas conocerán de los siguientes asuntos:
 (a) En primera instancia, del recurso de mandamus, hábeas corpus, quo warranto, auto inhibitorio
-y de aquellos otros recursos y causas que se determinen por ley. Asimismo, cada uno de los jueces
-de dicho Tribunal podrá conocer en primera instancia de los recursos de hábeas corpus y
-mandamus, pero su resolución en tales casos estará sujeta a revisión por el Tribunal Supremo, el
-cual, siempre que ello fuere solicitado por parte interesada dentro de los diez (10) días después que
-le fuere notificada, revisará la resolución del juez en cualesquiera de tales casos y dictará la
-sentencia que a su juicio proceda.
+
+y de aquellos otros recursos y causas que se determinen por ley. Asimismo, cada uno de los
+jueces de dicho Tribunal podrá conocer en primera instancia de los recursos de hábeas corpus
+y mandamus, pero su resolución en tales casos estará sujeta a revisión por el Tribunal Supremo,
+el cual, siempre que ello fuere solicitado por parte interesada dentro de los diez (10) días
+después que le fuere notificada, revisará la resolución del juez en cualesquiera de tales casos y
+dictará la sentencia que a su juicio proceda.
 (b) Mediante recurso de apelación, las sentencias finales que dicte el Tribunal de Apelaciones en
-las cuales se haya determinado la inconstitucionalidad de una ley, resolución conjunta, resolución
-concurrente, regla o reglamento de una agencia o instrumentalidad pública, u ordenanza municipal,
-al amparo de la Constitución de los Estados Unidos de América o de la Constitución del Estado
-Libre Asociado de Puerto Rico.
+las cuales se haya determinado la inconstitucionalidad de una ley, resolución conjunta,
+resolución concurrente, regla o reglamento de una agencia o instrumentalidad pública, u
+ordenanza municipal, al amparo de la Constitución de los Estados Unidos de América o de la
+Constitución del Estado Libre Asociado de Puerto Rico.
 (c) Mediante recurso de apelación, cuando se plantee la existencia de un conflicto entre sentencias
 del Tribunal de Apelaciones en casos apelados ante ese Tribunal.
 (d) Mediante auto de certiorari, a ser expedido discrecionalmente, revisará las demás sentencias o
-resoluciones del Tribunal de Apelaciones, en los términos dispuestos en las Reglas procesales o
-en leyes especiales.
+resoluciones del Tribunal de Apelaciones, en los términos dispuestos en las Reglas procesales
+o en leyes especiales.
 (e) Mediante auto de certificación, a ser expedido discrecionalmente, motu proprio, o a solicitud
-de parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto pendiente
-ante el Tribunal de Apelaciones cuando se plantee la existencia de un conflicto entre decisiones
-previas del Tribunal de Apelaciones, se planteen cuestiones noveles de derecho, o se planteen
-cuestiones de alto interés público que incluyan cualquier cuestión constitucional sustancial al
-amparo de la Constitución del Estado Libre Asociado de Puerto Rico o de la Constitución de
-Estados Unidos.
-(f) Mediante auto de certificación, a ser expedido discrecionalmente, motu proprio o a solicitud de
-parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto pendiente
-ante el Tribunal de Primera Instancia cuando se plantee la existencia de un conflicto entre
-decisiones previas del Tribunal de Apelaciones, se planteen cuestiones noveles de derecho, o se
-planteen cuestiones de alto interés público que incluyan cualquier cuestión constitucional
-sustancial al amparo de la Constitución de Puerto Rico o de la Constitución de Estados Unidos.
-(g) Mediante auto de certificación, podrá conocer de cualquier asunto que le fuere certificado por
-el Tribunal Supremo de Estados Unidos de América, un Tribunal de Apelaciones de Circuito de
-Estados Unidos de América, un Tribunal de Distrito de los Estados Unidos de América o el más
-alto tribunal apelativo de cualesquiera de los estados de Estados Unidos de América, cuando así
-lo solicite cualesquiera de dichos tribunales, de existir ante el tribunal solicitante cualquier asunto
-judicial en el que estén implicados cuestiones de derecho puertorriqueño que puedan determinar
-el resultado del mismo y respecto al cual, en la opinión del tribunal solicitante, no existan
-precedentes claros en la jurisprudencia de este Tribunal.
-(h) Mediante recurso gubernativo de una calificación final de un Registrador de la Propiedad,
-denegando el asiento solicitado por el peticionario de conformidad con el término y los requisitos
-en la Ley Núm. 198 de 8 de agosto de 1979 [Nota: Derogada y sustituida por la Ley 210-2015].
+de parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto
+pendiente ante el Tribunal de Apelaciones cuando se plantee la existencia de un conflicto entre
+decisiones previas del Tribunal de Apelaciones, se planteen cuestiones noveles de derecho, o
+se planteen cuestiones de alto interés público que incluyan cualquier cuestión constitucional
+sustancial al amparo de la Constitución del Estado Libre Asociado de Puerto Rico o de la
+Constitución de Estados Unidos.
+(f) Mediante auto de certificación, a ser expedido discrecionalmente, motu proprio o a solicitud
+de parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto
+pendiente ante el Tribunal de Primera Instancia cuando se plantee la existencia de un conflicto
 
+entre decisiones previas del Tribunal de Apelaciones, se planteen cuestiones noveles de
+derecho, o se planteen cuestiones de alto interés público que incluyan cualquier cuestión
+constitucional sustancial al amparo de la Constitución de Puerto Rico o de la Constitución de
+Estados Unidos.
+(g) Mediante auto de certificación, podrá conocer de cualquier asunto que le fuere certificado por
+el Tribunal Supremo de Estados Unidos de América, un Tribunal de Apelaciones de Circuito
+de Estados Unidos de América, un Tribunal de Distrito de los Estados Unidos de América o el
+más alto tribunal apelativo de cualesquiera de los estados de Estados Unidos de América,
+cuando así lo solicite cualesquiera de dichos tribunales, de existir ante el tribunal solicitante
+cualquier asunto judicial en el que estén implicados cuestiones de derecho puertorriqueño que
+puedan determinar el resultado del mismo y respecto al cual, en la opinión del tribunal
+solicitante, no existan precedentes claros en la jurisprudencia de este Tribunal.
+(h) Mediante recurso gubernativo de una calificación final de un Registrador de la Propiedad,
+denegando el asiento solicitado por el peticionario de conformidad con el término y los
+requisitos en la Ley Núm. 198 de 8 de agosto de 1979 [Nota: Derogada y sustituida por la Ley 210-
+2015].
 (i) De cualesquiera otros recursos y causas que se determinen por ley especial.
 
 CAPITULO 4. — TRIBUNAL INTERMEDIO: TRIBUNAL DE APELACIONES
@@ -560,18 +582,29 @@ establecidas por ley.
 Artículo 4.002. — Propósitos y Objetivos del Tribunal de Apelaciones (4 L.P.R.A. § 24u)
 
 El Tribunal de Apelaciones cumplirá el propósito de proveer a los ciudadanos de un foro
-apelativo mediante el cual un panel de no menos de tres (3) jueces revisará, como cuestión de
-derecho, las sentencias finales del Tribunal de Primera Instancia, así como las decisiones finales
+
+apelativo mediante el cual un panel de no menos de tres (3) jueces revisará, como cuestión
+
+de derecho, las sentencias finales del Tribunal de Primera Instancia, así como las decisiones finales
+
 de los organismos y agencias administrativas y de forma discrecional cualquier otra resolución u
+
 orden dictada por el Tribunal de Primera Instancia. La revisión como cuestión de derecho de las
+
 decisiones finales de los organismos y agencias administrativas se tramitará de conformidad con
+
 las disposiciones de la Ley Núm. 170 de 12 de agosto de 1998, según enmendada, conocida como
+
 “Ley de Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
 El Tribunal de Apelaciones deberá cumplir con el objetivo de esta Ley de dar mayor acceso
+
 a la ciudadanía a los procesos judiciales. Deberá ofrecer acceso fácil, económico y efectivo a sus
+
 procedimientos, eliminando obstáculos y barreras que impidan impartir justicia apelativa a los
+
 ciudadanos con reclamos válidos.
+
 Artículo 4.003. — Jueces, número, requisitos (4 L.P.R.A. § 24v)
 
 El Tribunal de Apelaciones se compondrá de treinta y nueve (39) jueces, incluyendo los
@@ -591,7 +624,6 @@ acceso fácil, económico y efectivo a dicho Tribunal. El reglamento interno del
 Apelaciones contendrá, sin limitarse a ello, reglas dirigidas a reducir al mínimo 4 número de
 recursos desestimados por defectos de forma o de notificación, reglas que provean oportunidad
 razonable para la corrección de defectos de forma o de notificación que no afecten los derechos de
-
 las partes, y reglas que permitan la comparecencia efectiva de apelantes por derecho propio y en
 forma pauperis.
 
@@ -604,25 +636,29 @@ Artículo 4.006. — Competencia del Tribunal de Apelaciones (4 L.P.R.A. § 24y)
 
 El Tribunal de Apelaciones conocerá de los siguientes asuntos:
 (a) Mediante recurso de apelación de toda sentencia final dictada por el Tribunal de Primera
+
 Instancia.
-(b) Mediante auto de Certiorari expedido a su discreción, de cualquier resolución u orden dictada
-por el Tribunal de Primera Instancia.
+(b) Mediante auto de Certiorari expedido a su discreción, de cualquier resolución u orden
+
+dictada por el Tribunal de Primera Instancia.
 (c) Mediante recurso de revisión judicial, que se acogerá como cuestión de derecho, de las
-decisiones, órdenes y resoluciones finales de organismos o agencias administrativas. En estos
-casos, la mera presentación del recurso no paralizará el trámite en el organismo o agencia
-administrativa ni será obligatoria la comparecencia del Estado Libre Asociado ante el foro
-apelativo a menos que así lo determine el Tribunal. El procedimiento a seguir será de acuerdo con
-lo establecido por la Ley Núm. 170 de 12 de agosto de 1988, según enmendada, conocida como la
-“Ley de Procedimiento Administrativo Uniforme del Estado Libre Asociado de Puerto Rico” [Nota:
-Derogada y sustituida por la Ley 38-2017].
+
+decisiones, órdenes y resoluciones finales de organismos o agencias administrativas. En
+estos casos, la mera presentación del recurso no paralizará el trámite en el organismo o
+agencia administrativa ni será obligatoria la comparecencia del Estado Libre Asociado ante
+el foro apelativo a menos que así lo determine el Tribunal. El procedimiento a seguir será
+de acuerdo con lo establecido por la Ley Núm. 170 de 12 de agosto de 1988, según
+enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del Estado
+Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
 (d) Cualquier panel del Tribunal de Apelaciones podrá expedir autos de hábeas corpus y de
 mandamus. Asimismo, cada uno de los jueces de dicho Tribunal podrá conocer en primera
-instancia de los recursos de hábeas corpus y mandamus, pero su resolución en tales casos estará
-sujeta a revisión por el Tribunal de Apelaciones, en cuyo caso, siempre que ello fuera solicitado
-por parte interesada dentro de los diez (10) días después que le fuera notificada, el Tribunal
-Supremo nombrará un panel especial no menor de tres (3) jueces ni mayor de cinco (5) jueces que
-revisará la resolución del Juez en cualesquiera de tales casos y dictará la sentencia que a su juicio
-proceda.
+instancia de los recursos de hábeas corpus y mandamus, pero su resolución en tales casos
+
+estará sujeta a revisión por el Tribunal de Apelaciones, en cuyo caso, siempre que ello fuera
+solicitado por parte interesada dentro de los diez (10) días después que le fuera notificada,
+el Tribunal Supremo nombrará un panel especial no menor de tres (3) jueces ni mayor de
+cinco (5) jueces que revisará la resolución del Juez en cualesquiera de tales casos y dictará
+la sentencia que a su juicio proceda.
 (e) Cualquier otro asunto determinado por ley especial.
 
 Artículo 4.007. — Funcionamiento del Tribunal de Apelaciones (4 L.P.R.A. § 24z)
@@ -671,13 +707,13 @@ cualificados para el cargo.
 El Tribunal de Primera Instancia quedará constituido por doscientos cincuenta y tres (253)
 Jueces Superiores y ochenta y cinco (85) Jueces Municipales.
 
-Los Jueces Superiores deberán tener siete (7) años de experiencia profesional posterior a
-su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y desempeñarán su cargo
-por el término de doce (12) años.
+Los Jueces Superiores deberán tener, al menos, siete (7) años de experiencia profesional
+posterior a su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y
+desempeñarán su cargo por el término de dieciséis (16) años.
 
-Los Jueces Municipales deberán tener tres (3) años de experiencia profesional posterior a
-su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y desempeñarán su cargo
-por el término de doce (12) años.
+Los Jueces Municipales deberán tener, al menos, tres (3) años de experiencia profesional
+posterior a su admisión al ejercicio de la abogacía en Puerto Rico y serán nombrados y
+desempeñarán su cargo por el término de doce (12) años.
 
 Artículo 5.003. — Competencia de los Jueces Superiores (4 L.P.R.A. § 25c)
 
@@ -691,56 +727,68 @@ Los Jueces Municipales tendrán facultad para considerar, atender y resolver los
 asuntos:
 (a) En lo civil:
 
-(1) En procedimientos sobre estados provisionales de derecho dispuestos en la Ley Núm. 140
-de 23 de julio de 1974, según enmendada, conocida como “Ley sobre Controversias y Estados
-Provisionales de Derecho”.
-(2) En toda petición de ingreso involuntario presentada al amparo de la Ley Núm. 408 de 2 de
-octubre de 2000, según enmendada, conocida como “Ley de Salud Mental de Puerto Rico”.
-(3) En toda petición de orden protectora presentada conforme a la Ley Núm. 342 de 16 de
-diciembre de 1999, según enmendada, conocida como “Ley para el Amparo de Menores en el
-Siglo XXI” [Nota: Derogada por la Ley 177-2003; derogada y sustituida por la Ley 246-2011].
-(4) En toda petición de orden de protección presentada conforme a la Ley Núm. 54 de 15 de
-agosto de 1989, según enmendada, conocida como “Ley para la Prevención e Intervención con
-la Violencia Doméstica”.
-(5) En toda petición de orden de protección presentada conforme a la Ley Núm. 284 de 21 de
-agosto de 1999, según enmendada, conocida como “Ley Contra el Acecho en Puerto Rico”.
+(1) En procedimientos sobre estados provisionales de derecho dispuestos en la Ley
+Núm. 140 de 23 de julio de 1974, según enmendada, conocida como “Ley sobre
+Controversias y Estados Provisionales de Derecho”.
+
+(2) En toda petición de ingreso involuntario presentada al amparo de la Ley Núm. 408
+de 2 de octubre de 2000, según enmendada, conocida como “Ley de Salud Mental
+de Puerto Rico”.
+
+(3) En toda petición de orden protectora presentada conforme a la Ley Núm. 342 de 16
+de diciembre de 1999, según enmendada, conocida como “Ley para el Amparo de
+Menores en el Siglo XXI” [Nota: Derogada por la Ley 177-2003; derogada por la Ley 246-2011;
+
+derogada y sustituida por la Ley 57-2023].
+
+(4) En toda petición de orden de protección presentada conforme a la Ley Núm. 54 de
+15 de agosto de 1989, según enmendada, conocida como “Ley para la Prevención
+e Intervención con la Violencia Doméstica”.
+
+(5) En toda petición de orden de protección presentada conforme a la Ley Núm. 284 de
+21 de agosto de 1999, según enmendada, conocida como “Ley Contra el Acecho en
+Puerto Rico”.
+
 (6) En los recursos de revisión por la expedición de un boleto administrativo bajo las
-disposiciones de la Ley Núm. 22 de 7 de enero de 2000, según enmendada, conocida como
-“Ley de Vehículos y Tránsito de Puerto Rico”.
-(7) En las reposesiones bajo las disposiciones de la Ley Núm. 208 de 17 de agosto de 1995,
-según enmendada, conocida como “Ley de Transacciones Comerciales”.
-(8) En todo asunto civil en que la cuantía en controversia, reclamación legal o valor de la
-propiedad en disputa no exceda de cinco mil (5,000) dólares, sin incluir intereses, costas y
-honorarios de abogado, incluyendo reposesiones, ejecuciones de hipoteca mobiliaria o de
-cualquier otro gravamen sobre propiedad mueble cuya cuantía no exceda de cinco mil (5,000)
-dólares, y reclamaciones bajo la Regla 60 de Procedimiento Civil, según enmendada.
+disposiciones de la Ley Núm. 22 de 7 de enero de 2000, según enmendada, conocida
+como “Ley de Vehículos y Tránsito de Puerto Rico”.
+
+(7) En las reposesiones bajo las disposiciones de la Ley Núm. 208 de 17 de agosto de
+1995, según enmendada, conocida como “Ley de Transacciones Comerciales”.
+
+(8) En todo asunto civil en que la cuantía en controversia, reclamación legal o valor de
+la propiedad en disputa no exceda de cinco mil (5,000) dólares, sin incluir intereses,
+costas y honorarios de abogado, incluyendo reposesiones, ejecuciones de hipoteca
+mobiliaria o de cualquier otro gravamen sobre propiedad mueble cuya cuantía no
+exceda de cinco mil (5,000) dólares, y reclamaciones bajo la Regla 60 de
+Procedimiento Civil, según enmendada.
+
 (b) En lo criminal:
-(1) En la determinación de causa probable y expedición de órdenes para el arresto o citación y
-registro y allanamiento.
-(2) En la determinación de causa probable y expedición de órdenes de aprehensión o detención
-de conformidad con las disposiciones de la Ley Núm. 88 de 9 de julio de 1986, según
-enmendada, conocida como “Ley de Menores de Puerto Rico”, y las Reglas de Procedimiento
-para Asuntos de Menores.
-(3) En la determinación sobre fijación y prestación de fianza en casos por delitos graves y
-menos graves, en etapas procesales anteriores al juicio.
+(1) En la determinación de causa probable y expedición de órdenes para el arresto o
+citación y registro y allanamiento.
+(2) En la determinación de causa probable y expedición de órdenes de aprehensión o
+detención de conformidad con las disposiciones de la Ley Núm. 88 de 9 de julio de
+1986, según enmendada, conocida como “Ley de Menores de Puerto Rico”, y las
+Reglas de Procedimiento para Asuntos de Menores.
+(3) En la determinación sobre fijación y prestación de fianza en casos por delitos graves
+y menos graves, en etapas procesales anteriores al juicio.
 (4) En la expedición de órdenes de encarcelación de una persona en las siguientes
 circunstancias:
-
 (a) Detención preventiva.
 (b) Confiscación al dejar sin efecto una fianza fijada.
-(5) En la expedición de órdenes de excarcelación en casos de prestación de la fianza fijada.
-(6) En los asuntos bajo la Regla 22 de las Reglas de Procedimiento Criminal, relativa a
-procedimientos ante el magistrado.
+(5) En la expedición de órdenes de excarcelación en casos de prestación de la fianza
+fijada.
+(6) En los asuntos bajo la Regla 22 de las Reglas de Procedimiento Criminal, relativa
+a procedimientos ante el magistrado.
+(7) En los procedimientos para recibir alegaciones de culpabilidad e imponer sentencia
+en infracciones a ordenanzas municipales.
 
-(7) En los procedimientos para recibir alegaciones de culpabilidad e imponer sentencia en
-infracciones a ordenanzas municipales.
 (c) Arbitros o mediadores:
-
 Los Jueces Municipales podrán participar como árbitros o mediadores en la solución de
-conflictos, cuando sean así certificados de conformidad con la reglamentación aprobada por el
-Tribunal Supremo.
+conflictos, cuando sean así certificados de conformidad con la reglamentación aprobada
+por el Tribunal Supremo.
 
-Artículo 5.005. — Sedes y Salas; Sesiones; Jurados (4 L.P.R.A. § 25e)
+Artículo 5.005. — Sedes y Salas; Sesiones; Jurados. (4 L.P.R.A. § 25e)
 
 El Tribunal de Primera Instancia tendrá sedes y salas y celebrará sesiones en las siguientes
 Regionales Judiciales: San Juan, Bayamón, Arecibo, Aguadilla, Mayagüez, Ponce, Guayama,
@@ -753,6 +801,7 @@ judiciales que comprenden las salas del Tribunal de Primera Instancia, de confor
 reglas de administración que adopte a esos fines. El Tribunal de Primera Instancia sesionará en
 cada municipio donde se haya establecido una sede. El Tribunal Supremo podrá establecer, de
 conformidad con las reglas de administración que adopte a esos fines, salas municipales que
+
 atiendan los asuntos de dos (2) o más municipios contiguos, cuando el establecer una sala en cada
 uno de dichos municipios por separado resulte en una sub-utilización de los recursos de cada una
 de dichas salas.
@@ -762,17 +811,18 @@ comprenden las regiones judiciales correspondientes.
 
 Los casos de privación de patria potestad, de adopción y aquellos que surjan a raíz de la Ley
 246-2011, según enmendada, conocida como “Ley para la Seguridad, Bienestar y Protección de
-Menores, serán atendidos en una sala especialmente designada para los mismos.
+Menores, [Nota: Derogada y sustituida por la Ley 57-2023] serán atendidos en una sala especialmente
+designada para los mismos.
 
-La Rama Judicial designará salas especializadas para atender con acceso controlado al público
-los casos de violencia doméstica en todas las regiones judiciales.
+El Poder Judicial designará salas especializad as para atender con acceso controlado al público
+los casos de violencia doméstica y progresivamente sobre abuso sexual en todas las regiones
+judiciales.
 
 Los casos de violencia doméstica según la Ley Núm. 54 de 15 de agosto de 1989, según
-enmendada, y conocida como “Ley para la Prevención e Intervención con la Violencia
-Doméstica”, se verán en una sala especialmente designada para los mismos en cada Región
-Judicial. Esta sala será de acceso controlado al público para salvaguardar la identidad de la víctima,
-y será a discreción del Juez que preside la sala especializada determinar qué personas del público
-pueden acceder a la misma.
+enmendada, y los casos de abuso sexual contra menores de edad, se verán en una sala
+especialmente designada para los mismos en cada Región Judicial. Esta sala será de acceso
+controlado al público para salvaguardar la identidad de la víctima, y será a discreción del Juez que
+preside la sala especializada determinar qué personas del público pueden acceder a la misma.
 
 El Tribunal Supremo, de conformidad con las reglas de administración que adopte a esos fines,
 designará al menos una (1) Sala Especializada para Atender Juicios de Asesinatos en todas las
@@ -784,7 +834,6 @@ acumulación de los casos en la sala especializada.
 
 Dichas Salas deberán ser presididas por jueces con adiestramiento especializado en el área
 criminal, los cuales serán designados por el Tribunal Supremo conforme a las reglas de
-
 administración que adopte a esos fines. En aquellas regiones en que se decida no establecer una
 sala especializada fija, la Rama Judicial deberá establecer aquellas reglas y procedimientos
 internos que sean necesarios para garantizar que los casos de asesinatos sean atendidos por un juez
@@ -804,6 +853,7 @@ según enmendada, conocida como la “Ley de Bancos”, la Ley Núm. 255 de 28 d
 2002”, según enmendada, conocida como la “Ley de Sociedades y Cooperativas de Ahorro y
 Crédito”, y la Ley Núm. 60 de 18 de junio de 1963, según enmendada, conocida como la “Ley
 Uniforme de Valores”; (ii) violaciones de ley derivadas y/o cometidas de los delitos descritos en
+
 el inciso anterior; y (iii) aquellos otros que determine el Tribunal Supremo, mediante las reglas de
 administración que adopte a esos fines.
 
@@ -834,7 +884,6 @@ de Seguros. Estas salas especializadas tendrán competencia para atender controv
 reclamaciones de seguros surgidas a consecuencia de una catástrofe, incluyendo controversias
 sobre cubierta, o límite aplicable de la cubierta; interpretación de los términos o condiciones
 contenidos en la póliza; desacuerdo con la determinación de pago del asegurador, cuando el
-
 asegurado no se someta al proceso de “appraisal” dispuesto en la póliza o contrato de seguro o
 cualquier otra controversia relacionada con reclamaciones de seguros .
 
@@ -885,20 +934,23 @@ CAPITULO 6. — DISCIPLINA JUDICIAL Y SEPARACIÓN DEL SERVICIO
 Artículo 6.001. — Conductas que conllevan medidas disciplinarias (4 L.P.R.A. § 25i)
 
 Estará sujeto a la imposición de medidas disciplinarias todo juez que:
-(1) Incurra en violación a la ley, a los Cánones de Ética Judicial, a los Cánones de Etica Profesional
-o a la reglamentación administrativa aplicable, cuando medie una determinación final por un foro
-competente.
-(2) Manifieste negligencia crasa, inhabilidad o incompetencia profesional en el desempeño de sus
-deberes judiciales.
+(1) Incurra en violación a la ley, a los Cánones de Ética Judicial, a los Cánones de Etica
+
+Profesional o a la reglamentación administrativa aplicable, cuando medie una
+determinación final por un foro competente.
+(2) Manifieste negligencia crasa, inhabilidad o incompetencia profesional en el desempeño de
+sus deberes judiciales.
 
 Artículo 6.002. — Medidas Disciplinarias (4 L.P.R.A. § 25j)
 
 Previo los trámites procesales correspondientes, el Tribunal Supremo podrá imponer los
 jueces una o varias de las siguientes medidas disciplinarias:
+
 (a) Destitución de su cargo;
 (b) Suspensión de empleo y sueldo;
 (c) Limitaciones al ejercicio de la abogacía, incluyendo el desaforo;
 (d) Censura;
+
 (e) Amonestación; o
 (f) Cualquier otra medida remediativa.
 
@@ -961,29 +1013,39 @@ conducta o condición, o mientras concluya el procedimiento disciplinario de sep
 
 CAPITULO 7. — SUELDOS Y COMPENSACIONES ADICIONALES
 
-Artículo 7.001. — Sueldos de jueces. (4 L.P.R.A. § 25p)
+Artículo 7.001. — Sueldos de jueces y juezas. (4 L.P.R.A. § 25p)
 
-Los jueces devengarán:
-(1) El sueldo anual del Juez Presidente del Tribunal Supremo será ciento veinticinco mil (125,000)
-dólares.
-(2) El sueldo anual de los Jueces Asociados será de ciento veinte mil (120,000) dólares.
+Los jueces y las juezas devengarán:
+(1) El sueldo anual del Juez Presidente o Jueza Presidente del Tribunal Supremo será de ciento
 
-(3) El sueldo anual de los jueces del Tribunal de Apelaciones será de ciento cinco mil (105,000)
-dólares.
-(4) El sueldo anual de los Jueces Superiores del Tribunal de Primera Instancia será de ochenta mil
-(89,600) dólares.
-(5) Los Jueces Municipales del Tribunal de Primera Instancia devengarán un sueldo anual de
-sesenta y nueve mil seiscientos (69,600) dólares.
+sesenta y cuatro mil doscientos setenta y cinco dólares ($164,265) [Sic].
+(2) El sueldo anual de los Jueces Asociados o Juezas Asociadas será de ciento cincuenta y tres
+
+mil quinientos diecinueve dólares ($153,519).
+(3) El sueldo anual de los Jueces y Juezas del Tribunal de Apelaciones será de ciento treinta y
+
+nueve mil quinientos sesenta y tres dólares ($139,563).
+(4) El sueldo anual de los Jueces y las Juezas Superiores del Tribunal de Primera Instancia
+
+ciento veinte y seis mil ochocientos setenta y cinco dólares ($126,875).
+(5) El sueldo anual de los Jueces y las Juezas Municipales del Tribunal de Primera Instancia
+
+será de ciento siete mil ochocientos cuarenta y cuatro dólares ($107,844).
 
 Artículo 7.002. — Monto de las Compensaciones Adicionales (4 L.P.R.A. § 25q)
 
 Sujeto a lo dispuesto en esta Ley y previa determinación del Juez Presidente, los jueces que
+
 dirigirán las regiones judiciales, los jueces que ejercen funciones en asuntos especiales o funciones
-de superior jerarquía devengarán una compensación adicional de hasta un seis (6) por ciento sobre
-el sueldo correspondiente a sus plazas de jueces.
+
+de superior jerarquía devengarán una compensación adicional de hasta un seis (6) por
+
+ciento sobre el sueldo correspondiente a sus plazas de jueces.
 
 De igual forma, todos los jueces del sistema judicial podrán ser elegibles para los
+
 Programas de Beneficios y Mejoramiento del Capital Humano, conforme a la reglamentación que
+
 a esos fines establezca el Tribunal Supremo de Puerto Rico.
 
 CAPITULO 8. — DISPOSICIONES TRANSITORIAS
@@ -996,7 +1058,7 @@ Apelaciones, para un total de treinta y nueve (39), según se dispone previament
 treinta (30) plazas de Jueces Superiores adicionales para un total de doscientos cincuenta y tres
 (253) según se dispone previamente.
 
-Las plazas de Jueces Municipales quedarán reducidas a ochenta y cinco (85) al lro. de
+Las plazas de Jueces Municipales quedarán reducidas a ochenta y cinco (85) al 1ro. de
 octubre de 2004, conforme las vacantes que surjan en virtud del vencimiento del término de
 nombramiento de los jueces municipales o por motivo de su renuncia, retiro, muerte o destitución.
 
@@ -1031,17 +1093,19 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato. En el mismo se han incorporado todas las enmiendas hechas a la Ley a
-fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales de dicha ley y a la colección
-de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre corchetes añadidas al texto, no
-forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley fue derogada y ha sido sustituida
-por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes gubernamentales. Los enlaces a las
-leyes enmendatorias pertenecen a la página web de la Oficina de Servicios Legislativos de la Asamblea Legislativa
-de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web de la US Government Publishing
 
-Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los Reglamentos y Ordenes Ejecutivas del
-Gobernador, pertenecen a la página web del Departamento de Estado del Gobierno de Puerto Rico. Compilado
+conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
+enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
+de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
+corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
 
-por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
+gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
+Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
+
+web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
+Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
+
+Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
