@@ -7,7 +7,8 @@ Ley Núm. 175 de 24 de julio de 1998, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 527 de 29 de septiembre de 2004
 Ley Núm. 253 de 30 de diciembre de 2010
-Ley Núm. 243 de 14 de diciembre de 2011)
+Ley Núm. 243 de 14 de diciembre de 2011
+Ley Núm. 108 de 23 de julio de 2024)
 
 Para establecer el Banco de Datos de ADN de Puerto Rico; los delitos para los cuales una
 muestra será requerida para análisis forense de ADN; y establecer penalidades.
