@@ -5,7 +5,7 @@
 “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”
 
-Ley Núm. 8 de 4 de febrero de 2017, según enmendada
+Ley Núm. 8 de 4 de Febrero de 2017, según enmendada
 
 {Ir a Tabla de Contenido}
 
@@ -22,7 +22,9 @@ Ley Núm. 36 de 9 de Abril de 2020
 Ley Núm. 95 de 31 de Octubre de 2022
 Ley Núm. 103 de 8 de Noviembre de 2022
 Ley Núm. 119 de 23 de Diciembre de 2022
-Ley Núm. 129 de 13 de Noviembre de 2023)
+Ley Núm. 129 de 13 de Noviembre de 2023
+Ley Núm. 77 de 10 de Mayo de 2024
+Ley Núm. 106 de 23 de Julio de 2024)
 
 Para adoptar la “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”, y a su vez instituir al Gobierno como Empleador Único y
@@ -46,9 +48,9 @@ Personal por espacio de veintinueve (29) años.
 El 3 de agosto de 2004, se aprueba la Ley Núm. 184, según enmendada, conocida como la
 “Ley para la Administración de los Recursos Humanos en el Servicio Público del Estado Libre
 Asociado de Puerto Rico”, con el propósito de reformar el Sistema de Administración de Recursos
+
 Humanos en el Gobierno de Puerto Rico. A través de los años y al convertir las agencias en
 administradores individuales, hemos visto un crecimiento desproporcional del aparato
-
 gubernamental, descentralización, burocracia excesiva y duplicidad en los servicios que ofrecen
 las agencias al Pueblo de Puerto Rico, lo que eleva el gasto gubernamental y hace cada vez más
 difícil la obtención de los servicios públicos por parte de la ciudadanía.
@@ -97,9 +99,9 @@ Esta medida convierte al Gobierno en un Empleador Único para que así los emple
 a ser empleados del Gobierno y no de sus diferentes entidades. Esto le permitirá al Gobierno la
 mejor utilización de los recursos humanos donde exista una necesidad apremiante mediante la
 movilidad, sin que el empleado tenga que renunciar al puesto que ocupa y comenzar de nuevo en
+
 otra jurisdicción gubernamental en principio y eventualmente hasta en otras jurisdicciones no
 gubernamentales. Es necesario fomentar la movilidad para la continuidad de los servicios públicos
-
 que los distintos componentes gubernamentales y no gubernamentales puedan ofrecer y que el
 reclutamiento interno para cumplir con las plazas vacantes sea la prioridad. Queremos garantizar
 la continuidad de los empleos de cada servidor público en el servicio de carrera. Mediante la
@@ -146,6 +148,7 @@ cumple su rol de proveer liquidez. La cartera de obligaciones de Puerto Rico asc
 millones e incluye 18 emisores distintos los cuales están en precario estado financiero. El servicio
 de la deuda asciende a un promedio de $3,500 millones y consume más de una cuarta parte de las
 fuentes de ingresos. Los sistemas de retiro están prácticamente insolventes con una deuda de
+
 $50,000 millones de dólares. La anterior se agrava por la reducción poblacional ocasionada por la
 
 ola migratoria que comenzó en el 2006 y que se convierte en uno de los retos para encaminarnos
