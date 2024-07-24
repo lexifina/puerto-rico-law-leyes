@@ -1,6 +1,6 @@
-# Ley Núm. 40 de 16 de abril de 2020: Para enmendar , añadir secciones y añadir un Subcapítulo D del Capítulo 7 del Subtitulo F de la Ley Núm. 1 de 2011, Código de Rentas Internas; enmienda los Artículos 1 y 11 de la Ley Núm. 168 de 1968; enmendar el Artículo 6.03 de Ley Núm. 83 de 1991, Ley de Contribución Municipal sobre la Propiedad 
+# Ley Núm. 40 de 16 de abril de 2020: Ley del Fideicomiso para el Retiro de la Policía
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2020/lexl2020040.htm>
-- Date: 2020-04-16 (fecha de aprobación en el encabezado de la ley: "Ley Núm. 40 de 16 de abril de 2020"; en vigor el 16 de abril de 2020)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 67
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250204075652 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/40-2020.pdf>
+- Date: 2024-07-24 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 112 de 24 de julio de 2024; fecha de aprobación de esa última enmienda (24 de julio de 2024); ley original aprobada el 16 de abril de 2020; en vigor el 24 de julio de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 11
