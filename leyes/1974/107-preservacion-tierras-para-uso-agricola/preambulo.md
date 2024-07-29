@@ -9,7 +9,8 @@ Ley Núm. 33 de 10 de mayo de 1976
 Ley Núm. 45 de 5 de agosto de 1989
 
 Ley Núm. 191 de 6 de septiembre de 1996
-Ley Núm. 177 de 23 de octubre de 2014)
+Ley Núm. 177 de 23 de octubre de 2014
+Ley Núm. 113 de 29 de julio de 2024)
 
 Para preservar la indivisión y zonificar como de uso agrícola los terrenos concedidos en venta
 o en usufructo bajo las disposiciones del Título VI de la Ley de Tierras de Puerto Rico y
@@ -47,7 +48,6 @@ cuales deben ser excluidas de todo propósito especulativo.
 
 Es de conocimiento general también que en Puerto Rico ha venido incrementándose
 rápidamente la competencia por los terrenos agrícolas para otros usos, lo cual ha traído un aumento
-
 extraordinario del precio en el mercado de éstos. Se hace imprescindible tomar medidas para lograr
 un mejor uso de nuestros escasos recursos de tierra y para preservar para la agricultura una
 proporción adecuada de estos recursos.
@@ -98,10 +98,10 @@ problemas de gran magnitud en cuanto a la provisión de los servicios públicos 
 
 Es necesario asegurar que las inversiones hechas y que puedan hacerse en el futuro por la
 sociedad puertorriqueña en la adquisición de terrenos con el propósito de dedicarlos y/o
+
 preservarlos para uso agrícola no se pierdan, de suerte que en modo alguno se malogren los
 magníficos propósitos de este esfuerzo gubernamental. En consecuencia, es del mayor interés
 público que los terrenos dedicados y a dedicarse a fincas familiares y los adquiridos y que en el
-
 futuro adquiera la Administración de Terrenos de Puerto Rico y cualesquiera otra agencia,
 instrumentalidad o corporación pública del Estado Libre Asociado de Puerto Rico para
 mantenerlos y/o dedicarlos para uso agrícola, queden preservados por ley para ese fin por quienes
