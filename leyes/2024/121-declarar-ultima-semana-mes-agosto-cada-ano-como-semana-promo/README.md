@@ -1,6 +1,6 @@
-# Ley Núm. 121 de 30 de julio de 2024: Semana de los Promotores y Promotoras de Salud Comunitaria
+# Ley Núm. 121 de 30 de julio de 2024: Para declarar la última semana del mes de agosto de cada año, como la “Semana de los Promotores y Promotoras de Salud Comunitaria”
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20260210015842 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/121-2024.pdf>
-- Date: 2024-07-30 (fecha de aprobación: "Ley Núm. 121 de 30 de julio de 2024"; en vigor el 30 de julio de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024121.htm>
+- Date: 2024-07-30 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Copyright © 1996-presente LexJuris de Puerto Rico. www.LexJuris.net Contáctenos en Ayuda@LexJuris.com Previous Next Portada Ayuda Contacto Nosotros Privacy Policy LexJu"; aprobada el 2024-07-30; en vigor el 30 de julio de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 5
