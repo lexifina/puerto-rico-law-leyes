@@ -11,7 +11,8 @@ Ley Núm. 1 de 6 de octubre de 1975
 Ley Núm. 269 de 17 de agosto de 1999
 Ley Núm. 4 de 1 de enero de 2003
 
-Ley Núm. 161 de 1 de diciembre de 2009)
+Ley Núm. 161 de 1 de diciembre de 2009
+Ley Núm. 122 de 1 de agosto de 2024)
 
 Para reglamentar la certificación de planos y especificaciones, incluyendo enmiendas, para la
 construcción de obras, la certificación de la inspección de obras y la certificación de
@@ -46,7 +47,6 @@ autoriza.
 
 Es también propio y conveniente que al contratista o constructor que ejecutó las obras se le
 exija certificar que dichas obras fueron ejecutadas conforme a los planos certificados. En los casos
-
 de obras complejas, estas se definen en la reglamentación que autoriza el profesional a cargo de la
 del proyecto de construcción deberá suscribir también la anterior certificación. La certificación de
 que los planos confeccionados por el ingeniero o arquitecto están en conformidad con la ley y los
