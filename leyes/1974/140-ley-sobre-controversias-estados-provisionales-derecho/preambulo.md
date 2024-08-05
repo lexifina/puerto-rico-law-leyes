@@ -15,7 +15,9 @@ Ley Núm. 402 de 9 de septiembre de 2000
 Ley Núm. 243 de 3 de septiembre de 2003
 
 Ley Núm. 70 de 29 de febrero de 2004
-Ley Núm. 78 de 27 de julio de 2007)
+Ley Núm. 78 de 27 de julio de 2007
+
+Ley Núm. 127 de 5 de agosto de 2024)
 
 Para definir, establecer y diseñar un procedimiento sobre Controversias y Estados
 Provisionales de Derecho; facultar la intervención de los Jueces Municipales y de Distrito
