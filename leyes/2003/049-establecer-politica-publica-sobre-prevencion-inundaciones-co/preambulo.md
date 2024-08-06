@@ -8,7 +8,8 @@ Ley Núm. 49 de 4 de enero de 2003, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 55 de 22 de enero de 2004
-Ley Núm. 83 de 5 de mayo de 2006)
+Ley Núm. 83 de 5 de mayo de 2006
+Ley Núm. 128 de 6 de agosto de 2024)
 
 Para establecer la política pública sobre la prevención de inundaciones en Puerto Rico, la
 conservación de ríos y quebradas y la dedicación a uso público de fajas verdes.
@@ -43,8 +44,8 @@ de junio de 1968, conocida como "Ley de Arena, Grava y Piedra". La Ley Núm. 195
 extracción de aguas abajo de ríos represados excepto obras de conservación en la desembocadura
 de ríos y dispone como requisito obligatorio para el otorgamiento de permisos en las cuencas
 hidrográficas de ríos que se utilizan como toma de agua la preparación de una Declaración de
-Impacto Ambiental. La Asamblea Legislativa reconoció al aprobar la Ley Núm. 195, supra que las
 
+Impacto Ambiental. La Asamblea Legislativa reconoció al aprobar la Ley Núm. 195, supra que las
 extracciones en ríos tienen impactos detrimentales al ambiente. El Cuerpo de Ingenieros del
 Ejército de los Estados Unidos que por varias décadas canalizó cuerpos de agua está envuelto en
 proyectos de restauración de ríos a sus cauces naturales para mejorar la calidad del agua de éstos.
