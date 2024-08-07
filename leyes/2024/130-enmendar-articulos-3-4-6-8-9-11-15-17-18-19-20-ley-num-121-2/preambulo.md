@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 130 de 7 de agosto de 2024
+
+Para enmendar los Artículos 3, 4, 6, 8, 9, 11, 15, 17, 18, 19 y 20 de la Ley 121-2019, según enmendada, mejor conocida como la “Carta de Derechos y la Política Pública del Gobierno a favor de los Adultos Mayores”, a los fines de ampliar la responsabilidad que se impone a los familiares, tutor legal o persona responsable por el abandono de personas adultas mayores en las instituciones médico-hospitalarias; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Recientemente, Puerto Rico ha mostrado un marcado incremento en la cantidad de personas adultas mayores que son abandonados por sus familiares en instituciones médico-hospitalarias, luego de haber recibido el alta médica. De conformidad con las estadísticas suministradas por el Departamento de la Familia, al 10 de agosto de 2022, se habían registrado 709 reclamaciones por parte de instituciones médico-hospitalarias públicas y privadas en Puerto Rico. Esto representa un dramático aumento de la cifra registrada entre los años 2017 y 2018, de 285 casos.
+
+En la mayoría de los casos, la persona adulta mayor fallece sin volver a encontrarse con los familiares responsables por su bienestar y sin que el Departamento de la Familia pueda relocalizarlos en un establecimiento de cuidado adecuado para atender los cuadros de salud que presentaban. Además de la tragedia humana que este cuadro presenta, hay consideraciones prácticas adicionales relacionadas con los espacios disponibles en las instalaciones médico-hospitalarias y a los costos asociados al cuidado y manutención de una persona adulta mayor que ya ha recibido el alta médica y permanece en la institución o el costo de las exequias fúnebres de aquellos que han sido abandonados.
+
+Mediante la Ley 121-2019, según enmendada, mejor conocida como la “Carta de Derechos y la Política Pública del Gobierno a favor de los Adultos Mayores”, se creó el ordenamiento legal para la protección y cuidado social de este sector tan desventajado. No obstante, el surgimiento de la despreciable práctica de abandono de las personas adultas mayores en las instituciones de salud requiere adoptar una normativa más rigurosa para obligar a las instituciones gubernamentales a procesar legalmente a los familiares que incumplen sus responsabilidades humanas de cuidar de los suyos.
+
+Se dispone, además, la creación del protocolo correspondiente para el manejo de estos casos y para poder identificar al familiar responsable por el traslado de la persona adulta mayor una vez ha recibido el alta médica de la institución médico-hospitalaria. De igual manera, se incorporan en la ley diversas enmiendas para incluir el abandono como una modalidad análoga al maltrato físico o emocional y se utiliza como a modo de referencia la definición de “abandono” provista en el Código Penal de Puerto Rico.
+
+Finalmente, se impone al familiar responsable de la persona adulta mayor la obligación de resarcir al Estado Libre Asociado de Puerto Rico por los gastos incurridos con fondos públicos por el cuidado y manutención de la persona adulta mayor con posterioridad al alta médica y se ordena un procedimiento de notificación al Departamento de Justicia para alertarlos sobre la posible comisión del delito de abandono de personas adultas mayores e incapacitados. Nótese que el Artículo 126 del Código Penal, Ley 246-2014, según enmendada, dispone que “Toda persona a quien esté confiada una persona de edad avanzada o incapacitada, que no pueda valerse por sí misma, que la abandone en cualquier lugar con el propósito de desampararla, será sancionada con pena de reclusión por un término fijo de tres (3) años. Cuando por las circunstancias del abandono se pone en peligro la vida, salud, integridad física o indemnidad sexual de la persona, será sancionada con pena de reclusión por un término fijo de ocho (8) años.”
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
