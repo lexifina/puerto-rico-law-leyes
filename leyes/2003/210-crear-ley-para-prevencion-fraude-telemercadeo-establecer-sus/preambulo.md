@@ -7,7 +7,8 @@ Ley Núm. 210 de 28 de agosto de 2003, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Plan de Reorganización Núm. 1 de Julio 26, 2010
 Ley Núm. 223 de 13 de septiembre de 2012
-Ley Núm. 193 de 5 de agosto de 2018)
+Ley Núm. 193 de 5 de agosto de 2018
+Ley Núm. 166 de 8 de agosto de 2024)
 
 Para crear la “Ley para la Prevención del Fraude en el Telemercadeo”; establecer sus
 propósitos y fijar penalidades.
@@ -21,9 +22,9 @@ proceso de ventas por teléfono, engañan a algún consumidor al inducirlo a com
 servicio que al tiempo termina siendo un engaño, o que simplemente el producto no posee las
 características ofrecidas por el vendedor.
 
-La mayoría de las personas que son engañadas resultan ser personas de edad avanzada.
-Ciertas compañías inescrupulosas engañan a sabiendas y conscientes de que a veces estos grupos
-son blanco fácil para este tipo de ventas, ya que la mayoría de estas personas de edad avanzada se
+La mayoría de las personas que son engañadas resultan ser personas de edad avanzada. Ciertas
+compañías inescrupulosas engañan a sabiendas y conscientes de que a veces estos grupos son
+blanco fácil para este tipo de ventas, ya que la mayoría de estas personas de edad avanzada se
 encuentran en sus hogares a cualquier hora del día y de la tarde. La presente legislación, la cual
 será conocida como la “Ley para la Prevención del Fraude en el Telemercadeo”, reafirma la
 intención de la Asamblea Legislativa del Estado Libre Asociado de Puerto Rico de proteger al
