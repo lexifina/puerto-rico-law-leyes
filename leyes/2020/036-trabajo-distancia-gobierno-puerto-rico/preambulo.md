@@ -1,11 +1,14 @@
 # Título y exposición de motivos
 
+«english»
+
 “Ley de Trabajo a Distancia del Gobierno de Puerto Rico”
 
 Ley Núm. 36 de 9 de abril de 2020, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 125 de 15 de agosto de 2020)
+Ley Núm. 125 de 15 de agosto de 2020
+Ley Núm. 143 de 8 de agosto de 2024)
 
 Para crear la “Ley de Trabajo a Distancia del Gobierno de Puerto Rico”, a los fines de ordenar
 a las agencias, instrumentalidades y corporaciones públicas del Gobierno de Puerto
@@ -46,7 +49,6 @@ poder cumplir con las metas y expectativas del patrono.
 
 A nivel federal, se aprobó este concepto en el año 2010, a través del “Telework Enhancement
 Act of 2010”. Dicho estatuto, ordena a cada jefe de agencia del Gobierno federal a implementar
-
 una política pública, mediante la cual se autoriza a aquellos empleados que cualifiquen a realizar
 las labores encomendadas desde su hogar o desde otro centro de trabajo que no sean las oficinas
 regulares de la agencia. Los resultados de la aplicación de dicho estatuto han sido favorables para
