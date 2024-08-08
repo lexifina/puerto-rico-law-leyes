@@ -5,7 +5,9 @@
 Ley Núm. 74 de 7 de agosto de 2017, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 2 de 4 de enero de 2018)
+Ley Núm. 2 de 4 de enero de 2018
+
+Ley Núm. 136 de 8 de agosto de 2024)
 
 Para crear la “Ley de Capacitación del Personal de Supervisión en el Servicio Público”, a los
 fines de requerir que todo funcionario gubernamental, con funciones y responsabilidades
@@ -44,6 +46,7 @@ conformidad al referido Principio, la Sección 6.5 de la Ley 8-2017, según enme
 Instituto de Adiestramiento y Profesionalización de los Empleados del Gobierno de Puerto Rico
 (IDEA), adscrito a la OATRH, el cual le otorga adiestramiento continuo a las personas que ocupan
 posiciones de supervisión profesional en el servicio público. Como parte de los ofrecimientos de
+
 IDEA, se encuentra la Academia para Supervisores de Puerto Rico (ASPR), la cual ofrece un
 programa para la formación de supervisores.
 
