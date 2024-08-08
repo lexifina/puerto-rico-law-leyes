@@ -8,7 +8,8 @@ Ley Núm. 45 de 16 de mayo de 2016, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 134 de 5 de agosto de 2016
 
-Ley Núm. 142 de 6 de septiembre de 2019)
+Ley Núm. 142 de 6 de septiembre de 2019
+Ley Núm. 134 de 8 de agosto de 2024)
 
 Para ofrecer la prueba para el Virus de Inmunodeficiencia Humana (VIH) como parte de las
 pruebas de rutina de toda evaluación médica realizada al menos una vez cada cinco (5)
@@ -46,7 +47,6 @@ a utilizarse en los pacientes diagnosticados con el VIH a partir del año 1996.
 
 La distribución por género refleja que el número de hombres diagnosticados con la
 infección del VIH es mayor que el número en las mujeres, a razón de 3 a 1. El grupo de edad que
-
 refleja la proporción mayor de casos de VIH fue entre los 25 y 34 años de edad, lo que representa
 un 35% de la totalidad de los casos; seguido por el grupo de edad de 35 a 44 años, con 32% y el
 contacto entre individuos heterosexuales fue el modo de transmisión predominante durante los
@@ -91,12 +91,12 @@ De otro lado, la Ley 194-2011, según enmendada y conocida como el “Código de
 de Salud de Puerto Rico”, establece en su Artículo 2.050:
 
 C. Todo asegurador u organización de seguros de salud que provea planes médicos
-individuales o grupales deberá, por lo menos, proveer cubierta y no impondrá requisitos de
-compartir costos (“cost-sharing”) con respecto a los siguientes servicios de cuidado preventivo:
+individuales o grupales deberá, por lo menos, proveer cubierta y no impondrá requisitos
+de compartir costos (“cost-sharing”) con respecto a los siguientes servicios de cuidado
+preventivo:
 
-(1) Servicios incluidos en las recomendaciones más recientes del “United States Preventive
-Services Task Force”.
-
+(1) Servicios incluidos en las recomendaciones más recientes del “United States
+Preventive Services Task Force”.
 Al respecto, el 30 de abril de 2013, el “U.S. Preventive Services Task Force” emitió una
 recomendación referente al cernimiento del VIH. Dicho grupo asesor está compuesto por expertos
 en el área de la salud y ofrece recomendaciones en cuanto a las medidas de prevención. La
@@ -105,7 +105,6 @@ de cernimiento para VIH a todas las personas entre las edades de 15 a 65 años, 
 adultos fuera de estas edades que estén en riesgo de la infección del VIH y a toda mujer
 embarazada, incluyendo aquellas que al momento del parto desconozcan la etapa del referido virus
 en su cuerpo.
-
 Por las razones antes expuestas, esta Asamblea Legislativa reconoce que la alternativa para
 lograr identificar temprano a las personas con VIH no diagnosticadas, es el ofrecimiento de la
 prueba de VIH como parte de toda evaluación médica al menos una vez cada cinco (5) años, basada
