@@ -1,6 +1,6 @@
 # Título y exposición de motivos
 
-“Ley de Donaciones y Transplantes de Puerto Rico”
+“Ley de Donaciones Anatómicas de Puerto Rico”
 
 Ley Núm. 296 de 25 de diciembre de 2002, según enmendada
 
@@ -9,9 +9,11 @@ Ley Núm. 26 de 4 de marzo de 2011
 Ley Núm. 56 de 8 de abril de 2011
 Ley Núm. 85 de 15 de mayo de 2012
 
-Ley Núm. 210 de 25 de agosto de 2012)
+Ley Núm. 210 de 25 de agosto de 2012
+Ley Núm. 11 de 10 de enero de 2024
+Ley Núm. 151 de 12 de agosto 2024)
 
-Para crear la “Ley de Donaciones y Transplantes de Puerto Rico” a los fines de autorizar y
+Para crear la “Ley de Donaciones Anatómicas de Puerto Rico” a los fines de autorizar y
 reglamentar la donación y disposición de cadáveres, órganos y tejidos provenientes de
 cadáveres y de personas vivas a utilizarse para transplantes clínicos; fomentar los
 transplantes de órganos y tejidos; crear una Junta de Disposición de Cuerpos, Organos y
@@ -45,8 +47,8 @@ de la Ley Número 11, supra, por medio de la Ley Núm. 325 de 2 de septiembre de
 objeto de conservar esta experiencia, los recursos y el conocimiento técnico especializado
 desarrollado por la Junta de Disposición de Cuerpos, Organos y Tejidos Humanos, esta Asamblea
 Legislativa entiende prudente y apropiado derogar la Ley Núm. 325, supra, a los efectos de restituir
-las funciones, poderes y facultades de la Junta de Disposiciones de Cuerpos, Organos y Tejidos
 
+las funciones, poderes y facultades de la Junta de Disposiciones de Cuerpos, Organos y Tejidos
 Humanos, así como el adscribir la misma al Recinto de Ciencias Médicas de la Universidad de
 Puerto Rico.
 
