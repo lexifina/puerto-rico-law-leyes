@@ -1,8 +1,11 @@
 # Título y exposición de motivos
 
-“Ley del Fondo Permanente Para la Preservación Ambiental de Culebra”
+“Ley del Fondo Permanente para la Preservación Ambiental de Culebra y Vieques”
 
-Ley Núm. 293 de 15 de Septiembre de 2004
+Ley Núm. 293 de 15 de Septiembre de 2004, según enmendada
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 149 de 12 de agosto 2024)
 
 Para crear la Ley del Fondo Permanente Para la Preservación Ambiental de Culebra, a los
 fines de crear un fondo permanente para financiar los trabajos de preservación y
@@ -48,7 +51,6 @@ los recursos naturales.
 La Autoridad para la Conservación y el Desarrollo de Culebra, (ACDEC) creada por la Ley
 Núm. 66 de 1975, según enmendada es el principal organismo gubernamental responsable de la
 planificación y la preservación ambiental de Culebra. Históricamente, esta entidad estuvo bajo el
-
 control del Departamento de Recursos Naturales y Ambientales, quién financiaba y apoyaba su
 operación.
 
