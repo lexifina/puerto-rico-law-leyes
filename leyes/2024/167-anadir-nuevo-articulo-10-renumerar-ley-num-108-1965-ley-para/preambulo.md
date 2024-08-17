@@ -1,0 +1,13 @@
+# Título y exposición de motivos
+
+Ley Núm. 167 de 17 de agosto de 2024
+
+Para añadir un nuevo Artículo 10 y renumerar los actuales Artículos 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32 y 33 como los Artículos 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33 y 34 de la Ley Núm. 108 del 29 de junio de 1965, según enmendada, conocida como la “Ley para Regular las Profesiones de Detectives Privados y Guardias de Seguridad en Puerto Rico”, a los fines de requerir a todo guardia de seguridad en funciones el uso de uniforme e identificación; que dicho uniforme que adopte la agencia de seguridad deberá ceñirse a las disposiciones relacionadas del Artículo 1.17 de la Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La posibilidad de identificar rápida y correctamente a la persona a la que se le ha delegado la vigilancia y protección de un espacio o propiedad se trate de integrantes de los cuerpos policíacos públicos o de empleados de compañías de seguridad privada, puede hacer la diferencia entre la vida y la muerte en momentos de emergencia. Sin embargo, la inexistencia de un deber que obligue a guardias de seguridad a llevar distintivos que les identifiquen dificulta que testigos de incidentes o víctimas de delito puedan proveer una descripción completa de todas las partes que intervinieron en los hechos.
+
+La Ley Núm. 108 del 29 de julio de 1965, según enmendada, conocida como la “Ley para Regular las Profesiones de Detectives Privados y Guardias de Seguridad en Puerto Rico”, no impone a las compañías de seguridad la obligación de uniformar a los guardias de seguridad que estén en servicio, a quienes tampoco se les requiere portar una identificación visible para beneficio de toda persona con la que interactúen. De igual forma, estados como California, New York, Florida, Texas y Arizona han regulado el uso del uniforme, por lo que, lo aquí propuesto se une a las jurisdicciones de los Estados Unidos que han adoptado disposiciones similares. Por lo anteriormente señalado, esta Asamblea Legislativa entiende pertinente incluir en la ley reguladora de estas compañías, la obligación de uniformar e identificar a cada guardia empleado por la entidad. Así se puede asegurar a la ciudadanía, la rendición de cuentas de cada guardia privado y compañía de seguridad, así como los más altos estándares de profesionalismo a la hora de proveer un servicio de tal seriedad e impacto como lo es la seguridad.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
