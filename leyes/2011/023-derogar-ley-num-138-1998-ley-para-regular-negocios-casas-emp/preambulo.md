@@ -6,7 +6,8 @@ Ley Núm. 23 de 24 de febrero de 2011, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 209 de 16 de diciembre de 2014
-Ley Núm. 282 de 29 de diciembre de 2018)
+Ley Núm. 282 de 29 de diciembre de 2018
+Ley Núm. 170 de 26 de agosto de 2024)
 
 Para derogar la Ley Núm. 138 de 18 de julio de 1998, según enmendada, conocida como “Ley
 para Regular los Negocios de Casas de Empeño” y sustituirla por la nueva “Ley para
@@ -45,7 +46,6 @@ Instituciones Financieras de Puerto Rico.
 
 Como parte del esfuerzo para regular de forma más estricta las operaciones y las diversas
 transacciones en estos negocios, la Asamblea Legislativa propone facultar a los agentes del orden
-
 público y aquéllos facultados por esta Ley a realizar inspecciones para verificar su cumplimiento.
 La razonabilidad de un registro administrativo realizado en industrias estrechamente
 reglamentadas, sin la previa obtención de una orden judicial conforme con lo dispuesto en la Sec.
