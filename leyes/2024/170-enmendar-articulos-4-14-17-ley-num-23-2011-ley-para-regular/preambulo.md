@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 170 de 26 de agosto de 2024
+
+Para enmendar los Artículos 4, 14 y 17 de la Ley 23-2011, según enmendada, conocida como “Ley para Regular el Negocio y las Operaciones en las Casas de Empeño”, a los fines de imponer nuevos requisitos para la expedición de licencias; establecer nuevos requisitos de retención para bienes que se sospechen sean robados o apropiados ilegalmente; enmendar la Sección 8 de la Ley Núm. 18 de 21 de septiembre de 1983, según enmendada, conocida como “Ley de Compra y Venta de Metales y Piedras Preciosas”, con el propósito de reducir el término provisto; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Mediante la Ley 23-2011, según enmendada, conocida como “Ley para Regular el Negocio y las Operaciones en las Casas de Empeño”, se regula todo lo concerniente al negocio de casas de empeño en Puerto Rico. Al aprobarse esta Ley se expresó que se hacía patente la necesidad de que los requisitos para el otorgamiento de licencias al negocio de casas de empeño fuesen más estrictos. De esta forma, se le facilita al ente regulador la fiscalización del negocio y las operaciones de casas de empeño y le brinda al consumidor mayor confianza en este tipo de negocio, lo cual finalmente redundará en una bonanza para esta industria.
+
+El Artículo 11 de la Ley 23, supra, dispone que luego de expedida una licencia para operador de casa de empeño, la misma puede ser revocada si la persona resulta convicta por la comisión de un delito grave o menos grave contra la propiedad, soborno o perjurio, según lo establecido en la Ley 146-2012, según enmendada, conocida como “Código Penal de Puerto Rico”, (en adelante “Código Penal”). No obstante, al momento de expedirse la licencia no se toma en consideración si el solicitante ha sido convicto por un delito grave o menos grave contra la propiedad, soborno o perjurio, según lo establecido en el Código Penal. Por todo lo cual, esta Asamblea Legislativa entiende que es necesario enmendar la ley para que una persona convicta bajo tales circunstancias no pueda ser acreedor de una licencia de concesionario de casa de empeño.
+
+Otro aspecto que requiere atención de esta Asamblea Legislativa es el término mínimo vigente impuesto a las casas de empeño en cuanto a la retención y exhibición al público de todo metal o piedra preciosa comprado a un vendedor. Al presente, es necesario que se retenga lo comprado durante veinte (20) días. Sin embargo, esta restricción responde al año 1983 cuando era inexistente la tecnología y medios de comunicación actualmente imperantes en la sociedad. El término tampoco considera los protocolos que deben cumplir las casas de empeño para la adquisición de este tipo de bien, los cuales incluyen tomar huellas dactilares y establecer un registro claro y específico del vendedor. En consideración a lo anterior, se disminuye a diez (10) días el término mínimo de retención y exhibición para todo metal o piedra preciosa en las casas de empeño.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
