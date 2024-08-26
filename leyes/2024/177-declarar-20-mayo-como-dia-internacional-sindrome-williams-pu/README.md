@@ -1,6 +1,6 @@
-# Ley Núm. 177 de 26 de agosto de 2024: Mes y el Día Internacional del Síndrome Williams en Puerto Rico
+# Ley Núm. 177 de 26 de agosto de 2024: Para declarar el 20 de mayo como “Día Internacional del Síndrome Williams en Puerto Rico"
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250422124316 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/177-2024.pdf>
-- Date: 2024-08-26 (fecha de aprobación: "Ley Núm. 177 de 26 de agosto de 2024"; en vigor el 26 de agosto de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024177.htm>
+- Date: 2024-08-26 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2024-08-26; en vigor el 26 de agosto de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 4
