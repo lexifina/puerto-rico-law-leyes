@@ -23,6 +23,8 @@ Ley Núm. 29 de 26 de Julio de 1991
 Ley Núm. 243 de 14 de Agosto de 1998
 Ley Núm. 128 de 15 de Mayo de 2003
 
-Ley Núm. 183 de 8 de Diciembre de 2016)
+Ley Núm. 183 de 8 de Diciembre de 2016
+Ley Núm. 107 de 30 de Agosto de 2023
+Ley Núm. 172 de 26 de Agosto de 2024)
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
