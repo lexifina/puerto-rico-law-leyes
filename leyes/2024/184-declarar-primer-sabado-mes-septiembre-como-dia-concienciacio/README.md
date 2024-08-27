@@ -1,6 +1,6 @@
-# Ley Núm. 184 de 27 de agosto de 2024: Día de la Concienciación sobre la Malformación de Chiari en Puerto Rico
+# Ley Núm. 184 de 27 de agosto de 2024: Para declarar el primer sábado del mes de septiembre como el “Día de la Concienciación sobre la Malformación de Chiari en Puerto Rico”
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250430191400 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/184-2024.pdf>
-- Date: 2024-08-27 (fecha de aprobación: "Ley Núm. 184 de 27 de agosto de 2024"; en vigor el 27 de agosto de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024184.htm>
+- Date: 2024-08-27 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. Notas al calce [1] Clínica Mayo [2] Chiari Malformation Fact Sheet. National Institute of Neurological Disorders and Stroke (NINDS). June 2013 -------------------------------"; aprobada el 2024-08-27; en vigor el 27 de agosto de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 5
