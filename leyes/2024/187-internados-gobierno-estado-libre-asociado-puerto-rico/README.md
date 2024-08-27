@@ -1,6 +1,6 @@
 # Ley Núm. 187 de 27 de agosto de 2024: Ley de Internados del Gobierno del Estado Libre Asociado de Puerto Rico
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250417221404 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/187-2024.pdf>
-- Date: 2024-08-27 (fecha de aprobación: "Ley Núm. 187 de 27 de agosto de 2024"; en vigor el 27 de agosto de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024187.htm>
+- Date: 2024-08-27 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación. ----------------------------------------------------------------------------------"; aprobada el 2024-08-27; en vigor el 27 de agosto de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 8
