@@ -1,6 +1,6 @@
-# Ley Núm. 193 de 5 de septiembre de 2024: Ley para Establecer el Plan de Acción del Departamento de Educación ante
+# Ley Núm. 193 de 5 de septiembre de 2024: Plan de Acción del Departamento de Educación ante Episodios de Altas Temperaturas
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250422132228 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/193-2024.pdf>
-- Date: 2024-09-05 (fecha de aprobación: "Ley Núm. 193 de 5 de septiembre de 2024"; en vigor el 5 de septiembre de 2024)
-- Text layer: PDF text layer (publisher) of the OGP compilation
+- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2024/lexl2024193.htm>
+- Date: 2024-09-05 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. El Departamento de Educación tendrá un periodo de noventa (90) días para crear el Plan de Acción del Departamento de Educación ante Episodios de Altas Temperaturas. ------------"; aprobada el 2024-09-05; en vigor el 5 de septiembre de 2024)
+- Text layer: HTML (texto de la ley según aprobada)
 - Units: 8
