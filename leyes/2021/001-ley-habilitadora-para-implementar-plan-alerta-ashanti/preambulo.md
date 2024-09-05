@@ -5,7 +5,9 @@
 Ley Núm. 1 de 12 de mayo de 2021, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 45 de 3 de marzo de 2023)
+Ley Núm. 45 de 3 de marzo de 2023
+
+Ley Núm. 196 de 5 de septiembre de 2024)
 
 Para establecer la “Ley Habilitadora para implementar el Plan de Alerta Ashanti”, en Puerto
 Rico, a los fines de contar con un mecanismo que facilite la búsqueda y recuperación de
