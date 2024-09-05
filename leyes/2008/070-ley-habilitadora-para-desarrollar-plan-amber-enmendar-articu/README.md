@@ -1,6 +1,6 @@
-# Ley Núm. 70 de 23 de mayo de 2008: Ley Habilitadora para Desarrollar el Plan AMBER y enmendar el artículo 5 de la Ley Núm. 53 de 1996: Ley de Policía de Puerto Rico
+# Ley Núm. 70 de 23 de mayo de 2008: Ley Habilitadora para Desarrollar el Plan AMBER
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2008/lexl2008070.htm>
-- Date: 2008-05-23 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2008-05-23; en vigor el 23 de mayo de 2008)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250216010339 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Menores%20de%20Edad/70-2008.pdf>
+- Date: 2024-09-05 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 197 de 5 de septiembre de 2024; fecha de aprobación de esa última enmienda (5 de septiembre de 2024); ley original aprobada el 23 de mayo de 2008; en vigor el 5 de septiembre de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: 7
