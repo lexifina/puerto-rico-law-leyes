@@ -1,17 +1,16 @@
 # Título y exposición de motivos
 
-Art. 83.-Vigencia. Esta Ley comenzará a regir inmediatamente después que el Departamento de la Familia certifique
-al Gobernador(a) de Puerto Rico y a la Asamblea Legislativa que cuenta con los recursos humanos necesarios para
-su implementación”
-
-Véase la Certificación emitida por el Depto. de la Familia.
-
 “Ley para Prevención del Maltrato, Preservación de la Unidad Familiar y para
 la Seguridad, Bienestar y Protección de los Menores”
 
-Ley Núm. 57 de 11 de mayo de 2023
+Ley Núm. 57 de 11 de mayo de 2023, según enmendada
 
 {Ir a Tabla de Contenido}
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 71 de 6 de mayo de 2024
+
+Ley Núm. 200 de 9 de septiembre de 2024)
 
 Para establecer la “Ley para la Prevención del Maltrato, Preservación de la Unidad Familiar y
 para la Seguridad, Bienestar y Protección de los Menores,” a los fines de garantizar
@@ -26,6 +25,7 @@ EXPOSICIÓN DE MOTIVOS
 quien dependen la supervivencia, la estabilidad y el progreso de todas las naciones y, de hecho,
 
 de la civilización humana.”
+
 -Plan de acción de la Cumbre Mundial a favor de la Infancia, 30 de septiembre de 1990.
 
 Los menores de edad son la base de nuestra sociedad y nuestro futuro. Es el deber de todos el
@@ -48,7 +48,6 @@ información o material nocivo para su desarrollo espiritual, social y moral.
 
 Sin embargo, en ocasiones, resulta necesario remover a un menor de edad de su hogar para
 efectivamente protegerlo del daño, muchas veces irreparable y traumático, que puede sufrir a
-
 manos de sus familiares y personas responsables de su bienestar. Sin embargo, y como veremos a
 continuación, la remoción de un menor de edad de su hogar e inserción en el sistema de cuidado
 sustituto como primera alternativa para atajar una situación que atente contra su seguridad puede
@@ -96,6 +95,7 @@ Unidos de América y avalada por el Gobierno Federal.
 
 El 9 de febrero de 2018, el Congreso de Estados Unidos aprobó el “Bipartisan Budget Act of
 2018”, PL 115-123, que incluyó enmiendas al Subcapítulo IV del Capítulo 7 de la Ley de Seguro
+
 Social bajo el título “Family First Prevention Services Act” (en adelante FFPSA). El propósito
 de la ley es:
 
@@ -144,10 +144,10 @@ permanente con un recurso familiar o la adopción.
 Por el contrario, cuando los menores crecen sin las capacidades protectoras de una familia
 amorosa, las investigaciones demuestran que esto les causa daño. En comparación con los menores
 ubicados al cuidado de familias, los menores en hogares grupales, aquí conocidos como
+
 “establecimientos residenciales”, tienen más probabilidades de obtener puntuaciones bajas en
 materias educativas, más probabilidades de abandonar la escuela y menos probabilidades de
 graduarse de la escuela superior. Un estudio de 2008, encontró que jóvenes en establecimientos
-
 residenciales tenían 2.4 veces más probabilidades de ser arrestados, en comparación con sus pares
 en hogares de crianza. Además, la ubicación en un establecimiento residencial de menores que han
 experimentado trauma puede resultar en mayor riesgo de que estos sufran de agresión física, en
@@ -193,10 +193,10 @@ Esta ley incorpora varios términos y conceptos nuevos en nuestra jurisdicción,
 la modificación del paradigma programático del sistema de protección de menores. Uno de los
 términos más importantes lo es el de “menor en riesgo a ingresar a cuidado sustituto”, el cual se
 refiere a un menor de edad y a su familia que pueden beneficiarse de tratamiento y servicios
+
 dirigidos a la preservación de la unidad familiar ante una situación de riesgo de maltrato o
 negligencia y para evitar que dicho menor ingrese a cuidado sustituto. El término se utiliza también
 para distinguir situaciones donde los esfuerzos de preservación sean viables de aquellas donde se
-
 requiera la remoción de un menor de su hogar, su ubicación en cuidado sustituto, y el comienzo
 de la acción judicial correspondiente.
 
@@ -248,7 +248,6 @@ a la parte promovida por medios alternos como por correo regular, o por correo e
 Estos mecanismos de emplazamiento atenuados responden al interés apremiante del Gobierno
 del Estado Libre Asociado de Puerto Rico en la tramitación con celeridad de estos casos, para
 poder así disponer de una controversia que puede poner en jaque el bienestar de un menor, y a la
-
 misma vez cumplir también con el término de tiempo relativamente corto que el Gobierno de los
 Estados Unidos de América provee para que los estados y territorios celebren una vista de
 ratificación de custodia, y emitan un dictamen final a esos efectos. Si los rigores de la Regla 4 de

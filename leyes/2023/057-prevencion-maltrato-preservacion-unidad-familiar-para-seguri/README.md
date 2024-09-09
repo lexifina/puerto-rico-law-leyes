@@ -1,6 +1,6 @@
-# Ley Núm. 57 de 11 de mayo de 2023: Art. 83.-Vigencia. Esta Ley comenzará a regir inmediatamente después que el Departamento de la Familia certifique
+# Ley Núm. 57 de 11 de mayo de 2023: Ley para Prevención del Maltrato, Preservación de la Unidad Familiar y para
 
-- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20230917072810 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/57-2023.pdf>
-- Date: 2023-05-11 (fecha de aprobación: "Ley Núm. 57 de 11 de mayo de 2023"; en vigor el 11 de mayo de 2023)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20241001174759 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/57-2023.pdf>
+- Date: 2024-09-09 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 200 de 9 de septiembre de 2024; fecha de aprobación de esa última enmienda (9 de septiembre de 2024); ley original aprobada el 11 de mayo de 2023; en vigor el 9 de septiembre de 2024)
 - Text layer: PDF text layer (publisher) of the OGP compilation
-- Units: 84
+- Units: 85
