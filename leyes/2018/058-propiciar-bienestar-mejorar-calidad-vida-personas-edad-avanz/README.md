@@ -1,6 +1,6 @@
-# Ley Núm. 58 de 25 de enero de 2018: Ley para propiciar el bienestar y mejorar la calidad de vida de los Personas de edad avanzada
+# Ley Núm. 58 de 25 de enero de 2018: Ley para Propiciar el Bienestar y Mejorar la Calidad de Vida de los Adultos Mayores
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2018/lexl2018058.htm>
-- Date: 2018-01-25 (cláusula de vigencia: "Esta Ley entrará en vigor inmediatamente después de su aprobación."; aprobada el 2018-01-25; en vigor el 25 de enero de 2018)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 8
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250425215858 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Personas%20de%20Edad%20Avanzada/58-2018.pdf>
+- Date: 2024-09-11 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 202 de 11 de septiembre de 2024; fecha de aprobación de esa última enmienda (11 de septiembre de 2024); ley original aprobada el 25 de enero de 2018; en vigor el 11 de septiembre de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 15
