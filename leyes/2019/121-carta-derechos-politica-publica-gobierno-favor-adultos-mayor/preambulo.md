@@ -11,7 +11,8 @@ Ley Núm. 77 de 31 de julio de 2020
 Ley Núm. 47 de 10 de marzo de 2023
 Ley Núm. 130 de 7 de agosto de 2024
 
-Ley Núm. 195 de 5 de septiembre de 2024)
+Ley Núm. 195 de 5 de septiembre de 2024
+Ley Núm. 214 de 17 de septiembre de 2024)
 
 Para establecer la Política Pública y la Carta de Derechos de los Adultos Mayores; establecer las
 responsabilidades de las agencias e instrumentalidades del Gobierno; establecer el proceso de
