@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 217 de 17 de septiembre de 2024
+
+Para enmendar el Artículo 18 de la Ley Núm. 103-2006, conocida como la “Ley para la Reforma Fiscal del Gobierno del Estado Libre Asociado de Puerto Rico de 2006”, a fin de ordenar a las agencias e instrumentalidades del Estado Libre Asociado de Puerto Rico a contratar los servicios de la Corporación de Puerto Rico para la Difusión Pública para pautar al menos cinco (5) por ciento de los dineros que utilizan para anuncios de televisión; enmendar el Artículo 13 de la Ley 216-1996, según enmendada, la cual creó la Corporación de Puerto Rico para la Difusión Pública; y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Las comunicaciones en Puerto Rico comenzaron a desarrollarse con la aprobación de Ley Núm. 25 de 6 de mayo de 1974. Así las cosas, esta pieza legislativa creó la Autoridad de Teléfonos de Puerto Rico, con el propósito de proveer un servicio eficiente y eficaz de comunicaciones con el fin de continuar con el desarrollo económico para la tranquilidad de nuestros ciudadanos.
+
+Luego, en el 1987, mediante mandato legislativo, se creó la Corporación de Radio Difusión Pública de Puerto Rico, con el fin de mejorar el desarrollo tecnológico en la industria de radio y de televisión. Mediante la creación de esta Corporación, se garantizaron unos servicios de excelencia para el pueblo de Puerto Rico, cónsono con el desarrollo social y económico de nuestro país.
+
+De otra parte, la Ley Núm. 216 del 12 de septiembre de 1996 crea la Corporación de Puerto Rico para la Difusión Pública, también conocida como WIPR, con el fin de establecer sus poderes y facultades con existencia perpetua y personalidad jurídica independiente de cualquier otra entidad, agencia, departamento o instrumentalidad del Gobierno de Puerto Rico, regida por una Junta de Directores, a los fines de divulgar e impulsar programas educativos, deportivos, artísticos, musicales, culturales y de interés público.
+
+La Misión de la WIPR es proveer programación educativa, informativa y entretenida, con contenidos y valores de producción de calidad mundial que inspiren y enriquezcan las mentes del pueblo puertorriqueño, transformando sus vidas; ofrecer programación que refleje la cultura y valores puertorriqueños, a la vez que expone al público a lo mejor que el mundo tiene que ofrecer; promover el desarrollo de pensamiento crítico; y fomentar el servicio, la participación de la comunidad y alianzas con el sector privado y público.
+
+Es sabido que la Ley 1-2014 ordena a las agencias e instrumentalidades del Estado Libre Asociado de Puerto Rico a contratar los servicios de la Corporación de Puerto Rico para la Difusión Pública para pautar al menos cinco (5) por ciento de los dineros que utilizan para anuncios de televisión, con el fin de aumentar los fondos operacionales de la WIPR, y que ésta pueda estabilizar sus finanzas y expandir sus servicios para garantizar la expansión de comunicación entre las entidades gubernamentales y la ciudadanía. No obstante, la Ley 1-2014 exceptúa a la Compañía de Turismo de Puerto Rico, la Compañía de Fomento Industrial y el Departamento de Hacienda de la responsabilidad de pautar al menos el cinco (5) por ciento del presupuesto aprobado para la utilización en anuncios de televisión. Es importante mencionar que la exposición de motivos de la Ley 1-2014 indica que, en el trámite legislativo de la Ley 103 de 25 de mayo de 2006, no se consideró la posibilidad de maximizar los fondos que utiliza actualmente el Gobierno del Estado Libre Asociado de Puerto Rico en sus pautas televisivas. Sin embargo, la mayoría de las agencias y entidades gubernamentales no toman en consideración los servicios que ofrece la WIPR.
+
+Esta Ley persigue actualizar las disposiciones de la Ley 1-2014, lo cual permitirá maximizar los fondos que al presente las agencias gubernamentales invierten en estaciones de televisión privadas que, incidentalmente, han reducido dramáticamente sus producciones locales durante las últimas décadas. Además, dichas disposiciones también aplicarán a pautas radiales y otros servicios relacionados los cuales también ofrece la Corporación.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
