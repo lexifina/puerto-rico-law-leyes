@@ -3,7 +3,10 @@
 “Ley Especial para Prevenir la Explotación Financiera contra los Adultos
 Mayores y Adultos con Impedimentos”
 
-Ley Núm. 76 de 31 de Julio de 2020
+Ley Núm. 76 de 31 de julio de 2020, según enmendada
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 205 de 17 de septiembre de 2024)
 
 Para crear la “Ley Especial para Prevenir la Explotación Financiera contra los Adultos
 Mayores y Adultos con Impedimentos” para proteger la seguridad financiera de los adultos
@@ -45,7 +48,6 @@ En esencia, en Puerto Rico existen leyes dirigidas a proteger a los adultos mayo
 con impedimentos de la explotación financiera: La recién aprobada Ley 121-2019, conocida como
 la “Carta de Derechos y la Política Pública del Gobierno a favor de los Adultos Mayores” y la Ley
 146-2012, según enmendada, conocida como el “Código Penal de Puerto Rico” para incluir la
-
 explotación financiera entre las modalidades de maltrato de los adultos mayores con sus
 correspondientes penalidades la Ley 57-2009, que estableció como política pública el proteger a
 las personas de edad avanzada y las personas con impedimentos de la explotación financiera y la
@@ -92,11 +94,11 @@ casos de querellas que no prosperan debido a insuficiencia de la prueba.
 Como reconocimiento del alcance de esta problemática, la fiscalía federal, comenzó en tiempos
 recientes una iniciativa de alcance a la comunidad encabezada por el “Elderly Task Force” del
 Departamento de Justicia de Estados Unidos en Puerto Rico, creado bajo el “Elder Abuse
+
 Prevention and Prosecution Act (EAPPA),” aprobado por el Congreso de los Estados Unidos en
 el año 2017. La iniciativa comprende una abarcadora campaña de servicio público a través de los
 medios de comunicación, exhortando a la ciudadanía a reportar casos de maltrato utilizando la
 línea de emergencias del Departamento de la Familia. Además, incluye una alianza entre agencias
-
 federales y estatales y organizaciones del sector privado para prevenir y fiscalizar el maltrato
 contra los adultos mayores.
 
@@ -140,11 +142,11 @@ población.
 su definición en ley (Art. 3 de la Ley 121-2019) resulta inoficiosa si no se articulan los
 indicadores de acciones que constituyen explotación financiera. En este sentido, se necesita
 articular una lista taxativa sobre el particular.
+
 • La OPPEA ha desarrollado una lista exhaustiva de indicadores de explotación financiera para
 ayudar a los profesionales que trabajan con la población adulta mayor a detectar los casos. Esta
 lista parte de la premisa que la explotación financiera es una modalidad de maltrato de
 particular complejidad, en la cual en muchas ocasiones existe una relación íntima entre víctima
-
 y victimario que se traduce a su vez en un delito financiero. La lista es una valiosa herramienta
 para los profesionales a quienes les toca trabajar este tipo de casos.
 • El Reglamento 7900 de la OCIF en su Sección 3, titulada “Identificación de comportamientos
@@ -162,20 +164,20 @@ protocolos de detección de casos de explotación financiera de las institucione
 indicadores de acciones que constituyen explotación financiera.
 • Ausencia de agencias y entidades pertinentes que tienen particular relevancia en el manejo
 de estos casos.
-
 Ante el marco antes presentado, podemos derivar tres conclusiones:
 
-(1) La explotación financiera empobrece y afecta el bienestar de los adultos mayores y adultos con
-impedimentos, impactando incluso su actividad económica, por la naturaleza de esta conducta
-delictiva y su efecto en los activos de las víctimas.
-(2) La crisis económica por la cual atraviesa Puerto Rico ha causado un incremento en los casos
-de explotación financiera, reflejado tanto en los casos reportados a las agencias gubernamentales
-como aquellos detectados por las instituciones financieras por medio de los protocolos existentes.
-(3) La gravedad de esta conducta delictiva y sus efectos, su complejidad en cuanto a la población
-que victimiza y su frecuente afinidad con sus victimarios y el incremento en el número de casos,
-requieren mecanismos más efectivos en ley para prevenir la explotación financiera de adultos
-mayores en Puerto Rico.
+(1) La explotación financiera empobrece y afecta el bienestar de los adultos mayores y
+adultos con impedimentos, impactando incluso su actividad económica, por la naturaleza
+de esta conducta delictiva y su efecto en los activos de las víctimas.
+(2) La crisis económica por la cual atraviesa Puerto Rico ha causado un incremento en los
 
+casos de explotación financiera, reflejado tanto en los casos reportados a las agencias
+gubernamentales como aquellos detectados por las instituciones financieras por medio
+de los protocolos existentes.
+(3) La gravedad de esta conducta delictiva y sus efectos, su complejidad en cuanto a la
+población que victimiza y su frecuente afinidad con sus victimarios y el incremento en
+el número de casos, requieren mecanismos más efectivos en ley para prevenir la
+explotación financiera de adultos mayores en Puerto Rico.
 En nuestro interés de proteger la seguridad financiera de la creciente población de adultos
 mayores y adultos con impedimentos y de la importancia que la preservación del bienestar de este
 segmento demográfico representa para Puerto Rico, esta Asamblea Legislativa entiende meritorio
