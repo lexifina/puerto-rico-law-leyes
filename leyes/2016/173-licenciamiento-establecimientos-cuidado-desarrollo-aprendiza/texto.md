@@ -1,17 +1,19 @@
 “Ley para el Licenciamiento de Establecimientos de Cuidado, Desarrollo
-y Aprendizaje de los Niños y Niñas en Puerto Rico”
+y Aprendizaje de los Menores Elegibles en Puerto Rico”
 
-[Ir a Tabla de contenido]
+{Ir a Tabla de contenido}
 
 Ley Núm. 173 de 12 de agosto de 2016, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 196 de 5 de agosto de 2018
-Ley Núm. 6 de 2 de enero de 2020)
+Ley Núm. 6 de 2 de enero de 2020
+
+Ley Núm. 206 de 17 de septiembre de 2024)
 
 Para establecer la “Ley para el Licenciamiento de Establecimientos de Cuidado, Desarrollo y
-Aprendizaje de los Niños y Niñas en Puerto Rico”; conceder al Departamento de la Familia
-la facultad para establecer un sistema para el licenciamiento y supervisión de los
+Aprendizaje de los Menores Elegibles en Puerto Rico”; conceder al Departamento de la
+Familia la facultad para establecer un sistema para el licenciamiento y supervisión de los
 establecimientos dedicados al cuidado, desarrollo y aprendizaje de los niños y niñas de
 Puerto Rico; establecer las disposiciones para el licenciamiento de todas las modalidades
 de establecimientos para el cuidado, desarrollo y aprendizaje de los niños y niñas en Puerto
@@ -19,15 +21,15 @@ Rico; implementar un programa de capacitación o educación continua del persona
 establecer los procesos de medición de calidad de los servicios a ser desarrollados por el
 Departamento de la Familia en acuerdo de colaboración con la Universidad de Puerto Rico;
 establecer el Fondo Especial para el Programa de Licenciamiento de los Establecimientos
-de Cuidado, Desarrollo y Aprendizaje de los Niños y Niñas del Estado Libre Asociado de
-Puerto Rico; disponer sobre la reglamentación aplicable; derogar la Ley Núm. 3 de 15 de
-febrero de 1955, según enmendada, que establece el sistema vigente para el licenciamiento
-y supervisión de los establecimientos privados y públicos existentes en Puerto Rico para el
-cuidado de niños(as); fijar penalidades; ordenar al Administrador de la Corporación del
-Fondo del Seguro del Estado la reclasificación de los centros de cuidado, desarrollo y
-aprendizaje como instituciones educativas para la determinación de la responsabilidad
-patronal en el pago de primas de seguro de conformidad con la Ley; y para otros fines
-relacionados.
+de Cuidado, Desarrollo y Aprendizaje de los Menores Elegibles del Estado Libre Asociado
+de Puerto Rico; disponer sobre la reglamentación aplicable; derogar la Ley Núm. 3 de 15
+de febrero de 1955, según enmendada, que establece el sistema vigente para el
+licenciamiento y supervisión de los establecimientos privados y públicos existentes en
+Puerto Rico para el cuidado de niños(as); fijar penalidades; ordenar al Administrador de la
+Corporación del Fondo del Seguro del Estado la reclasificación de los centros de cuidado,
+desarrollo y aprendizaje como instituciones educativas para la determinación de la
+responsabilidad patronal en el pago de primas de seguro de conformidad con la Ley; y para
+otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -310,606 +312,1150 @@ CAPÍTULO I — DISPOSICIONES PRELIMINARES
 Artículo 1.01. — Título (8 L.P.R.A. § 1431)
 
 Esta Ley se conocerá como “Ley para el Licenciamiento de Establecimientos de Cuidado,
-Desarrollo y Aprendizaje de los Niños y Niñas en Puerto Rico”.
+Desarrollo y Aprendizaje de los Menores Elegibles en Puerto Rico”.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 1.02. — Tabla de contenido
 
 CAPÍTULO I — DISPOSICIONES PRELIMINARES
-Artículo 1.01. — Título
-Artículo 1.02. — Tabla de Contenido
-Artículo 1.03. — Política Pública y Propósito
-Artículo 1.04. — Definiciones
-Artículo 1.05. — Aplicación de la Ley
 
-CAPÍTULO II — DISPOSICIONES GENERALES PARA EL LICENCIAMIENTO DE
-TODAS LAS MODALIDADES DE ESTABLECIMIENTOS DE CUIDADO,
-DESARROLLO Y APRENDIZAJE DE NIÑOS Y NIÑAS EN PUERTO RICO
+Artículo 1.01. — Título…………………………………………………………… 7
 
-SUBCAPÍTULO A — FACULTADES DEL DEPARTAMENTO DE LA FAMILIA Y
-DE LA ADMINISTRACIÓN PARA EL CUIDADO Y DESARROLLO INTEGRAL DE
-LA NIÑEZ (ACUDEN)
+Artículo 1.02. — Tabla de Contenido…………………………………………….. 7
 
-Artículo 2.01. — Facultades, Funciones y Deberes del Departamento de la Familia
-Artículo 2.01A. — Deber de promover y proveer actividades extraescolares
-Artículo 2.02. — Facultades, Funciones y Deberes de la Administración para el
-Cuidado y Desarrollo Integral de la Niñez (ACUDEN)
+Artículo 1.03. — Política Pública y Propósito……………………………………. 10
+
+Artículo 1.04. — Definiciones……………………………………………………. 11
+
+Artículo 1.05. — Aplicación de la Ley …………………………………………… 20
+
+CAPÍTULO II — DISPOSICIONES GENERALES PARA EL LICENCIAMIENTO DE TODAS
+
+LAS MODALIDADES DE ESTABLECIMIENTOS DE CUIDADO,
+
+DESARROLLO Y APRENDIZAJE DE LOS MENORES ELEGIBLES EN
+
+PUERTO RICO
+
+SUBCAPÍTULO A — ENTIDADES GUBERNAMENTALES Y LICENCIAMIENTO
+
+Artículo 2.01. — Facultades, Funciones y Deberes del Departamento ………..… 21
+
+Artículo 2.01A. — Deber de promover y proveer actividades extraescolares…….. 22
+
+Artículo 2.02. — Facultades, Funciones y Deberes de la Administración para
+
+el Cuidado y Desarrollo Integral de la Niñez (ACUDEN)…….. 23
 
 SUBCAPÍTULO B — LICENCIA: EXPEDICIÓN, SOLICITUD, RENOVACIÓN E
+
 INVESTIGACIÓN PREVIA
 
-Artículo 2.03. — Expedición de Licencias
-Artículo 2.04. — Exhibición y Vigencia de la Licencia
-Artículo 2.05. — Establecimientos sin Licencias, Prohibición
-Artículo 2.06. — Licencias Intransferibles
-Artículo 2.07. — Enajenación de Establecimientos Licenciados, Prohibición a Persona
-no Autorizada
-Artículo 2.08. — Solicitud de Licencia
-Artículo 2.09. — Renovación de la Licencia
-Artículo 2.10. — Investigación Inicial o Recurrente Previo a la Expedición o
-Renovación de la Licencia
-Artículo 2.11. — Colaboración Interagencial en la Investigación Inicial Previo a la
-Expedición o Renovación de la Licencia
-Artículo 2.12. — Garantías de Confidencialidad y Debido Proceso de Ley
-Artículo 2.13. — Notificación de la Investigación y Evaluación
-Artículo 2.14. — Investigaciones sobre Empleados Públicos
-Artículo 2.15. — Costo de la Licencia
-SUBCAPÍTULO C — INSPECCIONES Y DISPOSICIONES SOBRE SUSPENSIÓN O
-CANCELACIÓN DE LICENCIA Y CIERRE DE CENTROS
-Artículo 2.16. — Inspecciones y/o Investigaciones a Establecimientos
-Artículo 2.17. — Señalamientos de Deficiencias
-Artículo 2.18. — Suspensión o Cancelación de la Licencia
-Artículo 2.19. — Cierre de Establecimientos
-SUBCAPÍTULO D — RECURSO DE APELACIÓN
-Artículo 2.20. — Derecho de Apelación
-Artículo 2.21. — Recurso de Injunction
-SUBCAPÍTULO E — SERVICIOS A NIÑOS Y NIÑAS CON NECESIDADES
-ESPECIALES
-Artículo 2.22. — Requisitos para el licenciamiento de Establecimientos que ofrezcan
-servicios a Niños y Niñas con Necesidades Especiales
-Artículo 2.23. — Plan para el cernimiento del desarrollo de los niños y niñas
-CAPÍTULO III — DISPOSICIONES ESPECÍFICAS PARA LOS CENTROS DE CUIDADO,
-DESARROLLO Y APRENDIZAJE DE NIÑOS Y NIÑAS
-SUBCAPÍTULO A — REQUISITOS PARA EL LICENCIAMIENTO
-Artículo 3.01. — Requisitos Mínimos para el Licenciamiento de los Centros
-Artículo 3.02. — Personal Básico
-Artículo 3.03. — Requisitos de Preparación Académica
-Artículo 3.04. — Requisitos alternos para convalidar la preparación del personal de
-servicio directo de los Centros
-Artículo 3.05. — Curso de Capacitación y Educación Continua
-Artículo 3.06. — Proporción de niño(a) a adulto
-Artículo 3.07. — Currículo o programa de actividades para el desarrollo y aprendizaje
+Artículo 2.03. — Expedición de Licencias………………………………………… 24
 
-SUBCAPÍTULO B — SERVICIOS A LOS NIÑOS Y NIÑAS Y FAMILIAS
-Artículo 3.08. — Plan para la evaluación sistemática del desarrollo y aprendizaje de
-los niños y niñas
+Artículo 2.04. — Exhibición y Vigencia de la Licencia…………………………… 25
+
+Artículo 2.05. — Establecimientos sin Licencias, Prohibición……………………. 25
+
+Artículo 2.06. — Licencias Intransferibles………………………………………… 25
+
+Artículo 2.07. — Enajenación de Establecimientos Licenciados, Prohibición a
+
+Persona no Autorizada ………………………………................. 25
+
+Artículo 2.08. — Solicitud de Licencia……………………………………………. 26
+
+Artículo 2.09. — Renovación de la Licencia ……………………………………… 26
+
+Artículo 2.10. — Investigación Inicial o Recurrente Previo a la Expedición o
+
+Renovación de la Licencia……………………………………… 26
+
+Artículo 2.11. — Colaboración Interagencial en la Investigación Inicial Previo
+
+a la Expedición o Renovación de la Licencia…………………… 28
+
+Artículo 2.12. — Garantías de Confidencialidad y Debido Proceso de Ley………. 29
+
+Artículo 2.13. — Notificación de la Investigación y Evaluación…………………… 29
+
+Artículo 2.14. — Investigaciones sobre Empleados Públicos……………………… 30
+
+Artículo 2.15. — Costo de la Licencia………………………………………........... 30
+
+SUBCAPÍTULO C — INSPECCIONES Y DISPOSICIONES SOBRE SUSPENSIÓN O
+
+CANCELACIÓN DE LICENCIA Y CIERRE DE CENTROS
+
+Artículo 2.16. — Inspecciones y/o Investigaciones a Establecimientos…………… 30
+
+Artículo 2.17. — Señalamientos de Deficiencias …………………………………. 31
+
+Artículo 2.18. — Suspensión o Cancelación de la Licencia ………………………. 31
+
+Artículo 2.19. — Cierre de Establecimientos……………………………………… 31
+
+SUBCAPÍTULO D — RECURSO DE APELACIÓN
+
+Artículo 2.20. — Derecho de Apelación ………………………………………….. 32
+
+Artículo 2.21. — Recurso de Injunction…………………………………………… 32
+
+SUBCAPÍTULO E — SERVICIOS A LOS MENORES ELEGIBLES CON NECESIDADES
+
+ESPECIALES
+
+Artículo 2.22. — Requisitos para el licenciamiento de Establecimientos que ofrezcan
+
+servicios a los menores elegibles con Necesidades Especiales…… 33
+
+Artículo 2.23. — Plan para la evaluación del desarrollo de los menores elegibles… 33
+
+CAPÍTULO III — DISPOSICIONES ESPECÍFICAS PARA LOS CENTROS DE CUIDADO,
+
+DESARROLLO Y APRENDIZAJE DE LOS MENORES ELEGIBLES
+
+SUBCAPÍTULO A — REQUISITOS PARA EL LICENCIAMIENTO
+
+Artículo 3.01. — Requisitos Mínimos para el Licenciamiento de los Centros……. 34
+
+Artículo 3.02. — Personal Básico ………………………………………………… 36
+
+Artículo 3.03. — Requisitos de Preparación Académica……………...................... 36
+
+Artículo 3.04. — Requisitos alternos para convalidar la preparación del personal
+
+de servicio directo de los Centros ……………………………… 37
+
+Artículo 3.05. — Curso de Capacitación y Educación Continua…………………. 37
+
+Artículo 3.06. — Proporción de menor a adulto…………………………………. 39
+
+Artículo 3.07. — Currículo o programa de actividades para el desarrollo y aprendizaje 39
+
+SUBCAPÍTULO B — SERVICIOS A LOS MENORES ELEGIBLES Y FAMILIAS
+Artículo 3.08. — Plan para la evaluación sistemática del desarrollo y aprendizaje
+de los menores elegibles………………………………………… 40
 
 SUBCAPÍTULO C — MEDICIÓN DE CALIDAD
-Artículo 3.09. — Procesos de evaluación y medición de calidad
+Artículo 3.09. — Procesos de evaluación y medición de calidad………………… 40
 
 SUBCAPÍTULO D — REGISTRO Y PUBLICACIÓN DE INFORMACIÓN
-Artículo 3.10. — Registro y Publicación de Información de los Centros Licenciados
+Artículo 3.10. — Registro y Publicación de Información de los Centros Licenciados 41
 
 CAPÍTULO IV — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE CUIDADO
-Artículo 4.01. — Requisitos mínimos para la operación de un Hogar de Cuidado
-Artículo 4.02. — Capacitación o adiestramiento
+Artículo 4.01. — Requisitos mínimos para la operación de un Hogar de Cuidado... 42
+Artículo 4.02. — Capacitación o adiestramiento…………………………………... 42
 
 CAPÍTULO V — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE CRIANZA
-Artículo 5.01. — Requisitos mínimos para la operación de un Hogar de Crianza
-Artículo 5.02. — Consideraciones especiales en el Hogar de Crianza
-Artículo 5.03. — Requisito de buena condición de salud física o mental
-Artículo 5.04. — Capacitación o adiestramiento
+Artículo 5.01. — Requisitos mínimos para la operación de un Hogar de Crianza.. 43
+Artículo 5.02. — Consideraciones especiales en el Hogar de Crianza…………… 43
+Artículo 5.03. — Requisito de buena condición de salud física o mental………… 44
+Artículo 5.04. — Capacitación o adiestramiento…………………………………. 44
 
-CAPÍTULO VI — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE GRUPO
-Artículo 6.01. — Requisitos mínimos para la operación de un Hogar de Grupo
-Artículo 6.02. — Requisito de buena condición de salud física o mental
-Artículo 6.03. — Capacitación o adiestramiento
-Artículo 6.04. — Prohibición de uso de menores en colectas y fotos
+CAPÍTULO VI — DISPOSICIONES ESPECÍFICAS PARA LAS INSTITUCIONES
+Artículo 6.01. — Requisitos mínimos para la operación de de una Institución…… 44
+Artículo 6.02. — Capacitación o adiestramiento………………………………….. 45
+Artículo 6.03. — Requisito de buena condición de salud física o mental ………… 45
 
-CAPÍTULO VII — DISPOSICIONES ESPECÍFICAS PARA LAS INSTITUCIONES
-Artículo 7.01. — Requisitos mínimos para la operación de una Institución
-Artículo 7.02. — Capacitación o adiestramiento
-Artículo 7.03. — Requisito de buena condición de salud física o mental
+CAPÍTULO VII — CAPACITACIÓN Y EDUCACIÓN CONTINUA PARA HOGARES DE
+CUIDADO, ESTABLECIMIENTOS DE TODAS LAS MODALIDADES DE
+CUIDADO, DESARROLLO Y APRENDIZAJE DE MENORES ELEGIBLES
+EN PUERTO RICO.
 
-CAPÍTULO VIII — CAPACITACIÓN Y EDUCACIÓN CONTINUA PARA LOS
-HOGARES DE CUIDADO, HOGARES DE CRIANZA, HOGARES DE GRUPO E
-INSTITUCIONES
+Artículo 7.01. — Capacitación o Educación Continua……………………………. 45
+Artículo 7.02. — Responsabilidades y deberes del Departamento de la Familia….. 48
+CAPÍTULO VIII — DISPOSICIONES FINALES
+Artículo 8.01. — Penalidades……………………………………………………….. 49
+Artículo 8.02. — Fondo Especial…………………………………………………… 50
+Artículo 8.03. — Disposiciones transitorias…………………………………………. 50
+Artículo 8.04. — Disposiciones adicionales ……………………………………….. 51
+Artículo 8.05. — Facultad de Reglamentación ……………………………………… 51
+Artículo 8.06. — Reclasificación de los centros de cuidado, desarrollo y aprendizaje como
 
-Artículo 8.01. — Capacitación o Educación Continua
-Artículo 8.02. — Responsabilidades y deberes del Departamento de la Familia
-Artículo 8.03. — Costo de solicitud de institución proveedora de Cursos de
-Capacitación.
-CAPÍTULO IX. — DISPOSICIONES FINALES
-Artículo 9.01. — Penalidades
-Artículo 9.02. — Fondo Especial
-Artículo 9.03. — Disposiciones transitorias
-Artículo 9.04. — Disposiciones adicionales
-Artículo 9.05. — Facultad de Reglamentación
-Artículo 9.06. — Divulgación
-Artículo 9.07. — Prohibición de Discrimen
-Artículo 9.08. — Cláusula de Inmunidad
-Artículo 9.09. — Cláusula derogatoria
-Artículo 9.10. — Separabilidad
-Artículo 9.11. — Vigencia
+instituciones educativas para fines de la clasificación asignada por la
+Corporación del Fondo del Seguro del Estado…………………. 51
+Artículo 8.07. — Divulgación………………………………………………………... 51
+Artículo 8.08. — Prohibición de Discrimen………………………………………….. 51
+Artículo 8.09. — Cláusula de Inmunidad…………………………………………….. 52
+Artículo 8.10. — Cláusula derogatoria……………………………………………….. 52
+Artículo 8.11. — Separabilidad………………………………………………………. 52
+Artículo 8.12. — Vigencia……………………………………………………………. 52
+
 FIN DE LA TABLA DE CONTENIDO.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 1.03. — Política Pública y Propósito (8 L.P.R.A. § 1431a)
 
-Se declara como política pública del Estado Libre Asociado de Puerto Rico asegurar que los
-servicios que ofrecen todos los establecimientos dedicados al cuidado, desarrollo y aprendizaje de
-los niños y niñas en el país garanticen la seguridad, la salud y un entorno que estimule el desarrollo
-óptimo sicomotor, social, emocional e intelectual de los menores receptores del servicio.
+Se establece como política pública del Gobierno del Estado Libre Asociado de Puerto Rico el
+asegurar que los servicios que ofrecen todos los establecimientos dedicados al cuidado, desarrollo
+y aprendizaje de los menores elegibles elegibles en el país garanticen la seguridad, la salud y un
+entorno que estimule el desarrollo óptimo sicomotor, social, emocional e intelectual de los menores
+elegibles receptores del servicio.
 
-Actualmente, mediante la Ley Núm. 3 de 15 de febrero de 1955, según enmendada, se le
-impone al Departamento de la Familia la responsabilidad de implementar el sistema para el
+El Departamento de la Familia tiene la responsabilidad de implementar el sistema para el
 licenciamiento y supervisión de todas las modalidades de establecimientos que se dedican al
-cuidado de niños y niñas en la Isla. A esos fines, el Departamento, a través de la Oficina de
-Licenciamiento, le otorga la licencia a establecimientos que prestan servicios durante parte del día,
-como lo son: los centros de cuidado, los hogares de cuidado y; aquellos establecimientos que
-ofrecen servicios de cuidado las veinticuatro (24) horas del día, tales como: hogares de crianza,
-hogares de grupo e instituciones.
+cuidado de los menores elegibles en el país. A esos fines, el Departamento, a través de la Oficina
+de Licenciamiento, en el ejercicio de su deber de vigilancia, le otorga licencia a establecimientos
+que prestan servicios durante parte del día, como lo son: los centros de cuidado, los hogares de
+cuidado y; aquellos establecimientos que ofrecen servicios de cuidado las veinticuatro (24) horas
+del día, tales como: hogares de crianza, establecimientos residenciales y programas de tratamiento
+residencial cualificado.
 
-Asimismo, a través de la Ley 93-2008, conocida como “Ley para el Desarrollo e Implantación
-de la Política Pública para la Niñez en Edad Temprana de Puerto Rico”, se reconoce como política
-pública del Estado Libre Asociado de Puerto Rico el atender, de manera abarcadora e integrada,
-las necesidades y asuntos específicos de la niñez en edad temprana. Dicha política pública está
-encaminada a proveerle a nuestra niñez la oportunidad de un desarrollo integral óptimo, a través
-de un sistema abarcador de servicios integrados, disponibles, accesibles y de alta calidad.
+Asimismo, a través de la Ley 93-2008, se reconoce como política pública del Gobierno del
+Estado Libre Asociado de Puerto Rico el atender, de manera abarcadora e integrada, las
+necesidades y asuntos específicos de la niñez en edad temprana. Dicha política pública está
+encaminada a proveerle a la niñez la oportunidad de un desarrollo integral óptimo, a través de un
+sistema abarcador de servicios integrados, disponibles, accesibles y de alta calidad.
 
 La evidencia científica ha reconocido que la atención y cuidado adecuado durante la niñez
 temprana es uno de los factores más significativos y cruciales en la formación y desarrollo social
 y educativo del individuo. Se ha comprobado que a mayor preparación del personal que atiende a
-esta población, mejores son los resultados que demuestran los(as) niños(as) en los aspectos
+esta población, mejores son los resultados que demuestran los menores elegibles en los aspectos
 cognoscitivos, sociales y de desarrollo del lenguaje. De hecho, el tener educadores mejor
 preparados, eficaces y sensibles es la clave para un programa de cuidado y educación para la niñez
-temprana de alta calidad. Ello, redunda en niños y niñas con mayores probabilidades de ser más
+temprana de alta calidad. Ello, redunda en menores elegibles con mayores probabilidades de ser
 exitosos en la escuela y en la vida.
 
-Por tal motivo, es de suma importancia para el Estado que todas las modalidades de
-establecimientos dedicados al cuidado, desarrollo y aprendizaje de los niños y niñas, ya sean
+Por tal motivo, es de suma importancia para el Gobierno que todas las modalidades de
+establecimientos dedicados al cuidado, desarrollo y aprendizaje de los menores elegibles, ya sean
 públicos o privados, cuenten con las herramientas adecuadas para ofrecer un servicio de calidad a
-esta población. Asimismo, que las personas encargadas de velar por el cuidado de estos menores
-tengan las habilidades y conocimientos básicos en todas las áreas de desarrollo y aprendizaje de la
-niñez.
+esta población. Asimismo, que las personas encargadas de velar por el cuidado de estos tengan las
+habilidades y conocimientos básicos en todas las áreas de desarrollo y aprendizaje de la niñez.
 
 Conforme a todo lo anterior, esta legislación procura mejorar la calidad del servicio que se
-ofrece a los menores en todas las modalidades de establecimientos de cuidado, desarrollo y
-aprendizaje de los niños y niñas, mediante un sistema de licenciamiento que atienda las
-necesidades de los niños y niñas y sus respectivas familias; y a través de la implantación de un
-programa de capacitación o educación continua para el desarrollo profesional del personal que
-ofrece este servicio. Asimismo, mediante la aprobación de esta Ley damos un paso de avance en
-la dirección correcta al disponer sobre los estándares de calidad que deben regir este servicio tan
-fundamental en el desarrollo óptimo de nuestra niñez.
+ofrece a los menores elegibles en todas las modalidades de establecimientos de cuidado, desarrollo
+y aprendizaje mediante un sistema de licenciamiento que atienda sus necesidades y de sus
+respectivas familias; y a través de la implantación de un programa de capacitación o educación
+continua para el desarrollo profesional del personal que ofrece este servicio. Asimismo, mediante
+la aprobación de esta Ley, se avanza en la dirección correcta al disponer sobre los estándares de
+calidad que deben regir este servicio tan fundamental en el desarrollo óptimo de la niñez.
+Corresponde al Departamento de la Familia en el ejercicio de su deber ministerial de salvaguardar
+el mejor bienestar, no solo de los menores elegibles en edad temprana, sino de todos los menores
+elegibles hasta la edad de veintiún (21) años, inclusive.
 
 Artículo 1.04. — Definiciones (8 L.P.R.A. § 1431b)
 
 Las siguientes palabras o términos, cuando sean utilizados o se haga referencia a los mismos
+
 en esta Ley, tendrán los significados que a continuación se expresan, excepto donde el contexto
+
 claramente indique otra cosa:
-(a) “Administrador(a)”, “encargado(a)”, “director(a)”, “operador(a)”, “propietario(a)” o
-“dueño(a)”, o como se denomine — es la persona nombrada por el tenedor de la licencia, con
-quien se comparte la responsabilidad de la dirección, operación, funcionamiento y servicios en el
-establecimiento de cuidado, desarrollo y aprendizaje de niños y niñas. Este ejercerá sus funciones
-a tiempo completo.
+
+(a) “Administrador(a)”, “encargado(a)”, “director(a)”, “operador(a)”,
+
+“propietario(a)” o “dueño(a)”, o como se denomine — es toda persona nombrada por
+
+el tenedor de la licencia, con quien se comparte la responsabilidad de la dirección,
+
+operación, funcionamiento y servicios en el establecimiento de cuidado, desarrollo y
+
+aprendizaje de menores elegibles, establecimiento residencial o programa de
+
+tratamiento residencial cualificado. Este ejercerá sus funciones a tiempo completo.
 
 Este concepto no aplica a los hogares de crianza ni a los hogares de cuidado.
-(b) “Administración para el Cuidado y Desarrollo Integral de la Niñez” (ACUDEN) —
-administración bajo la sombrilla del Departamento de la Familia que administra, supervisa,
-coordina y monitorea la delegación de fondos federales y estatales a través de los programas Child
-Care, Head Start y Early Head Start, según dispuesto en el Plan de Reorganización Número 1 de
-28 de julio de 1995, según enmendado.
-(c) “Administración de Familias y Niños (ADFAN)” — administración bajo la sombrilla del
-Departamento de la Familia, según dispuesto en el Plan de Reorganización Número 1 de 28 de
-julio de 1995, según enmendado. La misma está a cargo, de los programas de protección de niños
-y jóvenes; trabajo social familiar e intervención en casos de adopción, maltrato, abandono,
-violencia doméstica y otros; protección y cuidado de ancianos e impedidos; y desarrollo de trabajo
-comunitario con énfasis en servicios de orientación, educación y prevención primaria, dirigidos a
-facilitar el desarrollo integral de la persona, de manera que sea un individuo autosuficiente.
+
+(b) “Administración para el Cuidado y Desarrollo Integral de la Niñez” (ACUDEN)
+
+— administración bajo la sombrilla del Departamento de la Familia que administra,
+
+supervisa, coordina y monitorea la delegación de fondos federales y estatales a través
+
+de los programas Child Care, Head Start y Early Head Start, según dispuesto en el
+
+Plan de Reorganización Número 1 de 28 de julio de 1995, según enmendado.
+
+(c) “Administración de Familias y Niños (ADFAN)” — administración bajo la sombrilla
+
+del Departamento de la Familia, según dispuesto en el Plan de Reorganización Número
+
+1 de 28 de julio de 1995, según enmendado. La misma está a cargo, de los programas
+
+de protección de niños y jóvenes; trabajo social familiar e intervención en casos de
+
+adopción, maltrato, abandono, violencia doméstica y otros; protección y cuidado de
+
+ancianos e impedidos; y desarrollo de trabajo comunitario con énfasis en servicios de
+
+orientación, educación y prevención primaria, dirigidos a facilitar el desarrollo integral
+
+de la persona, de manera que sea un individuo autosuficiente.
+
 (d) “Centro de Cuidado, Desarrollo y Aprendizaje” — comprende cualquier tipo de
-establecimiento, con o sin fines pecuniarios, que independientemente de su denominación, se
-dedica al cuidado de siete (7) o más niños(as), durante parte de las veinticuatro (24) horas del día.
-Este tipo de establecimiento cuenta con un currículo y un programa de actividades dirigido al
-cuidado, desarrollo integral y aprendizaje de los niños y niñas por personas que no son sus
-parientes o tutores legales.
-(e) “Centros Preescolares o Prekínder” — establecimientos que solamente se dedican a la
-atención de niños y niñas de tres (3) a cinco (5) años, en un ambiente donde éstos pueden jugar y
-aprender. Este tipo de establecimiento cuenta con un currículo y un programa de actividades
-dirigido al cuidado, desarrollo integral y aprendizaje de los niños y niñas por personas que no son
-sus parientes o tutores legales.
-(f) “Certificación de elegibilidad” — documento expedido por el Departamento de la Familia
-que acredita que una persona natural o jurídica, interesada en la compra, cesión, arrendamiento,
-traspaso o transferencia de un establecimiento de cuidado, desarrollo y aprendizaje de niños y
-niñas, reúne los requisitos establecidos en esta Ley y en sus reglamentos para obtener una licencia
-con el fin de operar el mismo.
-(g) “Certificación de Asociado en Desarrollo Infantil o Child Development Associate (CDA)”
-— es provista por el Concilio de Reconocimiento Profesional (CPR, por sus siglas en inglés) y se
-otorga al personal y al operador de un establecimiento de cuidado, desarrollo y aprendizaje que
-aprueba el Programa de Certificación Nacional de Asociado en Desarrollo Infantil, mediante el
-cual se capacita a los participantes en aquellas destrezas o competencias necesarias para propiciar
 
-el desarrollo de los niños y niñas en edad temprana. El CDA comprende múltiples fuentes de
-evidencia, como ciento veinte (120) horas de educación profesional en desarrollo infantil,
-cuatrocientos ochenta (480) horas de experiencia de trabajo, un Portafolio Profesional que
-demuestre una comprensión de la competencia, comentarios de las familias, una observación que
-demuestre una práctica eficaz, y un dominio del contenido por medio del examen CDA. Una vez
-obtenido el CDA, la credencial tiene vigencia por tres (3) años y su renovación conlleva una
-capacitación de cuarenta y cinco (45) horas de educación continua y la evidencia de haber
-trabajado ochenta (80) horas con niños pequeños un año antes de la solicitud de renovación.
-(h) “Certificado de Capacitación” — documento oficial expedido por la entidad autorizada por
-el Departamento, que certifica la aprobación del “Curso de Capacitación para el Desarrollo de
-Competencias en el Cuidado y Desarrollo de los Niños y Niñas”.
-(i) “Certificado de Cumplimiento CCDF” — documento emitido por la ACUDEN para los
-proveedores de servicio de cuidado bajo el Programa Child Care, cuya expedición evidencia que
-dicho proveedor cumple con los estándares mínimos requeridos por la legislación estatal y federal,
-por lo que puede brindar servicios de cuidado a niños y niñas subvencionados con los fondos del
-Child Care and Development Block Grant Act (2014). Este documento no es un sustituto de la
-licencia otorgada por la Oficina de Licenciamiento del Departamento de la Familia.
-(j) “Currículo” — Son todas las experiencias diarias de índole educativa que, de manera
-organizada y con propósitos preestablecidos, fomentan que los niños y niñas se involucren
-activamente en su proceso de aprendizaje. Es un instrumento educativo, organizado y flexible que
-sirve de apoyo para guiar el desarrollo y aprendizaje del niño y niña de una manera integral.
-(k) “Deficiencia” — Cualquier falta incurrida por parte del establecimiento en el cumplimiento u
-observancia de los requisitos establecidos en esta Ley y sus reglamentos.
-(l) “Departamento” — se refiere al Departamento de la Familia del Estado Libre Asociado de
-Puerto Rico.
-(m) “Desarrollo Integral” — se refiere al desarrollo en los aspectos físicos, social, emocional,
-cognitivo, lingüístico y creativo.
-(n) “Desarrollo Profesional” — se refiere a actividades que enriquecen el conocimiento y las
-habilidades del personal de los establecimientos, de manera escalonada e intencional, para mejorar
-la prestación de servicios a los niños y niñas y a sus familias.
-(o) “Edad Temprana” — para efectos de esta Ley se refiere al periodo del desarrollo humano
-que se extiende desde el nacimiento hasta los cuatro (4) años y once (11) meses de edad.
-(p) “Educación Continua” — cursos o seminarios sobre temas específicos no conducentes a
-grado, regularmente contabilizados en horas contacto y requeridos para la capacitación o desarrollo
-profesional del personal.
-(q) “Educación para la Niñez en Edad Temprana” — para efectos de esta Ley, programa de
-experiencias educativas enriquecedoras, encaminadas al desarrollo y aprendizaje integral de los
-niños y niñas en edad temprana.
-(r) “Establecimiento de Cuidado, Desarrollo y Aprendizaje de Niños y Niñas” — comprende
-cualquier tipo o modalidad de entidad no importa cómo se denomine, ya sea con o sin fines de
-lucro, que lleve a cabo actividades y programas dirigidos al cuidado, desarrollo y aprendizaje de
-los niños y niñas, por personas que no son sus parientes o tutores legales durante o parte de las
-veinticuatro (24) horas del día. Ello incluye los centros de cuidado, hogares de cuidado, hogares
-de crianza, hogares de grupo, instituciones, y centros preescolares o prekínder, entre otros.
+establecimiento, con o sin fines pecuniarios, que independientemente de su
 
-(s) “Estándares” — se refiere a las normas, criterios y guías compartidas o alineados que reflejan
-y sustentan las mejores prácticas para el desarrollo y aprendizaje óptimo de los niños y niñas.
-(t) “Estándares de contenido y expectativas de grado” — documento preparado por el
-Departamento de Educación, en el que se describen los criterios para juzgar la calidad del
-currículo, los métodos de enseñanza y los procedimientos de evaluación. Los educadores utilizan
-los estándares para identificar lo que se debe enseñar en cada nivel, el propósito de la enseñanza y
-qué esperar de los estudiantes como resultado de lo enseñado. Para los niveles de infantes a
-preescolares, los estándares se realizan por áreas fundamentales del crecimiento y desarrollo
-humano: desarrollo social y emocional, físico y motor, cognoscitivo, lingüístico y creativo, según
-las etapas de desarrollo del niño y la niña.
-(u) “Familia” — dos (2) o más personas vinculadas por relaciones sanguíneas, jurídicas, afinidad,
-parentesco o afectivas que comparten responsabilidades sociales y económicas y conviven bajo un
-mismo techo.
-(v) “Hogar de Crianza” — es el hogar de una familia que se dedica al cuidado de no más de seis
-(6) niños(as), provenientes de otros hogares o familias, durante las veinticuatro (24) horas del día.
-Se incluye en la capacidad máxima, los(as) niños(as) de doce (12) años o menos, con vínculos
-familiares que residan en el hogar. El hogar de crianza puede ser de una sola persona.
-(w) “Hogar de Cuidado” — es el hogar de una familia que se dedica al cuidado de forma regular
-de un máximo de seis (6) niños(as) no relacionados por nexos de sangre con dicha familia, durante
-parte de las veinticuatro (24) horas del día. Se incluye en la capacidad máxima, los(as) niños(as)
-de doce (12) años o menos, con vínculos familiares que residan en el hogar.
-(x) “Hogar de Grupo” — establecimiento que presta un servicio tipo residencial para menores
-entre las edades de doce (12) a diecisiete (17) años con once (11) meses de edad. El hogar está
-integrado por un adulto o un matrimonio residiendo en su propio hogar, o en una vivienda
-establecida por la agencia que lo auspicia, en compañía de un mínimo de seis (6) niños(as) hasta
-un máximo de doce (12) niños(as). Disponiéndose, que el mismo tiene que operar como una unidad
-familiar sin serlo, con el propósito de ofrecerles a éstos vida de familia, de tal forma que se
-satisfagan sus necesidades físicas, emocionales, educativas e individuales.
-(y) “Infante” — niño o niña cuya edad fluctúa entre cero (0) a dieciocho (18) meses.
-(z) “Institución” — establecimiento de cuidado de veinticuatro (24) horas que se dedica al
-albergue y cuidado de doce (12) o más niños(as) que están bajo la custodia del Departamento.
-(aa) “Licencia” — permiso escrito expedido por el Departamento de la Familia mediante el cual
-se autoriza a una persona natural o jurídica a operar un establecimiento, con o sin fines de lucro,
-como Centro de Cuidado, Desarrollo y Aprendizaje de Niños y Niñas, Hogar de Cuidado, Hogar
-de Crianza, Hogar de Grupo e Institución. La Licencia se exige a estos establecimientos con el
-propósito de proteger a los niños y niñas, asegurándoles a éstos y a sus familiares, que son cuidados
-en lugares estudiados y supervisados por el Departamento de la Familia.
-(bb) “Licenciamiento” — es el proceso de asesoramiento, monitoreo y de otorgamiento y
-supervisión de una licencia mediante el cual los establecimientos o facilidades donde se cuidan
-niños y niñas son autorizados a operar en la jurisdicción del Estado Libre Asociado de Puerto Rico,
-luego de aprobar los requisitos mínimos establecidos en esta Ley y la reglamentación aplicable.
-(cc) “Maltrato” — todo acto u omisión intencional en el que incurre el padre, madre o persona
-responsable del menor de tal naturaleza que ocasione o ponga a éste en riesgo de sufrir daño o
-perjuicio a su salud e integridad física, mental y/o emocional, incluyendo abuso sexual, según es
+denominación, se dedica al cuidado de siete (7) o más menores elegibles, durante parte
 
-definido en la Ley 246-2011, según enmendada, conocida como “Ley para la Seguridad, Bienestar
-y Protección de Menores”. También, se considera maltrato, el incurrir en conducta obscena y/o la
-utilización de un menor para ejecutar conducta obscena; permitir que otra persona ocasione o
-ponga en riesgo de sufrir daño o perjuicio a la salud e integridad física, mental y/o emocional de
-un menor; abandono voluntario de un menor; que el padre, madre o persona responsable del menor
-explote a éste o permita que otro lo haga obligándolo o permitiéndole realizar cualquier acto,
-incluyendo pero sin limitarse a, utilizar al menor para ejecutar conducta obscena, con el fin de
-lucrarse o de recibir algún otro beneficio; incurrir en conducta que, de procesarse por la vía
-criminal, constituiría delito contra la salud e integridad física, mental, emocional, incluyendo
-abuso sexual del menor. Asimismo, se considera que un menor es víctima de maltrato si el padre,
-madre o persona responsable del menor ha incurrido en la conducta descrita o ha incurrido en
-conducta constitutiva de violencia doméstica en presencia de los menores, según definido en la
-Ley Núm. 54 de 15 de agosto de 1989, según enmendada.
-(dd) “Maltrato Institucional” — cualquier acto u omisión en el que incurre un operador de
-cualquier establecimiento de servicios de cuidado, desarrollo y aprendizaje durante un día de
-veinticuatro (24) horas o parte de éste o que tenga bajo su control o custodia a un menor para su
-cuidado, educación, tratamiento o detención, que cause daño o ponga en riesgo a un menor de
-sufrir daño a su salud e integridad física, mental y/o emocional, incluyendo el abuso sexual;
-incurrir en conducta obscena y/o utilización de un menor para ejecutar conducta obscena, conocido
-o que se sospeche, o que sucede como resultado de la política, prácticas y condiciones imperantes
-en la institución de que se trate; que se explote a un menor o se permita que otro lo haga, incluyendo
-pero sin limitarse a utilizar al menor para ejecutar conducta obscena, con el fin de lucrarse o de
-recibir algún otro beneficio.
-(ee) “Maternal”, “andarín”, “trotón” — niño o niña que empieza a caminar o está en edad de
-aprender a andar.
-(ff) “Negligencia” — tipo de maltrato que consiste en faltar a los deberes o dejar de ejercer las
-facultades de proveer adecuadamente los alimentos, ropa, albergue, educación o atención de salud
-a un menor; faltar al deber de supervisión; no visitar al menor o no haber mantenido contacto o
-comunicación frecuente con el menor. Asimismo, se considera que un menor es víctima de
-negligencia si el padre, la madre o la persona responsable del menor han incurrido en la conducta
-descrita en el Artículo 166 A, incisos (3) y (4) del Código Civil de Puerto Rico.
-(gg) “Negligencia Institucional” — es aquella en que incurre o se sospecha que incurre un
-operador de cualquier modalidad de establecimiento para el cuidado, desarrollo y aprendizaje de
-niños y niñas o cualquier empleado o funcionario de una institución pública o privada que ofrezca
-servicios de cuidado durante un día de veinticuatro (24) horas o parte de éste o que tenga bajo su
-control o custodia a un menor para su cuidado, educación, tratamiento o detención, que cause daño
-o ponga en riesgo a un menor de sufrir daño a su salud e integridad física, mental y/o emocional,
-incluyendo abuso sexual, conocido o que se sospeche, o que suceda como resultado de la política,
+de las veinticuatro (24) horas del día. Este tipo de establecimiento cuenta con un
+
+currículo y un programa de actividades dirigido al cuidado, desarrollo integral y
+
+aprendizaje de menores elegibles por personas que no son sus parientes o tutores
+
+legales.
+
+(e) “Centros Preescolares o Prekínder” — establecimientos que solamente se dedican a
+
+la atención de menores elegibles entre las edades de tres (3) a cinco (5) años, en un
+
+ambiente donde estos pueden jugar y aprender. Este tipo de establecimiento cuenta con
+
+un currículo y un programa de actividades dirigido al cuidado, desarrollo integral y
+
+aprendizaje de los menores elegibles por personas que no son sus parientes o tutores
+
+legales.
+
+(f) “Certificación de elegibilidad” — documento expedido por el Departamento que
+
+acredita que una persona natural o jurídica, interesada en la compra, cesión,
+
+arrendamiento, traspaso o transferencia de un establecimiento de cuidado, desarrollo y
+
+aprendizaje de los menores elegibles, reúne los requisitos establecidos en esta Ley y en
+
+sus reglamentos para obtener una licencia con el fin de operar este.
+
+(g) “Curso de Desarrollo de la Niñez o CDN” — Todo curso o programa educativo y de
+
+capacitación diseñado para proporcionar aptitudes y conocimientos esenciales a toda
+
+persona o profesional que trabaje en el cuidado, aprendizaje y desarrollo integral de la
+
+niñez temprana basados en las regulaciones locales y federales aplicables con el
+
+objetivo de mejorar la calidad del cuidado infantil asegurando que los proveedores de
+
+cuidado infantil están bien informados y capacitados; promover el desarrollo integral
+
+de la niñez apoyando su crecimiento en todas las áreas relacionadas con su desarrollo;
+
+garantizar la seguridad y bienestar implementando prácticas seguras y adecuadas en el
+
+cuidado infantil; y fomentar el desarrollo profesional proporcionando oportunidades de
+
+aprendizaje y avance para los cuidadores y demás personal con interacción directa con
+
+la niñez.
+
+De conformidad a la legislación local y federal aplicable, un Curso de
+
+Desarrollo de la Niñez incluirá, pero no se limitará a, los siguientes los asuntos o temas:
+
+a) Prácticas de Enseñanza y Aprendizaje: estrategias efectivas para educar y
+
+apoyar a la niñez en su proceso de aprendizaje.
+
+b) Desarrollo del Lenguaje y Comunicación: evaluación de cómo la niñez aprende
+
+a comunicarse verbal y no verbalmente.
+
+c) Desarrollo Físico: estudio de los cambios y progresos en la motricidad fina y
+
+gruesa de la niñez.
+
+d) Desarrollo Social y Emocional: un análisis y evaluación de cómo la niñez forma
+
+relaciones y gestionan sus emociones.
+
+e) Desarrollo Cognitivo: una comprensión de cómo la niñez piensa, explora y
+
+resuelve problemas.
+
+El Curso de Desarrollo de la Niñez contendrá un mínimo de ciento veinte (120)
+
+horas de educación, capacitación o su equivalente, y deberá mantenerse vigente
+
+mediante la educación continua por medio de cursos, certificaciones, seminarios,
+
+talleres o modalidad de estos. La evaluación y certificación de las entidades educativas
+
+que ofrecerán el Curso de Desarrollo de la Niñez será emitida por la Junta Revisora
+
+para las Instituciones de Desarrollo Profesional y Educación Continua de la Niñez
+
+Temprana.
+
+(h) “Certificado de Capacitación en Competencias de Desarrollo y Cuidado de
+
+Menores Elegibles” — documento oficial expedido por la entidad autorizada en el
+
+Registro Oficial de Entidades Educativas que certifica que el centro cuenta con
+
+personal de servicio directo que ha completado los requisitos de capacitación y
+
+educación continua para el desarrollo de competencias en el cuidado y desarrollo de
+
+los menores elegibles, mediante el cual se capacita a los participantes en aquellas
+
+destrezas o competencias necesarias para propiciar el desarrollo de los menores
+
+elegibles en edad temprana, según la modalidad de que se trate.
+
+(i) “Certificado de Cumplimiento” — documento emitido por la Administración para el
+
+Cuidado y Desarrollo Integral de la Niñez para los proveedores de servicio de cuidado
+
+bajo el Programa Child Care, cuya expedición evidencia que dicho proveedor cumple
+
+con los estándares mínimos requeridos por la legislación local y federal, por lo que
+
+puede brindar servicios de cuidado a los menores elegibles subvencionados con los
+
+fondos del Child Care and Development Block Grant Act (2014). Este documento no
+
+(j) es un sustituto de la licencia otorgada por la Oficina de Licenciamiento del
+Departamento de la Familia.
+(k) “Junta Revisora para las Instituciones de Desarrollo Profesional y Educación
+(l) Continua de la Niñez Temprana” — la Junta Revisora estará adscrita a la
+Administración para el Cuidado y Desarrollo Integral de la Niñez. Esta estará
+(m) constituida por cinco (5) integrantes, los cuales serán designados por la persona que
+(n) ocupe el cargo de Gobernador de Puerto Rico por términos de seis (6) años que serán
+(n)[bis] escalonados para que haya continuidad en la Junta. La Junta estará integrada por: (a)
+(o) Administrador de la Administración para el Cuidado y Desarrollo Integral de la Niñez,
+(p) quien la presidirá. (b) Un (1) representante del sector de los Centros de Cuido y
+(q) Desarrollo del Niño. (c) Y, otros tres (3) integrantes que posean formación educativa
+con experiencia en el desarrollo de currículos y educación a nivel de niñez e
+intervención temprana, quienes se reunirán por lo menos dos (2) veces al año para estos
+fines.
+“Currículo” — son todas las experiencias diarias de índole educativa que, de manera
+organizada y con propósitos preestablecidos, fomentan que los menores elegibles se
+involucren activamente en su proceso de aprendizaje. Es un instrumento educativo,
+organizado y flexible que sirve de apoyo para guiar el desarrollo y aprendizaje del
+menor elegible de una manera integral.
+“Deber de Vigilancia del Gobierno” — deber de que el Gobierno haga cumplir a
+todas las personas naturales o jurídicas que alberguen o cuiden a los menores elegibles,
+con las normas impuestas por este. El Departamento de la Familia, como ente rector,
+coordinador y articulador del Sistema de Bienestar Familiar, podrá reconocer, otorgar,
+suspender y cancelar licencias de funcionamiento a las instituciones del sistema que
+prestan servicios de protección o cuidado a los menores elegibles de edad o la familia
+y a las que desarrollen el programa de adopción.
+“Deficiencia” — Cualquier falta incurrida por parte del establecimiento en el
+cumplimiento u observancia de los requisitos establecidos en esta Ley y sus
+reglamentos.
+“Departamento” — se refiere al Departamento de la Familia del Estado Libre
+Asociado de Puerto Rico, incluido sus componentes operacionales.
+“Desarrollo Integral” — se refiere al desarrollo en los aspectos físicos, social,
+emocional, cognitivo, lingüístico y creativo.
+“Desarrollo Profesional” — se refiere a actividades que enriquecen el conocimiento
+y las habilidades del personal de los establecimientos, de manera escalonada e
+intencional, para mejorar la prestación de servicios a los menores elegibles y a sus
+familias.
+“Edad Temprana” — para efectos de esta Ley se refiere al periodo del desarrollo
+humano que se extiende desde el nacimiento hasta los cuatro (4) años y once (11) meses
+de edad.
+“Educación Continua” — cursos o seminarios sobre temas específicos no
+conducentes a grado, regularmente contabilizados en horas contacto y requeridos para
+la capacitación o desarrollo profesional del personal.
+
+(r) “Educación para la Niñez en Edad Temprana” — para efectos de esta Ley, se refiere
+
+a programa de experiencias educativas enriquecedoras, encaminadas al desarrollo y
+
+aprendizaje integral de los menores elegibles, desde el nacimiento hasta la edad de ocho
+
+(8) años.
+
+(s) “Educuidador”– toda persona con la responsabilidad de brindar servicios de atención
+
+directa a los menores elegibles en los establecimientos de cuidado, desarrollo y
+
+aprendizaje, denominados en conjunto.
+
+(t) “Establecimiento de Cuidado, Desarrollo y Aprendizaje de Menores Elegibles” —
+
+comprende todo tipo o modalidad de entidad sea con o sin fines de lucro, que lleve a
+
+cabo actividades y programas dirigidos al cuidado, desarrollo y aprendizaje de los
+
+menores elegibles por personas que no son sus parientes o tutores legales durante o
+
+parte de las veinticuatro (24) horas del día. Ello incluye los centros de cuidado, hogares
+
+de cuidado, hogares de crianza, establecimiento residencial o programa de tratamiento
+
+residencial cualificado, y centros preescolares o prekínder, entre otros.
+
+(u) “Establecimiento Residencial” —todo establecimiento público o privado que se
+
+dedique al cuidado de entre siete (7) a veinticinco (25) menores elegibles, solamente
+
+en el caso de un establecimiento público, durante las veinticuatro (24) horas del día,
+
+que cuenta con un currículo y un programa de actividades dirigido al cuidado,
+
+desarrollo integral y aprendizaje de los menores elegibles por personas que no son sus
+
+parientes o tutores.
+
+(v) “Estándares” — se refiere a las normas, criterios y guías compartidas o alineados que
+
+reflejan y sustentan las mejores prácticas para el desarrollo y aprendizaje óptimo de los
+
+menores elegibles.
+
+(w) “Estándares de contenido y expectativas de grado” — documento preparado por el
+
+Departamento de Educación, en el que se describen los criterios para juzgar la calidad
+
+del currículo, los métodos de enseñanza y los procedimientos de evaluación. Los
+
+educadores utilizan los estándares para identificar lo que se debe enseñar en cada nivel,
+
+el propósito de la enseñanza y qué esperar de los estudiantes como resultado de lo
+
+enseñado. Para los niveles de infantes a preescolares, los estándares se realizan por
+
+áreas fundamentales del crecimiento y desarrollo humano: desarrollo social y
+
+emocional, físico y motor, cognoscitivo, lingüístico y creativo, según las etapas de
+
+desarrollo del menor elegible.
+
+(x) “Familia” — dos (2) o más personas vinculadas por relaciones sanguíneas, jurídicas,
+
+afinidad, parentesco o afectivas que comparten responsabilidades sociales y
+
+económicas y conviven bajo un mismo techo.
+
+(y) “Hogar de Crianza” — hogar de un individuo o familia que se dedique al cuidado de
+
+no más de seis (6) menores elegibles provenientes de otros hogares o familias durante
+
+las veinticuatro (24) horas del día, en forma temporera que ha sido objeto de estudio,
+
+certificación o licenciamiento, bajo la supervisión del Departamento. El número de
+
+menores elegibles en un hogar de crianza puede excederse del límite antes mencionado,
+
+solamente en cualquiera de las siguientes circunstancias:
+
+(1) Para permitir a un padre o madre que es menor, y está ubicado en un hogar de
+
+crianza, pueda permanecer con sus hijos.
+
+(2) Para permitir que hermanos removidos de su familia permanezcan juntos.
+
+(3) Para permitir que un menor elegible pueda permanecer en un hogar de crianza
+
+donde este ha desarrollado una relación significativa con el individuo o familia
+
+que opera el hogar de crianza.
+
+(4) Para permitir que el individuo o familia que opera el hogar de crianza que cuenta
+
+con entrenamiento o destrezas especiales provean cuidado a un menor elegible
+
+con discapacidad severa.
+
+(z) “Hogar de Cuidado” — es el hogar de una familia que se dedica al cuidado de forma
+
+regular de un máximo de seis (6) menores elegibles no relacionados por nexos de
+
+sangre con dicha familia, durante parte de las veinticuatro (24) horas del día. Se incluye
+
+en la capacidad máxima, los menores elegibles de doce (12) años con vínculos
+
+familiares que residan en el hogar.
+
+(aa) “Hogar de Recurso Familiar” — hogar familiar de uno o más integrantes que sean
+
+mayores de edad, que ha sido evaluado y certificado por el Departamento, y que tiene
+
+una relación consanguínea con el menor elegible, o con quien este no tiene una relación
+
+consanguínea, pero tiene una relación parecida a la de una familia, y que pueda
+
+garantizar su seguridad y bienestar, conforme lo establece la Ley 57-2023, según
+
+enmendada.
+
+(bb) “Infante” — todo menor desde el momento en que nace hasta que comienza a dar sus
+
+primeros pasos.
+
+(cc) “Licencia” — permiso escrito expedido por el Departamento de la Familia mediante
+
+el cual se autoriza a una persona natural o jurídica a operar un establecimiento, con o
+
+sin fines de lucro, como centro de cuidado, desarrollo y aprendizaje de menores
+
+elegibles, hogar de cuidado, hogar de crianza, establecimiento residencial o programa
+
+de tratamiento residencial cualificado. La licencia se exige a estos establecimientos con
+
+el propósito de proteger a los menores elegibles asegurándoles a estos y a sus
+
+familiares, que son cuidados en lugares supervisados, fiscalizados y certificados por el
+
+Departamento de la Familia.
+
+(dd) “Licenciamiento” — es el proceso de asesoramiento, monitoreo y de otorgamiento y
+
+supervisión de una licencia mediante el cual los establecimientos donde se cuidan
+
+menores elegibles son autorizados a operar en la jurisdicción del Estado Libre Asociado
+
+de Puerto Rico, luego de aprobar los requisitos mínimos establecidos en esta Ley y la
+
+reglamentación aplicable.
+
+(ee) “Maestro” — toda persona con la formación profesional a cargo de facilitar el
+
+aprendizaje mediante la enseñanza de conocimientos, habilidades, actitudes y valores
+
+e imparte cursos desde el nivel preescolar hasta la escuela secundaria. Desempeñan un
+
+papel crucial en el desarrollo educativo y personal de la persona. Asimismo, actúa no
+
+solo como un transmisor de información, también como guía y mentor; es un educador
+
+integral con una responsabilidad esencial en la formación académica y personal. Como
+
+parte del proceso del licenciamiento de un establecimiento de cuidado, desarrollo y
+
+aprendizaje para la niñez en Puerto Rico, la persona maestra, según ha sido definida en
+
+este Artículo, no constituye un criterio a ser considerado para la concesión o renovación
+
+de licencia para nuevos establecimientos o establecimientos existentes.
+
+(ff) “Maltrato” — todo acto u omisión intencional en el que incurre el padre, la madre o
+
+persona responsable de el menor elegible de tal naturaleza que ocasione o ponga a este
+
+en riesgo de sufrir daño o perjuicio a su salud e integridad física, mental o emocional,
+
+incluyendo abuso sexual, o la trata humana según es definido en la Ley 57-2023, según
+
+enmendada. También se considerará maltrato el incurrir en conducta obscena o la
+
+utilización de un menor elegible para ejecutar conducta obscena; permitir que otra
+
+persona ocasione o ponga en riesgo de sufrir daño o perjuicio a la salud e integridad
+
+física, mental o emocional de un menor elegible; abandono voluntario de un menor
+
+elegible; que el padre, madre o persona responsable del menor elegible explote a este
+
+o permita que otro lo haga obligándolo o permitiéndole realizar cualquier acto,
+
+incluyendo, pero sin limitarse a, utilizar al menor para ejecutar conducta obscena, con
+
+el fin de lucrarse o de recibir algún otro beneficio; incurrir en conducta que, de
+
+procesarse por la vía criminal, constituiría delito contra la salud e integridad física,
+
+mental, emocional, incluyendo abuso sexual del menor elegible o la trata humana.
+
+Asimismo, se considerará que un menor elegible es víctima de maltrato si el padre, la
+
+madre o persona responsable del menor elegible ha incurrido en la conducta descrita o
+
+ha incurrido en conducta constitutiva de violencia doméstica en presencia de los
+
+menores elegibles, según definido en la Ley Núm. 54 de 15 de agosto de 1989, según
+
+enmendada.
+
+(gg) “Maltrato Institucional” — cualquier acto u omisión en el que incurre la persona
+
+dueña o propietaria, directora, gerente, supervisora o encargada, así como el empleado
+
+de cualquier establecimiento de servicios de cuidado, desarrollo y aprendizaje durante
+
+un día de veinticuatro (24) horas o parte de este o que tenga bajo su control o custodia
+
+a un menor elegible para su cuido o educación preescolar, que cause daño o ponga en
+
+riesgo a un menor elegible de sufrir daño a su salud e integridad física, mental o
+
+emocional, incluyendo, pero sin limitarse, el abuso sexual, la trata humana; incurrir en
+
+conducta obscena o utilización de un menor elegible para ejecutar conducta obscena,
+
+conocido o que se sospeche, o que sucede como resultado de la política, prácticas y
+
+condiciones imperantes en la institución de que se trate; que se explote a un menor
+
+elegible o se permita que otro lo haga, incluyendo, pero sin limitarse a, utilizar al menor
+
+para ejecutar conducta obscena, con el fin de lucrarse o de recibir algún otro beneficio.
+
+Cuando se trate de menores elegibles registrados en el Programación de Educación
+
+Especial del Departamento de Educación, o que tuvieren derecho a solicitar el registro
+
+en el Programa de Educación Especial del Departamento de Educación, el
+
+incumplimiento intencional o negligente con los derechos constitucionales,
+
+estatutarios, reglamentarios y reconocidos mediante determinación judicial de los
+
+menores elegibles con discapacidad constituye maltrato institucional, según dispone la
+
+Ley 85-2018, según enmendada.
+
+(hh) “Maternal” — menor elegible desde que comienza a caminar con poco dominio de su
+
+movimiento, hasta que cumple los tres (3) años.
+
+(ii) “Mejor Bienestar del Menor” – conjunto de acciones y procesos tendentes a
+
+garantizarle a un menor elegible su desarrollo integral y una vida digna, así como las
+
+condiciones materiales y efectivas que le permitan vivir plenamente y alcanzar su
+
+máximo potencial y desarrollo, incluyendo, pero sin limitarse a, factores que afecten
+
+su bienestar físico, mental, emocional, familiar, educativo, social, la salud y su
+
+seguridad.
+
+(jj) “Menor”- toda persona que no haya cumplido los veintiún (21) años.
+(kk) “Menores con necesidades Especiales elegibles” – todo menor que al momento de la
+(ll) determinación de elegibilidad tiene trece (13) años o menos, o que, siendo mayor de
+(mm) trece (13) años, pero no mayor de diecinueve (19) años, el Departamento certifica que
+ha sido diagnosticado con alguna discapacidad física o cognitiva que limita
+(nn) sustancialmente una o más actividades esenciales en su diario vivir o que se encuentra
+(oo) bajo supervisión judicial.
+(pp) “Negligencia” — tipo de maltrato que consiste en faltar a los deberes o dejar de ejercer
+las facultades de proveer adecuadamente los alimentos, ropa, albergue, educación o
+atención de salud a un menor elegible; faltar al deber de supervisión; no visitar al menor
+o no haber mantenido contacto o comunicación frecuente con el menor elegible.
+Asimismo, se considera que un menor elegible es víctima de negligencia si el padre, la
+madre o la persona responsable de este ha incurrido en la conducta descrita en el
+Artículo 615, incisos (c) y (d) de la Ley 55-2020, según enmendada.
+“Negligencia Institucional” — es aquella en que incurre o se sospecha que incurre la
+persona dueña o propietaria, directora, gerente, supervisora o encargada, así como de
+cualquier modalidad de establecimiento para el cuidado, desarrollo y aprendizaje de
+menores elegibles o cualquier empleado o funcionario de una institución pública o
+privada que ofrezca servicios de cuidado durante un día de veinticuatro (24) horas o
+parte de este o que tenga bajo su control o custodia a un menor elegible para su cuidado,
+educación, tratamiento o detención, que cause daño o ponga en riesgo a un menor
+elegible de sufrir daño a su salud e integridad física, mental o emocional, incluyendo
+abuso sexual, conocido o que se sospeche, o que suceda como resultado de la política,
 prácticas y condiciones imperantes en la institución de que se trate.
-(hh) “Niño o Niña” — para efectos de esta Ley, significa un ser humano menor de dieciocho (18)
-años de edad.
-(ii) “Niño o Niña con necesidades especiales” — seres humanos menores de dieciocho (18) años
-de edad que han sido diagnosticados con un impedimento físico, mental o sensorial que limita
-sustancialmente una o más actividades esenciales en su diario vivir.
+“Oficina de Licenciamiento” — Oficina del Departamento de la Familia, en quien la
+persona que ocupa el cargo de secretario delega la función de licenciamiento y
+supervisión de las modalidades de hogar de crianza, establecimientos residenciales,
+programa de tratamiento residencial cualificado e instituciones, sean públicos o
+privados que se dedican al cuidado, desarrollo y aprendizaje de los menores elegibles,
+según se dispone en esta Ley.
+“Persona Prudente y Razonable” — Estándar que se caracteriza por la toma de
+decisiones cuidadosas y sensibles sobre el cuidado de un menor elegible que buscan
+preservar su salud, seguridad y mejor bienestar, mientras se motiva el crecimiento
+emocional y desarrollo de este, y que debe seguirse por la persona dueña o propietaria,
+directora, gerente, supervisora o encargada de un hogar de crianza o persona
+responsable del menor elegible al determinar si estando este en cuidado sustituto debe
+participar en actividades de enriquecimiento, extracurriculares, culturales y sociales.
+“Persona responsable del menor” – toda persona que esté a cargo del menor elegible
+sea temporal o permanentemente, en una posición de confianza, autoridad, supervisión
+o control sobre este. Puede incluir, al padre, madre, tutor, custodio, integrantes de la
+familia en el hogar del menor elegible, es decir personas que vivan o hayan vivido
+temporal o permanentemente en el hogar; personas temporalmente responsables del
+bienestar o atención del menor elegible o cualquier persona que haya asumido el control
+o la responsabilidad de este y que puede incluir a encargados del hogar de crianza o las
 
-(jj) “Oficina de Licenciamiento” — Oficina del Departamento de la Familia, en quien el(la)
-Secretario(a) delega la función de licenciamiento y supervisión de todas las modalidades de los
-establecimientos públicos y privados que se dedican al cuidado, desarrollo y aprendizaje de los
-niños y niñas, según se dispone en esta Ley. Además, es la Oficina del Departamento donde el(la)
-Secretario(a) delega la función de certificar aquellas entidades que emitan el Certificado de
-Capacitación para el Desarrollo de Competencias en el Cuidado y Desarrollo de los Niños y Niñas.
-(kk) “Persona jurídica” — es una entidad reconocida por ley que tiene capacidad de ser sujeto
-de relaciones jurídicas, puede adquirir derechos y poseer bienes de todas clases, así como contraer
-obligaciones y ejercitar acciones civiles y criminales. La persona jurídica puede estar constituida
-por uno o una pluralidad de individuos jurídicamente organizados, tales como: corporaciones,
-asociaciones, fundaciones de interés público reconocidas por ley y asociaciones de interés
-particular, sean civiles, mercantiles, industriales, a las que la ley le concede personalidad propia
-independiente de cada uno de los asociados. Toda persona jurídica debe estar registrada como tal
-en el Departamento de Estado.
-(ll) “Persona natural” — todo ser humano con capacidad jurídica, que ejerce derechos y cumple
-obligaciones a título personal.
-(mm) “Personal” — toda persona de dieciocho (18) años de edad o más que preste servicios
-asalariados o voluntarios en un establecimiento de cuidado, desarrollo y aprendizaje de niños y
-niñas.
-(nn) “Preescolar” — niño o niña cuya edad fluctúa entre los tres (3) a cuatro (4) años con once
-(11) meses.
-(oo) “Proporción” — se refiere a la cantidad adecuada de niños y niñas que reciben servicios en
-un establecimiento en relación a la cantidad del personal necesario para atenderlos.
-(pp) “Referido” — notificación o queja que se presenta ante el Departamento en la que se alega
-un incumplimiento por parte de un establecimiento licenciado bajo las leyes y los reglamentos de
-dicha agencia o que un niño o niña es víctima o está en riesgo de ser víctima de maltrato o
-negligencia.
-(qq) “Registro de Establecimientos Licenciados” — Registro que incluye información de todos
-los establecimientos licenciados.
-(rr) “Registro Oficial” — Instrumento que utiliza la Oficina de Licenciamiento del Departamento
-para inscribir, en orden consecutivo, toda entidad autorizada por el Departamento para ofrecer el
-curso de Capacitación para el Desarrollo de Competencias en el Cuidado y Desarrollo de los Niños
-y Niñas.
-(ss) “Riesgo Inminente” — toda situación que represente un peligro de daño a la salud, seguridad
-y bienestar físico, emocional y/o sexual de un menor.
-(tt) “Secretario(a)” — se refiere al Secretario(a) del Departamento de la Familia del Estado Libre
-Asociado de Puerto Rico.
-(uu) “SICHDe” — es el Sistema Integrado de Credenciales e Historial Delictivo adscrito al
-Departamento de Salud, creado mediante la Ley 300-1999, según enmendada, para el cotejo de
-personas que en el desempeño de sus labores, ya sea empleado regular, voluntario o por contrato,
-tenga cualquier tipo de contacto habitual o provea servicios de cuidado a niños y niñas, así como
-a personas de edad avanzada y personas con impedimento.
-(vv) “Verificación de Antecedentes” — proceso en el que se corrobora el trasfondo criminal y
-de maltrato a menores del empleado(a) o candidato(a) a empleo, incluyendo el Registro de
+personas que sean empleados y funcionarios de los programas, a los centros e
 
-Ofensores Sexuales local y nacional, el SICHDe, o cualquier otro método dispuesto por la Ley
-300-1999, según enmendada. En el caso de los proveedores de servicios mediante cualquiera de
-los programas del Departamento de la Familia que así lo requieran, esta verificación de
-antecedentes puede incluir la verificación de antecedentes criminales del Negociado de
-Investigaciones Federales (FBI), y la verificación de huellas dactilares a través del Sistema
-Integrado Automatizado de Identificación Dactilar del Negociado de Investigaciones Federales
-(FBI)
+instituciones que ofrezcan servicios de cuido, educación, tratamiento o detención a
+
+menores elegibles durante un período de veinticuatro (24) horas al día o parte de este.
+
+(qq) “Persona jurídica” — es una entidad reconocida por ley que tiene capacidad de ser
+
+sujeto de relaciones jurídicas, puede adquirir derechos y poseer bienes de todas clases,
+
+así como contraer obligaciones y ejercitar acciones civiles y criminales. La persona
+
+jurídica puede estar constituida por uno o una pluralidad de individuos jurídicamente
+
+organizados, tales como: corporaciones, asociaciones, fundaciones de interés público
+
+reconocidas por ley y asociaciones de interés particular, sean civiles, mercantiles,
+
+industriales, a las que la ley le concede personalidad propia independiente de cada uno
+
+de los asociados. Toda persona jurídica debe estar registrada como tal en el
+
+Departamento de Estado.
+
+(rr) “Persona natural” — todo ser humano con capacidad jurídica, que ejerce derechos y
+
+cumple obligaciones a título personal.
+
+(ss) “Personal” — toda persona que preste servicios asalariados o voluntarios en un
+
+establecimiento de cuidado, desarrollo y aprendizaje de menores elegibles.
+
+(tt) “Preescolar” — Todo menor elegible cuya edad fluctúa entre los tres (3) años o hasta
+
+que entre a grado de kínder.
+
+(uu) “Programa de Tratamiento Residencial Cualificado” — es aquel programa con
+
+modelo de tratamiento informado en trauma, diseñado para atender las necesidades
+
+clínicas de los menores elegibles con desórdenes o trastornos emocionales o de
+
+conducta de carácter serio, y que cumple con los siguientes requisitos:
+
+1. Tener personal de enfermería registrado o con licencia disponibles en el lugar
+
+las veinticuatro (24) horas al día y siete (7) días a la semana para proveer
+
+cuidado conforme a las mejores prácticas de la enfermería. Este requisito no
+
+aplicará al recurso familiar, al hogar de crianza o al establecimiento residencial.
+
+No obstante, ello no les exime de la responsabilidad de cuidar en todo momento
+
+la salud de un menor elegible a su cargo en cualquier eventualidad tomando las
+
+medidas correspondientes con profesionales de la salud debidamente
+
+certificados o licenciados;
+
+2. facilitar la participación de familiares del menor elegible en el programa de
+
+tratamiento de este, siempre y cuando sea adecuado y sea conforme a su mejor
+
+bienestar;
+
+3. facilitar contactos con los integrantes de la familia del menor elegible,
+
+incluyendo hermanos, documentar como se hace este contacto (incluyendo
+
+información de contacto), y mantener la información de contacto de cualquier
+
+recurso familiar del menor elegible;
+
+4. documentar la integración de la familia del menor elegible durante y después
+
+del tratamiento;
+
+5. proveer planificación de alta y apoyo a la familia posterior al tratamiento por al
+
+menos seis (6) meses post alta; y
+
+6. Estar acreditado por una institución independiente sin fines de lucro certificada
+
+por el Departamento de Salud y Servicios Humanos (“Department of Health and
+
+Human Services”) del Gobierno de los Estados Unidos para estos propósitos.
+
+(vv) “Proporción” — se refiere a la cantidad adecuada de menores elegibles que reciben
+(ww) servicios en un establecimiento en relación con la cantidad del personal necesario para
+atenderlos.
+(xx) “Referido” — notificación o queja que se presenta ante el Departamento con
+(yy) información verbal o escrita ofrecida por una persona obligada a informar o por
+cualquier otra persona, en la que se alega un incumplimiento por parte de un centro o
+(zz) establecimiento licenciado bajo las leyes y los reglamentos de dicha agencia o que un
+(aaa) menor elegible es víctima o está en riesgo de ser víctima de maltrato o negligencia
+(bbb) según dispone la Ley 57-2023, según enmendada.
+(ccc) “Registro de Establecimientos Licenciados” — Registro que incluye información de
+(ddd) todos los establecimientos licenciados.
+“Registro Oficial de Entidades Educativas” — instrumento que utiliza la Oficina de
+(eee) Licenciamiento del Departamento para inscribir, en orden consecutivo, toda entidad
+autorizada por la Junta Revisora para las Instituciones de Desarrollo Profesional y
+Educación Continua de la Niñez Temprana para ofrecer el Curso de Desarrollo de la
+Niñez o cursos de Capacitación para el Desarrollo de Competencias en el Cuidado y
+Desarrollo de Menores.
+“Riesgo” — La probabilidad de que un menor elegible pueda ser víctima de maltrato
+o negligencia en el futuro por parte de su padre, madre o persona responsable.
+“Riesgo Inminente” — toda situación que represente un peligro de daño a la salud,
+seguridad y bienestar físico, emocional o sexual de un menor elegible según dispone la
+Ley 57-2023, según enmendada.
+“Secretario(a)” — persona que ocupe el cargo de secretario(a) del Departamento de
+la Familia del Estado Libre Asociado de Puerto Rico.
+“Solicitante” — persona natural o jurídica que ha presentado una solicitud para
+obtener una licencia que autorice a brindar el servicio en el hogar de crianza.
+“SICHDe” — Sistema Integrado de Credenciales e Historial Delictivo adscrito al
+Departamento de Salud, creado mediante la Ley 300-1999, según enmendada, para el
+cotejo de personas que, en el desempeño de sus labores, ya sea empleado regular,
+voluntario o por contrato, tenga cualquier tipo de contacto habitual o provea servicios
+de cuidado a menores elegibles, así como a personas de edad avanzada y personas con
+impedimento.
+“Verificación de Antecedentes” — proceso en el que se corrobora el trasfondo
+criminal y de maltrato a menores elegibles del personal incluyendo el Registro de
+Ofensores Sexuales local y nacional, el SICHDe, o cualquier otro método dispuesto por
+la Ley 300-1999, según enmendada. En el caso de los proveedores de servicios
+mediante cualquiera de los programas del Departamento de la Familia que así lo
+requieran, esta verificación de antecedentes puede incluir la verificación de
+antecedentes criminales del Negociado de Investigaciones Federales (FBI), y la
+verificación de huellas dactilares a través del Sistema Integrado Automatizado de
+Identificación Dactilar del Negociado de Investigaciones Federales (FBI).
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 1.05. — Aplicación de la Ley (8 L.P.R.A. § 1431c)
 
-Esta Ley aplica a toda persona natural o jurídica que pretenda operar o que opere un
+Esta Ley aplica a toda persona natural o jurídica que pretenda operar u opere un
 establecimiento público o privado, con o sin fines de lucro, en la jurisdicción del Estado Libre
 Asociado de Puerto Rico, con el propósito de ofrecer servicios de cuidado o un programa de
-actividades de cuidado, desarrollo y aprendizaje a niños y/o niñas, durante parte o las veinticuatro
-(24) horas del día. Ello incluye, sin que sea una limitación taxativa, a los establecimientos de
-servicio durante parte del día, tales como: los centros de cuidado, desarrollo y aprendizaje, los
-hogares de cuidado y los centros preescolares; y como establecimientos de servicios durante las
-veinticuatro (24) horas a los hogares de crianza, hogares de grupo y las instituciones, entre otros,
-según definidos en esta Ley.
-
-Se exceptúa del cumplimiento de esta Ley a cualquier persona que cuide uno (1) o dos (2)
-niños(as) o, las personas que cuiden niños(as) con los cuales tengan nexos de parentesco por
-consanguinidad o afinidad hasta el tercer grado, hasta un máximo de cinco (5) niños parientes bajo
-su cuidado.
+actividades de cuidado, desarrollo y aprendizaje a menores elegibles durante parte o las
+veinticuatro (24) horas del día. Ello incluye, sin que sea una limitación taxativa, a los
+establecimientos de servicio durante parte del día, tales como: los centros de cuidado, desarrollo y
+aprendizaje, los hogares de cuidado y los centros preescolares; y establecimientos de servicios
+durante las veinticuatro (24) horas a los hogares de crianza, establecimientos residenciales y
+programas de tratamiento residencial cualificado, entre otros, según definidos en esta Ley.
 
 De igual manera, esta Ley aplica a los proveedores de servicios de cuido participantes del
-Programa Child Care bajo la Administración para el Cuidado y Desarrollo Integral de la Niñez
-(ACUDEN), a los cuales se les requerirá que cuenten con la licencia expedida por el Departamento
-de la Familia y, además, cumplan con los requisitos impuestos por la legislación federal. No
-obstante, las instituciones que administren y operen un establecimiento bajo el Programa Head
-Start o Early Head Start, serán regulados por la legislación y reglamentación federal aplicable. A
-manera de excepción, el Departamento de la Familia tendrá la facultad de requerir la aplicabilidad
-de esta Ley y sus reglamentos cuando los requisitos de la misma resulten más estrictos o
-abarcadores que la ley federal o cuando el mejor bienestar de los menores participantes así lo
-requiera.
+Programa Child Care bajo la Administración para el Cuidado y Desarrollo Integral de la Niñez, a
+los cuales se les requerirá que cuenten con la licencia expedida por el Departamento y, además,
+cumplan con los requisitos impuestos por la legislación federal. No obstante, las instituciones que
+administren y operen un establecimiento bajo el Programa Head Start o Early Head Start, serán
+regulados por la legislación y reglamentación federal aplicable a tales fines.
+
+Asimismo, todo establecimiento que sirva a menores elegibles de la edad de cinco (5) años o
+que no estén matriculados en Kínder y se le requiera la licencia del Departamento, así como la de
+la Junta de Instituciones Postsecundarias del Departamento de Estado, le aplicarán las
+disposiciones de esta legislación y la reglamentación más restrictiva. También las disposiciones
+de esta legislación le serán aplicables a toda entidad, organización, escuela, colegio o
+establecimiento privado que sirva u ofrezca servicios de cuidado, desarrollo y aprendizaje a
+menores elegibles de la edad de cinco (5) años y que no estén matriculados en Kínder.
+
+Toda iglesia, entidad de base de fe o iglesia-escuela al amparo de la Ley 33-2017 que opte por
+operar un establecimiento para el cuidado, desarrollo y aprendizaje de niños y regirse por las
+disposiciones de la presente ley, deberá cumplir con los requisitos esbozados en el Sub-Capítulo
+A, especialmente el Artículo 3.01, en el Sub-Capítulo B, especialmente en el Artículo 2.10, y
+cualquier otro requisito que vaya dirigido a la seguridad y protección de los niños que esté
+relacionado a los subcapítulos mencionados. Sin embargo, todo requisito de educación para el
+personal o cualquier otro que sea contrario a las sinceras creencias religiosas del establecimiento
+del personal o que imponga una carga indebida en la libertad religiosa de éstos, no podrá ser
+utilizado para denegar su licenciamiento o cualquier beneficio o protección al amparo de la
+presente ley.
+
+Se exceptúa del cumplimiento de esta Ley a cualquier persona que cuide hasta dos (2) menores
+elegibles o aquella que cuide a menores elegibles con las cuales tenga nexos de parentesco por
+consanguinidad o hasta el tercer grado por afinidad hasta un máximo de cinco (5) menores
+elegibles parientes bajo su cuidado.
 
 Esta Ley tampoco aplica a aquellas instituciones que de algún modo declaren, prometan,
 anuncien o expresen la intención de otorgar en Puerto Rico grados, diplomas, certificados, títulos
-u otros reconocimientos académicos oficiales y cuyo licenciamiento está a cargo del Consejo de
-Educación de Puerto Rico, conforme a las disposiciones del Plan de Reorganización Núm. 1 de 26
-de julio de 2010, según enmendado, conocido como “Plan de Reorganización del Consejo de
-Educación de Puerto Rico”.
+u otros reconocimientos académicos oficiales y cuyo licenciamiento está a cargo de la Junta de
+Instituciones Postsecundarias del Departamento de Estado, conforme a las disposiciones de la Ley
+212-2018, según enmendada.
 
-No obstante, en aquellos casos en que un establecimiento sirva a infantes y maternales, y al
-mismo tiempo, ofrezca servicios a niños y niñas entre las edades de tres (3) a cuatro (4) años con
-once (11) meses y se le requiera la licencia tanto del Departamento de la Familia como del Consejo
-de Educación de Puerto Rico, aplicará la legislación y reglamentación más restrictiva.
+A manera de excepción, el Departamento tendrá la facultad de requerir la aplicabilidad de esta
+Ley y sus reglamentos cuando los requisitos de esta resulten más estrictos o abarcadores que la ley
+federal o cuando el mejor bienestar de los menores elegibles participantes así lo requiera.
+
+[Enmiendas: Ley 206-2024]
 
 CAPÍTULO II — DISPOSICIONES GENERALES PARA EL LICENCIAMIENTO DE
 TODAS LAS MODALIDADES DE ESTABLECIMIENTOS DE CUIDADO, DESARROLLO
 
-Y APRENDIZAJE DE NIÑOS Y NIÑAS EN PUERTO RICO
+Y APRENDIZAJE DE MENORES ELEGIBLES EN PUERTO RICO
 
 SUBCAPÍTULO A — ENTIDADES GUBERNAMENTALES Y LICENCIAMIENTO
 
-Artículo 2.01. — Facultades, Funciones y Deberes del Departamento de la Familia (8
-L.P.R.A. § 1432)
+Artículo 2.01. — Facultades, Funciones y Deberes del Departamento. (8 L.P.R.A. § 1432)
 
-Se concede al Departamento de la Familia la facultad para establecer un sistema para el
-licenciamiento y supervisión de todas las modalidades de establecimientos dedicados al cuidado,
-desarrollo y aprendizaje de los niños y niñas del Estado Libre Asociado de Puerto Rico, según
-definido en esta Ley. A esos fines, este Departamento tiene las siguientes facultades, funciones y
-deberes:
-(a) establecer un procedimiento de licenciamiento para todos los establecimientos de cuidado,
-desarrollo y aprendizaje de los niños y niñas del Estado Libre Asociado de Puerto Rico;
-(b) dar a conocer y orientar sobre los requisitos aplicables a cualquier persona natural o jurídica
-que solicita una licencia;
+Se concede al Departamento la facultad para establecer un sistema para el licenciamiento y
+supervisión de todas las modalidades de establecimientos dedicados al cuidado, desarrollo y
+aprendizaje de menores elegibles en Puerto Rico, según definido en esta Ley. A esos fines, este
+Departamento tiene las siguientes facultades, funciones y deberes:
+
+(a) establecer un procedimiento de licenciamiento para todos los establecimientos de
+cuidado, desarrollo y aprendizaje de menores elegibles en Puerto Rico;
+
+(b) dar a conocer y orientar sobre los requisitos aplicables a cualquier persona natural o
+jurídica que solicita una licencia;
+
 (c) tramitar el cobro de la solicitud de expedición o renovación de la licencia;
 (d) visitar e inspeccionar los establecimientos para verificar que éstos cumplan con las
+
 disposiciones de esta Ley y con la reglamentación correspondiente;
-(e) expedir o renovar la licencia para establecer, operar, ofrecer, o continuar operando u ofreciendo
-servicios los establecimientos de cuidado, desarrollo y aprendizaje de los niños y niñas en Puerto
-Rico;
-(f) imponer las multas administrativas, por violaciones o incumplimiento con las disposiciones de
-esta Ley y con la reglamentación aplicable;
-(g) denegar una solicitud de licencia, enmendar, suspender o cancelar la licencia otorgada por el
-Departamento a los establecimientos que incumplan con las disposiciones de esta Ley, la
-reglamentación aplicable o que violen los términos y condiciones bajo las cuales se expidieron
-dichas licencias;
-(h) mantener un registro accesible en la web con las decisiones relacionadas al status de la licencia
-de los establecimientos y otras acciones oficiales relacionadas al licenciamiento, una vez
-adjudicadas en sus méritos de forma final y firme. Ello a fin, de que los padres y ciudadanos
-interesados puedan verificar el cumplimiento de los establecimientos con los requisitos de
-licenciamiento dispuestos en esta Ley y la reglamentación que conforme a ésta se adopte; según
-se dispone en el Artículo 3.10 de esta Ley;
-(i) desarrollar una base de datos utilizando cualquier sistema de recopilación estadística para
-recoger la información sobre los establecimientos, según dispuesta en el Artículo 3.10 de esta Ley,
-con el fin de estudiar y describir la situación de éstos;
-(j) desarrollar, en colaboración con el Consejo Multisectorial del Gobernador para la Niñez
-Temprana, un plan de divulgación y educación a la comunidad general sobre la importancia del
-desarrollo integral de los niños(as) durante los primeros años de vida, las etapas de desarrollo y las
-mejores prácticas de servicios de cuidado;
+(e) expedir o renovar la licencia para establecer, operar, ofrecer, o continuar operando u
 
-(k) desarrollar una lista de conocimientos y competencias necesarias para que los oficiales de
-licenciamiento puedan desempeñar sus funciones de manera eficaz;
-(l) desarrollar, un programa de capacitación inicial y educación continua anual compulsoria para
-los oficiales de licenciamiento, basado en los conocimientos y competencias necesarias para la
-capacitación de su personal con recursos internos tales como la ACUDEN, ADFAN y el Consejo
-Multisectorial del Gobernador para la Niñez Temprana, entre otros debidamente cualificados. El
-Departamento podrá establecer acuerdos de colaboración con la Oficina de Capacitación y
-Asesoramiento en Asuntos Laborales y de Administración de Recursos Humanos (OCALARH) y;
-cuando sea necesario establecer acuerdos con entidades externas, solicitará previamente dispensa
-de la OCALARH, de conformidad con la Ley 184-2004, según enmendada;
-(m) requerir a los centros de cuidado, desarrollo y aprendizaje de niños y niñas el cumplimiento
-con la capacitación y educación continua establecida en el Artículo 3.05 de esta Ley;
-(n) requerir a los establecimientos de hogares de cuidado, hogares de crianza, hogares de grupo e
-instituciones el cumplimiento con las disposiciones de capacitación y educación continua
-establecidas en el Capítulo VIII de esta Ley; y
+ofreciendo servicios los establecimientos de cuidado, desarrollo y aprendizaje de
+menores elegibles en Puerto Rico;
+(f) imponer las multas administrativas, por violaciones o incumplimiento con las
+disposiciones de esta Ley y con la reglamentación aplicable;
+(g) denegar una solicitud de licencia, enmendar, suspender o cancelar la licencia otorgada
+por el Departamento a los establecimientos que incumplan con las disposiciones de esta
+Ley, la reglamentación aplicable o que violen los términos y condiciones bajo las cuales
+se expidieron dichas licencias;
+(h) mantener un registro accesible en la web con las decisiones relacionadas al status de la
+licencia de los establecimientos y otras acciones oficiales relacionadas al
+licenciamiento, una vez adjudicadas en sus méritos de forma final y firme. Ello a fin,
+de que los padres y ciudadanos interesados puedan verificar el cumplimiento de los
+establecimientos con los requisitos de licenciamiento dispuestos en esta Ley y la
+reglamentación que conforme a ésta se adopte; según se dispone en el Artículo 3.10 de
+esta Ley;
+
+(i) desarrollar una base de datos utilizando cualquier sistema de recopilación estadística
+para recoger la información sobre los establecimientos, según dispuesta en el Artículo
+3.10 de esta Ley, con el fin de estudiar y describir la situación de éstos;
+
+(j) desarrollar, en colaboración con el Consejo Multisectorial del Gobernador para la
+Niñez Temprana, un plan de divulgación y educación a la comunidad general sobre la
+importancia del desarrollo integral de los menores elegibles durante los primeros años
+de vida, las etapas de desarrollo y las mejores prácticas de servicios de cuidado;
+
+(k) desarrollar una lista de conocimientos y competencias necesarias para que los oficiales
+de licenciamiento puedan desempeñar sus funciones de manera eficaz;
+
+(l) desarrollar, un programa de capacitación inicial y educación continua anual
+compulsoria para los oficiales de licenciamiento, basado en los conocimientos y
+competencias necesarias para la capacitación de su personal con recursos internos tales
+como la Administración para el Cuidado Integral de la Niñez, la Administración de
+Familias y Niños y el Consejo Multisectorial del Gobernador para la Niñez Temprana,
+entre otros debidamente cualificados. El Departamento podrá establecer acuerdos de
+colaboración con la Oficina de Administración y Transformación de los Recursos
+Humanos en el Gobierno de Puerto Rico, y cuando sea necesario solicitar dispensa de
+la Oficina de Administración y Transformación de los Recursos Humanos en el
+Gobierno de Puerto Rico, de conformidad con la Ley 8-2017, según enmendada, para
+establecer acuerdos con entidades externas.
+
+(m) requerir a los centros de cuidado, desarrollo y aprendizaje de niños y niñas el
+cumplimiento con la capacitación y educación continua establecida en el Artículo 3.05
+de esta Ley;
+
+(n) requerir a los establecimientos de hogares de cuidado, hogares de crianza,
+establecimientos residenciales y programas de tratamiento residencial cualificado el
+cumplimiento con las disposiciones de capacitación para el desarrollo de competencias
+en el cuidado y desarrollo de los menores elegibles y en educación continua
+establecidas en el Capítulo VII de esta Ley; y
+
 (o) crear, adoptar y promulgar las reglas, reglamentos, procedimientos y criterios objetivos
-necesarios para cumplir con los propósitos de esta Ley, conforme a las disposiciones de la Ley
-Núm. 170 de 12 de agosto de 1988, según enmendada, conocida como la “Ley de Procedimiento
-Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017, “Ley de Procedimiento
-Administrativo Uniforme del Gobierno de Puerto Rico”], según se dispone en el Artículo 9.05 de esta Ley;
-y desempeñar todas las funciones y responsabilidades que se le asignan en esta Ley y en la
-reglamentación aplicable.
+necesarios para cumplir con los propósitos de esta Ley, conforme a las disposiciones
+de la Ley 38-2017 según enmendada, según se dispone en el Artículo 9.05 de esta Ley;
+y desempeñar todas las funciones y responsabilidades que se le asignan en esta Ley y
+en la reglamentación aplicable.
 
-Artículo 2.01A. — Deber de promover y proveer actividades extraescolares [Nota: La Ley 6-
+[Enmiendas: Ley 206-2024]
 
-2020 añadió este Artículo]
+Artículo 2.01A. — Deber de promover y proveer actividades extraescolares. (8 L.P.R.A. §
+1432-1)
 
-El Departamento de la Familia, en su rol de asegurar que cada hogar de crianza y hogar de
-grupo responda al bienestar y a las necesidades biosicosociales de los niños y niñas que están bajo
-su atención y cuidado, proveerá acceso a los menores ubicados en los mismos, a actividades de
-índole extraescolar que fomenten en ellos, un mejoramiento de su desarrollo integral, calidad de
-vida y relación armónica con el medio ambiente, entre otros.
+El Departamento, en su rol de asegurar que cada hogar de crianza, establecimientos
+residenciales y cada programa de tratamiento residencial cualificado responda al bienestar y a las
+necesidades biosicosociales de los menores elegibles que están bajo su atención y cuidado,
+proveerá acceso a los menores elegibles ubicadas en estos, a actividades de índole extraescolar que
+fomenten en ellos, un mejoramiento de su desarrollo integral, calidad de vida y relación armónica
 
-En aras de lograr los propósitos antes expuestos, el Secretario del Departamento deberá
-realizar actividades extraescolares a través de las siguientes acciones:
-(a) Fomentará el desarrollo artístico y artesanal de los menores, exponiendo a estos a experiencias
-y actividades artesanales populares, tales como, ferias y muestras de dicho arte.
-(b) Creará los escenarios que se ameriten para dar difusión y exposición de las obras de arte de los
-menores atendidos.
+con el medio ambiente, entre otros. En aras de lograr los propósitos antes expuestos, el Secretario
+deberá realizar actividades extraescolares a través de las siguientes acciones:
+
+(a) Fomentará el desarrollo artístico y artesanal de los menores, exponiendo a estos a
+experiencias y actividades artesanales populares, tales como, ferias y muestras de dicho
+arte.
+
+(b) Creará los escenarios que se ameriten para dar difusión y exposición de las obras de
+arte de los menores atendidos.
+
 (c) Expondrá a los menores a encuentros musicales y conciertos al aire libre, entre otros.
-(d) Fomentará la celebración de charlas y talleres en los hogares de crianza por parte de hacedores,
-gestores y evaluadores de la política cultural en Puerto Rico.
-(e) Brindará acceso a monumentos, museos y otros sitios designados como patrimonio cultural e
-histórico de Puerto Rico.
-(f) Difundirá programas educativos de preservación y mejoramiento de la salud y de conservación
-del medio ambiente.
+(d) Fomentará la celebración de charlas y talleres en los hogares de crianza por parte de
 
-(g) Formará en los hogares de crianza y hogares de grupo redes de enseñanza-aprendizaje que
-respondan a los intereses de los menores, y a través de los cuales, se les exponga y difunde
-información relativa a los oficios de mayor demanda, a las artes, las ciencias y las humanidades.
-(h) Fomentará destrezas de escritura, mediante la producción y difusión de libros, revistas y demás
-formas de comunicación.
-(i) Otras actividades extraescolares que propicien el desarrollo armónico e integral del individuo.
+hacedores, gestores y evaluadores de la política cultural en Puerto Rico.
+(e) Brindará acceso a monumentos, museos y otros sitios designados como patrimonio
 
-El Secretario del Departamento de la Familia podrá solicitar y obtener la cooperación de
-otros departamentos, agencias, instrumentalidades y corporaciones públicas, tales como, los
-departamentos de Educación; Recursos Naturales y Ambientales; Salud; y del Instituto de Cultura
-Puertorriqueña, entre otros, en cuanto al uso de personal, oficinas, equipo, material y otros recursos
-que dispongan, quedando los organismos gubernamentales autorizados para prestar dicha
-cooperación al primero. En adición, podrá entrar en acuerdos colaborativos con entidades privadas,
-con o sin ánimo de lucro, para la implantación de esta Ley. Además, utilizará los medios masivos
-de comunicación y hará uso de los avances de la tecnología para impulsar el desarrollo de las
-actividades extraescolares en los hogares de crianza y hogares de grupo licenciados por la Agencia.
+cultural e histórico de Puerto Rico.
+(f) Difundirá programas educativos de preservación y mejoramiento de la salud y de
+
+conservación del medio ambiente.
+(g) Formará en los hogares de crianza, establecimientos residenciales y programas de
+
+tratamiento residencial cualificado redes de enseñanza-aprendizaje que respondan a los
+intereses de los menores elegibles, y a través de los cuales, se les exponga y difunde
+información relativa a los oficios de mayor demanda, a las artes, las ciencias y las
+humanidades.
+(h) Fomentará destrezas de escritura, mediante la producción y difusión de libros, revistas
+y demás formas de comunicación.
+(i) Otras actividades extraescolares que propicien el desarrollo armónico e integral del
+individuo.
+El Secretario podrá solicitar y obtener la cooperación de otros departamentos, agencias,
+instrumentalidades y corporaciones públicas, tales como, los departamentos de Educación;
+Recursos Naturales y Ambientales; Salud; y del Instituto de Cultura Puertorriqueña, entre otros,
+en cuanto al uso de personal, oficinas, equipo, material y otros recursos que dispongan, quedando
+los organismos gubernamentales autorizados para prestar dicha cooperación al primero. En
+adición, podrá entrar en acuerdos colaborativos con entidades privadas, con o sin ánimo de lucro,
+para la implantación de esta Ley. Además, utilizará los medios de comunicación masiva y hará uso
+de los avances de la tecnología para impulsar el desarrollo de las actividades extraescolares en los
+hogares de crianza, establecimientos residenciales y programas de tratamiento residencial
+cualificado licenciados por la Agencia.
+
+[Enmiendas: Añadido por la Ley 6-2020; Ley 206-2024]
 
 Artículo 2.02. — Facultades, Funciones y Deberes de la Administración para el Cuidado y
 Desarrollo Integral de la Niñez (ACUDEN) (8 L.P.R.A. § 1432a)
 
-Se dispone que la ACUDEN tendrá la facultad para adoptar la reglamentación y los
-procedimientos necesarios para asegurar que sus agencias delegadas y proveedores de servicios
-que reciban fondos federales bajo los Programas Child Care, Head Start y Early Head Start,
-cumplan con la legislación y reglamentación federal aplicable. A esos efectos, la ACUDEN tendrá
-las siguientes facultades, funciones y deberes:
-(a) realizar visitas e inspecciones a proveedores y potenciales proveedores de servicios bajo los
-programas federales Child Care, Head Start y Early Head Start; y
-(b) emitir una Certificación de Elegibilidad que complementará la licencia expedida por la Oficina
-de Licenciamiento del Departamento y reflejará el cumplimiento con los requisitos mínimos de la
-ley y reglamentación federal.
+Se dispone que la Administración para el Cuidado y Desarrollo Integral de la Niñez tendrá la
+facultad para adoptar la reglamentación y los procedimientos necesarios para asegurar que sus
+agencias delegadas y proveedores de servicios que reciban fondos federales bajo los Programas
+Child Care, Head Start y Early Head Start, cumplan con la legislación y reglamentación federal
 
-SUBCAPÍTULO B — LICENCIA- EXPEDICIÓN, SOLICITUD, RENOVACIÓN E
+aplicable. A esos efectos, la Administración para el Cuidado y Desarrollo Integral de la Niñez
+tendrá las siguientes facultades, funciones y deberes:
+
+(a) Realizar visitas e inspecciones a proveedores y potenciales proveedores de servicios
+bajo los programas federales Child Care, Head Start y Early Head Start; y
+
+(b) previa delegación por parte del Departamento, podrá realizar toda función de
+licenciamiento y supervisión de todos los establecimientos públicos y privados que
+operan como Centros de Cuidado, Desarrollo y Aprendizaje, Centros Preescolares o
+Prekínder y Hogares de Cuidado, expedir sus licencias y emitir una Certificación de
+Elegibilidad que complementará la licencia expedida por la Oficina de Licenciamiento
+del Departamento y reflejará el cumplimiento con los requisitos mínimos de esta Ley
+y reglamentación federal. Estas funciones podrán realizarse por la Oficina de
+Licenciamiento o por la Administración para el Cuidado y Desarrollo Integral de la
+Niñez, según determine el Departamento.
+
+[Enmiendas: Ley 206-2024]
+
+SUBCAPÍTULO B — LICENCIA - EXPEDICIÓN, SOLICITUD, RENOVACIÓN E
 INVESTIGACIÓN PREVIA
 
 Artículo 2.03. — Expedición de Licencias (8 L.P.R.A. § 1432b)
 
-El Departamento de la Familia es la agencia autorizada para expedir licencias a toda persona
-natural o jurídica que pretenda operar o que opere en la jurisdicción del Estado Libre Asociado de
-Puerto Rico, un establecimiento público o privado, con o sin fines de lucro, con el propósito de
-prestar servicios de cuidado, desarrollo y aprendizaje a niños y niñas, durante parte o las
+El Departamento es la agencia autorizada para expedir licencias a toda persona natural o
+jurídica que pretenda operar o que opere en la jurisdicción del Estado Libre Asociado de Puerto
+Rico, un establecimiento público o privado, con o sin fines de lucro, con el propósito de prestar
+servicios de cuidado, desarrollo y aprendizaje a los menores elegibles durante parte o las
 veinticuatro (24) horas del día.
 
 La expedición de la licencia requerirá que el Departamento tome en consideración el bienestar
-de los menores y el cumplimiento de los solicitantes o tenedores de la licencia con las normas y
-requisitos establecidos en esta Ley y en la reglamentación correspondiente.
+de los menores elegibles y el cumplimiento de los solicitantes o tenedores de la licencia con las
+normas y requisitos establecidos en esta Ley y en la reglamentación correspondiente.
+
+El Departamento podrá emitir licencias provisionales, por un término de seis (6) meses,
+prorrogables cuando, el o los solicitantes de la licencia o renovación de esta, hayan cumplido con
+diligencia con las normas y requisitos de licenciamiento, pero la licencia no puede ser emitida de
+forma final por causas ajenas a las personas solicitantes, sino a causas atribuibles al Departamento,
+o cualquier otra agencia gubernamental que incida directamente en la reglamentación, o el
+cumplimiento de los requisitos de esta.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.04. — Exhibición y Vigencia de la Licencia (8 L.P.R.A. § 1432c)
 
-Todo establecimiento para el cuidado, desarrollo y aprendizaje de niños y niñas exhibirá su
-licencia en un lugar visible al público. La licencia expedida tendrá vigencia por el término de dos
-(2) años.
+Todo establecimiento para el cuidado, desarrollo y aprendizaje de los menores elegibles
+exhibirá su licencia en un lugar visible al público. La licencia expedida tendrá vigencia por el
+término de dos (2) años.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.05. — Establecimientos sin Licencias, Prohibición (8 L.P.R.A. § 1432d)
 
 Ninguna persona natural o jurídica, privada o pública, ya sea cualquier departamento, división,
-junta, agencia o instrumentalidad, u otra subdivisión política del Estado, podrá operar o sostener
-un establecimiento para el cuidado, desarrollo y aprendizaje de los niños y niñas dentro de los
-límites territoriales del Estado Libre Asociado de Puerto Rico, si no posee una licencia expedida
-por el Departamento de la Familia para tales fines.
+junta, agencia o entidad, u otra subdivisión política, podrá operar o sostener un establecimiento
+para el cuidado, desarrollo y aprendizaje de los menores elegibles dentro de los límites territoriales
+del Estado Libre Asociado de Puerto Rico, si no posee una licencia expedida por el Departamento
+para tales fines.
 
 Se exceptúa del cumplimiento de esta disposición a cualquier persona que cuide uno (1) o dos
-(2) niños(as) o, las personas que cuiden niños(as) con los cuales tengan nexos de parentesco por
-consanguinidad o afinidad hasta el tercer grado, hasta un máximo de cinco (5) niños parientes bajo
-su cuidado.
+(2) menores elegibles o, a aquellas que cuiden a menores elegibles con los cuales tengan nexos de
+parentesco por consanguinidad o afinidad hasta el tercer grado, hasta un máximo de cinco (5)
+menores elegibles parientes bajo su cuidado.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.06. — Licencias Intransferibles (8 L.P.R.A. § 1432e)
 
@@ -936,10 +1482,10 @@ Artículo 2.08. — Solicitud de Licencia (8 L.P.R.A. § 1432g)
 
 Toda persona natural o jurídica, pública o privada, con o sin fines de lucro, que planifique o
 tenga la intención de operar o establecer un establecimiento para ofrecer servicios de cuidado,
-desarrollo y aprendizaje a niños y niñas en Puerto Rico, solicitará y recibirá una orientación sobre
-esta Ley y la reglamentación concerniente en la Oficina de Licenciamiento del Departamento de
-la Familia que corresponda al área donde haya determinado ofrecer el servicio y; una orientación
-sobre maltrato institucional en la Oficina de Maltrato Institucional de Niños.
+desarrollo y aprendizaje a menores elegibles en Puerto Rico, solicitará y recibirá una orientación
+sobre esta Ley y la reglamentación concerniente en la Oficina de Licenciamiento del Departamento
+que corresponda al área donde haya determinado ofrecer el servicio y; una orientación sobre
+maltrato institucional en la Oficina de Maltrato Institucional de Niños.
 
 Una vez que la persona interesada en solicitar la licencia reciba las orientaciones antes
 descritas, podrá presentar ante la Oficina de Licenciamiento su solicitud de licencia con todos los
@@ -949,8 +1495,10 @@ documentos requeridos en esta Ley y en la reglamentación aplicable, con un mín
 El Departamento vendrá obligado a evaluar y emitir una decisión sobre la solicitud de la
 licencia en el término de sesenta (60) días calendario contados a partir de la fecha de presentación
 de la solicitud. La solicitud podrá ser denegada por incumplimiento de uno o más de los requisitos
-establecidos en esta Ley o reglamentos promulgados al amparo de la misma. De ser así, la persona
+establecidos en esta Ley o reglamentos promulgados al amparo de esta. De ser así, la persona
 tendrá derecho a apelar la decisión, según establecido en el Artículo 2.20 de esta Ley.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.09. — Renovación de la Licencia (8 L.P.R.A. § 1432h)
 
@@ -970,151 +1518,191 @@ de renovación.
 Artículo 2.10. — Investigación Inicial o Recurrente Previo a la Expedición o Renovación de
 la Licencia (8 L.P.R.A. § 1432i)
 
-A los fines de garantizar la seguridad y el bienestar de los menores, y previo a la expedición o
-renovación de la licencia, el Departamento de la Familia dará rigurosa consideración a toda
+A los fines de garantizar la seguridad y el mejor bienestar de los menores elegibles, y previo
+a la expedición o renovación de la licencia, el Departamento dará rigurosa consideración a toda
 información disponible en las solicitudes y en los certificados de salud y de conducta de las
-personas interesadas en cuidar o que cuiden niños y niñas, así como el personal regular o parcial,
-voluntarios y dueños, propietarios, administradores, operadores, directores o encargados del
-establecimiento, para la expedición o renovación de la licencia. Ello, incluye:
-(a) verificar las credenciales y el historial delictivo de las que personas que están interesadas en
-cuidar o que cuidan niños y niñas, los empleados regulares o parciales, el personal voluntario y los
-dueños, propietarios, administradores, operadores, directores o encargados del establecimiento,
+personas interesadas en cuidar o que cuiden a menores elegibles así como el personal regular o
+parcial, voluntarios y personas dueñas o propietarias, administradoras, directoras, encargadas o
+supervisoras del establecimiento, para la expedición o renovación de la licencia. Ello, incluye:
 
-conforme a las disposiciones de la Ley 300-1999, según enmendada, y la información disponible
-en el Certificado de Antecedentes Penales y, la reglamentación aplicable.
+(a) Verificar las credenciales y el historial delictivo de las que personas que están
+interesadas en cuidar o que cuidan a menores elegibles los empleados regulares o
 
-En lo pertinente, la referida Ley 300, supra, dispone que ninguna persona natural o jurídica
-que provea servicios de cuidado a los niños y niñas podrá proveer tales servicios, a menos que
-haya solicitado y obtenido previamente una certificación del Sistema Integrado de Credenciales e
-Historial Delictivo (SICHDe), indicando que:
+parciales, el personal voluntario y las personas dueñas o propietarias, administradoras,
+directoras, encargadas, gerentes, custodias o supervisoras del establecimiento,
+conforme a las disposiciones de la Ley 300-1999, según enmendada, y la información
+disponible en el Certificado de Antecedentes Penales y, la reglamentación aplicable.
 
-1. no aparece registrada en el Registro de Personas Convictas por Delitos Sexuales y Abuso
-contra Menores creado mediante la Ley 28-1997, según enmendada [Nota: Derogada y sustituida
-por la Ley 266-2004];
-2. ni en el Sistema de Información de Justicia Criminal creado mediante la Ley Núm. 129 de
-30 de junio de 1977, según enmendada [Nota: Derogada y sustituida por la Ley 143-2014“Ley del
+En lo pertinente, la referida Ley 300-1999, según enmendada, dispone que
+ninguna persona natural o jurídica que provea servicios de cuidado a menores elegibles
+podrá proveer tales servicios, a menos que haya solicitado y obtenido previamente una
+certificación del Sistema Integrado de Credenciales e Historial Delictivo (SICHDe),
+indicando que:
 
-Protocolo para Garantizar la Comunicación Efectiva entre los Componentes de Seguridad del Estado Libre
+1. No aparece registrada en el Registro de Personas Convictas por Delitos
+Sexuales y Abuso contra Menores creado mediante la Ley 266-2004, según
+enmendada;
 
-Asociado de Puerto Rico y del Sistema de Información de Justicia Criminal”], como convicta por ningún
-delito sexual violento o abuso contra menores, ni por ninguno de los delitos enumerados en el
-Artículo 4 de la propia Ley 300, supra, y relacionados a la Ley 146-2012, según enmendada,
-conocida como el “Código Penal de Puerto Rico”, y a consecuencia aparezca con algún tipo
-de delito o haya presentado credenciales falsos, según aparezca en el Informe del SICHDe.
-El Registro antes mencionado incluye aquellos casos en que la persona haya sido declarada
-culpable por los delitos enumerados en el referido Artículo 4 de la Ley 300, supra, ya sea en el
-foro estatal, federal o en cualquier otra jurisdicción de los Estados Unidos.
-(b) Conforme a lo dispuesto en el inciso anterior, y para llevar a cabo el proceso de verificación
-de antecedentes, el Secretario(a) del Departamento solicitará a toda persona que cuide o interese
-cuidar niños y niñas, así como a todo dueño, administrador, operador, y todo empleado o voluntario
-que interese prestar o preste servicios en dichos establecimientos, que al momento de la expedición
-o renovación de la licencia presente los documentos que se mencionan a continuación:
+2. ni en el Sistema de Información de Justicia Criminal creado mediante la Ley
+143-2014, según enmendada, como convicta por ningún delito sexual violento
+o abuso contra menores elegibles, ni por ninguno de los delitos enumerados en
+el Artículo 4 de la propia Ley 300-1999, según enmendada, y relacionados a la
+Ley 146-2012, según enmendada, y a consecuencia aparezca con algún tipo de
+delito o haya presentado credenciales falsos, según aparezca en el Informe del
+SICHDe.
+El Registro antes mencionado incluye aquellos casos en que la persona haya
+
+sido declarada culpable por los delitos enumerados en el referido Artículo 4 de la Ley
+300-1999, según enmendada, ya sea en el foro local, federal o en cualquier otra
+jurisdicción de los Estados Unidos.
+(b) Conforme a lo dispuesto en el inciso anterior, y para llevar a cabo el proceso de
+verificación de antecedentes, el Secretario solicitará a toda persona que cuide o interese
+cuidar a menores elegibles, así como a toda persona dueña o propietaria,
+administradora, gerente, encargada o supervisora, así como a toda persona empleada o
+voluntaria que interese prestar o preste servicios en dichos establecimientos, que al
+momento de la expedición o renovación de la licencia presente los documentos que se
+mencionan a continuación:
+
 1. certificado de salud;
-2. certificación del Sistema Integrado de Credenciales e Historial Delictivo (SICHDe);
-3. certificación negativa de antecedentes penales, expedida por la Policía del Estado Libre
-Asociado de Puerto Rico por lo menos cada seis (6) meses. En el caso de personas que hayan
-residido fuera de la jurisdicción del Estado Libre Asociado de Puerto Rico durante algún
-periodo previo a la expedición o renovación de la licencia, deberá presentar certificación de
-antecedentes penales expedida por la autoridad competente en cada estado o territorio donde
-el individuo haya residido por los últimos cinco (5) años;
+2. certificación del Sistema Integrado de Credenciales e Historial Delictivo
+
+(SICHDe);
+3. certificación negativa de antecedentes penales, expedida por el Negociado de la
+
+Policía de Puerto Rico por lo menos cada seis (6) meses. En el caso de personas
+que hayan residido fuera de la jurisdicción de Puerto Rico durante algún periodo
+previo a la expedición o renovación de la licencia, deberá presentar certificación
+de antecedentes penales expedida por la autoridad competente en cada estado o
+territorio donde el individuo haya residido por los últimos cinco (5) años;
 4. certificación que evidencie que la persona no está incluida en el:
 
-i. el Registro de Personas Convictas por Delitos Sexuales y Abuso Contra Menores de la
-Policía de Puerto Rico o por la autoridad competente en cada estado o territorio donde el
-individuo haya residido por los últimos cinco (5) años;
-ii. el Sistema de Información de Justicia Criminal (SIJC) del Departamento de Justicia ni
-ha sido convicta por la comisión de cualquier delito sexual violento, abuso de menores o
-por la comisión de cualquiera de los delitos graves, antes mencionados;
-iii. Verificación del Centro Nacional de Información Criminal (National Crime
-Information Center), otorgada por el Departamento de Justicia de Puerto Rico;
-iv. Registro de antecedentes de maltrato y/o negligencia del lugar de residencia del
-individuo y de cada estado o territorio donde el individuo haya residido por los últimos
+i. el Registro de Personas Convictas por Delitos Sexuales y Abuso Contra
+Menores de la Policía de Puerto Rico o por la autoridad competente en
+cada estado o territorio donde el individuo haya residido por los últimos
+cinco (5) años;
 
-cinco (5) años, otorgado por el Registro Central de Abuso Infantil de la Administración de
-Familias y Niños (ADFAN) o autoridad competente; y
-v. Verificación de las huellas dactilares mediante el Sistema Automatizado de
-Identificación Dactilar, del Negociado de Investigaciones Federales (FBI), (Integrated
-Automated Fingerprint Identification System), otorgado por el Intelligence Support Center.
-Este requisito será de aplicación solamente para los establecimientos que reciben subsidios
-de fondos federales, tales como aquellos que prestan servicios bajo Child Care y ADFAN
-o cualquier otro programa del Departamento de la Familia que así lo requiera. De modo
-que se exime del cumplimiento de este requisito a los Centros de Cuidado, Desarrollo y
-Aprendizaje privados que no se benefician de fondos federales.
-5. autorización escrita y firmada por el individuo dando su consentimiento para que, con las
-debidas garantías de confidencialidad y debido procedimiento de ley, se pueda investigar su
-conducta.
-(c) el Departamento tendrá motivo suficiente para prohibir la otorgación o renovación de la licencia
-a un establecimiento, cuando la persona interesada en prestar o que preste el servicio de cuido de
-niños y niñas, así como aquel personal gerencial, regular, parcial o voluntario, se negare a dar su
-consentimiento para una verificación de los antecedentes penales.
-(d) Todo proveedor que falsifique intencionalmente cualquier información relacionada o requerida
-para llevar a cabo una verificación de antecedentes penales incurrirá en la comisión de delito.
-Para fines de este Artículo no se considerarán delito las infracciones a la “Ley de Vehículos y
-Tránsito”, excepto la imprudencia crasa y temeraria al conducir vehículos de motor.
+ii. el Sistema de Información de Justicia Criminal (SIJC) del Departamento
+de Justicia ni ha sido convicta por la comisión de cualquier delito sexual
+violento, abuso de menores o por la comisión de cualquiera de los delitos
+graves, antes mencionados;
+
+iii. Verificación del Centro Nacional de Información Criminal (National
+Crime Information Center), otorgada por el Departamento de Justicia de
+Puerto Rico;
+
+iv. Registro de antecedentes de maltrato y/o negligencia del lugar de
+residencia del individuo y de cada estado o territorio donde el individuo
+haya residido por los últimos cinco (5) años, otorgado por el Registro
+Central de Abuso Infantil de la Administración de Familias y Niños
+(ADFAN) o autoridad competente; y
+
+v. Verificación de las huellas dactilares mediante el Sistema Automatizado
+de Identificación Dactilar, del Negociado de Investigaciones Federales
+(FBI), (Integrated Automated Fingerprint Identification System),
+otorgado por el Intelligence Support Center. Este requisito será de
+aplicación solamente para los establecimientos que reciben subsidios de
+fondos federales, tales como aquellos que prestan servicios bajo Child
+Care y ADFAN o cualquier otro programa del Departamento de la
+Familia que así lo requiera. De modo que se exime del cumplimiento
+de este requisito a los Centros de Cuidado, Desarrollo y Aprendizaje
+privados que no se benefician de fondos federales.
+
+5. autorización escrita y firmada por el individuo dando su consentimiento para
+que, con las debidas garantías de confidencialidad y debido procedimiento de
+ley, se pueda investigar su conducta.
+
+(c) el Departamento tendrá motivo suficiente para prohibir la otorgación o renovación de
+la licencia a un establecimiento, cuando la persona interesada en prestar o que preste el
+servicio de cuido de menores elegibles, así como aquel personal gerencial, regular,
+parcial o voluntario, se negare a dar su consentimiento para una verificación de los
+antecedentes penales.
+
+(d) Todo proveedor que falsifique intencionalmente cualquier información relacionada o
+requerida para llevar a cabo una verificación de antecedentes penales incurrirá en la
+comisión de delito.
+Para fines de este Artículo no se considerarán delito las infracciones a la “Ley de
+
+Vehículos y Tránsito”, excepto la imprudencia crasa y temeraria al conducir vehículos de
+motor.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.11. —Colaboración Interagencial en la Investigación Previo a la Expedición o
 Renovación de la Licencia (8 L.P.R.A. § 1432j)
 
-El Secretario(a) podrá solicitar al Departamento de Salud, a la Policía de Puerto Rico y al
-Departamento de Justicia la colaboración en la investigación y evaluación de los certificados y
-solicitudes, antes de conceder la autorización para iniciar o continuar la prestación de servicios en
-los establecimientos para el cuidado, desarrollo y aprendizaje de niños y niñas, de conformidad
-con las disposiciones establecidas en la Ley 300-1999, según enmendada.
+El Secretario podrá solicitar al Departamento de Salud, al Negociado de la Policía de Puerto
+Rico y al Departamento de Justicia la colaboración en la investigación y evaluación de los
+
+certificados y solicitudes, antes de conceder la autorización para iniciar o continuar la prestación
+de servicios en los establecimientos para el cuidado, desarrollo y aprendizaje de los menores
+elegibles de conformidad con las disposiciones establecidas en la Ley 300-1999, según
+enmendada.
 
 Ello, con el propósito de asegurar que se dé rigurosa consideración a toda información
 disponible, incluyendo la imputación de: cargos, citaciones, arrestos, veredictos, fallos, sentencias,
 archivos, sobreseimiento u otra disposición final de casos, o de la concesión de inmunidad, indulto
-o perdón relacionados con la comisión de actos constitutivos de delitos de parte de dichos dueños,
-administradores, operadores, gerentes y custodios y los aspirantes, empleados o voluntarios.
+o perdón relacionados con la comisión de actos constitutivos de delitos de parte de dichas personas
+dueñas o propietarias, administradoras, directoras, encargadas, gerentes, custodias o supervisoras,
+así como personas empleadas o voluntarias.
 
-Cuando así lo estime necesario para completar estas investigaciones, el Departamento de la
-Familia en coordinación con la Policía de Puerto Rico y el Departamento de Justicia tendrán acceso
-a los expedientes e informes sobre antecedentes de querellas de maltrato o negligencia comprobada
-o en proceso de investigación que recaigan sobre todo aspirante, empleado o personal voluntario
-que interese prestar o preste servicios en los establecimientos para el cuidado de menores.
+Cuando así lo estime necesario para completar estas investigaciones, el Departamento en
+coordinación con el Negociado de la Policía de Puerto Rico y el Departamento de Justicia tendrán
+acceso a los expedientes e informes sobre antecedentes de querellas de maltrato o negligencia
+comprobada o en proceso de investigación que recaigan sobre todo aspirante, empleado o personal
+voluntario que interese prestar o preste servicios en los establecimientos para el cuidado de
+menores elegibles.
 
-La información obtenida sobre los certificados y solicitudes mediante investigación y
-evaluación será de naturaleza confidencial y la misma no podrá ser divulgada a terceras personas.
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.12. — Garantías de Confidencialidad y Debido Proceso de Ley (8 L.P.R.A. §
 1432k)
 
-El Departamento de la Familia adoptará mediante reglamentación, y con las debidas garantías
-de confidencialidad y debido procedimiento de ley, los criterios apropiados y necesarios para
-investigar y evaluar los certificados de salud y la conducta de los dueños, administradores,
-operadores, gerentes y custodios y de los aspirantes, empleados o voluntarios que interesen prestar
-o presten servicios en todo establecimiento para el cuidado, desarrollo y aprendizaje de niñas y
-niños en Puerto Rico.
+El Departamento adoptará mediante reglamentación, y con las debidas garantías de
+confidencialidad y debido procedimiento de ley, los criterios apropiados y necesarios para
+investigar y evaluar los certificados de salud y la conducta de las personas dueñas o propietarias,
+administradoras, directoras, encargadas, gerentes, custodias o supervisoras, de sus personas
+empleadas o voluntarias, así como personas aspirantes a empleados o voluntarios que interesen
+prestar o presten servicios en todo establecimiento para el cuidado, desarrollo y aprendizaje de los
+menores elegibles en Puerto Rico.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.13. — Notificación de la Investigación y Evaluación (8 L.P.R.A. § 1432l)
 
-Si como resultado de la investigación y evaluación realizada por el Departamento de Salud, la
-Policía de Puerto Rico o el Departamento de Justicia, surgiera información sobre lo dispuesto en
-el Artículo 2.10 de esta Ley que dé lugar al rechazo de la solicitud al dueño o la separación del
-empleado, administrador, operador, gerente o custodio, el Departamento notificará a la persona
-afectada la información recopilada y la acción que se proponga tomar.
+Si como resultado de la investigación y evaluación realizada por el Departamento de Salud, el
+Negociado de la Policía de Puerto Rico o el Departamento de Justicia, surgiera información sobre
+lo dispuesto en el Artículo 2.10 de esta Ley que dé lugar al rechazo de la solicitud de la persona
+dueña o la separación de la persona empleada, administradora, directora, encargada, gerente,
+custodia o supervisora el Departamento notificará a la parte afectada la información recopilada y
+la acción que se proponga tomar.
 
 Dicha notificación se hará por escrito y dentro de un período no mayor de treinta (30) días,
-contados a partir de la fecha en que el Departamento de Salud, la Policía de Puerto Rico o el
-Departamento de Justicia haya concluido la investigación y evaluación correspondiente. El dueño,
-administrador, operador, aspirante, empleado o voluntario podrá objetar la corrección, deficiencia
+contados a partir de la fecha en que el Departamento de Salud, el Negociado de la Policía de Puerto
+Rico o el Departamento de Justicia haya concluido la investigación y evaluación correspondiente.
+La persona dueña o propietaria, administradora, directora, encargada, gerente, custodia o
+
+supervisora, así como la persona empleadas o voluntarias podrá objetar la corrección, deficiencia
 o legalidad de la información recopilada, según se dispone en el Artículo 2.20 de esta Ley sobre
 el derecho de apelación.
 
+[Enmiendas: Ley 206-2024]
+
 Artículo 2.14. — Investigaciones sobre Empleados Públicos (8 L.P.R.A. § 1432m)
 
-Nada de lo dispuesto en esta Ley se entenderá como una limitación a la facultad conferida
-a las agencias públicas en virtud de la Ley 184-2004, según enmendada, conocida como “Ley para
-la Administración de los Recursos Humanos en el Servicio Público del Estado Libre Asociado de
-Puerto Rico” [Nota: Derogada y sustituida por la Ley 8-2017], en cuanto a la separación o inhabilitación
-para el servicio público de aquellos empleados o aspirantes que no cumplan en los requisitos
-exigidos por dicha Ley y sus reglamentos. Con excepción del requisito especial de buena conducta
-en la comunidad y de no haber cometido delito alguno que se impone para los dueños,
-administradores, operadores, los aspirantes y empleados de establecimientos públicos para el
-cuidado, desarrollo y aprendizaje de niños y niñas que opere la Administración para el Cuidado y
-Desarrollo Integral de la Niñez (ACUDEN) o cualquier otra agencia pública, la aplicación de las
-restantes disposiciones no menoscabarán los derechos reconocidos a los empleados públicos en
-virtud de la referida Ley 184, supra, y sus reglamentos.
+Nada de lo dispuesto en esta Ley se entenderá como una limitación a la facultad conferida a
+las agencias públicas en virtud de la Ley 8-2017, según enmendada, en el Gobierno de Puerto
+Rico”, en cuanto a la separación o inhabilitación para el servicio público de aquellos empleados o
+aspirantes que no cumplan en los requisitos exigidos por dicha Ley y sus reglamentos. Con
+excepción del requisito especial de buena conducta en la comunidad y de no haber cometido delito
+alguno que se impone para las personas dueñas o propietarias, administradoras, directoras,
+encargadas, gerentes, custodias o supervisoras, así como personas aspirantes a empleados o
+voluntarios de establecimientos públicos para el cuidado, desarrollo y aprendizaje de los menores
+elegibles que opere la Administración para el Cuidado y Desarrollo Integral de la Niñez o
+cualquier otra agencia pública, la aplicación de las restantes disposiciones no menoscabarán los
+derechos reconocidos a los empleados públicos en virtud de la referida Ley 8-2017, supra, y sus
+reglamentos.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.15. — Costo de la Licencia (8 L.P.R.A. § 1432n)
 
@@ -1126,35 +1714,45 @@ CANCELACIÓN DE LICENCIA Y CIERRE DE CENTROS
 
 Artículo 2.16. — Inspecciones y/o Investigaciones a Establecimientos (8 L.P.R.A. § 1432o)
 
-El Departamento de la Familia, a través de sus representantes autorizados, inspeccionará cada
-uno de los establecimientos que ofrecen servicios de cuidado, desarrollo y aprendizaje de los niños
-y niñas en Puerto Rico, cuando lo creyere necesario, pero por lo menos una (1) vez cada tres (3)
-meses. Ello, a fin de cerciorarse de que los mismos estén funcionando de acuerdo con las
-disposiciones de esta Ley y con las reglas y reglamentos promulgados al amparo de la misma.
+El Departamento, a través de sus representantes autorizados, inspeccionará cada uno de los
+establecimientos que ofrecen servicios de cuidado, desarrollo y aprendizaje de los menores
+elegibles en Puerto Rico, cuando lo creyere necesario, pero por lo menos una (1) vez cada tres (3)
+meses. Ello, a fin de cerciorarse de que estos estén funcionando de acuerdo con las disposiciones
+de esta Ley y con las reglas y reglamentos promulgados al amparo de esta.
 
 Las inspecciones y/o investigaciones podrán realizarse a instancias del propio Departamento,
 a solicitud de los menores receptores del servicio o sus familiares o ante el surgimiento de alguna
 querella o referido de maltrato institucional. En éste último caso, el Departamento tendrá la
 obligación de atender y establecer, mediante reglamentación, el proceso para la atención de toda
+
 querella o referido que advenga en conocimiento donde se alegue maltrato o negligencia.
 Igualmente, establecerá los procesos y protocolos a seguir para la investigación de la querella o
 referido y las acciones correspondientes.
 
+[Enmiendas: Ley 206-2024]
+
 Artículo 2.17. — Señalamientos de Deficiencias (8 L.P.R.A. § 1432p)
 
-Toda deficiencia observada o encontrada por funcionarios del Departamento de la Familia en
-el proceso de investigación o durante las visitas de supervisión e inspección a los establecimientos,
-será señalada por escrito y se indicará el número de días otorgado para su corrección, dependiendo
-del tipo de deficiencia y su severidad, según se establezca mediante reglamentación a tales efectos.
-Deficiencias en las áreas de seguridad, alimentación, salud e higiene, requerirán corrección
-inmediata sin derecho a prórroga.
+El Departamento deberá promulgar reglamentación a los fines de establecer una guía sobre
+señalamientos de deficiencias, tiempo para la corrección de estas, penalidad o multas por
+incumplimiento, entre otros asuntos. Dicha reglamentación deberá cumplir con las disposiciones
+del ordenamiento jurídico vigente, y estar disponible para todos los proveedores de servicio
+licenciados.
 
-El Departamento aplicará las penalidades y/o multas establecidas al tenedor de la licencia,
-si después de habérsele notificado la deficiencia encontrada, no la corrige dentro del término que
-determine el(la) Secretario(a) de conformidad con las disposiciones de la Ley Núm. 170 de 12 de
-agosto de 1988, según enmendada, mejor conocida como la “Ley de Procedimiento Administrativo
-Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017, “Ley de Procedimiento Administrativo Uniforme del
-Gobierno de Puerto Rico”], y de la reglamentación que el Departamento adoptare para tales fines.
+Toda deficiencia observada o encontrada por funcionarios del Departamento en el proceso de
+investigación o durante las visitas de supervisión e inspección a los establecimientos, será señalada
+por escrito y se indicará el número de días otorgado para su corrección, dependiendo del tipo de
+deficiencia y su severidad, según se establezca mediante reglamentación a estos efectos.
+Deficiencias que representen un riesgo inminente al desenvolvimiento o la vida de los menores
+elegibles en las áreas de seguridad, alimentación, salud e higiene, requerirán corrección inmediata
+sin derecho a prórroga.
+
+El Departamento aplicará las penalidades o multas establecidas al tenedor de la licencia, si
+después de habérsele notificado la deficiencia encontrada, no la corrige dentro del término que
+determine el Secretario de conformidad con las disposiciones de la Ley 38-2017, según
+enmendada, y de la reglamentación que el Departamento adoptare para tales fines.”
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.18. — Suspensión o Cancelación de la Licencia (8 L.P.R.A. § 1432q)
 
@@ -1168,18 +1766,18 @@ inspección, o por recomendación de las unidades de maltrato institucional del 
 Artículo 2.19. — Cierre de Establecimientos (8 L.P.R.A. § 1432r)
 
 El Departamento tiene la autoridad para ordenar el cierre inmediato de un establecimiento para
-el cuidado, desarrollo y aprendizaje de niños y niñas, aun cuando se tratare de una primera
+el cuidado, desarrollo y aprendizaje de los menores elegibles aun cuando se tratare de una primera
 violación a esta Ley o a su reglamentación correspondiente, cuando tenga conocimiento o sospecha
 de riesgo inminente para la seguridad, el bienestar, la salud e integridad física, mental, emocional
-y/o moral de los niños y niñas, según se dispone en esta Ley, en la Ley 246-2011, según
-enmendada, y en la respectiva reglamentación aplicable.
+o moral de los menores elegibles, según se dispone en esta Ley, y en la Ley 57-2023, según
+enmendada y en la respectiva reglamentación aplicable.
 
 Cuando el Departamento ordene el cierre permanente de un establecimiento bajo las
 circunstancias antes descritas podrá, además, prohibir a la persona natural o jurídica la operación
-de cualquier otro tipo de establecimiento para el cuidado y atención de niños y niñas. En tales
-casos, la persona natural o jurídica que recibe del Departamento la orden de cierre permanente de
-sus operaciones estará imposibilitada de continuar con la prestación de sus servicios mediante el
-licenciamiento a través cualquier otro ente gubernamental.
+de cualquier otro tipo de establecimiento para el cuidado y atención de los menores elegibles. En
+tales casos, la persona natural o jurídica que recibe del Departamento la orden de cierre permanente
+de sus operaciones estará imposibilitada de continuar con la prestación de sus servicios mediante
+el licenciamiento a través cualquier otro ente gubernamental.
 
 Cuando se determine el cierre de un establecimiento, ya sea de forma voluntaria, o porque se
 haya cancelado la licencia, o como resultado de una investigación realizada se haya determinado
@@ -1192,31 +1790,35 @@ de ser necesario.
 Si el cierre ocurriere por situaciones relacionadas a maltrato, maltrato institucional,
 negligencia, negligencia institucional, fraude, falsificación de documentos u otros delitos, la
 persona natural o jurídica tenedora de la licencia estará inhabilitada para:
+
 (a) presentar otra solicitud de licenciamiento;
 (b) pertenecer a juntas directivas;
-(c) ser empleado(a) o prestar servicios remunerados o voluntarios en ningún establecimiento,
-según se defina en esta Ley; y
-(d) residir o pernoctar en la misma estructura en donde opere el establecimiento, aun cuando el
-local sea de su propiedad o esté administrado por una persona con la que tenga lazos de
-consanguinidad o afinidad.
+(c) ser empleado(a) o prestar servicios remunerados o voluntarios en ningún
+
+establecimiento, según se defina en esta Ley; y
+(d) residir o pernoctar en la misma estructura en donde opere el establecimiento, aun
+
+cuando el local sea de su propiedad o esté administrado por una persona con la que
+tenga lazos de consanguinidad o afinidad.
+
+[Enmiendas: Ley 206-2024]
 
 SUBCAPÍTULO D — RECURSO DE APELACIÓN
 
 Artículo 2.20. — Derecho de Apelación (8 L.P.R.A. § 1432s)
 
 Todo solicitante o tenedor de una licencia para operar un establecimiento para el cuidado,
-desarrollo y aprendizaje de niños y niñas tendrá derecho a apelar ante la Junta Adjudicativa del
-Departamento de la Familia, la decisión del Departamento de denegar la solicitud, suspender o
-cancelar la licencia, según lo disponga en la reglamentación correspondiente.
+desarrollo y aprendizaje de los menores elegibles tendrá derecho a apelar ante la Junta Adjudicativa
+del Departamento, la decisión del Departamento de denegar la solicitud, suspender o cancelar la
+licencia, según lo disponga en la reglamentación correspondiente.
 
 Las personas afectadas por la determinación del Departamento contarán con un término de
-quince (15) días calendario para su apelación, a partir de la fecha de notificación, de conformidad
+treinta (30) días calendario para su apelación, a partir de la fecha de notificación, de conformidad
+con la Ley 38-2017, según enmendada y la reglamentación aplicable. El proceso administrativo
+no tendrá el efecto de detener o modificar la decisión tomada por el Departamento ni los procesos
+que ello conlleve.
 
-con la Ley Núm. 170 de 12 de agosto de 1988, según enmendada, mejor conocida como la “Ley
-de Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017, “Ley de
-Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”], y la reglamentación aplicable. El
-proceso administrativo no tendrá el efecto de detener o modificar la decisión tomada por el
-Departamento ni los procesos que ello conlleve.
+[Enmiendas: Ley 206-2024]
 
 Artículo 2.21. — Recurso de Injunction (8 L.P.R.A. § 1432t)
 
@@ -1226,143 +1828,200 @@ suspendido o cancelado, podrá interponer a través del Secretario de Justicia u
 Injunction ante el Tribunal de Primera Instancia para impedir que dicho establecimiento continúe
 operando.
 
-SUBCAPÍTULO E — SERVICIOS A NIÑOS Y NIÑAS CON NECESIDADES
-ESPECIALES
+SUBCAPÍTULO E — SERVICIOS A LOS MENORES ELEGIBLES CON
+NECESIDADES ESPECIALES
 
 Artículo 2.22. — Requisitos para el Licenciamiento de Establecimientos que Ofrezcan
-Servicios a Niños y Niños con Necesidades Especiales. (8 L.P.R.A. § 1432u)
+Servicios a Menores Elegibles con Necesidades Especiales. (8 L.P.R.A. § 1432u)
 
-A todo establecimiento para el cuido, desarrollo y aprendizaje que considere ofrecer servicios
-a niños y niñas con necesidades especiales, además de los requisitos de licenciamiento
-mencionados en este Capítulo, deberá cumplir con las disposiciones de la legislación federal P.L.
-93-112 y P.L. 101-336, respectivamente conocida como Rehabilitation Act of 1973 y la Americans
-with Disabilities Act (ADA).
+Los establecimientos para el cuido, desarrollo y aprendizaje que ofrezcan como parte de sus
+servicios programas dirigidos a los menores elegibles con necesidades especiales exclusivamente,
+además de los requisitos de licenciamiento mencionados en este Capítulo, deberá cumplir con las
+disposiciones de la legislación federal P.L 93-112 y P.L. 101-336, respectivamente conocida como
+Rehabilitation Act of 1973 y la Americans with Disabilities Act (ADA).
 
-Artículo 2.23. — Plan para el cernimiento del desarrollo de los niños y niñas (8 L.P.R.A. §
-1432v)
+[Enmiendas: Ley 206-2024]
+
+Artículo 2.23. — Plan para la evaluación del desarrollo de los menores elegibles. (8 L.P.R.A.
+§ 1432v)
 
 A los fines de identificar lo antes posible los problemas de aprendizaje, las particularidades en
-el desarrollo o necesidades especiales de los niños y niñas, los establecimientos desarrollarán un
-plan para el cernimiento del desarrollo de todos los menores a los que prestan servicios. En el plan
-para el cernimiento se llevarán a cabo los procesos pertinentes para identificar aquellos menores
-que requieran los referidos que sean necesarios para una evaluación más abarcadora y formal; y
-apoyar las decisiones de los padres, madres o encargados(as) sobre el desarrollo y aprendizaje del
-niño o niña concernido.
+el desarrollo o necesidades especiales de los menores elegibles los establecimientos desarrollarán
+un plan para el cernimiento la evaluación del desarrollo de todas los menores elegibles a los que
+prestan servicios. En el plan se llevarán a cabo los procesos pertinentes para identificar aquellos
+menores elegibles que requieran los referidos que sean necesarios para un análisis más abarcador
+y formal; y apoyar las decisiones de los padres, madres o personas encargadas sobre el desarrollo
+y aprendizaje del menor elegible.
 
 A esos fines, cada establecimiento cumplimentará u orientará a los padres, madres y/o
 encargados para que con sus respectivos pediatras les suministren a los menores las pruebas de
 cernimiento por edad y desarrollo, según establecidas en las “Guías de Servicios Pediátricos
 Preventivos del Departamento de Salud”.
 
+[Enmiendas: Ley 206-2024]
+
 CAPÍTULO III — DISPOSICIONES ESPECÍFICAS PARA EL LICENCIAMIENTO DE LOS
-CENTROS DE CUIDADO, DESARROLLO Y APRENDIZAJE DE NIÑOS Y NIÑAS
+CENTROS DE CUIDADO, DESARROLLO Y APRENDIZAJE DE MENORES ELEGIBLES
 
 SUBCAPÍTULO A — REQUISITOS PARA EL LICENCIAMIENTO
 
 Artículo 3.01. — Requisitos mínimos para el licenciamiento de los Centros (8 L.P.R.A. § 1433)
 
 Toda persona natural o jurídica que interese operar u opere un Centro de Cuidado, Desarrollo
-y Aprendizaje para niños y niñas, según definido en esta Ley, deberá cumplir con las disposiciones
-generales establecidas en el Capítulo II de esta Ley y, además, vendrá obligado a cumplir con las
-disposiciones específicas establecidas en este Capítulo para esta modalidad de establecimiento.
+y Aprendizaje para Menores Elegibles, según definido en esta Ley, deberá cumplir con las
+disposiciones generales establecidas en el Capítulo II de esta Ley y, además, vendrá obligado a
+cumplir con las disposiciones específicas establecidas en este Capítulo para esta modalidad de
+establecimiento.
 
 A esos fines, mediante la reglamentación correspondiente, el Departamento promulgará los
 requisitos necesarios para asegurar el cumplimiento de este tipo de servicio con las disposiciones
-de esta Ley. Disponiéndose que en la reglamentación se establecerán los requisitos mínimos
-relacionados, pero sin limitarse, a lo siguiente:
+de este Capítulo. En la reglamentación se establecerán los requisitos mínimos relacionados, pero
+sin limitarse, a lo siguiente:
+
 (a) Recursos económicos disponibles para sostener el servicio adecuadamente;
-(b) Planta física: permisos requeridos por las agencias concernientes relacionados al local, espacio,
-energía eléctrica, agua potable, ventilación, iluminación, mobiliario y equipo, área para el consumo
-de alimentos, áreas recreativas, condiciones sanitarias, medidas de seguridad, planes de
-emergencia y cualquier otro requisito aplicable como medida de protección para promover la
-protección, salud, seguridad y el bienestar de los niños y/o niñas en el establecimiento;
-(c) Requisitos de Personal: Tipo de personal básico, educación formal, conocimiento y habilidades
-de acuerdo a la tipología de cuidado, edad y nivel de desarrollo de los niños y niñas y las tareas
-que le corresponde desempeñar; certificaciones (salud, negativa de antecedentes penales, SCHIDe,
-curso de Resucitación Cardiopulmonar (RCP), curso de Primeros Auxilios, capacitación
-profesional, otros); autorizaciones; referencias; tamaño de los grupos y cantidad de empleados en
-proporción a la cantidad, edades y necesidades de los niños y niñas los que se le va a ofrecer el
-servicio;
-(d) Requisitos de estructura y personal adicional para aquellos establecimientos que atienden niños
-y niñas con condiciones que requieran servicios especializados de forma continua y permanente;
-(e) Medidas de seguridad y plan operacional de emergencias, desastres naturales y de cualquier
-otra amenaza a la salud o seguridad de los niños y niñas en el establecimiento, certificado por la
-Agencia Estatal para el Manejo de Emergencias que, deberá incluir, sin limitarse a:
+(b) Planta física: permisos requeridos por las agencias concernientes relacionados al local,
+
+espacio, energía eléctrica, agua potable, ventilación, iluminación, mobiliario y equipo,
+área para el consumo de alimentos, áreas recreativas, condiciones sanitarias, medidas
+de seguridad, planes de emergencia y cualquier otro requisito aplicable como medida
+de protección para promover la protección, salud, seguridad y el bienestar de los
+menores elegibles en el establecimiento.
+(c) Requisitos de personal: Tipo de personal básico, educación formal, conocimiento y
+habilidades de acuerdo a la tipología de cuidado, edad y nivel de desarrollo de los
+menores elegibles y las tareas que le corresponde desempeñar; certificaciones (salud,
+negativa de antecedentes penales, SCHIDe, curso de Resucitación Cardiopulmonar
+(RCP), curso de Primeros Auxilios, capacitación profesional, otros); autorizaciones;
+referencias; tamaño de los grupos y cantidad de empleados en proporción a la cantidad,
+edades y necesidades de los menores elegibles a los que se le va a ofrecer el servicio.
+(d) Requisitos de estructura y personal adicional para aquellos establecimientos que
+atienden menores elegibles con condiciones que requieran servicios especializados de
+forma continua y permanente;
+(e) Establecer y promover mecanismos para el desarrollo cabal de los menores elegibles
+con las atenciones y cuidados correspondientes, esto incluye, mas no se limita a terapias
+o cualesquiera otros servicios relacionados disponibles. Asimismo, será compulsorio
+en menores elegibles de tres (3) años el referirlas al Departamento de Salud ante
+cualquier retraso o modalidad de este que se le identifique. Cuando el retraso se
+identifique en menores elegibles mayores de la edad de tres (3) años, será compulsorio
+el realizar un referido al Departamento de Educación.
+(f) Medidas de seguridad y plan operacional de emergencias, desastres naturales y de
+cualquier otra amenaza a la salud o seguridad de los menores elegibles en el
+
+establecimiento, certificado por la Agencia Estatal para el Manejo de Emergencias que,
+deberá incluir, sin limitarse a:
 
 (1) un área designada de relocalización y desalojo;
 (2) procedimientos para notificar a los padres o guardianes de la relocalización;
-(3) procedimientos para atender necesidades individuales de los niños, incluyendo a los que
-tengan necesidades especiales;
-(4) instrucciones para el personal manejar estas situaciones y para la coordinación con las
-agencias pertinentes en el caso de una emergencia; y
-(5) medidas encaminadas a requerir ejercicios mensuales de simulacros que provean planes de
-desalojo y contingencia para enfrentar situaciones de emergencia y desastres naturales.
-(f) Botiquín o materiales básicos para primeros auxilios con productos no expirados;
+(3) procedimientos para atender necesidades individuales de los menores elegibles,
 
-(g) Servicios de salud preventivos, médicos, de enfermería, terapéuticos y de otros especialistas
-dentro y fuera del establecimiento, según aplique a modalidad del servicio.
-(h) Equipo y materiales para llevar a cabo las actividades programáticas según el currículo
-seleccionado conforme a la cantidad, edades y diversidad funcional de los niños y niñas a ser
-servidos;
-(i) Servicios de alimentación y nutrición, transportación y otros servicios esenciales para los niños
-y niñas;
-(j) Servicios recreativos, sociales, educativos, deportivos, artísticos, culturales, valores y otros para
-el entretenimiento, esparcimiento y socialización;
-(k) Requisitos de Administración: evidencia de cumplimiento con la legislación y reglamentación
-laboral estatal y federal; registros, informes, expedientes, protocolos, manuales, libros de
-contabilidad, y además, documentación necesaria para garantizar el buen funcionamiento del
-servicio; y
-(l) Preparación de protocolos para la administración y prevención de enfermedades; administración
-segura de los medicamentos; manipulación segura de la leche materna; y procedimientos a seguir
-en casos de sospecha de abuso, negligencia y/o explotación de los niños y niñas, de acuerdo a la
-Ley 246-2011, conocida como la “Ley para la Seguridad, Bienestar y Protección de Menores”; y
-todas aquellas leyes aplicables.
+incluyendo a los que tengan necesidades especiales;
+(4) instrucciones para el personal manejar estas situaciones y para la coordinación
+
+con las agencias pertinentes en el caso de una emergencia; y
+(5) medidas encaminadas a requerir ejercicios mensuales de simulacros que
+
+provean planes de desalojo y contingencia para enfrentar situaciones de
+emergencia y desastres naturales.
+(g) Botiquín o materiales básicos para primeros auxilios con productos no expirados;
+(h) Servicios de salud preventivos, médicos, de enfermería, terapéuticos y de otros
+especialistas dentro y fuera del establecimiento, según aplique a modalidad del servicio.
+(i) Equipo y materiales para llevar a cabo las actividades programáticas según el currículo
+seleccionado conforme a la cantidad, edades y diversidad funcional de los menores
+elegibles a ser servidos;
+(j) Servicios de alimentación y nutrición, transportación y otros servicios esenciales para
+los menores elegibles, si aplica.
+(k) Servicios recreativos, sociales, educativos, deportivos, artísticos, culturales, valores y
+otros para el entretenimiento, esparcimiento y socialización;
+(l) Establecer un protocolo de comunicación preventiva con el padre, madre o guardián
+del menor elegible bajo cuidado del Centro de Cuidado, Desarrollo y Aprendizaje para
+Menores Elegibles cuando esta no haya llegado a la institución luego de transcurridos
+treinta (30) minutos de la hora de entrada. El protocolo debe incluir, sin limitarse a,
+mecanismos tecnológicos, tales como llamadas a teléfonos celulares, mensajes de texto
+y correo electrónico, entre otros. Además, deberá establecer un procedimiento estándar
+de comunicación preventiva a utilizarse entre el centro y el padre, madre o guardián del
+menor elegible, que incluya un listado de no menos de tres (3) personas, en orden de
+prioridad, con quien el centro deberá establecer comunicación en caso de que este no
+haya llegado a la institución a la hora previamente establecida por reglamento o
+notificación expresa.
+Para cumplir con los propósitos de esta disposición, en todo Centro de Cuidado,
+Desarrollo y Aprendizaje, incluyendo campamentos de verano, se deberá, al momento
+que el padre, madre o guardián matricule su infante o menor elegible en el Centro,
+proveer una hoja de Compromiso de Entrega del Menor Elegible al padre, madre o
+encargado a los fines que indiquen a qué hora ellos estarán llevándolo al Centro de
+Cuidado o Campamento.
+(m)Requisitos de Administración: evidencia de cumplimiento con la legislación y
+reglamentación laboral estatal y federal; registros, informes, expedientes, protocolos,
+manuales, libros de contabilidad, y además, documentación necesaria para garantizar
+el buen funcionamiento del servicio; y
+(n) Preparación de protocolos para la administración y prevención de enfermedades;
+administración segura de los medicamentos; manipulación segura de la leche materna;
+
+y procedimientos a seguir en casos de sospecha de abuso, negligencia o explotación de
+los menores elegibles de acuerdo con la Ley 57-2023, según enmendada y todas
+aquellas leyes aplicables.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 3.02. — Personal Básico (8 L.P.R.A. § 1433a)
 
 Todo centro dedicado al cuidado, desarrollo y aprendizaje contará con un personal básico
-conforme al tipo de servicio que provea y a la cantidad y edades de los niños y niñas atendidos,
-según se disponga en la reglamentación aplicable, siguiendo las mejores prácticas de las agencias
-acreditadoras.
+conforme al tipo de servicio que provea y a la cantidad y edades de los menores elegibles atendidos,
+siguiendo las mejores prácticas, según se disponga en la reglamentación aplicable del
+Departamento.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 3.03. — Requisitos de Preparación Académica (8 L.P.R.A. § 1433b)
 
-Al momento de la otorgación de la licencia, el Centro deberá evidenciar que las personas que
-brindan servicio directo a los niños y niñas cumplen con los siguientes requisitos mínimos de
-preparación académica:
-(a) los(as) maestros(as) deben poseer un bachillerato en educación, complementado con el CDA
-vigente y pertinente al nivel de desarrollo servido o tener la Certificación de Maestro vigente en el
-área preescolar expedida por el Departamento de Educación. Se exime del requisito del CDA a
-los (as) maestros(as) que posean una concentración en educación temprana o preescolar que
-incluya infantes y maternales;
-(b) los asistentes de maestro(a) deben poseer como mínimo el cuarto año de escuela superior
-complementado con el CDA vigente y pertinente al nivel de desarrollo servido;
-(c) El (la) Director(a) debe tener un grado de bachillerato complementado con los cursos mínimos
-requeridos para la especialidad en educación en niñez temprana; con el CDA vigente y pertinente
-al nivel de desarrollo servido.
+(a) Las personas educuidadores deben cumplir con la debida certificación de capacitación
+requerida del Curso de Desarrollo de la Niñez, según el tipo de servicio de cuidado o enseñanza
+que realicen y pertinente al nivel de desarrollo servido, o tener la Certificación de Maestro
+vigente en el área de preescolar expedida por el Departamento de Educación.
+
+(b) El Director debe tener un grado de bachillerato completado, o por lo menos uno de los niveles
+de desarrollo servido en el centro. Se validarán como cursos requeridos, aquellos
+adiestramientos concernientes al desarrollo de la niñez temprana, tomados por esta a través del
+ofrecimiento de instituciones educativas, organizaciones y profesionales con certificaciones
+válidas. Estos deberán ser evidenciados a través de certificaciones, diploma o transcripción de
+crédito.
+
+(c) Toda persona con preparación profesional de maestro deberá haber completado el grado de
+bachillerato en Educación.
+En caso de personal de nuevo reclutamiento que al momento de la próxima renovación de
+
+licencia de la institución no cumpla con la preparación académica se le concederá un término
+adicional de dos (2) años a la fecha de la próxima renovación de la licencia, siempre y cuando
+presente evidencia de que se encuentra matriculado en algún programa que cumpla con los
+requisitos para obtener la certificación de capacitación conducentes a obtener un grado académico
+en educación de niñez temprana o preescolar, y cuyos requisitos de graduación o certificación de
+grado requieren un tiempo adicional.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 3.04. — Requisitos alternos para convalidar preparación del personal de servicio
 directo de los Centros (8 L.P.R.A. § 1433c)
 
-Como excepción a las disposiciones del Artículo 3.03 de esta Ley, se establece que las personas
-que al momento de la aprobación de este estatuto, se encuentre trabajando como maestros o
-asistentes de maestros en los centros y no cumplan con los requisitos de preparación académica
-establecidos en el Artículo, se concede un término de tres (3) años luego de la aprobación de esta
-Ley, para que:
-(a) complete el CDA correspondiente a la edad de los niños y niñas que atiende en el Centro; o
-(b) se encuentre matriculado para obtener los cursos mínimos requeridos en la especialidad en
-educación de niñez temprana y complete los mismos antes de la próxima renovación de la licencia
-del establecimiento.
+Como excepción a las disposiciones del Artículo 3.03 de esta Ley, se establece que en el caso
+el Director, podrá convalidarse la preparación académica, mediante el cumplimiento de los
+siguientes requisitos alternos:
+
+(a) Haya completado o se encuentre matriculado para obtener el Curso de Desarrollo de la
+Niñez.
+
+(b) En caso de no poseer bachillerato, se podrá validar la experiencia de cinco (5) o más
+años de trabajo en el cargo de director de un centro de cuidado y desarrollo licenciado
+por el Departamento.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 3.05. — Curso de Capacitación y Educación Continua (8 L.P.R.A. § 1433d)
 
 A la fecha de la renovación de la licencia, se requiere que el personal de servicio directo que
-labore en los Centros de Cuidado, Desarrollo y Aprendizaje de Niños y Niñas, presente la
-evidencia de haber completado la certificación o renovación del CDA vigente y pertinente al nivel
-servido, como evidencia de su capacitación y educación continua.
+labore en los Centros de Cuidado, Desarrollo y Aprendizaje de Menores Elegibles, presente la
+evidencia de haber completado la certificación o renovación del Curso de Desarrollo de la Niñez
+vigente y pertinente al nivel servido, como evidencia de su capacitación y educación continua.
 
-Se exime de este requisito a todo el personal colegiado, profesionales de la salud,
-trabajadores(as) sociales o personas con un certificado o grado en cuidado y desarrollo de la niñez
+Se exime de este requisito a todo el personal colegiado, profesionales de la salud, personas
+trabajadoras sociales o personas con un certificado o grado en cuidado y desarrollo de la niñez
 temprana, siempre y cuando presenten evidencia de la colegiación vigente y de haber tomado no
 menos de dos (2) cursos de educación continua en el área de cuidado y desarrollo de la niñez
 temprana, durante los últimos dos (2) años a la fecha del último curso tomado.
@@ -1370,119 +2029,134 @@ temprana, durante los últimos dos (2) años a la fecha del último curso tomado
 También se exime de este requisito al personal de servicio indirecto que hace trabajo de
 mantenimiento, mensajería, cocina, lavandería y conductor. A este personal particular, se le
 requerirá diez (10) horas contacto de los cursos de capacitación y educación continua dispuesto en
-el Capítulo VIII de esta Ley.
+el Capítulo VII de esta Ley.
 
-Se establece que tanto el curso de CDA como cualquier otro curso o seminario de educación
-continua a ofrecerse al personal de los Centros de Cuidado, Desarrollo y Aprendizaje, tiene que
-ser otorgado por entidades que estén debidamente autorizadas por el Departamento de la Familia
-para ofrecer dicho servicio. De manera que toda persona natural o jurídica, con o sin fines de
-lucro, que esté interesada en ser considerada y autorizada para ser proveedor de cursos o seminarios
-sobre prácticas apropiadas para la atención, cuidado, desarrollo y aprendizaje de los niños y niñas
-en edad temprana, deberá informar a la Oficina de Licenciamiento su ofrecimiento académico.
+Se establece como requisito para el ofrecimiento del Curso de Desarrollo de la Niñez, que la
+entidad educativa autorizada cumpla con lo siguiente:
 
-Para la autorización y certificación del Departamento de la Familia las personas naturales o
-jurídicas deberán cumplir con las siguientes regulaciones:
-(a) estar acreditadas por el Consejo de Educación de Puerto Rico y la Middle States Asocciation,
-en el caso de tratarse de entidades universitarias reconocidas en el país;
-(b) tener currículos, recursos o adiestradores debidamente especializados en las áreas de cuidado
-y desarrollo de los niños y niñas; y particularmente, poseer la certificación como CDA Especialista
-en Desarrollo Profesional provista por el Council for Professional Recognition (CPR) para poder
-ofrecer los cursos para la certificación o renovación del CDA.
-(c) estar registradas en el Departamento de Estado;
+(a) Estar registrada en el Departamento de Estado.
+(b) En el caso de tratarse de entidades universitarias reconocidas, estar en el Registro de
 
-(d) tener número de proveedor vigente; y
-(e) en el caso de entidades proveedoras que ofrezcan cursos o seminarios relacionados a aspectos
-de salud y nutrición, deberán estar autorizadas por la Oficina de Reglamentación y Certificación
-de los Profesionales de la Salud, adscrita al Departamento de Salud, o entidades o profesionales
-debidamente autorizadas por el gobierno federal.
+Licenciamiento de instituciones de Educación de Puerto Rico.
+(c) [Nota: Aparece en blanco en la Ley 206-2024 que enmendó este inciso]
+(d) Tener currículos, recursos o adiestramientos debidamente especializados en las áreas
 
-El Departamento de la Familia creará y mantendrá actualizado un Registro de las Instituciones
-autorizadas y certificadas por el Departamento para ofrecer el servicio de capacitación o
-seminarios de educación continua para los Centros de Cuidado, Desarrollo y Aprendizaje de los
-Niños y Niñas. Este Registro sólo incluirá a los proveedores que cumplan con los requisitos
-establecidos en esta Ley.
+de cuidado y desarrollo de los menores elegibles.
+(e) Estar afiliadas al Concilio Multisectorial del Gobernador para la Niñez Temprana.
+(f) Ser parte del Registro de Entidades Educativas
+La Junta Revisora para las Instituciones de Desarrollo Profesional y Educación Continua de la
+Niñez Temprana creará y mantendrá actualizado el Registro de Entidades Educativas para ofrecer
+el servicio de capacitación o Curso de Desarrollo de la Niñez para los centros de Cuidado,
+Desarrollo y Aprendizaje de Menores Elegibles. Este Registro solamente incluirá a los proveedores
+que cumplan con los requisitos establecidos en esta Ley.
 
-Toda persona natural o jurídica que ofrezca o interese ofrecer cursos o seminarios de CDA o
-de educación continua como evidencia de cumplimiento del personal con los requisitos de
-capacitación dispuesto en esta Ley, deberán radicar su solicitud de ofrecimiento académico ante el
-Departamento, con el pago de cuatrocientos dólares ($400.00), mediante comprobante de rentas
-internas. Los fondos recaudados bajo este concepto serán depositados en la cuenta especial a
-nombre del Departamento de la Familia, descrita en el Capítulo IX de esta Ley. Estos fondos serán
-utilizados por la Oficina de Licenciamiento en los asuntos relacionados con la otorgación y
-renovación de las licencias de los establecimientos de cuidado, desarrollo y aprendizaje de los
-niños y niñas.
+La autorización, evaluación, revisión y certificación de las Entidades Educativas en el Curso
+de Desarrollo de la Niñez para las personas naturales y jurídicas interesadas en proveer cursos para
+el cumplimiento con la capacitación requerida para el personal de apoyo y capacitación anual de
+directores, y educuidadores incluye el cumplir con los siguientes requisitos:
 
+(a) Tener número de proveedor vigente.
+(b) Presentar diseño curricular de los temas educativos que se pretendan brindar.
+(c) Presentar evidencia de preparación académica o certificación profesional que lo
+
+capaciten para el ofrecimiento de los cursos que ostentan ofrecer.
+(d) En el caso de entidades proveedoras que ofrezcan cursos o seminarios relacionados a
+
+aspectos de salud y nutrición, deberán estar autorizadas por la Oficina de
+Reglamentación y Certificación de los Profesionales de la Salud, adscrita al
+Departamento de Salud, o entidades o profesionales debidamente autorizadas por el
+gobierno federal.
+La revisión y evaluación de entidades educativas en Competencias de Desarrollo y Cuidado de
+Menores Elegibles creará y mantendrá actualizado el Registro de Entidades Educativas autorizadas
+y certificadas para ofrecer el servicio de capacitación o seminarios de educación continua para los
+Centros de Cuidado, Desarrollo y Aprendizaje de Menores Elegibles. Este Registro solo incluirá a
+los proveedores que cumplan con los requisitos establecidos en esta Ley.
 Se establece el término de tres (3) años, a partir de la aprobación de esta Ley, para que el
-Departamento de la Familia requiera al dueño(a), administrador(a), director(a), encargado(a),
-operador(a) del Centro de Cuidado, Desarrollo y Aprendizaje, la evidencia de que el personal
-regular o parcial ha obtenido el CDA o la renovación de esta certificación, provista por el Council
-for Professional Recognition (CPR).
+Departamento requiera a la persona dueña, administradora, directora, encargada o propietaria del
+Centro de Cuidado, Desarrollo y Aprendizaje, la evidencia de que el personal regular o parcial ha
+obtenido el Curso de Desarrollo de la Niñez o la debida certificación de renovación del curso.”
+El Departamento de la Familia y la Administración para el Cuidado y Desarrollo Integral de la
+Niñez, a partir de la aprobación de esta Ley, tendrán un término improrrogable de doce (12) meses
+para asegurar que la Junta Revisora para las Instituciones de Desarrollo Profesional y Educación
+de la Niñez Temprana cree y mantenga actualizado el Registro de Entidades Educativas
+autorizadas y certificadas para ofrecer el servicio de capacitación o seminarios de educación
+continua para los Centros de Cuidado, Desarrollo y Aprendizaje de Menores Elegibles y que las
+entidades participantes del Registro cumplan con las disposiciones o requisitos establecidos en
+esta Ley.
+El Registro deberá estar listo en el término de doce (12) meses dispuestos en este Artículo y
+estará disponible en formato digital o impreso para beneficio de todos los Centro de Cuidado,
+Desarrollo y Aprendizaje de Menores Elegibles y el público en general.
+No se podrá penalizar a ningún establecimiento o centro de cuidado, desarrollo y aprendizaje
+de menores elegibles o a persona que ejerza funciones de servicio directo en un centro, si ante la
+falta del Registro de Entidades Educativas, estos no pueden cumplir o tener acceso a las entidades
+que cumplan debidamente con las disposiciones de esta Ley para poder recibir los servicios de
+capacitación o Curso de Desarrollo de la Niñez.
 
-Artículo 3.06. — Proporción de niño(a) a adulto y tamaño de grupo (8 L.P.R.A. § 1433e)
+[Enmiendas: Ley 206-2024]
 
-La proporción de niños y niñas por adulto en los centros de cuidado, desarrollo y aprendizaje
-variará conforme a la etapa de desarrollo en la que se encuentren los menores y el tipo de servicio
-de cuidado que reciban. A esos fines, la proporción de los infantes, maternales o preescolares por
-adulto responsable de su cuidado será determinada mediante reglamentación por la Oficina de
-Licenciamiento del Departamento. En el caso de infantes y maternales se aplicará el criterio de las
-mejores prácticas validado por la investigación y asociaciones profesionales de atención a la niñez
-temprana.
+Artículo 3.06. — Proporción de menor elegible por adulto y tamaño de grupo (8 L.P.R.A. §
+1433e)
+
+La proporción de los menores elegibles por adulto en los centros de cuidado, desarrollo y
+aprendizaje variará conforme a la etapa de desarrollo en la que se encuentren los menores elegibles
+y el tipo de servicio de cuidado que reciban. A esos fines, la proporción de los infantes, maternales
+o preescolares por adulto responsable de su cuidado será determinada mediante reglamentación
+por la Oficina de Licenciamiento del Departamento. En el caso de infantes y maternales se aplicará
+el criterio de las mejores prácticas validado por la investigación y asociaciones profesionales de
+atención a la niñez temprana.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 3.07. —Currículo o programa de actividades para el desarrollo y aprendizaje (8
 L.P.R.A. § 1433f)
 
-(a) Toda entidad que solicite la licencia que expide el Departamento de la Familia para establecer
-y operar un centro de cuidado, desarrollo y aprendizaje deberá implantar el currículo o programa
-de actividades de su preferencia, para el desarrollo y aprendizaje integral en infantes,
-andarines/trotones y maternales, esto es, para niños y niñas desde el nacimiento a tres (3) años de
-edad; y para niños y niñas en etapa preescolar, esto es, aquellos entre tres (3) a cuatro (4) años con
-once (11) meses de edad.
+Toda entidad que solicite la licencia que expide el Departamento para establecer y operar un
+centro de cuidado, desarrollo y aprendizaje deberá implantar el currículo o programa de
+actividades de su preferencia, para el desarrollo y aprendizaje integral en maternales, infantes y
+preescolares, según se define en esta Ley.
 
-(b) El Departamento de la Familia le entregará al solicitante una lista de los currículos reconocidos
-por el Consejo Multisectorial para la Niñez en Edad Temprana y/o por la ACUDEN. Ello, como
-parte del proceso de orientación, al que se somete el solicitante de la licencia para operar un centro
-de cuidado, desarrollo y aprendizaje.
-
-En aquellos casos en que el Centro interese desarrollar o implantar un currículo o programa de
-actividades innovador adecuado a las necesidades particulares en infantes y maternales cónsono
-con su filosofía educativa, el Centro deberá presentar el currículo de su preferencia debidamente
-certificado por un experto en currículos especializado en el nivel o niveles y programa en que se
-ha de operar. Este experto tiene que evidenciar su preparación académica mediante un certificado
-o diploma emitido por una institución educativa acreditada en Puerto Rico.
-(c) El Departamento se asegurará, mediante la reglamentación correspondiente, de que en las
-estrategias de enseñanza y aprendizaje que se implementen en los centros se utilicen planes
-educativos y de estimulación del desarrollo que respondan a las prácticas apropiadas a cada etapa
-de desarrollo, según establecidas por la National Association for the Education of Young Children
-(NAEYC) y el Council for Exceptional Children y otras organizaciones reconocidas en el campo
-de la niñez temprana. Esto para que se respeten las particularidades de la infancia; y, que las
-experiencias provistas sean adecuadas y vinculadas directamente a ofrecer y apoyar el desarrollo
-de cada niño(a).
+(a) El Departamento se asegurará, mediante la reglamentación correspondiente, de que en
+las estrategias de enseñanza y aprendizaje que se implementen en los centros se utilicen
+planes educativos y de estimulación del desarrollo que respondan a las prácticas
+apropiadas a cada etapa de desarrollo, según establecidas por la “National Association
+for the Education of Young Children” (NAEYC) y el “Council for Exceptional
+Children” y otras organizaciones reconocidas en el campo de la niñez temprana. Esto
+para que se respeten las particularidades de la infancia; y, que las experiencias provistas
+sean adecuadas y vinculadas directamente a ofrecer y apoyar el desarrollo de cada
+menor.
 
 A esos fines, todos los centros utilizarán como referencia los “Estándares de Contenido y
 Expectativas de Grado” establecidos por el Departamento de Educación de Puerto Rico para los
-Programas de Desarrollo y Aprendizaje Temprano, que atienden los niños y niñas entre las edades
-desde el nacimiento hasta los cuatro (4) años y once (11) meses de edad.
+Programas de Desarrollo y Aprendizaje Temprano, que atienden los menores elegibles entre las
+edades desde el nacimiento hasta los cuatro (4) años y once (11) meses.
 
-SUBCAPÍTULO B — SERVICIOS DIRECTOS A LOS NIÑOS, NIÑAS Y FAMILIAS
+[Enmiendas: Ley 206-2024]
 
-Artículo 3.08. —Plan para la evaluación sistemática del desarrollo y aprendizaje de los niños
-y niñas (8 L.P.R.A. § 1433g)
+SUBCAPÍTULO B — SERVICIOS DIRECTOS A LOS MENORES ELEGIBLES Y
+FAMILIAS
+
+Artículo 3.08. —Plan para la evaluación sistemática del desarrollo y aprendizaje de los
+menores elegibles(8 L.P.R.A. § 1433g)
 
 Los centros desarrollarán un plan que incluya la evaluación sistemática del desarrollo y
-aprendizaje de los niños y niñas, con el propósito de documentar, analizar e interpretar la evidencia
-recopilada sobre su estado de salud y progreso en el proceso de desarrollo y de aprendizaje para
-llevar a cabo los ajustes y adaptaciones necesarias para la planificación de las experiencias
-dirigidas a su desarrollo y aprendizaje integral.
-(a) El plan asegurará la participación de los padres, madres y/o encargados en todas las etapas del
-proceso. La metodología y el contenido del plan de evaluación se establecerá mediante
-reglamentación.
+aprendizaje de los menores elegibles con el propósito de documentar, analizar e interpretar la
+evidencia recopilada sobre su estado de salud y progreso en el proceso de desarrollo y de
+aprendizaje para llevar a cabo los ajustes y adaptaciones necesarias para la planificación de las
+experiencias dirigidas a su desarrollo y aprendizaje integral.
+
+(a) El plan asegurará la participación de los padres, madres y/o encargados en todas las
+etapas del proceso. La metodología y el contenido del plan de evaluación se establecerá
+mediante reglamentación.
+
 (b) La información recopilada durante el proceso de evaluación se mantendrá de manera
-confidencial y no será compartida, salvo autorización escrita de los padres, madres y/o encargados,
-orden judicial o subpoena. Esta excepción no será aplicable a la Oficina de Licenciamiento, al
-Departamento de Salud o alguna agencia estatal o federal con capacidad fiscalizadora hacia el
-centro. A tales propósitos y a fin de salvaguardar la expectativa de confidencialidad corresponde
-al Departamento establecer mediante reglamentación el uso y manejo de la información
-confidencial.
+confidencial y no será compartida, salvo autorización escrita de los padres, madres y/o
+encargados, orden judicial o subpoena. Esta excepción no será aplicable a la Oficina
+de Licenciamiento, al Departamento de Salud o alguna agencia estatal o federal con
+capacidad fiscalizadora hacia el centro. A tales propósitos y a fin de salvaguardar la
+expectativa de confidencialidad corresponde al Departamento establecer mediante
+reglamentación el uso y manejo de la información confidencial.
+
+[Enmiendas: Ley 206-2024]
 
 SUBCAPÍTULO C — MEDICIÓN DE CALIDAD
 
@@ -1494,23 +2168,30 @@ aprendizaje establecidos en la jurisdicción del Estado Libre Asociado de Puerto
 
 A los fines de promover y elevar, de forma progresiva y gradual, la calidad de los servicios, el
 sistema dispuesto en esta Ley deberá contener lo siguiente:
-(a) los requisitos de legislación y reglamentación vigente en la jurisdicción del Estado Libre
-Asociado de Puerto Rico y, los criterios de prácticas apropiadas a las etapas de desarrollo para un
-servicio de alta calidad según establecido por la National Association for the Education of Young
-Children (NAYEC) y el Council for Exceptional Children;
-(b) un instrumento de autoevaluación que permita clasificar los centros de cuidado, desarrollo y
-aprendizaje de acuerdo con el nivel de calidad en los servicios que presta;
+
+(a) los requisitos de legislación y reglamentación vigente en la jurisdicción del Estado
+Libre Asociado de Puerto Rico y, los criterios de prácticas apropiadas a las etapas de
+desarrollo para un servicio de alta calidad según establecido por la National Association
+for the Education of Young Children (NAYEC) y el Council for Exceptional Children;
+
+(b) un instrumento de autoevaluación que permita clasificar los centros de cuidado,
+desarrollo y aprendizaje de acuerdo con el nivel de calidad en los servicios que presta;
+
 (c) un sistema de monitoreo y seguimiento que incluya la validación de:
 
-1) las visitas del Departamento o la entidad que éste designe para orientar y guiar a los
-empleados; y
-2) los procesos de autoevaluación y colaboración en la creación de un plan de desarrollo y
-mejora de la calidad de los servicios del Centro.
-(d) un sistema que apoye al personal del Centro, y que consista de incentivos dirigidos a fortalecer
-y motivar a los Centros para continuar mejorando la calidad de los servicios que prestan durante
-la primera infancia.
-Este sistema será desarrollado e implantado por el Departamento de la Familia en colaboración
-con el Centro de Investigaciones Educativas de la Universidad de Puerto Rico.
+1) las visitas del Departamento o la entidad que éste designe para orientar y guiar
+a los empleados; y
+
+2) los procesos de autoevaluación y colaboración en la creación de un plan de
+desarrollo y mejora de la calidad de los servicios del Centro.
+
+(d) un sistema que apoye al personal del Centro, y que consista de incentivos dirigidos a
+fortalecer y motivar a los Centros para continuar mejorando la calidad de los servicios que
+prestan durante la primera infancia.
+
+Este sistema será desarrollado e implantado por el Departamento de la Familia en
+colaboración con el Centro de Investigaciones Educativas de la Universidad de Puerto
+Rico.
 El Departamento de la Familia asignará a la Oficina de Licenciamiento un especialista en
 educación en niñez temprana quien, entre otras funciones asignadas, deberá asesorar y colaborar
 con los oficiales de licenciamiento en la implantación de este sistema de medición de calidad.
@@ -1522,53 +2203,63 @@ L.P.R.A. § 1433i)
 
 El Departamento preparará y mantendrá actualizado un registro de los centros a los que le ha
 expedido la licencia para operar, y en el cual se hará constar la siguiente información:
+
 (a) nombre del establecimiento;
 (b) nombre completo de la persona natural o jurídica que lo opera;
 (c) número de teléfono y correo electrónico;
 (d) lugar de ubicación;
 (e) instalaciones físicas y servicios que ofrece a su matrícula;
-(f) número máximo de matrícula que puede admitir;
-(g) status de la licencia del operador o proveedor de servicios, incluyendo información relativa a
-cualquier querella, queja o denuncia, una vez adjudicada en sus méritos, que se genere contra un
+(f) estatus de la licencia de la persona dueña, propietaria o proveedora de servicios,
 
-centro de cuidado de niños(as) ante el Departamento de la Familia y la determinación final y firme
-sobre cada caso, según lo establecido en la Ley Núm. 170 de 12 de agosto de 1988, según
-enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme” [Nota: Derogada y
-sustituida por la Ley 38-2017, “Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”]. El
-registro de esta acción oficial se mantendrá vigente por un período de cinco (5) años, al cabo del
-cual el Departamento de la Familia eliminará esta acción del registro accesible en la web y
-notificará al establecimiento.
-(h) cualesquiera otros datos que el(la) Secretario(a) de la Familia estime necesarios y convenientes
-para orientar al público que ha de hacer uso de estos servicios.
+incluyendo información relativa a cualquier querella, queja o denuncia, una vez
+adjudicada en sus méritos, que se genere contra un centro de cuidado de la niñez ante
+el Departamento, y la determinación final y firme sobre cada caso, según lo establecido
+en la Ley 38-2017, según enmendada. El registro de esta acción oficial se mantendrá
+vigente por un período de cinco (5) años, al cabo del cual el Departamento eliminará
+esta acción del registro accesible en la página electrónica o de Internet y notificará al
+establecimiento.
+(g) cualesquiera otros datos que el(la) Secretario(a) de la Familia estime necesarios y
+convenientes para orientar al público que ha de hacer uso de estos servicios.
+
+[Enmiendas: Ley 206-2024]
 
 CAPITULO IV — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE CUIDADO
 
 Artículo 4.01. — Requisitos mínimos para la operación de un Hogar de Cuidado (8 L.P.R.A.
 § 1434)
 
-Toda persona que interese operar u opere un Hogar de Cuidado de niños y/o niñas, deberá
-cumplir con las disposiciones generales establecidas en el Capítulo II de esta Ley y, además,
-vendrá obligado a cumplir con las disposiciones específicas que mediante reglamentación
-establezca el Departamento de la Familia, para esta modalidad de establecimiento.
+Toda persona que interese operar u opere un Hogar de Cuidado de menores elegibles deberá
+cumplir con las disposiciones generales establecidas en el Capítulo II de esta Ley, y vendrá
+obligado a cumplir con las disposiciones específicas que mediante reglamentación establezca el
+Departamento para esta modalidad de establecimiento.
 
 La reglamentación establecerá los requisitos mínimos relacionados a este servicio, pero sin
 limitarse, a lo siguiente:
-(a) estudio social que evidencie la capacidad del solicitante o tenedor de la licencia para ejercer
-dicho rol y considere aspectos relativos al funcionamiento individual de cada miembro de la
-familia, así como aquellos de relación interfamiliar;
-(b) documento que evidencie la aceptación de todo el grupo familiar para la prestación del servicio
-en el hogar;
-(c) certificados negativos de antecedentes penales de todos los miembros del hogar mayores de
-dieciocho (18) años, cada seis (6) meses;
+
+(a) estudio social que evidencie la capacidad del solicitante o tenedor de la licencia para
+ejercer dicho rol y considere aspectos relativos al funcionamiento individual de cada
+integrante de la familia, así como aquellos de relación interfamiliar;
+
+(b) documento que evidencie la aceptación de todo el grupo familiar para la prestación del
+servicio en el hogar;
+
+(c) certificados negativos de antecedentes penales de todos los integrantes del hogar
+mayores de 18 años, renovable cada seis (6) meses.
+
 (d) certificado de salud anual de todos los miembros del hogar;
-(e) documento que evidencie la capacidad económica del hogar para llenar las necesidades básicas
-de la familia;
-(f) vivienda con facilidades físicas adecuadas y alrededores en condiciones higiénicas que ofrezcan
-seguridad adecuada que garantice el bienestar del niño o niña;
-(g) curso de primeros auxilios; excepto aquellos profesionales de la salud que evidencien su
-preparación y conocimiento en este curso;
+(e) documento que evidencie la capacidad económica del hogar para llenar las necesidades
+
+básicas de la familia;
+(f) vivienda con facilidades físicas adecuadas y alrededores en condiciones higiénicas que
+
+ofrezcan seguridad adecuada que garantice el bienestar del niño o niña;
+(g) curso de primeros auxilios; excepto aquellos profesionales de la salud que evidencien
+
+su preparación y conocimiento en este curso;
 (h) tres (3) cartas de recomendación; y
 (i) servicios de alimentos, salud, cuidado y desarrollo, entre otros.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 4.02. — Capacitación o adiestramiento (8 L.P.R.A. § 1434a)
 
@@ -1581,48 +2272,63 @@ CAPÍTULO V — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE CRIANZA
 Artículo 5.01. — Requisitos mínimos para la operación de un Hogar de Crianza (8 L.P.R.A.
 § 1435)
 
-Toda persona que interese operar u opere un Hogar de Crianza de niños y/o niñas, deberá
-cumplir con las disposiciones generales establecidas en el Capítulo II de esta Ley y, además,
-vendrá obligado al cumplir con las disposiciones específicas establecidas en este Capítulo para
-esta modalidad de establecimiento.
+Toda persona que interese operar u opere un Hogar de Crianza de menores elegibles deberá
+cumplir con las disposiciones generales establecidas en el Capítulo II de esta Ley, y además vendrá
+obligado a cumplir con las disposiciones específicas establecidas en este Capítulo para esta
+modalidad de establecimiento.
 
 A esos fines, mediante la reglamentación correspondiente el Departamento promulgará los
 requisitos necesarios para asegurar el cumplimiento de este tipo de servicio con las disposiciones
-de esta Ley. Disponiéndose que en la reglamentación se establecerán los requisitos mínimos
-relacionados, pero sin limitarse, a lo siguiente:
-(a) estudio social completo que evidencie la capacidad de la madre o el padre de crianza para
-ejercer dicho rol de manera efectiva y los aspectos relativos al funcionamiento individual de cada
-miembro de la familia, así como aspectos de relaciones interfamiliares;
-(b) documento que evidencie la aceptación de todo el grupo familiar para la prestación del servicio
-en el hogar; y
-(c) documento que evidencie que el hogar tiene los ingresos razonables y estables para cubrir las
-necesidades básicas de los niños o niñas de crianza y de su propia familia, entre otros.
+de esta Ley. En la reglamentación se establecerán los requisitos mínimos relacionados, pero sin
+limitarse, a lo siguiente:
+
+(a) estudio social completo que evidencie la capacidad de la madre o el padre de crianza
+para ejercer dicho rol de manera efectiva y los aspectos relativos al funcionamiento
+individual de cada miembro de la familia, así como aspectos de relaciones
+interfamiliares;
+
+(b) documento que evidencie la aceptación de todo el grupo familiar para la prestación del
+servicio en el hogar; y
+
+(c) documento que evidencie que el hogar tiene los ingresos razonables y estables para
+cubrir las necesidades básicas de los menores elegibles, de crianza y de su propia
+familia, entre otros.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 5.02. — Consideraciones especiales en el Hogar de Crianza (8 L.P.R.A. § 1435a)
 
-(a) Los niñas y niñas serán considerados miembros de la familia y recibirán igual trato que los
-hijos propios, por lo que compartirán los beneficios y responsabilidades del grupo familiar.
-(b) La madre o el padre de crianza harán los arreglos necesarios para facilitar las visitas
-programadas de los niños y niñas a su madre, padre y familiares biológicos, según el plan de
-servicios establecido por el Departamento.
-(c) La madre o padre de crianza no podrá hacer planes relacionados con los niños o niñas
-directamente con la madre o el padre biológico de éstos, ni tampoco podrá entregárselos sin la
-autorización previa del Departamento.
-(d) Los padres y madres de crianza no presentarán a los niños(as) colocados en programas de
-televisión, en películas o a través de ningún otro medio de comunicación sin la autorización escrita
-del Departamento.
-(e) Los padres y madres de crianza no utilizarán las habilidades y destrezas de los niños(as)
-colocados para su lucro personal.
+(a) Los menores elegibles serán considerados integrantes de la familia y recibirán igual trato que
+los hijos propios, por lo que compartirán los beneficios y responsabilidades del grupo familiar.
 
-(f) Los ingresos que reciban los niños(as) colocados en hogares de crianza, en forma de pensiones,
-herencia, donaciones u otros conceptos no serán utilizados para otros fines que no sean los
-aprobados por escrito por el Departamento.
+(b) La madre o el padre de crianza harán los arreglos necesarios para facilitar las visitas
+programadas de los menores elegibles a su madre, padre y familiares biológicos, según el plan
+de servicios establecido por el Departamento.
+
+(c) La madre o padre de crianza no podrá hacer planes relacionados con los menores elegibles
+directamente con la madre o el padre biológico de estos, ni tampoco podrá entregárselos sin la
+autorización previa del Departamento.
+
+(d) Los padres y madres de crianza no presentarán a los menores elegibles colocados, en
+programas de televisión, en películas o a través de ningún otro medio de comunicación sin la
+autorización escrita del Departamento.
+
+(e) Los padres y madres de crianza no utilizarán las habilidades y destrezas de los menores
+elegibles colocados para su lucro personal.
+
+(f) Los ingresos que reciban los menores elegibles colocados en hogares de crianza, en forma de
+pensiones, herencia, donaciones u otros conceptos no serán utilizados para otros fines que no
+sean los aprobados por escrito por el Departamento.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 5.03. — Requisito de buena condición de salud física o mental (8 L.P.R.A. § 1435b)
 
 El Departamento preparará el protocolo reglamentario que incluya el requisito de buena
 condición de salud física o mental de los padres y madres de crianza para garantizar el servicio
-adecuado a los niños y niñas colocados en el hogar.
+adecuado a los menores elegibles colocados en el hogar.
+
+[Enmiendas: Ley 206-2024]
 
 Artículo 5.04. — Capacitación o adiestramiento (8 L.P.R.A. § 1435c)
 
@@ -1630,60 +2336,13 @@ Se dispone que al momento de la renovación de la licencia, todo padre o madre d
 cumplir con el Curso de Capacitación de Competencias Básicas descrito en el Capítulo VIII de
 esta Ley.
 
-CAPÍTULO VI — DISPOSICIONES ESPECÍFICAS PARA LOS HOGARES DE GRUPO
+CAPÍTULO VI — DISPOSICIONES ESPECÍFICAS PARA LAS INSTITUCIONES
 
-Artículo 6.01. — Requisitos mínimos para la operación de un Hogar de Grupo (8 L.P.R.A. §
-1436)
+[Nota: La Ley 206-2004. Sec. 41, derogó el anterior Cap. VI, y renumeró los subsiguientes]
 
-Toda persona que interese operar u opere un Hogar de Grupo de niños y/o niñas, deberá
-cumplir con las disposiciones generales establecidas en el Capítulo II de esta Ley y, además,
-vendrá obligado al cumplir con las disposiciones específicas establecidas en este Capítulo para
-esta modalidad de establecimiento.
+Artículo 6.01. — Requisitos mínimos para la operación de una Institución (8 L.P.R.A. § 1437)
 
-A esos fines, mediante la reglamentación correspondiente, el Departamento promulgará los
-requisitos necesarios para asegurar el cumplimiento de este tipo de servicio con las disposiciones
-de esta Ley. Disponiéndose que en la reglamentación se establecerán los requisitos mínimos
-relacionados, pero sin limitarse, a lo siguiente:
-(a) presentación de informe financiero que evidencie su capacidad económica para prestar o
-continuar prestando los servicios;
-(b) evidencia de implementación de un programa diario de actividades;
-(c) ofrecimiento o coordinación de servicios de salud para los niños y niñas, a través de un médico
-autorizado para ejercer la medicina en Puerto Rico;
-(d) ofrecimiento o coordinación de servicios sociales, de recreación, educativos, vocacionales y
-de empleos para los menores;
-(e) personal mínimo requerido, tales como: director, trabajador social, enfermera, maestro y
-asistente;
-(f) proporción menores/adultos en los distintos turnos de trabajo; y
-(g) personal sustituto, entre otros.
-
-Artículo 6.02. — Requisito de buena condición de salud física o mental (8 L.P.R.A. § 1436a)
-
-Toda persona a quien a través de exámenes y análisis médicos, se encuentre que padece alguna
-condición física, mental o emocional que sea de amenaza para los demás empleados o menores o
-que sea impedimento para ejercer sus tareas diarias, deberá relevarse de sus deberes
-inmediatamente, siguiendo el debido proceso de ley y no deberá regresar a su posición hasta que
-su condición esté eliminada y así certificada por un médico autorizado. El Departamento podrá
-requerir, de ser necesario, evaluaciones siquiátricas o psicológicas al dueño, administrador y
-personal, para evidenciar su condición actual de salud.
-
-El Departamento preparará el protocolo reglamentario sobre este particular.
-
-Artículo 6.03. — Capacitación o adiestramiento (8 L.P.R.A. § 1436b)
-
-Se dispone que al momento de la renovación de la licencia, todo operador, dueño,
-administrador o cualquier otro personal del Hogar de Grupo cumpla con el Curso de Capacitación
-de Competencias Básicas descrito en el Capítulo VIII de esta Ley.
-
-Artículo 6.04. — Prohibición de uso de menores en colectas y fotos (8 L.P.R.A. § 1436c)
-
-Se prohíbe la utilización de los niños y niñas para la colecta de dinero, ni se usarán sus fotos
-en solicitudes de donativos o promoción de índole alguna para el Hogar de Grupo.
-
-CAPÍTULO VII — DISPOSICIONES ESPECÍFICAS PARA LAS INSTITUCIONES
-
-Artículo 7.01. — Requisitos mínimos para la operación de una Institución (8 L.P.R.A. § 1437)
-
-Toda persona que interese operar u opere una Institución de niños y/o niñas, deberá cumplir
+Toda persona que interese operar u opere una Institución de menores elegibles deberá cumplir
 con las disposiciones generales establecidas en el Capítulo II de esta Ley y, además, vendrá
 obligado al cumplir con las disposiciones específicas establecidas en este Capítulo para esta
 modalidad de establecimiento.
@@ -1692,265 +2351,309 @@ A esos fines, mediante la reglamentación correspondiente el Departamento promul
 requisitos necesarios para asegurar el cumplimiento de este tipo de servicio con las disposiciones
 de esta Ley. Disponiéndose que en la reglamentación se establecerán los requisitos mínimos
 relacionados, pero sin limitarse, a lo siguiente:
+
 (a) la organización y administración;
 (b) formación de una Junta de Directores; y
 (c) funciones y cantidad de empleados en los diversos turnos, entre otros.
 
-Artículo 7.02. — Capacitación o adiestramiento (8 L.P.R.A. § 1437a)
+[Enmiendas: Ley 206-2024]
+
+Artículo 6.02. — Capacitación o adiestramiento (8 L.P.R.A. § 1437a)
 
 Se dispone que al momento de la renovación de la licencia, todo operador, dueño,
 administrador o cualquier otro personal de la Institución cumplirá con el Curso de Capacitación
 de Competencias Básicas descrito en el Capítulo VIII de esta Ley.
 
-Artículo 7.03. — Requisito de buena condición de salud física o mental (8 L.P.R.A. § 1437b)
+Artículo 6.03. — Requisito de buena condición de salud física o mental (8 L.P.R.A. § 1437b)
 
-Toda persona a quien a través de exámenes y análisis médicos, se encuentre que padece alguna
-condición física, mental o emocional que sea de amenaza para los demás empleados o menores o
-que sea impedimento para ejercer sus tareas diarias, deberá relevarse de sus deberes
-inmediatamente, siguiendo el debido proceso de ley y no deberá regresar a su posición hasta que
-su condición esté eliminada y así certificada por un médico autorizado. El Departamento podrá
-requerir, de ser necesario, evaluaciones siquiátricas o psicológicas al dueño, administrador y
-personal, para evidenciar su condición actual de salud.
+Toda persona a quien, a través de exámenes y análisis médicos, se encuentre que padece alguna
+condición física, mental o emocional que sea de amenaza para las demás personas empleadas o
+menores elegibles o que sea impedimento para ejercer sus tareas diarias, deberá relevarse de sus
+deberes inmediatamente, siguiendo el debido proceso de ley, y no deberá regresar a su posición
+hasta que su condición esté eliminada y así certificada por un médico autorizado. El Departamento
+podrá requerir, de ser necesario, evaluaciones psiquiátricas o psicológicas a la persona dueña,
+administradora y al personal, para evidenciar su condición actual de salud.
 
 El Departamento establecerá el protocolo reglamentario sobre este particular.
 
-CAPITULO VIII — CAPACITACIÓN Y EDUCACIÓN CONTINUA PARA LOS HOGARES
-DE CUIDADO, HOGARES DE CRIANZA, HOGARES DE GRUPO E INSTITUCIONES
+[Enmiendas: Ley 206-2024]
 
-Artículo 8.01. — Capacitación o Educación Continua (8 L.P.R.A. § 1438)
+CAPITULO VII — CAPACITACIÓN Y EDUCACIÓN CONTINUA PARA HOGARES,
+ESTABLECIMIENTOS E INSTITUCIONES DE TODAS LAS MODALIDADES DE CUIDADO,
 
-Los hogares de cuidado, hogares de crianza, hogares de grupo e instituciones de niños y niñas
-deberán cumplir con el Curso de Capacitación para el Desarrollo de Competencias en el Cuidado
-y Desarrollo de los Niños y Niñas (en adelante Curso de Capacitación), según dispuesto en esta
-Ley, como parte de la capacitación y desarrollo profesional del personal o las familias que
-interactúan con los niños y niñas que reciben servicios en estos establecimientos.
+DESARROLLO Y APRENDIZAJE DE MENORES ELEGIBLES EN PUERTO RICO
+
+Artículo 7.01. — Capacitación o Educación Continua (8 L.P.R.A. § 1438)
+
+Los hogares de cuidado, hogares de crianza, establecimientos residenciales y programas de
+tratamiento residencial cualificado deberán cumplir con el Curso de Capacitación para el
+Desarrollo de Competencias en el Cuidado y Desarrollo de los Menores Elegibles (en adelante,
+Curso de Capacitación), según dispuesto en esta Ley, como parte de la capacitación y desarrollo
+profesional del personal o las familias que interactúan con los menores elegibles que reciben
+servicios en estos establecimientos.
 
 Ello, con el propósito de promover que los servicios en esos establecimientos sean de calidad
-y estén provistos por personal y operadores calificados y actualizados que conozcan las
-necesidades de los menores durante sus distintas etapas de desarrollo; y utilice las teorías y
-prácticas apropiadas a las particularidades y al nivel de desarrollo y aprendizaje de cada niño y
-niña, en beneficio de éstos y sus familias.
+y estén provistos por todo el personal y operadores calificados y capacitados que conozcan las
+necesidades de los menores elegibles durante sus distintas etapas de desarrollo; y utilice las teorías
+y prácticas apropiadas a las particularidades y al nivel de desarrollo y aprendizaje de cada menor
+elegible en beneficio de estos y sus familias.
 
-De manera que las disposiciones de este Capítulo VIII aplicarán a todas las modalidades de
-establecimientos que licencia el Departamento de la Familia, excepto los Centros de Cuidado,
-Desarrollo y Aprendizaje de Niños y Niñas. Para tales Centros, el Artículo 3.05 de esta Ley
-dispone el CDA como recurso de capacitación y educación continua para el personal que allí ofrece
-servicio directo. No obstante, y a modo de excepción, las disposiciones de este Capítulo VIII sí
-aplicarán al personal de servicio indirecto que realiza tareas de mensajería, mantenimiento, cocina
-y transportación en los establecimientos denominados Centros de Cuidado, Desarrollo y
+De manera que las disposiciones de este Capítulo VII aplicarán a todas las modalidades de
+establecimientos que licencia el Departamento, excepto los Centros de Cuidado, Desarrollo y
+Aprendizaje de Menores Elegibles. Para tales Centros, el Artículo 3.05 de esta Ley dispone el
+cumplir con los requisitos de la certificación de capacitación y educación continua para el personal
+que ofrece servicio directo. No obstante, y a modo de excepción, las disposiciones de este Capítulo
+VII sí aplicarán al personal de servicio indirecto que realiza tareas de mensajería, mantenimiento,
+
+cocina y transportación en los establecimientos denominados Centros de Cuidado, Desarrollo y
 Aprendizaje.
 
 A fin de cumplir con esta disposición se establece lo siguiente:
-
-(a) El Curso de Capacitación será requerido a todo operador y al personal que trabaja en estos
-establecimientos; el cual incluirá, pero sin limitarse, a las competencias básicas que se enumeran
-a continuación:
-
-1. proporcionar conocimientos y la formación de actitudes, habilidades o modelos de actuación
-que faciliten la toma de decisiones o de soluciones de problemas sobre los procesos en los que
-se debe actuar responsablemente en los servicios que se brindan a los niños y niñas;
-2. dar a conocer las investigaciones más recientes y las mejores prácticas relacionadas con las
-habilidades necesarias para satisfacer las necesidades de desarrollo de los niños y niñas;
-3. ofrecer conocimientos relevantes sobre el cuidado y atención de los niños y niñas que
-garanticen la prestación de servicios adecuados a éstos(as), particularmente, la capacitación en
-la atención de las necesidades básicas de salud, desarrollo e intervención temprana, cuidado,
-alimentación, recreación y socialización de los menores;
-4. proveer las destrezas para mejorar la calidad de los servicios a los niños y niñas; y atender
-el desarrollo de los(as) que reciben los servicios;
-5. incluir los métodos de enseñanza para que el operador o el personal pueda trabajar
-eficazmente con los niños y niñas; y con aquellos(as) con necesidades especiales, según
-aplique;
-6. orientar sobre temas de maltrato infantil y maltrato institucional y la legislación aplicable;
-7. proveer al operador o al personal el conocimiento y las destrezas para los servicios
-apropiados de apoyo a los niños y niñas y, además;
+(a) El Curso de Desarrollo de la Niñez será requerido a toda persona dueña o propietaria,
+encargada, gerente o supervisora y al personal que trabaja en estos establecimientos; el
+cual incluirá, pero sin limitarse a, las competencias básicas que se enumeran a
+continuación:
+1. proporcionar conocimientos y la formación de actitudes, habilidades o modelos
+de actuación que faciliten la toma de decisiones o de soluciones de problemas
+sobre los procesos en los que se debe actuar responsablemente en los servicios
+que se brindan a los menores elegibles;
+2. dar a conocer las investigaciones más recientes y las mejores prácticas
+relacionadas con las habilidades necesarias para satisfacer las necesidades de
+desarrollo de los menores elegibles;
+3. ofrecer conocimientos relevantes sobre el cuidado y atención de los menores
+elegibles que garanticen la prestación de servicios adecuados a estas,
+particularmente, la capacitación en la atención de las necesidades básicas de
+salud, desarrollo e intervención temprana, cuidado, alimentación, recreación y
+socialización de los menores elegibles;
+4. proveer las destrezas para mejorar la calidad de los servicios a los menores
+elegibles; y atender el desarrollo de los(as) que reciben los servicios;
+5. incluir los métodos de enseñanza para que la persona dueña o propietaria,
+directora, gerente, supervisora o encargada, así como el personal pueda trabajar
+eficazmente con los menores elegibles; y con aquellas con necesidades
+especiales, según aplique;
+6. orientar sobre temas de maltrato infantil y maltrato institucional y la legislación
+aplicable;
+7. proveer a la persona dueña o propietaria, directora, gerente, supervisora o
+encargada, o al personal, el conocimiento y las destrezas para los servicios
+apropiados de apoyo a los menores elegibles, y además;
 8. facilitar a los directores y administradores, en aquellos casos en que aplique, los
-conocimientos y destrezas de supervisión adecuada, que incluyan competencias de trabajo en
-equipo, solución de conflictos y comunicación efectiva; y capacitarles en asuntos de legislación
-laboral y protectora del trabajo, principios de manejo administrativo, presupuestario y de
-contabilidad de los centros, entre otros.
-(b) El Curso de Capacitación será ofrecido por cualquier persona natural o jurídica, con o sin fines
-de lucro, que esté debidamente autorizada por el Departamento de la Familia a ofrecer el referido
-curso de capacitación o educación continua conforme a esta Ley.
-Toda institución que ofrezca cursos o seminarios sobre prácticas apropiadas para la atención,
-cuidado, desarrollo y aprendizaje de los niños y niñas y estén interesadas en ser consideradas y
-autorizadas para otorgar la Certificación en Competencias en el Cuidado y Desarrollo de los Niños
-y Niñas (en adelante Certificación en Competencias), deberán informar a la Oficina de
-Licenciamiento su ofrecimiento académico.
-(c) El Curso de Capacitación constará de un mínimo de treinta (30) horas contacto para el operador
-y al personal de servicio directo a los niños y niñas que trabajen a jornada completa o parcial; y de
-un mínimo de diez (10) horas contacto para el personal cuyos servicios se circunscriben a
-mensajería, mantenimiento, cocina y transportación, según aplique.
-(d) El Curso constará de tres niveles de complejidad, según el rol y la preparación académica de
-cada persona que labore o atienda en el establecimiento, a saber:
-1. Nivel Básico — para personas que hayan completado la escuela superior o menos;
-2. Nivel intermedio — para personas con estudios universitarios incluyendo grado asociado o
-bachillerato; y
+conocimientos y destrezas de supervisión adecuada, que incluyan competencias
+de trabajo en equipo, solución de conflictos y comunicación efectiva; y
+capacitarles en asuntos de legislación laboral y protectora del trabajo, principios
+de manejo administrativo, presupuestario y de contabilidad de los centros, entre
+otros.
+(b) El Curso de Desarrollo de la Niñez será ofrecido por cualquier persona natural o
+jurídica, con o sin fines de lucro, que esté debidamente autorizada por la Junta Revisora
+para las Instituciones de Desarrollo Profesional y Educación Continua de la Niñez
+Temprana a ofrecer el referido curso de capacitación o educación continua conforme a
+esta Ley.
+Toda institución que ofrezca cursos o seminarios sobre prácticas apropiadas
+para la atención, cuidado, desarrollo y aprendizaje de los menores elegibles y estén
+interesadas en ser consideradas y autorizadas para otorgar el Certificado de
+
+Capacitación en Competencias de Desarrollo y Cuidado de Menores Elegibles (en
+adelante, Certificación en Competencias), deberán cumplir con lo establecido en esta
+Ley para formar parte del Registro de Entidades Educativas.
+(c) El Curso de Desarrollo de la Niñez constará de un mínimo de treinta (30) horas contacto
+para la persona dueña, administradora, directora, encargada, gerente, custodia o
+supervisora, así como para el personal de servicio directo a los menores elegibles que
+trabajen a jornada completa o parcial; y de un mínimo de diez (10) horas contacto para
+el personal cuyos servicios se circunscriben a mensajería, mantenimiento, cocina y
+transportación, según aplique.
+(d) El Curso de Desarrollo de la Niñez constará de tres niveles de complejidad, según el
+rol y la preparación académica de cada persona que labore o atienda en el
+establecimiento, a saber:
+
+1. Nivel Básico — para personas que hayan completado la escuela superior o
+menos;
+
+2. Nivel intermedio — para personas con estudios universitarios incluyendo grado
+asociado o bachillerato; y
+
 3. Nivel Avanzado — para personas con educación en maestría o grado doctoral.
+(e) Será responsabilidad de la entidad proveedora del curso o seminario determinar a través
 
-(e) Será responsabilidad de la entidad proveedora del curso o seminario determinar a través de
-pruebas evaluadoras si las personas han adquirido el nivel de conocimientos necesarios para la
-otorgación del Certificado de Competencias, con una calificación de aprobado o no aprobado.
-(f) Los dueños, operadores, administradores, directores, personas encargadas y todo el personal
-que labora en los establecimientos de cuidado, desarrollo y aprendizaje mencionados en este
-Artículo, deberán haber completado los cursos o seminarios de capacitación o educación continua
-para la obtención del Certificado de Capacitación. Evidencia de la obtención del mismo se deberá
-presentar a la Oficina de Licenciamiento, como requisito para la renovación de la licencia. No se
-renovará la licencia de establecimiento o centro alguno que no cumpla con dicha presentación.
-(g) Se exime de cumplir con el Certificado de Capacitación a:
+de pruebas evaluadoras si las personas han adquirido el nivel de conocimientos
+necesarios para la otorgación del Certificado de Competencias, con una calificación de
+aprobado o no aprobado.
+(f) Los dueños, operadores, administradores, directores, personas encargadas y todo el
+personal que labora en los establecimientos de cuidado, desarrollo y aprendizaje
+mencionados en este Artículo, deberán haber completado los cursos o seminarios de
+capacitación o educación continua para la obtención del Certificado de Capacitación.
+Evidencia de la obtención del mismo se deberá presentar a la Oficina de
+Licenciamiento, como requisito para la renovación de la licencia. No se renovará la
+licencia de establecimiento o centro alguno que no cumpla con dicha presentación.
+(g) Se exime de cumplir con el Certificado de Capacitación en Competencias de Desarrollo
+y Cuidado de Menores Elegibles a:
 
-1. toda persona que se encuentre laborando o que vaya a ser contratado para laborar en los
-referidos establecimientos que tenga educación universitaria formal con un mínimo de treinta
-(30) horas créditos en las áreas de educación preescolar o educación temprana, elemental o
-secundaria, según la población servida.
+1. Toda persona que se encuentre laborando o que vaya a ser contratado para
+laborar en los referidos establecimientos, que tenga educación universitaria
+formal con un mínimo de treinta (30) horas créditos en las áreas de educación
+preescolar o educación temprana, elemental o secundaria, según la población
+servida.
+En cambio, dos (2) años después de la aprobación de esta Ley el
+personal aquí eximido del requisito de tomar el curso o seminario conducente a
+la obtención del Certificado en Competencias Básicas para la Prestación de
+Servicios para los Menores Elegibles deberá presentar evidencia de haber
+tomado cursos o seminarios de educación continua pertinentes a la población
+servida;
 
-No obstante lo anterior, dos (2) años después de la aprobación de esta Ley, el personal
-aquí eximido del requisito de tomar el curso o seminario conducente a la obtención del
-Certificado en Competencias Básicas para la Prestación de Servicios para los Niñas y Niños
-deberá presentar evidencia de haber tomado cursos o seminarios de educación continua
-pertinentes a la población servida;
-2. todo personal profesional colegiado, como profesionales de la salud y trabajadores(as)
-sociales, siempre y cuando presenten evidencia de la colegiación vigente y hayan tomado no
-menos de dos (2) cursos de educación continua que estén relacionados a aspectos de la
-población servida; y
-3. toda persona que tenga vigente el CDA (Child Development Associate), correspondiente
-al nivel servido.
-(h) En aquellos casos en que aplique, corresponde al operador o director de cada establecimiento
-crear un plan de desarrollo profesional o de educación continua para todo el personal de jornada
-completa o parcial que presta servicios a los niños y niñas. A tales efectos, será responsabilidad
-de todo operador o director del establecimiento, ya sea público o privado, llevar en el expediente
-de cada empleado regular o parcial, el record de los cursos o seminarios de capacitación o
-educación continua que cada uno reciba de aquellas instituciones proveedoras de este servicio que
-hayan sido certificadas y autorizadas por el Departamento de la Familia.
-(i) En el caso de que el operador y/o el personal cambien en el transcurso de los dos (2) años de
-vigencia de la licencia, el dueño del establecimiento le requerirá al nuevo empleado reclutado o
-contratado la evidencia de haber obtenido el Certificado. Además, si existe cambio de dueño, será
-responsabilidad del nuevo dueño el cumplir con las disposiciones de la Ley y presentar evidencia
-de haber obtenido un nuevo Certificado a su nombre.
-(j) Una vez obtenido el Certificado de Capacitación, cada año subsiguiente se requerirá a todo
-operador o al personal del establecimiento tomar cursos o seminarios de educación continua.
-Dichos cursos deben constar de un mínimo de seis (6) horas contacto, y el personal no podrá repetir
-o retomar el mismo curso o seminario dentro de dos (2) años subsiguientes.
+2. todo personal profesional colegiado, como personas profesionales de la salud y
+del trabajo social, siempre y cuando presenten evidencia de la colegiación
 
-Artículo 8.02. —Responsabilidades y deberes del Departamento de la Familia (8 L.P.R.A. §
-1438a)
+vigente y hayan tomado no menos de dos (2) cursos de educación continua que
+estén relacionados a aspectos de la población servida; y
+3. toda persona que tenga vigente el CDN correspondiente al nivel servido.
+(h) En aquellos casos en que aplique, corresponde a la persona dueña o propietaria,
+directora, gerente, supervisora o encargada de cada establecimiento crear un plan de
+desarrollo profesional o de educación continua para todo el personal de jornada
+completa o parcial que presta servicios a los menores elegibles. A tales efectos, será
+responsabilidad de la persona dueña o propietaria, directora, gerente, supervisora o
+encargada del establecimiento, ya sea público o privado, llevar en el expediente de cada
+empleado regular o parcial el récord de los cursos o seminarios de capacitación o
+educación continua que cada uno reciba de aquellas instituciones proveedoras de este
+servicio, que hayan sido certificadas y autorizadas por el Departamento.
+(i)En el caso de que el operador y/o el personal cambien en el transcurso de los dos (2) años
+de vigencia de la licencia, el dueño del establecimiento le requerirá al nuevo empleado
+reclutado o contratado la evidencia de haber obtenido el Certificado. Además, si existe
+cambio de dueño, será responsabilidad del nuevo dueño el cumplir con las
+disposiciones de la Ley y presentar evidencia de haber obtenido un nuevo Certificado
+a su nombre.
+(j) Una vez obtenido el Certificado de Capacitación, cada año subsiguiente se requerirá a
+todo operador o al personal del establecimiento tomar cursos o seminarios de educación
+continua. Dichos cursos deben constar de un mínimo de seis (6) horas contacto, y el
+personal no podrá repetir o retomar el mismo curso o seminario dentro de dos (2) años
+subsiguientes.
 
-(a) El Departamento de la Familia tendrá la responsabilidad de cotejar que el operador o el personal
-gerencial, regular o parcial, que labora en cada hogar de cuidado, hogar de crianza, hogar de grupo
-e institución, cuente con el Certificado de Capacitación para el Desarrollo de Competencias en el
-Cuidado y Desarrollo de los Niños y Niñas (en adelante, Certificado de Capacitación) al momento
-de la evaluación para la renovación de la licencia.
-(b) Al momento de la inspección, el Departamento de la Familia se asegurará que los cursos o
-seminarios de educación continua recibidos por el operador o el personal de los centros proceda
-de entidades proveedoras validadas, autorizadas y certificadas. Para la autorización y certificación,
+[Enmiendas: Ley 206-2024]
+
+Artículo 7.02. —Responsabilidades y deberes del Departamento. (8 L.P.R.A. § 1438a)
+
+(a) El Departamento tendrá la responsabilidad de cotejar que la persona dueña o propietaria, así
+como el personal gerencial, regular o parcial, que labora en cada hogar de cuidado, hogar de
+crianza e institución, cuente con el Certificado de Capacitación en Competencias de Desarrollo y
+Cuidado de Menores Elegibles (en adelante, Certificado de Capacitación) al momento de la
+evaluación para la renovación de la licencia.
+(b) Al momento de la inspección, el Departamento se asegurará que los cursos o seminarios de
+educación continua recibidos por la persona dueña o propietaria, directora, gerente, supervisora o
+encargada, así como el personal de los centros, proceda de entidades educativas autorizadas y
+certificadas en el Registro Oficial de Entidades Educativas. Para la autorización y certificación,
 dichas entidades deberán cumplir con las siguientes regulaciones:
 
-1. estar acreditadas por el Consejo de Educación de Puerto Rico;
+1. estar licenciadas por la Junta de Instituciones Postsecundarias del Departamento de
+Estado;
+
 2. tener currículos, recursos o adiestradores debidamente especializados en las áreas de
-cuidado y desarrollo de los niños y niñas;
+cuidado y desarrollo de los menores elegibles;
+
 3. estar registradas en el Departamento de Estado;
 4. tener número de proveedor vigente; y
+
 5. en el caso de entidades proveedoras que ofrezcan cursos o seminarios relacionados a
-aspectos de salud y nutrición, deberán estar autorizadas por la Oficina de Reglamentación y
-Certificación de los Profesionales de la Salud, adscrita al Departamento de Salud, o entidades
-o profesionales debidamente autorizadas por el gobierno federal.
-(c) El Departamento de la Familia creará y mantendrá actualizado un Registro de las Instituciones
-autorizadas y certificadas por el Departamento para ofrecer los cursos de capacitación o seminarios
-de educación continua para la obtención del Certificado de Capacitación. Este Registro sólo
-incluirá a los proveedores que cumplan con los requisitos establecidos en esta Ley.
+aspectos de salud y nutrición, deberán estar autorizadas por la Oficina de
+Reglamentación y Certificación de los Profesionales de la Salud, adscrita al
+Departamento de Salud, o entidades o profesionales debidamente autorizadas por el
+gobierno federal.
+
+(c) La Junta Revisora para las Instituciones de Desarrollo Profesional y Educación Continua de la
+Niñez Temprana creará y mantendrá actualizado un Registro de Entidades Educativas
+autorizadas y certificadas para ofrecer el Curso de Desarrollo de la Niñez y los cursos de
+capacitación o seminarios de educación continua para la obtención del Certificado de
+Capacitación en Competencias de Desarrollo y Cuidado de Menores Elegibles. Este Registro
+solo incluirá a las Entidades Educativas Autorizadas que cumplan con los requisitos
+establecidos en esta Ley.
+
 (d) Se establece el término de doce (12) meses, a partir de la aprobación de esta Ley, para que el
-Departamento requiera a el(los) dueño(s), administrador(es), director(es), operador(es), y
-supervisor(es) de establecimientos, la Certificación de Capacitación para el Desarrollo de
-Competencias en el Cuidado y Desarrollo de los Niños y Niñas, como requisito para renovar la
-licencia para operar dicho establecimiento.
+Departamento requiera a la persona dueña, administradora, directora, encargada, gerente,
+custodia o supervisora de establecimientos, la Certificación de Capacitación en Competencias
+de Desarrollo y Cuidado de Menores Elegibles, como requisito para renovar la licencia para
+operar dicho establecimiento.
 
-Artículo 8.03. — Costo de solicitud de institución proveedora de Cursos de Capacitación. (8
-L.P.R.A. § 1438b)
+[Enmiendas: Ley 206-2024]
 
-Toda institución que ofrezca o interese cursos o seminarios conducentes a la obtención del
-Certificado de Capacitación para el Desarrollo de Competencias en el Cuidado y Desarrollo de los
-Niños y Niñas o cursos o seminarios de educación continua y adiestramiento en servicio sobre la
-materia a la que hacemos referencia, deberán radicar su solicitud de ofrecimiento académico ante
-el Departamento, con el pago de cuatrocientos dólares ($400.00), mediante comprobante de rentas
-internas. Los fondos recaudados bajo este concepto serán depositados en la cuenta especial a
-nombre del Departamento de la Familia, descrita en el Capítulo IX de esta Ley. Estos fondos serán
-utilizados por la Oficina de Licenciamiento en los asuntos relacionados con la otorgación y
-renovación de las licencias de los establecimientos de cuidado, desarrollo y aprendizaje de los
-niños y niñas.
+CAPITULO VIII — DISPOSICIONES FINALES
 
-CAPITULO IX — DISPOSICIONES FINALES
+Artículo 8.01. — Penalidades (8 L.P.R.A. § 1439)
 
-Artículo 9.01. — Penalidades (8 L.P.R.A. § 1439)
-
-Cualquier persona natural o jurídica que opere o sostenga un establecimiento de dedicado a
-ofrecer servicios como establecimiento para el cuidado, desarrollo y aprendizaje de los niños y
-niñas, sin poseer una licencia expedida por el Departamento o que continúe operando después que
-su licencia fuere cancelada, suspendida o denegada conforme al procedimiento en esta Ley y en la
-reglamentación aplicable, incurrirá en delito menos grave, que conllevará pena de multa que no
-excederá de cinco mil (5,000) dólares o pena de reclusión por un período no mayor de seis (6)
-meses o ambas penas a discreción del tribunal.
+Cualquier persona natural o jurídica que opere o sostenga un establecimiento dedicado a
+ofrecer servicios como establecimiento para el cuidado, desarrollo y aprendizaje de los menores
+elegibles sin poseer una licencia expedida por el Departamento o que continúe operando después
+que su licencia fuere cancelada, suspendida o denegada conforme al procedimiento en esta Ley y
+en la reglamentación aplicable, incurrirá en delito menos grave, que conllevará pena de multa que
+no excederá de cinco mil (5,000) dólares o pena de reclusión, por un período no mayor de seis (6)
+meses, o ambas penas a discreción del tribunal.
 
 Además, incurrirá en delito menos grave y será castigado con una pena de multa que no
-excederá de cinco mil (5,000) dólares o seis (6) meses de reclusión o ambas penas a discreción del
-tribunal, toda aquella persona, agente, director, oficial o dueño de un establecimiento que:
-(a) deliberadamente ofreciere al Departamento información falsa o lleve a cabo o permita llevar a
-cabo una acción fraudulenta, con el fin de obtener una licencia para operar un establecimiento de
-los que se refiere esta Ley;
+excederá de cinco mil (5,000) dólares o seis (6) meses de reclusión, o ambas penas, a discreción
+del tribunal, toda aquella persona, agente, director, oficial o dueño de un establecimiento que:
+
+(a) deliberadamente ofreciere al Departamento información falsa o lleve a cabo o permita
+llevar a cabo una acción fraudulenta, con el fin de obtener una licencia para operar un
+establecimiento de los que se refiere esta Ley;
+
 (b) obstruya la labor investigativa o de supervisión del representante del Secretario; y/o
-(c) divulgue, autorice el uso o divulgación o permita, a sabiendas, el uso o divulgación a terceras
-personas de la información confidencial respecto a los antecedentes penales o respecto a la
-conducta en la comunidad de los aspirantes, empleados o voluntarios que interesen prestar o
-presten servicios en dicho establecimiento.
+(c) divulgue, autorice el uso o divulgación o permita, a sabiendas, el uso o divulgación a
 
-El Tribunal podrá tomar en consideración la existencia de circunstancias atenuantes y
+terceras personas de la información confidencial respecto a los antecedentes penales o
+respecto a la conducta en la comunidad de los aspirantes, empleados o voluntarios que
+interesen prestar o presten servicios en dicho establecimiento.
+
+El tribunal podrá tomar en consideración la existencia de circunstancias atenuantes y
 agravantes dispuestas en los Artículos 65 y 66 del Código Penal de Puerto Rico de 2012, según
-enmendado. En el caso, de mediar circunstancias agravantes, la pena fija establecida podrá ser
-aumentada hasta un máximo de cinco (5) años de reclusión; y de mediar circunstancias atenuantes
-podrá reducirse hasta a un mínimo de dos (2) años de reclusión.
+enmendado. En el caso de mediar circunstancias agravantes, la pena fija establecida podrá ser
+aumentada hasta un máximo de cinco (5) años de reclusión; y de mediar circunstancias atenuantes,
+podrá reducirse hasta un mínimo de dos (2) años de reclusión.
 
-Artículo 9.02. — Fondo Especial (8 L.P.R.A. § 1430a)
+[Enmiendas: Ley 206-2024]
 
-Los fondos obtenidos por cada solicitud, enmienda o renovación de licencia; así como los
-fondos obtenidos por el pago emitido por concepto de las solicitudes presentadas por los
-interesados en ofrecer cursos o seminarios de CDA o de educación continua, según dispuesto en
-los Artículos 3.05 y 8.03 de esta Ley; serán depositados en una cuenta especial en el Departamento
-de Hacienda a nombre del Departamento de la Familia para la Oficina de Licenciamiento. Los
-fondos depositados en esta cuenta especial se utilizarán principalmente para publicar el registro de
-los establecimientos y para asuntos relacionados a las funciones programáticas de la Oficina de
-Licenciamiento del Departamento de la Familia.
+Artículo 8.02. — Fondo Especial (8 L.P.R.A. § 1430a)
 
-Artículo 9.03. — Disposiciones transitorias (8 L.P.R.A. § 1439b)
+Los fondos obtenidos por cada solicitud enmienda o renovación de licencia; serán depositados
+en una cuenta especial en el Departamento de Hacienda a nombre del Departamento para la Oficina
+de Licenciamiento. Los fondos depositados en esta cuenta especial se utilizarán principalmente
+para publicar el registro de los establecimientos y para asuntos relacionados a las funciones
+programáticas en materia de Licenciamiento.
+
+[Enmiendas: Ley 206-2024]
+
+Artículo 8.03. — Disposiciones transitorias (8 L.P.R.A. § 1439b)
 
 (a) Los establecimientos de Cuidado, Desarrollo y Aprendizaje de los Niños y Niñas que tengan
-sus licencias vigentes al momento de la aprobación de esta Ley, continuarán con sus licencias en
+sus licencias vigentes al momento de la aprobación de esta Ley, continuarán con sus licencias
+en vigor hasta su fecha de caducidad. Antes de que expiren las licencias, los establecimientos
+deberán solicitar la renovación de conformidad con las disposiciones de esta Ley.
 
-vigor hasta su fecha de caducidad. Antes de que expiren las licencias, los establecimientos deberán
-solicitar la renovación de conformidad con las disposiciones de esta Ley.
-(b) Toda solicitud de licencia para operar un establecimiento de Cuidado, Desarrollo y Aprendizaje
-de los Niños y Niñas que se hubiera presentado y se encontrara pendiente de consideración ante la
-Oficina de Licenciamiento del Departamento, con anterioridad a la promulgación de la presente
-Ley, será revisada por el Departamento, conforme a las leyes y reglamentos vigentes al momento
-de la presentación de dicha solicitud.
+(b) Toda solicitud de licencia para operar un establecimiento de Cuidado, Desarrollo y
+Aprendizaje de los Niños y Niñas que se hubiera presentado y se encontrara pendiente de
+consideración ante la Oficina de Licenciamiento del Departamento, con anterioridad a la
+promulgación de la presente Ley, será revisada por el Departamento, conforme a las leyes y
+reglamentos vigentes al momento de la presentación de dicha solicitud.
+
 (c) Los reglamentos, decisiones, resoluciones y certificaciones del Departamento de la Familia,
 vigente a la fecha de aprobación de esta Ley se mantendrán en vigor hasta su modificación,
-revocación o sustitución por el Departamento y se interpretarán en armonía con las disposiciones
-de esta Ley.
+revocación o sustitución por el Departamento y se interpretarán en armonía con las
+disposiciones de esta Ley.
+
 (d) Nada en esta Ley se entenderá como que modifica, altera o invalida cualquier reclamación o
-contrato de responsabilidad del Departamento. Cualquier reclamo que se efectúe o esté en contra
-del Departamento pendiente de resolución al momento de entrar en vigor esta Ley, deberá
-continuar hasta el final.
+contrato de responsabilidad del Departamento. Cualquier reclamo que se efectúe o esté en
+contra del Departamento pendiente de resolución al momento de entrar en vigor esta Ley,
+deberá continuar hasta el final.
+
 (e) Los procedimientos administrativos de impugnación de las determinaciones formuladas por el
-Departamento y presentados por los establecimientos de Cuidado, Desarrollo y Aprendizaje de los
-Niños y Niñas tendrán en cuenta la legislación vigente al momento en que fueron redactados.
+Departamento y presentados por los establecimientos de Cuidado, Desarrollo y Aprendizaje
+de los Niños y Niñas tendrán en cuenta la legislación vigente al momento en que fueron
+redactados.
+
 (f) Después de la entrada en vigor de esta Ley, el Departamento tendrá un máximo de sesenta (60)
 días, para completar el procedimiento de impugnación que regirá bajo las disposiciones de este
 estatuto.
 
-Artículo 9.04. — Disposiciones adicionales (8 L.P.R.A. § 1439c)
+Artículo 8.04. — Disposiciones adicionales (8 L.P.R.A. § 1439c)
 
 Esta Ley podrá ser revisada y actualizada cada diez (10) años o cuando las circunstancias así
 lo justifiquen.
 
-Artículo 9.05. — Facultad de Reglamentación(8 L.P.R.A. § 1439d)
+Artículo 8.05. — Facultad de Reglamentación(8 L.P.R.A. § 1439d)
 
 El(la) Secretario(a) adoptará las reglas y reglamentos necesarios para la implementación
 de esta Ley, conforme a las disposiciones de la Ley Núm. 170 de 12 de agosto de 1988, según
@@ -1959,7 +2662,7 @@ Uniforme del Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituid
 “Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”], dentro de los próximos
 noventa (90) días calendario, contados a partir de la fecha de vigencia de esta Ley.
 
-Artículo 9.06. — Reclasificación de los centros de cuidado, desarrollo y aprendizaje como
+Artículo 8.06. — Reclasificación de los centros de cuidado, desarrollo y aprendizaje como
 instituciones educativas para fines de la clasificación asignada por la Corporación del Fondo
 del Seguro del Estado. (8 L.P.R.A. § 1439e)
 
@@ -1972,14 +2675,14 @@ La Corporación del Fondo del Seguro del Estado realizará las enmiendas corresp
 Manual de Clasificaciones de Oficios e Industrias y Tipos de Seguros para cumplir con esta
 disposición.
 
-Artículo 9.07. — Divulgación (8 L.P.R.A. § 1439f)
+Artículo 8.07. — Divulgación (8 L.P.R.A. § 1439f)
 
 Reconociendo que el Gobierno del Estado Libre Asociado de Puerto Rico tiene la
 responsabilidad de informar a los ciudadanos acerca de los asuntos de interés público, el
 Departamento estará autorizado y obligado a educar e informar a la ciudadanía sobre los efectos
 de esta Ley.
 
-Artículo 9.08. — Prohibición de Discrimen (8 L.P.R.A. § 1439g)
+Artículo 8.08. — Prohibición de Discrimen (8 L.P.R.A. § 1439g)
 
 Ningún funcionario del Departamento de la Familia, de la Administración para el Desarrollo
 Integral de la Niñez (ACUDEN) o proveedor, empleado(a) de un proveedor, contratista, persona
@@ -1988,7 +2691,7 @@ programas auspiciados por la ACUDEN, podrá discriminar por motivos de raza, col
 nacimiento, sexo, género, orientación sexual, identidad de género, origen, condición social, ni
 ideas políticas o religiosas o cualquier otra causa discriminatoria.
 
-Artículo 9.09. — Cláusula de Inmunidad (8 L.P.R.A. § 1439h)
+Artículo 8.09. — Cláusula de Inmunidad (8 L.P.R.A. § 1439h)
 
 Los funcionarios y empleados del Departamento de la Familia y de la Administración para el
 Cuidado y Desarrollo Integral de la Niñez no podrán ser incursos en responsabilidad civil, criminal
@@ -1996,18 +2699,18 @@ o administrativa por el desempeño bonafide de sus funciones en el cumplimiento 
 disposiciones de esta Ley, salvo que medie negligencia crasa en el desempeño de sus funciones,
 omisión intencional o la comisión de algún delito.
 
-Artículo 9.10. — Cláusula Derogatoria
+Artículo 8.10. — Cláusula Derogatoria
 
 Se deroga la Ley Núm. 3 de 15 de febrero de 1955, según enmendada, conocida como “Ley
 Orgánica del Departamento de la Familia”.
 
-Artículo 9.11. — Separabilidad
+Artículo 8.11. — Separabilidad
 
 Si cualquier parte, párrafo o sección de esta Ley fuese declarada nula por un Tribunal con
 jurisdicción competente, la sentencia dictada a tal efecto sólo afectará aquella parte, párrafo o
 sección cuya nulidad haya sido declarada.
 
-Artículo 9.12. — Vigencia
+Artículo 8.12. — Vigencia
 
 Esta Ley comenzará a regir inmediatamente después de su aprobación.
 
@@ -2016,17 +2719,19 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato. En el mismo se han incorporado todas las enmiendas hechas a la Ley a
-fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales de dicha ley y a la colección
-de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre corchetes añadidas al texto, no
-forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley fue derogada y ha sido sustituida
-por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes gubernamentales. Los enlaces a las
-leyes enmendatorias pertenecen a la página web de la Oficina de Servicios Legislativos de la Asamblea Legislativa
-de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web de la US Government Publishing
 
-Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los Reglamentos y Ordenes Ejecutivas del
-Gobernador, pertenecen a la página web del Departamento de Estado del Gobierno de Puerto Rico. Compilado
+conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
+enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
+de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
+corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
 
-por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
+gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
+Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
+
+web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
+Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
+
+Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
