@@ -1,6 +1,6 @@
-# Ley Núm. 160 de 17 de noviembre de 2001: Ley de declaración previa de voluntad sobre tratamiento médico en caso de sufrir una condición de salud terminal o de estado vegetativo persistente
+# Ley Núm. 160 de 17 de noviembre de 2001: Ley de Declaración Previa de Voluntad sobre Tratamiento Médico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/LEXLEX/Leyes2001/lex2001160.htm>
-- Date: 2001-11-17 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación. NOTA: En la tercera línea del Artículo 7 se incluye la palabra “renovación”, pero entendemos que debe leer “revocación”. También se encuentran errores de concordancia en singula"; aprobada el 2001-11-17; en vigor el 17 de noviembre de 2001)
-- Text layer: HTML (texto de la ley según aprobada)
-- Units: 17
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250118174420 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/160-2001.pdf>
+- Date: 2024-09-17 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 218 de 17 de Septiembre de 2024; fecha de aprobación de esa última enmienda (17 de septiembre de 2024); ley original aprobada el 17 de noviembre de 2001; en vigor el 17 de septiembre de 2024)
+- Text layer: PDF text layer (publisher) of the OGP compilation
+- Units: 16
