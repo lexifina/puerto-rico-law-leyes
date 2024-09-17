@@ -51,17 +51,19 @@ Ley Núm. 101 de 15 de Mayo de 2018
 Ley Núm. 299 de 29 de Diciembre de 2018
 
 Ley Núm. 147 de 27 de Septiembre de 2019
-Ley Núm. 20 de 2 de Agosto de 2021)
+Ley Núm. 20 de 2 de Agosto de 2021
+
+Ley Núm. 209 de 17 de Septiembre de 2024)
 
 Para crear el Departamento de Asuntos del Consumidor; establecer sus funciones, poderes y
-facultades; para transferirle las funciones y poderes de la Administración de Servicios al
-Consumidor creada por la Ley núm. 148 del 27 de junio de 1968 ; transferirle las funciones
-de la Junta Reguladora del Crédito que establece la Ley núm. 68 del 19 de junio de 1964;
-transferirle las funciones del secretario de Hacienda con respecto a la Ley núm. 143 del 27
-de junio de 1968; para constituir al secretario del Departamento de Asuntos del
-Consumidor Miembro de la Junta Especial que establece la Ley núm. 67 del 25 de junio de
-1964; para suprimir la actual Administración de Servicios al Consumidor y para asignar
-fondos.
+facultades; para transferirle las funciones y poderes de la Administración de Servicios
+al Consumidor creada por la Ley núm. 148 del 27 de junio de 1968 ; transferirle las
+funciones de la Junta Reguladora del Crédito que establece la Ley núm. 68 del 19 de
+junio de 1964; transferirle las funciones del secretario de Hacienda con respecto a la
+Ley núm. 143 del 27 de junio de 1968; para constituir al secretario del Departamento
+de Asuntos del Consumidor Miembro de la Junta Especial que establece la Ley núm.
+77 del 25 de junio de 1964; para suprimir la actual Administración de Servicios al
+Consumidor y para asignar fondos.
 
 EXPOSICIÓN DE MOTIVOS
 
