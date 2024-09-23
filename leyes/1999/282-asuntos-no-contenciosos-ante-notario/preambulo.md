@@ -8,7 +8,8 @@ Ley Núm. 282 de 21 de agosto de 1999, según enmendada
 Ley Núm. 128 de 21 de julio de 2000
 Ley Núm. 221 de 29 de agosto de 2000
 
-Ley Núm. 309 de 2 de septiembre de 2000)
+Ley Núm. 309 de 2 de septiembre de 2000
+Ley Núm. 219 de 23 de septiembre de 2024)
 
 Para establecer la Ley de Asuntos No Contenciosos Ante Notario, cuya finalidad es autorizar
 la competencia notarial en los procedimientos que se enumeran en la misma y disponer lo
@@ -45,9 +46,10 @@ innovación en nuestro derecho ya que al presente el notario tiene competencia s
 procedimientos que están específicamente regulados por las leyes vigentes. En nuestro derecho
 histórico, ya en las Leyes de Indias, Libro VIII, Título XX, Ley Núm. 1 se dispuso la privatización
 del cargo de escribano (hoy notario) y sus funciones como con participación de jurisdicción, y la
-Ley de Enjuiciamiento Civil para las Islas de Cuba y de Puerto Rico, Ley del 13 de mayo de 1955,
-en su Artículo 1208 que refirió a los escribanos (hoy notarios) “Los actos de jurisdicción
-voluntaria, de que no hace especial mención esta Ley.”
+Ley de Enjuiciamiento Civil para las Islas de Cuba y de Puerto Rico, Ley del 13 de mayo de
+
+1955[1855], en su Artículo 1208 que refirió a los escribanos (hoy notarios) “Los actos de
+jurisdicción voluntaria, de que no hace especial mención esta Ley.”
 
 La atribución de jurisdicción y competencia y la creación y supresión de los órganos de
 jurisdicción judicial y sobre asuntos no contenciosos es una función legislativa en nuestro sistema
