@@ -7,7 +7,10 @@ Ley Núm. 9 de 25 de Abril de 2013, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 67 de 12 de Mayo de 2015
 
-Ley Núm. 223 de 17 de Diciembre de 2015)
+Ley Núm. 223 de 17 de Diciembre de 2015
+Ley Núm. 14 de 10 de Enero de 2024
+
+Ley Núm. 225 de 17 de Octubre de 2024)
 
 Para adoptar la nueva “Ley de la Asociación de Empleados del Estado Libre Asociado de
 Puerto Rico de 2013”; derogar la Ley Núm. 133 de 28 de junio de 1966, según enmendada,
@@ -45,9 +48,9 @@ las uniones obreras, las asociaciones profesionales, entre otras. Posteriormente
 144-2011 la cual, entre otras cosas, alteró el alcance y los poderes de la Asamblea de Delegados y
 la Junta de Directores y aumentó los miembros de la Junta de Directores. Este estatuto limitó los
 poderes de gobernanza de la Asamblea de Delegados y la subordinó a la Junta de Directores que,
+
 debido a las disposiciones de dicha Ley, perdió toda representatividad de los socios y las socias de
 la Asociación. El referido estatuto aumentó en nueve (9) miembros la composición de la Junta de
-
 Directores y estableció un nuevo esquema de nombramientos de sus directores: el Gobernador
 nombraría a tres (3) miembros, el Presidente del Senado nombraría a tres (3) miembros y el
 Presidente de la Cámara de Representantes, a su vez, nombraría tres (3) miembros. Por tanto, el
