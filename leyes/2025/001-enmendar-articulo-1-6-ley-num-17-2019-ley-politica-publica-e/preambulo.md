@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 1 de 19 de Marzo de 2025
+
+Para enmendar el Artículo 1.6 de la Ley 17-2019, conocida como “Ley de Política Pública Energética de Puerto Rico”, y los Artículos 2.3 y 2.13 de la Ley Núm. 82-2010, según enmendada, conocida como “Ley de Política Pública de Diversificación Energética por Medio de Energía Renovable Sostenible y Alterna en Puerto Rico” para atemperar los objetivos de política pública energética a la urgente y precaria realidad de la emergencia energética de Puerto Rico; garantizar el cumplimiento con las metas establecidas para el 2050 en particular la urgente necesidad de atender la confiabilidad y resiliencia del servicio eléctrico; disponer sobre el cumplimiento con la presente Ley; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+No existe prioridad mayor para un gobierno que asegurar para su ciudadanía la seguridad y estabilidad energética -por medio de una infraestructura y sistema eléctrico que sea moderno, confiable, resiliente y costo-efectivo. Sólo teniendo seguridad energética se puede proveer y asegurar efectivamente otros servicios esenciales para el Pueblo incluyendo seguridad pública, servicios de salud, telecomunicaciones, transportación, y el desarrollo y crecimiento económico -y de empleos- en tan esenciales para Puerto Rico. Sobre esta clara prioridad es que debemos fundamentar la política pública energética de Puerto Rico hasta lograr las metas trazadas.
+
+Por la pasada década, ha sido la política pública del Gobierno de Puerto Rico diversificar la cartera de fuentes de generación de nuestro sistema de energía eléctrico para disminuir nuestra dependencia de combustibles fósiles que son dañinos a nuestra salud y nuestro medioambiente.
+
+Aun cuando ha habido grandes avances en las fuentes de energía renovable y que Puerto Rico ha intentado acelerar la integración de estas a su cartera de generación, lo cierto es que persiste la inseguridad energética aun con operadores privados y la disponibilidad de fondos federales. Los retos además son exacerbados por el problema fiscal que enfrenta Puerto Rico, la imposibilidad de entrar en el mercado financiero y los atrasos en reconstrucción del sistema eléctrico, por lo que no se van a poder cumplir las metas intermedias establecidas en la Ley de Política Pública Energética de Puerto Rico, Ley Núm. 17-2019, ni en la Ley de Política Pública de Diversificación Energética por Medio de Energía Renovable Sostenible y Alterna en Puerto Rico, Ley Núm. 82-2010, según enmendada. A estas razones se une, además, el alza desmedida en el costo de energía al consumidor que resultaría de la integración de estas fuentes renovables en estos momentos por su naturaleza intermitente y variable. La gran demanda mundial de fuentes renovables, junto con las limitaciones impuestas por las actuales metas intermedias incluidas en la mencionada ley, han mantenido los precios de fuentes de generación renovables demasiado altos. Necesitamos energía limpia pero también necesitamos energía que nuestra gente pueda pagar.
+
+Para atender esta situación de emergencia, necesitamos revisar las medidas impuestas en la ley que, aunque meritorias, requieren actualizarse a la realidad de los tiempos y a la que vive nuestra gente. Siempre manteniendo la meta impuesta de que, en 2050, contemos con un sistema eléctrico en Puerto Rico cuya generación provenga en el 100% de fuentes renovables.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
