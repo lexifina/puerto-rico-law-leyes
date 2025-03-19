@@ -1,6 +1,6 @@
 # Ley Núm. 17 de 11 de abril de 2019: Ley de Política Pública Energética de Puerto Rico
 
-- Source: Asamblea Legislativa de Puerto Rico (copy: lexjuris.com (LexJuris de Puerto Rico)), <https://www.lexjuris.com/lexlex/Leyes2019/lexl2019017.htm>
-- Date: 2019-04-11 (cláusula de vigencia: "Esta Ley comenzará a regir inmediatamente después de su aprobación."; aprobada el 2019-04-11; en vigor el 11 de abril de 2019)
-- Text layer: HTML (texto de la ley según aprobada)
+- Source: Oficina de Gerencia y Presupuesto (OGP), Biblioteca Virtual (copy: web.archive.org (Internet Archive copy 20250331202750 of bvirtualogp.pr.gov)), <https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/17-2019.pdf>
+- Date: 2025-03-19 (texto compilado por OGP con las enmiendas incorporadas hasta Ley Núm. 1 de 19 de marzo de 2025; fecha de aprobación de esa última enmienda (19 de marzo de 2025); ley original aprobada el 11 de abril de 2019; en vigor el 19 de marzo de 2025)
+- Text layer: PDF text layer (publisher) of the OGP compilation
 - Units: full text (no article headings found)
