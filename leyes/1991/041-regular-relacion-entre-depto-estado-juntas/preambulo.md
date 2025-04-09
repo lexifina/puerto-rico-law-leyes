@@ -8,7 +8,8 @@ Ley Núm. 41 de 5 de agosto de 1991, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 240 de 19 de septiembre de 1996
 Ley Núm. 4 de 4 de enero de 2002
-Ley Núm. 189 de 13 de diciembre de 2007)
+Ley Núm. 189 de 13 de diciembre de 2007
+Ley Núm. 3 de 9 de Abril de 2025)
 
 Para derogar la Ley Número 320 del 13 de abril de 1946, según enmendada y adoptar una
 nueva ley que regule la relación entre el Departamento de Estado y las Juntas Examinadoras
@@ -53,10 +54,10 @@ profesiones y oficios que regulan las Juntas adscritas al Departamento de Estado
 
 La nueva ley de Juntas Examinadoras autorizará al Departamento de Estado establecer por
 reglamento, y cumpliendo con los requisitos de la Ley 170 de Procedimiento Administrativo
-Uniforme [Nota: Derogada y sustituida por la Ley 38-2017, “Ley de Procedimiento Administrativo Uniforme del
-Gobierno de Puerto Rico”] los derechos por concepto de examen, reexamen certificaciones y licencias.
-Esto unido a la creación de una Cuenta Especial para las Juntas Examinadoras, permitirá atender
-los incrementos en costos o aquellos costos que no puedan ser cubiertos por el Fondo General.
+Uniforme [Nota: Derogada y sustituida por la Ley 38-2017, “Ley de Procedimiento Administrativo Uniforme del Gobierno de
+Puerto Rico”] los derechos por concepto de examen, reexamen certificaciones y licencias. Esto unido
+a la creación de una Cuenta Especial para las Juntas Examinadoras, permitirá atender los
+incrementos en costos o aquellos costos que no puedan ser cubiertos por el Fondo General.
 
 Por último, la nueva ley permite uniformar las normas administrativas relativas a las gestiones
 de las Juntas Examinadoras adscritas al Departamento, salvaguardando la autonomía decisional de
