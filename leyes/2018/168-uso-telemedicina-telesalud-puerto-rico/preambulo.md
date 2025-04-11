@@ -5,7 +5,8 @@
 Ley Núm. 168 de 1 de agosto de 2018, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 68 de16 de Julio de 2020)
+Ley Núm. 68 de16 de julio de 2020
+Ley Núm. 8 de 11 de abril de 2025)
 
 Para derogar la Ley 227-1998, según enmendada, conocida como “Ley para Regular la
 Telemedicina en Puerto Rico”; y establecer una nueva “Ley para el uso de la Telemedicina
@@ -47,7 +48,6 @@ y sin sacrificar la calidad de los servicios.
 
 El Gobierno Federal ha establecido nuevas políticas y procedimientos para hacer
 disponibles los servicios médicos y que una mayor cantidad de ciudadanos se beneficien a través
-
 de esta revolución tecnológica. Iniciativas como el “Health Information Technology for Economic
 and Clinical Health Act” (HITECH) aprobado como parte del “American Recovery and
 Reinvestment Act” de 2009, conocida como “ARRA” han sido el comienzo de esta innovación en
@@ -98,6 +98,7 @@ Por lo ante expuesto, se deroga la Ley 227-1998, supra, según enmendada, y se a
 nueva Ley para el uso de la Telemedicina en Puerto Rico con el fin de atemperar el actual estado
 de derecho con nuevas regulaciones que incorporen los más recientes adelantos tecnológicos,
 asegurando que se ofrezcan servicios de calidad y proteja siempre los mejores intereses de los
+
 habitantes de esta isla. Asimismo, con esta pieza legislativa garantizamos que el ejercicio de la
 telemedicina sea realizado por facultativos médicos debidamente autorizados como tales en
 nuestra jurisdicción. Esto en bienestar de la salud de nuestros ciudadanos.
