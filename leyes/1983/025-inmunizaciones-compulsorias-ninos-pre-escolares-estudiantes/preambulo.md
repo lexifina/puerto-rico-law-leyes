@@ -6,8 +6,9 @@ el Estado Libre Asociado de Puerto Rico
 Ley Núm. 25 del 25 de septiembre de 1983, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 128 de 13 de Noviembre de 2023)
-Ley Núm. 23 de 16 de enero de 2024)
+Ley Núm. 128 de 13 de noviembre de 2023
+Ley Núm. 23 de 16 de enero de 2024
+Ley Núm. 14 de 13 de abril de 2025)
 
 Para establecer todo lo relacionado con las inmunizaciones compulsorias a los niños pre-escolares
 y estudiantes en el Estado Libre Asociado de Puerto Rico y para derogar la Ley Núm. 235
