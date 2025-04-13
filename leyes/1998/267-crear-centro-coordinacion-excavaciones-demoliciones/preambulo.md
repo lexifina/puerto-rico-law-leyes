@@ -10,7 +10,8 @@ Ley Núm. 5 de 8 de Enero de 2004
 Ley Núm. 122 de 31 de Mayo de 2004
 Ley Núm. 149 de 5 de Septiembre de 2014
 
-Ley Núm. 89 de 14 de Abril de 2018)
+Ley Núm. 89 de 14 de Abril de 2018
+Ley Núm. 15 de 13 de Abril de 2025)
 
 Para crear el Centro de Coordinación de Excavaciones y Demoliciones para la protección de
 la infraestructura soterrada del país, establecer sus funciones y deberes, y para otros
