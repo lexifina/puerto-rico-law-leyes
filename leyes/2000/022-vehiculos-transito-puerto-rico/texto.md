@@ -190,7 +190,9 @@ Ley Núm. 172 de 26 de Agosto de 2024
 
 Ley Núm. 174 de 26 de Agosto de 2024
 Ley Núm. 199 de 9 de Septiembre de 2024
-Ley Núm. 211 de 17 de Septiembre de 2024)
+Ley Núm. 211 de 17 de Septiembre de 2024
+
+Ley Núm. 19 de 14 de Mayo de 2025)
 
 Para adoptar la “Ley de Vehículos y Tránsito de Puerto Rico”; y derogar la Ley Número 141
 de 20 de julio de 1960, según enmendada, conocida como “Ley de Vehículos y Tránsito de
@@ -6570,9 +6572,9 @@ con multa de cien (100) dólares y de trescientos (300) dólares, en el caso esp
 receptores de televisión.
 
 Artículo 10.05. — Uso de cristales de visión unidireccional y de tintes en el parabrisas y
-ventanillas de cristal. (9 L.P.R.A § 5285) [Nota: Enmendado por el Art. 80 de la Ley 75-2017, la Ley 67-2021; y
+ventanillas del cristal. (9 L.P.R.A § 5285) [Nota: Enmendado por las siguientes leyes: Ley 75-2017, Ley 67-2021;
 
-la Ley 94-2022]
+Ley 94-2022 y Ley 19-2025]
 
 Se prohíbe el uso de cristales de visión unidireccional en el parabrisas, ventanillas de cristal y
 cualquier tinte que no permita verse a través del parabrisas de los vehículos o vehículos de motor.
@@ -6609,16 +6611,18 @@ solares.
 El Secretario determinará mediante reglamento el procedimiento a seguir para determinar si
 un vehículo o vehículo de motor cumple con lo establecido en este Artículo. Asimismo, se
 dispondrá mediante reglamento todo lo concerniente a la solicitud, expedición, costo de
-tramitación y cobro, características, uso, renovación y cancelación de las certificaciones y
-permisos que aquí se autorizan, los cuales deberán ser renovados anualmente, con excepción de
+tramitación y cobro, características, uso, así como un procedimiento eficiente y agilizado de
+renovación y cancelación de las certificaciones y permisos que aquí se autorizan, los cuales
 
-los pacientes de lupus eritematoso sistemático, lupus eritematoso cutáneo o discoide, melanoma
+deberán ser renovados cada cinco (5) años desde la expedición de la certificación, con excepción
+de los pacientes de lupus eritematoso sistemático, lupus eritematoso cutáneo o discoide, melanoma
 maligno, vitíligo, psoriasis en todas sus modalidades, albinismo y esclerosis múltiple, a quienes
 no se les requerirá renovar el permiso o certificación, mientras las condiciones médicas que poseen
-no les impidan conducir vehículos de motor. El Secretario podrá requerir una evaluación de dicha
-solicitud por la Junta Médica Asesora y podrá establecer las condiciones y limitaciones que estime
-pertinentes en las certificaciones y permisos que expida a estos efectos, cuando a su juicio fuese
-necesario para cumplir con los fines de este Artículo.
+no les impidan conducir vehículos de motor o que la persona tenga una condición clínica
+persistente o permanente. El Secretario podrá requerir una evaluación de dicha solicitud por la
+Junta Médica Asesora y podrá establecer las condiciones y limitaciones que estime pertinentes en
+las certificaciones y permisos que expida a estos efectos, cuando a su juicio fuese necesario para
+cumplir con los fines de este Artículo.
 
 La autorización expedida a una persona, conforme lo dispuesto por este Artículo, deberá ser
 llevada continuamente en el vehículo de motor o sobre la persona a favor de quien se expida. Será
@@ -6630,7 +6634,7 @@ Todo conductor que operare un vehículo o vehículo de motor en violación a est
 incurrirá en falta administrativa y será sancionado con multa de cien (100) dólares.
 
 Se prohíbe el que se remueva y traspase otro vehículo el sello de aprobación de transmisión de
-luz. Así mismo, se prohíbe que se alteren las circunstancias bajo las cuales se otorgó el sello de
+luz. Asimismo, se prohíbe que se alteren las circunstancias bajo las cuales se otorgó el sello de
 aprobación de transmisión de luz. Cualquier persona que viole lo dispuesto en este párrafo,
 incurrirá en delito menos grave y convicto que fuere, será sancionado con pena de quinientos (500)
 dólares.
@@ -7473,7 +7477,7 @@ Artículo 11.05. — Responsabilidad del padre, madre o tutor. (9 L.P.R.A. § 53
 Ningún padre o madre de un niño ni el tutor de cualquier pupilo podrán autorizar o a sabiendas
 permitir que dicho niño o pupilo viole cualesquiera de las disposiciones de este Capítulo.
 
-Artículo 11.06. — Derogado. [Ley 113-2022, Sec. 2] (9 L.P.R.A. § 5324)
+[Artículo 11.06. — Derogado. Ley 113-2022, Sec. 2] (9 L.P.R.A. § 5324)
 
 CAPÍTULO XII. — INSPECCION DE VEHICULOS.
 
@@ -10587,19 +10591,19 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato (email: biblioteca OGP) . En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
-de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+Presupuesto.
 
 Nota: Las “marcas de color” utilizadas para resaltar algunos conceptos, No forman parte de esta Ley, se
 incluyen aquí para la facilidad de los usuarios de este documento.
