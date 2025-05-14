@@ -10,7 +10,8 @@ Ley Núm. 20 de 11 de abril de 2001, según enmendada
 Ley Núm. 519 de 29 de septiembre de 2004
 Ley Núm. 173 de 6 de agosto de 2008
 Ley Núm. 102 de 27 de septiembre de 2009
-Ley Núm. 124 de 9 de agosto de 2010)
+Ley Núm. 124 de 9 de agosto de 2010
+Ley Núm. 18 de 14 de mayo de 2025)
 
 Para crear la Oficina y el cargo de la Procuradora de las Mujeres con poderes investigativos,
 fiscalizadores y cuasi judiciales para implantar la política pública declarada en esta Ley;
@@ -45,8 +46,8 @@ proceso internacional. Distintas instancias gubernamentales y organizaciones no 
 (Ongs) de las mujeres lo utilizaron como marco de referencia. Se promovió el estudio de la
 situación de las mujeres y se hicieron investigaciones legislativas que culminaron en el informe de
 la Comisión de Derechos Civiles en 1972, el cual concluyó que en Puerto Pico existía una grave
-situación de discrimen por razón de género. El impacto de estos hallazgos marcaron un hito en el
 
+situación de discrimen por razón de género. El impacto de estos hallazgos marcaron un hito en el
 reconocimiento de los derechos humanos de Las mujeres. Además, se aprobó la Ley Núm. 57 del
 30 de mayo de 1973, que creó la Comisión para el Mejoramiento de los Derechos de la Mujer,
 actualmente conocida como la Comisión para Los Asuntos de la Mujer y se llevó a cabo la revisión
@@ -93,8 +94,8 @@ que prohíbe el hostigamiento sexual contra estudiantes en instituciones de ense
 16 de 10 de enero de 1998 que establece las normas a seguir en cuanto a evidencia sobre conducta
 constitutiva de hostigamiento sexual; Ley Núm. 425 de 28 de octubre de 2000, que obliga al
 patrono a pagar la totalidad del salario a la obrera en periodo de descanso por maternidad; Ley
-Núm. 181 de 30 de julio de 1999, equiparando los derechos de la licencia por maternidad de las
 
+Núm. 181 de 30 de julio de 1999, equiparando los derechos de la licencia por maternidad de las
 mujeres adoptantes con los de las madres biológicas; Ley Núm. 188 de 26 de diciembre de 1997,
 que impone al patrono la pena de suspensión o revocación de licencia para hacer negocios o ejercer
 su profesión, en los casos que despida por razón de embarazo o negare a una madre obrera el
@@ -143,8 +144,8 @@ partidos políticos en sus programas de gobierno.
 Por consiguiente, esta Asamblea Legislativa, en el cumplimiento de los mandatos
 constitucionales, con el objetivo de fortalecer y hacer cumplir las políticas públicas que garanticen
 los derechos humanos de las mujeres y promuevan la equidad por género, crea la Oficina de la
-Procuradora de las Mujeres y el cargo de Procuradora para realizar acciones concretas que logren
 
+Procuradora de las Mujeres y el cargo de Procuradora para realizar acciones concretas que logren
 eliminar toda discriminación hacia las mujeres y garantice la protección de sus derechos humanos.
 Aunque en años anteriores se han formulado propuestas similares, es esta Asamblea Legislativa la
 que expresa su determinación inequívoca de establecer la Procuraduría de las Mujeres con el apoyo
