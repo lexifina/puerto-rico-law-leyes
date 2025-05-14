@@ -12,7 +12,9 @@ Ley Núm. 47 de 10 de marzo de 2023
 Ley Núm. 130 de 7 de agosto de 2024
 
 Ley Núm. 195 de 5 de septiembre de 2024
-Ley Núm. 214 de 17 de septiembre de 2024)
+Ley Núm. 214 de 17 de septiembre de 2024
+
+Ley Núm. 17 de 14 de mayo de 2025)
 
 Para establecer la Política Pública y la Carta de Derechos de los Adultos Mayores; establecer las
 responsabilidades de las agencias e instrumentalidades del Gobierno; establecer el proceso de
@@ -43,6 +45,7 @@ Nuestro interés por ofrecerle una mejor calidad de vida no ha terminado. La ate
 población, la provisión de servicios y su inclusión y participación para mejorar su calidad de vida
 son de alta prioridad para nuestro Gobierno. El desarrollo de actividades y acciones que
 contribuyan a mantener al máximo la capacidad de independencia física, mental y social posible
+
 en estos adultos, dentro de su ámbito familiar, económico y social, es esencial para lograr su
 bienestar y su participación en la comunidad.
 
