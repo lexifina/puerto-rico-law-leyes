@@ -24,7 +24,9 @@ Ley Núm. 103 de 8 de Noviembre de 2022
 Ley Núm. 119 de 23 de Diciembre de 2022
 Ley Núm. 129 de 13 de Noviembre de 2023
 Ley Núm. 77 de 10 de Mayo de 2024
-Ley Núm. 106 de 23 de Julio de 2024)
+Ley Núm. 106 de 23 de Julio de 2024
+
+Ley Núm. 22 de 2 de Junio de 2025)
 
 Para adoptar la “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”, y a su vez instituir al Gobierno como Empleador Único y
@@ -47,8 +49,8 @@ Personal por espacio de veintinueve (29) años.
 
 El 3 de agosto de 2004, se aprueba la Ley Núm. 184, según enmendada, conocida como la
 “Ley para la Administración de los Recursos Humanos en el Servicio Público del Estado Libre
-Asociado de Puerto Rico”, con el propósito de reformar el Sistema de Administración de Recursos
 
+Asociado de Puerto Rico”, con el propósito de reformar el Sistema de Administración de Recursos
 Humanos en el Gobierno de Puerto Rico. A través de los años y al convertir las agencias en
 administradores individuales, hemos visto un crecimiento desproporcional del aparato
 gubernamental, descentralización, burocracia excesiva y duplicidad en los servicios que ofrecen
@@ -98,8 +100,8 @@ simplificar procesos e interconectar todas las agencias y corporaciones pública
 Esta medida convierte al Gobierno en un Empleador Único para que así los empleados pasen
 a ser empleados del Gobierno y no de sus diferentes entidades. Esto le permitirá al Gobierno la
 mejor utilización de los recursos humanos donde exista una necesidad apremiante mediante la
-movilidad, sin que el empleado tenga que renunciar al puesto que ocupa y comenzar de nuevo en
 
+movilidad, sin que el empleado tenga que renunciar al puesto que ocupa y comenzar de nuevo en
 otra jurisdicción gubernamental en principio y eventualmente hasta en otras jurisdicciones no
 gubernamentales. Es necesario fomentar la movilidad para la continuidad de los servicios públicos
 que los distintos componentes gubernamentales y no gubernamentales puedan ofrecer y que el
@@ -147,6 +149,7 @@ de Fomento incumplió sus obligaciones con los bonistas desde el 1 de mayo de 20
 cumple su rol de proveer liquidez. La cartera de obligaciones de Puerto Rico asciende a $66,000
 millones e incluye 18 emisores distintos los cuales están en precario estado financiero. El servicio
 de la deuda asciende a un promedio de $3,500 millones y consume más de una cuarta parte de las
+
 fuentes de ingresos. Los sistemas de retiro están prácticamente insolventes con una deuda de
 
 $50,000 millones de dólares. La anterior se agrava por la reducción poblacional ocasionada por la
@@ -199,11 +202,11 @@ implementar cambios significativos dirigidos a:
 
 • Restaurar el crecimiento económico y crear una economía más competitiva. A corto
 
-plazo, se debe liberalizar el mercado laboral y los programas de ayuda social, reducir el costo
+plazo, se debe liberalizar el mercado laboral y los programas de ayuda social, reducir
 
-energético, racionalizar y optimizar los impuestos y mejorar el proceso de permisos para
+el costo energético, racionalizar y optimizar los impuestos y mejorar el proceso de
 
-promover la inversión.
+permisos para promover la inversión.
 
 • Restructurar el Gobierno para obtener presupuestos balanceados mientras se mantienen
 
@@ -234,7 +237,6 @@ fiscalmente responsable. Precisamente, el Plan para Puerto Rico que el Pueblo av
 noviembre de 2016 recoge medidas para lograr responsabilidad fiscal y desarrollar la economía de
 
 la Isla. Específicamente en las páginas 79 a la 81 nos comprometimos con establecer al Gobierno
-
 como Empleador Único.
 
 Cumpliendo dicho compromiso y los requerimientos de la JSF, la presente Ley tiene como
@@ -281,6 +283,7 @@ solvencia económica del sistema, se beneficia a todos sus participantes y se at
 crisis fiscal que enfrenta el País en protección del bienestar de todos los puertorriqueños”.
 Trinidad Hernández, supra, pág. 837. Concluyó que la norma es constitucional “porque, a pesar
 de que existe un menoscabo sustancial de las obligaciones contractuales en controversia, las
+
 medidas implantadas son razonables y necesarias para salvaguardar la solvencia actuarial del
 Sistema de Retiro, y no existen medidas menos onerosas para lograr ese fin”. Íd., pág. 839.
 
