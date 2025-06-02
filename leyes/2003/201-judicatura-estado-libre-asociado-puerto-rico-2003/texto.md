@@ -30,7 +30,8 @@ Ley Núm. 54 de 2 de Noviembre de 2021
 Ley Núm. 77 de 10 de Mayo de 2024
 Ley Núm. 86 de 28 de Mayo de 2024
 Ley Núm. 101 de 15 de Julio de 2024
-Ley Núm. 109 de 23 de Julio de 2024)
+Ley Núm. 109 de 23 de Julio de 2024
+Ley Núm. 21 de 2 de Junio de 2025)
 
 Para establecer la “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003”;
 derogar el Plan de Reorganización de la Rama Judicial Núm. 1 de 28 de julio de 1994,
@@ -43,8 +44,8 @@ EXPOSICIÓN DE MOTIVOS
 La fuente del Poder Judicial se encuentra en la Constitución del Estado Libre Asociado de
 Puerto Rico, aprobada en 1952, que creó el Tribunal Supremo de Puerto Rico como el tribunal de
 última instancia y estableció un sistema judicial unificado e integrado. En el orden constitucional
-se le dio al Poder Judicial la responsabilidad de mantener la confianza del pueblo y de asegurarle
 
+se le dio al Poder Judicial la responsabilidad de mantener la confianza del pueblo y de asegurarle
 a cada puertorriqueño y puertorriqueña el disfrute pleno de sus derechos así como de sus
 responsabilidades. Luego de la Constitución de 1952 se aprobaron diversas leyes para poner en
 vigor los principios allí consignados.
@@ -229,23 +230,31 @@ mejoramiento y la efectiva administración de la justicia.
 
 Artículo 2.006. — Educación Judicial (4 L.P.R.A. § 24g)
 
-El Juez Presidente del Tribunal Supremo establecerá un sistema de educación judicial con
-el objetivo de promover el mejoramiento profesional e intelectual y el desarrollo de aptitudes de
-los jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones como funcionarios
-sensibles, justos, eficientes y efectivos en la administración de la justicia. Entre otros, dicho
+El/la Juez(a) Presidente(a) del Tribunal Supremo establecerá un sistema de educación
+judicial con el objetivo de promover el mejoramiento profesional e intelectual y el desarrollo de
+aptitudes de todos los jueces y juezas del Tribunal General de Justicia como funcionarios sensibles,
+justos, eficientes y efectivos en la administración de la justicia. Entre otros aspectos, dicho sistema
 
-sistema implantará programas educativos periódicos para jueces de nuevo nombramiento, así
-como programas dirigidos a entender las necesidades de educación jurídica continua compulsoria
-de todos los jueces. Disponiéndose, que como parte inherente del referido sistema de educación
-judicial, a los jueces del Tribunal de Primera Instancia y del Tribunal de Apelaciones se les
-requerirá que cada dos años tomen adiestramiento sobre los temas de maltrato y protección de
-menores y sobre los cambios en políticas y procedimientos relacionados a la “Ley para la
-Seguridad, Bienestar y Protección de Menores”. A su vez, se les requerirá algún taller, módulo, o
-adiestramiento que incluya temas que sensibilicen el servicio hacia la comunidad de inmigrantes,
-dando a conocer las necesidades particulares de estas personas, los derechos humanos y civiles
-que les cobijan, los distintos estados migratorios que existen, las entidades del Gobierno Federal
-y local, así como del tercer sector, que proveen los servicios necesarios para estas personas, y las
-conductas de prejuicio que no se tolerarán en el servicio público.
+implantará programas educativos periódicos para jueces de nuevo nombramiento, así como
+programas dirigidos a entender las necesidades de educación jurídica continua compulsoria de
+todos los jueces. Como parte inherente del referido sistema de educación judicial, a todos los jueces
+y juezas del Tribunal General de Justicia se les requerirá que al menos dos veces al año tomen
+adiestramiento sobre los temas de maltrato y protección de menores y sobre los cambios en
+políticas y procedimientos relacionados a la “Ley para la Prevención del Maltrato, Preservación
+de la Unidad Familiar y para la Seguridad, Bienestar y Protección de los Menores”, así como
+adiestramientos sobre el tema de Violencia Doméstica y sobre los cambios en políticas y
+procedimientos relacionados a la “Ley para la Prevención e Intervención con la Violencia
+Doméstica.” Los adiestramientos sobre violencia domestica deberán ser ofrecidos por la Oficina
+de la Procuradora de las Mujeres. La Procuradora, en colaboración con la Oficina de
+Administración de Tribunales, diseñará los adiestramientos sobre violencia doméstica para los
+jueces y juezas del Tribunal General de Justicia. Dicha colaboración no menoscabará la autonomía
+administrativa de la Rama Judicial en la administración de su sistema de educación judicial. A su
+vez, se les requerirá algún taller, módulo, o adiestramiento que incluya temas que sensibilicen el
+servicio hacia la comunidad de inmigrantes, dando a conocer las necesidades particulares de estas
+personas, los derechos humanos y civiles que les cobijan, los distintos estados migratorios que
+existen, las entidades del Gobierno Federal y local, así como del tercer sector, que proveen los
+servicios necesarios para estas personas, y las conductas de prejuicio que no se tolerarán en el
+servicio público.
 
 Artículo 2.007. — Licencias Sabáticas (4 L.P.R.A. § 24h)
 
@@ -269,6 +278,7 @@ El Tribunal Supremo reglamentará la forma en que se administrará la reproducci
 conservación y disposición de los expedientes y de los documentos, no importa su forma o
 características físicas, que se originen o reciban en los salones de justicia, en las secretarías, en las
 oficinas y en cualquier otra dependencia del Tribunal General de Justicia, ya fueren éstos en
+
 originales generados o duplicados en papel, generados o duplicados electrónicamente, aunque
 nunca sean impresos en papel, o en cualquier otro medio distinto al original.
 
@@ -278,7 +288,6 @@ Artículo 2.010. — Facultades para la Administración de Documentos Inservible
 El Juez Presidente del Tribunal Supremo o el Director Administrativo de los Tribunales
 por delegación de éste, establecerá las normas y el procedimiento para vender los documentos
 oficiales, judiciales y cualesquiera otros documentos que declare inservibles una vez destruidos e
-
 irreproducibles conforme a las Normas del Programa de Conservación y Disposición de
 Documentos de la Rama Judicial, y que tengan valor comercial en el mercado de compra y venta
 de papeles para proceder a su venta. Las normas y el procedimiento aprobado a esos fines, estará
@@ -361,6 +370,7 @@ funciones judiciales pero retendrá, a todos los fines pertinentes a su cargo, l
 de juez mientras desempeñe las funciones asignadas. Durante tal período devengará el sueldo
 correspondiente al puesto de confianza o el correspondiente a su cargo de juez, el que sea mayor,
 y una vez cese en el mismo, recibirá aquel sueldo que le habría correspondido si hubiera
+
 continuado las funciones ininterrumpidamente en su cargo de juez del Tribunal General de Justicia.
 Tal designación no afectará el transcurso del término de nombramiento correspondiente al cargo
 de juez del Tribunal General de Justicia que ostente ni los derechos al amparo de las disposiciones
@@ -455,6 +465,7 @@ cumplimiento cabal de los deberes de sus empleados, funcionarios, juezas y juece
 
 Asimismo, se reafirma que la Rama Judicial continuará en el cumplimiento con el control de
 los gastos en la contratación y el uso oficial del equipo y de los artefactos de la tecnología de la
+
 comunicación, a tenor con el Artículo VI, Sección 9 de la Constitución del Estado Libre Asociado
 de Puerto Rico; la Ley Núm. 201 de 22 de agosto de 2003, según enmendada; la Ley Núm. 286 de
 20 de diciembre de 2002; la Ley Núm. 177 de 21 de diciembre de 2001; y la Ley Núm. 345 de 2
@@ -501,6 +512,7 @@ Artículo 2.019. — Comienzo y Vencimiento de términos (4 L.P.R.A. § 24q)
 
 El término de un nombramiento para ocupar el cargo de Juez Municipal, Juez Superior o
 Juez del Tribunal de Apelaciones comenzará a transcurrir en la fecha desde que el Gobernador
+
 extienda el nombramiento mediante la expedición de la credencial correspondiente. El Gobernador
 notificará en un término de un (1) día laborable a la Oficina de Administración de los Tribunales
 y al Senado de Puerto Rico, la fecha en que expidió las credenciales para estos jueces.
@@ -546,13 +558,13 @@ o en leyes especiales.
 de parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto
 pendiente ante el Tribunal de Apelaciones cuando se plantee la existencia de un conflicto entre
 decisiones previas del Tribunal de Apelaciones, se planteen cuestiones noveles de derecho, o
+
 se planteen cuestiones de alto interés público que incluyan cualquier cuestión constitucional
 sustancial al amparo de la Constitución del Estado Libre Asociado de Puerto Rico o de la
 Constitución de Estados Unidos.
 (f) Mediante auto de certificación, a ser expedido discrecionalmente, motu proprio o a solicitud
 de parte, podrá traer inmediatamente ante sí para considerar y resolver cualquier asunto
 pendiente ante el Tribunal de Primera Instancia cuando se plantee la existencia de un conflicto
-
 entre decisiones previas del Tribunal de Apelaciones, se planteen cuestiones noveles de
 derecho, o se planteen cuestiones de alto interés público que incluyan cualquier cuestión
 constitucional sustancial al amparo de la Constitución de Puerto Rico o de la Constitución de
@@ -598,11 +610,8 @@ las disposiciones de la Ley Núm. 170 de 12 de agosto de 1998, según enmendada,
 “Ley de Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
 El Tribunal de Apelaciones deberá cumplir con el objetivo de esta Ley de dar mayor acceso
-
 a la ciudadanía a los procesos judiciales. Deberá ofrecer acceso fácil, económico y efectivo a sus
-
 procedimientos, eliminando obstáculos y barreras que impidan impartir justicia apelativa a los
-
 ciudadanos con reclamos válidos.
 
 Artículo 4.003. — Jueces, número, requisitos (4 L.P.R.A. § 24v)
@@ -648,12 +657,12 @@ estos casos, la mera presentación del recurso no paralizará el trámite en el 
 agencia administrativa ni será obligatoria la comparecencia del Estado Libre Asociado ante
 el foro apelativo a menos que así lo determine el Tribunal. El procedimiento a seguir será
 de acuerdo con lo establecido por la Ley Núm. 170 de 12 de agosto de 1988, según
+
 enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del Estado
 Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
 (d) Cualquier panel del Tribunal de Apelaciones podrá expedir autos de hábeas corpus y de
 mandamus. Asimismo, cada uno de los jueces de dicho Tribunal podrá conocer en primera
 instancia de los recursos de hábeas corpus y mandamus, pero su resolución en tales casos
-
 estará sujeta a revisión por el Tribunal de Apelaciones, en cuyo caso, siempre que ello fuera
 solicitado por parte interesada dentro de los diez (10) días después que le fuera notificada,
 el Tribunal Supremo nombrará un panel especial no menor de tres (3) jueces ni mayor de
@@ -691,6 +700,7 @@ Artículo 5.001. — Jurisdicción, naturaleza y organización (4 L.P.R.A. § 25
 
 El Tribunal de Primera Instancia será un tribunal de jurisdicción original general, con
 autoridad para actuar a nombre y por la autoridad del Estado Libre Asociado de Puerto Rico, en
+
 todo caso o controversia que surja dentro de la demarcación territorial de Puerto Rico. Estará
 compuesto por jueces superiores y jueces municipales.
 
@@ -793,6 +803,7 @@ Artículo 5.005. — Sedes y Salas; Sesiones; Jurados. (4 L.P.R.A. § 25e)
 El Tribunal de Primera Instancia tendrá sedes y salas y celebrará sesiones en las siguientes
 Regionales Judiciales: San Juan, Bayamón, Arecibo, Aguadilla, Mayagüez, Ponce, Guayama,
 Humacao, Caguas, Aibonito, Utuado, Carolina y Fajardo. A solicitud del Tribunal Supremo,
+
 fundamentada en los propósitos de proveer mayor acceso a la ciudadanía y contar con un sistema
 judicial efectivo y rápido, la Asamblea Legislativa podrá variar el establecimiento de estas sedes.
 
@@ -801,7 +812,6 @@ judiciales que comprenden las salas del Tribunal de Primera Instancia, de confor
 reglas de administración que adopte a esos fines. El Tribunal de Primera Instancia sesionará en
 cada municipio donde se haya establecido una sede. El Tribunal Supremo podrá establecer, de
 conformidad con las reglas de administración que adopte a esos fines, salas municipales que
-
 atiendan los asuntos de dos (2) o más municipios contiguos, cuando el establecer una sala en cada
 uno de dichos municipios por separado resulte en una sub-utilización de los recursos de cada una
 de dichas salas.
@@ -846,6 +856,7 @@ que surjan de cualquier ley que imponga cualquier tipo de contribución o tribut
 Gobierno de Puerto Rico, cualquiera de sus instrumentalidades o subdivisiones; cualquier ley
 especial que conceda créditos contributivos, así como cualquier ley especial que conceda exención
 contributiva cobijadas por algún decreto, resolución o concesión de exención contributiva. Además
+
 atenderá los casos de delitos económicos que surjan de: (i) violaciones al “Código de Rentas
 Internas de Puerto Rico de 2011,” según enmendado, así como a otras leyes especiales en asuntos
 de materia compleja tales como, pero sin limitarse a, la Ley Núm. 55 de 12 de mayo de 1933,
@@ -853,7 +864,6 @@ según enmendada, conocida como la “Ley de Bancos”, la Ley Núm. 255 de 28 d
 2002”, según enmendada, conocida como la “Ley de Sociedades y Cooperativas de Ahorro y
 Crédito”, y la Ley Núm. 60 de 18 de junio de 1963, según enmendada, conocida como la “Ley
 Uniforme de Valores”; (ii) violaciones de ley derivadas y/o cometidas de los delitos descritos en
-
 el inciso anterior; y (iii) aquellos otros que determine el Tribunal Supremo, mediante las reglas de
 administración que adopte a esos fines.
 
@@ -897,6 +907,7 @@ transcripción (4 L.P.R.A. § 25f)
 
 Se autoriza el uso de grabadoras electrónicas en todo procedimiento de la competencia del
 Tribunal de Primera Instancia de Puerto Rico. Asimismo se autoriza la transcripción de dichas
+
 grabaciones mediante el uso de funcionarios del propio tribunal a los fines de revisar
 procedimientos de ese tribunal para cualquier recurso ante el Tribunal Supremo o el Tribunal de
 Apelaciones de Puerto Rico y para cualquier otro uso de conformidad con la ley.
@@ -950,7 +961,6 @@ jueces una o varias de las siguientes medidas disciplinarias:
 (b) Suspensión de empleo y sueldo;
 (c) Limitaciones al ejercicio de la abogacía, incluyendo el desaforo;
 (d) Censura;
-
 (e) Amonestación; o
 (f) Cualquier otra medida remediativa.
 
@@ -1073,7 +1083,7 @@ de la Judicatura de 2003.
 Artículo 9.002. — Cláusula Derogatoria (4 L.P.R.A. § 24b nota)
 
 Se deroga el Plan de Reorganización de la Rama Judicial Núm. 1 de 28 de julio de 1994,
-según enmendado, conocido como “Ley de la Judicatura 1994”; las disposiciones agentes de la
+según enmendado, conocido como “Ley de la Judicatura 1994”; las disposiciones vigentes de la
 Ley Núm. 11 de 24 de julio de 1952, según enmendada, que quedaron provisionalmente en vigor,
 así como cualquier ley cuyas disposiciones sean contrarias a esta Ley.
 
@@ -1093,19 +1103,18 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
-
-web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
