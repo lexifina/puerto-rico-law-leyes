@@ -13,7 +13,8 @@ Ley Núm. 12 de 10 de enero de 2024
 Ley Núm. 16 de 10 de enero de 2024
 Ley Núm. 52 de 18 de marzo de 2024
 Ley Núm. 75 de 10 de mayo de 2024
-Ley Núm. 159 de 13 de agosto de 2024)
+Ley Núm. 159 de 13 de agosto de 2024
+Ley Núm. 24 de 2 de junio de 2025)
 
 Para establecer la “Ley de Armas de Puerto Rico de 2020”, a los fines de crear una nueva ley
 que se atempere a la realidad actual buscando un balance entre el derecho constitucional
@@ -42,8 +43,8 @@ regulaban la tenencia y el uso de armas de fuego en Puerto Rico como un privileg
 “doctrina del privilegio”, logró mayor arraigo luego del caso de Pueblo v. Del Río, 113 D.P.R. 684
 (1982), convirtiéndose Puerto Rico en el bastión nacional, tratándose de leyes restrictivas que
 regulasen la tenencia y uso de armas de fuego. Posteriormente dichas leyes fueron derogadas y
-sustituidas por la Ley 404-2000, según enmendada, conocida como “Ley de Armas”, la cual
 
+sustituidas por la Ley 404-2000, según enmendada, conocida como “Ley de Armas”, la cual
 representó una leve mejoría, pero, aun así, una Ley fundamentada en la “doctrina del privilegio”.
 Esto, basado en la hipótesis de que las armas legales, en manos de los ciudadanos que se han
 sometido al proceso de obtenerlas legalmente, proliferan la criminalidad.
@@ -108,54 +109,59 @@ Artículo 1.02. — Definiciones. (25 L.P.R.A. § 461a)
 
 Para efectos de esta Ley, los siguientes términos tendrán el significado que a continuación se
 expresa:
-(a) “Agente del Orden Público” — significa aquel integrante u oficial del Gobierno del Estado
 
-Libre Asociado de Puerto Rico o de Estados Unidos de América, así como cualquier
-subdivisión política de Puerto Rico o de Estados Unidos, entre cuyos deberes se encuentra el
-proteger a las personas y la propiedad, mantener el orden y la seguridad pública; y efectuar
-arrestos. Esto incluye, pero sin limitarse, a todo integrante del Negociado de la Policía de
-Puerto Rico, de la Policía Municipal, del Negociado de Investigaciones Especiales, Cuerpo de
-Vigilantes del Departamento de Recursos Naturales y Ambientales, Oficiales de Custodia del
-Departamento de Corrección, del Programa de Servicios con Antelación al Juicio, de la
-Guardia Nacional, Agente de Seguridad de la Autoridad de Puertos, mientras se encuentren en
-funciones o ejercicios oficiales, los Inspectores del Negociado de Transporte y Otros Servicios
-Públicos, los Agentes Especiales Fiscales y los Agentes e Inspectores de Rentas Internas del
-Departamento de Hacienda y los Alguaciles de la Rama Judicial de Puerto Rico y de los del
-tribunal federal con jurisdicción en todo Puerto Rico.
-(b) “Ametralladora o Arma Automática” — significa aquella arma de fuego, que, sin importar
-su descripción, tamaño, o nombre por el que se conozca, cargada o descargada, pueda disparar
-repetida o automáticamente más de una bala o de forma continua un número de balas
-contenidas en un abastecedor, cinta o cualquier otro receptáculo, mediante una sola presión del
-gatillo. El término “ametralladora” incluye también el de subametralladora, así como cualquier
-otra arma de fuego provista de un dispositivo para disparar automáticamente la totalidad o
-parte de las balas o municiones contenidas en el abastecedor, cinta u otro receptáculo mediante
-una sola presión del gatillo o cualquier pieza, artefacto individual o combinación de las partes
-de un arma de fuego, destinada y con la intención de convertir, modificar o alterar dicha arma
-en una ametralladora.
+(a) “Agente del Orden Público” — significa aquel integrante u oficial del Gobierno de Puerto
+Rico o de Estados Unidos de América, así como cualquier subdivisión política de Puerto
+Rico o de Estados Unidos, entre cuyos deberes se encuentra el proteger a las personas y la
+propiedad, mantener el orden y la seguridad pública; y efectuar arrestos. Esto incluye, pero
+sin limitarse, a todo integrante del Negociado de la Policía de Puerto Rico, de la Policía
+Municipal, del Negociado de Investigaciones Especiales, Cuerpo de Vigilantes del
+Departamento de Recursos Naturales y Ambientales, Oficiales de Custodia y Oficiales de
+Servicios Juveniles del Departamento de Corrección y Rehabilitación, del Programa de
+Servicios con Antelación al Juicio, de la Guardia Nacional, Agente de Seguridad de la
+Autoridad de Puertos, mientras se encuentren en funciones o ejercicios oficiales, los
+Inspectores del Negociado de Transporte y Otros Servicios Públicos, los Agentes de Juegos
+de la Comisión de Juegos del Gobierno de Puerto Rico, los Agentes Especiales Fiscales y
+los Agentes e Inspectores de Rentas Internas del Departamento de Hacienda, los
+Inspectores de Salud adscritos a la División de Sustancias Controladas del Departamento
+de Salud y los Alguaciles de la Rama Judicial de Puerto Rico y de los del tribunal federal
+con jurisdicción en todo Puerto Rico.
+
+(b) “Ametralladora o Arma Automática” — significa aquella arma de fuego, que, sin
+importar su descripción, tamaño, o nombre por el que se conozca, cargada o descargada,
+pueda disparar repetida o automáticamente más de una bala o de forma continua un número
+de balas contenidas en un abastecedor, cinta o cualquier otro receptáculo, mediante una
+sola presión del gatillo. El término “ametralladora” incluye también el de subametralladora,
+así como cualquier otra arma de fuego provista de un dispositivo para disparar
+automáticamente la totalidad o parte de las balas o municiones contenidas en el
+abastecedor, cinta u otro receptáculo mediante una sola presión del gatillo o cualquier
+pieza, artefacto individual o combinación de las partes de un arma de fuego, destinada y
+con la intención de convertir, modificar o alterar dicha arma en una ametralladora.
+
 (c) “Arma” — significa toda arma de fuego, arma blanca o cualquier otro tipo de arma,
 independientemente de su denominación.
 
 (d) “Arma Blanca” — significa un objeto punzante, cortante o contundente que pueda ser
-utilizado como un instrumento de agresión, capaz de infligir grave daño corporal, incluso la
-muerte. Esta definición no incluye estos tipos de artefactos, mientras sean utilizados con fines
-de trabajo, arte, oficio o deporte.
-
-(e) “Arma de Fuego” — es cualquier arma que, sin importar el nombre, sea capaz de lanzar un
-proyectil o proyectiles por acción de una explosión. El termino arma de fuego incluye, pero no
-se limita a, pistola, revolver, escopeta, rifle, carabina, incluyendo el marco, armazón o el
-receptor donde el manufacturero coloca el número de serie de tales armas. Esta definición no
-incluye aquellos artefactos tales como, pero sin limitarse a, las pistolas de clavos utilizadas en
-la construcción, artefactos para lanzar señales de pirotecnia o líneas, mientras se utilicen con
+utilizado como un instrumento de agresión, capaz de infligir grave daño corporal, incluso
+la muerte. Esta definición no incluye estos tipos de artefactos, mientras sean utilizados con
 fines de trabajo, arte, oficio o deporte.
+
+(e) “Arma de Fuego” — es cualquier arma que, sin importar el nombre, sea capaz de lanzar
+un proyectil o proyectiles por acción de una explosión. El termino arma de fuego incluye,
+pero no se limita a, pistola, revolver, escopeta, rifle, carabina, incluyendo el marco,
+armazón o el receptor donde el manufacturero coloca el número de serie de tales armas.
+Esta definición no incluye aquellos artefactos tales como, pero sin limitarse a, las pistolas
+de clavos utilizadas en la construcción, artefactos para lanzar señales de pirotecnia o líneas,
+mientras se utilicen con fines de trabajo, arte, oficio o deporte.
 
 (f) “Arma Larga” — significa cualquier escopeta, rifle o arma de fuego diseñada para ser
 disparada desde el hombro.
 
-(g) “Arma Neumática” — es cualquier arma, que sin importar el nombre por el cual se conozca,
-mediante la liberación de gas o mezcla de gases comprimidos sea capaz de impulsar uno (1) o
-más proyectiles.
+(g) “Arma Neumática” — es cualquier arma, que sin importar el nombre por el cual se
+conozca, mediante la liberación de gas o mezcla de gases comprimidos sea capaz de
+impulsar uno (1) o más proyectiles.
 
-(h) “Arma de Fuego Antigua” se define como:
+(h)“Arma de Fuego Antigua” se define como:
 (1) cualquier arma de fuego, pistola, escopeta o fusil de mecha (“matchlock”) o de chispa
 (“flintlock”), vaina de percusión (“percussion cap”) manufacturado en o antes de
 1898; o
@@ -178,146 +184,155 @@ cañón (“muzzle loading weapon”), o que pueda ser convertida para ser capaz
 de disparar munición de tipo fijo mediante el reemplazo del cañón (“barrel”),
 cerrojo (“bolt”), ánima (“breech lock”), o cualesquiera combinación de estas.
 
-(i) “Armero” — Significa cualquier persona natural o jurídica que posee una licencia de armero
-por sí o por medio de sus agentes o empleados, compre o introduzca para la venta, cambie,
-permute, ofrezca en venta o exponga a la venta, o tenga a la venta en su establecimiento
-comercial cualquier arma de fuego o municiones, o que realice cualquier trabajo mecánico o
-cosmético para un tercero en cualquier arma de fuego o municiones.
+(i) “Armero” — Significa cualquier persona natural o jurídica que posee una licencia de
+armero por sí o por medio de sus agentes o empleados, compre o introduzca para la venta,
+cambie, permute, ofrezca en venta o exponga a la venta, o tenga a la venta en su
 
+establecimiento comercial cualquier arma de fuego o municiones, o que realice cualquier
+trabajo mecánico o cosmético para un tercero en cualquier arma de fuego o municiones.
 (j) “Armor Piercing” — significa aquel proyectil que pueda ser usado en armas de fuego, que
 esté construido enteramente (excluyendo la presencia o trazas de otras sustancias) o de una
 combinación de aleación de tungsteno, acero, hierro, latón, bronce, berilio cúprico o uranio
 degradado; o un proyectil de cubierta completa mayor de calibre punto veintidós (.22),
-diseñado e intencionado para usarse en armas de fuego y cuya cubierta tenga un peso de más
-de veinticinco (25) por ciento de su peso total. Excluye toda munición designada no tóxica,
-requerida por legislación ambiental federal o estatal o reglamentación de caza para esos
-propósitos, proyectiles desintegrables diseñados para tiro al blanco, o cualquier proyectil que
-se determine por el Secretario del Tesoro de Estados Unidos que su uso primario es para
-propósito deportivo, o cualquier otro proyectil o núcleo de proyectil en cual dicho Secretario
-encuentre que su uso primordial es para fines industriales, incluyendo cargas usadas en equipos
-de perforación de pozos de petróleo o de gas.
-
-(k) “Asociación de Tiro” — significa cualquier asociación bona fide de deportistas o practicantes
-de tiro, debidamente instituida y reconocida nacionalmente o internacionalmente, que posea
-un reglamento que regule una disciplina particular de tiro, y la cual celebre o participe de
-competencias a nivel nacional y/o internacional, en forma ordenada, bajo la supervisión de
-árbitros o jueces, y sistemas de clases basados en puntuación con propósito de elegir un
-ganador o ganadores.
-
-(l) “Certificado de Uso y Manejo” — significa aquel documento que acredita la participación y
-cumplimiento en el Curso de Uso y Manejo de Armas de Fuego.
-
+diseñado e intencionado para usarse en armas de fuego y cuya cubierta tenga un peso de
+más de veinticinco (25) por ciento de su peso total. Excluye toda munición designada no
+tóxica, requerida por legislación ambiental federal o estatal o reglamentación de caza para
+esos propósitos, proyectiles desintegrables diseñados para tiro al blanco, o cualquier
+proyectil que se determine por el Secretario del Tesoro de Estados Unidos que su uso
+primario es para propósito deportivo, o cualquier otro proyectil o núcleo de proyectil en
+cual dicho Secretario encuentre que su uso primordial es para fines industriales, incluyendo
+cargas usadas en equipos de perforación de pozos de petróleo o de gas.
+(k) “Asociación de Tiro” — significa cualquier asociación bona fide de deportistas o
+practicantes de tiro, debidamente instituida y reconocida nacionalmente o
+internacionalmente, que posea un reglamento que regule una disciplina particular de tiro,
+y la cual celebre o participe de competencias a nivel nacional y/o internacional, en forma
+ordenada, bajo la supervisión de árbitros o jueces, y sistemas de clases basados en
+puntuación con propósito de elegir un ganador o ganadores.
+(l) “Certificado de Uso y Manejo” — significa aquel documento que acredita la
+participación y cumplimiento en el Curso de Uso y Manejo de Armas de Fuego.
 (m)“Comisionado” — significa el Comisionado del Negociado de la Policía de Puerto Rico.
 (n) “Comité” — significa el Comité Interagencial para Combatir el Tráfico Ilegal de Armas,
-
 establecido en esta Ley.
 (o) “Escopeta” — significa un arma de fuego de cañón largo con uno (1) o más cañones con
-
-interiores lisos, diseñada para ser disparada desde el hombro, la cual puede disparar cartuchos
-de uno (1) o más proyectiles. Puede ser alimentada manualmente o por abastecedor o
-receptáculo, y se puede disparar de manera manual, automática o semiautomática. Esta
-definición incluirá las escopetas con el cañón cortado a menos de dieciocho (18) pulgadas.
-(p) “Federación de Tiro” — significa cualquier federación adscrita al Comité Olímpico de Puerto
-Rico que represente el deporte de tiro.
-(q) “Licencia de Armas” — significa aquella licencia concedida por la Oficina de Licencias de
-Armas que autorice a una persona a poseer y portar armas de fuego y sus municiones.
-(r) “Licencia de Armero” — significa aquella licencia concedida por la Oficina de Licencias de
-Armas que autorice a una persona natural o jurídica para que se dedique al negocio de armero.
+interiores lisos, diseñada para ser disparada desde el hombro, la cual puede disparar
+cartuchos de uno (1) o más proyectiles. Puede ser alimentada manualmente o por
+abastecedor o receptáculo, y se puede disparar de manera manual, automática o
+semiautomática. Esta definición incluirá las escopetas con el cañón cortado a menos de
+dieciocho (18) pulgadas.
+(p) “Federación de Tiro” — significa cualquier federación adscrita al Comité Olímpico de
+Puerto Rico que represente el deporte de tiro.
+(q) “Licencia de Armas” — significa aquella licencia concedida por la Oficina de Licencias
+de Armas que autorice a una persona a poseer y portar armas de fuego y sus municiones.
+(r) “Licencia de Armero” — significa aquella licencia concedida por la Oficina de Licencias
+de Armas que autorice a una persona natural o jurídica para que se dedique al negocio de
+armero.
 (s) “Licencia de Caza Deportiva” — significa aquel permiso concedido por el Secretario del
-Departamento de Recursos Naturales y Ambientales que autorice a una persona a practicar la
-caza deportiva en Puerto Rico.
+Departamento de Recursos Naturales y Ambientales que autorice a una persona a practicar
+la caza deportiva en Puerto Rico.
 (t) “Licencia de Club de Tiro” — significa aquella licencia concedida por la Oficina de
-Licencias de Armas que autorice a un club u organización que estén constituidos conforme a
-lo que requiere esta Ley, para que en sus facilidades se practique tiro al blanco.
-(u) “Licencia Especial de Armas Largas para el Transporte de Valores” — significa aquella
-licencia concedida por la Oficina de Licencias de Armas que autorice a una Agencia de
-Seguridad que se dedique al transporte de valores en vehículos blindados a comprar, poseer,
+Licencias de Armas que autorice a un club u organización que estén constituidos conforme
+a lo que requiere esta Ley, para que en sus facilidades se practique tiro al blanco.
 
-disponer y mantener en su lugar de negocio un depósito para armas largas y sus
+(u) “Licencia Especial de Armas Largas para el Transporte de Valores” — significa
+aquella licencia concedida por la Oficina de Licencias de Armas que autorice a una Agencia
+de Seguridad que se dedique al transporte de valores en vehículos blindados a comprar,
+poseer, disponer y mantener en su lugar de negocio un depósito para armas largas y sus
 correspondientes municiones.
-(v) “Licencia Especial para Menores” — significa aquella licencia concedida por la Oficina de
-Licencias de Armas que autorice a un menor de edad, por el término de vigencia de la licencia
-de armas del padre, madre, tutor o encargado, a que practiquen el deporte de tiro con armas de
-fuego, siempre que tengan al menos siete (7) años cumplidos y medie la autorización del padre,
-madre, tutor o el custodio, y que este posea a su vez una licencia de armas vigente.
-(w) “Munición” – significa cualquier bala, cartucho, proyectil, perdigón o cualquier carga, que se
-ponga o pueda ponerse en un arma para ser disparada.
-(x) “Munición de Tipo Fijo” — significa aquella munición que está completamente ensamblada,
-entiéndase con casquillo, pólvora, fulminante y proyectil.
+
+(v) “Licencia Especial para Menores” — significa aquella licencia concedida por la Oficina
+de Licencias de Armas que autorice a un menor de edad, por el término de vigencia de la
+licencia de armas del padre, madre, tutor o encargado, a que practiquen el deporte de tiro
+con armas de fuego, siempre que tengan al menos siete (7) años cumplidos y medie la
+autorización del padre, madre, tutor o el custodio, y que este posea a su vez una licencia de
+armas vigente.
+
+(w) “Munición” – significa cualquier bala, cartucho, proyectil, perdigón o cualquier carga, que
+se ponga o pueda ponerse en un arma para ser disparada.
+
+(x) “Munición de Tipo Fijo” — significa aquella munición que está completamente
+ensamblada, entiéndase con casquillo, pólvora, fulminante y proyectil.
+
 (y) “National Crime Information Center (NCIC)” — significa el sistema de información
-computadorizada de data de justicia criminal establecido por el Negociado de Investigaciones
-Federales (FBI, por sus siglas en inglés) como un servicio para las agencias de orden público
-estatal y federal.
-(z) “National Instant Criminal Background Check System (NICS)” — significa el sistema de
-información computadorizada de data administrado por el Negociado de Investigaciones
+computadorizada de data de justicia criminal establecido por el Negociado de
+Investigaciones Federales (FBI, por sus siglas en inglés) como un servicio para las agencias
+de orden público estatal y federal.
+
+(z) “National Instant Criminal Background Check System (NICS)” — significa el sistema
+de información computadorizada de data administrado por el Negociado de Investigaciones
 Federales (FBI, por sus siglas en inglés), el cual todo armero debe contactar o acceder para
 requerir información sobre si una persona puede poseer un arma sin violar las disposiciones
-legales del Gun Control Act of 1968, Public Law 90-618, 18 U.S.C. § 923, según enmendada.
+legales del Gun Control Act of 1968, Public Law 90-618, 18 U.S.C. § 923, según
+enmendada.
+
 (aa) “Oficina de Licencias de Armas” — significa aquella unidad del Negociado de la Policía
-de Puerto Rico, encargada de todo lo relacionado a la expedición de Licencias de Armas y el
-Registro Electrónico. La Oficina de Licencias de Armas es conocida como la División de
-Registro de Armas y Expedición de Licencias dentro del organigrama del Negociado de la
-Policía de Puerto Rico.
+de Puerto Rico, encargada de todo lo relacionado a la expedición de Licencias de Armas y
+el Registro Electrónico. La Oficina de Licencias de Armas es conocida como la División
+de Registro de Armas y Expedición de Licencias dentro del organigrama del Negociado de
+la Policía de Puerto Rico.
+
 (bb) “Negociado de la Policía” — significa el Negociado de la Policía de Puerto Rico.
-(cc) “Parte de Arma de Fuego” — significa cualquier artículo que de ordinario estaría unido a
-un arma de fuego siendo parte necesaria para la operación de dicha arma y esencial al proceso
-de disparar un proyectil.
+(cc) “Parte de Arma de Fuego” — significa cualquier artículo que de ordinario estaría unido
+
+a un arma de fuego siendo parte necesaria para la operación de dicha arma y esencial al
+proceso de disparar un proyectil.
 (dd) “Pistola” — significa cualquier arma de fuego que no tenga cilindro, la cual se carga
-manualmente o por un abastecedor, no diseñado para ser disparado del hombro, capaz de ser
-disparada en forma semiautomática o un disparo a la vez, dependiendo de su clase.
-(ee) “Portar de Forma Ostentosa” — significa el acto de portar un arma de fuego, presumiendo
-la misma de manera desafiante.
-(ff) “Precarista” significa aquella persona que usa y disfruta gratuitamente de un bien inmueble,
-sin tener título para ello, por tolerancia o por inadvertencia del dueño.
-(gg) “Portación” — significa la posesión inmediata o la tenencia física de una o más armas de
-fuego, cargadas o descargadas, sobre la persona del portador o a su alcance inmediato. Por
-alcance inmediato se entenderá al alcance de su mano y la transportación de las mismas.
+manualmente o por un abastecedor, no diseñado para ser disparado del hombro, capaz de
+ser disparada en forma semiautomática o un disparo a la vez, dependiendo de su clase.
+(ee) “Portar de Forma Ostentosa” — significa el acto de portar un arma de fuego,
+presumiendo la misma de manera desafiante.
+(ff) “Precarista” significa aquella persona que usa y disfruta gratuitamente de un bien
+inmueble, sin tener título para ello, por tolerancia o por inadvertencia del dueño.
+(gg) “Portación” — significa la posesión inmediata o la tenencia física de una o más armas
+de fuego, cargadas o descargadas, sobre la persona del portador o a su alcance inmediato.
+Por alcance inmediato se entenderá al alcance de su mano y la transportación de las mismas.
+
 (hh)“Registro Criminal Integrado o (RCI)” — significa el Registro Criminal Integrado del
-Departamento de Justicia de Puerto Rico, el cual es un sistema de información computarizado
-de casos criminales activos en el Tribunal, órdenes de protección y órdenes de arresto
-expedidas por determinaciones de causa para arresto y por la Junta de Libertad bajo Palabra.
+Departamento de Justicia de Puerto Rico, el cual es un sistema de información
+computarizado de casos criminales activos en el Tribunal, órdenes de protección y órdenes
+de arresto expedidas por determinaciones de causa para arresto y por la Junta de Libertad
+bajo Palabra.
 
-(ii) “Registro Electrónico” — significa el registro digital para almacenar la data relacionada a las
-licencias de armas y todas las transacciones de armas de fuego y municiones por parte de la
-persona tenedora de una de estas.
+(ii) “Registro Electrónico” — significa el registro digital para almacenar la data relacionada
+a las licencias de armas y todas las transacciones de armas de fuego y municiones por parte
+de la persona tenedora de una de estas.
 
-(jj) “Revólver” — Significa cualquier arma de fuego que contenga un cilindro giratorio con varias
-cámaras que, con la acción de apretar el gatillo o montar el martillo del arma, se alinea con el
-cañón, poniendo la bala en posición de ser disparada.
+(jj) “Revólver” — Significa cualquier arma de fuego que contenga un cilindro giratorio con
+varias cámaras que, con la acción de apretar el gatillo o montar el martillo del arma, se
+alinea con el cañón, poniendo la bala en posición de ser disparada.
 
-(kk) “Rifle” — significa cualquier arma de fuego diseñada para ser disparada desde el hombro,
-que dispara uno o tres proyectiles. Puede ser alimentada manual o automáticamente por un
-abastecedor o receptáculo y se puede disparar de manera manual o semiautomática. El término
-"rifle" incluye el término "carabina".
+(kk) “Rifle” — significa cualquier arma de fuego diseñada para ser disparada desde el
+hombro, que dispara uno o tres proyectiles. Puede ser alimentada manual o
+automáticamente por un abastecedor o receptáculo y se puede disparar de manera manual
+o semiautomática. El término "rifle" incluye el término "carabina".
 
 (ll) “Silenciador de Arma de Fuego” — es cualquier artefacto, dispositivo o mecanismo para
 silenciar, amortiguar o disminuir el sonido de un arma de fuego, incluyendo cualquier
 combinación de partes, diseñado, rediseñados o destinados para su uso en el montaje o la
 fabricación, y/o cualquier parte destinada sólo para el uso a tales propósitos.
 
-(mm) “Transportar” — significa la posesión, mediata o inmediata de una o más armas de fuego
-descargadas, dentro de un estuche cerrado, y el cual no esté a simple vista, con el fin de
-trasladarlas entre lugares. Dicha transportación deberá realizarse por una persona con licencia
-de armas vigente.
+(mm) “Transportar” — significa la posesión, mediata o inmediata de una o más armas de
+fuego descargadas, dentro de un estuche cerrado, y el cual no esté a simple vista, con el fin
+de trasladarlas entre lugares. Dicha transportación deberá realizarse por una persona con
+licencia de armas vigente.
 
-(nn) Vehículo” — significa cualquier medio que sirva para transportar personas o cosas por tierra,
-mar o aire.
+(nn) Vehículo” — significa cualquier medio que sirva para transportar personas o cosas por
+tierra, mar o aire.
 
-(oo) “Zona Escolar” — significa los predios del plantel escolar, ya sea público o privado, en uso,
-dentro o fuera de horas de clase, su área de estacionamiento y áreas verdes, así como todo el
-tramo de vía pública situado frente a una escuela, más el tramo de la vía pública a cada lado
-del frente de una escuela y con una longitud variable, debidamente identificada con las señales
-de tránsito correspondientes y a cien (100) metros perimetrales al plantel, la distancia que sea
-mayor.
+(oo) “Zona Escolar” — significa los predios del plantel escolar, ya sea público o privado, en
+uso, dentro o fuera de horas de clase, su área de estacionamiento y áreas verdes, así como
+todo el tramo de vía pública situado frente a una escuela, más el tramo de la vía pública a
+cada lado del frente de una escuela y con una longitud variable, debidamente identificada
+con las señales de tránsito correspondientes y a cien (100) metros perimetrales al plantel,
+la distancia que sea mayor.
 
-(pp) “Zona Universitaria” — significa los predios del campus universitario y/o instituto técnico
-de enseñanza superior, ya sea público o privado, su área de estacionamiento y áreas verdes, y
-aquellos edificios fuera de dicho campus pertenecientes a la institución de educación superior,
-y cualquier distancia a cien (100) metros perimetrales del campus o edificios universitarios
-fuera del campus.
+(pp) “Zona Universitaria” — significa los predios del campus universitario y/o instituto
+técnico de enseñanza superior, ya sea público o privado, su área de estacionamiento y áreas
+verdes, y aquellos edificios fuera de dicho campus pertenecientes a la institución de
+educación superior, y cualquier distancia a cien (100) metros perimetrales del campus o
+edificios universitarios fuera del campus.
 
-(qq) “BATFE o ATF” — significa el Negociado de Armas, Alcohol, Tabaco y Explosivos, por
-sus siglas en ingles.
+(qq) “BATFE o ATF” — significa el Negociado de Armas, Alcohol, Tabaco y Explosivos,
+por sus siglas en ingles.
 
 CAPÍTULO II
 LICENCIA Y REGLAMENTACIÓN
@@ -390,24 +405,19 @@ o enviar armas de fuego o municiones.
 
 (b) La solicitud para la expedición de una licencia de armas, deberá contener la siguiente
 información del peticionario:
-
 (1) Nombre completo incluyendo sus apellidos.
 (2) Dirección residencial y postal.
 (3) Número de teléfono residencial o celular.
 (4) En caso de tener, dirección de correo electrónico.
 (5) Fecha y lugar de nacimiento.
 (6) Datos descriptivos de las personas, entiéndase, sexo, color de ojos y pelo, peso y
-
 estatura.
 (7) Número de Seguro Social.
 (8) Número de licencia de conducir, pasaporte o cualquier otra identificación oficial
-
 emitida por el Gobierno, que el Comisionado disponga por reglamento.
 (9) En caso de ser extranjero o residente legal, deberá incluir el número de registración de
-
 extranjero o cualquier otro documento que certifique su presencia legal en Puerto Rico.
 (10) La solicitud para la expedición de una licencia de armas deberá ser cumplimentada
-
 bajo juramento ante notario, atestando la veracidad de su contenido y que cumple con
 todos los requisitos dispuesto en esta Ley aplicable. En el caso de los no residentes,
 deberán acompañar la solicitud por una declaración jurada ante una persona autorizada
@@ -2666,18 +2676,18 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato (email: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
-de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
