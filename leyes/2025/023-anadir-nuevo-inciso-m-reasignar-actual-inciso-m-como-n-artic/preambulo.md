@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 23 de 2 de junio de 2025
+
+Para añadir un nuevo inciso (M) y reasignar el actual inciso (M), como (N), en el Artículo 2.050 de la Ley 194-2011, según enmendada, mejor conocida como el “Código de Seguros de Salud Puerto Rico”, a los fines de disponer que, los planes médicos del mercado individual que actualmente están cobijados bajo la política de transición promulgada en noviembre de 2013 por el Departamento de Salud y Servicios Humanos de los Estados Unidos, puedan renovarse de manera indefinida y establecer requisitos; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El acceso amplio e ininterrumpido a servicios de salud para toda la ciudadanía es una prioridad de política pública de todo gobierno. Este ha sido un reto de gran magnitud, tanto a nivel del gobierno de Puerto Rico, como del gobierno federal. Por tal razón, resulta imprescindible garantizar que todo nuestro ordenamiento jurídico sea cónsono con dicho objetivo y, a su vez, velar que aquellos sectores de la población con menor poder adquisitivo no queden rezagados en la consecución de tan loables objetivos.
+
+Para atender tan importantes retos en el campo de la salud, el 23 de marzo de 2010, se firmó la Ley Pública 111-148, conocida como el “Patient Protection and Affordable Care Act”. Al comenzar el proceso de implementación de esta ley, el Departamento de Salud y Servicios Humanos de los Estados Unidos entendió necesario adoptar una política transitoria para permitir la renovación de ciertos planes médicos del mercado individual y de grupos pequeños, aun cuando éstos no cumplieran con ciertas disposiciones de dicha ley. Esta decisión de política pública se fundamentó con el propósito de hacer valer la promesa que se hizo al momento de legislar el “Affordable Care Act”, a los fines de que aquellas personas o grupos pequeños de asegurados que estuviesen satisfechos con su plan médico iban a poder tener derecho de así retenerlo.
+
+Sin duda, tiempo ha demostrado que muchos de estos planes (seguros de salud) resultan ser más económicos que los planes metálicos del “Affordable Care Act”, mientras atienden de manera satisfactoria las necesidades de un sector de la población que no puede pagar primas con un costo mayor. Hasta el presente, la Oficina del Comisionado de Seguros ha emitido diversas cartas normativas para extender esta política de transición promulgada y extendida por el Departamento de Salud y Servicios Humanos de los Estados Unidos. Sin embargo, dicha agencia federal no se ha expresado sobre extensiones adicionales al período de transición, lo cual causa mucha incertidumbre y ansiedad ante un sector de asegurados en Puerto Rico que de otra manera estarían carentes de opciones viables en lo que respectan sus planes médicos.
+
+Así las cosas, es la intención específica de esta legislación, atender a las necesidades de la población, y permitir la renovación automática, elevando las cartas normativas antes mencionadas, al Código de Seguros de Salud. Lo anterior, con el objetivo de proteger responsablemente al consumidor de servicios de salud puertorriqueño. Por lo tanto, la Asamblea Legislativa entiende necesario que nuestro ordenamiento jurídico haga permanente la promesa de asegurar que ningún ciudadano estadounidense residente en Puerto Rico, se vea privado de servicios de salud por razón de su alto costo.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
