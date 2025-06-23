@@ -30,19 +30,21 @@ Ley Núm. 194 de 5 de septiembre de 2024
 Ley Núm. 213 de 17 de septiembre de 2024
 Ley Núm. 215 de 17 de septiembre de 2024
 Ley Núm. 12 de 11 de abril de 2025
-Ley Núm. 22 de 2 de junio de 2025)
+Ley Núm. 22 de 2 de junio de 2025
+Ley Núm. 28 de 23 de junio de 2025
+Ley Núm. 30 de 23 de junio de 2025)
 
 Para crear el Código Municipal de Puerto Rico a los fines de integrar, organizar y actualizar
 las leyes que disponen sobre la organización, administración y funcionamiento de los
 Municipios; añadir nuevos modelos procesales para la consecución de mayor autonomía
 para estos; y derogar las siguientes leyes: Ley 81-1991, según enmendada, conocida como
 “Ley de Municipios Autónomos de Puerto Rico”; Ley 83-1991, según enmendada,
-conocida como “Ley de Contribución Municipal sobre la Propiedad de 1991”; Ley 80-
-1991, según enmendada, conocida como “Ley del Centro de Recaudación de Ingresos
 
 1 La fecha de aprobación de esta Ley es el día 13 de agosto del 2020, tal como consta en la Ley original certificada
 por el Departamento de Estado de Puerto Rico.
 
+conocida como “Ley de Contribución Municipal sobre la Propiedad de 1991”; Ley 80-
+1991, según enmendada, conocida como “Ley del Centro de Recaudación de Ingresos
 Municipales (CRIM)”; Ley Núm. 113 de 10 de julio de 1974, según enmendada, mejor
 conocida como “Ley de Patentes Municipales”; Ley 19-2014, según enmendada conocida
 como “Ley de la Corporación de Financiamiento Municipal”; Ley Núm. 19 de 12 de mayo
@@ -85,9 +87,9 @@ moderna de los municipios.
 Luego de tres (3) décadas de aprobada la Constitución de Puerto Rico, en el año 1985, ya se
 forjaba en la Isla una fuerte corriente para restaurar la mayor autonomía posible a los municipios
 y concederles mayor participación a los ciudadanos en la administración de los asuntos
+
 municipales. De hecho, en ese mismo año, el 25 de octubre de 1985, el gobernador Rafael
 Hernández Colón, promulgó una Orden Ejecutiva, estableciendo una Comisión para la Revisión
-
 de la Ley Municipal, a los fines de examinar el ordenamiento orgánico y jurídico de los municipios
 para así, proponer y recomendar cuáles serían los parámetros que regirían la autonomía municipal.
 Ese proceso de evaluación y estudio, que fue complementado por los esfuerzos de la Oficina para
@@ -134,9 +136,9 @@ A esos fines, y en aras de continuar laborando estrechamente con un solo propós
 del pueblo de Puerto Rico, se decidió continuar con este esfuerzo a través del cuatrienio,
 manteniendo abierto el espacio de comunicación y el compromiso de ayuda directa a los gobiernos
 municipales. En la Cumbre Municipal de 2018, se integró la participación municipal en la
+
 actividad turística, a los fines de formar un junte colaborativo con la Organización para el
 Mercadeo de Destino (DMO, por sus siglas en inglés). Iniciativas como esta, tienen un impacto
-
 directo en el desarrollo económico municipal, logrando mediante la promoción, aumentar el
 turismo local, incrementar el gasto del turista y la creación de empleos relacionados a la industria.
 
@@ -183,8 +185,8 @@ Uno de los libros de mayor relevancia para los municipios y sus Alcaldes lo es e
 titulado “Hacienda Municipal”. Este libro establece las normas, reglas y leyes relacionadas a los
 ingresos y financiamiento para la operación de los municipios. Este Libro está dividido en: “Centro
 de Recaudación de Impuestos Municipales”, “Tipos de Impuestos Municipales” y
-“Financiamiento Municipal”. El último libro, recoge las definiciones legales que se heredan de
 
+“Financiamiento Municipal”. El último libro, recoge las definiciones legales que se heredan de
 leyes anteriores y las que se incorporan motivadas por esta legislación, así como la tabla de
 contenido del Código.
 
@@ -274,8 +276,8 @@ Un principio cardinal del pensamiento político democrático es que el poder dec
 los asuntos que afectan la vida de los ciudadanos en la democracia recaiga en unos niveles,
 organismos y personas que le sean directamente responsables. Según nuestro esquema de
 gobierno, el organismo público y los funcionarios electos más cercanos a nuestra ciudadanía son,
-el Gobierno municipal compuesto por el Alcalde y los Legisladores Municipales. Dicha entidad es
 
+el Gobierno municipal compuesto por el Alcalde y los Legisladores Municipales. Dicha entidad es
 la unidad primordial y básica para la gobernanza y administración comunitaria. Su propósito es
 brindar los servicios más inmediatos y esenciales que requieren los habitantes del municipio
 partiendo de los recursos disponibles y de sus proyecciones a corto, mediano y largo plazo. No
@@ -361,8 +363,8 @@ determinar lo relativo al régimen y función de los municipios, según establec
 del Artículo VI de la Constitución de Puerto Rico. La Asamblea Legislativa otorgará los poderes
 necesarios y convenientes a los municipios para ejercer dicha autonomía, conforme al
 ordenamiento jurídico vigente. A esos fines, el municipio comprenderá aquellas funciones y
-servicios que se disponen en este Código, además de las funciones que se deriven de alianzas,
 
+servicios que se disponen en este Código, además de las funciones que se deriven de alianzas,
 contratos y acuerdos, entre municipios y, con el Gobierno estatal, el Gobierno federal y entidades
 privadas. Los municipios tendrán la libre administración de sus bienes y de los asuntos de su
 competencia o jurisdicción, la disposición de sus ingresos y la forma de recaudarlos e invertirlos,
@@ -2571,24 +2573,27 @@ solo podrá instarse dentro de los veinte (20) días siguientes a la fecha en qu
 administrativo se haya realizado, o que la ordenanza o resolución se haya radicado en el
 Departamento de Estado, de conformidad con el Artículo 2.008 de este Código, o el acuerdo u
 orden se haya notificado por el Alcalde o funcionario municipal autorizado a la parte querellante,
-por escrito, mediante copia por correo certificado con acuse de recibo, a menos que se disponga
-otra cosa por ley.
+por escrito, mediante copia por correo certificado con acuse de recibo o envío por correo
+electrónico, previamente acreditado bajo juramento a la Junta de Subastas por el licitador a menos
+que se disponga otra cosa por ley.
 Disponiéndose, que el término de veinte (20) días establecido en este Artículo comenzará a
-decursar a partir del depósito en el correo de dicha notificación; y que la misma deberá incluir,
-pero sin ser limitativo, el derecho de la parte afectada a recurrir al Tribunal de Primera Instancia,
-Sala Superior competente; término para apelar la decisión; fecha del archivo en auto de la copia
-de la notificación y a partir de qué fecha comenzará a transcurrir el término.
+decursar a partir del depósito en el correo de dicha notificación o envío de correo electrónico; y
+que la misma deberá incluir, pero sin ser limitativo, el derecho de la parte afectada a recurrir al
+Tribunal de Primera Instancia, Sala Superior competente; término para apelar la decisión; fecha
+del archivo en auto de la copia de la notificación y a partir de qué fecha comenzará a transcurrir el
+término.
 El Tribunal de Apelaciones revisará, el acuerdo final o adjudicación de la Junta de Subastas,
-el cual se notificará por escrito y mediante copia por correo escrito regular y certificado a la(s)
-parte(s) afectada(s). La solicitud de revisión se instará dentro del término jurisdiccional de diez
-(10) días contados desde el depósito en el correo de la copia de la notificación del acuerdo final o
-adjudicación. La notificación deberá incluir el derecho de la(s) parte(s) afectada(s) de acudir ante
-el Tribunal de Circuito de Apelaciones para la revisión judicial; término para apelar la decisión;
-fecha de archivo en auto de la copia de la notificación y a partir de qué fecha comenzará a
-transcurrir el término. La competencia territorial será del circuito regional correspondiente a la
-región judicial a la que pertenece el municipio.
+el cual se notificará por escrito y mediante copia por correo escrito regular y certificado o
+mediante correo electrónico a la(s) parte(s) afectada(s). La solicitud de revisión se instará dentro
+del término jurisdiccional de diez (10) días contados desde el envío de correo electrónico o
+depósito en el correo de la copia de la notificación del acuerdo final o adjudicación. La notificación
+deberá incluir el derecho de la(s) parte(s) afectada(s) de acudir ante el Tribunal de Circuito de
+Apelaciones para la revisión judicial; término para apelar la decisión; fecha de archivo en auto de
+la copia de la notificación y a partir de qué fecha comenzará a transcurrir el término. La
+competencia territorial será del panel de jueces correspondiente a la región judicial a la que
+pertenece el municipio.
 
-[Enmiendas: Ley 24-2023]
+[Enmiendas: Ley 24-2023; Ley 28-2025]
 
 Artículo 1.051 — Acción Contra el Municipio(21 L.P.R.A. § 7082)
 
@@ -2599,32 +2604,31 @@ lugar, causa y naturaleza general del daño sufrido. En dicha notificación se e
 la cuantía de la compensación monetaria o el tipo de remedio adecuado al daño sufrido, los
 nombres y direcciones de sus testigos y la dirección del reclamante, y en los casos de daño a la
 persona, el lugar donde recibió tratamiento médico en primera instancia.
-(a) Forma de entrega y término para hacer la notificación. — Dicha notificación se entregará al
 
+(a) Forma de entrega y término para hacer la notificación. — Dicha notificación se entregará al
 Alcalde, se remitirá por correo certificado a la dirección designada por el municipio o por
 diligenciamiento personal, acudiendo a la oficina del Alcalde durante horas laborables, y
-
 haciendo entrega de la misma a su secretaria personal o al personal administrativo
 expresamente autorizado a tales fines.
-
 La referida notificación escrita deberá presentarse dentro de los noventa (90) días
 siguientes a la fecha en que el reclamante tuvo conocimiento de los daños reclamados. Si el
 reclamante está mental o físicamente imposibilitado para hacer dicha notificación en el término
 antes establecido, no quedará sujeto al cumplimiento del mismo, debiendo hacer la referida
 notificación dentro de los treinta (30) días siguientes a la fecha en que cese la incapacidad.
-
 Si el perjudicado fuere un menor de edad o una persona sujeta a tutela, la persona que
 ejerza la patria potestad o la custodia del menor, o el tutor, según fuere el caso, estará obligada
 a notificar al Alcalde la reclamación dentro de los noventa (90) días siguientes a la fecha en
 que tuvo conocimiento de los daños que se reclaman. Lo anterior no será obstáculo para que
 el menor o la persona sujeta a tutela haga la referida notificación por su propia iniciativa dentro
 del término prescrito, si quien ejerce la patria potestad, custodia o tutela no lo hace.
+
 (b) Requisito jurisdiccional. — No podrá responsabilizarse, ni iniciarse acción de clase alguna
 contra un municipio, en reclamaciones por daños causados por culpa o negligencia, a menos
 que el reclamante haga la notificación escrita, en la forma, manera y en los plazos de caducidad
 dispuestos en este Artículo. No constituirá una notificación válida, aquella que se presente en
 alguna otra entidad estatal o municipal que no sea la del municipio contra el que se presenta la
 reclamación.
+
 (c) Salvedad. —Este Artículo no modificará en forma alguna, para aquellos reclamantes que
 cumplan con sus disposiciones, el término prescriptivo en el Código Civil de Puerto Rico.
 
@@ -7352,7 +7356,7 @@ L.P.R.A. § 7311)
 El Alcalde preparará el proyecto de resolución del presupuesto general de ingresos y gastos
 del municipio balanceado para cada año fiscal, el cual deberá ser uno balanceado. El presupuesto
 será radicado ante la Legislatura Municipal, en documento físico o electrónico, no más tarde del
-10 de junio de cada año. En aquellos casos en que el Alcalde decida presentar ante la Legislatura
+20 de junio de cada año. En aquellos casos en que el Alcalde decida presentar ante la Legislatura
 Municipal el mensaje de presupuesto, lo hará en una Sesión Extraordinaria especialmente
 convocada para tal propósito. El proyecto de resolución del presupuesto general de ingresos y
 gastos del municipio se radicará en o ante la Legislatura Municipal, según sea el caso, en
@@ -7360,18 +7364,12 @@ documento físico o electrónico, con copias suficientes para cada uno de los mi
 Además, no más tarde del día de radicación en la Legislatura Municipal, enviará copia del mismo
 a la Oficina de Gerencia Municipal, adscrita a la Oficina de Gerencia y Presupuesto (OGP).
 
-Disponiéndose, que, a modo de excepción, en los casos en los cuales se decrete un estado de
-emergencia, según definido en este Código, el Proyecto de Resolución del Presupuesto será
-presentado ante o radicado electrónicamente en la Legislatura Municipal y la Oficina de Gerencia
-Municipal, junto a un mensaje escrito, no más tarde del 15 de junio de cada año. En cuanto al
-proceso de evaluación y consideración del presupuesto por parte de la Legislatura Municipal, en
-casos de emergencia, no será de aplicación el término que tiene esta para aprobar el Proyecto de
-Resolución de Presupuesto, dispuesto en este Capítulo. En su lugar, la Legislatura Municipal
-tendrá hasta un máximo de diez (10) días, contados a partir del próximo día en que se recibió el
-Proyecto de Resolución de Presupuesto presentado por el Alcalde, para evaluar y aprobar el
-mismo. Este periodo no podrá exceder del 25 de junio de cada año.
+Disponiéndose que, el Proyecto de Resolución del Presupuesto será presentado ante o radicado
+en la Legislatura Municipal, junto a un mensaje presupuestario por escrito, no más tarde del 20 de
+junio de cada año. Disponiéndose que, la evaluación y aprobación del Proyecto de Presupuesto por
+parte de la Legislatura Municipal no podrá exceder del 25 de junio de cada año fiscal.”
 
-[Enmiendas: Ley 5-2021]
+[Enmiendas: Ley 5-2021; Ley 28-2025]
 
 Artículo 2.098 — Presupuesto: Examen y Preintervención (21 L.P.R.A. § 7312)
 
@@ -7396,6 +7394,7 @@ necesaria cualquier otra acción para que dicho presupuesto cumpla con las dispo
 Código, la Oficina de Gerencia Municipal la notificará por escrito al Alcalde y a la Legislatura
 Municipal no más tarde del 25 de agosto de cada año. No más tarde de diez (10) días a partir de la
 fecha de haber recibido la notificación de la Oficina de Gerencia Municipal, estos remitirán su
+
 contestación y las acciones que se tomarán al respecto. Remitiendo, no más tarde de los diez (10)
 días siguientes de vencido el término anterior, copia de los documentos que evidencien las acciones
 tomadas, incluyendo, copia del documento de presupuesto contendiendo las mismas. De igual
@@ -7439,13 +7438,13 @@ ingresos certificados en los informes auditados o single audit hechos en cumplim
 con las disposiciones de los Artículos 2.105 y 2.107 de este Código, en las partidas
 provenientes de ingresos de patentes (Volume of Business Taxes or Municipal License
 Taxes) e Impuesto de Ventas y Uso (Sales and Use Tax or Municipal Sales and Use
-
 Tax) y licencias y permisos misceláneos (Licenses and Permits). En estas partidas no
 se podrá utilizar el mecanismo de estimado de ingresos para fundamentar el
 presupuesto operacional del municipio, salvo que el Alcalde presente y acredite, de
 manera fehaciente, documentos e información suplementaria al proyecto de
 presupuesto, que sustente los estimados para las cuentas de ingresos antes
 mencionadas. Esta disposición no será de aplicación a los cálculos y estimados de
+
 aquellas partidas que se incluyen como ingresos en el presupuesto del municipio y que
 no han sido expresamente enumeradas en este Artículo.
 (6) En los casos en que el municipio refleje un superávit en el presupuesto actual, los
@@ -7495,6 +7494,7 @@ Artículo 2.100 — Estimados Presupuestarios y Asignaciones Mandatorias (21 L.P
 
 A los efectos de estimar los recursos para confeccionar y balancear el presupuesto, el Alcalde
 utilizará los cálculos y estimados que le sometan el Director Ejecutivo del CRIM, el Secretario de
+
 Hacienda y las corporaciones públicas que por disposición de ley están obligadas a efectuar
 aportaciones y/o compensaciones a los gobiernos municipales, en o antes del 1 de abril de cada
 año. De igual forma, el Alcalde utilizará, para aquellos ingresos que forman parte de los poderes
@@ -7537,12 +7537,12 @@ gastos del municipio aprobado por la Legislatura Municipal, deberá impartirle s
 devolverlo dentro del mismo término, sin firmar, a la Legislatura Municipal haciendo constar
 sus objeciones y recomendaciones. Cuando el Alcalde no firme ni devuelva dicho proyecto de
 resolución dentro del término antes dispuesto se entenderá que el mismo ha sido firmado y
-
 aprobado por este y la resolución del presupuesto general del municipio será efectiva para
 todos los fines a la fecha de expiración de dicho término.
 (b) Aprobación sobre objeciones del Alcalde — Cuando el Alcalde devuelva a la Legislatura
 Municipal el proyecto de resolución del presupuesto general de ingresos y gastos con sus
 objeciones y recomendaciones, el Presidente de esta, dentro de los cinco (5) días siguientes al
+
 recibo del mismo, convocará a una sesión extraordinaria, que no podrá durar más de tres (3)
 días consecutivos, para considerar únicamente las recomendaciones u objeciones del Alcalde.
 
@@ -7586,7 +7586,6 @@ Artículo 2.102 — Normas Cuando no se Aprueba el Presupuesto (21 L.P.R.A. § 7
 Cuando la Legislatura Municipal no se reúna para considerar y aprobar en la fecha
 
 establecida en este Código para considerar y aprobar el proyecto de resolución del presupuesto
-
 general de ingresos y gastos del municipio que presente el Alcalde, el presupuesto presentado
 por el Alcalde regirá para el año fiscal siguiente.
 (b) Legislatura Municipal no aprueba el presupuesto dentro del término prescrito por ley —
@@ -7594,9 +7593,10 @@ por el Alcalde regirá para el año fiscal siguiente.
 Cuando la Legislatura Municipal, habiéndose reunido para evaluar y aprobar el
 presupuesto general de ingresos y gastos, no lo considere en o antes de la fecha requerida en
 este Código, regirá el presupuesto presentado por el Alcalde para el año fiscal siguiente.
-(c) Legislatura Municipal no aprueba el presupuesto por falta de votos requeridos —
 
+(c) Legislatura Municipal no aprueba el presupuesto por falta de votos requeridos —
 Cuando el presupuesto presentado por el Alcalde no obtiene una votación equivalente
+
 a la mayoría del número total de miembros activos de la Legislatura Municipal, regirá el del
 año fiscal anterior.
 (d) Proyecto de presupuesto de iniciativa de la Legislatura Municipal — Cuando el Alcalde no
@@ -7611,6 +7611,7 @@ económico anterior. En tal caso, las cuentas de dicho presupuesto cuyo propósi
 y los estimados de ingresos disponibles para la confección del nuevo presupuesto que excedan
 la totalidad de los créditos consignados al presupuesto vigente, serán englobadas en una cuenta
 de reserva. El uso y disposición de estos solo podrá hacerse mediante resolución al efecto.
+
 Artículo 2.103 — Resolución, Distribución y Publicidad (21 L.P.R.A. § 7317)
 
 Después de que se apruebe la resolución del presupuesto general de ingresos y gastos del
@@ -7635,7 +7636,6 @@ necesarias, no más tarde del 25 de agosto del año fiscal correspondiente.
 La resolución del presupuesto general de ingresos y gastos del municipio, incluyendo los
 documentos suplementarios que hayan servido de base para la determinación de las asignaciones
 y de los estimados de ingresos a percibirse durante el año económico correspondiente, constituirán
-
 un documento público, sujeto a la inspección por cualquier persona interesada. El presupuesto
 deberá estar accesible a cualquier persona en la Secretaría de la Legislatura Municipal.
 
@@ -7681,11 +7681,11 @@ crédito entre cuentas de dicho presupuesto general de gastos mediante una resol
 (a) Antes de recomendarse o llevarse a los libros alguna transferencia de crédito entre las cuentas
 de cualquier presupuesto, sea este ordinario, de subsidio, de empréstito o de cualesquiera otros
 fondos especiales, deberá tenerse certeza de que el crédito a transferirse está disponible. A tales
-
 efectos, se deducirá de dicho crédito el importe de las órdenes o contratos autorizados y que
 estén pendientes de pago aunque no se hubieran prestado los servicios o suplido los materiales.
 (b) Los créditos para cubrir obligaciones estatutarias del municipio y para cubrir otras
 obligaciones, tales como contratos por servicios continuos, de energía eléctrica, rentas,
+
 teléfonos, y las cuotas, aportaciones y primas para la protección contra pérdidas financieras,
 no serán transferidos excepto cuando se determine y certifique un sobrante. Las asignaciones
 para el pago de la deuda pública y sus intereses son intransferibles, a menos que se trate de
@@ -7727,15 +7727,15 @@ cinco (5) niveles:
 
 adscrita a la Oficina de Gerencia y Presupuesto.
 (b) La fiscalización interna del Departamento de Finanzas.
-
 (c) Las intervenciones de las operaciones fiscales que realice la Unidad de Auditoría Interna del
-municipio.
 
+municipio.
 (d) La fiscalización externa que efectuará el Contralor de Puerto Rico, a tenor con lo dispuesto en
+
 la Sección 22 del Artículo III de la Constitución de Puerto Rico, el Contralor realizará
+
 intervenciones en los municipios. Ningún municipio podrá excederse del término de cinco (5)
 años sin intervención de la Oficina del Contralor de Puerto Rico.
-
 (e) El examen de los estados financieros que anualmente realizarán las firmas de auditores
 externos debidamente cualificadas y contratadas a tenor con las disposiciones del Artículo
 2.014 de este Código, para opinar sobre la confiabilidad y corrección de dichos estados
@@ -7744,10 +7744,8 @@ financieros y el cumplimiento con las disposiciones del Single Audit Act of 1984
 sobre el cumplimiento con las recomendaciones del Contralor y la corrección de las fallas
 señaladas en sus informes previos.
 El Alcalde someterá a la Legislatura Municipal y a la Oficina de Gerencia Municipal los
-
 informes que rindan los auditores sobre el particular, dentro del término que este establezca por
 reglamento.
-
 Dichos informes se colocarán en por lo menos dos (2) lugares visibles y accesibles al público
 de la Casa Alcaldía, sus páginas electrónicas, los centros judiciales o en cualquier otro lugar
 accesible al público en general, por lo menos durante los quince (15) días siguientes a la fecha de
@@ -7777,10 +7775,10 @@ asignaciones sin año fiscal determinado no estarán sujetas a cierre a la termi
 fiscal.
 (d) El Alcalde rendirá a la Oficina de Gerencia Municipal los informes que este estime necesarios,
 dentro del término que este disponga sobre el resultado de las operaciones fiscales durante el
-
 año fiscal, conforme al sistema uniforme de contabilidad computarizado diseñado para los
 municipios. Además, preparará y someterá todos aquellos informes financieros que periódica
 o eventualmente le requiera la Asamblea Legislativa, el Gobernador de Puerto Rico, la Oficina
+
 de Gerencia Municipal o cualquier funcionario con la autoridad de ley o reglamento para
 requerir tales informes a los municipios.
 
@@ -7823,10 +7821,10 @@ fondos de redención de la deuda municipal, que se nutren del producto de la con
 adicional especial sobre la propiedad (CAE).
 (c) Contribuciones, derechos, licencias, arbitrios de construcción y otros arbitrios e impuestos,
 tasas y tarifas razonables dentro de los límites territoriales del municipio, compatibles con el
-
 Código de Rentas Internas y las leyes del Gobierno de Puerto Rico, incluyendo, sin que se
 entienda como una limitación, por el estacionamiento en vías públicas municipales, por la
 apertura de establecimientos comerciales, industriales y de servicios, por la construcción de
+
 obras y el derribo de edificios, por la ocupación, el uso y la intervención de vías públicas y
 servidumbres municipales y por el manejo de desperdicios.
 
@@ -7874,10 +7872,10 @@ contratante, o el precio total establecido en el contrato de construcción en el
 contrataciones privadas o solicitudes de propuestas, siempre y cuando el Director de Finanzas
 determine que el precio estipulado en el contrato corresponde razonablemente con el costo
 promedio por pie cuadrado aceptable generalmente en la industria de la construcción. En la
-
 determinación del arbitrio a pagar, únicamente podrá deducirse el costo de adquisición de
 terrenos, edificaciones ya construidas y enclavadas en el lugar de la obra, costos de estudios,
 diseños planos, permisos, consultoría y servicios legales. Bajo ningún concepto se podrá
+
 reclamar deducciones por interpretación. El arbitrio de construcción aquí autorizado será
 adicional al pago de patente municipal, aun cuando ambas contribuciones recaigan sobre la
 misma base contributiva. [Nota: Véase además el “Directorio Municipal de los Arbitrios de Construcción”]
@@ -7973,10 +7971,10 @@ municipio deberá reembolsar el arbitrio pagado en exceso dentro de los treinta 
 después de la notificación al contribuyente.
 En aquellas instancias en las que el reembolso esté fundamentado en un cambio de
 orden que autorice una variación al proyecto inicial y cuyo efecto sea reducir el costo final del
-
 mismo, la persona que pagó arbitrios al municipio podrá solicitar un reembolso por la cantidad
 pagada en exceso. La solicitud de reembolso tendrá que hacerse dentro de los seis (6) meses
 siguientes a la fecha en que se aprobó el cambio de orden en los casos de obras públicas o
+
 desde que concluya la obra en los casos en que la obra sea privada. El municipio podrá solicitar
 información al dueño de la obra o la persona que pagó los arbitrios de conformidad a lo
 establecido en este Artículo para cerciorarse de la procedencia del reembolso solicitado.
@@ -8027,16 +8025,14 @@ cualifiquen bajo las secs. 202 de la “Ley Nacional de Hogares de 1974” (P.L.
 
 (3) Desarrolladores de proyectos de construcción o rehabilitación de viviendas de interés
 social, según dispone la Ley Núm. 47 de 26 de junio de 1987, según enmendada,
+
 conocida como “Ley de Coparticipación del Sector Público y Privado para la Nueva
 Operación de Vivienda”.
-
 (4) La construcción de propiedad inmueble que se construya y destine para alquiler de
 familias de ingresos moderados, según se dispone en este Código.
-
 (5) El desarrollo de proyectos de expansión de edificios o plantas que fomenten la
 generación de más empleos y que estén acogidos a las leyes de incentivos industriales,
 cuya concesión de exención bajo el acuerdo firmado se encuentre vigente.
-
 (6) Las instituciones cívicas o religiosas que operen sin fines de lucro, dedicadas al
 desarrollo y bienestar de la ciudadanía en general, registradas como tales en el
 Departamento de Estado del Gobierno de Puerto Rico y que, al momento de solicitar
@@ -8045,13 +8041,14 @@ certificación federal, conforme a la Sección 501(c)(3) del Código de Rentas I
 de Estados Unidos. La ordenanza municipal que la Legislatura Municipal apruebe,
 conforme a este inciso, requerirá del voto afirmativo de la mayoría del número total de
 los miembros que componen la Legislatura Municipal.
-
 (7) La construcción, mejoras o ampliación de lo siguiente:
+
 (i) farmacias,
 (ii) hospitales y centros de salud,
 (iii) laboratorios clínicos,
 (iv) plantas manufactureras,
 (v) centros comerciales (incluyendo comercios de venta al detal y otros
+
 servicios comerciales que formen parte de un centro comercial),
 (vi) centros de distribución de artículos,
 (vii) centros de llamadas,
@@ -8059,7 +8056,6 @@ servicios comerciales que formen parte de un centro comercial),
 (ix) hoteles,
 (x) paradores, y
 (xi) centros educativos.
-
 Quedan exentas del pago de arbitrio de construcción aquellas obras hechas mediante el
 método conocido como administración, es decir, como parte de los programas de construcción
 que realice una agencia del Gobierno estatal o sus instrumentalidades, una corporación pública,
@@ -8073,15 +8069,14 @@ como dueño de la obra, sea una entidad exenta, sin que esto constituya o se pue
 como un menoscabo a la exención concedida al dueño de la obra. Tampoco aplica dicha
 exención cuando se trate de obras de construcción llevadas a cabo por una persona natural o
 jurídica actuando a favor o en representación de o por contrato o subcontrato suscrito con una
-
 agencia del Gobierno federal, cuando las leyes o reglamentos federales aplicables así lo
 permitan.
+
 (g) Incumplimiento — El incumplimiento por parte de un contribuyente de presentar cualquiera
 de las declaraciones y/o documentos requeridos para corroborar la información ofrecida o el
 ofrecer información falsa en la Declaración de Actividad de Construcción, a sabiendas de su
 falsedad, así como el incumplimiento del pago del arbitrio, acompañada por la realización de
 la actividad de construcción tributable, dará lugar a la aplicación de distintas sanciones, a saber:
-
 (1) Sanción administrativa — Cuando el Director de Finanzas determine que el
 contribuyente ha incurrido en cualquiera de los actos mencionados en el primer párrafo
 de este inciso, luego de conceder una vista administrativa al efecto y de conformidad
@@ -8096,7 +8091,6 @@ lo que el contribuyente deberá pagar el arbitrio impuesto antes de proceder a i
 la penalidad o intereses impuestos. En este caso, el pago de la penalidad se efectuará
 una vez se ratifique la corrección de esta por el Tribunal de Primera Instancia, bajo el
 procedimiento establecido en el Artículo 1.050 de este Código.
-
 (2) Sanción penal — Toda persona que voluntariamente, deliberada y maliciosamente
 ofreciera información falsa, a sabiendas de su falsedad, respecto al valor de la obra que
 genera una actividad de construcción tributable, en cualesquiera de las declaraciones
@@ -8121,21 +8115,20 @@ suscrito por el Alcalde, el Director de Finanzas y la persona o personas respons
 Artículo 2.111— Gravamen Preferente (21 L.P.R.A. § 7333)
 
 Los municipios aplicarán las siguientes normas con relación al gravamen preferente:
-
 (a) El monto de los arbitrios de construcción impuestos de conformidad con el Artículo 2.110 de
+
 este Código, incluyendo todos los intereses, penalidades y recargos, constituirá un gravamen
 preferente a favor del municipio correspondiente sobre los bienes muebles e inmuebles y
+
 derechos reales del dueño de la obra o de la persona responsable de hacer el pago, a partir de
 la fecha en que el Director de Finanzas o su representante autorizado(a) determine y notifique
 el importe del arbitrio autorizado. Dicho gravamen continuará en vigor hasta que el monto
 adeudado sea totalmente satisfecho.
-
 (b) Tal gravamen no será válido contra un acreedor hipotecario, acreedor refaccionario, comprador
 o acreedor por sentencia hasta que el Director de Finanzas lo haya anotado o inscrito en el
 Registro de la Propiedad, pero en tal caso el gravamen será válido y tendrá preferencia
 únicamente desde y con posterioridad a la fecha de tal anotación o inscripción y solamente con
 respecto a gravámenes y cargas posteriores a tal fecha.
-
 (c) La anotación de este gravamen en el Registro de la Propiedad se hará mediante la presentación
 de una certificación de la deuda, en original, emitida por el Director de Finanzas o su
 representante autorizado, en la cual se incluya un desglose del principal, intereses, recargos y
@@ -8145,14 +8138,12 @@ o persona responsable de hacer el pago, mediante la presentación de una certifi
 satisfacción de pago, en original, emitida por el Director de Finanzas o su representante
 autorizado, la cual se acompañará del recibo de pago que se le entrega al dueño de la obra o
 persona responsable de hacer el pago.
-
 (d) Si el contribuyente no pagare o se rehusare pagar el gravamen preferente establecido en
 conformidad con lo dispuesto en este Artículo, la Oficina de Finanzas del municipio
 correspondiente procederá al cobro del gravamen preferente mediante embargo o venta de la
 propiedad de dicho contribuyente deudor. Esta acción se realizará según se dispone en el Libro
 VII de este Código.
 Nada de lo dispuesto en este Artículo impedirá que el contribuyente acuda a un procedimiento
-
 de revisión judicial sobre la determinación del Director de Finanzas, de conformidad con lo
 dispuesto en el Artículo 1.050 de este Código.
 
@@ -8171,7 +8162,6 @@ realización de mejoras a cualesquiera instalaciones de manejo de desperdicios s
 determinada por el municipio, tomando en consideración las cantidades necesarias para
 establecer reservas para garantizar el pago de la obligación, incluyendo, sin que se entienda
 como una limitación, reservas para obligaciones corrientes o contingentes, o para prevenir
-
 deficiencias en el cobro de contribuciones futuras y para pagar los gastos incurridos en la
 negociación y el otorgamiento de las obligaciones. Se podrán imponer contribuciones distintas
 para satisfacer pagos correspondientes a obligaciones distintas.
@@ -8219,9 +8209,9 @@ sobre la obligación a incurrirse. Se publicará una notificación de las vistas
 periódicos de circulación general diaria en Puerto Rico, con no menos de quince (15) días de
 antelación a la fecha señalada para las vistas. También se colocarán avisos en la Casa Alcaldía
 y en las páginas electrónicas del municipio. En tales avisos se informará al público la fecha,
-
 lugar y hora de las vistas públicas y se explicará la naturaleza y propósito de la contribución
 adicional especial a imponerse.
+
 (e) Notificación de aprobación — Dentro de los cinco (5) días siguientes a la fecha de aprobación
 de una ordenanza que autorice el otorgamiento de una obligación que contenga o esté
 garantizada por un pacto para imponer contribuciones adicionales especiales, se publicará un
@@ -8229,35 +8219,40 @@ aviso, por una sola vez, en un periódico de circulación general diaria, inform
 de tal ordenanza. Dentro de igual término, se colocarán avisos a esos mismos fines en no menos
 de dos (2) lugares públicos del municipio correspondiente, así como en las páginas electrónicas
 del municipio.
+
 (f) Fecha de efectividad — Toda ordenanza adoptada de acuerdo con este Artículo será firme a
 los veinte (20) días de la fecha de publicación del anuncio requerido en el inciso (e) de este
 Artículo, y se presumirá concluyentemente que ha sido debidamente aprobada y adoptada por
 el municipio, a menos que se inicie algún procedimiento o acción judicial cuestionando su
 validez antes de la expiración de dicho término.
-
 La validez de dicha ordenanza y de sus disposiciones, incluyendo las relativas al pago
 de las obligaciones allí autorizadas y la validez de las obligaciones en sí mismas, no podrá
 cuestionarse posteriormente por el municipio, por los contribuyentes ni por ninguna otra parte
 interesada, no obstante lo que se establezca en cualquiera otra disposición legal.
+
 (g) Forma de cobro — Excepto según se disponga en este Artículo, la contribución adicional
 especial se impondrá y cobrará de la misma forma en que se impone y cobra la contribución
 básica sobre la propiedad. El importe de dicha contribución constituirá un gravamen igual al
 dispuesto para las contribuciones sobre la propiedad.
+
 (h) Exención de restricciones en año electoral — Los servicios de manejo de desperdicios sólidos
 se consideran servicios esenciales a la comunidad bajo amenaza de interrupción, para
 propósitos del Artículo de este Código que establece disposiciones especiales para el año de
 elecciones generales. Los contratos de arrendamiento y de servicios relacionados con ellos no
 estarán sujetos a las restricciones impuestas por dicho Artículo.
+
 (i) Estudio de impacto ambiental — Antes de establecerse cualquier sistema para el manejo de
 los desperdicios sólidos, el municipio deberá realizar un estudio sobre impacto ambiental y
 cumplir con todas las disposiciones de salubridad requeridas por las agencias públicas, de
 forma que se cumpla con la política pública del Gobierno de Puerto Rico.
+
 (j) Obligaciones no sujetas a limitaciones sobre deuda pública — Cualquier obligación
 autorizada y pactada de conformidad con este Artículo, que de otra forma no esté sujeta a las
 limitaciones sobre la deuda pública en que pueda incurrir un municipio bajo la legislación
 vigente al tiempo de incurrirse en dicha obligación, no estará sujeta a dichas limitaciones por
 el mero hecho de la aprobación de este Código o por la imposición de alguna contribución
 autorizada por ella para allegar fondos para realizar pagos de conformidad a dicha obligación.
+
 (k) Contratos para el establecimiento de facilidades de desperdicios sólidos — El municipio
 podrá contratar o en cualquier forma entrar en convenios con agencias públicas y personas
 privadas, para el establecimiento de instalaciones de manejo de desperdicios sólidos y para la
@@ -8265,8 +8260,8 @@ prestación de servicios relativos a los mismos. Estos contratos o acuerdos podr
 el pago de una compensación u otro cargo basado en el tonelaje actual o proyectado de
 desperdicios sólidos entregado o acordado para ser entregado por el municipio a la instalación
 de manejo de desperdicios sólidos. Dichos contratos o acuerdos podrán incluir disposiciones
-
 que obliguen al municipio a pagar una compensación o cualquier otro cargo aunque no se
+
 presten los servicios, siempre y cuando no se deba a la negligencia o incumplimiento de las
 obligaciones del proveedor de dichos servicios.
 
