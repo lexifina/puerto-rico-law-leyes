@@ -8,7 +8,8 @@ Conforme a las Leyes del Estado Libre Asociado de Puerto Rico”
 Ley Núm. 51 de 29 de junio de 2022, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 103 de 15 de julio de 2024)
+Ley Núm. 103 de 15 de julio de 2024
+Ley Núm. 47 de 10 de julio de 2025)
 
 Para prohibir el expendio y utilización de plásticos de un solo uso en todo establecimiento
 comercial, de venta y distribución autorizado a realizar negocios conforme a las leyes del
@@ -45,6 +46,7 @@ evita generar basura.
 
 Internacionalmente se ha comenzado una campaña y la adopción de legislación para atender
 el problema. La Unión Europea adoptó legislación para prohibir los plásticos de un solo uso para
+
 el 2022. De igual forma, Costa Rica, Ecuador, Jamaica, Barbados, Belice, Bahamas, Costa Rica,
 Dominica, Granada, Trinidad y Tobago, Haití y Antigua y Barbuda.
 
