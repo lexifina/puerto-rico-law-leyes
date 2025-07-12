@@ -6,7 +6,8 @@ Ley Núm. 218 del 28 de agosto de 2003, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 36 de 24 de abril de 2007
-Ley Núm. 26 de 18 de marzo de 2010)
+Ley Núm. 26 de 18 de marzo de 2010
+Ley Núm. 49 de 12 de julio de 2025)
 
 Para crear la Ley de Protección para los Miembros de las Fuerzas Armadas de los Estados
 Unidos.
@@ -44,6 +45,7 @@ de nuestros miembros de los componentes reserva sufren al ser llamados al servic
 hecho, muchos de ellos son empleados públicos. Esta Asamblea Legislativa no puede permitir
 que un puertorriqueño que, además de servir a su pueblo como empleado público, voluntariamente
 escogió servir en las fuerzas armadas se separe de su familia sin que la misma cuente con recursos
+
 económicos suficientes para satisfacer sus obligaciones y mantener el nivel de vida que
 normalmente mantiene.
 
