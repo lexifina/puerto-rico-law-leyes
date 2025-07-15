@@ -19,7 +19,9 @@ Ley Núm. 107 de 16 de diciembre de 2022
 Ley No. 110 de 22 de diciembre de 2022
 Ley Núm. 48 de 19 de febrero de 2024
 Ley Núm. 153 de 12 de agosto de 2024
-Ley Núm. 203 de 9 de septiembre de 2024)
+Ley Núm. 203 de 9 de septiembre de 2024
+
+Ley Núm. 59 de 15 de julio de 2025)
 
 Para crear la “Ley de la Administración de Servicios Generales para la Centralización de las
 Compras del Gobierno de Puerto Rico de 2019”; para derogar el Plan de Reorganización Núm.
