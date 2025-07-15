@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 59 de 15 de julio de 2025
+
+Para enmendar los Artículos 4 y 48 de la Ley 73-2019, según enmendada, conocida como “Ley de la Administración de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico”, a los fines de establecer la Oficina del (de la) Gobernador(a) como entidad exenta; modificar la composición y forma de nombramiento de los miembros de la Junta de Subastas y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La falta de uniformidad en los procesos de compras, como resultado de la coexistencia de sobre 188 reglamentos que regían los procedimientos de compras en las diversas entidades gubernamentales fue la principal razón para la aprobación de la Ley Núm. 73-2019, según enmendada, conocida como “Ley de la Administración de Servicios Generales para la Centralización de las Compras del Gobierno de Puerto Rico”. A casi seis (6) años, desde su entrada en vigor, es el momento idóneo para reflexionar en las áreas en que la Ley Núm. 73, supra, debe mejorar.
+
+Uno de los espacios para mejorar en la Ley de la Administración de Servicios Generales ha sido la composición de su Junta de Subastas. Desde vigencia de la Ley, la Junta de Subastas nunca ha estado constituida en su totalidad. Esto debido a que ha sido cuesta arriba que las entidades con la responsabilidad de recomendar miembros para la evaluación del (la) Gobernador(a) hagan sus recomendaciones según establecido en la Ley. Tal es el caso que las posiciones que se supone sean recomendadas por el Contralor de Puerto Rico y por el Colegio de Contadores Públicos Autorizados nunca han sido ocupados en los casi seis años de la existencia de Ley. Este poder de nombramiento compartido por el/la Gobernador(a) con otras entidades públicas, o incluso privadas creadas por Ley, además de ser de cuestionable constitucionalidad, ha provocado atrasos innecesarios e inconvenientes, que afectan el servicio que la Administración de Servicios Generales da a nuestro Pueblo.
+
+De igual manera, la Ley 107-2022, que enmendó la Ley 73-2019 para reconocer que su aplicación estricta entorpecía la ejecución de proyectos de recuperación, poniendo en riesgo la pérdida de fondos federales esenciales. Del mismo modo, se han aprobado medidas como la Ley 21-2020, la Ley 116-2020 y la propia Ley 107-2022, que excluyen a entidades como los municipios, la Corporación del Enlace del Caño Martín Peña y la Universidad de Puerto Rico de la aplicación de la Ley 73-2019, específicamente en el manejo de fondos de recuperación. Asimismo, la Ley 71-2021, según enmendada, conocida como “Ley para la Tramitación Expedita en los Procedimientos relacionados exclusivamente a los Fondos Federales conferidos a las Agencias, Dependencias, Instrumentalidades, Municipios y Corporaciones Públicas bajo el Programa Community Development Block Grant for Disaster Recovery”, permitió a los beneficiarios de fondos FEMA, ARPA y CDBG-DR ejecutar sus proyectos sin verse limitados por la estructura centralizada dispuesta en la Ley 73-2019.
+
+En este caso la Oficina del (de la) Gobernador(a) es una estructura pequeña que en ocasiones requiere rapidez en procesos de compra para atender con premura la necesidad de nuestra gente, por esta razón en esta medida se establece como entidad exenta a la Oficina del (de la) Gobernador(a).
+
+Por todo lo anterior, y en aras de garantizar que los procesos de compra gubernamentales se lleven de manera transparente y para fortalecer a la Junta de Subastas es necesario enmendar su composición. A partir de esta enmienda, las designaciones que haga el(la) Gobernador(a), dentro de su facultad constitucional de nombramiento, será solo de su potestad, contando siempre con el consejo y consentimiento del Senado de Puerto Rico bajo los parámetros establecidos por la Constitución de Puerto Rico y la Ley Núm. 73, según enmendada.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
