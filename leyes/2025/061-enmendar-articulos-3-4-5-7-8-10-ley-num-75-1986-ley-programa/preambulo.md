@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 61 de 16 de julio de 2025
+
+Para enmendar los Artículos 3, 4, 5, 7, 8 y 10 de la Ley Núm. 75 de 8 julio de 1986, según enmendada, conocida como “Ley del Programa de Justicia Juvenil y Prevención de la Delincuencia” para adscribir dicho programa al Departamento de Corrección y Rehabilitación; hacer cambios en la composición del Comité Asesor en Justicia Juvenil y Prevención de la Delincuencia en Puerto Rico; realizar enmiendas técnicas; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley Núm. 75 de 8 de julio de 1986, según enmendada, conocida como “Ley del Programa de Justicia Juvenil y Prevención de la Delincuencia” (en adelante, “Ley 75”), creó el Programa de Justicia Juvenil y Prevención de la Delincuencia ante la necesidad de establecer alternativas que encaminen a la juventud puertorriqueña hacia mejores horizontes de paz y a la vida útil y productiva que ellos merecen y el pueblo de Puerto Rico necesita.
+
+Por otro lado, la Ley de Justicia Juvenil y Prevención de la Delincuencia de 2002 (“JJDPA”, por sus siglas en inglés), según enmendada y aprobada por el Congreso de los Estados Unidos de América, asigna fondos a través de la Oficina de Justicia Juvenil y Prevención de la Delincuencia (“OJJDP”, por sus siglas en inglés), adscrita al Departamento de Justicia federal, con el propósito de mejorar los sistemas de justicia juvenil y fortalecer los programas de prevención de la delincuencia en los estados y demás jurisdicciones de los Estados Unidos. El Programa en Puerto Rico es subvencionado mediante los fondos provistos por la Ley de Justicia Juvenil y Prevención de la Delincuencia (en adelante, “Ley JJPD”). Su propósito principal es administrar los fondos asignados por la Oficina de Justicia Juvenil y Prevención de la Delincuencia (en adelante, “OJJPD”), desarrollar y ejecutar el Plan Trienal Estatal en materia de justicia juvenil y mantener un sistema adecuado de monitoreo del cumplimiento con los requisitos esenciales establecidos por la reglamentación federal aplicable.
+
+El 5 de abril de 2006, el Gobernador de Puerto Rico, conforme a lo dispuesto en la Ley JJPD, designó a la Oficina del Comisionado de Asuntos Municipales (en adelante, ''OCAM”) como entidad responsable de ejecutar los trabajos del Programa y administrar los fondos asignados bajo dicho estatuto federal. Posteriormente, mediante la Orden Ejecutiva 2017-39, se transfirió dicha responsabilidad a la Oficina para el Desarrollo Socioeconómico y Comunitario (en adelante, “ODSEC”), creada en virtud de la Ley 10-2017, otorgándole la supervisión y administración de este Programa.
+
+No obstante, el Programa de Justicia Juvenil y Prevención de la Delincuencia, creado mediante la Ley 75, supra, responde al Departamento de Justicia de los Estados Unidos y se rige bajo los estatutos de la Ley JJPD. El propósito de este programa es respaldar los esfuerzos locales y estatales en la planificación, coordinación y evaluación de proyectos, ya sea directamente o a través de contratos con agencias públicas o privadas, dirigidos al desarrollo de iniciativas en las áreas de educación, recreación, investigación, prevención, tratamiento y rehabilitación, así como al fortalecimiento del sistema de justicia juvenil.
+
+Por lo tanto, la ODSEC y el Programa de Justicia Juvenil y Prevención de la Delincuencia no están dirigidos a atender asuntos similares. La primera es una agencia del gobierno estatal cuya misión principal es el desarrollo sostenible de las comunidades en desventajada social y económica. En cambio, el segundo es un programa que responde al Departamento de Justicia de los Estados Unidos, subvencionado con fondos federales, y cuya finalidad es atender la problemática de la delincuencia juvenil en Puerto Rico conforme a los lineamientos establecidos por la Ley JJPD.
+
+En consideración a lo anterior, entendemos apropiado reasignar el Programa de Justicia Juvenil y Prevención de la Delincuencia al Departamento de Corrección y Rehabilitación, por tratarse de la entidad gubernamental responsable de liderar la política pública del Gobierno de Puerto Rico en materia de rehabilitación de jóvenes transgresores y prevención de la delincuencia juvenil.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
