@@ -3,10 +3,11 @@
 Ley de Contratación de Confinados para la Realización de Diversas Tareas como
 parte del Proceso de Rehabilitación y Reinserción a la Libre Comunidad
 
-Ley Núm. 166 de 16 de Diciembre de 2009, según enmendada
+Ley Núm. 166 de 16 de diciembre de 2009, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
-Ley Núm. 49 de 29 de Febrero de 2012)
+Ley Núm. 49 de 29 de febrero de 2012
+Ley Núm. 60 de 16 de julio de 2025)
 
 Para adoptar como la política pública del Gobierno de Puerto Rico la utilización de confinados,
 mediante contratación con la Administración de Corrección de Puerto Rico, para la
