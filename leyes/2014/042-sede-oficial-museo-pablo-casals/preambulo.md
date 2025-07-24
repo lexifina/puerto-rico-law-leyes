@@ -6,7 +6,8 @@ Ley Núm. 42 de 26 de marzo de 2014, según enmendada
 
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 164 de 9 de agosto de 2016
-Ley Núm. 24 de 16 de enero de 2024)
+Ley Núm. 24 de 16 de enero de 2024
+Ley Núm. 77 de 24 de julio de 2025)
 
 Para establecer la Ley de la Sede Oficial del Museo Pablo Casals; designar la estructura
 denominada como el Pabellón de las Artes que ubica en los predios del Centro de Bellas
