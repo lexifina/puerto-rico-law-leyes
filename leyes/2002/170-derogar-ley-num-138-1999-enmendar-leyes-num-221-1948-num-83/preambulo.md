@@ -10,7 +10,8 @@ Ley Núm. 84 de 26 de julio de 2010
 
 Plan de Reorganización Núm. 1 de 26 de julio de 2010
 Ley Núm. 214 de 27 de agosto de 2012
-Ley Núm. 145 de 11 de julio de 2018)
+Ley Núm. 145 de 11 de julio de 2018
+Ley Núm. 81 de 24 de julio de 2025)
 
 Para derogar la Ley Núm. 138 de 1 de julio de 1999, y enmendar las Leyes Núm. 221 de 15 de
 mayo de 1948, Núm. 83 de 2 de julio de 1987, y Núm. 120 de 31 de octubre de 1994, según
