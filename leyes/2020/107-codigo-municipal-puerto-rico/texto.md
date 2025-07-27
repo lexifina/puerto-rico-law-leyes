@@ -32,17 +32,21 @@ Ley Núm. 215 de 17 de septiembre de 2024
 Ley Núm. 12 de 11 de abril de 2025
 Ley Núm. 22 de 2 de junio de 2025
 Ley Núm. 28 de 23 de junio de 2025
-Ley Núm. 30 de 23 de junio de 2025)
+Ley Núm. 30 de 23 de junio de 2025
+Ley Núm. 40 de 8 de julio de 2025
+Ley Núm. 41 de 8 de julio de 2025
+Ley Núm. 45 de 10 de julio de 2025
+Ley Núm. 65 de 17 de julio de 2025
+Ley Núm. 78 de 27 de julio de 2025)
+
+1 La fecha de aprobación de esta Ley es el día 13 de agosto del 2020, tal como consta en la Ley original certificada
+por el Departamento de Estado de Puerto Rico.
 
 Para crear el Código Municipal de Puerto Rico a los fines de integrar, organizar y actualizar
 las leyes que disponen sobre la organización, administración y funcionamiento de los
 Municipios; añadir nuevos modelos procesales para la consecución de mayor autonomía
 para estos; y derogar las siguientes leyes: Ley 81-1991, según enmendada, conocida como
 “Ley de Municipios Autónomos de Puerto Rico”; Ley 83-1991, según enmendada,
-
-1 La fecha de aprobación de esta Ley es el día 13 de agosto del 2020, tal como consta en la Ley original certificada
-por el Departamento de Estado de Puerto Rico.
-
 conocida como “Ley de Contribución Municipal sobre la Propiedad de 1991”; Ley 80-
 1991, según enmendada, conocida como “Ley del Centro de Recaudación de Ingresos
 Municipales (CRIM)”; Ley Núm. 113 de 10 de julio de 1974, según enmendada, mejor
@@ -87,7 +91,6 @@ moderna de los municipios.
 Luego de tres (3) décadas de aprobada la Constitución de Puerto Rico, en el año 1985, ya se
 forjaba en la Isla una fuerte corriente para restaurar la mayor autonomía posible a los municipios
 y concederles mayor participación a los ciudadanos en la administración de los asuntos
-
 municipales. De hecho, en ese mismo año, el 25 de octubre de 1985, el gobernador Rafael
 Hernández Colón, promulgó una Orden Ejecutiva, estableciendo una Comisión para la Revisión
 de la Ley Municipal, a los fines de examinar el ordenamiento orgánico y jurídico de los municipios
@@ -129,6 +132,7 @@ encauzó un método efectivo, que redundó en innumerables propuestas legislativ
 Alcaldesas, miembros de la Federación y la Asociación de Alcaldes, miembros de la Rama
 Ejecutiva, legisladores y asesores, unieron esfuerzos, integrándose a esta iniciativa y formando
 parte de los diversos grupos de trabajo, organizados en temas como: Centro de Recaudación de
+
 Ingresos Municipales (CRIM), Financiamiento Municipal, Deudas Municipales, Desperdicios
 Sólidos, Ley de Municipios Autónomos y Autonomía Municipal, entre otros.
 
@@ -136,7 +140,6 @@ A esos fines, y en aras de continuar laborando estrechamente con un solo propós
 del pueblo de Puerto Rico, se decidió continuar con este esfuerzo a través del cuatrienio,
 manteniendo abierto el espacio de comunicación y el compromiso de ayuda directa a los gobiernos
 municipales. En la Cumbre Municipal de 2018, se integró la participación municipal en la
-
 actividad turística, a los fines de formar un junte colaborativo con la Organización para el
 Mercadeo de Destino (DMO, por sus siglas en inglés). Iniciativas como esta, tienen un impacto
 directo en el desarrollo económico municipal, logrando mediante la promoción, aumentar el
@@ -178,6 +181,7 @@ reglas y leyes concernientes a la capacidad de los gobiernos municipales para au
 y mercadear el establecimiento de negocios e industrias, y fomentar el desarrollo turístico, con el
 propósito de crear nuevos empleos y mejorar la salud fiscal en general. El tema de “Planificación
 y Ordenamiento Territorial” se agrupa en el Libro VI que incluye todo lo concerniente al uso
+
 sostenible de los terrenos municipales, tomando en consideración los aspectos sociales, culturales
 y económicos que componen su jurisdicción geográfica.
 
@@ -185,7 +189,6 @@ Uno de los libros de mayor relevancia para los municipios y sus Alcaldes lo es e
 titulado “Hacienda Municipal”. Este libro establece las normas, reglas y leyes relacionadas a los
 ingresos y financiamiento para la operación de los municipios. Este Libro está dividido en: “Centro
 de Recaudación de Impuestos Municipales”, “Tipos de Impuestos Municipales” y
-
 “Financiamiento Municipal”. El último libro, recoge las definiciones legales que se heredan de
 leyes anteriores y las que se incorporan motivadas por esta legislación, así como la tabla de
 contenido del Código.
@@ -227,6 +230,7 @@ municipios y que se encontraban en evaluación ante la Asamblea Legislativa.
 
 Esta Asamblea Legislativa está comprometida con la función municipal, por tanto, propone
 este Código a los fines de promover que la estructura municipal se adapte a las exigencias de los
+
 tiempos modernos. Dicha iniciativa es una ventana de oportunidades y un legado legislativo a
 nuestro ordenamiento municipal. El Código Municipal de Puerto Rico establece el ordenamiento
 jurídico municipal del Siglo XXI, con el fin que los municipios se renueven y busquen alternativas
@@ -235,6 +239,7 @@ reales ante el nuevo escenario mundial al que se enfrentan.
 Decrétase por la Asamblea Legislativa de Puerto Rico:
 
 Libro I – Gobierno Municipal
+
 Poderes y Facultades del Municipio, el Alcalde y la Legislatura Municipal
 
 Capítulo I —Disposiciones Generales
@@ -269,6 +274,7 @@ pueblo representado por el municipio.
 
 Así también, se establece como Política Pública el uso de la tecnología y comunicación
 electrónica que permita la expansión de los servicios del Gobierno municipal vinculados a la
+
 reingeniería de los procesos y cambios en la estructura administrativa que implique una mayor
 autonomía y descentralización.
 
@@ -276,7 +282,6 @@ Un principio cardinal del pensamiento político democrático es que el poder dec
 los asuntos que afectan la vida de los ciudadanos en la democracia recaiga en unos niveles,
 organismos y personas que le sean directamente responsables. Según nuestro esquema de
 gobierno, el organismo público y los funcionarios electos más cercanos a nuestra ciudadanía son,
-
 el Gobierno municipal compuesto por el Alcalde y los Legisladores Municipales. Dicha entidad es
 la unidad primordial y básica para la gobernanza y administración comunitaria. Su propósito es
 brindar los servicios más inmediatos y esenciales que requieren los habitantes del municipio
@@ -331,28 +336,30 @@ Los municipios se regirán por las disposiciones de este Código que les confier
 obligaciones.
 
 Los elementos esenciales del municipio son: el territorio, la población y la organización.
-(a) Límites territoriales — Los límites territoriales de cada municipio serán los mismos que tenga
+(a) Límites territoriales — Los límites territoriales de cada municipio serán los mismos que
 
-fijados a la fecha de vigencia de este Código, salvo que sean modificados por virtud de
-cualquier ley al efecto. La ley que a tal efecto se apruebe se tramitará a petición de la
-Legislatura Municipal del municipio solicitante y de los municipios cuyos límites se afecten o,
-en la alternativa, una resolución conjunta de los cuerpos legislativos municipales de los
-municipios concernidos antes de su aprobación.
+tenga fijados a la fecha de vigencia de este Código, salvo que sean modificados por virtud
+de cualquier ley al efecto. La ley que a tal efecto se apruebe se tramitará a petición de la
+Legislatura Municipal del municipio solicitante y de los municipios cuyos límites se
+afecten o, en la alternativa, una resolución conjunta de los cuerpos legislativos municipales
+de los municipios concernidos antes de su aprobación.
 (b) Población del municipio — La población de un municipio la constituirá las personas que
 tengan establecida su residencia en el mismo y contabilizadas por el Censo de Población
 Federal.
-(c) Organización — El Gobierno municipal estará constituido por la Rama Legislativa y la Rama
-Ejecutiva.
+(c) Organización — El Gobierno municipal estará constituido por la Rama Legislativa y la
+Rama Ejecutiva.
 
 La facultad que se le confiere a los municipios para legislar sobre los asuntos de
-naturaleza municipal será ejercida por su Legislatura Municipal electa y constituida en la forma
-establecida en este Código y en la Ley 58-2020 conocida como “Código Electoral de Puerto
-Rico de 2020”.
+naturaleza municipal será ejercida por su Legislatura Municipal electa y constituida en la
+forma establecida en este Código y en la Ley 58-2020 conocida como “Código Electoral
+de Puerto Rico de 2020”.
 
 El poder ejecutivo lo ejercerá un Alcalde electo por el voto directo de los electores del
-municipio correspondiente en cada Elección General o Elección Especial según corresponda.
+municipio correspondiente en cada Elección General o Elección Especial según
+corresponda.
 (d) Los municipios se considerarán según su población para diferenciarlos al momento de
-establecer los sueldos del Alcalde, conforme a lo dispuesto en el Artículo 2.002 de este Código.
+establecer los sueldos del Alcalde, conforme a lo dispuesto en el Artículo 2.002 de este
+Código.
 
 Artículo 1.007 — Principios Generales de Autonomía Municipal (21 L.P.R.A. § 7012)
 
@@ -362,8 +369,8 @@ municipal se ejercerá sin menoscabar los poderes y facultades de la Asamblea Le
 determinar lo relativo al régimen y función de los municipios, según establecido en la Sección 1
 del Artículo VI de la Constitución de Puerto Rico. La Asamblea Legislativa otorgará los poderes
 necesarios y convenientes a los municipios para ejercer dicha autonomía, conforme al
-ordenamiento jurídico vigente. A esos fines, el municipio comprenderá aquellas funciones y
 
+ordenamiento jurídico vigente. A esos fines, el municipio comprenderá aquellas funciones y
 servicios que se disponen en este Código, además de las funciones que se deriven de alianzas,
 contratos y acuerdos, entre municipios y, con el Gobierno estatal, el Gobierno federal y entidades
 privadas. Los municipios tendrán la libre administración de sus bienes y de los asuntos de su
@@ -415,8 +422,8 @@ obligaciones adicionales en exceso a los ingresos disponibles de los gobiernos
 municipales.
 (2) Se dispone, que la autonomía municipal conlleva autonomía fiscal. A su vez, los
 municipios quedan investidos de la autoridad para imponer contribuciones de
-conformidad con este Código y con el ordenamiento jurídico vigente, siempre dentro
 
+conformidad con este Código y con el ordenamiento jurídico vigente, siempre dentro
 de sus límites jurisdiccionales y sobre materias que no sean incompatibles con la
 tributación del Estado.
 
@@ -461,8 +468,8 @@ intereses, del Gobierno de Puerto Rico; o en obligaciones de cualquier agencia p
 municipio de Puerto Rico; o en obligaciones directas de Estados Unidos u obligaciones
 garantizadas, tanto en principal como en intereses por Estados Unidos; o en obligaciones de
 cualquier agencia, instrumentalidad, comisión, autoridad u otras subdivisiones políticas de
-Estados Unidos; o en obligaciones de instituciones financieras organizadas o autorizadas a
 
+Estados Unidos; o en obligaciones de instituciones financieras organizadas o autorizadas a
 realizar negocios bajo las leyes del Gobierno de Puerto Rico o de Estados Unidos de América.
 Estas inversiones estarán regidas por las disposiciones de este Código, las leyes federales, las
 leyes especiales y por cualquier otra reglamentación aplicable.
@@ -506,8 +513,8 @@ por una Junta de Alcaldes, compuesta por los Primeros Ejecutivos Municipales que
 suscrito el convenio. Además, toda persona trasladada, reubicada o contratada por un
 consorcio, que fuere empleado o funcionario de una agencia gubernamental y que fuera socio
 de la Asociación de Empleados del Estado Libre Asociado de Puerto Rico por un período no
-menor de un (1) año podrá continuar su membresía con la Asociación. De no optar por
 
+menor de un (1) año podrá continuar su membresía con la Asociación. De no optar por
 continuar su membresía, deberá notificar por escrito dicha intención al Director Ejecutivo de
 la Asociación dentro de un período de sesenta (60) días a partir de la fecha del cambio. En el
 caso que el empleado opte por continuar su membresía, el Director Ejecutivo de la Asociación
@@ -551,8 +558,8 @@ social, el desarrollo y la operación de programas o instalaciones municipales, 
 proyectos, operaciones y actividades de ecoturismo y/o turismo sostenible, y cualesquiera otras
 donde el municipio requiera la participación de personas naturales o jurídicas externas para la
 viabilidad de los proyectos y programas. La formalización de la contratación requerirá la
-aprobación previa de la Legislatura Municipal cuando el contenido del contrato incluya
 
+aprobación previa de la Legislatura Municipal cuando el contenido del contrato incluya
 disposiciones de desarrollo, administración y operación conjunta, coordinada o delegada de
 instalaciones o propiedad municipal donde la entidad o persona, natural o jurídica, con o sin
 fines de lucro, vaya a hacer uso de la propiedad municipal, ya sea mediante permuta, gravamen,
@@ -596,8 +603,8 @@ a que la situación presupuestaria del municipio así lo permita.
 seguridad y bienestar dentro de su jurisdicción territorial.
 (cc) Ordenar el cierre de negocios y su operación, cuando estos adeuden o no posean patentes
 municipales. Esta facultad también se extiende a comercios que adeudan el pago del impuesto
-sobre venta y uso, en su modalidad municipal, o que no hayan cumplido con los términos de
 
+sobre venta y uso, en su modalidad municipal, o que no hayan cumplido con los términos de
 un plan de pagos al que se encuentren acogidos. Disponiéndose, que el procedimiento que lleve
 a cabo el municipio para cerrar negocios cuando no posean o adeuden patentes municipales, o
 en aquellos casos en que adeuden el pago del impuesto municipal sobre ventas y uso o que
@@ -614,10 +621,10 @@ establecimiento de fideicomisos.
 [Enmiendas: Ley 170-2020; Ley 114-2024; Ley 215-2024]
 
 Artículo 1.009 — Facultad para Aprobar y Poner en Vigor Ordenanzas con Sanciones
-Penales y Administrativas (21 L.P.R.A. § 7014)
+Penales y Administrativas. (21 L.P.R.A. § 7014)
 
 El municipio tendrá poder para aprobar y poner en vigor ordenanzas conteniendo penalidades
-por violaciones a las mismas con penas de hasta un máximo de mil (1,000) dólares y/o, penas de
+por violaciones a las mismas con penas de hasta un máximo de mil (1,000) dólares y/o penas de
 restricción domiciliaria, servicios comunitarios y/o penas de reclusión de hasta un máximo de seis
 (6) meses, a discreción del Tribunal. Toda sanción deberá tomar en consideración los principios
 generales de las penas establecidas en el Código Penal, según enmendado. Cada municipio, al
@@ -646,8 +653,8 @@ publicación. La publicación deberá expresar la siguiente información:
 
 (a) Número de ordenanza y serie a que corresponde;
 (b) fecha de aprobación;
-(c) fecha de vigencia;
 
+(c) fecha de vigencia;
 (d) el título, una breve exposición de su contenido y propósito; y
 (e) advertencia de que cualquier persona interesada podrá obtener copia certificada del
 
@@ -668,6 +675,19 @@ Instancia tendrá jurisdicción para conocer y resolver sobre cualquier violaci�
 que incluyan sanciones penales de los municipios. En los otros casos, el Tribunal de Primera
 Instancia entenderá en toda solicitud de revisión judicial de cualquier persona adversamente
 afectada por una orden o resolución municipal imponiendo una multa administrativa.
+Cuando la parte afectada por la notificación de multas por infracciones administrativas,
+derivadas de violaciones a las ordenanzas municipales en virtud de las disposiciones de la Ley 22-
+2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, ejerza su
+derecho de presentar un recurso de revisión y solicite una vista administrativa, esta se llevará a
+cabo en un término no mayor de sesenta (60) días contados a partir de la fecha del recibo de la
+solicitud. Los términos establecidos para el pago de las multas y los descuentos reconocidos en la
+Ley 22-2000, según enmendada, comenzarán a decursar a partir del momento en que la
+determinación del Oficial Examinador advenga final, firme e inapelable. Será deber de todo Oficial
+Examinador notificar a la Directoría de Servicios al Conductor, conforme a los procedimientos
+que disponga el Departamento de Transportación y Obras Públicas, todas las determinaciones que
+advengan finales, firmes e inapelables.
+
+[Enmiendas: Ley 41-2025]
 
 Artículo 1.010 — Facultades Generales de los Municipios (21 L.P.R.A. § 7015)
 
@@ -682,6 +702,7 @@ control y la disposición adecuada de los desperdicios.
 
 De igual forma, se faculta a los municipios para negociar acuerdos con las agencias del
 Gobierno estatal y con asociaciones de residentes o miembros de la comunidad para llevar a
+
 cabo funciones de mantenimiento y otras actividades relacionadas en las instalaciones
 públicas.
 (b) Negociar acuerdos con las agencias del Gobierno estatal, Gobierno federal y con asociaciones
@@ -695,14 +716,11 @@ y otros monumentos, de acuerdo a las leyes y reglamentos sanitarios y conforme a
 de Puerto Rico”.
 (d) Establecer, mantener y administrar plazas de mercado, centros comerciales y mataderos, de
 acuerdo con las leyes y reglamentos sanitarios vigentes y este Código.
-
 (e) Organizar y sostener un Cuerpo de Policías Municipales en conformidad con lo dispuesto en
 este Código.
-
 (f) Imponer y cobrar una tarifa al Cuerpo de Emergencias Médicas por los servicios de
 ambulancias y emergencias médicas prestados a este, salvo a las disposiciones establecidas en
 un contrato suscrito entre las partes.
-
 (g) Establecer programas y adoptar las medidas convenientes y útiles para prevenir y combatir
 siniestros, prestar auxilio a la comunidad en casos de emergencias o desastres naturales,
 accidentes catastróficos o siniestros y para la protección civil en general, de acuerdo con el
@@ -715,23 +733,21 @@ municipales o corporaciones especiales creadas por estos, proveerá un número d
 la alternativa, una copia que sirva como recibo de toda solicitud hecha por cualquier persona
 con el fin de garantizar el debido proceso y la adjudicación de las diversas ayudas a ser
 otorgadas como consecuencia de tales acontecimientos.
-
 (h) Adoptar e implementar las medidas de precaución que sean convenientes o necesarias para
 proteger la salud pública, en lo que pueda ser afectada por animales domésticos realengos.
 Establecer, operar y administrar los refugios de animales, de acuerdo a la Ley Núm. 36 de 30
 de mayo de 1984, según enmendada. Asimismo, deberá procurar que se cumpla con las
 disposiciones de la Ley 154-2008, según enmendada, conocida como “Ley para el Bienestar y
 la Protección de los Animales”.
-
 (i) Establecer política, estrategias y planes dirigidos a la ordenación de su territorio, la
 conservación de sus recursos y a su óptimo desarrollo, sujeto a lo dispuesto en este Código.
-
 (j) Regular y reglamentar la publicidad gráfica externa en el municipio, siempre y cuando se haga
 con criterios iguales o más limitados que los establecidos por la Oficina de Gerencia de
 Permisos (OGPe) y la Junta de Planificación. Requerir y cobrar los derechos, que por
 ordenanza se dispongan, por la expedición de permisos autorizando la instalación o fijación de
 rótulos y propaganda gráfica externa. A estos efectos, el municipio podrá requerir un depósito
 como fianza, no mayor de mil (1,000) dólares, con el objetivo de que se garanticen los costos
+
 de limpieza y remoción de la publicidad gráfica autorizada. La cantidad depositada como
 fianza será devuelta a la persona que solicitó los permisos al concluir las gestiones conducentes
 a la limpieza del lugar y la remoción de la publicidad. A estos fines, el municipio adoptará la
@@ -744,18 +760,15 @@ obstante, este tipo de propaganda deberá cumplir con las normas de ley, ordenan
 reglamentos que disponen los lugares públicos donde podrán fijarse, colocarse o exponerse.
 Los municipios, según los recursos disponibles, establecerán áreas, sitios, tablones u otros
 mecanismos de expresión pública.
-
 (k) Regular y reglamentar la ubicación y operación de negocios ambulantes de conformidad con
 la política pública del respectivo municipio, expresamente establecida a estos fines y cónsona
 a la política pública de este Código.
-
 (l) Denominar las calles, avenidas, paseos, parques, plazas, zaguanes, paseos peatonales,
 edificios, instalaciones y toda clase de vía pública, obra, estructura o instalación municipal,
 cuyo costo total de construcción o más del cincuenta por ciento (50%) de esta se haya sufragado
 con fondos provenientes de propuestas federales aprobadas a favor del municipio, del
 presupuesto operacional municipal, de la contratación de empréstitos y cualquier otra fuente
 presupuestaria municipal.
-
 (m)Establecer y operar un sistema de transportación escolar de estudiantes, ya sea mediante paga
 o gratuito. Para seguridad de los estudiantes, el Negociado de Transporte y otros Servicios
 Públicos inspeccionará todo vehículo de motor que se utilice para la transportación de
@@ -764,7 +777,6 @@ condición de frenos y llantas, así como lo relativo a la capacidad del vehícu
 autorizada, equipo, licencia de operador de vehículo escolar y póliza de seguro. El Negociado
 de Transporte y otros Servicios Públicos establecerá mediante reglamentación los cargos que
 cobrará a los municipios por dichas inspecciones.
-
 (n) Establecer, mantener, operar o contratar la operación o mantenimiento de sistemas de
 transportación colectiva interurbana o intermunicipal, ya sea mediante paga o gratuitamente,
 con sujeción a la Ley Núm. 74 de 23 de junio de 1965, según enmendada, conocida como “Ley
@@ -772,7 +784,6 @@ de la Autoridad de Carreteras y Transportación de Puerto Rico”, y a cualesqui
 aplicables. Dos (2) o más municipios podrán convenir para la operación conjunta de estos
 sistemas. No podrá cobrarse dicha transportación a los estudiantes, a sus padres, tutores y/o
 encargados.
-
 (o) Contribuir a la planificación y solución del problema de vivienda económica de interés social,
 mediante el desarrollo de proyectos de vivienda, la distribución de solares para la construcción
 de viviendas por el propio municipio, o en conjunto con cualquier agencia pública o entidad
@@ -795,16 +806,18 @@ necesarios para su operación e implementación.
 La enumeración anterior de funciones municipales no tiene carácter taxativo y, por lo
 tanto, la competencia de los municipios en cada una de las áreas de servicios y actividades
 descritas comprenderá las facultades antes señaladas, así como las que sean congruentes con
-
 la respectiva área o función de interés y servicio público. Además, de las funciones antes
 señaladas, el gobierno municipal realizará todas y cada una de las actividades administrativas
 necesarias para su buen funcionamiento y administración.
+
 (r) Regular y reglamentar por ordenanza, la autorización, ubicación e instalación de controles
 físicos de velocidad en las vías y carreteras municipales.
+
 (s) Contratar servicios publicitarios para difundir, anunciar e informar actividades, programas o
 servicios de interés público promovidos por el municipio. Todo gasto de fondos municipales
 en actividades publicitarias se regirá por los parámetros razonables en dicha industria y sujeto
 a las normas aplicables.
+
 (t) Se autoriza a los municipios, previa aprobación de sus respectivas Legislaturas Municipales, a
 crear, adquirir, vender y realizar toda actividad comercial relacionada a la operación y venta
 de empresas y franquicias comerciales, tanto al sector público, como privado. Los municipios
@@ -828,6 +841,7 @@ será registrada en la Secretaría Municipal y en la Secretaría de la Legislatu
 publicidad y conocimiento del público en general. A estos efectos, se establecerá la Junta de
 Directores que habrá de regir dichas corporaciones. La Junta de Directores tendrá la facultad
 para promulgar y aprobar los reglamentos necesarios para la operación y administración de las
+
 corporaciones municipales con fines de lucro para que puedan llevar a cabo y realizar los
 propósitos para los cuales fueron creadas. La Junta de Directores estará compuesta por cinco
 (5) miembros, todos nombrados por el Alcalde, y será miembro compulsorio el Director de
@@ -839,7 +853,6 @@ corporación municipal. En caso de surgir tales conflictos, el miembro de la Jun
 cumplimiento estricto con el Artículo 4.5 de la Ley 1-2012, según enmendada, conocida como
 “Ley Orgánica de la Oficina de Ética Gubernamental de Puerto Rico”. Estas corporaciones
 municipales con fines de lucro tendrán personalidad jurídica propia e independiente para
-
 demandar y ser demandada. En ningún momento, el municipio responderá por reclamaciones
 que se lleven a cabo en contra de la corporación municipal con fines de lucro una vez creada.
 
@@ -877,20 +890,18 @@ establecer negocios u operar franquicias comerciales cuyos productos sean simila
 los que produce el municipio y cuya localización física sea extremadamente cerca.
 Estos casos podrán referirse a la Oficina de Gerencia de Permisos para recomendación
 de esta, o a la agencia estatal responsable de otorgar los permisos. Los municipios con
+
 Planes de Ordenación Territorial aprobados de conformidad con el Capítulo 13 de la
 Ley 81-1991, según enmendada, conocida como “Ley de Municipios Autónomos de
 Puerto Rico”, podrán ceder de manera discrecional su facultad legal, para la pureza de
 los procedimientos, cuando lo estimen necesario o debido a la existencia de un claro
 conflicto de interés, en la concesión de un permiso.
-
 (4) Los municipios establecerán planes de monitoría y programas de fiscalización rigurosa
 para asegurar la sana administración y manejo correcto de las operaciones de las
 empresas municipales y la transparencia fiscal y administrativa de estas.
-
 (5) Las empresas de franquicias, autorizadas a crearse mediante este Código, mantendrán
 en una cuenta especial o certificado de depósito que genere intereses a favor del erario
 público, el veinticinco por ciento (25%) de las ganancias será utilizado para expandir
-
 la franquicia y generar más empleos, o para garantizar la operación de la misma, en
 caso de que ocurra una crisis económica que encarezcan los costos de producción o
 reduzca el consumo. El restante se depositará en las arcas Municipales para las obras
@@ -924,6 +935,7 @@ se entienda como una limitación, responsabilidad profesional y responsabilidad 
 la hubiera, por una cantidad mínima igual a los límites estatutarios dispuestos en ley. Las
 pérdidas de activos de los municipios, incluyendo dinero, valores, bonos, títulos o certificados
 de deuda u obligación o cualquier tipo de instrumento financiero o propiedad pública
+
 perteneciente a estos, causada por fraude, improbidad, hurto, robo, abuso de confianza,
 falsificación, falsa representación, malversación, desfalco o cualquier otro acto de
 deshonestidad o falta en el fiel cumplimiento de los deberes u obligaciones de su cargo,
@@ -935,7 +947,6 @@ financieros, garantías o préstamos a terceros, insolvencia de acreedores, fluc
 económicas, cambios en tasas de interés, entre otros. Antes de ejercer esta facultad de
 negociación, el municipio o municipios que establezcan consorcios deberán aprobar una
 ordenanza o resolución donde se establezcan los requisitos y condiciones que deberán
-
 cumplirse para poder negociar y contratar dichos seguros, incluyendo los recursos humanos y
 económicos de que disponga. En el caso de consorcios municipales, se requerirá la aprobación,
 por mayoría simple, de una resolución de las Legislaturas Municipales concernidas. Una vez
@@ -970,6 +981,7 @@ resulte beneficioso para los habitantes.
 (y) Los municipios podrán realizar acuerdos colaborativos y Alianzas Público Privadas para llevar
 a cabo cualesquiera funciones municipales necesarias para el beneficio de sus residentes. La
 creación de Alianzas Público Privadas para llevar a cabo aquellas funciones que los gobiernos
+
 municipales consideren pertinentes podrán ser administradas mediante el establecimiento de
 fideicomisos.
 
@@ -1067,6 +1079,7 @@ que pertenecía el Alcalde cuyo cargo queda vacante, al amparo de la Ley 58-2020
 Si la vacante ocurre en el año electoral, dicho organismo directivo local deberá someter a la
 Legislatura un candidato para sustituir al Alcalde renunciante dentro de los quince (15) días
 siguientes a la fecha de recibo de la notificación de la misma. Cuando el organismo directivo local
+
 no someta un candidato a la Legislatura en el término antes establecido, el Secretario de esta
 notificará tal hecho por la vía más rápida posible al Presidente del partido político concernido,
 quien procederá a cubrir la vacante con el candidato que proponga el cuerpo directivo central del
@@ -1116,11 +1129,11 @@ para establecer el orden de sucesión interina cuando surja una vacante permanen
 Alcalde. El orden de sucesión interina aprobado aplicará cuando exista una vacante permanente
 por muerte, renuncia, destitución, incapacidad total y permanente o por cualquier otra causa,
 incluyendo los casos en que el Alcalde sea suspendido de empleo mientras se ventilan cualesquiera
+
 cargos que se le hayan formulado. Se dispone que no podrán ocupar interinamente el cargo del
 Alcalde el funcionario a cargo de las finanzas del municipio, el auditor interno, ni ninguna persona
 que sea pariente del Alcalde que ocasiona la vacante dentro del cuarto grado de consanguinidad y
 segundo de afinidad. El Vicealcalde, el Administrador del municipio, el Secretario Municipal o el
-
 Director de Recursos Humanos podrán sustituir al Alcalde hasta tanto se nombre la persona que
 ocupará la vacante.
 
@@ -1162,6 +1175,7 @@ constituye una falta de gravedad mayor para la disciplina y eficiencia de la fun
 pública, que implique la conciencia de la previsibilidad del daño y/o la aceptación
 temeraria, sin razón válida para ello, menoscabando de esa manera los intereses y/o
 derechos del pueblo.
+
 El criterio probatorio en los procesos disciplinarios conducido por la Unidad de Procesamiento
 Administrativo Disciplinario (UPAD) y el Panel sobre el Fiscal Especial Independiente (PFEI), de
 conformidad con este Artículo, será el de prueba clara, robusta y convincente.
@@ -1206,36 +1220,43 @@ tipos y de cualquier naturaleza.
 todo lo relacionado con la contratación de empréstitos municipales.
 (j) Preparar el proyecto de resolución del presupuesto general de ingresos y gastos del municipio,
 según se dispone en este Código.
+
 (k) Administrar el presupuesto general de ingresos y gastos de la Rama Ejecutiva y efectuar las
 transferencias de crédito entre las cuentas, con excepción de las cuentas creadas para el pago
 de servicios personales. Las transferencias autorizadas no podrán afectar el pago de intereses,
 la amortización y el retiro de la deuda pública, otros gastos u obligaciones estatutarias, el pago
-
 de las sentencias judiciales, el pago para cubrir déficit del año anterior, ni los gastos a que
 estuviese legalmente obligado el municipio por contratos celebrados.
+
 (l) Dar cuenta inmediata a las autoridades competentes sobre cualquier irregularidad, deficiencia
 o infracción a las leyes, ordenanzas, resoluciones y reglamentos aplicables al municipio.
 Adoptar las medidas e imponer las sanciones que se dispongan a los funcionarios o empleados
 que incurran, o que con su acción u omisión ocasionen tales irregularidades, deficiencias o
 infracciones.
+
 (m) Diseñar, formular y aplicar un sistema de administración de personal para el municipio, de
 acuerdo con las disposiciones de este Código y los reglamentos adoptados en virtud del mismo.
 Promulgar las reglas a que estarán sujetos los funcionarios y empleados municipales en el
 cumplimiento de sus deberes y obligaciones.
+
 (n) Propiciar, por conducto de la Oficina de Recursos Humanos, el desarrollo de programas
 dirigidos a mantener un clima de trabajo que contribuya a la satisfacción, motivación y
 participación de los empleados y funcionarios municipales.
+
 (o) Nombrar todos los funcionarios y empleados y separarlos de sus puestos cuando sea necesario
 para el bien del servicio, por las causas y de acuerdo al procedimiento establecido en este
 Código.
+
 (p) Nombrar los sustitutos interinos de los funcionarios que sean directores de unidades
 administrativas en caso de ausencia temporal o transitoria de estos. Las personas designadas
 para sustituir interinamente a tales funcionarios podrán ser empleados de la unidad
 administrativa en que ocurra la ausencia. Cuando sean empleados del municipio, el Alcalde
 podrá otorgar un diferencial a dicho empleado, el cual no podrá exceder del sueldo del Director
 de la unidad administrativa.
+
 (q) Nombrar a los miembros de la Junta de Subastas de conformidad con lo dispuesto en este
 Código.
+
 (r) Contratar los servicios profesionales, técnicos y consultivos necesarios, convenientes o útiles
 para la ejecución de sus funciones, deberes, facultades y para la gestión de los asuntos y
 actividades de competencia o jurisdicción municipal. Esta facultad incluye la de otorgar
@@ -1251,11 +1272,11 @@ suscribir y por los que no podrán pagarse honorarios mayores al diez por ciento
 determinado y cobrado. En ambos casos, tanto en la fase administrativa como en la fase legal,
 cuando la acreencia por deudor de parte del municipio no exceda los diez (10,000) mil dólares,
 los honorarios podrán ser hasta un veinticinco por ciento (25%) de lo determinado y cobrado.
+
 Asimismo, el Alcalde está facultado para formalizar y otorgar contratos de servicios
 profesionales, técnicos y consultivos, en forma contingente, a través del proceso de solicitud
 de propuestas o (Requests for Proposals-RFP) y lo definido en este Código, en aquellos casos
 en que el municipio interese llevar a cabo actividades donde el Departamento de Finanzas
-
 Municipal no dispone del peritaje, ni del conocimiento y de los recursos técnicos.
 Disponiéndose, que los honorarios a pagar no excederán del diez por ciento (10%) del total de
 lo recaudado. Las facultades, deberes y funciones establecidas en este inciso no constituyen
@@ -1295,19 +1316,17 @@ estándares prevalecientes en la industria, en cumplimiento con las especificaci
 instrumentalidad concernida, para que el municipio pueda beneficiarse de aquellos reembolsos
 o ayudas disponibles a través de la Agencia Federal para el Manejo de Emergencias (FEMA,
 por sus siglas en inglés) o de cualquier otra ayuda de entidad pública, estatal o federal, que
+
 pudiera aplicar. Dicha certificación será emitida en o antes de cinco (5) días luego de terminada
 la obra, de conformidad con las disposiciones de este inciso.
 (w) Adoptar, mediante reglamento, las normas y procedimientos relativos al pago de dietas, gastos
 de viajes oficiales y de representación en y fuera de Puerto Rico de los funcionarios y
 empleados municipales.
-
 (x) Mantener un registro actualizado de los bienes inmuebles, acciones y derechos reales del
 municipio.
-
 (y) Delegar por escrito en cualquier funcionario o empleado de la Rama Ejecutiva Municipal las
 facultades, funciones y deberes del cargo de Alcalde conferidos en este Código, excepto la
 facultad de aprobar, adoptar y promulgar reglas y reglamentos.
-
 (z) Ejercer todas las facultades, funciones y deberes que expresamente se le deleguen por cualquier
 ley, ordenanza, resolución municipal y las necesarias e incidentales para el desempeño
 adecuado de su cargo.
@@ -1354,19 +1373,22 @@ a siete (7) años desde que la obligación de pago advenga final y firme.
 
 d) Si la cantidad adeudada por el municipio fuere mayor de siete millones (7,000,000.00)
 de dólares, pero menor a veinte millones (20,000,000.00) de dólares, podrá ser
-
 satisfecha mediante un plan de pago que comprenderá entre siete (7) años y un (1) día
 a diez (10) años desde que la obligación de pago advenga final y firme.
+
 e) Si la sentencia adeudada por el municipio fuere mayor de veinte millones
 (20,000,000.00) de dólares, el plan de pago que aplique a la misma se fijará como parte
 del proceso presupuestario siguiente a la fecha en que la obligación de pago advenga
 final y firme, tomando en consideración la situación fiscal, cuyo plan de pago nunca
 excederá la cantidad anual de tres millones (3,000,000.00) de dólares.
+
 f) Para efectos de determinar el plan de pago aplicable, no se fragmentará la sentencia por
 cada reclamante, sino que se tomará como valor de partida la totalidad de la misma.
+
 g) De no haber disponibilidad de fondos para honrar el plan de pagos en un Año Fiscal
 particular, este será aplazado para el próximo Año Fiscal, teniendo el efecto de extender
 automáticamente dicho plan por el número de pagos no realizados.
+
 h) El municipio no realizará pago alguno a menos que el acreedor de la sentencia provea
 una certificación oficial emitida por la entidad pertinente, que indique la ausencia de
 deuda con el Departamento de Hacienda, el Centro de Recaudaciones de Ingresos
@@ -1378,12 +1400,15 @@ administrativa de la deuda, el Gobierno Central, la corporación pública o el m
 según sea el caso, se abstendrá de emitir pago alguno hasta que el proceso de revisión
 haya culminado. De confirmarse la existencia de la deuda impugnada, la cantidad de la
 misma se reducirá del total a pagar.
+
 Los planes de pago de sentencias otorgados por virtud de este Artículo mantendrán su vigencia
 y disposiciones por el tiempo establecido en el plan de pago, sin que pueda afectarse o invalidarse
 por haberse expirado el tiempo de la vigencia de esta Ley.
+
 Las disposiciones de este Artículo también se aplicarán a laudos o determinaciones de foros
 administrativos que conlleven pago, compensación o devolución de fondos por parte de un
 Municipio.
+
 El proceso sobre planes de pago establecidos en este Artículo se solicitará dentro del término
 de noventa (90) días, desde que la sentencia advenga final y firme, y no será necesario que el
 municipio lo haya alegado como defensa afirmativa en el proceso judicial.
@@ -1402,29 +1427,21 @@ ordenanza y de resolución requeridos por mandato de ley.
 
 copia de la Orden Ejecutiva al efecto o de la Orden Ejecutiva del Gobernador de Puerto Rico,
 según sea el caso, en un término no mayor de dos (2) días siguientes a su aprobación.
-
 (c) Aprobar o devolver sin firmar con sus objeciones, en los términos y según se dispone en este
 Código, los proyectos de ordenanza y de resolución aprobados por la Legislatura Municipal.
-
 (d) Someter para la su aprobación el sistema de administración de personal del municipio que se
 debe adoptar conforme a este Código.
-
 (e) Someter a la confirmación de la Legislatura Municipal el nombramiento de los funcionarios
 designados como directores de unidades administrativas y de aquellos otros nombramientos
 que por ley u ordenanza requieran la confirmación de la Legislatura Municipal.
-
 (f) Convocar a la Legislatura Municipal a sesión extraordinaria para considerar los asuntos que
 expresamente se incluyan en la convocatoria que se emita al efecto.
-
 (g) Someter el Proyecto de Resolución del Presupuesto General de Ingresos y Gastos del
 municipio para cada año fiscal, conforme a lo dispuesto en este Código.
-
 (h) El Alcalde podrá comparecer ante la Legislatura Municipal para presentar su mensaje de
 presupuesto, en una sesión extraordinaria convocada a esos fines.
-
 (i) Someter a la Legislatura Municipal el plan de inversiones del cuatrienio.
 (j) Someter, no más tarde del 31 de octubre de cada año, un informe completo de las finanzas y
-
 actividades administrativas del municipio al 30 de junio del año fiscal precedente. El Alcalde,
 podrá, a su discreción, presentar dicho informe en audiencia pública. Este se radicará ante el
 Secretario de la Legislatura Municipal con copias suficientes para cada miembro de dicho
@@ -1445,6 +1462,7 @@ desembolsos que se requieran con cargo a las partidas de gastos del presupuesto 
 Legislatura Municipal.
 (n) Notificar a la Legislatura Municipal quién será el funcionario que le sustituirá durante su
 ausencia por vacaciones, enfermedad, viajes fuera de Puerto Rico, o cualquier otra causa que
+
 le impida transitoriamente ejercer sus funciones. La designación podrá ser para cada ocasión o
 por el término de la incumbencia del Alcalde, mientras este no disponga otra cosa. Para que la
 designación sea válida, deberá ser por escrito y radicada en la Secretaría de la Legislatura
@@ -1491,13 +1509,13 @@ Artículo 1.022 — Elección de la Legislatura Municipal (21 L.P.R.A. § 7043)
 
 Los miembros de las Legislaturas Municipales serán electos por el voto directo de los electores
 del municipio a que corresponda en cada elección general, por un término de cuatro (4) años,
+
 contados a partir del segundo lunes de enero del año siguiente a la elección general en que son
 electos y ejercerán las funciones de sus cargos hasta el segundo lunes del mes de enero posterior a
 la elección general.
 
 Los partidos políticos sólo podrán postular trece (13), once (11) y nueve (9) candidatos a las
 Legislaturas Municipales compuestas de dieciséis (16), catorce (14) y doce (12) miembros
-
 respectivamente; disponiéndose, que para la Ciudad Capital de San Juan, podrán postular catorce
 (14) y para Culebra cuatro (4).
 
@@ -1551,7 +1569,6 @@ que merece la Legislatura Municipal y el municipio.
 (b) No podrán ser funcionarios ni empleados del municipio de cuya Legislatura Municipal sean
 
 miembros. No obstante, cualquier Legislador Municipal que renuncie a su cargo podrá ocupar
-
 un puesto de confianza o de carrera en el municipio en que fue electo, siempre y cuando se
 trate de un puesto que no haya sido creado o mejorado en su sueldo, durante el término de su
 incumbencia como Legislador Municipal.
@@ -1585,6 +1602,7 @@ prohibición no aplicará cuando el municipio se convierta en parte después de 
 y tal intervención de parte no se deba a la acción o solicitud del Legislador. Tampoco podrá
 prestar servicios profesionales a persona alguna ante una unidad administrativa o dependencia
 del municipio de cuya Legislatura Municipal sea miembro.
+
 Los Legisladores Municipales estarán sujetos al cumplimiento de las normas de conducta
 establecidas por la Ley 1- 2012, según enmendada, conocida como "Ley Orgánica de la Oficina
 de Ética Gubernamental de Puerto Rico", y a los reglamentos adoptados en virtud de las mismas.
@@ -1596,7 +1614,6 @@ Cuando un candidato electo a Legislador Municipal no tome posesión del cargo en
 fijada en este Código, se le concederá un término de quince (15) días adicionales, contados a partir
 de la referida fecha, para que preste juramento y asuma el cargo o en su defecto, que exprese las
 razones que le impidieron comparecer a ocupar el cargo. Si el candidato electo no comparece en
-
 el término antes dicho a tomar posesión del cargo ni expresa los motivos que le impiden asumir el
 mismo, la Legislatura Municipal notificará ese hecho por escrito y con acuse de recibo al
 organismo directivo local del partido político que lo eligió. Junto con dicha notificación, solicitará
@@ -1634,6 +1651,7 @@ político local que eligió al legislador municipal renunciante.
 
 El organismo político local tendrá quince (15) días para presentar un candidato para sustituir
 al legislador municipal renunciante. El Presidente local del partido deberá convocar a una
+
 asamblea extraordinaria a los miembros del Comité Municipal del Partido, en la cual se abrirán las
 nominaciones, se votará y certificará el nuevo Legislador Municipal. El secretario del Comité
 preparará y certificará el acta de asistencia y votación efectuada. El Presidente local del partido
@@ -1646,7 +1664,6 @@ ordinaria o extraordinaria que se celebre.
 Si el organismo político local no toma acción dentro del término fijado de quince (15) días, el
 Secretario de la Legislatura Municipal deberá notificar al Secretario General del partido político
 que eligió al Legislador Municipal renunciante, dentro de los cinco (5) días siguientes al
-
 vencimiento del término. Al ser notificado, el Secretario cubrirá la vacante con el candidato que
 proponga el organismo central del partido político que corresponda.
 
@@ -1682,6 +1699,7 @@ y a los Presidentes de los organismos directivos locales y centrales de los part
 los eligieron. Esta notificación se hará por escrito y con acuse de recibo, no más tarde de los cinco
 (5) días siguientes a la fecha en que el Alcalde tuvo conocimiento de la negativa de los
 Legisladores Municipales electos a tomar posesión de sus cargos. Dentro de los treinta (30) días
+
 siguientes de la fecha de recibo de la notificación del Alcalde, según conste en el acuse de recibo
 de la misma, los organismos directivos centrales y locales de los partidos políticos que los eligieron
 deberán someter los nombres de los legisladores municipales sustitutos a la Comisión Estatal de
@@ -1730,6 +1748,7 @@ desempeño de sus funciones.
 Una vez se inicie el proceso de residenciamiento, el Presidente de la Legislatura Municipal
 convocará a una sesión extraordinaria para juzgar y dictar un fallo sobre la acusación formulada
 contra el Legislador Municipal de que se trate. Los Legisladores Municipales que hayan suscrito
+
 la acusación podrán participar en el proceso, pero no en las deliberaciones ni en la decisión sobre
 la acusación.
 
@@ -1792,19 +1811,22 @@ En la evaluación del cambio, deberán considerarse, pero sin limitarse, los sig
 los informes de auditoría o single audit.
 (b) La población a la que le brindan servicios y la complejidad de los mismos.
 (c) La extensión territorial del municipio.
-
 (d) La complejidad de las funciones y responsabilidades de cada Legislatura en particular,
 incluyendo la laboriosidad que esto le implica a sus miembros.
+
 Una vez aprobado dicho aumento o reducción, el mismo será de aplicabilidad a las dietas que
 perciben por su asistencia a cualquier reunión de una Comisión de la Legislatura Municipal que
 esté en funciones en Puerto Rico.
+
 La citación a las sesiones y a los trabajos de las Comisiones y el pago de dietas requerirá la
 previa autorización del Presidente de la Legislatura Municipal, con no menos de veinticuatro (24)
 horas de antelación. De igual forma, la encomienda expresa de la Legislatura Municipal para que
 una Comisión estudie e investigue un asunto en Puerto Rico.
+
 Cuando el reglamento interno de la Legislatura Municipal disponga que el Presidente también
 será miembro ex officio de todas las comisiones de la misma, este no podrá cobrar dieta alguna
 por las reuniones de comisiones a las que asista en calidad de miembro ex officio.
+
 Los Legisladores Municipales, incluyendo al Presidente, solo podrán cobrar dieta equivalente
 a una reunión por cada día de sesión, aunque asistan a un número mayor de estas en un mismo día.
 En todo caso, para tener derecho a las dietas autorizadas en este Artículo, la asistencia deberá ser
@@ -1826,6 +1848,7 @@ derecho a una licencia especial por causa justificada con derecho a paga. Esta l
 exceder un máximo de cinco (5) días anuales laborables, no acumulables. Además, tendrán
 derecho a una licencia sin sueldo que no excederá de cinco (5) días anuales laborables no
 acumulables independientemente de cualquier otra a la que ya tenga derecho. Ambas licencias
+
 serán utilizadas para asistir a sesiones de la Legislatura Municipal, a reuniones y vistas oculares
 de esta con el propósito de desempeñar actividades legislativas municipales. La Legislatura
 Municipal deberá remitir por escrito, en cualquiera de las dos (2) licencias especiales, la citación
@@ -1836,7 +1859,6 @@ Municipales que sean empleados de una entidad privada tendrán derecho a una lic
 o a una licencia especial por causa justificada, a discreción del patrono, independiente de cualquier
 otra licencia, de hasta un máximo de diez (10) días anuales laborables, no acumulables, para asistir
 a Sesiones de la Legislatura Municipal y cumplir con las demás responsabilidades señaladas en el
-
 párrafo anterior. Los patronos de los Legisladores Municipales, sean estos públicos o privados, no
 podrán discriminar contra dichos empleados por hacer uso de las licencias que aquí se establecen.
 
@@ -1921,10 +1943,13 @@ que se constituyan y designar a los presidentes de estas.
 (f) Suscribir las actas de las sesiones de la Legislatura Municipal y firmar toda ordenanza
 y resolución debidamente aprobada, así como todos los documentos oficiales que por
 su naturaleza sea necesaria o conveniente su firma.
+
 (g) Autorizar las licencias de vacaciones, enfermedad y otras del Secretario y de los
 empleados de la Legislatura Municipal.
+
 (h) Administrar la asignación presupuestaria de la Legislatura Municipal con sujeción a las
 disposiciones de este Código y a las ordenanzas y reglamentos aplicables.
+
 (i) Comparecer en la otorgación de los contratos de servicios profesionales y consultivos
 que sean necesarios para el ejercicio de las facultades de la Legislatura Municipal.
 
@@ -1957,54 +1982,61 @@ participación y votación de ningún miembro. En tal caso, se deben utilizar me
 tecnológicos, asegurando la participación de todos los miembros de la legislatura y el libre
 ejercicio de sus prerrogativas y facultades legislativas. Los mecanismos tecnológicos que se
 adopten serán de aplicación a los trabajos de las comisiones legislativas.
-
 (a) Sesiones ordinarias —
-La Legislatura Municipal, mantendrá abierta dos (2) sesiones ordinarias cada año, pudiendo
-reunirse hasta un máximo de (30) días por cada sesión, para atender los asuntos traídos ante su
-consideración. La primera sesión ordinaria se mantendrá abierta desde el segundo lunes de enero
-hasta el 30 de junio; y la segunda sesión ordinaria se mantendrá abierta desde el tercer lunes de
-agosto hasta el martes, previo al tercer jueves del mes de noviembre. La Legislatura Municipal
-establecerá en su reglamento interno, los procedimientos necesarios para la celebración de sus
-sesiones ordinarias y extraordinarias, de conformidad con este Artículo.
-Cuando el Alcalde convoque a la celebración de una sesión extraordinaria para atender un
-asunto de emergencia mientras la Legislatura Municipal se encuentra reunida en el período de los
-cinco (5) días de una sesión ordinaria, la Legislatura Municipal podría, con el voto de dos terceras
-(2/3) partes de sus miembros activos, aprobar la interrupción de la sesión ordinaria por un período
-que no excederá de cinco (5) días para atender dicho asunto. Concluido el término de los cinco (5)
-días de sesión extraordinaria, la Legislatura Municipal podrá reanudar la sesión ordinaria por el
-número de días que corresponda sin exceder los cinco (5) días que dispone este Artículo.
-Los presidentes de las Comisiones solicitarán por escrito al Presidente de la Legislatura
-Municipal la autorización para reunirse explicando brevemente el asunto o asuntos a tratarse en
-agenda. Dicha solicitud se someterá al Presidente en cualquier momento y este tendrá cinco (5)
 
-días a partir de la fecha de radicación en la Oficina del Secretario, para contestar por escrito en
-afirmativo o negar la misma. Cuando se conteste en la negativa, el Presidente deberá explicar los
-motivos para negar tal solicitud.
-
-El Alcalde vendrá obligado a radicar en la Secretaría de la Legislatura Municipal, el Proyecto
-de resolución del Presupuesto del municipio, las obligaciones establecidas en el Artículo 1.019 de
-este Código, además de cualesquiera otros asuntos dispuestos por otras leyes y en este Código.
-En cuanto al proyecto de resolución del presupuesto general de ingresos y gastos del municipio, la
-Legislatura Municipal lo evaluará y aprobará, según lo dispone este Código, durante la primera
-sesión ordinaria. El proceso de evaluación y aprobación de la resolución de presupuesto podrá
-comenzar antes, pero nunca más tarde del día tres (3) de junio de cada año y podrá tener una
-duración no mayor de diez (10) días. Los mismos no tendrán que ser consecutivos, excluyendo
-domingo y días feriados, pero en todo caso, deberá concluir no más tarde de 13 de junio de cada
-año con la aprobación del presupuesto como lo dispone el Artículo 2.101 de este Código.
-
-(b) Sesiones Extraordinarias —
-Las sesiones extraordinarias se podrán celebrar en cualquier fecha de un año natural en la cual
-no se esté celebrando una sesión ordinaria, excepto que se trate de un asunto de emergencia, según
-definido en este Código, en cuyo caso se podrá interrumpir la sesión ordinaria, según lo dispuesto
-en el inciso (a) de este Artículo.
-Las sesiones extraordinarias serán convocadas por el Alcalde, a su propia iniciativa o previa
-solicitud escrita, firmada por no menos de dos terceras (2/3) partes del número total de los
-miembros activos. Estas no podrán exceder de cinco (5) días consecutivos, excepto que se extienda
-dicho término en la forma dispuesta en el inciso (a) de este Artículo. En las sesiones extraordinarias
-se considerarán únicamente los asuntos incluidos en la agenda de la convocatoria, no obstante, el
-Alcalde tendrá la potestad de ampliar la convocatoria de la sesión extraordinaria para incluir
-asuntos adicionales, sujeto al cumplimiento de los términos y parámetros dispuestos en este
+La Legislatura Municipal, mantendrá abierta dos (2) sesiones ordinarias cada año,
+pudiendo reunirse hasta un máximo de (30) días por cada sesión, para atender los asuntos
+traídos ante su consideración. La primera sesión ordinaria se mantendrá abierta desde el
+segundo lunes de enero hasta el 30 de junio; y la segunda sesión ordinaria se mantendrá abierta
+desde el tercer lunes de agosto hasta el martes, previo al tercer jueves del mes de noviembre.
+La Legislatura Municipal establecerá en su reglamento interno, los procedimientos necesarios
+para la celebración de sus sesiones ordinarias y extraordinarias, de conformidad con este
 Artículo.
+
+Cuando el Alcalde convoque a la celebración de una sesión extraordinaria para atender
+un asunto de emergencia mientras la Legislatura Municipal se encuentra reunida en el período
+de los cinco (5) días de una sesión ordinaria, la Legislatura Municipal podría, con el voto de
+
+dos terceras (2/3) partes de sus miembros activos, aprobar la interrupción de la sesión ordinaria
+por un período que no excederá de cinco (5) días para atender dicho asunto. Concluido el
+término de los cinco (5) días de sesión extraordinaria, la Legislatura Municipal podrá reanudar
+la sesión ordinaria por el número de días que corresponda sin exceder los cinco (5) días que
+dispone este Artículo.
+
+Los presidentes de las Comisiones solicitarán por escrito al Presidente de la Legislatura
+Municipal la autorización para reunirse explicando brevemente el asunto o asuntos a tratarse
+en agenda. Dicha solicitud se someterá al Presidente en cualquier momento y este tendrá cinco
+(5) días a partir de la fecha de radicación en la Oficina del Secretario, para contestar por escrito
+en afirmativo o negar la misma. Cuando se conteste en la negativa, el Presidente deberá
+explicar los motivos para negar tal solicitud.
+
+El Alcalde vendrá obligado a radicar en la Secretaría de la Legislatura Municipal, el
+Proyecto de resolución del Presupuesto del municipio, las obligaciones establecidas en el
+Artículo 1.019 de este Código, además de cualesquiera otros asuntos dispuestos por otras leyes
+y en este Código.
+En cuanto al proyecto de resolución del presupuesto general de ingresos y gastos del municipio,
+la Legislatura Municipal lo evaluará y aprobará, según lo dispone este Código, durante la
+primera sesión ordinaria. El proceso de evaluación y aprobación de la resolución de
+presupuesto podrá comenzar antes, pero nunca más tarde del día tres (3) de junio de cada año
+y podrá tener una duración no mayor de diez (10) días. Los mismos no tendrán que ser
+consecutivos, excluyendo domingo y días feriados, pero en todo caso, deberá concluir no más
+tarde de 13 de junio de cada año con la aprobación del presupuesto como lo dispone el Artículo
+2.101 de este Código.
+(b) Sesiones Extraordinarias —
+
+Las sesiones extraordinarias se podrán celebrar en cualquier fecha de un año natural en
+la cual no se esté celebrando una sesión ordinaria, excepto que se trate de un asunto de
+emergencia, según definido en este Código, en cuyo caso se podrá interrumpir la sesión
+ordinaria, según lo dispuesto en el inciso (a) de este Artículo.
+
+Las sesiones extraordinarias serán convocadas por el Alcalde, a su propia iniciativa o
+previa solicitud escrita, firmada por no menos de dos terceras (2/3) partes del número total de
+los miembros activos. Estas no podrán exceder de cinco (5) días consecutivos, excepto que se
+extienda dicho término en la forma dispuesta en el inciso (a) de este Artículo. En las sesiones
+extraordinarias se considerarán únicamente los asuntos incluidos en la agenda de la
+convocatoria, no obstante, el Alcalde tendrá la potestad de ampliar la convocatoria de la sesión
+extraordinaria para incluir asuntos adicionales, sujeto al cumplimiento de los términos y
+parámetros dispuestos en este Artículo.
 
 (1) A iniciativa del Alcalde. — Toda sesión extraordinaria que se convoque a iniciativa del
 Alcalde se iniciará en la fecha y hora que el Alcalde establezca en la convocatoria.
@@ -2014,11 +2046,13 @@ Legislatura Municipal para que se convoque a sesión extraordinaria, el Alcalde 
 notificar a esta, por escrito y con acuse de recibo, su aceptación o rechazo, dentro de
 un término de cinco (5) días.
 Disponiéndose, que los cinco (5) días comenzarán a contar desde:
+
 (i) El día siguiente a la entrega personal al Alcalde por el Secretario de la
 Legislatura Municipal o por el Presidente o por una Comisión. En estos casos,
 el Presidente o el Secretario, según sea el caso, harán y suscribirán un acta
 certificando a la Legislatura Municipal la fecha, hora y lugar en que se hizo la
 entrega personal al Alcalde de la solicitud de referencia.
+
 (ii) El primer día laborable siguiente a la fecha del recibo de la petición, según se
 desprenda del acuse de recibo que expida el servicio de correo, si la solicitud
 para la convocatoria al Alcalde se tramita usando dicho medio.
@@ -2062,10 +2096,13 @@ incidentales y necesarias a las mismas, entre ellas:
 
 miembros de juntas o entidades municipales cuyos nombramientos estén sujetos a la
 confirmación de la Legislatura Municipal, por disposición de esta o cualquier otra ley.
+
 (c) Aprobar por ordenanza los puestos de confianza del municipio, conforme a las disposiciones
 de este Código.
+
 (d) Aprobar la permuta, gravamen, arrendamiento o venta de bienes inmuebles municipales.
 (e) Autorizar la imposición de contribuciones sobre la propiedad, tasas especiales, arbitrios,
+
 tarifas, derechos o impuestos dentro de los límites jurisdiccionales del municipio, sobre
 materias no incompatibles con la tributación del estado con sujeción a la ley.
 (f) Aprobar ordenanzas que impongan sanciones penales o multas administrativas por violación a
@@ -2074,7 +2111,6 @@ Código.
 (g) Autorizar los reajustes presupuestarios que someta el Alcalde y las transferencias de créditos
 de las cuentas para el pago de servicios personales a otras dentro del presupuesto general de
 gastos. La Legislatura Municipal no podrá autorizar reajustes o transferencias que afecten
-
 adversamente las cuentas para el pago de intereses, la amortización y retiro de la deuda pública,
 las obligaciones estatutarias, para el pago de sentencias de los tribunales de justicia, para
 contratos ya realizados y la cuenta consignada para cubrir sobregiros del año anterior.
@@ -2107,21 +2143,25 @@ sin que se interprete que dicha acción representa la nulidad de las penalidades
 Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto
 Rico”. El municipio contará con treinta (30) días a partir de la aprobación de la ordenanza de
 la Legislatura Municipal para implementar dicho reglamento.
+
 (n) Cubrir las vacantes que surjan entre sus miembros de acuerdo al procedimiento establecido en
 este Código y la Ley 78-2011, según enmendada, conocida como “Código Electoral de Puerto
 Rico para el Siglo XXI”, o cualquier otro que lo sustituya.
+
 (o) Autorizar la constitución de corporaciones municipales e intermunicipales, de acuerdo a lo
 establecido en este Código, salvo se disponga lo contrario en este Código.
+
 (p) Realizar las investigaciones y vistas públicas necesarias para la evaluación de los proyectos de
 ordenanzas y resoluciones que le tengan ante su consideración o para propósitos de desarrollar
 cualquier legislación municipal, incluyendo el poder de fiscalización.
+
 (q) Contratar, mediante paga razonable, los servicios profesionales, técnicos o consultivos
 necesarios del personal de la Universidad de Puerto Rico o cualesquiera de sus dependencias,
 fuera de horas laborables para realizar actividades, programas y operaciones municipales o
 para cumplir con cualquier fin público autorizado por este Código. Dicha contratación,
-
 requerirá el consentimiento escrito del organismo universitario correspondiente, previo a
 otorgarse los servicios.
+
 (r) Autorizar la constitución de fideicomisos para la administración de bienes, siempre que resulte
 beneficioso para los habitantes.
 
@@ -2166,17 +2206,16 @@ dar por leído el mismo como parte del trámite. El Secretario de la Legislatura
 entregará física o electrónicamente a cada Legislador copia del proyecto a ser considerado en
 la sesión que se cita, con un término no menor a veinticuatro (24) horas previo a la celebración
 de la misma.
-
 (c) La aprobación de cualquier proyecto de ordenanza o de resolución requerirá el voto afirmativo
 de la mayoría del número total de los miembros que componen la Legislatura Municipal,
 excepto que otra cosa se disponga expresamente en este Código o por cualquier otra ley.
-
 (d) Todo proyecto de ordenanza o de resolución tendrá efectividad en la fecha que sea firmado por
 el Alcalde. Cuando el Alcalde, dentro de los veinte (20) días siguientes a la fecha en que le sea
 presentado un proyecto de ordenanza o de resolución, no lo firme ni lo devuelva a la
 Legislatura Municipal con sus objeciones, se entenderá que el mismo ha sido firmado y
 aprobado y la ordenanza o resolución de que se trate será efectiva para todos los fines a la fecha
 de expiración de dicho término.
+
 Se entenderá que un proyecto de ordenanza o de resolución aprobado por la Legislatura
 Municipal ha sido presentado al Alcalde cuando el Secretario lo entregue a este o a su
 representante autorizado y se le acusa recibo de la entrega. El recibo por el representante
@@ -2187,11 +2226,11 @@ Cuando el Alcalde o su representante autorizado, estando presente, se niegue a r
 medida de manos del Secretario, este hará constar ese hecho en la certificación a la Legislatura
 Municipal y la medida en cuestión se entenderá recibida por el Alcalde para todos los fines y
 efectos legales.
+
 Cuando la presentación se haga por correo, deberá ser certificada y con acuse de recibo.
 En tal caso, la fecha efectiva de presentación al Alcalde será la del primer día laborable
 siguiente a la fecha del acuse de recibo, según se desprenda del acuse de recibo que expida el
 servicio de correo.
-
 (e) La Legislatura Municipal, con la aprobación de dos terceras (2/3) partes del número total de
 los miembros que la integran, podrá aprobar cualquier proyecto de ordenanza o resolución que
 haya sido devuelto por el Alcalde con sus objeciones. Toda ordenanza o resolución aprobada
@@ -2216,7 +2255,6 @@ Cuando se trate de ordenanzas o resoluciones autorizando empréstitos que autori
 municipios a incurrir en deudas que graven el margen prestatario dispuesto por ley para dicho
 municipio, se requerirá que la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico
 (AAFAF), certifique que el municipio tiene suficiente margen prestatario para cumplir con dicha
-
 obligación. La certificación se emitirá dentro de los sesenta (60) días a partir de la fecha de recibo
 de la solicitud del municipio a la AAFAF debidamente completada, según certificada por esta
 última entidad. Además de la certificación, la AAFAF emitirá un informe sobre la viabilidad del
@@ -2247,6 +2285,7 @@ Artículo 1.044 — Secretario de la Legislatura Municipal (21 L.P.R.A. § 7070)
 
 La Legislatura Municipal creará el cargo administrativo de Secretario, el cual será uno con
 carácter de confianza. El Secretario de la Legislatura Municipal no podrá ser Legislador Municipal
+
 y deberá poseer, por lo menos, un grado de Bachillerato otorgado por una institución académica
 debidamente reconocida y acreditada y/o seis (6) años de experiencia en asuntos legislativos,
 municipales o estatales y gozar de buena reputación en la comunidad. Este será nombrado por el
@@ -2295,6 +2334,7 @@ vigentes durante el año fiscal correspondiente, debidamente encuadernado y con 
 correspondiente índice. La Legislatura Municipal autorizará la reproducción y venta de dicho
 volumen a un precio justo y razonable, que no excederá del costo de preparación y
 reproducción. Todo ciudadano tendrá derecho a obtener copias de las resoluciones y
+
 ordenanzas, las cuales solicitará por escrito. Además, cubrirá el pago de derechos establecidos
 por la Legislatura Municipal mediante resolución.
 (i) Certificar y remitir al Tribunal Municipal y a los municipios donde no exista un Tribunal
@@ -2310,7 +2350,6 @@ de la sesión en que se vaya a considerar la misma.
 y a las reuniones de las comisiones de la misma.
 (n) Realizar las gestiones necesarias y adecuadas para la transferencia ordenada de todos los
 documentos, libros, actas, propiedad y otros de la Legislatura Municipal en el año de las
-
 elecciones generales. Cuando el Secretario de la Legislatura Municipal se niegue a cumplir
 con la obligación aquí impuesta, se podrá invocar un recurso extraordinario de mandamus para
 compeler su cumplimiento.
@@ -2341,6 +2380,7 @@ Artículo 1.046 — Actas y Récords de la Legislatura Municipal (21 L.P.R.A. §
 El acta es el instrumento constitucional y jurídico que se utiliza para hacer constar en forma
 sucinta los hechos relativos al trámite de las ordenanzas, resoluciones y otros asuntos que por su
 naturaleza son de importancia para la Legislatura Municipal. Para asegurar su pureza y exactitud,
+
 así como su perpetuidad y publicidad, el Secretario deberá utilizar un sistema de grabaciones en
 digital para la reproducción textual de todos los procedimientos y acontecimientos que se susciten
 en cada sesión, los cuales deberán estar incluidos en detalle en el récord legislativo de dicho
@@ -2361,7 +2401,6 @@ donde se anuncie el asunto y la fecha de recibo.
 (f) Los asuntos discutidos, incluyendo las manifestaciones hechas por cada miembro con
 
 relación a los asuntos considerados.
-
 (g) Los acuerdos tomados sobre los proyectos de resoluciones y ordenanzas radicados.
 (h) El resultado de la votación en cada asunto con el detalle de los votos a favor, los votos
 
@@ -2395,6 +2434,7 @@ Municipal celebradas en el Año Fiscal.”
 
 Los libros de actas constituirán récords del mismo carácter y naturaleza que las actas de las
 Cámaras de la Asamblea Legislativa de Puerto Rico. Las cintas o cualquier otro sistema utilizado
+
 no podrán ser utilizados para otro propósito que no sea la publicación de los récords, a menos que
 medie el consentimiento mayoritario de la Legislatura Municipal. Las grabaciones que se tomen
 deberán ser conservadas como documentos de carácter histórico y su conservación y custodia
@@ -2411,7 +2451,6 @@ Cuando un Legislador Municipal desee que se dé lectura a un documento que esté
 estrictamente vinculado al proceso legislativo y que no hubiese sido reproducido y distribuido en
 el curso de los procedimientos parlamentarios, así lo solicitará de la Legislatura Municipal
 mediante moción al efecto, explicando brevemente la necesidad de su lectura, su contenido y la
-
 extensión del mismo. Si no hubiere objeción, el Presidente ordenará que se dé lectura al
 documento.
 
@@ -2433,71 +2472,73 @@ Cuerpo.
 
 El Reglamento de la Legislatura Municipal deberá contener las siguientes disposiciones de
 carácter parlamentario:
-(a) Cuestiones de Orden - Una cuestión de orden es aquella moción que se presenta por un
 
+(a) Cuestiones de Orden - Una cuestión de orden es aquella moción que se presenta por un
 Legislador, en la cual se plantea algún aspecto relativo a la aplicación, cumplimiento o
 interpretación del reglamento. La cuestión de orden se someterá al Presidente, quien deberá
-resolverla de inmediato. No obstante, de entenderlo necesario, el Presidente podrá reservar su
-decisión sobre tal cuestión de orden, pero deberá emitirla no más tarde de la próxima sesión
-que celebre luego haya sido ésta sometida. Este término podrá extenderse por mayoría de los
-miembros presentes a solicitud del Presidente.
-
+resolverla de inmediato. No obstante, de entenderlo necesario, el Presidente podrá reservar
+su decisión sobre tal cuestión de orden, pero deberá emitirla no más tarde de la próxima
+sesión que celebre luego haya sido ésta sometida. Este término podrá extenderse por
+mayoría de los miembros presentes a solicitud del Presidente.
 Cuando se presente una cuestión de orden, el Presidente no permitirá ningún debate al
 respecto. No obstante, de entenderlo necesario, el Presidente podrá conceder la palabra a
-cualquier Legislador para que se exprese en pro o en contra de los méritos de la cuestión de
-orden planteada. La etapa de turnos terminará a discreción del Presidente y cada turno
+cualquier Legislador para que se exprese en pro o en contra de los méritos de la cuestión
+
+de orden planteada. La etapa de turnos terminará a discreción del Presidente y cada turno
 individualmente no podrá exceder de cinco (5) minutos.
 
 La decisión del Presidente con respecto a una cuestión de orden será apelable al Cuerpo.
 La apelación será solicitada por el Legislador que hizo el planteamiento de orden, quien la
 deberá someter tan pronto se conozca la decisión. La apelación se resolverá sin debate.
-(b) Cuestiones de Privilegio – Existen dos (2) tipos de planteamientos de privilegio, el privilegio
-del Cuerpo y privilegio personal. El privilegio del Cuerpo incluye aquellas cuestiones que se
-plantean al Cuerpo sobre los hechos o expresiones que afectan los derechos, la dignidad, el
-decoro, la seguridad y la severidad de la Legislatura Municipal, así como la integridad de sus
-procedimientos. El privilegio personal incluye aquellas cuestiones que se plantean al Cuerpo
-para señalar hechos o expresiones que afectan los derechos, la reputación o la conducta oficial
-de los Legisladores Municipales, individualmente, en su capacidad representativa o como
-miembro del Cuerpo.
+(b) Cuestiones de Privilegio – Existen dos (2) tipos de planteamientos de privilegio, el
+privilegio del Cuerpo y privilegio personal. El privilegio del Cuerpo incluye aquellas
+cuestiones que se plantean al Cuerpo sobre los hechos o expresiones que afectan los
+derechos, la dignidad, el decoro, la seguridad y la severidad de la Legislatura Municipal,
+así como la integridad de sus procedimientos. El privilegio personal incluye aquellas
+cuestiones que se plantean al Cuerpo para señalar hechos o expresiones que afectan los
+derechos, la reputación o la conducta oficial de los Legisladores Municipales,
+individualmente, en su capacidad representativa o como miembro del Cuerpo.
 
 El Legislador hará primeramente una exposición sucinta indicando en qué consiste el
-privilegio. De permitírselo el Presidente, explicará entonces en detalle el planteamiento en un
-
-período que no excederá de diez (10) minutos, a menos que el Cuerpo, por mayoría de los
-presentes, acuerde extenderle dicho término, que no podrá exceder cinco (5) minutos.
+privilegio. De permitírselo el Presidente, explicará entonces en detalle el planteamiento en
+un período que no excederá de diez (10) minutos, a menos que el Cuerpo, por mayoría de
+los presentes, acuerde extenderle dicho término, que no podrá exceder cinco (5) minutos.
 
 El Presidente podrá resolver, luego de la exposición sucinta o al terminarse el
-planteamiento en detalle, que dicha cuestión constituye o no privilegio personal o del Cuerpo.
-La decisión del Presidente podrá ser apelada al Cuerpo, pero la apelación se votará sin debate,
-debiendo ser resuelta por la mayoría de los miembros presentes.
+planteamiento en detalle, que dicha cuestión constituye o no privilegio personal o del
+Cuerpo. La decisión del Presidente podrá ser apelada al Cuerpo, pero la apelación se votará
+sin debate, debiendo ser resuelta por la mayoría de los miembros presentes.
 
 En los casos en que el Presidente o la Legislatura Municipal determine que el
-planteamiento envuelve una cuestión de privilegio personal o del Cuerpo, se considerarán las
-medidas o remedios necesarios para corregir o evitar que tal situación persista en sus efectos o
-que la misma vuelva a repetirse.
+planteamiento envuelve una cuestión de privilegio personal o del Cuerpo, se considerarán
+las medidas o remedios necesarios para corregir o evitar que tal situación persista en sus
+efectos o que la misma vuelva a repetirse.
 
 Las cuestiones de privilegio personal o del Cuerpo tendrán preferencia sobre los demás
-asuntos, excepto: en el pase de lista; cuando se esté considerando el acta de la sesión anterior;
-cuando el Secretario esté cumpliendo con funciones de lectura de documentos y calendarios;
-cuando se haya presentado una moción para recesar o levantar la sesión; cuando se esté
-votando, hasta conocerse el resultado de la votación; y cuando esté planteada la cuestión previa.
-(c) Cuestión Previa - La Cuestión Previa es una moción que se utiliza para terminar un debate en
-el Cuerpo y traer sin dilación ante el mismo el asunto inmediato que estaba siendo debatido,
-para que éste sea votado finalmente sin más discusión. La Cuestión Previa podrá plantearse en
-cualquier momento en el transcurso de un debate sobre un asunto. Esta moción deberá ser
-secundada por dos (2) Legisladores.
+asuntos, excepto: en el pase de lista; cuando se esté considerando el acta de la sesión
+anterior; cuando el Secretario esté cumpliendo con funciones de lectura de documentos y
+calendarios; cuando se haya presentado una moción para recesar o levantar la sesión;
+cuando se esté votando, hasta conocerse el resultado de la votación; y cuando esté planteada
+la cuestión previa.
+(c) Cuestión Previa - La Cuestión Previa es una moción que se utiliza para terminar un debate
+en el Cuerpo y traer sin dilación ante el mismo el asunto inmediato que estaba siendo
+debatido, para que éste sea votado finalmente sin más discusión. La Cuestión Previa podrá
+plantearse en cualquier momento en el transcurso de un debate sobre un asunto. Esta
+moción deberá ser secundada por dos (2) Legisladores.
 
 Al plantearse la Cuestión Previa, el Presidente la someterá a votación sin debate alguno.
 Si la determinación del Cuerpo fuere afirmativa, cesará de inmediato todo debate del asunto
-que está en discusión y se someterá el asunto a votación. En caso de que la determinación fuere
-negativa en cuanto a la aprobación de la cuestión previa, esta no podrá plantearse nuevamente
-en relación con el mismo asunto y continuará el debate hasta que finalicen todos los turnos.
+que está en discusión y se someterá el asunto a votación. En caso de que la determinación
+fuere negativa en cuanto a la aprobación de la cuestión previa, esta no podrá plantearse
+nuevamente en relación con el mismo asunto y continuará el debate hasta que finalicen
+todos los turnos.
 (d) Interpretación del Reglamento - El Presidente de la Legislatura Municipal velará por el
-cumplimiento de las disposiciones de reglamento. A esos fines, tendrá la facultad exclusiva de
-interpretarlo y aplicarlo de manera justa y liberal, tomando como marco decisorio el orden, la
-dignidad, el decoro, la integridad del Cuerpo y todos sus procedimientos. En aquellos casos en
-que se susciten cuestiones que no hayan sido previstas en el reglamento, el Presidente podrá
-utilizar, entre otros, pero sin limitarse, los siguientes criterios:
+cumplimiento de las disposiciones de reglamento. A esos fines, tendrá la facultad exclusiva
+
+de interpretarlo y aplicarlo de manera justa y liberal, tomando como marco decisorio el
+orden, la dignidad, el decoro, la integridad del Cuerpo y todos sus procedimientos. En
+aquellos casos en que se susciten cuestiones que no hayan sido previstas en el reglamento,
+el Presidente podrá utilizar, entre otros, pero sin limitarse, los siguientes criterios:
 
 (i) Decisiones anteriores de la Legislatura Municipal.
 (ii) Decisiones del Senado, o de la Cámara de Representantes, sobre asuntos de
@@ -2514,7 +2555,6 @@ La Legislatura Municipal podrá nombrar el personal necesario para el funcionami
 misma y el desempeño de sus deberes, funciones y responsabilidades, en todos los puestos y
 cargos. Asimismo, podrá contratar los servicios profesionales y consultivos necesarios o
 convenientes para la realización de sus responsabilidades como cuerpo. Todo contrato deberá
-
 realizarse de acuerdo a las disposiciones aplicables de este Código y a las reglas y reglamentos
 que a esos efectos estén vigentes. Asimismo, deberá mantener un registro de todos los contratos
 que se otorguen y estarán sujetos a la Ley Núm. 18 del 30 de octubre de 1975, según enmendada,
@@ -2559,7 +2599,6 @@ Instancia—no incluyen aquellas decisiones de personal emitidas por la autorida
 Las reclamaciones sobre decisiones de personal son de jurisdicción primaria exclusiva de la
 Comisión Apelativa del Servicio Público, según lo establece el Artículo 2.043 de este Código
 y el Artículo 12 del Plan de Reorganización Núm. 2 de 26 de julio de 2010, conocido como
-
 “Plan de Reorganización de la Comisión Apelativa del Servicio Público”. Las reclamaciones
 judiciales en las cuales se soliciten remedios de índole laboral o se incluyan alegaciones de
 daños y perjuicios fundadas en decisiones de personal podrán presentarse ante los tribunales
@@ -2580,8 +2619,10 @@ Disponiéndose, que el término de veinte (20) días establecido en este Artícu
 decursar a partir del depósito en el correo de dicha notificación o envío de correo electrónico; y
 que la misma deberá incluir, pero sin ser limitativo, el derecho de la parte afectada a recurrir al
 Tribunal de Primera Instancia, Sala Superior competente; término para apelar la decisión; fecha
+
 del archivo en auto de la copia de la notificación y a partir de qué fecha comenzará a transcurrir el
 término.
+
 El Tribunal de Apelaciones revisará, el acuerdo final o adjudicación de la Junta de Subastas,
 el cual se notificará por escrito y mediante copia por correo escrito regular y certificado o
 mediante correo electrónico a la(s) parte(s) afectada(s). La solicitud de revisión se instará dentro
@@ -2605,30 +2646,32 @@ la cuantía de la compensación monetaria o el tipo de remedio adecuado al daño
 nombres y direcciones de sus testigos y la dirección del reclamante, y en los casos de daño a la
 persona, el lugar donde recibió tratamiento médico en primera instancia.
 
-(a) Forma de entrega y término para hacer la notificación. — Dicha notificación se entregará al
-Alcalde, se remitirá por correo certificado a la dirección designada por el municipio o por
-diligenciamiento personal, acudiendo a la oficina del Alcalde durante horas laborables, y
-haciendo entrega de la misma a su secretaria personal o al personal administrativo
+(a) Forma de entrega y término para hacer la notificación. — Dicha notificación se entregará
+al Alcalde, se remitirá por correo certificado a la dirección designada por el municipio o
+por diligenciamiento personal, acudiendo a la oficina del Alcalde durante horas laborables,
+y haciendo entrega de la misma a su secretaria personal o al personal administrativo
 expresamente autorizado a tales fines.
 La referida notificación escrita deberá presentarse dentro de los noventa (90) días
-siguientes a la fecha en que el reclamante tuvo conocimiento de los daños reclamados. Si el
-reclamante está mental o físicamente imposibilitado para hacer dicha notificación en el término
-antes establecido, no quedará sujeto al cumplimiento del mismo, debiendo hacer la referida
-notificación dentro de los treinta (30) días siguientes a la fecha en que cese la incapacidad.
+siguientes a la fecha en que el reclamante tuvo conocimiento de los daños reclamados. Si
+el reclamante está mental o físicamente imposibilitado para hacer dicha notificación en el
+término antes establecido, no quedará sujeto al cumplimiento del mismo, debiendo hacer
+la referida notificación dentro de los treinta (30) días siguientes a la fecha en que cese la
+incapacidad.
 Si el perjudicado fuere un menor de edad o una persona sujeta a tutela, la persona que
-ejerza la patria potestad o la custodia del menor, o el tutor, según fuere el caso, estará obligada
-a notificar al Alcalde la reclamación dentro de los noventa (90) días siguientes a la fecha en
-que tuvo conocimiento de los daños que se reclaman. Lo anterior no será obstáculo para que
-el menor o la persona sujeta a tutela haga la referida notificación por su propia iniciativa dentro
-del término prescrito, si quien ejerce la patria potestad, custodia o tutela no lo hace.
+ejerza la patria potestad o la custodia del menor, o el tutor, según fuere el caso, estará
+obligada a notificar al Alcalde la reclamación dentro de los noventa (90) días siguientes a
+la fecha en que tuvo conocimiento de los daños que se reclaman. Lo anterior no será
+obstáculo para que el menor o la persona sujeta a tutela haga la referida notificación por su
+propia iniciativa dentro del término prescrito, si quien ejerce la patria potestad, custodia o
+tutela no lo hace.
 
 (b) Requisito jurisdiccional. — No podrá responsabilizarse, ni iniciarse acción de clase alguna
-contra un municipio, en reclamaciones por daños causados por culpa o negligencia, a menos
-que el reclamante haga la notificación escrita, en la forma, manera y en los plazos de caducidad
-dispuestos en este Artículo. No constituirá una notificación válida, aquella que se presente en
-alguna otra entidad estatal o municipal que no sea la del municipio contra el que se presenta la
-reclamación.
+contra un municipio, en reclamaciones por daños causados por culpa o negligencia, a
+menos que el reclamante haga la notificación escrita, en la forma, manera y en los plazos
 
+de caducidad dispuestos en este Artículo. No constituirá una notificación válida, aquella
+que se presente en alguna otra entidad estatal o municipal que no sea la del municipio
+contra el que se presenta la reclamación.
 (c) Salvedad. —Este Artículo no modificará en forma alguna, para aquellos reclamantes que
 cumplan con sus disposiciones, el término prescriptivo en el Código Civil de Puerto Rico.
 
@@ -2722,8 +2765,8 @@ eleccionario.
 
 Todos los Alcaldes, sus representantes o funcionarios designados tienen la obligación
 y el deber ministerial de participar en el proceso de transición de su municipio.
-(d) Creación de Comités de Transición
 
+(d) Creación de Comités de Transición
 (1) En todo caso que un Alcalde Incumbente no sea reelecto, se designará un Comité de
 Transición Saliente para hacer entrega de la administración del municipio a su sucesor
 en el cargo. Este Comité quedará automáticamente constituido el decimoquinto día
@@ -2734,12 +2777,10 @@ Recursos Humanos y Asuntos Legales, en aquellos municipios en que exista dicha
 oficina, además del Presidente de la Legislatura Municipal. El Alcalde Saliente podrá
 nombrar hasta tres (3) funcionarios adicionales, a su discreción, para integrar el Comité
 de Transición Saliente.
-
 (2) El Alcalde Saliente o la persona que este designe será el Presidente del Comité Saliente.
 No obstante, del Alcalde no efectuar tal designación, se recurrirá al Artículo 1.016, de
 este Código que dispone para establecer una sucesión interina en el cargo de Alcalde
 mediante ordenanza.
-
 (3) El Alcalde Electo designará un Comité de Transición Entrante e informará por escrito
 al Alcalde Saliente no más tarde del decimoquinto día después de celebradas las
 Elecciones Generales y podrá designar al mismo hasta un máximo de diez (10)
@@ -2748,7 +2789,6 @@ Si el Alcalde Saliente, sus representantes o funcionarios designados al Comité 
 
 Transición, se niegan a reunirse o a cumplir con las disposiciones de este Artículo, el Alcalde
 Entrante podrá incoar un procedimiento extraordinario de mandamus ante la Sala del Tribunal
-
 de Primera Instancia del distrito judicial donde radique el municipio, para obligar a dicho
 Alcalde Saliente o al Comité de Transición Saliente a reunirse o a que cumpla con este
 Artículo.
@@ -2777,19 +2817,26 @@ como el Estado Financiero Auditado o single audit.
 
 sea parte y que estén pendientes en los tribunales de Puerto Rico y de Estados Unidos
 de América.
+
 (7) Descripción detallada de las subastas en proceso y las adjudicadas en los últimos doce
 (12) meses.
+
 (8) Compilación de todos los reglamentos, memorandos, circulares y normas propias del
 municipio.
+
 (9) Una lista de todas las leyes y ordenanzas aprobadas.
 (10) Copia de los Planes de Acción Correctiva presentados a la Oficina del Contralor y
+
 cualquier comunicación pendiente al respecto.
 (11) Informe de los contratos vigentes, la cuantía, vigencia y una descripción de los
+
 servicios contratados. Asimismo, deberá incluir copia de todos los contratos vigentes.
 (12) Informe detallado sobre los servicios que ofrece la Administración.
 (13) Informe detallado sobre el estatus del Plan de Ordenamiento Territorial. Asimismo,
+
 copia de todo documento relacionado al mismo.
 (14) Se podrá requerir cualquier otra información o documento que por acuerdo de los
+
 Presidentes de los Comités de Transición Saliente y Entrante, sea necesario divulgar.
 Además, se podrá requerir una relación de las cuentas por cobrar y cuentas por pagar.
 (f) Formato de los Informes de Transición
@@ -2822,15 +2869,19 @@ Proceso de Transición.
 Proceso de Transición Municipal. El Director Ejecutivo tendrá las funciones que le
 asigne el Presidente del Comité de Transición Entrante, para cumplir con los propósitos
 de este Código, además de las siguientes responsabilidades:
+
 (i) El Director Ejecutivo recibirá del Alcalde Saliente los Informes de Transición
 del municipio y certificará la fecha de su recibo y que los mismos cumplen con
 las disposiciones de este Código.
+
 (ii) El Director Ejecutivo tendrá la responsabilidad de organizar el archivo del
 Informe de Transición y todos los documentos relacionados. Asimismo, tendrá
 la responsabilidad de tener disponible para el examen de los medios de
 comunicación aquella información que no sea privilegiada o confidencial.
+
 (iii) El Director Ejecutivo será responsable de que los documentos de la transición
 estén disponibles para los ciudadanos a través de la Internet.
+
 (iv) El Director Ejecutivo será el custodio de las llaves de las oficinas, equipo y
 cualquier otro material que se haya asignado para utilizarse en el proceso de
 transición.
@@ -2852,8 +2903,8 @@ Comités de Transición.
 cuando se discuta información que sea denominada como privilegiada o confidencial,
 según lo establecido en este Código u otra Ley.
 (3) Los medios de comunicación tendrán acceso a todos los documentos de la Transición
-Municipal, excepto a aquellos que sean denominados privilegiados o confidenciales, según
-establecido en este Código u otra Ley.
+Municipal, excepto a aquellos que sean denominados privilegiados o confidenciales,
+según establecido en este Código u otra Ley.
 
 (l) Documentos e Información Confidencial
 Se considerará como confidencial toda información o documento cuya divulgación se
@@ -2897,10 +2948,10 @@ significativos de la información obtenida durante todo el Proceso de Transició
 (c) El Comité de Transición Entrante entregará el “Informe Final del Proceso de
 Transición” al nuevo Alcalde y al Alcalde Saliente no más tarde de siete (7) días
 después de concluido el proceso de transición, el cual debe finalizar no más tarde del
-
 31 de diciembre del año eleccionario. El Comité de Transición Entrante, además,
 publicará este Informe Final en la Internet para facilitar su acceso a la ciudadanía y
 personas interesadas.
+
 (o) Recuento Electoral
 (1) En caso de que la Comisión Estatal de Elecciones ordene un recuento para el cargo de
 Alcalde, el Proceso de Transición no se paralizará y se llevará a cabo como lo establece
@@ -2908,6 +2959,7 @@ este Código.
 (2) En caso de recuento electoral, el Comité de Transición Saliente quedará constituido
 con los miembros que dispone este Código y tendrán los mismos deberes y obligaciones
 como si no se estuviese llevando a cabo un recuento electoral.
+
 (p) Sanciones y Penalidades
 (1) Perjurio — Aquel Alcalde que a sabiendas incluya información falsa en un Informe de
 Transición, sobre el estado de un municipio, cometerá el delito de perjurio, y convicto
@@ -2921,6 +2973,7 @@ evadir su responsabilidad, cometerá delito grave, y convicto que fuera, será s
 a cumplir seis (6) años de cárcel. De mediar circunstancias agravantes, la pena podrá
 ser aumentada a diez (10) años de cárcel. De mediar circunstancias atenuantes, la pena
 podrá ser reducida a un mínimo de cuatro (4) años de cárcel.
+
 (3) Acción Civil — Cualquier miembro del Comité de Transición Entrante que utilice o
 divulgue para su beneficio económico, o el de algún cliente, o pariente hasta el tercer
 grado de consanguinidad y segundo de afinidad, información privilegiada de negocios
@@ -2930,10 +2983,12 @@ se le adjudique una indemnización monetaria de hasta tres (3) veces del ingreso
 beneficio económico que obtuvo para sí o para un tercero, de la información
 privilegiada de negocios obtenida en el desempeño de sus funciones como miembro
 del Comité de Transición Entrante.
+
 El Tribunal podrá imponer una penalidad a toda aquella persona miembro del Comité de
 Transición Saliente o Entrante o Alcalde por incumplimiento de lo expuesto en este Artículo.
 Dicha penalidad o sanción no será menor de mil (1,000) dólares ni mayor de diez mil (10,000)
 dólares.
+
 Transición por muerte, renuncia o destitución del Alcalde
 Cuando ocurra un cambio de Alcalde, por cualquier causa que no sea como consecuencia de
 las Elecciones Generales, los directores de unidades administrativas que estuviesen en funciones
@@ -2941,10 +2996,8 @@ durante esa administración, confeccionarán un informe por escrito sobre el est
 respectiva unidad administrativa. El informe deberá ser entregado al Alcalde entrante en un
 término que no exceda de treinta (30) días, siguientes al cese en funciones del Alcalde Saliente.
 En el caso de directores de unidad administrativa, que hagan efectiva su renuncia al momento del
-
 Alcalde saliente cesar sus funciones, el Alcalde entrante podrá nombrar un director interino o
 designar un funcionario que confeccione dicho informe.
-
 Además, el Alcalde Entrante podrá establecer procesos de transición similares a los
 establecidos en este Artículo.
 
@@ -2971,37 +3024,37 @@ habitantes, su Alcalde tendrá un sueldo base de cinco mil quinientos (5,500) d�
 
 (55,000) habitantes, su Alcalde tendrá un sueldo base de seis mil quinientos (6,500) dólares
 mensuales;
+
 (f) municipios con más de cincuenta y cinco mil (55,000) habitantes hasta sesenta y cinco mil
 (65,000) habitantes, su Alcalde tendrá un sueldo base de siete mil (7,000) dólares mensuales;
+
 (g) municipios con más de sesenta y cinco mil (65,000) habitantes hasta setenta y cinco mil
 (75,000) habitantes, su Alcalde tendrá un sueldo base de siete mil quinientos (7,500) dólares
 mensuales;
+
 (h) municipios con más de setenta y cinco mil (75,000) habitantes hasta cien mil (100,000)
 habitantes, su Alcalde tendrá un sueldo base de ocho mil (8,000) dólares mensuales;
+
 (i) municipios con más de cien mil (100,000) habitantes hasta doscientos mil (200,000) habitantes,
 su Alcalde tendrá un sueldo base de ocho mil quinientos (8,500) dólares mensuales;
+
 (j) municipios con más de doscientos mil (200,000) habitantes hasta trescientos mil (300,000)
 habitantes, su Alcalde tendrá un sueldo base de nueve mil (9,000) dólares mensuales;
+
 (k) municipios cuya población exceda los trescientos mil (300,000) habitantes, su Alcalde tendrá
 un sueldo base de nueve mil quinientos (9,500) dólares mensuales.
-
 La Oficina de Gerencia Municipal, adscrita a la Oficina de Gerencia y Presupuesto
 aprobará, el reglamento que regirá los procedimientos de evaluación, determinación y
 adjudicación, de cualquier aumento sobre el sueldo base para la posición de Alcalde. Este
 reglamento será utilizado por la Legislatura Municipal al momento de considerar el aumento
 de sueldo.
-
 Al considerar un aumento de sueldo para el Alcalde, la Legislatura Municipal tendrá
 que tomar en consideración, los requisitos enumerados a continuación, so pena de nulidad:
-
 1. Factores económicos:
-
 (i) Proyección de aumento del desarrollo económico del municipio.
 (ii) Que los estimados de recaudos sean mayores en comparación al promedio de
-
 los tres (3) años anteriores.
 (iii) Prueba de liquidez- deberá demostrar que pudo cumplir sustancialmente con el
-
 pago de sus obligaciones corrientes y certificar que podrá cumplir con las
 obligaciones corrientes del próximo año.
 (iv) Que los informes de auditoría externa o single audit no reflejen déficit.
@@ -3021,6 +3074,7 @@ comunicación de circulación general para que la ciudadanía tenga acceso a la
 información. De cumplir el Alcalde que solicita el aumento con los requisitos
 establecidos en este Artículo, el aumento será aprobado por dos terceras partes (2/3) de
 los miembros que componen la Legislatura Municipal. El aumento de sueldo solo será
+
 adjudicado cuando el Alcalde que lo haya solicitado revalide. Ningún aumento en los
 sueldos de los Alcaldes tendrá efectividad hasta vencido el término de la Legislatura
 Municipal que lo apruebe, por lo que ningún aumento de sueldo a un Alcalde será
@@ -3065,9 +3119,11 @@ Los Alcaldes están facultados para crear las unidades administrativas que entie
 mediante ordenanza.
 La organización administrativa de cada municipio, así como las demás funciones especificadas
 que se asignen a las distintas unidades administrativas y su coordinación, serán reguladas mediante
+
 sus respectivos reglamentos orgánicos y funcionales, aprobados por la Legislatura Municipal,
 excepto para la Oficina Municipal para el Manejo de Emergencias y Administración de Desastres
 (OMMEAD).
+
 En cuanto a esta última, el Director de la Oficina Municipal para el Manejo de Emergencias y
 Administración de Desastres organizará y administrará dicha unidad de acuerdo con las directrices
 del Comisionado del Negociado para el Manejo de Emergencia y Administración de Desastres, de
@@ -3075,6 +3131,7 @@ conformidad con lo dispuesto en la Ley 20-2017, según enmendada, conocida como 
 Departamento de Seguridad Pública de Puerto Rico”. Sin embargo, se confiere al Alcalde la
 facultad de hacer aquellos cambios de recursos humanos que estime necesarios o convenientes
 dentro de la Oficina Municipal para el Manejo de Emergencias y Administración de Desastres.
+
 Los municipios se podrán constituir en un consorcio o entrar en un acuerdo para llevar a cabo
 las funciones inherentes a las unidades administrativas requeridas en este Artículo, o cualquiera
 otra no señalada específicamente en este Código, a excepción de la Oficina de Auditoría Interna y
@@ -3086,7 +3143,6 @@ Los candidatos a directores de unidades administrativas del gobierno municipal e
 comprendidos dentro del servicio de confianza y sus nombramientos estarán sujetos a la
 confirmación de la Legislatura Municipal. En el caso del Director de la Oficina Municipal para el
 Manejo de Emergencias y Administración de Desastres, su nombramiento será efectuado por el
-
 Alcalde, en consulta con el Comisionado del Negociado para el Manejo de Emergencia y
 Administración de Desastres, y estará sujeto a la confirmación de la Legislatura Municipal.
 
@@ -3111,6 +3167,7 @@ reclutamiento de los nombramientos a los puestos de Director de Recursos Humanos
 prevalece, el Primer Ejecutivo Municipal podrá someter a la consideración de la Legislatura
 Municipal otros candidatos que posean el requisito mínimo de por lo menos cuatro (4) años de
 experiencia en un municipio en trabajos estrechamente relacionados con las funciones que
+
 desempeñará. No obstante, dentro del término del primer año de su nombramiento, será requisito
 para permanecer en el cargo, tomar un adiestramiento integral ofrecido por la Oficina de
 Administración y Transformación de los Recursos Humanos (OATRH). Estos adiestramientos
@@ -3135,7 +3192,6 @@ Legislatura Municipal.
 
 Legislatura Municipal el nombramiento de toda persona designada como director de unidad
 administrativa, no más tarde de los ciento veinte (120) días siguientes a la fecha de efectividad
-
 del nombramiento. Cuando el Alcalde no someta dicho nombramiento en el término antes
 establecido, el funcionario nombrado cesará inmediatamente en el cargo y dejará de cobrar el
 sueldo correspondiente al mismo a la fecha de expiración de dicho término.
@@ -3164,6 +3220,7 @@ Toda persona que al momento de su consideración para nombramiento estuviere
 
 ocupando o hubiese ocupado un puesto en obligaciones y funciones similares en el mismo
 municipio o en otro municipio, pero que no cumple con los requisitos de preparación
+
 académica, será considerada y evaluada de acuerdo a su experiencia y a las disposiciones de
 este Código. El requisito de preparación académica pertinente a las funciones que realizará el
 puesto será uno de los requisitos para considerar candidatos nuevos.
@@ -3211,6 +3268,7 @@ otra información que éstos le soliciten y sea pertinente para el desempeño de
 (h) Realizar las gestiones necesarias y adecuadas para la entrega y transferencia ordenada de todos
 los documentos, libros y propiedad bajo su custodia, previo inventario al efecto, en todo caso
 que cese en sus funciones como director de la unidad administrativa y en todo caso que se
+
 produzca un cambio de administración, como lo disponen los Artículos 2.001 y el 2.013 de
 este Código.
 (i) Rendir informes periódicos al Alcalde sobre las actividades y operaciones de la unidad
@@ -3290,7 +3348,6 @@ Unidad de Auditoría Interna, citar a cualquier funcionario o empleado y a cualq
 particular, para que comparezca y presente documentos o haga declaraciones relacionadas con las
 operaciones y asuntos sobre los cuales se está realizando alguna intervención o auditoría.
 Asimismo, podrá, cuando lo estime necesario, ejercer su discreción para tomar declaraciones
-
 juradas con relación a las operaciones o asuntos sobre los cuales se está llevando a cabo una
 intervención o auditoría, en cuyo caso, se establecerá un registro de dichas declaraciones juradas,
 similar en contenido al Registro de Testimonios establecido por la Ley Núm. 75 de 2 de julio de
@@ -3339,22 +3396,17 @@ operaciones, transacciones y demás asuntos financieros del municipio.
 contable y financiera del municipio.
 (e) Rendir los informes que le requiera el Alcalde, la Legislatura Municipal y cualquier otra
 agencia pública con facultad y autoridad de ley para requerir los mismos a los municipios.
-
 (f) Tomar medidas adecuadas, solicitar y/o recomendar el establecimiento de controles para
 proteger y salvaguardar los fondos, valores y propiedad municipal.
-
 (g) Solicitar al Auditor Interno que realice las intervenciones especiales que sean necesarias para
 clarificar o investigar irregularidades en el manejo de los fondos y propiedad municipal
 alegadamente o realmente incurridas por funcionarios o empleados municipales o por cualquier
 persona.
-
 (h) Delegar en sus empleados y subalternos la realización de las tareas que le corresponden, sin
 menoscabo al desempeño cabal de las funciones y responsabilidades que se impongan por ley,
 ordenanza o resolución y la calidad del servicio.
-
 (i) Realizar cualesquiera otras funciones y responsabilidades que le delegue el Alcalde o que sean
 esenciales al desempeño del puesto.
-
 (j) Evaluar minuciosamente las cuentas por cobrar que tenga el municipio y certificar al Alcalde
 cuáles de esas cuentas son incobrables. Disponiéndose, que dichas cuentas pueden ser
 declaradas incobrables por el Director de Finanzas del municipio, con la aprobación de la
@@ -3366,6 +3418,7 @@ Artículo 2.008 — Promulgación de Actos Municipales (21 L.P.R.A. § 7156)
 En todo caso que por disposición de este Código se requiera la promulgación de cualquier
 ordenanza, resolución, reglamento o acto municipal, se dará por cumplido tal requisito con la
 difusión, notificación, o distribución por cualquier medio del acto municipal de que se trate, sin
+
 que necesariamente se tenga que publicar un anuncio en un diario de circulación general, a menos
 que por ley u ordenanza se requiera expresamente tal tipo de publicación. El Alcalde, o el
 funcionario en quien este delegue, tendrá la responsabilidad de radicar en el Departamento de
@@ -3419,6 +3472,7 @@ administrativos, podrán crear el puesto de Administrador Municipal para que eje
 administrativas del municipio que corresponden al Alcalde, según dispone este Código, excepto
 nombrar y destituir funcionarios y empleados, representar al municipio en acciones judiciales o
 extrajudiciales, aprobar, adoptar y promulgar reglas y reglamentos y cualesquiera otras
+
 excepciones establecidas por otra ley. El nombramiento del Administrador Municipal pasará por
 la confirmación de la Legislatura Municipal.
 
@@ -3513,8 +3567,10 @@ Todo contrato otorgado por el municipio, tendrá que cumplir con los siguientes 
 ni tácita reconducción;
 (c) que contenga una cláusula en la cual se identifica la partida presupuestaria que
 sufragará el contrato;
+
 (d) que cumpla con las disposiciones de la Ley 237-2004, según enmendada, cuando se
 trate de contrato de servicios profesionales;
+
 (e) cualquier otro requisito contemplado por ley. Además, todo contrato será registrado en
 la Oficina del Contralor de Puerto Rico, en cumplimiento con la Ley Núm. 18 de 30 de
 octubre de 1975, según enmendada.
@@ -3535,7 +3591,6 @@ El municipio deberá contratar los servicios de un auditor externo debidamente
 
 cualificado y certificado como contador público autorizado, quien deberá recibir
 orientación de los recursos humanos de la Oficina del Contralor y será responsable del
-
 examen anual de los estados financieros municipales. Dicho contrato será suscrito por
 lo menos noventa (90) días antes del cierre del año fiscal a ser evaluado.
 
@@ -3566,8 +3621,8 @@ materiales que se utilicen en la obra; y
 
 (3) entregue o deposite cualquier otra garantía que le sea requerida por la Junta de
 Subastas.
-Todo contrato de construcción de obra o de mejora pública municipal proveerá
 
+Todo contrato de construcción de obra o de mejora pública municipal proveerá
 para la retención de un diez por ciento (10%) de cada pago parcial hasta que termine la
 obra y esta sea inspeccionada y aceptada por el municipio y hasta tanto el contratista
 evidencie que ha sido relevado de toda obligación como patrono. Disponiéndose, que
@@ -3587,7 +3642,6 @@ técnicos y consultivos, en virtud de los poderes provistos en este Código, exc
 disposición expresa en contrario, es exclusiva del Alcalde o del representante en quien este
 delegue. No será requerido que el Alcalde remita a la Legislatura Municipal los contratos de
 servicios, servicios profesionales, técnicos y consultivos, excepto cuando esta u otra Ley
-
 expresamente disponga lo contrario o expresamente requiera la intervención de la Legislatura
 Municipal.
 
@@ -3616,6 +3670,7 @@ razonablemente suficientes para resarcir al municipio los costos de su búsqueda
 
 No se cobrará derecho alguno por la búsqueda y reproducción de cualesquiera documentos
 públicos de naturaleza municipal que se soliciten para asuntos oficiales por la Asamblea
+
 Legislativa o las comisiones de esta, Departamento de Justicia, la Oficina del Contralor de Puerto
 Rico, el Centro de Recaudación de Ingresos Municipales, cualquier Tribunal, agencia o
 funcionario del Gobierno estatal o del Gobierno federal.
@@ -3635,7 +3690,6 @@ a contribución alguna.
 
 Los demás bienes de los municipios son patrimoniales, no estarán sujetos a la imposición de
 contribuciones, se regirán por las disposiciones correspondientes del Código Civil de Puerto Rico.
-
 Su venta, permuta, arrendamiento y gravamen solo podrá efectuarse previa aprobación de la
 Legislatura Municipal mediante ordenanza o resolución al efecto, excepto en los casos que otra
 cosa se disponga en este Código.
@@ -3662,9 +3716,11 @@ Artículo 2.018 — Adquisición de Bienes por Expropiación Forzosa(21 L.P.R.A.
 1903, según enmendada, serán de carácter supletorias en las acciones de expropiación forzosa
 por parte de los municipios y estos podrán instar procesos de expropiación forzosa por cuenta
 propia bajo lo establecido en este Código:
+
 (1) Privación de Propiedad. — Los municipios ejercerán su facultad sobre privación de
 propiedad de acuerdo con lo dispuesto en el Código Civil de Puerto Rico y las
 disposiciones de este Código.
+
 (2) Ocupación de propiedad privada. — Los fines para los cuales los municipios pueden
 ocupar, demoler o causar perjuicios a la propiedad privada serán los siguientes:
 (i) Para la construcción de carreteras, caminos, calles y demás vías terrestres, para
@@ -3682,7 +3738,6 @@ ubicación ante la Oficina de Gerencia de Permisos.
 (v) Cuando sea favorable al interés público, que las estructuras abandonadas o
 solares abandonados, yermos o baldíos en las comunidades, que estén en estado
 de abandono, constituyendo o no estorbos públicos, sean objeto de expropiación
-
 por el municipio donde ubiquen, con el propósito de transferir su titularidad a
 personas, corporaciones con o sin fines de lucro, desarrolladores, contratistas y
 cualesquiera otros que tengan un legítimo interés en mantener esas propiedades
@@ -3690,6 +3745,7 @@ en condiciones.
 (vi) Cualquier otro propósito de utilidad que sea declarado así por la Legislatura
 Municipal conforme a las facultades otorgadas a los municipios por este Código
 y en cumplimiento con la Ley de 12 de marzo de 1903, según enmendada.
+
 (3) Acceso a la Propiedad — Los municipios, por conducto de sus agentes, oficiales o
 empleados, tendrán derecho a entrar, previa notificación al propietario o a su
 representante, en cualquier propiedad inmueble, terreno, edificio, planta, fábrica o
@@ -3698,6 +3754,7 @@ examinar y estudiar las condiciones de dichos bienes y su adaptabilidad y conven
 para los fines antes indicados. Si el propietario se niega a autorizar su entrada a los
 empleados del municipio, este puede acudir al Tribunal para obtener una orden que
 autorice la entrada, justificando la necesidad de tener acceso.
+
 (4) Declaración de Utilidad Pública — El Alcalde solicitará a la Legislatura Municipal la
 aprobación de una ordenanza para que declare la utilidad pública de cualesquiera
 propiedades, intereses o derechos que deseen ser adquiridas, por éstas ser útiles,
@@ -3707,8 +3764,10 @@ extensión del derecho a adquirirse, la cantidad de terreno a expropiarse, y la 
 o lo adecuado del sitio en particular que se expropia, no podrá ser objeto de revisión
 por los tribunales. Sin embargo, una vez el titular de dominio es debidamente notificado
 del procedimiento de expropiación en su contra, este tendrá la oportunidad de presentar
+
 una contestación ante el Tribunal y levantar las defensas y objeciones que tenga sobre
 el carácter público del uso.
+
 La ordenanza antes mencionada deberá identificar la propiedad, interés o
 derecho a expropiarse, el fin público al que será destinado, los fondos disponibles y
 reservados para cubrir la totalidad de la justa compensación que en su día pudiese ser
@@ -3727,7 +3786,6 @@ certificación expedida por el Registro de la Propiedad dentro de los seis (6) m
 anteriores a la presentación de la demanda. No obstante, en los casos en los que la
 certificación fue expedida dentro del periodo de seis (6) meses antes dispuesto, pero en
 una fecha que sobrepasa los tres (3) meses previos a la presentación de la demanda,
-
 deberá acompañarse con la certificación expedida por el Registro de la Propiedad y un
 estudio de título reciente. A estos fines, un estudio de título reciente significará un
 estudio de título realizado dentro de los diez (10) días anteriores a la presentación de la
@@ -3754,6 +3812,7 @@ valoración contendrán la siguiente información:
 presentación del justo valor en el mercado.
 Cada informe de valoración deberá ser sometido a un Tasador Revisor, distinto
 de quien lo preparó, para su evaluación. El informe de valoración a presentarse ante el
+
 Tribunal deberá ser aprobado mediante certificación de aprobación del Tasador
 Revisor. De no contar con un Tasador Revisor, los municipios deberán remitir el
 informe de valoración al Centro de Recaudación de Ingresos Municipales para su
@@ -3773,7 +3832,6 @@ Región Judicial a la cual pertenezca el municipio, o en su defecto, la demanda 
 presentará en la Sala Superior del lugar donde radica la propiedad conforme a la Regla
 3.3 de las Reglas de Procedimiento Civil de Puerto Rico. Dicho procedimiento será de
 naturaleza “in rem”. Las Reglas de Procedimiento Civil de Puerto Rico serán aplicables
-
 a los casos de expropiación forzosa, con excepción de aquellas disposiciones de las
 reglas que sean claramente incompatibles con las disposiciones de este Código.
 
@@ -3820,7 +3878,6 @@ además, tendrá facultad para dictar las órdenes que fueren justas y equitativ
 relación con los gravámenes y otras cargas que pesen sobre las propiedades.
 (11) Justa Compensación (Valor Razonable en el Mercado) — En el caso de compra o
 expropiación forzosa de la propiedad particular para fines de utilidad pública o
-
 beneficio social, la indemnización deberá basarse en el valor razonable en el mercado
 de tal propiedad.
 
@@ -3849,6 +3906,7 @@ Si la compensación que finalmente se concediese en relación con dicha propieda
 por parte de ésta, excediese de la cantidad de dinero así fijada, depositada y recibida
 por cualquier persona que tenga derecho a la misma, el Tribunal dictará sentencia
 contra el municipio en cuestión, según fuese el caso, por la cantidad de la deficiencia
+
 entre la suma fijada y depositada por el municipio y la cantidad que a tal efecto haya
 determinado el Tribunal como justa compensación por dicha propiedad.
 
@@ -3868,7 +3926,6 @@ adquirida por el municipio se encuentra localizada dentro del Plan de Ordenació
 Territorial aprobado por la Junta de Planificación y el uso propuesto para la propiedad
 a adquirirse es cónsono o está permitido por lo dispuesto en dicho Plan de Ordenación
 Territorial. Los municipios que tengan Oficina de Permisos, avalada por la Junta de
-
 Planificación, no tendrán que obtener la aprobación por parte de la Oficina de Gerencia
 de Permisos para consultas de ubicación para llevar a cabo el proceso de expropiación.
 De igual forma, se exime de la aprobación por parte de la Oficina de Gerencia de
@@ -3894,6 +3951,7 @@ Ingresos Municipales y una certificación registral. La ratificación de la tasa
 de Recaudación de Ingresos Municipales deberá emitirse en un término de sesenta (60) días
 calendario una vez recibida la solicitud por parte del municipio. De no recibirse la misma, se
 entenderá que la agencia está en conformidad con la tasación.
+
 En todos los procedimientos de expropiación que se insten por el Gobernador de Puerto
 Rico para beneficio de un municipio, bajo las disposiciones de ley aplicables y a los fines y
 propósitos de las mismas, el título de las propiedades o derechos objeto de dichos
@@ -3913,7 +3971,6 @@ sin el Requisito de Obtener una Consulta de Transacción (21 L.P.R.A. § 7184)
 Se autoriza a los municipios a adquirir un bien inmueble por el procedimiento de expropiación
 forzosa o por cualquier otro medio permitido en ley, sin el requisito previo de consulta de
 transacción y ubicación ante la Junta de Planificación, siempre que dicho inmueble esté ubicado
-
 dentro de la jurisdicción municipal y del área que cubre el Plan de Ordenamiento Territorial
 previamente aprobado al municipio por la Junta de Planificación.
 
@@ -3964,26 +4021,19 @@ Estarán exceptuados de los procesos de subasta pública los siguientes:
 o del Gobierno federal, así como entre corporaciones municipales, compañías de desarrollo
 municipal y consorcios municipales.
 (b) La venta de solares en usufructo de acuerdo con este Código.
-
 (c) La venta de cualquier unidad de propiedad mueble que tenga un valor de mil (1,000)
 dólares o menos, sujeta a la aprobación de la mayoría absoluta del total de miembros de la
 Legislatura Municipal.
-
 (d) La cesión mediante venta de terreno separado por la línea de construcción de una calle o
 camino del municipio, según se dispone en este Código.
-
 (e) La cesión de uso permanente de edificaciones de su propiedad a entidades sin fines de lucro
 para que establezcan bibliotecas.
-
 (f) La venta de senderos o pasos de peatones existentes en urbanizaciones a los colindantes,
 sujeto al cumplimiento de procedimiento dispuesto en este Código.
-
 (g) La venta y el arrendamiento de nichos o parcelas que se dediquen a la inhumación de
 personas fallecidas.
-
 (h) Las ventas de propiedades excedentes de utilidad agrícola.
 (i) La venta de solares y/o edificaciones a los arrendatarios de los mismos, así como cualquier
-
 solar y/o edificación colindante con los anteriores, o cualquier interés en estas; entrar u
 otorgar contratos, acuerdos y otros instrumentos para llevar a cabo los propósitos de este
 Código o de cualquier otra disposición legal.
@@ -3995,6 +4045,7 @@ de la propiedad pública municipal de uso agrícola declarada excedente, o que s
 ejercicio de las artes manuales, o que pueda ser de beneficio en las labores de pesca, artesanía, o
 de agricultura. Cuando la propiedad declarada excedente se trate de equipos inservibles, pero sus
 piezas puedan ser utilizadas para reparar otros equipos, se dispondrá de tales piezas mediante venta
+
 o donación. Las ventas descritas en este Artículo serán por el justo valor en el mercado, a ser
 determinado mediante el correspondiente procedimiento de evaluación y tasación. Dichas ventas
 y/o donaciones se harán con el agricultor, acuicultor, artesano y pescador bona fide,
@@ -4096,6 +4147,7 @@ adicionales a los aquí establecidos, que sean necesarios para la implementació
 
 En aquellos casos en que la entidad adquirente obtuvo el bien mediante donación y no cumpla
 con los propósitos para los cuales los obtuvo o dejare de prestar los servicios para los cuales fueron
+
 solicitados, dicha propiedad será devuelta al municipio, en un término no mayor de veinte (20)
 días.
 
@@ -4119,8 +4171,8 @@ de tasación que fije el CRIM de acuerdo a este Código.
 negocio o cualesquiera otras actividades con fines pecuniarios, el precio de venta será
 igual al valor de tasación, según determinado por un evaluador de bienes raíces,
 debidamente autorizado para ejercer como tal en Puerto Rico.
-
 Asimismo, el municipio podrá vender, sin necesidad de subasta pública, los solares que
+
 se hayan cedido por tiempo indeterminado y estén edificados. También podrá vender, sin
 necesidad de subasta pública, al usufructuario o poseedor de hecho, arrendatario, ocupante o
 inquilino del solar de que se trate, los solares que se encuentren en posesión de particulares y
@@ -4146,6 +4198,7 @@ Cuando el CRIM no haga las revisiones de las valoraciones vigentes en el términ
 establecido y el municipio interese vender cualquier solar en usufructo que esté edificado, éste
 podrá hacer la revisión de la valorización a través de un evaluador de bienes raíces debidamente
 autorizado para ejercer en Puerto Rico, quien la efectuará de acuerdo a las normas y prácticas
+
 prevalecientes en el mercado. El municipio remitirá copia de esta revisión de la valoración al
 CRIM.
 
@@ -4168,7 +4221,6 @@ a partir de la publicación del edicto.
 Esta vista será presidida por el funcionario o empleado municipal en quien delegue el Alcalde
 y el usufructuario podrá comparecer, por sí o asistido de abogado, y presentar evidencia a su favor.
 El informe de la vista, con sus conclusiones y recomendaciones, será remitido al Alcalde no más
-
 tarde de quince (15) días siguientes a la fecha de la vista, quien emitirá su decisión no más tarde
 de treinta (30) días a partir de la fecha en que reciba el informe.
 
@@ -4194,6 +4246,7 @@ Cuando un municipio haya establecido la línea de construcción de una calle en 
 del municipio o de un camino en la zona rural y la propiedad contigua a la calle o camino esté
 separada de dicha línea de construcción por terrenos pertenecientes al municipio, el municipio
 podrá vender el terreno de su pertenencia a los dueños de la propiedad inmediatamente contigua,
+
 mediante ordenanza, sin pública subasta. En toda enajenación de terreno que se realice de acuerdo
 con este Artículo, el precio será el correspondiente al valor por metro cuadrado prevaleciente en
 el mercado al momento de la venta.
@@ -4263,7 +4316,6 @@ Artículo 2.031 — Arrendamiento de Locales en Plazas de Mercado (21 L.P.R.A. �
 El procedimiento para el arrendamiento de locales, puestos, concesiones y cualquiera otra
 instalación comercial en las plazas de mercado de los municipios se efectuará mediante Ordenanza
 de la Legislatura Municipal, que dispondrá las condiciones y términos relacionados a este trámite.
-
 Además, los municipios adoptarán un reglamento para regir todo lo concerniente a las
 disposiciones de este Artículo, excepto en los casos que más adelante se disponen. Al momento de
 originarse o renovarse un contrato, el municipio podrá revisar los cánones de arrendamiento de las
@@ -4294,15 +4346,18 @@ mercado y no podrá ceder o traspasar su contrato, ni podrá arrendar o subarren
 totalmente su local, puesto o cualquier otra facilidad del mismo a otra persona natural o
 jurídica, excepto mediante Resolución aprobada por la Legislatura Municipal a esos fines.
 Cualquier cambio de uso, traspaso, cesión, venta, donación, arrendamiento, subarrendamiento
+
 o cualquier otra transacción que no haya sido aprobada por autorización expresa de la
 Legislatura Municipal será nula.
 (c) Local vacante.
+
 Todo puesto, local o cualquier otra instalación comercial de una plaza de mercado que
 quede vacante por incumplimiento de contrato, resolución, rescisión, terminación del mismo
 o por cualquier otra causa, será arrendado mediante Resolución por parte de la Legislatura
 Municipal, conforme a las disposiciones de este subtítulo y bajo los términos y condiciones
 que se especifiquen en dicha Resolución.
 (d) Desplazo de arrendamiento por reconstrucción.
+
 Todo arrendatario que sea desplazado del puesto o local de una plaza de mercado por
 motivo de cualquier reconstrucción o remodelación en la misma, tendrá derecho a que se le
 conceda un local o puesto, sin necesidad de la aprobación de Resolución por parte de la
@@ -4310,12 +4365,12 @@ Legislatura Municipal, siempre y cuando haya cumplido con todas las normas y reg
 aplicables. El local se le concederá por el término que reste de su contrato o por un término
 igual al tiempo que tomó la reconstrucción o remodelación, contados a partir de la fecha en
 que le sea concedido el mismo local que ocupaba u otro, lo que sea mayor.
+
 Lo anteriormente dispuesto será de aplicación mientras el uso de las instalaciones bajo
 arrendamiento no sea alterado.
-
 (e) Sucesores del arrendamiento.
-En caso de muerte de un arrendatario, sus herederos o sucesores, según la declaratoria
 
+En caso de muerte de un arrendatario, sus herederos o sucesores, según la declaratoria
 de herederos, si el municipio lo autoriza, le sustituirán como arrendatarios durante el término
 que reste del contrato de arrendamiento suscrito por el causante y el municipio. Tales herederos
 o sucesores tendrán derecho al beneficio de renovación del contrato de arrendamiento sin el
@@ -4363,7 +4418,6 @@ estará sujeta la donación o cesión.
 Igualmente, los municipios podrán prestar libre de costo a organizaciones sin fines de lucro
 aquellas facilidades deportivas y recreativas y centros comunales que se encuentren bajo su
 titularidad, siempre que sean utilizados para llevar a cabo actividades afines a la comunidad y su
-
 razón de ser. No obstante, para la otorgación de la ayuda que antecede, no será necesaria la
 aprobación de la Legislatura Municipal.
 
@@ -4391,9 +4445,9 @@ y luego exigir el reembolso a la agencia o instrumentalidad correspondiente.
 Toda cesión de fondos deberá ser aprobada por la Legislatura Municipal, mediante
 ordenanza o resolución al efecto, por el voto afirmativo de la mayoría absoluta de los miembros
 de dicha Legislatura. En dicha ordenanza o resolución se harán constar los motivos o
+
 fundamentos de orden o interés público que justifiquen la otorgación de dicha donación al igual
 que cualquier condición que estime pertinente la Legislatura para otorgar el donativo.
-
 (b) No obstante lo antes expuesto, todo Alcalde interesado en ofrecer donativos en situaciones de
 emergencia a personas naturales, creará, mediante reglamento, un programa dentro del
 municipio para donar o ceder en tales circunstancias hasta la cantidad de mil (1,000) dólares
@@ -4410,7 +4464,6 @@ cuantía máxima anteriormente señalada, aquella situación o combinación ocas
 circunstancias no usuales que provoquen una necesidad inesperada e imprevista que requiera
 la entrega inmediata de un donativo con el propósito de lograr un curso de acción rápida u
 obtener el remedio solicitado. Por ejemplo, cualquier medicamento indispensable para aliviar
-
 una condición de salud que ponga en peligro inminente la vida de un ciudadano o cualquier
 equipo o material para la rehabilitación del hogar que, de no obtenerse de inmediato, ponga en
 peligro la vida de las personas que habitan en la estructura. La emergencia deberá ser de tal
@@ -4437,6 +4490,7 @@ fiscalización que ejercerá el municipio para asegurarse que los fondos donados
 conforme a la resolución u ordenanza aprobada por la Legislatura Municipal y establecerá los
 parámetros para los donativos en casos de emergencia, de acuerdo con los propósitos de este
 Código.
+
 (d) Para efectos de la aplicación de este Artículo, la Oficina de Gerencia Municipal tendrá la
 responsabilidad de definir lo que se entenderá como "persona indigente"; y preparará un
 modelo del Reglamento de Donativos y Auspicios que servirá de guía al municipio y tendrá
@@ -4455,18 +4509,16 @@ cumplirá con el procedimiento de subasta pública, cuando se trate de:
 (a) Las compras de materiales, equipo, comestibles, medicinas y otros suministros de igual o
 
 similar naturaleza, uso o características que excedan de cien mil (100,000) dólares.
-
 (b) Toda obra de construcción o mejora pública por contrato que exceda de quinientos mil
+
 (500,000) dólares. No obstante, en caso de una declaración de emergencia, realizada por el
 Alcalde o Alcaldesa de conformidad con esta Ley o por el Gobernador de Puerto Rico o por el
 Presidente de los Estados Unidos, se exime del requisito de subasta pública todo contrato que
 no exceda la cantidad límite de un millón (1,000,000) de dólares. Tras una declaración de
 emergencia, todo contrato que exceda la cantidad de un millón (1,000,000) de dólares deberá
 cumplir con las disposiciones del Artículo 2.040 (e) de esta ley.
-
 (c) Cualquier venta o arrendamiento de propiedad mueble e inmueble, con excepción a lo
 dispuesto en este Código.
-
 (d) Solicitud de Propuestas y/o Solicitud de Propuestas Selladas, conocida en inglés como Request
 for Proposal (RFP), este método de licitación será utilizado para adquirir bienes, obras y
 servicios no profesionales que admite la negociación entre el oferente y el municipio, mientras
@@ -4481,10 +4533,10 @@ Selladas, serán requeridas cuando el costo de los bienes y servicios no profesi
 cuantía de cien mil (100,000) dólares; y, en el caso de obras, excedan la cuantía de doscientos
 mil ($200,000) dólares y la adjudicación es realizada por la Junta de Subastas. La invitación
 será emitida por la Junta de Subastas.
-
 (e) Solicitud de Cualificaciones, conocida en inglés como, Request for Qualifications (RFQ), este
 método de licitación será utilizado cuando se trate de la adquisición de bienes, obras o servicios
 especializados, que involucran asuntos altamente técnicos y complejos, mediante el cual se
+
 solicita a proponentes potenciales que sometan sus cualificaciones para participar en un
 proceso de licitación mediante Solicitud de Cualificaciones o RFQ. Este mecanismo consistirá
 en un proceso dual; en la primera fase, se cualificarán los proponentes; en la segunda fase, se
@@ -4492,25 +4544,21 @@ adjudicará la propuesta. La invitación correspondiente, así como la evaluaci�
 adjudicación será realizada por la Junta de Subastas, sin importar el costo de los bienes, obras
 y servicios especializados.
 Todo anuncio de subasta pública, solicitud de propuestas y solicitud de cualificaciones se hará
-
 con no menos de diez (10) días de anticipación a la fecha de celebración de la misma, mediante
 publicación por lo menos una (1) vez en un (1) periódico de circulación general en Puerto Rico y
 en una plataforma digital o red social de alto alcance público, si el municipio cuenta con esas
 herramientas digitales. Si la publicación se realiza de manera digital será deber del municipio
 preservar en el expediente de la subasta la evidencia de que esa publicación se llevó a cabo.
-
 Se prohíbe la orden de cambio, la compra de materiales, equipo, comestibles, medicina y otros
 suministros y de toda obra de construcción o mejoras públicas de las descritas en este Artículo que
 sumadas al precio pactado de la compra u obra original exceden las cantidades establecidas en los
 incisos (a) y (b) del primer párrafo de este Artículo. Excepto, cuando el total de la orden de cambio,
 la compra de materiales, equipo, comestibles, medicina y otros suministros no exceda el diez por
 ciento (10%) de los mismos.
-
 Será deber de cada municipio de Puerto Rico establecer los mecanismos correspondientes para
 destinar no menos del quince por ciento (15%) de las compras excluidas de subastas a las pequeñas
 y medianas empresas, así como a las compañías que manufacturen sus productos en Puerto Rico,
 siempre y cuando lo puedan proveer.
-
 El municipio establecerá un reglamento que incluirá, entre otros asuntos, las condiciones y
 requisitos que solicite el municipio para la adquisición de los servicios, equipos, y/o suministros
 necesarios. Aquel licitador que posea el certificado de elegibilidad vigente emitido por la
@@ -4534,11 +4582,11 @@ Artículo 2.036 — Compras Excluidas de Subasta Pública (21 L.P.R.A. § 7212)
 
 No será necesario el anuncio y celebración de subasta para la compra de bienes muebles y
 servicios en los siguientes casos:
+
 (a) Cualquier compra que se haga a otro municipio, al Gobierno de Puerto Rico o al Gobierno
-
 federal.
-(b) Compras anuales por renglón hasta la cantidad máxima de cien mil (100,000) dólares para
 
+(b) Compras anuales por renglón hasta la cantidad máxima de cien mil (100,000) dólares para
 materiales, equipo, comestibles, medicinas y otros suministros de igual o similar naturaleza,
 uso o características. Previo a la adjudicación de la compra, se deberán obtener por lo menos
 tres (3) cotizaciones de suplidores acreditados debidamente registrados como negocios bona
@@ -4554,33 +4602,38 @@ otro tipo de competencia en los casos de Micro-compras, entiéndase, una compra 
 suministros o servicios, cuyo monto total no exceda la cantidad de tres mil (3,000) dólares o
 aquel umbral establecido para Micro-compras según este término este definido por la
 Regulación Federal de Adquisiciones bajo el 48 C.F.R. Parte 2/Subparte 2.1. Los municipios
-
 podrán utilizar este procedimiento de adquisición para acelerar la finalización de sus
 transacciones de compras pequeñas y minimizar la carga administrativa y los costos asociados.
 Asimismo, en situaciones de emergencias decretadas por el Alcalde mediante Orden Ejecutiva
 o mediante Orden Ejecutiva del Gobernador y/o emergencia decretada por el Presidente de
 Estados Unidos, se podrá adquirir equipos o materiales para atender la misma sin limitación
 de cantidad alguna.
+
 (c) Compra o adquisición de suministros o servicios en cualquier caso de emergencia, en que se
 requiera la entrega de los suministros, materiales, o la prestación de los servicios
 inmediatamente. En estos casos, se deberá dejar constancia escrita de los hechos o
 circunstancias de emergencia por los que no se celebra la subasta.
+
 (d) Cuando los precios no estén sujetos a competencia porque existe una sola fuente de abasto
 (suplidor único o exclusivo).
+
 (e) La compra de materiales o equipo que no pueda adquirirse en Puerto Rico por no estar
 físicamente disponible localmente o porque no existe un representante o agente autorizado de
 la empresa que los provea. En estos casos, se obtendrán cotizaciones de dos (2) o más
 suplidores acreditados y la compra se efectuará en vista de tales precios, de igual modo que si
 se hiciese por subasta.
+
 (f) Cuando no concurran licitadores y exista el peligro de perderse cualquier oportunidad para
 adquirir los bienes, suministros, equipo o servicios que se interesan, previa justificación escrita
 que explique el peligro y necesidad que obliga a proceder con la compra o contratación.
+
 (g) Las alteraciones o adiciones que conllevan un aumento en el costo de hasta un máximo del
 treinta por ciento (30%) del total del proyecto original en cualquier construcción o mejora de
 obra pública realizada por contrato. Tales alteraciones o adiciones deberán cumplir con las
 disposiciones vigentes al respecto. Disponiéndose, que, en circunstancias excepcionales
 debidamente justificadas y documentadas, el municipio podrá aprobar una orden de cambio de
 hasta un máximo de treinta por ciento (30%) del costo del proyecto original en cualquier
+
 construcción o mejora de obra pública mediante la formulación de un contrato supletorio.
 Cuando exista más de una alteración o adición a un contrato, tales alteraciones o adiciones
 tomadas en conjunto no podrán exceder el máximo del treinta por ciento (30%) del total del
@@ -4598,7 +4651,6 @@ cotizaciones en la selección de la más beneficiosa para los intereses del muni
 Artículo 2.037 de este Código.
 (k) La adquisición de bienes usados a través de procesos de subasta en y fuera de Puerto Rico,
 previa autorización de la Legislatura Municipal.
-
 (l) Compra o adquisición de artículos u obras de arte de carácter personalísimos, cuando el valor
 de éstos recaiga sobre características específicas de la obra, o en el reconocimiento y fama del
 artista que la creó. Se considerarán a los artistas puertorriqueños en primera opción al momento
@@ -4613,7 +4665,6 @@ gráfico tales como litografías y grabados, artesanías, fuentes o cualquier ot
 ornamentación análoga que complemente la calidad y el efecto artístico de una instalación o
 edificio público en que estén contenidas o conectadas como parte de un diseño arquitectónico
 total.
-
 (m) La contratación de servicios de mecánica o servicios de hojalatería para reparación de
 vehículos, equipos municipales y la reparación de equipo computarizado. Estos servicios serán
 contratados por el Alcalde a través de una orden de compra y no será requisito realizar un
@@ -4623,6 +4674,7 @@ requisito la obtención de tres (3) cotizaciones y se adjudicará la compra al p
 licitación sea más conveniente para el interés municipal. De ser necesario ambos servicios, la
 cantidad máxima del pago será evaluada separadamente. Para los servicios a ser sufragados
 con fondos federales, regirá la regulación federal aplicable.
+
 Se prohíbe la práctica consistente en el fraccionamiento de las compras u obras a uno
 (1) o más suplidores con el propósito de evitar exceder los límites fijados por ley, y así evadir
 el procedimiento de subasta pública.
@@ -4648,7 +4700,6 @@ cotizaciones de igual modo que si se hiciera por subasta.
 
 La Oficina de Gerencia Municipal, adscrita a la Oficina de Gerencia de Presupuesto,
 establecerá por reglamento los requisitos mínimos que los municipios deberán exigir a los
-
 suplidores del exterior, así como los procedimientos y normas que regirán las compras de equipo
 pesado fuera de Puerto Rico.
 
@@ -4678,6 +4729,7 @@ orden en que serán convocados.
 El Alcalde, designará un presidente de entre los miembros de la Junta o designará a un
 funcionario administrativo, que no sea miembro de la misma, para que la presida. De ser designado
 un funcionario administrativo, su nombramiento deberá someterse a la confirmación de la
+
 Legislatura Municipal y éste tendrá voz, pero no voto, limitándose sus funciones a una
 administrativa. El Auditor Interno y el funcionario que tenga a su cargo los asuntos legales del
 municipio no podrán ser designados como miembros de la Junta. Sin embargo, el Director de
@@ -4699,7 +4751,6 @@ que ser nuevamente confirmados por la Legislatura Municipal.
 
 El miembro de la Junta de Subasta que no sea funcionario, empleado municipal o de una
 agencia pública, podrá recibir en calidad de reembolso, una dieta no mayor de cincuenta (50)
-
 dólares por cada día que asista a las reuniones de la Junta. El municipio podrá sufragar los costos
 de capacitación y adiestramiento del miembro que no es funcionario o empleado, en temas
 relacionados a sus funciones en la Junta de Subastas.
@@ -4775,39 +4826,39 @@ las cuales no se le adjudicó la subasta. Toda adjudicación tendrá que ser not
 de los licitadores, apercibiéndolos del término jurisdiccional de diez (10) días para solicitar
 revisión judicial de la adjudicación ante el Tribunal de Apelaciones, de conformidad con el
 Artículo 1.050 de este Código.
+
 b. Causas para rechazar pliegos de subastas — La Junta de Subasta podrá rechazar la licitación
 o las licitaciones que se reciban como resultado de una convocatoria, cuando considere que el
 licitador carece de responsabilidad o tiene una deuda con el municipio o el Gobierno de Puerto
 Rico o Gobierno federal o que la naturaleza o calidad de los suministros, materiales o equipo
 no se ajustan a los requisitos indicados en el pliego de la subasta, o que los precios cotizados
 se consideren como irrazonables o cuando el interés público se beneficie con ello.
+
 c. Garantías y fianzas — La Junta requerirá al licitador las garantías que estime necesarias, a los
 fines de asegurar el cumplimiento del contrato de compra y podrá fijar los demás términos de
 dicho contrato, que a su juicio, considere necesarios, convenientes o útiles.
-
 En caso de obras y mejoras públicas que se lleven a cabo por el proceso de subasta, el
 contratista, antes de firmar el acuerdo correspondiente, además de lo requerido en el Artículo
 2.014 de este Código, someterá o prestará las fianzas y garantías que le requiera la Junta para
 asegurar el fiel cumplimiento del contrato.
-
 Asimismo, la Junta de Subastas podrá fijar el monto de la fianza provisional para
 asegurar la participación del licitador en la subasta.
+
 d. Subasta desierta y Rechazo Global — La Junta de Subasta podrá declarar desierta una subasta
 cuando no comparezca ningún licitador. Cuando la Junta de Subasta rechace las licitaciones
 recibidas o se declare desierta una subasta, podrá convocar una segunda subasta o recomendar
-
 a la Legislatura Municipal que autorice atender el asunto administrativamente, ya sea
 utilizando los empleados y recursos municipales o mediante la contratación directa de la obra
 o servicio, cuando esto resulte más económico y ventajoso a los intereses del municipio.
-
 Se considerará contrario a las disposiciones de este Código y sus reglamentos, la
 fragmentación en cantidades inferiores al valor real de una compra, obra de construcción o
 venta de propiedad a la que deban aplicar los procedimientos de subasta, con la clara intención
 de adjudicar por el procedimiento de cotizaciones, excepto en los casos que claramente dispone
 este Código.
-e. Adjudicación de Subastas en momentos de emergencia o desastre -
 
+e. Adjudicación de Subastas en momentos de emergencia o desastre -
 En momentos en que surjan emergencias o desastres declarados por el Presidente de
+
 Estados Unidos, el Gobernador de Puerto Rico o el Alcalde, en los que el procedimiento de
 subasta pública ponga en riesgo la salud o la seguridad, la adjudicación de las subastas se
 llevarán a cabo de la siguiente manera:
@@ -4828,19 +4879,17 @@ salvaguardar la salud y seguridad de los miembros presentes.
 
 4. El proceso de apertura de las ofertas por parte de la Junta de Subastas será pública,
 transmitida en vivo por la página cibernética del municipio, utilizando los mecanismos
+
 tecnológicos disponibles para ello. Además, el municipio deberá tener presente en el
 proceso de apertura de los sobres un(a) abogado(a) notario(a) que levantará un acta
 notarial que evidencie detalladamente todo lo que acontezca durante la reunión.
-
 5. Al culminar el proceso de apertura de los pliegos y adjudicación, el municipio publicará
 las ofertas de todos los licitadores en la página cibernética del municipio, utilizando los
 mecanismos tecnológicos disponibles para ello.
-
 6. La Junta podrá adjudicar a un postor que no sea necesariamente el más bajo o el más
 alto, según sea el caso, si con ello se beneficia el interés público. En este caso, la Junta
 deberá hacer constar por escrito las razones aludidas como beneficiosas al interés
 público que justifican tal adjudicación.
-
 7. La adjudicación de una subasta será notificada a todos los licitadores certificando el
 envío de dicha adjudicación mediante correo certificado con acuse de recibo, o
 mediante correo electrónico, si así fue provisto por el licitador o licitadores. En la
@@ -4849,7 +4898,6 @@ renglones cuando el interés público así se beneficie. La Junta de Subasta not
 los licitadores no agraciados las razones por las cuales no se le adjudicó la subasta.
 Toda adjudicación tendrá que ser notificada a cada uno de los licitadores,
 apercibiéndolos del término jurisdiccional de diez (10) días para solicitar revisión
-
 judicial de la adjudicación ante el Tribunal de Apelaciones, de conformidad con el
 Artículo 1.050 de este Código.
 8. Los municipios podrán aprobar reglamentos para viabilidad el procesos de subasta
@@ -4899,7 +4947,6 @@ u empleado municipal responsable de efectuar el mismo. Se prohíbe todo desembol
 esté acompañado de los documentos y pliegos de subastas requeridos por este Código o
 cualquier otra ley o reglamento aplicable. También se prohíbe la alteración en algún modo de
 las certificaciones de costos u otros documentos relacionados con los pliegos, certificaciones
-
 de adjudicación o desembolso de fondos. Todo expediente deberá contener la evidencia o
 documentación requerida por este Código y cualesquiera otra ley o reglamento que rija los
 procedimientos fiscales y administrativos municipales, incluyendo, sin que se entienda como
@@ -4925,6 +4972,7 @@ Recursos Humanos del Gobierno de Puerto Rico en virtud de la Ley 8-2017, según 
 Los municipios adoptarán un reglamento uniforme de Administración de Recursos Humanos
 que contengan un Plan de Clasificación de Puestos y de Retribución Uniforme debidamente
 actualizado para los servicios de carrera y de confianza; un sistema de reclutamiento, selección y
+
 reglamentación sobre adiestramiento, evaluación de empleados y funcionarios y sobre el área de
 retención y cesantías.
 
@@ -4975,6 +5023,7 @@ y que cumplan con los criterios para el servicio de confianza. Todos los funcion
 municipales estarán comprendidos en el servicio de confianza. Los empleados de la Legislatura
 Municipal estarán comprendidos en el servicio de confianza por su relación directa con el
 Presidente de la misma.
+
 En los municipios de más de cincuenta mil (50,000) habitantes, el Alcalde establecerá por
 orden ejecutiva un plan de puestos de confianza que contenga un máximo de treinta y cinco
 (35) puestos de confianza con que interese funcionar; en los municipios de cincuenta mil
@@ -5036,8 +5085,9 @@ jurisdicción ordene la restitución al puesto o a un puesto similar al que ocup
 el proceso de retribución, el pago parcial o total de salarios, desde la fecha de la efectividad de
 la destitución o de la suspensión de empleo y sueldo, se eliminará del expediente de recursos
 humanos toda referencia a la destitución o a la suspensión de empleo y sueldo de la que fue
-objeto. En los casos de destitución también se notificará al Departamento del Trabajo y
-Recursos Humanos para que allí se elimine cualquier referencia a la destitución.
+objeto. En los casos de destitución también se notificará a la Oficina de Administración y
+Transformación de los Recursos Humanos del Gobierno de Puerto Rico (OATRH) para que
+allí se elimine cualquier referencia a la destitución.
 
 En tales casos, y solo de ser necesario hacer referencia al concepto por el cual se efectuó
 el pago, únicamente podrá utilizarse para dicha referencia el presente subtitulo. Entendiéndose,
@@ -5045,7 +5095,7 @@ que en ningún caso se podrá ofrecer referencia directa al número del caso de 
 la CASP o del Tribunal correspondiente, mediante el cual se dejó sin efecto la destitución o
 suspensión del empleado.
 
-[Enmiendas: Ley 170-2020]
+[Enmiendas: Ley 170-2020; Ley 40-2025]
 
 Artículo 2.045 — Estado Legal de los Empleados (21 L.P.R.A. § 7234)
 
@@ -5067,14 +5117,16 @@ la destitución de un empleado de carrera, se le podrá formular cargos por escr
 se seguirá el procedimiento de destitución de los empleados de carrera. En este caso, el
 empleado quedará inhabilitado para ocupar puesto en el servicio público.
 
-En tales casos, el empleado removido podrá solicitar su habilitación al Secretario del
-Departamento del Trabajo y Recursos Humanos, según se establece en la Ley 8-2017, según
-enmendada, conocida como “Ley para la Administración y Transformación de los Recursos
-Humanos en el Gobierno de Puerto Rico”, o cualquier otra ley que la sustituya.
+En tales casos, el empleado removido podrá solicitar su habilitación al Director de la
+Oficina de Administración y Transformación de los Recursos Humanos del Gobierno de Puerto
+Rico (OATRH) según se establece en la Ley 8-2017, según enmendada, conocida como “Ley
+para la Administración y Transformación de los Recursos Humanos en el Gobierno de Puerto
+Rico”, o cualquier otra ley que la sustituya.
 
 Todo empleado que tenga condición de empleado regular en el servicio de carrera y
 pase al servicio de confianza, tendrá derecho absoluto a ser reinstalado en un puesto igual o
 similar al último que ocupó en el servicio de carrera, y disponiéndose, que será acreedor de
+
 todos los beneficios en términos de clasificación y sueldo que se hayan extendido a la plaza
 que ocupaba, durante el término en que sirvió en la posición de confianza.
 
@@ -5149,7 +5201,7 @@ mérito y a la idoneidad de la persona.
 Los empleados del servicio irregular no se considerarán empleados de carrera, no
 adquirirán dicho estatus por el mero transcurso del tiempo.
 
-[Enmiendas: Ley 170-2020]
+[Enmiendas: Ley 170-2020; Ley 40-2025]
 
 Artículo 2.046 — Áreas Esenciales al Principio de Mérito (21 L.P.R.A. § 7235)
 
@@ -5223,6 +5275,7 @@ retribución a base de la jerarquía que se determine para cada clase.
 
 Cada autoridad nominadora municipal deberá confeccionar planes de clasificación de
 puestos y planes de retribución separados para los servicios de carrera y de confianza. Las
+
 clases que integran estos planes deberán ordenarse conforme a un esquema profesional y
 ocupacional y deberán otorgársele un número de clase conforme a dicho esquema.
 
@@ -5248,7 +5301,6 @@ cualquier persona cualificada que interese participar en las funciones públicas
 participación se establecerá en atención al mérito del candidato, sin discrimen por razón de raza,
 color, sexo, nacimiento, edad, orientación sexual, identidad de género, origen o condición social,
 por ideas políticas o religiosas, ni por ser víctima de agresión sexual o acecho, ni por ser
-
 veterano(a) de las Fuerzas Armadas, ni tampoco por impedimento físico o mental, ni por tener
 peinados protectores y texturas de cabello que regularmente se asocian con identidades de raza y
 origen nacional particulares.
@@ -5271,28 +5323,27 @@ infracción de los deberes oficiales, y aquellos inelegibles de forma permanente
 empleo, según establecido por la Sección 6.8, Ley 8-2017.
 (7) No hacer uso ilegal, problemático, o en incumplimiento de las recomendaciones
 médicas, de sustancias controladas.
+
 (8) No haber sometido o intentado someter información falsa o engañosa en solicitudes
 de examen o de empleo.
-Las últimas seis (6) causales no se aplicarán cuando el candidato haya sido habilitado
-para el servicio público por el Secretario del Departamento del Trabajo o cuando éste
-ostente un Certificado de Rehabilitación y Capacitación para Trabajar, conforme lo
-dispuesto en el Artículo 10-B del Plan de Reorganización 2-2011, según enmendado,
-conocido como “Plan de Reorganización del Departamento de Corrección y Rehabilitación
-de 2011”
 
+Las últimas cinco (5) causales no se aplicarán cuando el candidato haya sido habilitado
+para el servicio público por el Director de la Oficina de Administración y Transformación
+de los Recursos Humanos del Gobierno de Puerto Rico (OATRH).
 (b) Requisitos mínimos — Los requisitos mínimos para ocupar cada puesto se establecerán a
 base de las cualificaciones establecidas en las especificaciones de la clase de puesto. En
 todo momento los requisitos deberán estar directamente relacionados con las funciones de
 los puestos.
+
 Toda persona que sea nombrada en un puesto de carrera o transitorio deberá reunir los
 requisitos mínimos que se establecen para la clase de puesto y las condiciones generales
 para ingreso al servicio público municipal.
-
 (c) Verificación de requisitos, examen médico y juramento de fidelidad — Los requisitos
 establecidos de preparación, experiencia, licencia, colegiación, ciudadanía y otros se
 verificará al momento del nombramiento o de autorizarse el cambio correspondiente. Sera
 motivo para la cancelación de cualquier selección de un candidato no presentar la evidencia
 requerida o no llenar los requisitos a base de la evidencia presentada.
+
 Se requerirá evidencia expedida por un médico debidamente autorizado a practicar su
 profesión en Puerto Rico demostrativa de que la persona seleccionada para ingresar al
 servicio público esta física y mentalmente capacitada para ejercer las funciones del puesto.
@@ -5321,12 +5372,13 @@ Cualquier aspirante examinado podrá solicitar una revisión de resultado de su 
 evaluación, que de ninguna manera excederá de quince (15) días a partir de la fecha de la
 notificación oficial de los resultados y de conformidad con las normas que se adopten para dicha
 evaluación.
+
 El reglamento que adopte el municipio dispondrá todo lo relativo a la cancelación de los
 registros de elegibles, cuando estos no respondan a las necesidades de servicios. Se dispondrá,
 además, que la cancelación les será notificada por escrito a los aspirantes cuyos nombres aparezcan
 en las mismas.
 
-[Enmiendas: Ley 170-2020; Ley 106-2024; Ley 22-2025]
+[Enmiendas: Ley 170-2020; Ley 106-2024; Ley 22-2025; Ley 40-2025]
 
 Artículo 2.049 — Proceso de Selección a Puestos de Carrera (21 L.P.R.A. § 7238)
 
@@ -5345,19 +5397,15 @@ de selección a los primeros que aparezcan en turno en el registro de elegibles,
 su tamaño o complejidad organizacional se amerite.
 Además, se podrán utilizar procedimientos alternos especiales de reclutamiento y
 selección cuando resulte impracticable atender las necesidades del servicio municipal con
-
 nombramientos efectuados con sujeción al procedimiento ordinario establecido en este
 Código.
-
 Dichos procedimientos especiales serán mecanismos de excepción, y solo se utilizarán
 en los siguientes casos:
-
 (1) Cuando no se disponga de registro de elegibles apropiados para determinada clase
 de puesto y la urgencia del servicio lo justifique.
-
 (2) Para cubrir puestos transitorios, no diestros o semidiestros.
-(b) Período de trabajo probatorio — Toda persona nombrada o ascendida para ocupar un
 
+(b) Período de trabajo probatorio — Toda persona nombrada o ascendida para ocupar un
 puesto regular de carrera estará sujeta al período probatorio de dicho puesto como parte del
 proceso de selección en el servicio público municipal. La duración de dicho período que
 se establecerá sobre esta base no será menor de tres (3) meses ni mayor de doce (12) meses,
@@ -5367,11 +5415,13 @@ período probatorio deberá ser evaluado periódicamente en cuanto a su producti
 eficiencia, hábitos y actitudes. Se utilizarán formularios oficiales diseñados para este fin y
 las evaluaciones que se hagan serán discutidas con los empleados. La acción final se
 notificará por escrito al empleado por lo menos (10) días antes de su efectividad.
+
 Cualquier empleado podrá ser separado de su puesto en el transcurso o al final del periodo
 probatorio, luego de haber sido debidamente orientado y adiestrado si se determina que su progreso
 y adaptabilidad a las normas del servicio público municipal no han sido satisfactorios.
 Todo empleado que apruebe satisfactoriamente el período probatorio pasará a ocupar el puesto con
 carácter regular.
+
 Todo empleado de carrera que fracase en el periodo probatorio, por razones que no sean sus
 hábitos o actitudes y que fue empleado regular inmediatamente antes, tendrá derecho a que se le
 reinstale en un puesto de la misma clase del que ocupaba con carácter regular o en otro puesto
@@ -5396,7 +5446,6 @@ reinstalación a un puesto igual o similar al último que ocupó en el servicio 
 disponiéndose, que los beneficios por licencias de vacaciones y enfermedad que se hayan
 acumulado al momento del cambio de categoría podrán quedar congelados por un término no
 mayor de doce (12) años cuando el empleado así lo solicite o lo acepte por escrito. Se dispone,
-
 además, que dichos beneficios se reactivarán por cualesquiera de las situaciones que a
 continuación se determinan:
 
@@ -5423,6 +5472,7 @@ En los casos en que el empleado sea trasladado del municipio a una agencia del G
 estatal, los mismos estarán bajo la autoridad y supervisión de la agencia pública a la cual fueron
 transferidos. Una vez transferidos o trasladados a la jurisdicción del Gobierno estatal, el municipio
 no podrá intervenir de ninguna forma con respecto a las labores que estos realicen y así tampoco
+
 podrá requerir o reclamar de la agencia pública antes de vencer el término, el regreso de estos
 empleados al servicio municipal.
 
@@ -5449,18 +5499,21 @@ mecanismo de ascenso, observando las siguientes normas:
 
 (1) Los empleados en puestos de carrera ascenderán mediante exámenes de oposición, los
 cuales podrán consistir de pruebas escritas y/o pruebas de ejecución física y/o
-
 evaluaciones de la preparación académica y/o la experiencia de trabajo o de una
 combinación de estas.
+
 (2) Se anunciarán mediante convocatorias las oportunidades de ascenso para que las
 personas interesadas que reúnan los requisitos mínimos se enteren y puedan competir.
 Si luego de publicada la convocatoria correspondiente no apareciera un número de
 aspirantes cualificados, se procederá según se disponga en el reglamento.
+
 (3) Se podrá utilizar ascensos sin oposición cuando las exigencias extraordinarias del
 servicio y las cualificaciones especiales de los empleados lo justifiquen, previo estudio
 y recomendación del Director de Recursos Humanos.
+
 (4) Todo empleado ascendido deberá cumplir con el período probatorio asignado para la
 clase de puesto que haya sido ascendido.
+
 El municipio adoptará mediante reglamento las normas para los ascensos, traslados y
 descensos de los empleados.
 
@@ -5473,6 +5526,7 @@ dichos criterios tomando en consideración las funciones de los puestos y los de
 y prohibiciones que se establecen en este Código para todos los funcionarios y empleados
 municipales. El municipio implementará un sistema de evaluación de las ejecutorias de los
 empleados de carrera y de su cumplimiento con los criterios de orden y disciplina. El sistema se
+
 diseñará de acuerdo con la complejidad funcional y las necesidades del municipio. El sistema que
 se establezca proveerá los mecanismos para el desarrollo de niveles de excelencia que promuevan
 la productividad.
@@ -5528,44 +5582,48 @@ Gobierno de Puerto Rico.
 (3) No realizarán acto alguno que impida la aplicación de este Código y las reglas
 adoptadas de conformidad con el mismo, ni harán o aceptarán, a sabiendas, declaración,
 certificación o informe falso en relación con cualquier materia cubierta por este Código.
+
 (4) No darán, pagarán, ofrecerán, solicitarán o aceptarán, directa o indirectamente, dinero,
 servicios o cualquier otro valor o cambio de una elegibilidad, nombramiento, ascenso
 u otras acciones de recursos humanos.
+
 (5) No realizarán, ni intentarán realizar engaño o fraude en la información sometida en
 cualquier solicitud.
+
 (6) No faltarán a los deberes y obligaciones establecidas en este Código o en los
 reglamentos que se adopten en virtud del mismo.
+
 (7) No certificarán, aprobarán o efectuarán pago alguno por servicios personales a favor
 de una persona que ocupe un puesto en el sistema de administración de recursos
 humanos municipal, a menos que dicha persona haya sido nombrada de conformidad
 con las disposiciones de este Código y los reglamentos que se adopten al amparo del
 mismo.
+
 (8) No podrán certificar, aprobar o ejecutar acción de personal alguna en violación a las
 disposiciones de este Código y de los reglamentos y normas que se adopten de
 conformidad con el mismo o con cualquier otra ley, reglamento o norma aplicable a
 dicha acción de recursos humanos.
+
 (9) No incurrirán en conducta que constituya hostigamiento sexual o laboral en el empleo.
 (10) No podrán ejecutar obra pública alguna ni adquirir productos o materiales, sin
+
 celebración de subasta pública, excepto en los casos y en la forma autorizada por ley.
-
 (11) No venderán bonos o pagarés municipales sin la celebración de subasta, excepto en
+
 los casos y en la forma autorizada por ley.
-
 (12) No podrán celebrar contratos, incurrir en obligaciones en exceso de lo autorizado por
-ley o por reglamento para el uso de partidas consignadas en el presupuesto.
 
+ley o por reglamento para el uso de partidas consignadas en el presupuesto.
 (13) No podrán autorizar el pago de deudas u obligaciones contraídas irregularmente en un
+
 año anterior, con cargo a partidas presupuestarias de un año posterior, a menos que
 dichas deudas u obligaciones fueren autorizadas en la forma dispuesta en este Código.
-
 (14) No podrán disponer de ningún vehículo de motor, bajo las disposiciones Ley 22-2000,
 según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, sin
 cumplir con el requisito de subasta, o dejar de cumplir con cualquier otra obligación
 impuesta en virtud de dicha Ley.
-
 (15) No dejarán de producir y someter los informes requeridos por mandato de ley o
 reglamento.
-
 (16) No incurrirán en acción alguna, ya sea por acción o por omisión que viole las
 disposiciones de este Código, cualquier otra ley, reglamento o regla aplicable.
 
@@ -5578,8 +5636,8 @@ sueldo y las destituciones.
 (a) Se podrá destituir o suspender de empleo y sueldo a cualquier empleado, por justa causa, y
 
 previa formulación de cargos por escrito y advertencia de su derecho a una vista informal.
-En aquellos casos en que la conducta del empleado consista del uso ilegal de fondos
 
+En aquellos casos en que la conducta del empleado consista del uso ilegal de fondos
 públicos o cuando exista base razonable para creer que este constituye un peligro real para la
 salud, vida o moral de los empleados o del pueblo en general, se le podrá suspender de empleo
 en forma sumaria y luego de una vista informal en que se le informe de la acción a tomarse y
@@ -5597,7 +5655,6 @@ recibo de la notificación.
 (d) Podrá ser motivo de suspensión de empleo y sueldo y destitución, entre otras situaciones
 similares, la ausencia injustificada y sin autorización, del trabajo por cinco (5) días
 consecutivos y la violación de las disposiciones del Artículo 2.052 de este Código.
-
 Cuando de la investigación administrativa resultare que no procede la imposición de ninguna
 medida correctiva o acción disciplinaria, la autoridad nominadora municipal o su representante
 autorizado procederá, según se establece en el Artículo 2.060 incisos (d) y (e) de este Código.
@@ -5672,6 +5729,7 @@ de carrera y que no hayan recibido ninguna clase de aumento de sueldo, excepto l
 por disposición de una ordenanza municipal, durante un período ininterrumpido de cinco (5)
 años de servicio, recibirán un aumento de sueldo equivalente a un tipo o paso de la escala
 correspondiente. Dicho aumento de sueldo se podrá conceder en forma consecutiva hasta que
+
 el empleado alcance el tipo máximo de la escala asignada a su puesto. La autoridad nominadora
 municipal podrá denegar dicho aumento de sueldo a cualquier empleado, si a su juicio los
 servicios del empleado durante el periodo de cinco (5) años correspondientes no hubiesen sido
@@ -5718,29 +5776,25 @@ para el cómputo de la pensión de retiro.
 (2) Bonificaciones — compensación especial no recurrente y separada del sueldo que
 puede concederse como mecanismo para reclutar, retener o premiar a empleados o
 grupos de empleados que cumplan con los requisitos que se establezcan previo a su
+
 concesión. Las normas para la concesión de este incentivo a empleados deben ser
 evaluadas y aprobadas por la autoridad nominadora.
-
 (f) Ninguna enmienda o modificación al sistema de evaluación o valoración de puestos
 seleccionados por la agencia podrá afectar negativamente el salario base del empleado.
-
 (g) Como regla general, toda persona que se nombre en el servicio de carrera, recibirá como sueldo
 el tipo mínimo de la escala salarial correspondiente a la clase de puesto que vaya a ocupar. Sin
 embargo, el Alcalde podrá hacer excepción a esta regla cuando existan circunstancias
 razonables que justifiquen la concesión de una retribución mayor a lo establecido dentro de la
 escala salarial de dicha clase.
-
 (h) Los aumentos por ascenso a ser otorgados por los municipios podrán valorarse en términos
 porcentuales o en el equivalente en tipos intermedios. Esta determinación dependerá de la
 estructura salarial seleccionada por el municipio. Sin embargo, el aumento no deberá ser menor
 que la diferencia entre tipos mínimos de las escalas.
-
 (i) En casos de descenso por necesidades del servicio determinados por la autoridad nominadora
 como una necesidad urgente del servicio, tal acción no deberá afectar negativamente el salario
 del empleado, salvo en los casos en que el mismo se efectúe para evitar cesantías por falta de
 fondos. Cuando el descenso se realice a petición del empleado o como resultado de un acomodo
 razonable, su salario se ajustará al sueldo básico de la clase de puesto al cual sea descendido,
-
 más los aumentos legislativos que haya recibido en el puesto anterior. Lo anterior no impedirá
 que, en caso de un descenso por acomodo razonable, tras un examen de las circunstancias de
 cada caso por separado, se pueda asignar una retribución mayor al básico de la escala
@@ -5767,6 +5821,7 @@ expediente. Por otra parte, si el empleado a reinstalar estuvo en el servicio de
 período no menor de tres (3) años, la autoridad nominadora podrá autorizar cualquier aumento
 que surja de la diferencia entre el salario devengado en el servicio de carrera previo a pasar al
 servicio de confianza y el que estaría devengando en el puesto a ser instalado en el servicio de
+
 carrera. Para otorgar este reconocimiento es también necesario que se evidencie la ejecutoria
 excelente del empleado.
 (n) En los casos de reclasificación aplicarán las normas de ascensos, traslados y descensos que
@@ -5786,23 +5841,20 @@ estos métodos, entre otros, son:
 (i) Certificados de reconocimiento por la labor realizada.
 (ii) Bonificación por productividad, representativo del veinte por ciento
 (20%) de una quincena.
-
 (iii) Bonificaciones por la ejecución de un equipo de trabajo.
 (iv) Actividades en las cuales el empleado sea informado de los éxitos
-
 obtenidos por la agencia y actividades de reconocimiento a empleados.
 (v) Adiestramientos en y fuera de Puerto Rico.
 (vi) Becas para estudios graduados y subgraduados.
 (vii) Facilidades de gimnasio, unidades de salud, cafeterías, cuido de niños.
 (viii) Beneficios de hospedaje, comida, uniformes a todo empleado que lo
-
 requiera por la naturaleza del servicio que realiza.
 (ix) Otorgar bonos por asistencia y puntualidad. Dicho bono será
-
 independiente y separado de cualquier pago correspondiente por exceso
 de licencia acumulada.
 (x) Bonificación a los empleados que se retiran del sistema.
 (xi) Días y horas concedidos sin cargo a licencia alguna.
+
 (2) Todo empleado tiene la posibilidad de desarrollarse profesionalmente, ya sea por su
 propia iniciativa o por gestión de la organización. Algunos métodos retributivos que
 promueven estas consideraciones son:
@@ -5816,6 +5868,7 @@ excelente de los empleados, podrá seleccionar y formar individuos que
 alcancen dicho nivel de rendimiento. Como resultado, cuando los
 empleados rinden a un óptimo nivel, el rendimiento global de la agencia
 se maximiza. Esta premisa implica que todo empleado que logre
+
 implementar los nuevos procesos de trabajo que desea la agencia y que
 logre ser conductor de cambios e innovaciones continuas, obtendrá una
 retribución por competencia.
@@ -5833,11 +5886,10 @@ siguientes beneficios marginales:
 (a) Días feriados — Se considerarán días feriados aquellos declarados como tales por el
 
 Gobernador de Puerto Rico o por ordenanza municipal.
-
 (b) Bono de Navidad — Los municipios cuya capacidad presupuestaria les permita el pago de un
+
 bono de Navidad por una cantidad mayor a la establecida por la Ley podrán aumentar la cuantía
 del mismo mediante la aprobación de una ordenanza.
-
 (c) Concesión de días como consecuencia de desastres o emergencias — Cualquier concesión de
 días a los empleados estatales otorgada por el Gobernador como consecuencia de un desastre
 o emergencia, aplicará automáticamente y en igualdad de condiciones, a saber, con o sin sueldo
@@ -5845,7 +5897,6 @@ y con o sin cargo a licencias, a los empleados municipales de aquellos municipio
 encuentran dentro de la zona geográfica comprendida por la declaración de desastre o
 emergencia.
 La concesión de días de trabajo otorgada bajo las disposiciones de este inciso no aplicaría a
-
 aquellos empleados municipales que laboran en los grupos de contingencia para casos de desastre
 o emergencia, ni aquellos empleados cuyas labores sean esenciales para el funcionamiento del
 gobierno municipal en esos casos. A esos fines, el Alcalde identificará, mediante reglamento,
@@ -5865,15 +5916,18 @@ La licencia de vacaciones se concede al empleado para proporcionarle un periodo 
 descanso anual. Como norma general, deberá ser disfrutada durante el año natural en que fue
 acumulada. Cada dependencia municipal viene obligada a formular un plan de vacaciones, por
 cada año natural, en coordinación con los supervisores y los empleados, que establezca el
+
 periodo dentro del cual cada empleado disfrutará de sus vacaciones, en la forma más
 compatible con las necesidades de servicio. Dicho plan deberá establecerse no más tarde del
 31 de diciembre de cada año para que entre en vigor el primero de enero de cada año siguiente.
 Será responsabilidad de cada municipio y de todos los empleados dar cumplimiento estricto al
 referido plan. Solo podrá hacerse excepción por necesidad clara e inaplazable del servicio,
 debidamente certificada.
+
 Cada organismo municipal deberá preparar y administrar un plan de vacaciones en la
 forma más compatible posible con las exigencias del servicio y que evite que los empleados
 acumulen licencia en exceso del máximo permisible al finalizar año natural.
+
 Todo empleado podrá acumular vacaciones hasta un máximo de sesenta (60) días
 laborables al finalizar cada año natural. Si por necesidad del servicio, evidenciada de forma
 escrita y a requerimiento de la autoridad nominadora, el empleado no puede disfrutar de la
@@ -5881,7 +5935,6 @@ licencia acumulada, la autoridad nominadora municipal le deberá conceder cualqu
 del límite de sesenta (60) días dentro de los primeros seis (6) meses del siguiente año natural.
 La autoridad nominadora deberá tomar las medidas necesarias para conceder el disfrute de
 vacaciones al empleado siempre que sea posible. El Alcalde adoptará, a través de la Oficina de
-
 Recursos Humanos del municipio, las normas que regirán cuando sea la necesidad de anticipar
 licencia de vacaciones a empleados.
 
@@ -5914,6 +5967,7 @@ La licencia por enfermedad se utilizará exclusivamente cuando el empleado se
 encuentre enfermo, incapacitado o expuesto a una enfermedad contagiosa que requiera su
 ausencia del trabajo para su protección o la de otras personas. La autoridad nominadora podrá
 exigirle al empleado un certificado médico, expedido por un médico autorizado a ejercer la
+
 medicina en Puerto Rico, donde se certifique que estaba incapacitado para el trabajo durante
 el período de ausencia. Este certificado especificará las razones médicas de la incapacidad y
 por cuánto tiempo estará incapacitado. El municipio aprobará reglamentación concerniente a
@@ -5945,10 +5999,10 @@ esenciales de su vida.
 procedimientos administrativos y/o judiciales ante todo Departamento, Agencia,
 Corporación o Instrumentalidad Pública del Gobierno de Puerto Rico en casos de
 peticiones de pensiones alimentarias, violencia doméstica, hostigamiento sexual en el
-empleo o discrimen por razón de género. El empleado presentará evidencia expedida por
-la autoridad competente acreditativa de tal comparecencia.
-
+empleo o discrimen por razón de género. El empleado presentará evidencia expedida
+por la autoridad competente acreditativa de tal comparecencia.
 La licencia por enfermedad se podrá acumular hasta un máximo de noventa (90) días
+
 laborables al finalizar cualquier año natural. El empleado podrá utilizar toda la licencia por
 enfermedad que tenga acumulada durante cualquier año natural. En casos en que el empleado
 no tenga suficiente licencia por enfermedad acumulada, la autoridad nominadora podrá
@@ -5967,9 +6021,10 @@ servicios médicos o de otra naturaleza para sí o sus familiares.
 A los fines de este Artículo, el término violencia doméstica será interpretado según se
 define el mismo en la Ley Núm. 54 de 15 de agosto de 1989, según enmendada, conocida como
 “Ley para la Prevención e Intervención con la Violencia Doméstica”.
-(d) Licencia por Maternidad —
 
+(d) Licencia por Maternidad —
 Toda empleada embarazada tendrá derecho a solicitar que se le conceda licencia con
+
 sueldo por maternidad. Esta licencia comprenderá un periodo de cuatro (4) semanas antes del
 alumbramiento, ocho (8) semanas después del parto, y cuatro (4) semanas adicionales para la
 atención y el cuido del menor.
@@ -5987,26 +6042,27 @@ del alumbramiento.
 de maternidad la empleada devengará la totalidad de su sueldo. Este pago se hará
 efectivo al momento en que la empleada comience a disfrutar su licencia por
 maternidad. Las empleadas que disfruten de licencia por maternidad acumularán
-
 licencia de vacaciones y licencia por enfermedad mientras dure la licencia de
 maternidad y se reinstalen al servicio público municipal al finalizar el disfrute de dicha
 licencia. En estos casos, el crédito de licencia se efectuará cuando la empleada haya
 cumplido un mes de servicio luego de que regrese al trabajo.
+
 (3) Parto prematuro — Toda empleada que comience a disfrutar del descanso prenatal
 conforme a lo dispuesto en este Código y el embarazo termine por razón de parto
 prematuro, podrá reclamar los mismos beneficios de que goza una empleada que tiene
 un alumbramiento normal.
-
 Cuando, a pesar del certificado médico requerido en este Artículo, se haya
 estimado erróneamente la fecha probable del parto y la mujer haya disfrutado de ocho
 (8) semanas de licencia sin haber dado a luz, se le extenderá la licencia a sueldo
 completo hasta que sobrevenga el parto, en cuyo caso el período adicional por el cual
 se prorrogue el descanso prenatal se pagará en la misma forma y términos establecidos
 para el pago de los sueldos, jornales o compensaciones corrientes.
+
 (4) Solicitud de licencia — Toda solicitud de licencia por maternidad deberá estar
 acompañada de un certificado médico expedido por un médico autorizado para ejercer
 su profesión en Puerto Rico, indicativo de la fecha aproximada en que, a juicio de dicho
 médico, la empleada deberá cesar de prestar servicios.
+
 (5) Complicaciones durante el embarazo — En aquellos casos en que la empleada sufra
 complicaciones durante el período de embarazo o como resultado de este, y exista una
 expectativa razonable de que la empleada habrá de reintegrarse a su trabajo, además de
@@ -6016,6 +6072,7 @@ reglamentación municipal vigente. Cuando la empleada no tenga suficiente licenc
 enfermedad acumulada, la autoridad nominadora podrá anticipar la misma por un lapso
 razonable, según lo justifiquen las circunstancias y los méritos del caso, hasta un
 máximo de dieciocho (18) días laborables. Asimismo, se le podrá conceder licencia sin
+
 sueldo. Sin embargo, en ningún caso el período total de ausencia de la empleada que
 disfrute de cualquiera de estas licencias o de todas ellas podrá exceder de un (1) año.
 (6) Terminación del embarazo por aborto — Cuando la empleada sufra un aborto podrá
@@ -6033,19 +6090,14 @@ Todo empleado tendrá derecho a solicitar que se le conceda licencia con sueldo 
 paternidad, siempre y cuando cumpla con los siguientes requisitos:
 (1) La licencia por paternidad comprenderá el período de quince (15) días laborables, a
 partir de la fecha de nacimiento del hijo o hija.
-
 (2) Al reclamar este derecho,
 (3) El empleado solicitará la licencia por paternidad, y a la mayor brevedad posible,
-
 someterá el certificado de nacimiento.
 (4) Durante el período de la licencia por paternidad, el empleado devengará la totalidad de
-
 su sueldo.
 (5) En el caso de un empleado con estatus transitorio, la licencia por paternidad no
-
 excederá del período de nombramiento.
 (6) La licencia por paternidad no se concederá a empleados que estén en disfrute de
-
 cualquier otro tipo de licencia, con o sin sueldo. Se exceptúa de esta disposición a los
 empleados a quienes se les haya autorizado licencia de vacaciones o licencia por
 enfermedad.
@@ -6065,13 +6117,15 @@ una certificación de la agencia encargada del proceso de adopción, en la cual 
 expresará la fecha de adopción. Al reclamar este derecho, el empleado certificará que
 no ha incurrido en violencia doméstica ni delito de naturaleza sexual ni maltrato de
 menores.
+
 (9) Las cláusulas (4) a la (6) de este inciso serán de igual aplicación en los casos en que el
 empleado solicite los beneficios de la licencia establecida en los incisos (7) y (8).
+
 (f) Licencia por Adopción —
 Todo empleado que adopte un menor de edad tendrá derecho a un descanso de cuatro
+
 (4) semanas, contados a partir del día de la adopción.
 (1) Sueldo completo y acumulación de otras licencias
-
 Durante el período de la licencia de maternidad por adopción la empleada
 devengará la totalidad de su sueldo. Este pago se hará efectivo al momento en que la
 empleada comience a disfrutar de su licencia. Las empleadas que disfruten de licencia
@@ -6081,16 +6135,15 @@ reinstalen al servicio público municipal al finalizar el disfrute de dicha lice
 estos casos, el crédito de licencia se efectuará, luego de transcurridos treinta (30) días
 desde su reinstalación.
 (2) Solicitud de licencia
-
 Toda solicitud de una licencia de maternidad por adopción deberá ser
 acompañada de una certificación de la agencia encargada del proceso de adopción, en
 la cual se expresará la fecha de la adopción.
 (3) Despido sin justa causa
-
 No se podrá despedir a la madre adoptante sin justa causa. Toda decisión que
 pueda afectar en alguna forma la permanencia en su empleo de una madre adoptante,
 deberá posponerse hasta tanto finalice el período de la licencia de maternidad por
 adopción.
+
 (g) Licencia Especial con Paga para la Lactancia —
 (1) Se concederá tiempo a las madres lactantes para que después de disfrutar su licencia de
 maternidad tengan oportunidad para lactar a sus criaturas durante una (1) hora dentro
@@ -6110,12 +6163,13 @@ garantice a la madre lactante privacidad, seguridad e higiene, sin que ello conl
 creación o construcción de estructuras físicas u organizacionales, supeditado a la
 disponibilidad de recursos de las entidades gubernamentales. Los municipios deberán
 establecer un reglamento sobre la operación de estos espacios para la lactancia.
+
 (h) Otras Licencias Especiales —
 Los empleados municipales disfrutarán de otras licencias, con o sin paga, tales como
+
 las siguientes:
 (1) Licencia sin paga para servir como empleado de confianza en alguna Agencia Pública;
 en la Rama Legislativa; en otro municipio de Puerto Rico.
-
 El empleado y la autoridad nominadora o el representante de la Rama
 Legislativa, del Departamento, Agencia, Oficina Gubernamental o municipio que
 requiera el servicio del empleado, deberán hacer la solicitud por escrito a la autoridad
@@ -6128,24 +6182,18 @@ a servicio activo por el Gobernador de Puerto Rico o el Presidente de Estados Un
 (4) Para fines judiciales, para actuar como testigo del Pueblo de Puerto Rico.
 (5) Para estudios o adiestramientos que mejoren la preparación y capacidad del servidor
 público en materias relacionadas con su empleo.
-
 (6) Para participar en actividades donde se ostente la representación del Gobierno de
 Puerto Rico.
-
 (7) Para prestar servicios voluntarios a los cuerpos de Manejo de Emergencia y demás
 organizaciones que presten servicios de emergencia en casos de desastre.
-
 (8) Para actividades deportivas con la previa autorización del Alcalde o su representante
 autorizado.
-
 (9) La licencia sin paga no se concederá en caso que el empleado se propone utilizar la
 misma para gestiones de empleo.
-
 (10) En el caso que cese la causa por la cual se concedió la licencia, el empleado deberá
 reintegrarse inmediatamente a su empleo o notificar a la autoridad nominadora del
 municipio sobre las razones por las que no está disponible para regresar al municipio,
 o su decisión de no reintegrarse al empleo que ocupaba en el municipio.
-
 (11) A empleados de carrera con estatus regular para proteger el estatus o los derechos a
 que pueden ser acreedores en casos de:
 (i) Una reclamación de incapacidad y el empleado hubiere agotado su licencia por
@@ -6155,11 +6203,9 @@ Corporación del Fondo del Seguro del Estado o pendiente de cualquier
 determinación final respecto a su accidente, y este hubiere agotado su licencia
 por enfermedad y licencia de vacaciones, siempre que se encuentre dentro del
 periodo de doce (12) meses desde la ocurrencia del accidente del trabajo.
-
 (12) Las licencias que se establecen en el inciso (h), sub-incisos 4 al 11 se concederán con
 o sin paga, según se disponga por reglamento de conformidad con cualquier legislación
 que aplique.
-
 (13) El municipio podrá establecer mediante reglamento cualquier otra licencia especial
 como beneficio marginal para el empleado.
 
@@ -6182,10 +6228,9 @@ cualquier agencia o dependencia del Gobierno de Puerto Rico, incluyendo los de l
 Legislativa y la Rama Judicial u otro municipio, aceptará y acreditará el número de días por
 vacaciones y por enfermedad acumulado por dicho funcionario o empleado hasta un máximo
 de sesenta (60) días de licencia por vacaciones y noventa (90) días por enfermedad.
-
 (j) Cesión de Licencias por Vacaciones y de Enfermedad —
-Uno (1) o más funcionarios o empleados municipales o de cualquier otra rama del
 
+Uno (1) o más funcionarios o empleados municipales o de cualquier otra rama del
 Gobierno de Puerto Rico o corporación pública pueden ceder, como cuestión de excepción, a
 otro funcionario, empleado municipal o a cualquier otro funcionario o empleado
 gubernamental que trabaje en cualquiera de las tres (3) ramas del Gobierno de Puerto Rico o
@@ -6218,8 +6263,8 @@ cesionario los días de licencia transferidos una vez constate la corrección de
 conforme se dispone en este Artículo y de acuerdo a los reglamentos de personal
 aplicables. Las licencias por vacaciones cedidas se acreditarán a razón del salario del
 funcionario o empleado cesionario.
-Ningún funcionario o empleado podrá transferir a uno o más funcionarios o empleados
 
+Ningún funcionario o empleado podrá transferir a uno o más funcionarios o empleados
 un número mayor de cinco (5) días acumulados por licencia por vacaciones y cinco (5) días
 acumulados por licencia por enfermedad para un total de diez (10) días durante un (1) mes y
 el número de días a cederse de forma acumulativa no podrá ser mayor de veinte (20) días al
@@ -6274,6 +6319,7 @@ Al renunciar a su puesto, o a la separación definitiva del servicio público po
 
 causa, todo funcionario o empleado municipal tendrá derecho a percibir, y se le pagará en un
 término no mayor de treinta (30) días, una suma global de dinero por la licencia de vacaciones
+
 que tuviere acumulada a la fecha de su separación del servicio, hasta un máximo de sesenta
 (60) días laborables, o cualquier balance en exceso no disfrutado por necesidad del servicio y
 que no haya sido pagado por el municipio y cualquier otro beneficio que disponga este Código.
@@ -6292,13 +6338,11 @@ Se dispone, además, que los empleados municipales podrán ejercer la opción de
 dicho pago global autorizado, o parte del mismo, sea transferido al Departamento de Hacienda,
 a fin de que se acredite como pago completo o parcial de cualquier deuda por concepto de
 contribuciones sobre ingreso que tuviesen al momento de ejercer la opción de la transferencia.
-
 Del mismo modo, se dispone que los empleados municipales podrán ejercer la opción
 voluntaria de que el pago global autorizado en este Código, o parte del mismo, se le acredite
 como pago por tiempo no cotizado, préstamos pendientes o cualquier deuda que le impida a
 dicho empleado(a) retirarse y recibir algún tipo de pensión a la que tuviere derecho al momento
 de autorizar dicha transferencia.
-
 Una vez el empleado o funcionario haya determinado ejercer la opción que aquí se
 provee, todo organismo municipal tendrá que pagar lo correspondiente antes que cualquier
 liquidación y descontar la cantidad a liquidar al empleado aquellas cantidades que se hayan
@@ -6342,17 +6386,14 @@ Gobierno de Puerto Rico a un municipio, la agencia o municipio del cual se trasl
 transferir el expediente de este al municipio al cual pase a prestar servicios.
 (b) Los expedientes individuales de los empleados tendrán carácter confidencial. Todo empleado
 tendrá derecho a examinar su expediente particular.
-
 (c) Todo lo relativo a la conservación y disposición de los expedientes de los empleados que se
 separan del servicio se establecerá mediante reglamento.
-
 (d) Cuando de una investigación administrativa resultare que no procede la imposición de una
 medida correctiva o acción disciplinaria, no se podrá incluir ninguna referencia relacionada
 con esa investigación en el expediente de personal del empleado. Tampoco se incluirá ninguna
 referencia sobre esa investigación cuando la Comisión Apelativa del Servicio Público o un
 Tribunal con jurisdicción determine que no procede la imposición de una medida correctiva o
 disciplinaria.
-
 (e) En los casos que el empleado haya sido destituido o suspendido de empleo y sueldo, cuando
 la Comisión Apelativa del Servicio Público o un Tribunal con jurisdicción ordene la restitución
 al puesto o a un puesto similar al que ocupaba y se complete el proceso de retribución, el pago
@@ -6360,16 +6401,15 @@ parcial o total de salarios y se concedan los beneficios marginales dejados de p
 desde la fecha de la efectividad de la destitución o de la suspensión de empleo y sueldo, se
 eliminará del expediente de recursos humanos del empleado toda referencia a la destitución o
 a la suspensión de empleo y sueldo de la que fue objeto. En los casos de destitución, también
-se notificará al Departamento del Trabajo y Recursos Humanos del Gobierno de Puerto Rico
-para que allí se elimine cualquier referencia a la destitución.
+se notificará a la Oficina de Administración y Transformación de los Recursos Humanos del
+Gobierno de Puerto Rico para que allí se elimine cualquier referencia a la destitución.
 En tales casos, y solo de ser necesario hacer referencia al concepto por el cual se efectuó el
-
 pago, únicamente podrá utilizarse para dicha referencia el presente Artículo. Entendiéndose, que
 en ningún caso se podrá ofrecer referencia directa al número del caso de la Resolución de la
 Comisión Apelativa del Servicio Público o del Tribunal correspondiente, mediante el cual se dejó
 sin efecto la destitución o suspensión del empleado.
 
-[Enmiendas: Ley 170-2020]
+[Enmiendas: Ley 170-2020; Ley 40-2025]
 
 Artículo 2.061 — Sistema de Ahorros y Retiro (21 L.P.R.A. § 7250)
 
@@ -6403,12 +6443,12 @@ y asesoramiento conforme en este Artículo.
 Toda persona que se someta al procedimiento de reclutamiento para ingresar al Gobierno
 Municipal y resulte inelegible por haber incurrido en las causas de inelegibilidad establecidas por
 ley y todo empleado de carrera, transitorio o irregular que haya sido destituido por cualquier
-Gobierno Municipal, podrá solicitar su habilitación al Secretario del Departamento del Trabajo y
-Recursos Humanos, siempre y cuando no posea un Certificado de Rehabilitación y Capacitación,
-para Trabajar, según se establece en la Ley 8-2017, según enmendada, conocida como “Ley para
-la Administración y Transformación de los Recursos Humanos en el Gobierno de Puerto Rico”.
+Gobierno Municipal, podrá solicitar su habilitación al Director de la Oficina de Administración y
+Transformación de los Recursos Humanos (OATRH), según se establece en la Ley 8-2017, según
+enmendada, conocida como “Ley para la Administración y Transformación de los Recursos
+Humanos en el Gobierno de Puerto Rico”.
 
-[Enmiendas: Ley 170-2020; Ley 22-2025]
+[Enmiendas: Ley 170-2020; Ley 22-2025; Ley 40-2025]
 
 Artículo 2.063 — Estado Legal de los Empleados a la Vigencia de este Código (21 L.P.R.A. §
 7252)
@@ -6417,6 +6457,7 @@ Los empleados que a la fecha de vigencia de este Código estén ocupando puestos
 de carrera en el municipio para los cuales hayan sido reclutados y seleccionados, conforme a los
 procedimientos establecidos en este Código, y reúnan los requisitos mínimos que se establecen
 para la clase de puesto que ocupan, mantendrán su estatus regular de carrera. Los empleados
+
 también deberán haber cumplido con las condiciones generales de ingresos al servicio público para
 mantener dicho estatus.
 
@@ -6552,6 +6593,7 @@ mediante ordenanza y de acuerdo a los recursos fiscales y operacionales disponib
 de funcionarios o empleados municipales de otras divisiones o unidades administrativas en los
 programas permanentes para la detección de sustancias controladas establecidos. El Alcalde
 reglamentará la adopción de estos programas en consulta con la oficina de recursos humanos del
+
 municipio, la Administración de Servicios de Salud Mental y Contra la Adicción y el Instituto de
 Ciencias Forenses. Todo reglamento deberá ser aprobado previamente por la oficina de
 asesoramiento legal municipal, que será responsable de evaluar su legalidad a tenor con las
@@ -6597,6 +6639,7 @@ o empleado que puede haber sido inducida por el uso de sustancias controladas y 
 alcohol, a los fines de configurar la sospecha razonable individualizada. Disponiéndose, que si
 los supervisores no reciben la educación y el adiestramiento aquí requeridos, sus sospechas de
 presunción se presumirán controvertiblemente irrazonables.
+
 (e) Las normas de conducta sobre el uso de sustancias controladas y alcohol, incluyendo la
 descripción de las circunstancias bajo las cuales el municipio le podrá requerir a un funcionario
 o empleado que se someta a las pruebas de drogas o alcohol. Además, deberá mencionar las
@@ -6606,11 +6649,12 @@ a imponerse a aquel funcionario o empleado que se niegue a que le administren la
 detección o a someterse al plan de orientación, tratamiento y rehabilitación, luego de arrojar
 positivo al uso de drogas o alcohol, o que continúe usando ilegalmente sustancias controladas,
 cuando este Capítulo lo disponga.
+
 (f) La descripción detallada del procedimiento a seguir para la administración de las pruebas de
 detección de sustancias controladas y uso de alcohol, incluyendo lo relativo a la
-
 confidencialidad de los resultados. El municipio deberá garantizar al máximo la protección del
 derecho a la intimidad e integridad personal del funcionario o empleado afectado.
+
 (g) Una lista de las sustancias controladas que se busca detectar con las pruebas a realizarse.
 
 Artículo 2.072 — Administración de Pruebas para la Detección de Sustancias Controladas y
@@ -6644,6 +6688,7 @@ estarán regidos bajo las normas de confidencialidad contenidas en este Capítul
 funcionario designado por el Alcalde para ordenar la administración de pruebas, en consulta
 con el funcionario enlace, entienda que procede administrar la prueba para la detección de
 sustancias controladas y uso de alcohol, así lo ordenará. Los récords de los funcionarios o
+
 empleados que no hayan sido sometidos a pruebas para la detección de sustancias controladas
 y uso de alcohol dentro de los seis (6) meses de haber anotado el primer incidente serán
 destruidos.
@@ -6689,6 +6734,7 @@ y uso de alcohol deberá observar los siguientes requisitos:
 
 propósitos. Los servicios de administración de pruebas para la detección de sustancias
 controladas y uso de alcohol a empleados o funcionarios municipales, realizados al amparo de
+
 las disposiciones de este Capítulo, provistos por cualquier entidad se harán libre de costo o al
 costo menor posible para los municipios. A esos fines, se autoriza a cualquier entidad pública
 o privada que se dedique a la prestación de dichos servicios a negociar con los municipios el
@@ -6697,7 +6743,6 @@ leyes estatales y federales relacionadas con estos propósitos. Disponiéndose q
 aceptarán pruebas conocidas como rapid tests.
 (b) Las muestras no podrán ser sometidas a ningún tipo de pruebas que no sean las necesarias para
 detectar sustancias controladas y uso de alcohol, según definidas en este Capítulo.
-
 (c) La prueba se administrará de acuerdo con los procedimientos analíticos y de cadena de custodia
 de la muestra científicamente aceptables, de modo que se proteja al máximo la intimidad del
 funcionario o empleado afectado. Una persona tomará la muestra que el funcionario o
@@ -6714,7 +6759,6 @@ le advertirá, además, que tendrá derecho a obtener copia de los resultados de
 detección de sustancias controladas; a impugnar la determinación de sospecha razonable que
 dio lugar a las pruebas; a impugnar resultados positivos corroborados en una vista y a presentar
 prueba demostrativa de que no ha utilizado ilegalmente sustancias controladas.
-
 (d) Todo resultado deberá ser certificado por la entidad que haya analizado la muestra, antes de
 ser reportado a la agencia. Cuando se trate de un resultado positivo, la muestra deberá ser
 sometida a un segundo análisis de corroboración y un Médico Revisor Oficial cualificado
@@ -6723,7 +6767,6 @@ certificará el resultado de acuerdo a sus observaciones y análisis. El emplead
 no podrá ser un empleado o agente, o tener interés financiero alguno con el laboratorio para el
 cual M.R.O. revisa y evalúa sus resultados. No debe derivar ningún beneficio financiero del
 laboratorio que pueda constituir un conflicto de intereses.
-
 (e) Se considerará como tiempo trabajado el que fuere necesario para que el funcionario o
 empleado sea sometido a las pruebas de detección de sustancias controladas y uso de alcohol.
 
@@ -6735,17 +6778,15 @@ controladas o uso de alcohol arroje un resultado positivo corroborado, que parti
 de orientación, tratamiento y rehabilitación, referido por el funcionario enlace. El funcionario
 o empleado podrá optar por someterse a dicho tratamiento y rehabilitación en cualquier
 institución pública o privada certificada para ello. En el caso de optar por esta última, el
+
 funcionario o empleado será responsable por el costo del tratamiento y rehabilitación, a menos
 que este pueda ser sufragado bajo los términos de su póliza de seguro de salud.
-
 (b) Se podrá someter periódicamente a dicho funcionario o empleado a pruebas adicionales como
 parte del plan de tratamiento y rehabilitación.
-
 (c) La negativa a participar en el plan de rehabilitación o a someterse a las pruebas que como parte
 del tratamiento se le requieran, así como la presencia de sustancias controladas o alcohol en el
 resultado de las pruebas adicionales a las que sea sometido, se considerará causa para la toma
 de medidas correctivas o acciones disciplinarias contra el funcionario o empleado, más allá de
-
 la mera amonestación verbal o la reprimenda escrita, conforme a la legislación y
 reglamentación aplicable, y de conformidad con lo dispuesto en este Capítulo.
 (d) El municipio asegurará a todo funcionario o empleado que seguirá trabajando, mientras este
@@ -6782,25 +6823,30 @@ de este Código.
 
 (b) No se podrá despedir o destituir a un funcionario o empleado del puesto o cargo que ocupa por
 arrojar un resultado positivo corroborado en la prueba inicial para la detección de sustancias
+
 controladas y uso de alcohol. No obstante, a modo de excepción, se podrá despedir o destituir
 al funcionario o empleado:
+
 (1) Cuando por la propia naturaleza del empleo, la condición detectada resulte
 irremediablemente incompatible con el desempeño efectivo de las funciones y deberes
 del puesto o cargo. Se declara irremediablemente incompatible con el uso de sustancias
 controladas y uso de alcohol, todo puesto o cargo sensitivo o en el Cuerpo de la Policía
 Municipal.
+
 (2) Cuando el funcionario sea el designado por el Alcalde para ordenar la administración
 de pruebas o sea el funcionario enlace; disponiéndose, que en tal caso, se podrá optar
-
 por la suspensión sin sueldo o cualquier otra sanción o medida correctiva que se
 disponga mediante reglamento.
+
 (3) Cuando el funcionario o empleado se niega a participar en el plan de rehabilitación
 adoptado por la agencia cuando así se le requiera; disponiéndose, que en tal caso se
 podrá optar por la suspensión sin sueldo o cualquier otra sanción o medida correctiva
 que se disponga mediante reglamento.
+
 (4) Cuando se trate de un funcionario o empleado reincidente; disponiéndose, que en tal
 caso se podrá optar por la suspensión sin sueldo o cualquier otra sanción o medida
 correctiva que se disponga mediante reglamento.
+
 (c) En todos los casos en donde se disponga tomar medidas correctivas, acciones disciplinarias,
 suspensiones, destituciones o despidos, se deberá cumplir con las garantías procesales mínimas
 de notificación y vista, en donde el funcionario o empleado tenga la oportunidad de ser oído,
@@ -6872,6 +6918,7 @@ penas a discreción del Tribunal.
 De mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada hasta un
 máximo de dos (2) años o hasta cinco mil (5,000) dólares o ambas penas a discreción del Tribunal.
 De mediar circunstancias atenuantes, podrá ser reducida hasta un mínimo de seis (6) meses y un
+
 día o hasta mil (1,000) dólares o ambas penas a discreción del Tribunal. Toda persona así convicta
 quedará inhabilitada para desempeñar cualquier cargo o empleo municipal o estatal, sujeto a lo
 dispuesto en la Ley para la Administración y Transformación de los Recursos Humanos en el
@@ -6915,6 +6962,7 @@ cuyos precios cotizados sean mayores que aquellos que normalmente se cotizan en 
 mercado en el momento de la adquisición o compra de los mismos, o cuando exista un
 producto sustituto más barato e igualmente adecuado que pueda servir para el mismo
 fin con igual resultado o efectividad.
+
 (3) Gastos innecesarios — Significará todo desembolso por materiales o servicios que no
 son indispensables o necesarios para que el municipio pueda desempeñar las funciones
 que por ley se le han encomendado.
@@ -6963,10 +7011,10 @@ llevar a cabo acuerdos para el pago de deudas con el municipio mediante la prest
 como mecanismo para el pago de dichas deudas. En los casos que sea necesario, se deberá proceder
 por la vía judicial, y cuando el municipio no cuente con los fondos suficientes para contratar los
 servicios profesionales legales requeridos, referirá los casos al Secretario de Justicia. El Alcalde
+
 deberá recurrir a la Comisión para Resolver Controversias sobre Pagos y Deudas entre Agencias
 Gubernamentales, para gestionar el cobro de deudas contra otras agencias gubernamentales,
 corporaciones públicas o gobiernos municipales, a tenor con lo dispuesto en la Ley Núm. 80 de 3
-
 de junio de 1980, según enmendada, conocida como “Ley para Crear la Comisión para Resolver
 Controversias sobre Pagos y Deudas entre Agencias Gubernamentales”.
 
@@ -7013,7 +7061,6 @@ El Alcalde, los funcionarios y empleados en quien este delegue, y cualquier repr
 autorizado del mismo o del municipio, serán responsables de la legalidad, exactitud, propiedad,
 necesidad y corrección de los documentos y todos los gastos que se autoricen para el pago de
 cualquier concepto. Además, estarán sujetos a las disposiciones de la Ley 146-2012, según
-
 enmendada, conocida como “Código Penal de Puerto Rico”, en todo asunto relacionado con el
 descargue de su función pública, administrativa y fiscal. Asimismo, deberán producir y someter
 todos los informes que requieran las leyes, ordenanzas, resoluciones, reglamentos, procedimientos
@@ -7054,12 +7101,12 @@ Código.
 (b) Atenciones sin año determinado — Las asignaciones y los fondos autorizados para
 obligaciones que no tengan año fiscal determinado, serán aplicadas exclusivamente al pago de
 gastos por concepto de artículos, materiales y servicios necesarios para cumplir el propósito
+
 para el cual fueron establecidos, siempre que constituyan obligaciones legítimamente
 contraídas y debidamente registradas en los libros municipales. No se podrá gastar u obligar
 cantidad alguna que no esté relacionada para dicho propósito o que exceda de la cantidad
 autorizada, incluyendo las cantidades traspasadas con abono a dichas asignaciones o fondos.
 Tampoco se podrá comprometer al municipio en ningún contrato o negociación para el futuro
-
 pago de cantidades que excedan dichas asignaciones o fondos, a menos que esté expresamente
 autorizado por ley.
 
@@ -7104,12 +7151,12 @@ aprobado para el año fiscal. A tal fin, el funcionario a cargo de las finanzas 
 o certificar orden alguna que exceda del límite establecido en este Artículo.
 
 Esta limitación no se aplicará a lo siguiente:
+
 (a) intereses, amortizaciones y retiro de la deuda pública municipal;
 (b) otros gastos y obligaciones estatutarias;
 (c) el pago de las sentencias de los tribunales de justicia;
 (d) la cantidad que fuere necesaria para cubrir cualquier déficit del año fiscal anterior;
 (e) los gastos a que esté legalmente obligado el municipio por contratos ya celebrados;
-
 (f) mejoras permanentes;
 (g) la compra y reparación de equipo;
 (h) la celebración de las fiestas patronales o días festivos, cuando se haya provisto una
@@ -7150,13 +7197,13 @@ La Comisión Estatal de Elecciones establecerá por reglamento el procedimiento 
 para la custodia de dicha información.
 Asimismo, devolverá dicha información a la Legislatura Municipal dentro de los dos (2) días
 siguientes a la fecha de toma de posesión del Alcalde electo.
+
 Cuando la Comisión Estatal de Elecciones emita una certificación preliminar en la que se
 determine que un Alcalde incumbente ha sido reelecto quedarán sin efecto las disposiciones de
 este Artículo a partir de la fecha en que se emita la certificación preliminar. No obstante, si la
 certificación preliminar arroja una diferencia entre dos (2) candidatos al puesto de Alcalde de cien
 (100) votos o menos, o de la mitad del uno por ciento (1%) de los votos totales depositados en la
 urna, dando la posibilidad a que se emita una solicitud de recuento, o esté pendiente de alguna
-
 impugnación de la Elección del incumbente, será necesario esperar a que la Comisión Estatal de
 Elecciones emita una certificación oficial de Elección para poder dejar sin efecto las disposiciones
 de este Artículo (o a la fecha de la toma de posesión del funcionario electo, lo que ocurra primero).
@@ -7197,16 +7244,14 @@ preparación y justificación de las necesidades presupuestarias de los municipi
 (d) Los procedimientos para incurrir en gastos y pagarlos, para recibir y depositar fondos públicos
 municipales y para controlar y contabilizar la propiedad pública municipal, tendrán controles
 adecuados y suficientes para impedir y dificultar que se cometan irregularidades. Asimismo
+
 que, de estas cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen,
 además, la claridad y pureza en los procedimientos fiscales.
-
 (e) El Alcalde y los demás funcionarios municipales utilizarán parámetros uniformes para el
 diseño de la organización fiscal de su respectivo municipio, del sistema de contabilidad y los
 procedimientos de pagos, ingresos y de propiedad.
-
 (f) Cada municipio será responsable de desarrollar, adquirir o contratar su propio sistema de
 contabilidad computarizado y sus procedimientos fiscales, siempre y cuando cumplan con las
-
 pautas y normas de la política pública sobre el control y la contabilidad gubernamental
 establecida por la Ley Núm. 230 de 23 de julio de 1974, según enmendada, conocida como
 “Ley de Contabilidad del Gobierno de Puerto Rico”. Así también cumplirán con el esquema
@@ -7255,8 +7300,8 @@ de fianzas, garantías y contratos de seguros.
 (4) La asunción del riesgo por el Estado cuando ninguna de las opciones mencionadas sea
 
 viable.
-
 (b) Al disponer la forma en que se habrán de utilizar los mencionados mecanismos de tratamiento
+
 de riesgos, el Secretario de Hacienda tendrá en cuenta que la técnica del seguro opera con más
 eficiencia en la medida en que esta se aplique a riesgos de distinta incidencia y severidad, y en
 que el número de objetos asegurados sea mayor. Asimismo, proveerá, siempre que sea posible,
@@ -7264,21 +7309,24 @@ que los referidos mecanismos se apliquen en forma global a todos los municipios.
 el Secretario de Hacienda podrá autorizar el uso de mecanismos de seguros que se apliquen a
 determinados municipios o grupos de estos, si determina que esta opción es la más eficiente y
 económica en el caso particular de dicho municipio o grupo de municipios.
-
 (c) Los mecanismos para tratar riesgo que disponga el Secretario de Hacienda deberán proveer,
 según este lo determine, protección a los municipios contra todo riesgo puro. Se entenderá por
 riesgos puros aquellos que puedan causar al municipio una pérdida financiera, pero no una
 ganancia, incluyendo:
+
 (1) Pérdidas por daños físicos a la propiedad — A manera de excepción, el municipio podrá
 determinar, a su discreción, proveer o no protección parcial o total de riesgos a aquellas
 facilidades municipales en las cuales de ordinario no se brindan servicios públicos
 directos a la ciudadanía.
+
 (2) Pérdidas económicas indirectas o gastos extraordinarios resultantes de dichos daños,
 de conformidad con la excepción establecida en el inciso anterior.
+
 (3) Pérdidas por todo tipo de reclamación por daños y perjuicios, incluyendo, sin que se
 entienda como una limitación, responsabilidad profesional y responsabilidad
 contractual, si la hubiera, por una cantidad mínima igual a los límites estatutarios
 dispuestos en este Código.
+
 (4) Pérdidas de activos de los municipios, incluyendo dinero, valores, bonos, títulos o
 certificados de deuda u obligación o cualquier tipo de instrumento financiero o
 propiedad pública perteneciente a estos, causada por fraude, improbidad, hurto, robo,
@@ -7294,15 +7342,17 @@ de sus activos contra pérdidas resultantes de los riesgos puros. En el desempe�
 responsabilidad, el Secretario estará facultado, entre otras cosas, para decidir el mecanismo
 que se utilizará para tratar los riesgos a cubrir, los límites de la cobertura, los términos
 contractuales que aplicarán a la misma y la aportación, cuota o prima que habrá de pagar el
+
 municipio por la cobertura que habrá de recibir y los procedimientos a seguir en el trámite,
 ajuste y negociación de reclamaciones.
+
 Además, el Secretario podrá requerir a los municipios que, en sus transacciones con
 terceras personas, exijan a éstas por contrato que protejan al municipio contra pérdidas
 financieras resultantes de dichas transacciones o que los releven totalmente de responsabilidad
 legal relacionada con dichas transacciones.
+
 A los efectos de esta protección, el Secretario de Hacienda podrá requerir a los
 municipios que exijan a dichas personas las fianzas, garantías y seguros que estime pertinentes.
-
 (e) El Secretario de Hacienda, en consulta con la Oficina de Gerencia Municipal, dispondrá por
 reglamento los criterios, requisitos y procedimientos que aplicarán en todo lo relacionado con
 el tratamiento de los riesgos que pueden causar pérdidas financieras a los municipios. Esto
@@ -7311,10 +7361,12 @@ límites de la cobertura, los funcionarios, empleados y personas que deberán es
 contra los tipos de pérdidas mencionados en el apartado 4 del inciso (c) de este Artículo y los
 criterios que dichas personas deberán satisfacer para obtener tal cobertura, el ajuste de
 reclamaciones y el otorgamiento al municipio de créditos por buena experiencia.
+
 Estará facultado para requerir a los municipios que impongan a las corporaciones
 especiales para el desarrollo de los municipios la obligación de proteger sus activos contra
 pérdidas financieras resultantes de los riesgos mencionados en el apartado 4 del inciso (c) de
 este Artículo y de relevar al municipio de pérdidas resultantes de sus operaciones.
+
 Respecto a los tipos de pérdidas mencionados en el apartado 4 del inciso (c) de este
 Artículo, el reglamento y el contrato estableciendo el acuerdo entre el municipio y el
 mecanismo que se utilice para suscribir el riesgo deberá disponer que el Alcalde o su
@@ -7322,11 +7374,11 @@ representante autorizado someterá, no más tarde del 10 de mayo de cada año, u
 las posiciones cuyos incumbentes deben estar cubiertos contra los tipos de pérdidas
 mencionados en dicho inciso y que los nuevos incumbentes de dichas posiciones quedarán
 cubiertos automáticamente al ocupar las mismas posiciones.
+
 Respecto a los tipos de pérdidas mencionados en los apartados 1, 2 y 3 del inciso (c)
 de este Artículo, el reglamento establecerá la información que los municipios deberán someter
 y los procedimientos y trámites que deberán seguir para que el Secretario de Hacienda pueda
 cumplir con las responsabilidades y obligaciones que le impone este Artículo.
-
 (f) El importe de las cuotas, aportaciones o primas que corresponda a cada municipio por concepto
 del costo de la protección contra pérdidas financieras que establece este Artículo se pagarán
 de los fondos municipales. El Secretario de Hacienda anticipará, del Fondo General del
@@ -7336,16 +7388,15 @@ cada municipio, de las retenciones de la contribución sobre la propiedad que se
 le remitan al Secretario de Hacienda, de conformidad con el contrato de fideicomiso suscrito
 entre el Centro de Recaudación de Ingresos Municipales y la Autoridad de Asesoría Financiera
 y Agencia Fiscal de Puerto Rico (AAFAF).
-
 (g) Los municipios tendrán la obligación de proteger sus activos y recursos contra pérdidas
 financieras resultantes de riesgos relacionados con transacciones efectuadas en el curso normal
 de sus operaciones, tales como inversiones en corporaciones especiales e instrumentos
 financieros, garantías o préstamos a terceros, insolvencia de acreedores, fluctuaciones
+
 económicas, cambios en tasas de interés, entre otros, los cuales no están comprendidos dentro
 del alcance del término riesgo que establece el inciso (c) de este Artículo, ni se pueden tratar
 adecuadamente por los mecanismos mencionados en el inciso (b) de este Artículo.
 La facultad del Secretario de Hacienda quedará sujeta a la discreción del municipio, conforme
-
 a lo establecido en el inciso (u) del Artículo 1.010 de este Código.
 
 Capítulo IX — Presupuesto
@@ -7394,7 +7445,6 @@ necesaria cualquier otra acción para que dicho presupuesto cumpla con las dispo
 Código, la Oficina de Gerencia Municipal la notificará por escrito al Alcalde y a la Legislatura
 Municipal no más tarde del 25 de agosto de cada año. No más tarde de diez (10) días a partir de la
 fecha de haber recibido la notificación de la Oficina de Gerencia Municipal, estos remitirán su
-
 contestación y las acciones que se tomarán al respecto. Remitiendo, no más tarde de los diez (10)
 días siguientes de vencido el término anterior, copia de los documentos que evidencien las acciones
 tomadas, incluyendo, copia del documento de presupuesto contendiendo las mismas. De igual
@@ -7438,13 +7488,13 @@ ingresos certificados en los informes auditados o single audit hechos en cumplim
 con las disposiciones de los Artículos 2.105 y 2.107 de este Código, en las partidas
 provenientes de ingresos de patentes (Volume of Business Taxes or Municipal License
 Taxes) e Impuesto de Ventas y Uso (Sales and Use Tax or Municipal Sales and Use
+
 Tax) y licencias y permisos misceláneos (Licenses and Permits). En estas partidas no
 se podrá utilizar el mecanismo de estimado de ingresos para fundamentar el
 presupuesto operacional del municipio, salvo que el Alcalde presente y acredite, de
 manera fehaciente, documentos e información suplementaria al proyecto de
 presupuesto, que sustente los estimados para las cuentas de ingresos antes
 mencionadas. Esta disposición no será de aplicación a los cálculos y estimados de
-
 aquellas partidas que se incluyen como ingresos en el presupuesto del municipio y que
 no han sido expresamente enumeradas en este Artículo.
 (6) En los casos en que el municipio refleje un superávit en el presupuesto actual, los
@@ -7494,7 +7544,6 @@ Artículo 2.100 — Estimados Presupuestarios y Asignaciones Mandatorias (21 L.P
 
 A los efectos de estimar los recursos para confeccionar y balancear el presupuesto, el Alcalde
 utilizará los cálculos y estimados que le sometan el Director Ejecutivo del CRIM, el Secretario de
-
 Hacienda y las corporaciones públicas que por disposición de ley están obligadas a efectuar
 aportaciones y/o compensaciones a los gobiernos municipales, en o antes del 1 de abril de cada
 año. De igual forma, el Alcalde utilizará, para aquellos ingresos que forman parte de los poderes
@@ -7537,12 +7586,12 @@ gastos del municipio aprobado por la Legislatura Municipal, deberá impartirle s
 devolverlo dentro del mismo término, sin firmar, a la Legislatura Municipal haciendo constar
 sus objeciones y recomendaciones. Cuando el Alcalde no firme ni devuelva dicho proyecto de
 resolución dentro del término antes dispuesto se entenderá que el mismo ha sido firmado y
+
 aprobado por este y la resolución del presupuesto general del municipio será efectiva para
 todos los fines a la fecha de expiración de dicho término.
 (b) Aprobación sobre objeciones del Alcalde — Cuando el Alcalde devuelva a la Legislatura
 Municipal el proyecto de resolución del presupuesto general de ingresos y gastos con sus
 objeciones y recomendaciones, el Presidente de esta, dentro de los cinco (5) días siguientes al
-
 recibo del mismo, convocará a una sesión extraordinaria, que no podrá durar más de tres (3)
 días consecutivos, para considerar únicamente las recomendaciones u objeciones del Alcalde.
 
@@ -7586,6 +7635,7 @@ Artículo 2.102 — Normas Cuando no se Aprueba el Presupuesto (21 L.P.R.A. § 7
 Cuando la Legislatura Municipal no se reúna para considerar y aprobar en la fecha
 
 establecida en este Código para considerar y aprobar el proyecto de resolución del presupuesto
+
 general de ingresos y gastos del municipio que presente el Alcalde, el presupuesto presentado
 por el Alcalde regirá para el año fiscal siguiente.
 (b) Legislatura Municipal no aprueba el presupuesto dentro del término prescrito por ley —
@@ -7593,10 +7643,9 @@ por el Alcalde regirá para el año fiscal siguiente.
 Cuando la Legislatura Municipal, habiéndose reunido para evaluar y aprobar el
 presupuesto general de ingresos y gastos, no lo considere en o antes de la fecha requerida en
 este Código, regirá el presupuesto presentado por el Alcalde para el año fiscal siguiente.
-
 (c) Legislatura Municipal no aprueba el presupuesto por falta de votos requeridos —
-Cuando el presupuesto presentado por el Alcalde no obtiene una votación equivalente
 
+Cuando el presupuesto presentado por el Alcalde no obtiene una votación equivalente
 a la mayoría del número total de miembros activos de la Legislatura Municipal, regirá el del
 año fiscal anterior.
 (d) Proyecto de presupuesto de iniciativa de la Legislatura Municipal — Cuando el Alcalde no
@@ -7636,6 +7685,7 @@ necesarias, no más tarde del 25 de agosto del año fiscal correspondiente.
 La resolución del presupuesto general de ingresos y gastos del municipio, incluyendo los
 documentos suplementarios que hayan servido de base para la determinación de las asignaciones
 y de los estimados de ingresos a percibirse durante el año económico correspondiente, constituirán
+
 un documento público, sujeto a la inspección por cualquier persona interesada. El presupuesto
 deberá estar accesible a cualquier persona en la Secretaría de la Legislatura Municipal.
 
@@ -7681,11 +7731,11 @@ crédito entre cuentas de dicho presupuesto general de gastos mediante una resol
 (a) Antes de recomendarse o llevarse a los libros alguna transferencia de crédito entre las cuentas
 de cualquier presupuesto, sea este ordinario, de subsidio, de empréstito o de cualesquiera otros
 fondos especiales, deberá tenerse certeza de que el crédito a transferirse está disponible. A tales
+
 efectos, se deducirá de dicho crédito el importe de las órdenes o contratos autorizados y que
 estén pendientes de pago aunque no se hubieran prestado los servicios o suplido los materiales.
 (b) Los créditos para cubrir obligaciones estatutarias del municipio y para cubrir otras
 obligaciones, tales como contratos por servicios continuos, de energía eléctrica, rentas,
-
 teléfonos, y las cuotas, aportaciones y primas para la protección contra pérdidas financieras,
 no serán transferidos excepto cuando se determine y certifique un sobrante. Las asignaciones
 para el pago de la deuda pública y sus intereses son intransferibles, a menos que se trate de
@@ -7727,15 +7777,15 @@ cinco (5) niveles:
 
 adscrita a la Oficina de Gerencia y Presupuesto.
 (b) La fiscalización interna del Departamento de Finanzas.
+
 (c) Las intervenciones de las operaciones fiscales que realice la Unidad de Auditoría Interna del
-
 municipio.
+
 (d) La fiscalización externa que efectuará el Contralor de Puerto Rico, a tenor con lo dispuesto en
-
 la Sección 22 del Artículo III de la Constitución de Puerto Rico, el Contralor realizará
-
 intervenciones en los municipios. Ningún municipio podrá excederse del término de cinco (5)
 años sin intervención de la Oficina del Contralor de Puerto Rico.
+
 (e) El examen de los estados financieros que anualmente realizarán las firmas de auditores
 externos debidamente cualificadas y contratadas a tenor con las disposiciones del Artículo
 2.014 de este Código, para opinar sobre la confiabilidad y corrección de dichos estados
@@ -7744,8 +7794,10 @@ financieros y el cumplimiento con las disposiciones del Single Audit Act of 1984
 sobre el cumplimiento con las recomendaciones del Contralor y la corrección de las fallas
 señaladas en sus informes previos.
 El Alcalde someterá a la Legislatura Municipal y a la Oficina de Gerencia Municipal los
+
 informes que rindan los auditores sobre el particular, dentro del término que este establezca por
 reglamento.
+
 Dichos informes se colocarán en por lo menos dos (2) lugares visibles y accesibles al público
 de la Casa Alcaldía, sus páginas electrónicas, los centros judiciales o en cualquier otro lugar
 accesible al público en general, por lo menos durante los quince (15) días siguientes a la fecha de
@@ -7775,10 +7827,10 @@ asignaciones sin año fiscal determinado no estarán sujetas a cierre a la termi
 fiscal.
 (d) El Alcalde rendirá a la Oficina de Gerencia Municipal los informes que este estime necesarios,
 dentro del término que este disponga sobre el resultado de las operaciones fiscales durante el
+
 año fiscal, conforme al sistema uniforme de contabilidad computarizado diseñado para los
 municipios. Además, preparará y someterá todos aquellos informes financieros que periódica
 o eventualmente le requiera la Asamblea Legislativa, el Gobernador de Puerto Rico, la Oficina
-
 de Gerencia Municipal o cualquier funcionario con la autoridad de ley o reglamento para
 requerir tales informes a los municipios.
 
@@ -7821,10 +7873,10 @@ fondos de redención de la deuda municipal, que se nutren del producto de la con
 adicional especial sobre la propiedad (CAE).
 (c) Contribuciones, derechos, licencias, arbitrios de construcción y otros arbitrios e impuestos,
 tasas y tarifas razonables dentro de los límites territoriales del municipio, compatibles con el
+
 Código de Rentas Internas y las leyes del Gobierno de Puerto Rico, incluyendo, sin que se
 entienda como una limitación, por el estacionamiento en vías públicas municipales, por la
 apertura de establecimientos comerciales, industriales y de servicios, por la construcción de
-
 obras y el derribo de edificios, por la ocupación, el uso y la intervención de vías públicas y
 servidumbres municipales y por el manejo de desperdicios.
 
@@ -7872,10 +7924,10 @@ contratante, o el precio total establecido en el contrato de construcción en el
 contrataciones privadas o solicitudes de propuestas, siempre y cuando el Director de Finanzas
 determine que el precio estipulado en el contrato corresponde razonablemente con el costo
 promedio por pie cuadrado aceptable generalmente en la industria de la construcción. En la
+
 determinación del arbitrio a pagar, únicamente podrá deducirse el costo de adquisición de
 terrenos, edificaciones ya construidas y enclavadas en el lugar de la obra, costos de estudios,
 diseños planos, permisos, consultoría y servicios legales. Bajo ningún concepto se podrá
-
 reclamar deducciones por interpretación. El arbitrio de construcción aquí autorizado será
 adicional al pago de patente municipal, aun cuando ambas contribuciones recaigan sobre la
 misma base contributiva. [Nota: Véase además el “Directorio Municipal de los Arbitrios de Construcción”]
@@ -7971,10 +8023,10 @@ municipio deberá reembolsar el arbitrio pagado en exceso dentro de los treinta 
 después de la notificación al contribuyente.
 En aquellas instancias en las que el reembolso esté fundamentado en un cambio de
 orden que autorice una variación al proyecto inicial y cuyo efecto sea reducir el costo final del
+
 mismo, la persona que pagó arbitrios al municipio podrá solicitar un reembolso por la cantidad
 pagada en exceso. La solicitud de reembolso tendrá que hacerse dentro de los seis (6) meses
 siguientes a la fecha en que se aprobó el cambio de orden en los casos de obras públicas o
-
 desde que concluya la obra en los casos en que la obra sea privada. El municipio podrá solicitar
 información al dueño de la obra o la persona que pagó los arbitrios de conformidad a lo
 establecido en este Artículo para cerciorarse de la procedencia del reembolso solicitado.
@@ -8025,14 +8077,16 @@ cualifiquen bajo las secs. 202 de la “Ley Nacional de Hogares de 1974” (P.L.
 
 (3) Desarrolladores de proyectos de construcción o rehabilitación de viviendas de interés
 social, según dispone la Ley Núm. 47 de 26 de junio de 1987, según enmendada,
-
 conocida como “Ley de Coparticipación del Sector Público y Privado para la Nueva
 Operación de Vivienda”.
+
 (4) La construcción de propiedad inmueble que se construya y destine para alquiler de
 familias de ingresos moderados, según se dispone en este Código.
+
 (5) El desarrollo de proyectos de expansión de edificios o plantas que fomenten la
 generación de más empleos y que estén acogidos a las leyes de incentivos industriales,
 cuya concesión de exención bajo el acuerdo firmado se encuentre vigente.
+
 (6) Las instituciones cívicas o religiosas que operen sin fines de lucro, dedicadas al
 desarrollo y bienestar de la ciudadanía en general, registradas como tales en el
 Departamento de Estado del Gobierno de Puerto Rico y que, al momento de solicitar
@@ -8041,14 +8095,13 @@ certificación federal, conforme a la Sección 501(c)(3) del Código de Rentas I
 de Estados Unidos. La ordenanza municipal que la Legislatura Municipal apruebe,
 conforme a este inciso, requerirá del voto afirmativo de la mayoría del número total de
 los miembros que componen la Legislatura Municipal.
-(7) La construcción, mejoras o ampliación de lo siguiente:
 
+(7) La construcción, mejoras o ampliación de lo siguiente:
 (i) farmacias,
 (ii) hospitales y centros de salud,
 (iii) laboratorios clínicos,
 (iv) plantas manufactureras,
 (v) centros comerciales (incluyendo comercios de venta al detal y otros
-
 servicios comerciales que formen parte de un centro comercial),
 (vi) centros de distribución de artículos,
 (vii) centros de llamadas,
@@ -8056,6 +8109,7 @@ servicios comerciales que formen parte de un centro comercial),
 (ix) hoteles,
 (x) paradores, y
 (xi) centros educativos.
+
 Quedan exentas del pago de arbitrio de construcción aquellas obras hechas mediante el
 método conocido como administración, es decir, como parte de los programas de construcción
 que realice una agencia del Gobierno estatal o sus instrumentalidades, una corporación pública,
@@ -8069,14 +8123,15 @@ como dueño de la obra, sea una entidad exenta, sin que esto constituya o se pue
 como un menoscabo a la exención concedida al dueño de la obra. Tampoco aplica dicha
 exención cuando se trate de obras de construcción llevadas a cabo por una persona natural o
 jurídica actuando a favor o en representación de o por contrato o subcontrato suscrito con una
+
 agencia del Gobierno federal, cuando las leyes o reglamentos federales aplicables así lo
 permitan.
-
 (g) Incumplimiento — El incumplimiento por parte de un contribuyente de presentar cualquiera
 de las declaraciones y/o documentos requeridos para corroborar la información ofrecida o el
 ofrecer información falsa en la Declaración de Actividad de Construcción, a sabiendas de su
 falsedad, así como el incumplimiento del pago del arbitrio, acompañada por la realización de
 la actividad de construcción tributable, dará lugar a la aplicación de distintas sanciones, a saber:
+
 (1) Sanción administrativa — Cuando el Director de Finanzas determine que el
 contribuyente ha incurrido en cualquiera de los actos mencionados en el primer párrafo
 de este inciso, luego de conceder una vista administrativa al efecto y de conformidad
@@ -8091,6 +8146,7 @@ lo que el contribuyente deberá pagar el arbitrio impuesto antes de proceder a i
 la penalidad o intereses impuestos. En este caso, el pago de la penalidad se efectuará
 una vez se ratifique la corrección de esta por el Tribunal de Primera Instancia, bajo el
 procedimiento establecido en el Artículo 1.050 de este Código.
+
 (2) Sanción penal — Toda persona que voluntariamente, deliberada y maliciosamente
 ofreciera información falsa, a sabiendas de su falsedad, respecto al valor de la obra que
 genera una actividad de construcción tributable, en cualesquiera de las declaraciones
@@ -8115,20 +8171,21 @@ suscrito por el Alcalde, el Director de Finanzas y la persona o personas respons
 Artículo 2.111— Gravamen Preferente (21 L.P.R.A. § 7333)
 
 Los municipios aplicarán las siguientes normas con relación al gravamen preferente:
-(a) El monto de los arbitrios de construcción impuestos de conformidad con el Artículo 2.110 de
 
+(a) El monto de los arbitrios de construcción impuestos de conformidad con el Artículo 2.110 de
 este Código, incluyendo todos los intereses, penalidades y recargos, constituirá un gravamen
 preferente a favor del municipio correspondiente sobre los bienes muebles e inmuebles y
-
 derechos reales del dueño de la obra o de la persona responsable de hacer el pago, a partir de
 la fecha en que el Director de Finanzas o su representante autorizado(a) determine y notifique
 el importe del arbitrio autorizado. Dicho gravamen continuará en vigor hasta que el monto
 adeudado sea totalmente satisfecho.
+
 (b) Tal gravamen no será válido contra un acreedor hipotecario, acreedor refaccionario, comprador
 o acreedor por sentencia hasta que el Director de Finanzas lo haya anotado o inscrito en el
 Registro de la Propiedad, pero en tal caso el gravamen será válido y tendrá preferencia
 únicamente desde y con posterioridad a la fecha de tal anotación o inscripción y solamente con
 respecto a gravámenes y cargas posteriores a tal fecha.
+
 (c) La anotación de este gravamen en el Registro de la Propiedad se hará mediante la presentación
 de una certificación de la deuda, en original, emitida por el Director de Finanzas o su
 representante autorizado, en la cual se incluya un desglose del principal, intereses, recargos y
@@ -8138,12 +8195,14 @@ o persona responsable de hacer el pago, mediante la presentación de una certifi
 satisfacción de pago, en original, emitida por el Director de Finanzas o su representante
 autorizado, la cual se acompañará del recibo de pago que se le entrega al dueño de la obra o
 persona responsable de hacer el pago.
+
 (d) Si el contribuyente no pagare o se rehusare pagar el gravamen preferente establecido en
 conformidad con lo dispuesto en este Artículo, la Oficina de Finanzas del municipio
 correspondiente procederá al cobro del gravamen preferente mediante embargo o venta de la
 propiedad de dicho contribuyente deudor. Esta acción se realizará según se dispone en el Libro
 VII de este Código.
 Nada de lo dispuesto en este Artículo impedirá que el contribuyente acuda a un procedimiento
+
 de revisión judicial sobre la determinación del Director de Finanzas, de conformidad con lo
 dispuesto en el Artículo 1.050 de este Código.
 
@@ -8162,6 +8221,7 @@ realización de mejoras a cualesquiera instalaciones de manejo de desperdicios s
 determinada por el municipio, tomando en consideración las cantidades necesarias para
 establecer reservas para garantizar el pago de la obligación, incluyendo, sin que se entienda
 como una limitación, reservas para obligaciones corrientes o contingentes, o para prevenir
+
 deficiencias en el cobro de contribuciones futuras y para pagar los gastos incurridos en la
 negociación y el otorgamiento de las obligaciones. Se podrán imponer contribuciones distintas
 para satisfacer pagos correspondientes a obligaciones distintas.
@@ -8209,9 +8269,9 @@ sobre la obligación a incurrirse. Se publicará una notificación de las vistas
 periódicos de circulación general diaria en Puerto Rico, con no menos de quince (15) días de
 antelación a la fecha señalada para las vistas. También se colocarán avisos en la Casa Alcaldía
 y en las páginas electrónicas del municipio. En tales avisos se informará al público la fecha,
+
 lugar y hora de las vistas públicas y se explicará la naturaleza y propósito de la contribución
 adicional especial a imponerse.
-
 (e) Notificación de aprobación — Dentro de los cinco (5) días siguientes a la fecha de aprobación
 de una ordenanza que autorice el otorgamiento de una obligación que contenga o esté
 garantizada por un pacto para imponer contribuciones adicionales especiales, se publicará un
@@ -8219,40 +8279,35 @@ aviso, por una sola vez, en un periódico de circulación general diaria, inform
 de tal ordenanza. Dentro de igual término, se colocarán avisos a esos mismos fines en no menos
 de dos (2) lugares públicos del municipio correspondiente, así como en las páginas electrónicas
 del municipio.
-
 (f) Fecha de efectividad — Toda ordenanza adoptada de acuerdo con este Artículo será firme a
 los veinte (20) días de la fecha de publicación del anuncio requerido en el inciso (e) de este
 Artículo, y se presumirá concluyentemente que ha sido debidamente aprobada y adoptada por
 el municipio, a menos que se inicie algún procedimiento o acción judicial cuestionando su
 validez antes de la expiración de dicho término.
+
 La validez de dicha ordenanza y de sus disposiciones, incluyendo las relativas al pago
 de las obligaciones allí autorizadas y la validez de las obligaciones en sí mismas, no podrá
 cuestionarse posteriormente por el municipio, por los contribuyentes ni por ninguna otra parte
 interesada, no obstante lo que se establezca en cualquiera otra disposición legal.
-
 (g) Forma de cobro — Excepto según se disponga en este Artículo, la contribución adicional
 especial se impondrá y cobrará de la misma forma en que se impone y cobra la contribución
 básica sobre la propiedad. El importe de dicha contribución constituirá un gravamen igual al
 dispuesto para las contribuciones sobre la propiedad.
-
 (h) Exención de restricciones en año electoral — Los servicios de manejo de desperdicios sólidos
 se consideran servicios esenciales a la comunidad bajo amenaza de interrupción, para
 propósitos del Artículo de este Código que establece disposiciones especiales para el año de
 elecciones generales. Los contratos de arrendamiento y de servicios relacionados con ellos no
 estarán sujetos a las restricciones impuestas por dicho Artículo.
-
 (i) Estudio de impacto ambiental — Antes de establecerse cualquier sistema para el manejo de
 los desperdicios sólidos, el municipio deberá realizar un estudio sobre impacto ambiental y
 cumplir con todas las disposiciones de salubridad requeridas por las agencias públicas, de
 forma que se cumpla con la política pública del Gobierno de Puerto Rico.
-
 (j) Obligaciones no sujetas a limitaciones sobre deuda pública — Cualquier obligación
 autorizada y pactada de conformidad con este Artículo, que de otra forma no esté sujeta a las
 limitaciones sobre la deuda pública en que pueda incurrir un municipio bajo la legislación
 vigente al tiempo de incurrirse en dicha obligación, no estará sujeta a dichas limitaciones por
 el mero hecho de la aprobación de este Código o por la imposición de alguna contribución
 autorizada por ella para allegar fondos para realizar pagos de conformidad a dicha obligación.
-
 (k) Contratos para el establecimiento de facilidades de desperdicios sólidos — El municipio
 podrá contratar o en cualquier forma entrar en convenios con agencias públicas y personas
 privadas, para el establecimiento de instalaciones de manejo de desperdicios sólidos y para la
@@ -8260,8 +8315,8 @@ prestación de servicios relativos a los mismos. Estos contratos o acuerdos podr
 el pago de una compensación u otro cargo basado en el tonelaje actual o proyectado de
 desperdicios sólidos entregado o acordado para ser entregado por el municipio a la instalación
 de manejo de desperdicios sólidos. Dichos contratos o acuerdos podrán incluir disposiciones
-que obliguen al municipio a pagar una compensación o cualquier otro cargo aunque no se
 
+que obliguen al municipio a pagar una compensación o cualquier otro cargo aunque no se
 presten los servicios, siempre y cuando no se deba a la negligencia o incumplimiento de las
 obligaciones del proveedor de dichos servicios.
 
@@ -9006,8 +9061,8 @@ cualquier obra de construcción, mejora, proyecto o trabajos de instalación de 
 eléctricos, levantamiento de postes, extendido de sistemas o servicios soterrados o por cualquier
 otra empresa o trabajo levante el afirmado o encintado de las aceras, plazas, paseos, parques,
 aceras, remueva el pavimento de las calles o terrenos en cualquier vía o instalación o servidumbre
-
 de propiedad municipal o revierta el soterrado de líneas que se haya realizado por el municipio o
+
 por la agencia u otra entidad o corporación pública o privada deberá restituir la misma al estado
 en que estaba antes de iniciarse la obra de construcción, mejora, proyectos o instalaciones en
 cuestión dentro de los cinco (5) días siguientes a la terminación de los trabajos.
@@ -9050,7 +9105,6 @@ reduzca sustancialmente o no se esté ofreciendo por cualesquiera razones; dispo
 gasto en que incurra el municipio será facturado a la Autoridad de Acueductos y Alcantarillados,
 la cual vendrá obligada al pago del mismo, una vez le sean certificados dichos gastos por el director
 de finanzas del municipio o funcionario competente. La adquisición de los servicios de suministros
-
 de agua por parte de los municipios se hará conforme a las disposiciones contenidas en los
 Artículos 2.035 y 2.036 de este Código.
 
@@ -9094,9 +9148,9 @@ Artículo 3.022 — Facultades y Obligaciones Generales (21 L.P.R.A. § 7461)
 Cualquier municipio podrá establecer un cuerpo de vigilancia y protección pública que se
 denominará "Policía Municipal", cuya obligación será prevenir, descubrir e investigar los delitos
 de violencia doméstica, conforme a las disposiciones de la Ley Núm. 54 de 15 de agosto de 1989,
-
 según enmendada, conocida como “Ley Para la Prevención e Intervención con la Violencia
 Doméstica”, investigar y procesar en todas sus modalidades los delitos de acecho, escalamiento,
+
 agresión, apropiación ilegal y los delitos menos graves conforme al Código Penal de Puerto Rico;
 y el delito de Posesión de Sustancias Controladas bajo el Artículo 404 de la Ley Núm. 4 de 23 de
 junio de 1971, según enmendada, conocida como “Ley de Sustancias Controladas de Puerto Rico”,
@@ -9347,6 +9401,26 @@ los beneficios que les conceda el Gobierno de Puerto Rico no afectarán cualquie
 al que éstos tengan derecho en el municipio donde presten servicios.
 (p) Los municipios podrán contratar recursos técnicos que faciliten la labor de investigación de
 los Policías Municipales.
+(q) De conformidad con lo dispuesto en el Artículo 1.008 y en este Capítulo, la jurisdicción de la
+Policía Municipal se extenderá al interior de las facilidades de transportación colectiva y vial
+que operen dentro de los límites territoriales de cada Municipio respectivamente, así como a
+las zonas de influencia de dichas instalaciones, según definidas en el Artículo 8.001 de este
+Código. En consecuencia, la Autoridad de Transporte Integrado, sus entidades sucesoras o
+cualquier otra entidad del Gobierno de Puerto Rico con competencias en esta materia, podrán
+establecer acuerdos colaborativos con los municipios para implementar las disposiciones
+descritas en este inciso. Será discrecional de cada Municipio, formalizar dichos acuerdos
+colaborativos. A tenor, del municipio considerar conveniente y viable, formalizar dichos
+acuerdos colaborativos, la Policía Municipal velará por la seguridad y el orden en dichas
+instalaciones y hará cumplir las disposiciones legales aplicables a su función. En caso de
+formalizar los acuerdos colaborativos anteriormente mencionados, será responsabilidad de la
+Autoridad de Transporte Integrado, reasignar los fondos a los Municipios para tales fines.
+Dichos acuerdos colaborativos deberán establecer, con carácter obligatorio, las condiciones
+sobre la cantidad de efectivos necesarios, los turnos de trabajo, la duración del acuerdo, los
+parámetros de vigilancia a proveerse, las métricas de cumplimiento, y la garantía de que dicha
+asignación de recursos no menoscabe las funciones ordinarias de la Policía Municipal. La
+reasignación de fondos por parte de la Autoridad de Transporte Integrado deberá ser suficiente
+para cubrir los costos de personal, equipo, adiestramiento y otros gastos operacionales
+incurridos por el municipio en virtud del presente acuerdo.
 La Policía Municipal podrá ejecutar las nuevas facultades y poderes contenidas en este
 Artículo, en el Reglamento que se promulgue al efecto, excepto en las áreas en las que
 explícitamente estén excluidos por este Código y/o por el Reglamento que se promulgue, una vez
@@ -9358,6 +9432,7 @@ Cuerpo, los cuales recibirán un adiestramiento igual al del Negociado de la Pol
 Igualmente, se dispone que todos los miembros de las policías municipales existentes cumplan con
 un requisito mínimo de doce (12) horas anuales de educación continua. El municipio podrá
 contratar los servicios profesionales que entienda sean necesarios para ofrecer cursos de educación
+
 continua. Como parte de los cursos a ser brindados, se incluirán los siguientes tópicos: ética,
 manejo y control de la fuerza, destrezas de defensa personal que eviten o minimicen los daños
 hacia los ciudadanos intervenidos, funciones del trabajo policial, regulación y estándares del uso
@@ -9365,6 +9440,8 @@ de la fuerza, corrupción y mal comportamiento policial, derecho penal aplicable
 humanos, derechos civiles y otros temas, con el propósito de mejorar el desempeño de dichos
 agentes del orden público. Los mismos serán costeados por los municipios correspondientes,
 tomando en consideración las disposiciones de este Código.
+
+[Enmiendas: Ley 45-2025]
 
 Artículo 3.026 — Nombramientos; Normas de Recursos Humanos; Período Probatorio;
 Rangos (21 L.P.R.A. § 7465)
@@ -9426,7 +9503,6 @@ sistema uniforme de rangos en la Policía Municipal.
 u otra jurisdicción que ingrese al Cuerpo, luego de haber aprobado los exámenes, o los
 requisitos para este rango, conforme a la reglamentación establecida por el Alcalde y
 que como mínimo posea un diploma de cuarto año de nivel superior o su equivalente
-
 en exámenes. El rango de Teniente constituye la segunda línea de supervisión en el
 sistema uniforme de rangos en la Policía Municipal.
 (6) Capitán — Teniente que haya ascendido al rango de Capitán, o Policía Estatal de esta
@@ -9449,32 +9525,39 @@ por el Comisionado con la confirmación del Alcalde, según lo dispone la en el 
 3.02 de este Código y que como mínimo posea un Bachillerato, otorgado por un colegio
 o universidad certificada y acreditada. El rango de Comandante constituye la máxima
 línea de supervisión en el sistema uniforme de rangos en la Policía Municipal.
+
 (g) Los Cuerpos de las Policías Municipales de Puerto Rico estarán constituidos en un sistema de
 organización unificada en el cual los Comisionados determinan el mejor uso de los recursos
 humanos, según se dispone en el Artículo 3.023 de este Código.
+
 (h) Se prohíbe la creación de cualquier rango, clasificación o clasificación especializada para los
 miembros de la Policía Municipal que no sean los dispuestos en este Código.
+
 (i) Ningún miembro del Cuerpo que no haya pertenecido a este por un término de cuatro (4) años
 o más, podrá ser considerado para ser ascendido a los rangos de Capitán, Inspector y
 Comandante; salvo oficiales u oficiales retirados del Negociado de la Policía de Puerto Rico o
 de cualquier otra jurisdicción, que posean los requisitos mínimos establecidos para estos
 rangos, y que no se encuentren bajo investigación o sujetos a medida correctiva administrativa.
+
 (j) Todos los requisitos académicos aquí establecidos serán aplicables según lo dispuesto en los
 sub- incisos (4-8) de este Artículo.
+
 (k) Una vez certificados, los miembros de la Policía Municipal se clasificarán e identificarán de
 acuerdo a lo dispuesto en este Código, conservando los rangos establecidos en el inciso (f) de
 este Artículo.
+
 (l) Una vez terminado su adiestramiento, todos los miembros del Cuerpo deberán prestar servicios
 en el municipio por un término no menor de dos (2) años antes de solicitar traslado para otro
 municipio o para el Cuerpo de la Policía Estatal, excepto cuando aplique el inciso (d) de este
 Artículo.
+
 (m)Si dentro de un período de dos (2) años, contados a partir de la fecha de graduación de la
 Academia, un miembro de la Policía Municipal se traslada a prestar servicios a un municipio
 distinto al que lo nombró originalmente, el municipio que lo incorpore en su Policía Municipal
-
 vendrá obligado a reembolsarle al otro municipio aquellos costos incurridos en la preparación
 de dicho miembro, en un período no mayor de seis (6) meses a partir de la fecha de efectividad
 del traslado.
+
 (n) Si dentro del período establecido en el inciso (m) de este Artículo, contado a partir de la fecha
 de graduación de la Academia, un miembro de la Policía Municipal renuncia a su
 nombramiento, ningún municipio podrá extenderle un nombramiento en su Cuerpo de Policía
@@ -9482,6 +9565,7 @@ Municipal, a menos que el municipio que le extiende el nombramiento, le reembols
 municipio, del cual el Policía Municipal renunció, aquellos costos incurridos en la preparación
 de dicho miembro, en un término no mayor de seis (6) meses a partir de la fecha de efectividad
 del reclutamiento en el Cuerpo al cual ingresa.
+
 (o) Las disposiciones de los incisos (l) y (n) de este Artículo aplican a los casos de Policías
 Municipales que vayan a prestar servicios a la Policía Estatal.
 
@@ -9494,33 +9578,31 @@ exámenes, hasta el rango de Capitán, excepto en los casos dispuestos en este C
 casos de ascensos por actos de heroísmo se otorgarán de acuerdo a la reglamentación que
 establezca el gobierno municipal y serán efectivos al surgir la vacante para el rango
 correspondiente.
+
 Los criterios para ascensos por mérito serán establecidos por reglamentación del
 gobierno municipal tomando en consideración las siguientes disposiciones:
+
 Los policías que ascenderán a través del principio del mérito lo harán mediante
 evaluaciones, tomándose en consideración la experiencia, análisis de su historial de trabajo,
 resultados de adiestramientos y el liderazgo demostrado a través de su desempeño como agente
 del orden público, tomándose en consideración también su desempeño con la comunidad y
 buena conducta, de modo que sean los más aptos los que ocupen posiciones de dirección y
 supervisión en la Policía.
-
 (b) El gobierno municipal podrá establecer mediante reglamentación, los procedimientos de
 examen para el ascenso de rango, cuando el miembro del Cuerpo de la Policía Municipal no
 sea considerado bajo la reglamentación de mérito.
-
 (c) El Alcalde nombrará a los miembros de la Policía Municipal y cubrirá las vacantes a base de
 ascenso hasta el rango de Capitán, mediante un sistema de exámenes que sea confiable,
 moderno y científico, y en los casos que el aspirante no haya cumplido con la reglamentación
 establecida para el ascenso por mérito, dispondrá mediante convocatoria los requisitos para
 participar en exámenes de ascenso. Todo examen se ofrecerá dentro de un período no menor
 de sesenta (60) días ni mayor de noventa (90) días a partir de la fecha de la convocatoria.
-
 (d) Una vez el aspirante haya completado los requisitos necesarios para formar parte del registro
 de elegibles aprobado el examen, de estar el puesto disponible y existir los recursos fiscales
 para cubrir el efecto presupuestario no se le podrá negar el ascenso. Lo mismo ocurrirá para
 los ascensos que sean mediante el procedimiento del mérito. Solamente podrán tomarse en
 cuenta para el rechazo de ascenso por examen o mérito aquellas querellas o investigaciones
 administrativas que se desprendan del expediente anterior al candidato, de este haber aprobado
-
 el examen. Si surgiere cualquier querella o investigación con posterioridad a la aprobación del
 examen, pero antes de formalizarse el ascenso, no se nombrará a nadie al rango que
 corresponda hasta tanto se dilucide la investigación administrativa. En caso de que el resultado
@@ -9542,9 +9624,11 @@ reafirmación o revocación, no se podrá ocupar el puesto o rango que correspon
 aspirante. Cumplido el procedimiento, la determinación del Comisionado será final y firme.
 Disponiéndose, que se resolverá perentoriamente en diez (10) días toda querella radicada,
 luego de haber sido solicitado un ascenso.
+
 (f) Una vez certificado el registro de elegibles correspondiente, ninguna entrevista podrá
 descalificar para el ascenso en rango al miembro de la Policía que haya aprobado el examen y
 cualifique bajo el sistema de mérito, cuando exista el puesto para ocupar dicho rango.
+
 (g) Cuando la cantidad de candidatos que haya aprobado el examen y cualificado bajo el sistema
 de mérito para ascenso dentro de un mismo rango sea mayor a la cantidad de puestos
 disponibles, el orden de los ascensos será establecido según el registro de elegibles que se
@@ -9566,7 +9650,6 @@ excederá de noventa (90) días adicionales. Cualquier trámite de falta grave, 
 investigación y adjudicación final, no podrá sin justa causa excederse de un término máximo de
 un (1) año, salvo que la Policía y dentro de ese período de un (1) año, prorrogue el término para
 resolver por un período que no excederá de noventa (90) días adicionales. Dichos términos
-
 comenzarán a contarse una vez la Policía Municipal reciba la radicación de una querella contra un
 miembro o integrante del Cuerpo donde se advenga en conocimiento de la posible comisión de un
 acto que lleva aparejado una sanción punible por el Reglamento promulgado en virtud de este
@@ -9618,13 +9701,13 @@ cualquier investigación que se ordene relativa a incompetencia, mala conducta o
 se acuse a dicho miembro. En tal caso, el Comisionado hará que se formulen los
 correspondientes cargos sin demora innecesaria; investigará e informará al Alcalde tales casos
 a la mayor brevedad posible, para que este imponga el castigo que estime razonable dentro de
-
 los límites de este Código y sus reglamentos o disponiendo la reinstalación al servicio de dicha
 persona con devolución de los sueldos devengados o sin ellos durante el período de la
 suspensión, si a su juicio los hechos lo justificaren conforme lo dispuesto en el inciso (d) de
 este Artículo. En el caso de que el miembro así sancionado, no esté de acuerdo con tal
 determinación, tendrá derecho a apelar, dentro de los diez (10) días de haber sido notificado
 por escrito, ante la Comisión Apelativa del Servicio Público.
+
 (f) Cuando un miembro del Cuerpo estuviere suspendido de empleo y sueldo por cualquier
 concepto estará inhabilitado para ejercer sus funciones como tal. Tampoco disfrutará de los
 derechos y privilegios que por ley se conceden a miembros del Cuerpo mientras dure dicha
@@ -9641,6 +9724,7 @@ será aplicable cuando se instituya un procedimiento disciplinario contra un mie
 
 En aquella instancia en la que el miembro del Cuerpo fuere demandado en una acción civil que
 tenga su origen y surja de actuaciones mientras no se encuentra en servicio, pero presencie la
+
 comisión de un delito e intervenga, le serán extendidas las mismas protecciones aplicables a
 aquellos miembros del Cuerpo que se encuentren en servicio. Si los hechos surgiesen dentro de la
 jurisdicción geográfica donde presta servicios, el municipio correspondiente asumirá los costos de
@@ -9665,7 +9749,6 @@ no le será asignado a otra persona como un método de honrar a aquel policía f
 activo. En aquellos casos en que el fallecimiento ocurra en el cumplimiento del deber, no será de
 aplicación el término de quince (15) años. Además, dicha placa le será entregada al cónyuge
 supérstite o en ausencia de este, a sus padres o dependientes. Del Policía Municipal fallecido tener
-
 algún descendiente en la Policía Municipal, se le reconocerá la posibilidad de recibir el número de
 placa de su progenitor. Disponiéndose que de coincidir dos o más descendientes, tendrá prioridad
 aquel que lleve más años de servicio en la Policía Municipal. Cualquier persona que utilice dicha
@@ -9737,6 +9820,7 @@ con la responsabilidad del Estado de proteger y velar por la seguridad y el orde
 ordenará el servicio activo de la Policía Municipal como parte del Negociado de la Policía de
 Puerto Rico, requiriéndose que copia de dicha certificación sea remitida al Alcalde y a la
 Legislatura Municipal de los municipios afectados en un plazo no mayor de veinticuatro (24)
+
 horas. La activación por el Gobernador de la Policía Municipal no excederá de los quince (15) días
 calendario, a menos que medie una autorización mediante ordenanza o resolución aprobada por la
 Legislatura Municipal y firmada por el Alcalde del municipio correspondiente. La autoridad
@@ -9761,7 +9845,6 @@ Reclamaciones y Demandas contra el Estado”.
 Además de las disposiciones anteriores, los Cuerpos de la Policía Municipal podrán entrar en
 acuerdos de colaboración con la Policía de Puerto Rico y/o las agencias de seguridad pública del
 Gobierno federal (task force) para efectuar aquellas tareas que dichas entidades entiendan
-
 necesario delegarles. En dichas circunstancias, los miembros de la Policía Municipal estarán
 cubiertos por los mismos derechos y garantías que le asisten a los Policías Estatales, y el Gobierno
 de Puerto Rico vendrá obligado a responder por las actuaciones de estos.
@@ -9808,7 +9891,6 @@ Anualmente se adjudicarán medallas entre miembros de la Policía Municipal y ci
 se distinguiesen por actos de valor durante el año precedente o cuando un policía muera en el
 cumplimiento del deber. El premio más alto consistirá de medallas de oro, las otras serán de plata,
 pero se considerarán ambas de igual mérito. Los individuos agraciados serán electos por una
-
 Comisión integrada por el Alcalde o su representante y el Comisionado de la Policía Municipal.
 Esta Comisión la presidirá el Alcalde o su representante. Los municipios reglamentarán el proceso
 y los criterios para la otorgación de la Medalla de Valor. Luego de examinar los expedientes y
@@ -9830,6 +9912,7 @@ pública, mantener el decoro, la limpieza, el orden y fomentar la salud, segurid
 de los residentes, comerciantes y visitantes, tales como aquellas que limitan la venta o consumo
 de bebidas alcohólicas, los ruidos excesivos o innecesarios, los estorbos públicos, escombros
 y chatarra en áreas públicas y los conflictos por el uso de áreas designadas para el tránsito
+
 vehicular como áreas de estacionamiento de vehículos, entre otros. Los Códigos de Orden
 Público, tendrán que limitarse a un área específica dentro de la extensión territorial del
 municipio. Sin embargo, aquellos municipios que dispongan de los recursos, podrán
@@ -9854,10 +9937,9 @@ En el caso de la remoción y disposición de vehículos de motor, o partes de es
 declarados inservibles, destartalados o chatarra, todo Código de Orden Público aprobado
 deberá estar sujeto al procedimiento establecido en los artículos 6.28, 10.18, y 10.19 de la Ley
 22-2000, según enmendada.
-
 (c) Penalidades en los Códigos de Orden Público; facultad para asegurar cumplimiento
-Los Códigos de Orden Público podrán conllevar la imposición de multas por su
 
+Los Códigos de Orden Público podrán conllevar la imposición de multas por su
 infracción, dirigidas a disuadir el comportamiento indeseado y motivar un cambio de actitud
 que logre una convivencia pacífica y ordenada del entorno demarcado. En estos casos, se
 cumplirá con lo establecido en el Artículo 1.009 de este Código.
@@ -9911,11 +9993,9 @@ Negociado de la Policía de Puerto Rico.
 (f) Todo proceso de revisión de una multa impuesta será en el Tribunal de Primera Instancia de la
 región judicial en que fue impuesta. En el caso de los municipios que tengan un Tribunal
 Administrativo Municipal podrán usar el mismo para el proceso de revisión de multas bajo
-
 este Capítulo, a discreción de estos. Dicho Tribunal Administrativo Municipal, deberá seguir
 los procedimientos establecidos en la Ley 38-2017, según enmendada, conocida como “Ley
 de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico”.
-
 La persona que fuera multada bajo los parámetros de este Capítulo tendrá treinta (30)
 días calendario para solicitar revisión del mismo en el Tribunal Administrativo Municipal o en
 el Tribunal de Primera Instancia de la región judicial en que le fue impuesta la multa, según
@@ -9923,12 +10003,14 @@ aplique. En el caso de que sea un comerciante bona fide del municipio del que se
 multado y no solicite la revisión de la multa, ni pagase la misma, el municipio podrá gravar en
 la patente municipal del comerciante por el monto de la multa. Conforme a lo antes dispuesto,
 la multa deberá pagarse junto a la patente municipal del próximo año.
+
 (g) Mensualmente el encargado del Código de Orden Público de cada municipio deberá enviar
 copia de las estadísticas sobre multas e intervenciones de acuerdo al Código a la Unidad de
 Códigos de Orden Público del Negociado de la Policía de Puerto Rico.
-(h) Autonomía municipal
 
+(h) Autonomía municipal
 En modo alguno se interpretará que la adopción de los Códigos de Orden Público
+
 menoscaba los poderes y facultades que este Código confiere a los municipios y en todo caso,
 este Artículo será interpretado conforme a la política pública establecida en los Artículos 1.005,
 1.007 y 1.008 de este Código.
@@ -9959,12 +10041,10 @@ cualquier otro uso que no requiera su procesamiento;
 
 siempre y cuando la facilidad de recuperación de energía conserve la calidad del aire, agua,
 suelos y otros recursos naturales; y
-
 (e) la disposición de desperdicios sólidos que no puedan ser reutilizados, reciclados, o utilizados
 para la recuperación de energía, en vertederos que cumplan con los requisitos de las leyes y
 reglamentos federales y estatales aplicables.
 Esta política pública se concretará en el Programa para la Reducción y el Reciclaje de
-
 Desperdicios Sólidos a ser desarrollado por el Departamento de Recursos Naturales y Ambientales,
 según dispuesto en la Ley 70-1992, según enmendada, conocida como “Ley para la Reducción y
 el Reciclaje de Desperdicios Sólidos en Puerto Rico”, y en el Artículo 3.047 de este Código, y se
@@ -9987,8 +10067,8 @@ sectores.
 (7) Estimular el uso de materiales reciclados y reciclables en la elaboración de productos,
 
 así como su consumo.
-(8) Desarrollar mecanismos para la reducción de materiales en los procesos de manufactura
 
+(8) Desarrollar mecanismos para la reducción de materiales en los procesos de manufactura
 y empaque de productos para uso y consumo de los ciudadanos.
 
 Artículo 3.042 — Poderes y Funciones (21 L.P.R.A. § 7502)
@@ -10012,78 +10092,76 @@ recursos naturales del Gobierno de Puerto Rico.
 (5) Promover el establecimiento de sistemas regionales para la reducción y el reciclaje de
 desperdicios sólidos en Puerto Rico mediante el desarrollo de consorcios municipales, en
 coordinación con el Departamento de Recursos Naturales y Ambientales.
-
 (6) Elaborar los mecanismos para reducir el volumen de los desperdicios sólidos que se generan
 en su municipio.
-
 (7) Establecer los programas de separación en la fuente para reducir el volumen de los desperdicios
 previo a su disposición en vertederos y fortalecer las actividades de recuperación, reutilización
 y reciclaje.
-
 (8) Promover el desarrollo e implementación de proyectos de reciclaje en las comunidades.
 (9) Elaborar un plan de financiamiento para la promoción, implementación y administración del
-
 Programa.
 (10) Establecer mediante ordenanzas las tarifas a cobrarse por los servicios de recogido,
-
 transportación, procesamiento y almacenamiento de los desperdicios sólidos reciclables.
 (11) Estudiar la viabilidad de desarrollar proyectos de composta.
 (12) Construir, reconstruir o hacer mejoras a instalaciones de manejo, recuperación y reciclaje,
-
 según se requiera en el Programa.
 (13) Adquirir mediante compra, donación, arrendamiento, expropiación forzosa o de cualquier otro
-
 modo, propiedad mueble o inmueble necesaria para la operación de las instalaciones de
 recuperación y reciclaje de desperdicios sólidos, según se requiera en el Programa.
 (14) Percibir ingresos por concepto de la venta de servicios, productos o materiales que se
 produzcan en las instalaciones de reciclaje de su propiedad.
 (15) Recibir, aceptar, y administrar fondos o donativos de agencias públicas o privadas, del
 Gobierno estatal o federal, para llevar a cabo los propósitos de este Código.
+
 (16) Realizar contratos o tomar aquellas acciones que sean necesarias para la implementación de
 este Código.
+
 (17) Desarrollar una campaña educativa masiva sobre la importancia de la participación activa de
 todos los sectores en la formulación e implementación del Programa.
+
 (18) Imponer multas administrativas a aquellas personas que violen las disposiciones de este
 Capítulo o sus reglamentos. El procedimiento para la imposición de tales multas se regirá por
 lo dispuesto en la Ley 38-2017, según enmendada, conocida como “Ley de Procedimiento
 Administrativo Uniforme del Gobierno de Puerto Rico”.
+
 (19) Estimular la participación de la empresa privada en proyectos de reducción y reciclaje y
 promover el fortalecimiento y expansión de las que están en operación.
+
 (20) Emitir órdenes de hacer o no hacer y de cese y desista para lograr los fines y propósitos de
 este Código.
+
 (21) En caso de que el Departamento de Recursos Naturales y Ambientales le imponga a un
 municipio la operación de una facilidad para la separación en el origen de materiales reciclables
 lo hará luego de haber convenido con el municipio los términos para su aprobación. Esta
 disposición no priva al municipio de establecer sus propias facilidades, por su propia iniciativa,
 subsidiado o no por el Departamento u otra entidad pública o privada y a realizar sus propias
 gestiones para la contratación y para la compraventa de los materiales reciclables.
+
 (22) Cada municipio deberá designar una (1) o más personas como coordinador municipal de
 reciclaje. Dicha persona será responsable por la preparación y revisión periódica del Plan de
 Reciclaje, según descrito en este Artículo, y por la coordinación de esfuerzos para la
 implementación de este Capítulo en el municipio.
+
 (23) Cada municipio establecerá mediante Ordenanza un Plan de Reciclaje que esté de
 conformidad con este Código. Dicho plan deberá ser sometido a la consideración del
-
 Departamento de Recursos Naturales y Ambientales y este deberá emitir un dictamen final
 sobre el mismo durante los seis (6) meses posteriores a la fecha de haberse sometido. El
 Departamento de Recursos Naturales y Ambientales le prestará la asistencia técnica necesaria
 para la preparación de dicho Plan de Reciclaje.
+
 (24) El Plan de Reciclaje tendrá como meta la reducción sustancial del volumen de desperdicios
 que se depositan en los vertederos. Los desperdicios sólidos que se generan en la jurisdicción
 deben ser procesados mediante el método de reducción, reutilización y reciclaje con
 preferencia sobre la disposición como desperdicios.
-(25) El Plan de Reciclaje deberá incluir, por lo menos:
 
+(25) El Plan de Reciclaje deberá incluir, por lo menos:
 (i) La identificación de los componentes del flujo de desperdicios que se generan
 en la jurisdicción.
-
 (ii) Una descripción de las prácticas existentes en el manejo de desperdicios
 sólidos.
-
 (iii) Una proyección a veinte (20) años, dividida en períodos de cinco (5) años, del
 volumen de desperdicios que habrá de generarse en su jurisdicción, de fuentes
 residenciales, comerciales, institucionales, industriales y agrícolas.
-
 (iv) Las prácticas de manejo recomendadas para cumplir con el Programa,
 considerando el crecimiento poblacional, el volumen de desperdicios, terrenos
 disponibles y la capacidad organizativa y financiera de la jurisdicción.
@@ -10118,41 +10196,33 @@ desperdicio.
 
 limitaciones.
 (v) Actividades de reciclaje en progreso.
-
 (31) El municipio podrá establecer mediante ordenanza requisitos más estrictos que los que
 establece este Capítulo para el desarrollo e implementación de las actividades de reciclaje en
 su jurisdicción.
-
 (32) Se faculta a los municipios para, de ser necesario, contratar con la empresa privada el servicio
 de recogido y transportación del material reciclable, la provisión de contenedores, así como la
 construcción y operación de las instalaciones requeridas.
-
 (33) Los municipios aprobarán una ordenanza a los fines de prohibir la remoción del material
 reciclable por personas no autorizadas.
-
 (34) Los municipios o consorcios de municipios podrán percibir ingresos por concepto de la venta
 de reciclable y por los servicios que presten en el cumplimiento de este Código, condicionado
 a que dicha acción sea consistente con el Plan de Reciclaje aprobado por el Departamento de
 Recursos Naturales y Ambientales.
-
 (35) De el municipio o consorcio municipal, según fuere el caso, no someter el Plan de Reciclaje
 requerido en este Artículo, el Departamento le podrá imponer a dicho municipio, o a cada
 municipio del consorcio municipal, las penalidades descritas en el Artículo 3.054 de este
 Código.
-
 (36) Los municipios reclutarán un funcionario de confianza con preparación académica mínima
 de bachillerato o su equivalente en experiencia en áreas relacionadas como ciencias,
 planificación e ingeniería como coordinador de reciclaje a tiempo completo para la
+
 implementación de la política pública municipal, de manera que puedan cumplir efectivamente
 con lo requerido por este Capítulo.
-
 (37) Los municipios rendirán un informe anual donde expresen los logros y las limitaciones
 enfrentadas durante la implementación de su Plan de Reciclaje. Este informe será radicado en
 el Departamento de Recursos Naturales y Ambientales.
-
 (38) Los municipios deberán asignar un presupuesto operacional y administrativo para la Oficina
 o Dependencia de Reciclaje Municipal.
-
 (39) Los municipios, en las regiones donde exista la infraestructura para procesar y segregar
 materiales potencialmente reciclables, deberán llevar los materiales reciclables a las
 instalaciones de recuperación certificadas por el Departamento de Recursos Naturales y
@@ -10173,23 +10243,23 @@ consorcio quedan eximidos de desarrollar planes individuales.
 (c) El acuerdo que establezca el consorcio o las empresas municipales deberá contener al menos:
 (1) La fecha de vigencia del acuerdo.
 (2) Las responsabilidades financieras y de todo tipo de cada municipio.
-
 (3) Los derechos y beneficios, económicos o de cualquier otra índole, correspondientes a
 cada municipio.
-
 (4) La definición de la agencia u organismo que representa al consorcio.
+
 (d) Los municipios que formen parte del acuerdo no podrán retirarse del mismo durante el término
-
 de vigencia.
-(e) Los municipios que no formen parte del consorcio o de empresas municipales y que interesen
 
+(e) Los municipios que no formen parte del consorcio o de empresas municipales y que interesen
 ingresar al mismo posteriormente deberán ser aprobados por la mayoría de los municipios
 participantes y por el Departamento de Recursos Naturales y Ambientales. El Departamento
 de Recursos Naturales y Ambientales podrá reevaluar la decisión tomada por los municipios
 participantes y tomar la decisión final al respecto.
+
 (f) Toda proposición de establecer un consorcio o una empresa municipal para reciclaje, deberá
 ser sometida a la consideración del Departamento de Recursos Naturales y Ambientales para
 su aprobación.
+
 (g) El Departamento de Recursos Naturales y Ambientales le prestará la asistencia técnica
 necesaria a los consorcios o a las empresas municipales para desarrollar el Plan de Reciclaje.
 
@@ -10240,18 +10310,23 @@ L.P.R.A. § 7507)
 (1) Establecer unas guías para el recogido, transportación, almacenamiento, separación,
 procesamiento, reducción y reciclaje de los materiales mencionados en el Artículo
 3.045 de este Código en el Gobierno de Puerto Rico.
+
 (2) Establecer mecanismos que garanticen que en o antes de sesenta (60) meses de
 aprobado este Código, no menos del treinta y cinco por ciento (35%) de los
 desperdicios sólidos que se generen en su municipio sean procesados mediante el
 método de reducción y reciclaje.
+
 (3) Promover el establecimiento de instalaciones para el recogido, procesamiento y
 mercadeo del material reciclable mediante el desarrollo de la infraestructura adecuada
 y el fortalecimiento del mercado de material reciclado.
+
 (4) Proveer asistencia técnica y asesoramiento financiero a las comunidades en el
 desarrollo de las actividades relacionadas con este Capítulo.
+
 (5) Establecer proyectos de separación, reducción, reutilización y reciclaje y adoptar las
 medidas que sean necesarias para reducir el volumen de los desperdicios sólidos que
 se depositan en los vertederos de Puerto Rico.
+
 (6) Desarrollar campañas educativas para promover la participación de todos los sectores
 en las actividades de reducción, reutilización y reciclaje. Coordinar con el
 Departamento de Educación, las comunidades, las agencias estatales y la empresa
@@ -10315,7 +10390,6 @@ razonablemente competitivo y la calidad adecuada para el uso proyectado; comprar
 diez por ciento (10%) de productos cuyo contenido sea de material reciclado con preferencia a
 aquellos productos con el mayor contenido de material o fibra reciclada que sean razonablemente
 competitivos. Para propósitos de este Artículo, “razonablemente competitivo”, significará un
-
 producto comparable, con contenido de material reciclado con un aumento en precio no mayor de
 quince por ciento (15%).
 
@@ -10383,6 +10457,7 @@ Artículo 3.058 — Programas y Sistemas de Recogido y Disposición de Desperdic
 
 El municipio podrá reglamentar el manejo de desperdicios sólidos en armonía con la política
 pública ambiental del Gobierno de Puerto Rico, disponer por ordenanza la forma en que se llevará
+
 a cabo el manejo de desperdicios sólidos e imponer penalidades por violaciones a las normas que
 se adopten. También podrá establecer, mantener y operar por sí, o mediante contratación con
 cualquier persona, natural o jurídica bona fide, servicios y programas de manejo de desperdicios
@@ -10427,6 +10502,7 @@ requisitos que se establecen a continuación:
 (a) El Departamento identificará la propiedad patrimonial objeto de traspaso conforme a:
 
 (1) La expresión del nombre común por el cual es conocida la instalación;
+
 (2) calificación y clasificación de “comunitaria”;
 (3) descripción de la propiedad conforme al Registro de la Propiedad. La existencia actual
 
@@ -10473,9 +10549,11 @@ representantes autorizados; y
 (d) Una vez suscrita la Certificación, conforme a las directrices indicadas en este Artículo, la
 misma debe ser presentada por el Alcalde en el Registro de la Propiedad correspondiente, libre
 de pago de derechos.
+
 La presentación de la Certificación al Registro de la Propiedad se hará conforme a lo
 establecido por el “Reglamento General para la Ejecución de la Ley del Registro de la Propiedad
 Inmobiliaria del Estado Libre Asociado de Puerto Rico”.
+
 Además, el municipio podrá presentar la copia certificada de la Ordenanza Municipal
 autorizando al Alcalde o su representante aceptar la adquisición de la propiedad patrimonial
 descrita en la Certificación.
@@ -10501,20 +10579,17 @@ cualquier gestión tendente al cambio de uso, gravar o enajenar la propiedad.
 (c) La determinación del Departamento de Recreación y Deportes será considerada con carácter
 de fuerza de ley para la resolución final sobre cambios de uso, gravámenes o enajenaciones de
 la propiedad traspasada.
-
 (d) En caso de que el Departamento de Recreación y Deportes no consienta al cambio de uso,
 constitución de gravamen o a la enajenación, el municipio usará y mantendrá la propiedad
 patrimonial adquirida por virtud de este Capítulo para el mismo propósito para el que la
 adquirió. En el caso en que el Departamento de Recreación y Deportes no consienta al cambio
 de uso, la Asamblea Legislativa mediante Resolución Conjunta podrá aprobar el cambio.
-
 (e) En caso que el municipio incumpla con el mantenimiento y el ornato, realice algún cambio de
 uso, constitución de gravamen o enajenación, sin consulta previa con el Departamento de
 Recreación y Deportes o sin su consentimiento y en detrimento del propósito de la recreación
 o el deporte, la titularidad y administración de la propiedad patrimonial traspasada en virtud
 de este Capítulo, revertirá al Departamento de Recreación y Deportes mediante sentencia del
 Tribunal General de Justicia.
-
 (f) La responsabilidad legal por daños, al incumplir cualesquiera de las condiciones impuestas en
 este Artículo, si alguna hubiere para con un tercero o el Departamento de Recreación y
 Deportes, será satisfecha por parte del municipio. Salvo que el Tribunal General de Justicia
@@ -10549,18 +10624,19 @@ Artículo 3.065 —Condiciones del Traspaso de las Facilidades Comunitarias (21 
 (a) El Departamento de Recreación y Deportes se reserva el derecho de cumplir sus obligaciones
 de fiscalizar a los municipios para que cumplan su obligación de proveer administración,
 mantenimiento, limpieza y ornato en las facilidades.
+
 (b) El Departamento de Recreación y Deportes pagará los servicios de agua y electricidad en las
-
 facilidades traspasadas durante el primer año de traspaso, el segundo año pagará el cincuenta
-
 por ciento (50%) de estas facturas, el tercer (3) año el municipio asumirá la responsabilidad en
 su totalidad. El año se contará a partir del otorgamiento de la Certificación, según definido en
 este Capítulo.
+
 (c) El Departamento de Recreación y Deportes se reserva el derecho de establecer programación
 recreativa y deportiva en las facilidades comunitarias sin que se le pueda cobrar por los
 derechos de uso en las propiedades traspasadas, pero no utilizará este derecho reservado en
 aquellas facilidades donde el municipio esté llevando a cabo actividad recurrente, programada
 y concurrida.
+
 (d) El Departamento de Recreación y Deportes tendrá la obligación subsidiaria de velar y proveer
 mantenimiento en las facilidades comunitarias que se encuentren desatendidas por los
 municipios. El mantenimiento que deben proveer los municipios nunca será menor al que
@@ -10645,7 +10721,6 @@ designación de un Comité de Transición. El Comité de Transición tendrá rep
 agencia gubernamental o el Departamento que corresponda, Alcalde y de la Legislatura Municipal
 del municipio correspondiente. La representación de la agencia o Departamento y del Alcalde debe
 incluir personal relacionado con la política pública, asesoramiento legal, bienes raíces, presupuesto
-
 e infraestructura física. La representación de la Legislatura Municipal debe incluir al Presidente y
 un representante de la comisión encargada de los bienes inmuebles, obras públicas y/o adquisición
 de propiedad.
@@ -10662,12 +10737,11 @@ El Comité de Transición tendrá a su cargo las siguientes encomiendas:
 (5) coordinar con el Alcalde y con los representantes de la Legislatura Municipal el
 
 traspaso de la titularidad de la Propiedad Patrimonial del Departamento al municipio.
-(b) Municipio
 
+(b) Municipio
 (1) El Alcalde y la Legislatura Municipal coordinarán la solicitud y aprobación de la
 Ordenanza para la aceptación del traspaso de la Propiedad Patrimonial del
 Departamento.
-
 (2) El Alcalde o su representante designado debe presentar la Certificación para inscripción
 del traspaso de la Propiedad Patrimonial cedida al municipio ante el Registro de la
 Propiedad correspondiente.
@@ -10779,7 +10853,6 @@ En aquellos municipios, que por sus circunstancias particulares o limitaciones f
 necesario o resulte oneroso el establecimiento de una División de Asuntos de la Comunidad, el
 Alcalde podrá asignar la responsabilidad de implementar las disposiciones de este Capítulo a
 cualquier unidad administrativa de funciones compatibles. En tal caso, también deberá aprobarse
-
 una ordenanza estableciendo todo lo necesario para reorganizar la unidad administrativa de que se
 trate y asignarle específicamente las funciones antes mencionadas.
 
@@ -10790,6 +10863,7 @@ siguientes funciones, deberes y facultades:
 (a) Coordinar con las distintas unidades administrativas del gobierno municipal, el desarrollo de
 
 proyectos de obras y mejoras permanentes y programas de beneficio comunal, propuestos a
+
 iniciativa de la División, propuestas por cualquier asociación de ciudadanos, asociación de
 distrito comercial o grupo de ciudadanos.
 (b) Asesorar al Alcalde y a los Directores de las unidades administrativas de los municipios, sobre
@@ -10881,18 +10955,14 @@ las Juntas de Comunidad y el Artículo 3.040, de este Código.
 (l) Evaluar las propuestas de mejoramiento para proyectos de obras o mejoras permanentes de uso
 público para solucionar o atender necesidades urgentes de la población del municipio.
 Asimismo, todo proyecto de obra o mejora permanente deberá ser conforme a las políticas
-
 públicas, leyes, reglamentos y otros documentos del Gobierno Estatal y Municipal
 relacionados con la ordenación territorial y la política pública ambiental.
-
 En la evaluación y adjudicación de las obras y mejoras permanentes de las propuestas
 de mejoramiento, se aplicarán los siguientes criterios:
-
 (1) que estimulen la organización de asociaciones de residentes y asociaciones de distritos
 comerciales y su participación junto al gobierno municipal en la planificación,
 financiamiento, ejecución o mantenimiento de la obra o mejora permanente que se
 proponga;
-
 (2) que fomenten la integración y participación de los recursos humanos que residan en el
 municipio;
 
@@ -10945,6 +11015,7 @@ abandonadas, vacantes o en ruinas para rehabilitarlas y así retornarlas a un us
 tendrá como principios primarios: regresar las propiedades a un estado contributivo productivo
 para el beneficio de los entes gubernamentales de recaudación, conocido en inglés como tax
 coffers; adelantar las causas de las comunidades en la creación de más espacios verdes o espacios
+
 públicos de uso común; y aumentar la existencia local de viviendas asequibles, conocidas en inglés
 como affordable homes, y el desarrollo de viviendas para personas de edad avanzada o égidas.
 
@@ -11040,70 +11111,69 @@ propio nombre.
 dinero, y cumplir con las condiciones y requisitos establecidos, por la Ley 1-
 2012, según enmendada, conocida como “Ley Orgánica de la Oficina de Ética
 Gubernamental de Puerto Rico”.
-
 (vi) Negociar y otorgar contratos de financiamiento, arrendamiento y otros
 instrumentos necesarios o convenientes para el ejercicio de los poderes y
-(vii) funciones del CLB bajo este Artículo, incluyendo: contratos con personas,
+funciones del CLB bajo este Artículo, incluyendo: contratos con personas,
 departamentos, corporaciones, agencias o instrumentalidades designadas o
-(viii) establecidas por el Gobierno de Estados Unidos de América y del Gobierno de
+establecidas por el Gobierno de Estados Unidos de América y del Gobierno de
 Puerto Rico, una de sus ramas o cualquier municipio.
-(ix) Adquirir mediante compra, arrendamiento, donación u otras opciones legales
-(x) propiedades inmuebles y muebles, en cualquier condición, gravada o sin gravar,
-(xi) y derechos sobre terrenos, aunque estos sean inferiores al pleno dominio sobre
-(xii) los mismos, para la construcción, operación o mantenimiento de cualquier
-(xiii) proyecto que el CLB estime necesario; disponiéndose, sin embargo, que no se
-(xiv) le requerirá al CLB adquirir ningún derecho sobre propiedad en relación con el
+(vii) Adquirir mediante compra, arrendamiento, donación u otras opciones legales
+propiedades inmuebles y muebles, en cualquier condición, gravada o sin gravar,
+y derechos sobre terrenos, aunque estos sean inferiores al pleno dominio sobre
+
+los mismos, para la construcción, operación o mantenimiento de cualquier
+proyecto que el CLB estime necesario; disponiéndose, sin embargo, que no se
+le requerirá al CLB adquirir ningún derecho sobre propiedad en relación con el
 financiamiento de cualquier proyecto. Para esto se creará una lista de guías o
 criterios específicos para la consideración de propiedades que pretendan formar
 parte de cualquier proyecto del CLB.
-Requerir, cuando así lo estime necesario, que en los proyectos se hagan
+(viii) Requerir, cuando así lo estime necesario, que en los proyectos se hagan
 convenios o contratos con agencias del Gobierno de Puerto Rico o
 instrumentalidades designadas o establecidas por el Gobierno de Estados
 Unidos de América, para la planificación, construcción, apertura, nivelación y
 cierre de calles, carreteras, caminos, callejones u otros o para que se provean
 los servicios de utilidades públicas u otros tipos de servicios relacionados con
 los proyectos.
-Vender, arrendar, ceder, transferir, traspasar, permutar, hipotecar o de otra
+(ix) Vender, arrendar, ceder, transferir, traspasar, permutar, hipotecar o de otra
 forma disponer o gravar cualquier proyecto según lo establezcan las leyes
 concernidas a estos propósitos.
-Conceder opciones para la compra de cualquier proyecto o renovación de
+(x) Conceder opciones para la compra de cualquier proyecto o renovación de
 arrendamiento concertado por el CLB en relación con cualquiera de sus
 proyectos.
-Dar en garantía o ceder cualesquiera fondos, dineros, rentas, derechos o
+(xi) Dar en garantía o ceder cualesquiera fondos, dineros, rentas, derechos o
 cualquier otro ingreso, así como el producto de la venta de propiedades bajo
 pólizas de seguros o de expropiaciones.
-Tomar préstamo y emitir en evidencia bonos del CLB con el propósito de
+(xii) Tomar préstamo y emitir en evidencia bonos del CLB con el propósito de
 proveer fondos para pagar proyectos.
-Hipotecar o dar en garantía, para el pago del principal o de los intereses sobre
+(xiii) Hipotecar o dar en garantía, para el pago del principal o de los intereses sobre
 cualesquiera bonos emitidos o de cualquier acuerdo de financiamiento hecho
 en relación con los mismos, cualesquiera o todos los proyectos que fueren
 entonces de su propiedad.
-Construir, adquirir, poseer, reparar, mantener, ampliar, mejorar, rehabilitar,
+(xiv) Construir, adquirir, poseer, reparar, mantener, ampliar, mejorar, rehabilitar,
 renovar, amueblar y equipar o solicitar que se construyan, adquieran, reparen,
 mantengan, extiendan, mejoren, rehabiliten, renueven, amueblen y equipe
 cualquier proyecto. Pagar la totalidad o parte del costo de éstos, del producto
 de los bonos del CLB o de cualquier aportación, regalo, donación, o de
 cualesquiera otros fondos provistos al CLB para tales propósitos.
-
 (xv) Fijar, imponer y cobrar rentas, derechos y otros cargos, por el uso, disfrute o
 por cualquier actividad relacionada con sus propiedades o proyectos.
-
 (xvi) Demoler estructuras, cuando así se requiera, siguiendo el proceso
 preestablecido en las leyes que regulan estas actividades y en el reglamento o
 reglamentos establecidos por el CLB.
-
 (xvii) Renovar arrendamientos o vender propiedades a propietarios responsables.
 (xviii) Solicitar el saneamiento de la titularidad, extinción de deudas contributivas
-
 sobre propiedades o estructuras abandonadas a las agencias locales y las
 agencias federales pertinentes.
 (xix) Adquirir y mantener propiedades para futuro uso público.
+
 (xx) Restablecer las propiedades desocupadas, abandonadas o en ruinas a un estado
 contributivo productivo para el beneficio de las agencias gubernamentales de
 recaudación, en un tiempo razonable.
+
 (xxi) Apoyar las causas de las comunidades en la creación de espacios verdes.
 (xxii) Aumentar la existencia local de viviendas asequibles.
 (xxiii) Promover el Clean and Green Architecture, así como los Brownfield
+
 Redevelopments contenidos en los programas del U. S. Department of Housing
 and Urban Development (HUD) y del Environmental Protection Agency (EPA),
 respectivamente, así como cualquier otro programa municipal, estatal, federal,
@@ -11132,7 +11202,6 @@ municipio y la Junta de Planificación, los cuales se publicarán en la página 
 internet del CLB y habrá al menos una copia física para ser inspeccionada por
 el público en general en la oficina del CLB. Estos inventarios deberán
 categorizar las propiedades y ser revisados anualmente. Además, el CLB
-
 preparará un informe anual, el cual será remitido a la Junta, al Alcalde y a la
 Legislatura Municipal conteniendo dicha información.
 (xxix) Ser el organismo financiador y ente complementario para las Corporaciones de
@@ -11142,11 +11211,14 @@ Corporations (CDC).
 (xxxi) Informar y divulgar, de la manera más amplia, a las comunidades y
 comerciantes de su municipio las gestiones que están realizando y cómo se
 pueden beneficiar, de este ser el caso.
+
 (xxxii) Ejercer los poderes que le han sido conferidos y realizar cualquier acción
 necesaria, conveniente o deseable para llevar a cabo sus propósitos.
+
 El CLB no suscribirá ningún contrato de financiamiento si el deudor, en unión a su
 garante, de ser necesario, no es financieramente responsable y no está completamente
 capacitado y dispuesto a cumplir con sus obligaciones.
+
 Además, tendrá la facultad para efectuar emisiones de bonos para la debida
 rehabilitación de los cascos urbanos, con las garantías de los programas de las agencias
 federales aplicables. También, será el organismo financiador y entidad complementaria de las
@@ -11177,12 +11249,10 @@ país que actúe como depositario del producto de los bonos, ingresos u otros di
 otorguen aquellas fianzas de indemnización o den en garantía aquellos valores que le requiera el
 CLB. Además, el contrato de fideicomiso podrá contener en el mismo todas aquellas disposiciones
 que el CLB considere razonable y propio para la seguridad de los tenedores de los bonos.
-
 Se le requiere al CLB obtener al máximo posible, aportaciones, préstamos, donaciones, seguros
 hipotecarios, garantías y cualquier otra ayuda financiera que exista o que pueda estar disponible a
 través de agencias del Gobierno estatal o federal y cumplir con los requisitos incidentales a dicha
 ayuda.
-
 Los bonos emitidos por el CLB no constituirán una deuda del municipio, ni del Gobierno de
 Puerto Rico, ni de sus instrumentalidades. De igual manera, el municipio no será responsable por
 los mismos y dichos bonos serán pagaderos solamente de aquellos fondos o garantías establecidas
@@ -11227,7 +11297,6 @@ convocatoria a los fines de solicitar recomendaciones para conformar dicho Conse
 
 El Consejo Asesor funcionará como una estructura administrativa horizontal donde no existen
 niveles jerárquicos. Su responsabilidad principal será obtener el insumo de las necesidades de las
-
 comunidades, asesorar a la Junta del CLB y garantizar que las decisiones que se tomen en la Junta
 del CLB, se ejercen a beneficio de los mejores intereses de las comunidades.
 
@@ -11339,6 +11408,7 @@ Capítulo.
 susceptible de ser reparada, o de que se le provea limpieza y mantenimiento adecuados,
 expedirá una orden exponiendo la naturaleza de las reparaciones, o labores de limpieza
 y mantenimiento que deban realizarse, y concederá un término de tiempo razonable,
+
 que no será mayor de treinta (30) días, para que se concluyan las reparaciones o labores
 de limpieza y mantenimiento. A petición de parte, por razón justificada y circunstancias
 extraordinarias así evidenciadas mediante prueba fehaciente, se demuestre qué se están
@@ -11350,7 +11420,6 @@ establecido, el Oficial Examinador estará en posición de tomar aquella determi
 que estime pertinente sobre conceder una prórroga adicional para concluir dichas
 reparaciones o labores. En ningún caso el conjunto de prórrogas excederá de un (1)
 año.
-
 (c) Si se determina que la propiedad sí debe declararse como estorbo público, y que no es
 susceptible de ser reparada, se ordenará su demolición y limpieza, por cuenta del
 propietario, poseedor o persona con interés, dentro de un término de tiempo razonable,
@@ -11370,7 +11439,6 @@ Artículo 4.010 — Declaración de Estorbo Público (21 L.P.R.A. § 7634)
 Cuando el propietario, poseedor o persona con interés sea notificado conforme a lo dispuesto
 en el Artículo 4.008 de este Código, y no compareciere en forma alguna a oponerse a la
 identificación de la propiedad como estorbo público; o luego de expedida una orden a tenor con lo
-
 dispuesto en el inciso (b) o el inciso (c) del Artículo 4.009 de este Código no cumpliere con la
 misma, el municipio podrá declarar la propiedad como estorbo público.
 
@@ -11387,6 +11455,7 @@ serán aquellas que mediante evaluación del municipio eliminen la condición no
 de la propiedad para asegurar la salud y seguridad de vecinos y ciudadanos. Además, tendrá
 derecho a reclamar por todos los gastos incurridos en dicha gestión. Los gastos incurridos y no
 recobrados por el municipio en la gestión de limpieza o eliminación de la condición nociva o
+
 perjudicial constituirán un gravamen sobre la propiedad equivalente a una hipoteca legal tácita,
 según definido en las distintas leyes de Puerto Rico, subordinado únicamente en carácter de
 prioridad al gravamen de contribuciones adeudadas sobre la propiedad inmueble dispuesto en este
@@ -11417,17 +11486,13 @@ mantenimiento de la propiedad, deberá consignar en una cuenta separada del fond
 municipio el balance restante.
 
 La declaración de estorbo público tendrá los siguientes efectos:
-
 (a) El municipio podrá disponer la rotulación oficial del inmueble declarado como estorbo
 público.
-
 (b) El municipio podrá realizar la tasación de la propiedad, a través de un tasador con
 licencia para ejercer en Puerto Rico, o solicitar la misma al CRIM para determinar su
 valor en el mercado.
-
 (c) El municipio podrá solicitar al Centro de Recaudación de Ingresos Municipales la
 certificación de deuda de contribución sobre la propiedad.
-
 (d) El municipio podrá expropiar el inmueble por motivo de utilidad pública, vivienda
 asequible o conforme a las disposiciones del procedimiento sumario aquí establecido.
 El municipio, también podrá embargar, gravar y ejecutar la propiedad conforme a los
@@ -11436,6 +11501,7 @@ tenga deudas, intereses, recargos o penalidades con el Centro de Recaudación de
 Ingresos Municipales sobre la contribución a la propiedad se le restará la cantidad
 adeudada al valor de tasación al momento de calcular la justa compensación. Una vez
 se le transfiera la titularidad al municipio, toda deuda, intereses, recargo o penalidades
+
 con el Centro de Recaudación de Ingresos Municipales será cancelada en su totalidad.
 Así también, se descontará la cantidad adeudada por concepto de multas y los gastos
 de limpieza y de mantenimiento de la propiedad, en que el municipio haya incurrido.
@@ -11443,7 +11509,6 @@ Una vez se le transfiera la titularidad al municipio, en los casos que dicha exp
 sea por motivo de utilidad pública o vivienda asequible, toda deuda, intereses, recargo
 o penalidades de contribuciones sobre la propiedad con el Centro de Recaudación de
 Ingresos Municipales será cancelada en su totalidad.
-
 (e) Cuando un inmueble declarado estorbo público no tenga titular o dueño vivo alguno ni
 heredero que lo reclame, aplicarán las disposiciones respecto a la herencia ab intestato
 del Código Civil. Cuando el inmueble tenga heredero(s) que lo reclamen, pero hayan
@@ -11518,7 +11583,6 @@ solicitante-adquirente por el municipio.
 
 (d) De no ser suficiente la cantidad suministrada por el adquiriente para cubrir el justo
 valor de la propiedad, intereses, las costas del procedimiento, incluyendo estudio de
-
 título, emplazamiento, gastos notariales e inscripción de título en el Registro de la
 Propiedad, así como para cubrir cualquier suma adicional que se requiera por el
 Tribunal de Primera Instancia como justa compensación, será responsabilidad del
@@ -11527,11 +11591,13 @@ municipio no realizará el traspaso de la titularidad de la propiedad al adquiri
 que éste no salde cualquier suma que adeude por motivo del proceso. El municipio
 estará facultado por disposición de este Código de realizar las acciones de cobro
 pertinentes contra el adquiriente y anotarle embargo contra sus bienes.
+
 (e) El adquiriente será responsable de cubrir cualquier cantidad que se imponga como justa
 compensación, intereses, costas, penalidades, sanciones, gastos del litigio y honorarios
 de abogados en aquellos casos que decida desistir de la expropiación estando el caso
 ya presentado. De igual forma, será responsabilidad del adquiriente el cubrir cualquier
 cantidad que se imponga como justa compensación, intereses, costas, penalidades,
+
 sanciones, gastos del litigio y honorarios de abogados en aquellos casos que por falta
 de su cooperación o por falta de proveer los fondos el municipio tenga que desistir del
 pleito de expropiación o el Tribunal desestime el mismo.
@@ -11582,14 +11648,13 @@ comparezcan al tribunal mediante las alegaciones responsivas contenidas en su
 contestación a la demanda. En caso de que el demandado comparezca al procedimiento, el
 municipio sólo podrá descontar de la justa compensación que debe consignar, la cantidad
 adeudada de contribuciones sobre la propiedad y la cantidad adeudada por concepto de
+
 multas y los gastos de limpieza y de mantenimiento de la propiedad, en que el municipio
 haya incurrido, según lo dispuesto en el Artículo 4.010 de este Código.
-
 (g) Una vez el tribunal emita una sentencia estableciendo en ella la justa compensación,
 cualquier persona que tenga derecho a esta, tendrá tres (3) años para reclamarla.
 Transcurrido dicho término el derecho a reclamar la cuantía determinada por el tribunal
 estará prescrito.
-
 El municipio, mediante ordenanza municipal aprobada por la Legislatura Municipal y firmada
 por el Alcalde, adoptará aquellos requisitos y normas para la transferencia o venta de las
 propiedades adquiridas por compra o mediante el procedimiento sumario de expropiación aquí
@@ -11660,12 +11725,13 @@ podrá presentar sus argumentos y exponer su testimonio.
 (d) Que la notificación, será conforme al Artículo 4.017, de este Código, e incluirá un
 aviso, a los efectos de, que se celebrará una audiencia ante el funcionario público, o el
 agente que este designe, y la fecha, hora y lugar de la audiencia. La audiencia será
-
 programada, en un término no menor de diez (10) días ni mayor de treinta (30) días
 laborables, posteriores a la fecha de la notificación de la querella.
+
 (e) Que en los casos en que el funcionario público considere, a iniciativa propia, que alguna
 vivienda es inadecuada para ser habitada, se procederá según se dispone en este
 Artículo.
+
 (f) Que si después de tales notificaciones y audiencias, el funcionario público determina
 que la vivienda en cuestión es inadecuada para ser habitada, expresará por escrito los
 hechos que aduzca en apoyo de tal determinación y expedirá una orden. Dicha orden
@@ -11673,8 +11739,10 @@ se hará notificar al dueño de la vivienda, requiriéndole que repare, modifiqu
 dicha vivienda, a fin de hacerla adecuada para ser habitada o, a opción del dueño, para
 que desocupe y clausure la vivienda como habitación para seres humanos, en los
 términos y condiciones que se dispongan en dicha orden.
+
 (g) Que si el dueño deja de cumplir con tal orden, dentro del término prescrito, el
 funcionario público podrá hacer que la vivienda sea desocupada y clausurada; que el
+
 funcionario público podrá hacer que se fije a la entrada principal de cualquier vivienda
 así clausurada, un rótulo con la siguiente inscripción: “Este edificio es inadecuado
 para habitarse; es ilegal y queda prohibido su uso u ocupación como vivienda para
@@ -13264,13 +13332,14 @@ Territorial.
 especiales; y
 (5) establecer planes para el manejo de los recursos naturales y agrícolas.
 Dentro del suelo rústico el Plan Territorial establecerá dos (2) categorías:
-(1) Suelo rústico común. — Es aquel no contemplado para uso urbano o urbanizable en
-un Plan Territorial debido, entre otros, a que el suelo urbano o urbanizable clasificado
-por el Plan es suficiente para acomodar el desarrollo urbano esperado.
-(2) Suelo rústico especialmente protegido. — Es aquel no contemplado para uso urbano o
-urbanizable en un Plan Territorial, y que por su especial ubicación, topografía, valor
-estético, arqueológico o ecológico, recursos naturales únicos u otros atributos, se
-identifica como un terreno que nunca deberá utilizarse como suelo urbano.
+(1) Suelo rústico común. — Es aquel no contemplado para uso urbano o urbanizable
+en un Plan Territorial debido, entre otros, a que el suelo urbano o urbanizable
+clasificado por el Plan es suficiente para acomodar el desarrollo urbano esperado.
+(2) Suelo rústico especialmente protegido. — Es aquel no contemplado para uso
+urbano o urbanizable en un Plan Territorial, y que por su especial ubicación,
+topografía, valor estético, arqueológico o ecológico, recursos naturales únicos u
+otros atributos, se identifica como un terreno que nunca deberá utilizarse como
+suelo urbano.
 
 Artículo 6.008 — El Memorial, el Programa y la Reglamentación del Plan Territorial (21
 L.P.R.A. § 7858)
@@ -13325,9 +13394,9 @@ atender estas necesidades.
 (3) Programa para apoyar la conservación, protección y utilización del suelo rústico, libre
 del proceso urbanizador.
 (4) Programa de Ensanche para el suelo urbanizable programado. Este Programa de
-Ensanche será requisito para la elaboración del Plan de Ensanche y para convertir el suelo
-urbanizable no programado en suelo urbanizable programado. El Programa de Ensanche
-incluirá los siguientes documentos:
+Ensanche será requisito para la elaboración del Plan de Ensanche y para convertir el
+suelo urbanizable no programado en suelo urbanizable programado. El Programa de
+Ensanche incluirá los siguientes documentos:
 (i) Enunciación de metas y objetivos sociales, económicos y físicos para el
 nuevo ensanche.
 (ii) Análisis de las necesidades del ensanche.
@@ -16591,7 +16660,7 @@ Puerto Rico, se distribuirán entre los municipios en la misma proporción que, 
 
 (a) la suma del número de canales de voz instalados en cada municipio guarda a;
 (b) la suma del número de canales de voz instalados en todos los municipios.
-La valoración al primero (1ero) de enero de la planta externa utilizada para servicios de
+La valoración al primero (1ro.) de enero de la planta externa utilizada para servicios de
 telecomunicación personal de radiolocalizadores o bípers y las oficinas centrales utilizadas para
 tales servicios en Puerto Rico, así como cualesquiera otros bienes inmuebles relacionados con el
 servicio de telecomunicación personal de radiolocalizadores o bípers que, aunque están localizados
@@ -18281,8 +18350,11 @@ el CRIM vendrá obligado a tomar toda medida administrativa para cumplir con lo 
 dispuesto. Una vez ocurra el cambio de título de propiedad, entre el Departamento de la
 Vivienda y el ciudadano; el nuevo titular vendrá obligado a cumplir con las disposiciones de
 pago del CRIM correspondientes.
+(ii) Los medicamentos recetados, según dicho término se define en el apartado (a) de la Sección
+4030.12 de la Ley 1-2011, según enmendada, conocida como Código de Rentas Internas de
+Puerto Rico de 2011, según enmendado.
 
-[Enmiendas: Ley 37-2024]
+[Enmiendas: Ley 37-2024; Ley 78-2025]
 
 Artículo 7.093 — Edificios en Construcción; Equipo y Maquinaria para Instalarse o
 Utilizarse—Exención de Contribuciones sobre la Propiedad (21 L.P.R.A. § 8050)
@@ -18293,6 +18365,7 @@ se empezare a construir después de la misma. También estará cubierto por esta
 equipo, materiales y maquinaria que se adquiera para instalarse o utilizarse y se instale o se utilice
 en un edificio o parte en el solar y parte en tal edificio, o exclusivamente en un solar, pero esta
 exención expirará tan pronto se termine tal instalación o utilización y tales equipos, materiales y
+
 maquinaria pasen a formar parte de la obra; pero en ningún caso esta exención estará en vigor por
 más de tres (3) años, a contar desde la fecha en que tal maquinaria, materiales o equipo esté
 disponible en Puerto Rico para su instalación o utilización en una construcción en progreso.
@@ -18305,6 +18378,7 @@ cuales ha sido construido, o empiece a ser ocupado total o parcialmente; pero en
 exención estará en vigor por más de tres (3) años a contar desde la fecha del comienzo de la
 construcción del edificio. La vigencia de esta exención en cuanto a maquinaria, materiales y equipo
 se regirá por lo dispuesto en el Artículo 7.093 de este Capítulo.
+
 Artículo 7.095 — Tributo al Expirar la Exención (21 L.P.R.A. § 8052)
 
 Si la exención contributiva cesare en o después del primero (1ero.) de enero, pero en o antes
@@ -18336,6 +18410,7 @@ Artículo 7.097 — Información Adicional (21 L.P.R.A. § 8054)
 
 El CRIM queda, además, facultado para exigir de cualquier solicitante, como condición previa
 al reconocimiento de la exención, cualquier información adicional que a su juicio fuera necesaria.
+
 Si el solicitante no suministrare, dentro del término de treinta (30) días, o dentro del término
 adicional que le concediere el CRIM para ello, la información solicitada, el CRIM podrá denegar
 el reconocimiento de la exención.
@@ -18424,6 +18499,7 @@ Planificación le notifique, según se dispone en este Artículo, que su propied
 por un proyecto de viviendas, de eliminación de arrabales o de renovación urbana, o dentro de los
 treinta (30) días siguientes a la fecha de la notificación de la imposición contributiva sobre la
 propiedad afectada, cuál de las dos (2) situaciones ocurra primero. En los casos en que el
+
 contribuyente radicare su solicitud fuera de los términos arriba indicados el CRIM le concederá
 tales beneficios prospectivamente, comenzando con el año de imposición corriente si radica la
 solicitud antes del primero (1°) de julio o comenzando con el año siguiente si radica después de
@@ -18468,6 +18544,7 @@ Artículo 7.111 — Comienzo y Duración (21 L.P.R.A. § 8068)
 La exención concedida por los Artículos 7.105 al 7.111 de este Capítulo será efectiva
 comenzando el primero (1°) de enero del año en que la propiedad quedó total o parcialmente
 afectada según lo dispuesto en Artículo 7.105 de este Capítulo si la fecha de tal afectación ocurre
+
 antes del primero (1°) de julio de cualquier año, y durante todo el tiempo en que se mantenga en
 tales condiciones.
 
@@ -18477,7 +18554,6 @@ Oficiales y Planes y Programas de la Junta de Planificación (21 L.P.R.A. § 806
 Por esta parte y previo al trámite que más adelante se dispone, quedan exentas del pago de toda
 contribución aquellas propiedades total o parcialmente afectadas por los Planos o Mapas Oficiales
 de Carreteras y Calles aprobados por la Junta de Planificación de Puerto Rico, así como aquellas
-
 total o parcialmente afectadas por las recomendaciones incluidas por la Junta de Planificación en
 el Plan de Desarrollo Integral de Puerto Rico, el Programa de Inversiones de Cuatro Años o los
 Planes de Usos de Terrenos que establecen la Ley Núm. 75 de 24 de junio de 1975, según
@@ -18514,6 +18590,7 @@ En todos los casos de solares y fincas de mayor cabida que solamente sean afecta
 parcialmente por proyectos gubernamentales y en los que el remanente del terreno puede continuar
 usándose o destinarse al uso permitido por la Junta de Planificación de Puerto Rico, la exención
 contributiva que proveen los Artículos 7.112 al 7.119 de este Capítulo se limitará exclusivamente
+
 a la tasación de la parte de la propiedad afectada, durante todo el tiempo en que se mantenga en
 las condiciones que motivaron la exención.
 
@@ -18524,7 +18601,6 @@ la edificación afectada esté siendo utilizada por su dueño como vivienda prop
 produciendo rentas, quedarán exentos de toda contribución sobre la propiedad en cincuenta por
 ciento (50%) del valor de tasación para fines contributivos sobre el solar y la edificación, mientras
 dure la imposibilidad legal de construir que motiva la exención. Excepto por las estructuras
-
 multipisos de nueva construcción dedicadas exclusivamente al negocio de estacionamiento de
 vehículos, las propiedades que produzcan rentas por estar utilizándose como solares para la venta
 de vehículos de motor nuevos o usados o como áreas de estacionamiento de vehículos, no serán
@@ -18615,7 +18691,6 @@ Igualmente se reducirá en el setenta y cinco por ciento (75%) de su cuantía la
 sobre la propiedad correspondiente al año económico 1992-93 y a cualquier año económico
 siguiente impuesta sobre cualquier propiedad poseída por cualquier organización debidamente
 legalizada bajo las leyes de Puerto Rico sin fines pecuniarios para alquilar a cualquier persona
-
 desplazada como resultado del desarrollo de cualquier proyecto de renovación urbana o de
 viviendas o cualquier acción gubernamental siempre que la propiedad sea utilizada y los cánones
 de arrendamiento fijados de acuerdo con las reglas y reglamentos promulgados por la
@@ -18662,7 +18737,6 @@ negocios de dicha persona natural o jurídica no haya excedido de ciento cincuen
 dólares durante el año natural inmediatamente anterior al año fiscal para el cual se computa la
 contribución. Las personas naturales o jurídicas dedicadas a la manufactura y a la venta de artículos
 de uso y consumo al detal concurrentemente, tendrán derecho a la exoneración que se concede en
-
 los Artículos 7.124 al 7.130 de este Capítulo solo en aquella parte de sus operaciones que
 correspondan propiamente a la venta al detal.
 
@@ -18691,6 +18765,7 @@ y la facultad de imponer contribuciones del Gobierno de Puerto Rico o cualquier 
 el pago del principal o de los intereses sobre cualesquiera bonos o pagarés del Gobierno de Puerto
 Rico o de cualquier municipio, ni menoscaba la garantía de compromisos de tal naturaleza hechos
 de aquí en adelante de acuerdo con la ley. Si en cualquier año fiscal la Asamblea Legislativa
+
 descontinuase la asignación provista en el Artículo 7.128 de este Capítulo, la exoneración
 concedida por los Artículos 7.124 al 7.130 de este Capítulo del pago de contribuciones sobre la
 propiedad impuestas por el Gobierno y los municipios, según sea el caso, quedará suspendida por
@@ -18708,7 +18783,6 @@ fondos disponibles en el Tesoro Estatal, una cantidad igual a la de las contribu
 propiedad no cobrada como resultado de la referida exoneración que fuere concedida con
 anterioridad al 1 de julio de 1991, y que estuviere impuesta por los municipios a la fecha de la
 aprobación de este Código hasta un máximo de un dos por ciento (2%). El Secretario del
-
 Departamento de Hacienda remitirá dicha cantidad al Fideicomiso General del CRIM tan pronto
 le sea asignada, para la distribución correspondiente.
 
@@ -18795,13 +18869,12 @@ procedimiento que a esos fines establezca. Cuando el dueño de la propiedad est�
 fuera de Puerto Rico, o no pueda ser localizado o identificado, esta responsabilidad recaerá en
 la persona que tenga la posesión de dicha propiedad. Dicha planilla se rendirá bajo las
 penalidades de perjurio. En el caso de corporaciones, la planilla deberá estar jurada por el
-
 presidente, vicepresidente u otro oficial principal y por el tesorero o subtesorero y, en el caso
 de una sociedad, por un socio gestor.
-
 En el caso de corporaciones cuyo ingreso bruto exceda de tres millones (3,000,000) de
 dólares, podrá ser juramentada de manera electrónica conforme al procedimiento que a estos
 fines establezca el CRIM.
+
 (b) Personas no sujetas al pago de contribución — Los individuos, sociedades o asociaciones que
 al 1° de enero de cada año posean o tengan bajo su control exclusivamente propiedad exenta
 de la imposición de contribuciones según se enumeran en los Artículos 7.092 y 7.124 de este
@@ -18812,15 +18885,20 @@ exonerada de la imposición de contribuciones según se establece en esta parte,
 propiedad sujeta a contribución, vendrán obligadas a rendir la planilla de contribución sobre la
 propiedad mueble, incluyendo en la misma la propiedad exenta y exonerada así como la sujeta
 a contribución.
+
 (c) Planillas acompañadas de estados financieros auditados y otros documentos preparados por
-contadores públicos autorizados — Disponiéndose que para antes del 1 de enero de 2023, toda
-persona natural o jurídica dedicada a industria o negocio o dedicada a la producción de ingresos
-en Puerto Rico, que venga obligada, conforme a la Sección 1061.15 de la Ley 1-2011, según
-enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011” a someter, o
-que voluntariamente presente ante el Secretario de Hacienda, estados financieros auditados por
-un contador público autorizado con licencia expedida por el Gobierno de Puerto Rico, deberá
-someter la planilla de contribución sobre la propiedad mueble junto con estados financieros.
-Además, la planilla de contribución sobre la propiedad mueble será acompañada de:
+contadores públicos autorizados — Planillas acompañadas de estados financieros auditados y
+otros documentos preparados por contadores públicos autorizados — Disponiéndose que para
+todo año contributivo comenzado después del 31 de diciembre de 2021, toda persona natural
+o jurídica dedicada a industria o negocio o dedicada a la producción de ingresos en Puerto
+Rico, que venga obligada, conforme a la Sección 1061.15 de la Ley 1-2011, según enmendada,
+conocida como “Código de Rentas Internas de Puerto Rico de 2011” a someter, o que
+voluntariamente presente ante el Secretario de Hacienda, estados financieros auditados por un
+contador público autorizado con licencia expedida por el Gobierno de Puerto Rico, deberá
+
+someter la planilla de contribución sobre la propiedad mueble junto con estados financieros
+auditados. Además, para años contributivos comenzados antes del 1 de enero de 2023, la
+planilla de contribución sobre la propiedad mueble será́ acompañada de:
 
 (1) Información suplementaria, subyacente a los estados financieros y otros récords
 utilizados para preparar los estados financieros y sometida a los procedimientos de
@@ -18841,7 +18919,6 @@ primero (1°) de enero, que se acreditó a la cuenta de banco luego del primero
 de exención contributiva, un desglose del valor en los libros de aquellos activos,
 que al primero (1°) de enero no están siendo utilizados en la operación exenta;
 y
-
 (iv) el monto de los ajustes de inventario, si alguno, para cada uno de los meses del
 año calendario; y contributivo de ser diferente al año calendario.
 
@@ -18868,15 +18945,17 @@ Las disposiciones de este apartado (c) relacionado a la obligación de someter
 información suplementaria aplicará únicamente en aquellos casos en que dicho informe
 suplementaria sea requerido conforme a la Sección 1061.15 de la Ley 1-2011, según
 enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011.”
+
 (d) El CRIM señalará anualmente, como parte de las instrucciones de la planilla a rendirse, el total
 de los por cientos de contribución estatal o municipal sobre propiedad mueble correspondiente.
+
 (e) Dejar de rendir de manera electrónica — Cualquier contribuyente a quien le es requerido
 someter la declaración de contribución sobre la propiedad mueble de manera electrónica,
 conforme al procedimiento que establezca el CRIM, y no rinda la misma de ese modo, se
 considerará que ha incumplido con su obligación, por lo que estará sujeto a las penalidades por
 dejar de rendir las mismas, según dispuesto en el Artículo 7.161 de este Código.
 
-[Enmiendas: Ley 52-2022, Art. 76]
+[Enmiendas: Ley 52-2022, Art. 76; Ley 65-2025]
 
 Artículo 7.136 — Valoración y Cómputo de la Contribución (21 L.P.R.A. § 8093)
 
@@ -18916,29 +18995,26 @@ contribución sobre ingresos.
 (c) Prórroga adicional — La Junta de Gobierno del CRIM podrá, bajo aquellas reglas y
 reglamentos que prescriba, conceder además de la prórroga automática, en el caso de
 contribuyentes que no sean corporaciones, una prórroga razonable para rendir las planillas.
+
 Esta prórroga adicional no excederá de sesenta (60) días, excepto en el caso de individuos que
 estuviesen fuera de Puerto Rico, en cuyo caso la prórroga adicional no excederá de ciento
 cincuenta (150) días.
-
 (d) Pagos en exceso — Se autoriza al CRIM para que en aquellos casos en que el contribuyente
 hiciera un pago en exceso de la contribución impuesta por este Código, acredite el monto de
 dicho pago en exceso contra la contribución sobre la propiedad inmueble pendiente de pago.
 Si el contribuyente no adeudara contribución alguna, sobre la propiedad inmueble el CRIM
 podrá reintegrar el remanente o acreditarlo contra la contribución pagadera en el próximo año,
 a opción del contribuyente.
-
 (e) Planilla de oficio — Si cualquier persona que viniera obligada a rendir una planilla de
 contribución sobre la propiedad mueble dejare de rendir la misma en la fecha prescrita por este
 Capítulo, el CRIM preparará la planilla a base de la información que mediante investigación
 pueda obtener. Cualquier planilla así hecha y suscrita por el CRIM o cualquier funcionario o
 empleado en quien éste delegue, será correcta prima facie y suficiente para todos los efectos
 legales.
-
 (f) Obligación de pagar la contribución estimada — Todo contribuyente sujeto al pago de
 contribución sobre la propiedad mueble deberá, en la fecha dispuesta en el inciso (h) de este
 Artículo, pagar una contribución estimada para el año contributivo. El pago se realizará por
 medios electrónicos, conforme al procedimiento que establezca el CRIM.
-
 (g) Cómputo de la contribución estimada e información requerida — El cómputo de la
 contribución estimada establecida bajo el inciso (f) de este Artículo se hará utilizando un
 cálculo aproximado de la propiedad mueble tributable que pueda razonablemente estimarse
@@ -18947,8 +19023,8 @@ correspondiente al año contributivo anterior. Al momento de realizar los pagos 
 estimada, el contribuyente deberá incluir con dicho pago aquella otra información, a los fines
 de hacer cumplir las disposiciones de esta parte, que se establezca por reglamento o cualquier
 determinación de carácter público que se emita a estos efectos.
-
 (h) Fecha de vencimiento de los pagos de la contribución estimada.
+
 (1) Regla general — La fecha de vencimiento del primer pago de la contribución estimada
 requerida bajo el inciso (f) de este Artículo será el decimoquinto día del mes de agosto,
 excepto lo dispuesto en la cláusula (2) de este inciso. En este caso, la contribución
@@ -18959,12 +19035,14 @@ decimoquinto día del mes de mayo. Cuando la fecha de vencimiento para realizar
 cualquiera de los cuatro (4) plazos de la contribución estimada sobre la propiedad
 mueble sea sábado, domingo o día feriado, la fecha de vencimiento será el día hábil
 inmediatamente siguiente.
+
 (2) Excepciones — Si los requisitos del inciso (f) de este Artículo son satisfechos por
 primera vez:
 (i) Después del último día del mes julio y antes del primer día del mes de
 noviembre, la fecha de vencimiento del primer pago será realizado en o antes
 del decimoquinto día del mes de noviembre. En este caso, la contribución
 estimada será pagada en tres (3) plazos iguales. El segundo plazo será pagado
+
 en o antes del decimoquinto día del mes de febrero y el tercer plazo será pagado
 en o antes del decimoquinto día del mes de mayo; o
 (ii) Después del último día del mes de octubre y antes del primer día del mes de
@@ -18980,12 +19058,10 @@ el cómputo de la contribución estimada, los plazos restantes, si algunos, ser�
 proporcionalmente aumentados o disminuidos, según sea el caso, para reflejar el
 aumento o disminución, en la contribución estimada por razón de tal cambio en el
 estimado.
-
 (i) Omisión por corporaciones de pagar la contribución estimada — En caso de que se dejare de
 pagar un plazo de la contribución estimada dentro del término prescrito o se realizare un pago
 incompleto de un plazo de la contribución estimada, se adicionará a la contribución el diez por
 ciento (10%) del monto no pagado de tal plazo. Para estos fines, la contribución estimada será
-
 el noventa por ciento (90%) de la contribución de dicho año contributivo o el total de la
 contribución determinada, según surge de la planilla de contribución sobre la propiedad mueble
 radicada para el año contributivo precedente, lo que resulte menor.
@@ -19013,17 +19089,19 @@ determinación final al contribuyente por correo certificado o a la dirección e
 consta en el expediente del contribuyente, con expresión del monto de la fianza que deberá
 prestar el contribuyente a favor, ante y sujeta a la aprobación del CRIM, si deseare recurrir
 ante el Tribunal de Primera Instancia contra dicha determinación de deficiencia. La fianza no
+
 deberá exceder del monto de la deficiencia notificada más intereses sobre la misma
 computados por el periodo de un (1) año adicional al diez por ciento (10%) anual. El CRIM
 tendrá un término de seis (6) meses para resolver y notificar su determinación final y de no
 cumplir con este término, prevalecerá la contribución original previo a la diferencia.
-
 (c) Si el contribuyente no estuviere conforme a la determinación final de deficiencia notificada
 por el CRIM, independientemente de que haya solicitado Vista Administrativa o no, podrá
 recurrir al Tribunal de Primera Instancia dentro del término de treinta (30) días a partir de la
 fecha de depósito de la determinación final del CRIM siempre que dicho contribuyente:
+
 (1) Pague bajo protesta dicha deficiencia; o
 (2) Pague la parte de la deficiencia con la que estuviere conforme y preste fianza por la
+
 cantidad con la cual no estuviere conforme más los intereses por un (1) año adicional
 sobre la deficiencia no pagada a razón del diez (10) por ciento anual; o
 (3) Preste fianza por el monto total de la deficiencia si no estuviere conforme con dicho
@@ -19031,11 +19109,9 @@ monto total, más los intereses sobre la misma por un (1) año adicional a razó
 por ciento (10%) anual; y
 (4) La fianza, en cualquiera de los casos será prestada a favor del CRIM, ante éste y sujeta
 a su aprobación.
-
 (d) Si el contribuyente no presentare demanda ante el Tribunal de Primera Instancia contra una
 determinación final de deficiencia, será tasada y deberá pagarse mediante notificación y
 requerimiento del CRIM o su representante.
-
 (e) En los casos en que el contribuyente presentare demanda ante el Tribunal de Primera Instancia
 contra una determinación final de deficiencia notificándole en la forma provista en este
 Artículo las sentencias finales del Tribunal de Primera Instancia dictadas en los méritos de la
@@ -19047,7 +19123,6 @@ cómputo de la contribución y dicha sentencia no se considerará final, y el t�
 comenzará a contar para las partes sino a partir de la fecha del archivo en autos de la
 notificación al contribuyente y al CRIM de la resolución del Tribunal de Primera Instancia
 aprobando el cómputo de la contribución determinada por dicho tribunal.
-
 (f) No se hará la tasación de una deficiencia con respecto a la contribución impuesta por ley, ni se
 comenzará o tramitará procedimiento de apremio para su cobro, antes de que la notificación
 de la determinación final a que se refiere este Artículo haya sido enviada por correo certificado
@@ -19056,7 +19131,6 @@ del término concedido por este Capítulo al contribuyente para recurrir ante el
 dicha determinación final, y si hubiere recurrido ante el Tribunal de Primera Instancia contra
 dicha determinación final, y si se hubiere recurrido ante el Tribunal de Primera Instancia, hasta
 que la sentencia del tribunal sea firme.
-
 (g) El contribuyente tendrá en cualquier momento el derecho, mediante notificación por escrito
 archivada con el CRIM, de renunciar a las restricciones sobre la tasación y cobro de la totalidad
 o de cualquier parte de la deficiencia, provista en este artículo.
@@ -19080,7 +19154,6 @@ requisito de pago, excepto como se dispone más adelante en los incisos (c) y (d
 Tribunal de la facultad para conocer de la apelación en sus méritos. Si se resolviere finalmente
 que no existe la deficiencia determinada por el Tribunal de Primera Instancia o parte de la
 misma, y el contribuyente hubiere pagado total o parcialmente dicha deficiencia al apelar, el
-
 CRIM procederá a reintegrarle, con cargo a cualesquiera de sus fondos disponibles, la cantidad
 que proceda de conformidad con la sentencia del Tribunal, más los intereses anuales dispuestos
 por ley sobre el monto a reintegrarse computados desde la fecha del pago. Si el CRIM apelare
@@ -19089,6 +19162,7 @@ todo o en parte, o si habiendo apelado el contribuyente, éste no hubiere pagado
 la contribución, en cualquiera de dichos casos en que la sentencia final, firme e inapelable,
 fuere favorable al CRIM, la deficiencia determinada en apelación, o la parte de la misma no
 pagada, será tasada y deberá pagarse mediante notificación y requerimiento del CRIM.
+
 (c) En el caso de un contribuyente que apelare de la sentencia del Tribunal de Primera Instancia
 determinando una deficiencia y no pudiere cumplir con el requisito del pago de deficiencia, o
 solo pudiere pagar parte de la deficiencia, el Tribunal de Apelaciones podrá ordenar, siempre
@@ -19107,6 +19181,7 @@ a satisfacción del Tribunal, en cantidad suficiente para responder de la defici
 intereses por un período razonable; o (3) que el contribuyente pague parte de la deficiencia y
 la parte no pagada se afiance en cualquiera de las formas anteriormente previstas en las
 cláusulas (1) y (2).
+
 (d) Si el Tribunal de Apelaciones determinare que el contribuyente puede pagar la deficiencia, o
 parte de la misma, o que debe prestar una fianza, el contribuyente deberá proceder al pago de
 la deficiencia, o de la parte determinada, o a prestar la fianza, dentro del término de treinta (30)
@@ -19150,6 +19225,7 @@ de la contribución a no ser por el error matemático, tal notificación no ser�
 fines de este Capítulo como una notificación de deficiencia, y el contribuyente no tendrá derecho
 a radicar recurso ante el Tribunal de Primera Instancia contra dicha notificación, ni dicha tasación
 o el cobro estarán prohibidos por las disposiciones antes mencionadas. No obstante, el
+
 contribuyente podrá solicitar la revisión de dicho error matemático a través del proceso de revisión
 del CRIM establecido mediante reglamento.
 
@@ -19196,6 +19272,7 @@ cumplimiento de cualquier citación o requerimiento expedido por el CRIM o sus a
 acuerdo con la Ley y para exigir la presentación de cualquier evidencia, documental o de otra
 índole que el CRIM o sus agentes hayan requerido previamente. El incumplimiento de tales
 órdenes será constitutivo de desacato al Tribunal.
+
 (b) Ninguna persona natural o jurídica podrá negarse a cumplir una citación o requerimiento del
 CRIM o sus agentes, o una orden judicial expedida de acuerdo con las disposiciones de este
 Código, alegando que el testimonio o la evidencia requerida habría de incriminarle o dar lugar
@@ -19204,6 +19281,7 @@ penalidad con motivo de o por ninguna transacción, asunto o hecho acerca de los
 obligue a declarar o producir evidencia después de haber reclamado su privilegio de no
 incriminarse a sí mismo, salvo que quien así declare no estará exento de procesamiento y
 castigo por perjurio cometido al prestar tal declaración.
+
 (c) Tendrá competencia en los procedimientos dispuestos por este Artículo la sala del Tribunal de
 Primera Instancia de Puerto Rico en cuya demarcación territorial residiere la persona citada o
 requerida.
@@ -19212,7 +19290,6 @@ Artículo 7.146 — Contribución Mueble de Sociedades (21 L.P.R.A. § 8103)
 
 Los socios de casas mercantiles o de otros negocios, ya residan en un mismo lugar, o ya en
 lugares distintos, estarán sujetos mancomunadamente al pago de la contribución bajo su razón
-
 social, en el lugar en que sus negocios estén establecidos, por todos los bienes muebles empleados
 en éstos, incluyendo toda clase de buques o embarcaciones, botes y lanchas, excepto cuando estos
 de acuerdo al inciso (i) del Artículo 7.092 estén exentos de contribución. En caso de que los socios
@@ -19257,7 +19334,6 @@ llevare sistema de contabilidad alguno, la determinación del inventario promedi
 fabricante, comerciante o negociante será hecha de acuerdo con el método que refleje claramente
 su valor, y podrá tomarse el valor de las existencias a la fecha de la tasación del cómputo de la
 contribución, según lo establece este Código, en cuyo caso el valor del inventario promedio anual
-
 representará el costo de reposición o reproducción para el traficante durante el año próximo
 anterior a la fecha de valoración, más no su precio de venta al detal. Lo anterior estará sujeto a que
 no se limitarán las formas de determinación claramente y con exactitud el inventario promedio del
@@ -19285,6 +19361,7 @@ están localizados, y que sean propiedad de una persona que opere o provea cualq
 telecomunicación en Puerto Rico, serán tasados con cargo a sus dueños y el valor de tasación será
 distribuido entre los municipios de acuerdo a la forma que se dispone más adelante. Dicha regla
 de distribución no será aplicable a los bienes muebles que sean propiedad de una persona que opere
+
 o provea solamente servicios telefónicos de larga distancia intraestatal e interestatal en Puerto
 Rico.
 
@@ -19333,6 +19410,7 @@ relacionados con el servicio de telecomunicación personal de radiolocalizadores
 aunque estén localizados en Puerto Rico, no se pueda identificar el municipio donde están
 localizadas, y que sean propiedad de una persona que opere o provea cualquier servicio de
 telecomunicación personal de radiolocalizadores o bípers en Puerto Rico, se distribuirán entre los
+
 municipios en la misma proporción que, a dicha fecha, (a) la suma del número de frecuencias de
 telecomunicación personal de radiolocalizadores o bípers que dicha persona tiene instaladas en
 cada municipio guarda a, (b) la suma del número de frecuencias de telecomunicación personal de
@@ -19349,7 +19427,6 @@ inmuebles y participaciones en los mismos, de la cual anteriormente aquí se ha 
 agregando una lista y tasación de toda propiedad de que sea dueña, o que posea o tenga dicha
 institución, corporación o compañía. La citada propiedad se anotará detalladamente y dicha lista
 contendrá, además de las contestaciones verdaderas y completas a las preguntas que haga el CRIM,
-
 una relación del capital (y del valor a la par y en el mercado de las acciones del capital, si estuviese
 este dividido en acciones); el valor de la planta y maquinaria que se posea, el importe de los bonos
 emitidos, su valor en el mercado y los nombres y residencias respectivas de los tenedores de dichos
@@ -19378,6 +19455,7 @@ será, en ningún caso, menor que el valor de la propiedad inmueble y mueble ubi
 Rico perteneciente a tal corporación o compañía, incluyendo en la propiedad mueble todas las
 franquicias o concesiones otorgadas a dicha corporación o compañía con arreglo a las leyes de
 Puerto Rico. Todas las obligaciones impuestas a las instituciones, corporaciones o compañías,
+
 incorporadas con arreglo a las leyes de Puerto Rico, o señaladas a sus oficiales, respecto a llenar y
 devolver planillas, bajo declaración jurada o en otra forma, deberán igualmente comprender a las
 corporaciones, que no hayan sido incorporadas en Puerto Rico, y a sus oficiales.
@@ -19516,17 +19594,19 @@ determinada por el CRIM con respecto a una contribución impuesta por el Código
 contribuyente será determinada de acuerdo con lo dispuesto en esta parte. En los casos en que
 administradores judiciales, síndicos de quiebra o cesionarios estuvieren administrando la
 propiedad o los negocios de corporaciones, tales administradores judiciales, síndicos de
+
 quiebra o cesionarios deberán rendir planillas para dichas corporaciones en la misma manera
 y forma en que las corporaciones vienen obligadas a rendir planillas. Cualquier contribución
 adeudada a base de dichas planillas rendidas por administradores judiciales, síndicos de
 quiebra o cesionarios será cobrada en la misma forma que si se cobrara a las corporaciones de
 cuya propiedad o negocio ellos tienen custodia y dominio.
-
 (b) Suspensión de término prescriptivo. —
+
 (1) El término de prescripción para cobrar las deudas cubiertas por una petición de quiebra
 o sindicatura será suspendido por el período comprendido desde la fecha de la
 radicación de la quiebra, o del comienzo de la sindicatura, hasta después de la fecha de
 descargo y el cierre del caso de quiebra, lo que ocurra con posterioridad.
+
 (2) De igual forma, la radicación de una petición de quiebra extenderá el término de
 caducidad de un embargo trabado por el CRIM por el remanente del término pendiente
 de expiración a la fecha de la radicación de la quiebra. El término comenzará
@@ -19565,6 +19645,7 @@ deficiencia tasada.
 (1) Después del descargo del contribuyente y cierre del procedimiento de quiebra o
 sindicatura, el CRIM podrá requerir el pago de cualquier parte de la reclamación
 confirmada por el tribunal, aceptada por el contribuyente e incluida como parte del plan
+
 confirmado y que no fuere descargada ni pagada por el contribuyente, deudor
 reorganizado, ni por el Síndico.
 (2) Luego de la notificación y requerimiento, la deuda podrá ser cobrada mediante
@@ -19584,7 +19665,6 @@ meses. Si se concediere una prórroga, el CRIM podrá requerir del contribuyente
 preste fianza por una cantidad no mayor del doble del monto de la deficiencia, y con
 aquellos fiadores que el CRIM juzgue necesarios para asegurar el pago de la deficiencia
 de acuerdo con los términos de la prórroga. No se concederá prórroga alguna si la
-
 deficiencia se debiera a negligencia, a menosprecio intencional de las reglas y
 reglamentos o a fraude con la intención de evadir la contribución.
 (5) Aquellas deudas contributivas no pagadas a través de la liquidación de una corporación,
@@ -19631,7 +19711,6 @@ Regular (21 L.P.R.A. § 8117)
 El período de prescripción para la tasación de deficiencia, por el CRIM y para el comienzo de
 un procedimiento de apremio o de cualquier otro procedimiento para el cobro de cualquier
 deficiencia, comenzará después del envío por correo certificado o a la dirección electrónica que
-
 consta en el expediente del contribuyente, conforme al procedimiento que establezca, de la
 notificación de la determinación final de deficiencia provisto en el Artículo 7.138 de este Código,
 interrumpido por el período durante el cual el CRIM está impedido de hacer la tasación o de
@@ -19678,9 +19757,9 @@ cantidades adicionales tasadas en relación con la misma, o cualquier adición a
 contribución bajo este Artículo no se pagare totalmente dentro de los diez (10) días
 siguientes a la fecha de la notificación y requerimiento del CRIM, se cobrarán como
 parte de la contribución intereses sobre el monto no pagado al tipo de diez por ciento
-
 (10%) anual, desde la fecha de tal notificación y requerimiento hasta que el mismo sea
 pagado.
+
 (c) Recargo Adicional — En todo caso en que proceda la adición de interés de acuerdo al inciso
 (a) y al Apartado (2) del inciso (b) de este Artículo, se cobrará, además, como parte de la
 contribución y en la misma forma en que se cobraren los intereses, los siguientes recargos:
@@ -19693,19 +19772,23 @@ noventa (90) días, diez por ciento (10%) del monto no pagado; o
 monto no pagado.
 Este inciso no se aplicará en los casos en que se haya concedido prórroga para el pago
 de la contribución y se cumpla con los términos de la misma.
+
 (d) Dejar de rendir planillas; adiciones — En el caso que se dejare de rendir la planilla requerida,
 dentro del término prescrito por este Capítulo, a menos que se demostrare a satisfacción del
 CRIM que tal omisión se debió a causa razonable fuera del control del contribuyente y no a
 descuido voluntario del contribuyente, se adicionará a la contribución las siguientes partidas:
 (1) Cinco por ciento (5%) sobre el monto no pagado si la omisión es por no más de treinta
 (30) días; y
+
 (2) Cinco por ciento (5%) adicional sobre el monto no pagado por cada período o fracción
 de período adicional de treinta (30) días mientras subsista la omisión, sin que se exceda
 de veinticinco por ciento (25%) en total.
+
 (3) Si el contribuyente pagó con su prórroga la totalidad de la contribución menos el
 descuento de cinco por ciento (5%) dispuesto en este capítulo, se adicionará una partida
 a base de dicho cinco por ciento (5%) no pagado.
 La cantidad así adicionada a cualquier contribución será cobrada al mismo tiempo, en
+
 la misma forma y como parte de la contribución a menos que esta haya sido pagada con
 anterioridad al descubrimiento de la omisión, en cuyo caso la cantidad así adicionada será
 cobrada en la misma forma que la contribución.
@@ -19748,9 +19831,9 @@ a un comerciante.
 
 (f) Siempre que una planilla estuviere sujeta a la inspección de cualquier persona se expedirá, a
 solicitud, copia certificada de la misma a dicha persona bajo las reglas y reglamentos prescritos
+
 por la Junta de Gobierno del CRIM, quien fijará un derecho razonable por suministrar dicha
 copia.
-
 (g) El Secretario de Hacienda y cualesquiera otras agencias o instrumentalidades del Gobierno de
 Puerto Rico quedan autorizados para facilitar al CRIM, a instancias del CRIM, aquella
 información de las planillas de la contribución sobre ingresos o de cualquier otra
@@ -19769,7 +19852,6 @@ información que suministre el Secretario de Hacienda o cualquiera otra agencia 
 del Gobierno de Puerto Rico, según provee este capítulo, libro, conteniendo resumen o detalles de
 dichas planillas, sin estar autorizado por el CRIM, excepto según se provee en este Capítulo. Será
 ilegal que cualquier persona imprima o publique en forma alguna, no provista por ley, planilla o
-
 parte de estas o cualquier información, datos o particulares contenidos en ellas, así como cualquier
 información que suministre el Secretario de Hacienda o cualquier otra agencia o instrumentalidad
 del Gobierno de Puerto Rico, según provee este capítulo.
@@ -19797,10 +19879,10 @@ las materias que por ley deban incluirse en dicha planilla, con facultad para to
 dicha persona o personas.
 Ningún contribuyente será sometido a investigación o exámenes innecesarios y
 solamente se hará una inspección para cada año económico de los libros de contabilidad y
+
 récords del contribuyente a menos que el contribuyente solicitare otra cosa o a menos que el
 CRIM, después de la investigación, notificare por escrito al contribuyente que una inspección
 adicional es necesaria.
-
 (b) Responsabilidad de un cesionario — Con el fin de determinar la responsabilidad en derecho o
 en equidad de un cesionario de la propiedad mueble de cualquier persona con respecto a la
 contribución sobre la propiedad impuesta a dicha persona, el CRIM podrá, por conducto de
@@ -19864,7 +19946,6 @@ de cualquier contribución sobre propiedad mueble por ley que voluntariamente de
 dicha planilla, de conservar dichas constancias, o de suministrar dicha información, datos o
 particularidades, impuestas por este Capítulo dentro del término o términos fijado por ley o por
 reglamentos, además de otras penalidades provistas por ley, incurrirá en delito menos grave y
-
 convicta que fuere será sancionado con multa de quinientos (500) dólares o pena de reclusión de
 seis (6) meses, o ambas penas a discreción del tribunal.
 
@@ -19889,9 +19970,9 @@ declaración u otro documento que contuviere, o estuviere autenticado mediante u
 declaración escrita al efecto de que se rinde bajo las penalidades de perjurio, la cual planilla o
 declaración o el cual documento ella no creyere ser ciertos y correctos en cuanto a todo hecho
 pertinente, incurrirá en un delito menos grave y convicta que fuere será sancionada con multa
+
 de quinientos (500) dólares o pena de reclusión de seis (6) meses o ambas penas a discreción
 del Tribunal.
-
 (b) Negativa a Prestar Juramento o Afirmación — toda persona, agente o funcionario de alguna
 institución, corporación o compañía que intencionalmente omita o se niegue a prestar y
 suscribir alguno de los juramentos, declaraciones juradas o afirmación exigida por este Código
@@ -19899,7 +19980,6 @@ o que sin justa causa se negare a contestar cualquier interrogatorio que el CRIM
 representantes o tasador así le requiera, incurrirá en delito menos grave y convicta que fuere
 será sancionada con una multa de quinientos (500) dólares o pena de reclusión de seis (6) meses
 o ambas penas a discreción del Tribunal.
-
 (c) Firma que se presume auténtica — El hecho de que el nombre de un individuo aparezca
 firmado en una planilla, declaración u otro documento radicado será prueba prima facie, para
 todos los fines, de que efectivamente él firmó la planilla, declaración u otro documento.
@@ -19911,19 +19991,14 @@ en quien se delegaren funciones que actuando por autoridad de este Capítulo inc
 cualesquiera de los actos que a continuación se enumeran, estará incurso de delito grave y
 convicto que fuere será sancionado con multa de cinco mil (5,000) dólares o pena de reclusión
 por cinco (5) años, o ambas penas a discreción del Tribunal.
-
 (1) Incurriere en el delito de extorsión; o
 (2) Conspirare o pactare con cualquier otra persona para defraudar al CRIM o al Gobierno
-
 de Puerto Rico; o
 (3) Voluntariamente diere la oportunidad a cualquier persona para defraudar al CRIM o al
-
 Gobierno de Puerto Rico; o
 (4) Ejecutare o dejare de ejecutar cualquier acto con la intención de permitir a cualquier
-
 otra persona defraudar al CRIM o al Gobierno de Puerto Rico; o
 (5) A sabiendas hiciere o firmare cualquier asiento falso en cualquier libro, o a sabiendas
-
 hiciere o firmare cualquier declaración, planilla o certificados falsos, en cualquier caso
 en que por este Capítulo o por reglamento viniere obligado a hacer o firmar tal asiento,
 declaración, planilla o certificado; o
@@ -19939,8 +20014,10 @@ por la transacción, ajuste o arreglo de cualquier cargo o reclamación por cual
 violación o alegada violación de este Capítulo; o
 (8) Negligentemente o intencionalmente permitiere cualquier violación de este Capítulo
 por cualquier persona.
+
 (b) Delito menos grave
 Todo funcionario o empleado del CRIM o cualesquiera de sus representantes
+
 autorizados en quienes se delegaren funciones y que actuando por autoridad de este Capítulo,
 voluntariamente y sin excusa válida dejare de desempeñar cualesquiera de los deberes
 impuestos incurrirá en delito menos grave y convicta que fuere será sancionado con multa de
@@ -19987,22 +20064,20 @@ identificar las deudas contributivas morosas transferibles.
 determinación del precio de venta una tasa porcentual representativa de los costos incurridos
 por el CRIM en la materialización de la venta de deudas contributivas o de las deudas
 contributivas morosas transferibles. Dicho precio podrá ser a descuento o con prima. Se podrá
+
 añadir al precio de venta una tasa porcentual representativa de los costos incurridos por el
 CRIM en la materialización de la venta de deudas contributivas o hasta un cinco (5) por ciento
 del monto total de las deudas contributivas morosas transferibles para cubrir los gastos de
 manejo de la transacción, o lo que sea mayor.
-
 (f) El CRIM, con la previa aprobación de la AAFAF, podrá aceptar, como parte del precio de
 venta, cualquier causa válida, incluyendo, pero sin limitarse a, cualquier pagaré, acción, bono,
 vale, comprobante de deuda, certificado de fideicomiso, cualquier obligación del comprador
 comprometiéndose a hacer pagos adicionales al CRIM bajo los términos y condiciones
 acordados entre ellos, o en general, cualquier valor, obligación o participación en cualquiera
 de los instrumentos referidos anteriormente que sean emitidos por el comprador.
-
 (g) En cuanto a cualquier porción del precio de venta que sea pagadero en efectivo, el CRIM, a su
 discreción, podrá aceptar efectivo o sus equivalentes, en pago del precio de las deudas
 contributivas morosas transferibles.
-
 (h) El CRIM en consulta con y previa aprobación de la AAFAF, podrá realizar todas las gestiones
 necesarias para la venta de deudas contributivas morosas transferibles, incluyendo analizar y
 depurar los expedientes, entrar en negociaciones, suscribir contratos y expedir Certificados de
@@ -20055,9 +20130,9 @@ ii. todos los documentos necesarios para probar que dicha persona es elegible.
 (b) Ningún comprador de deudas contributivas morosas transferibles podrá transferir o ceder de
 forma alguna las mismas a las personas identificadas en los párrafos anteriores. Dicho
 comprador hará una representación en el contrato de venta de las deudas contributivas morosas
-
 transferibles a los efectos de que no planifica vender el crédito por deuda contributiva
 transferida por dicho contrato a tercera persona alguna, natural o jurídica, que no sea elegible.
+
 (c) En el caso de que cualquier venta sea realizada en violación de las disposiciones de este
 Artículo, el crédito por deuda contributiva transferida, revertirá al CRIM, sin que el comprador
 tenga derecho al reembolso de las cantidades pagadas. El comprador, además, devolverá al
@@ -20078,15 +20153,18 @@ privadas, según sea el caso. Dicha notificación contendrá la dirección elect
 CRIM mantendrá un listado con el número de identificación de cada propiedad cuya deuda se
 pretenda vender, el nombre del dueño según los registros del CRIM, la localización de la
 propiedad, la cantidad de la contribución morosa, un desglose de los intereses y recargos
+
 acumulados y una advertencia de que se procederá la venta de la deuda, a menos que se reciba
 el pago de la misma dentro de los treinta (30) días siguientes a la fecha de publicación el aviso
 del periódico. El aviso también informará que la lista de propiedades sujetas a dichas deudas
 contributivas morosas transferibles estará disponible en las oficinas del CRIM para inspección
 del público.
+
 i. En el caso de que la venta se vaya a realizar por pública subasta, la notificación
 especificará los términos y condiciones de la venta y los criterios que debe cumplir toda
 persona que esté interesada en licitar. El CRIM podrá rechazar a uno, varios, o a todos
 los licitadores en una subasta.
+
 ii. Si la venta habrá de realizarse por medio de negociación privada, la notificación deberá
 mencionar los documentos e información que los posibles compradores deberán
 presentar con su oferta de compra. En el caso de que el CRIM ya haya identificado a
@@ -20099,15 +20177,12 @@ objeto de la deuda contributiva morosa transferible, si fuera otra persona, medi
 enviada por correo postal, dirigida a su última dirección conocida. Dicha notificación deberá
 enviarse no menos de treinta (30) días antes de la fecha prevista para la venta e incluirá:
 i. una identificación de la propiedad inmueble sujeta al gravamen fiscal, si aplica;
-
 ii. la cantidad de las deudas contributivas morosas transferibles, incluyendo un desglose
 del monto de la contribución, intereses, recargos y penalidades y los años económicos
 a los que corresponden las mismas;
-
 iii. una advertencia de que si no se pagan las deudas contributivas morosas transferibles en
 el término de treinta (30) días a partir del envío de dicha notificación, se procederá con
 la venta de las mismas; y
-
 iv. una advertencia de que el comprador de la deuda contributiva morosa transferible
 tendrá derecho a proceder al cobro de dicha deuda, en conjunto con el recargo adicional
 correspondiente a los costos de transacción a que se refiere el inciso (e) del Artículo
@@ -20146,16 +20221,17 @@ CRIM (aunque no se afectará la validez del Certificado de Venta si el mismo omi
 de seguro social del contribuyente deudor o contiene un número de seguro social equivocado),
 su última dirección conocida, y la propiedad sujeta a los créditos por deudas contributivas
 transferidas, el comprador de las mismas, la cantidad del crédito por deudas contributivas
-
 morosas transferidas, los años económicos a los que las mismas corresponden, la cantidad
 sujeta al gravamen fiscal, si alguna, y cualquier otra información que el CRIM disponga por
 reglamento. El Certificado de Venta indicará, además, que en ninguna circunstancia se
 entenderá que la venta de deudas contributivas morosas transferibles constituye un préstamo
 al CRIM, a los municipios, al Gobierno de Puerto Rico, sus instrumentalidades, subdivisiones
 o agencias.
+
 (b) El Certificado de Venta será prueba fehaciente de la venta de las deudas contributivas
 transferibles morosas para cualquier fin legal, y en cualquier procedimiento judicial o
 administrativo.
+
 (c) El CRIM no retendrá derechos u obligaciones en relación con los créditos por deudas
 contributivas transferidas una vez efectuada la venta y entregados los certificados de venta,
 excepto por el derecho a recibir el pago del precio de la transferencia, incluyendo de cualquier
@@ -20164,12 +20240,15 @@ dispone el Artículo 7.173(f) de este Capítulo, u otra disposición de este, o 
 contrato de venta. Excepto en las situaciones provistas en los Artículos 7.173 y 7.185(c) de
 este Capítulo, nada en este Capítulo se entenderá que constituye una garantía por el CRIM de
 que las deudas contributivas morosas transferibles se van a poder cobrar.
+
 (d) El CRIM establecerá por reglamento el procedimiento que deberá seguirse para la
 conservación y actualización de las copias de los certificados de venta y otros documentos
 relacionados con la venta de las deudas contributivas morosas transferibles.
+
 (e) En caso de venta, cesión, traspaso, prenda, constitución de un gravamen mobiliario u otra
 disposición del crédito por deuda contributiva transferida por el comprador original, o
 cualquier dueño subsiguiente del mismo, dicho comprador o dueño subsiguiente deberá
+
 notificar al CRIM sobre dicha transacción, según lo disponga el CRIM por reglamento. El
 nuevo adquirente del crédito por deuda contributiva transferida, entregará el Certificado de
 Venta adquirido al CRIM para que éste le expida un nuevo Certificado de Venta, en la forma
@@ -20191,7 +20270,6 @@ Transferible (21 L.P.R.A. § 8138)
 Dentro del término de treinta (30) días a partir de la fecha de compra del crédito por deuda
 contributiva transferida, el comprador notificará dicha venta a los contribuyentes deudores y
 dueños de las propiedades sobre las cuales recaen los créditos por deudas contributivas
-
 transferidas, si fueran otras personas, según aparezcan identificados en los expedientes del CRIM
 o en el Registro de la Propiedad. Dicha notificación se hará por correo postal y correo electrónico
 a la última dirección conocida del contribuyente deudor o el dueño de la propiedad, si fuere
@@ -20219,6 +20297,7 @@ registros o expedientes como satisfechas en su totalidad.
 (b) El CRIM depositará las cantidades recibidas por los créditos por deudas contributivas
 transferidas, incluyendo aquéllas recibidas en virtud del inciso (f) del Artículo 7.173 de este
 Capítulo, en el fideicomiso creado por el Artículo 7.003(c), del Capítulo I de este libro, y dichas
+
 cantidades se aplicarán según lo dispuesto por el Artículo 7.016 de dicho Capítulo, excepto
 que el CRIM depositará cualquier cantidad recibida en pago de los créditos por deudas
 contributivas transferidas pertenecientes al Gobierno de Puerto Rico para los años económicos
@@ -20240,12 +20319,13 @@ disponga lo contrario.
 (b) El comprador podrá comenzar el procedimiento de apremio establecido en el Artículo 7.173
 de este Capítulo para exigir el pago del crédito por deuda contributiva luego de transcurridos
 treinta (30) días a partir del vencimiento del período de tiempo concedido en el Artículo 7.181
-
 de este Capítulo para notificar la venta de dichos créditos, sin que se haya pagado la cantidad
 adeudada.
+
 (c) Una vez los créditos por deudas contributivas transferidas sean exigibles de acuerdo con este
 Artículo, los mismos continuarán acumulando intereses mensualmente a favor del comprador
 a razón de un diez por ciento (10%) anual.
+
 (d) Si el CRIM recibiera pagos de contribuciones en exceso a las sumas necesarias para cubrir la
 contribución impuesta para años fiscales posteriores a la venta, el CRIM remitirá dichos pagos
 en exceso al comprador, y cualquier exceso después de satisfecha la deuda transferida será
@@ -20265,31 +20345,32 @@ establecido por el inciso (b) del Artículo 7.183 de este Capítulo, el dueño d
 Venta podrá proceder al cobro de estos mediante embargo y venta en pública subasta de la
 propiedad del contribuyente deudor o del dueño de la propiedad sujeta al crédito por deuda
 contributiva transferida, en la forma que más adelante se prescribe. Dicho procedimiento de
+
 apremio, sin embargo, no podrá iniciarse luego de transcurridos cinco (5) años a partir de la
 fecha en que los créditos por deudas contributivas transferidas sean exigibles por el comprador
 conforme al inciso (b) del Artículo 7.183 de este Capítulo.
-
 (b) El dueño del Certificado de Venta podrá ejecutar la propiedad objeto del Certificado de Venta
 o, a su discreción, embargar cualesquiera bienes muebles o inmuebles del contribuyente deudor
 que no estén exentos de embargo y vender los mismos para el pago del crédito por una deuda
 contributiva transferida, intereses, recargos y costas.
-
 (c) No obstante lo antes dispuesto, el dueño del Certificado de Venta no podrá proceder a la venta
 de una propiedad inmueble para cobrar un crédito por deuda contributiva transferida si la
 misma perteneciera a un contribuyente menor de dieciocho (18) años o mayor de sesenta y
 cinco (65) años, o que padeciera de alguna enfermedad terminal o que lo incapacite
 permanentemente y presentara la certificación médica que así lo acredite, o un contribuyente
 que esté activo en zona de combate, y siempre que se cumplan los siguientes requisitos:
+
 i. Que se trate de la única propiedad inmueble y vivienda permanente del contribuyente;
 y
+
 ii. que el contribuyente no cuente con bienes o ingresos suficientes para el pago total del
 crédito por deuda contributiva transferida. El término establecido para la cancelación
 de anotaciones de embargo por razón de contribuciones dispuesto en el Artículo 208
 de la Ley 210-2015, según enmendada, conocida como “Ley del Registro de la
 Propiedad Inmobiliaria del Estado Libre Asociado de Puerto Rico” quedará suspendido
-
 hasta la muerte del contribuyente o hasta que cese la condición que ameritó la
 posposición de la venta de la propiedad inmueble.
+
 (d) La venta para satisfacer el crédito por deuda contributiva transferida estará sujeta a las
 disposiciones sobre hogar seguro establecidas por la Ley 195-2011, según enmendada,
 conocida como “Ley del Derecho a la Protección del Hogar Principal y el Hogar Familiar”.
@@ -20312,6 +20393,7 @@ razonables para determinar la dirección correcta del deudor, de acuerdo con lo
 dispuesto por el CRIM mediante reglamentación. El diligenciamiento del embargo en
 la forma antes expresada será evidencia de que el contribuyente moroso fue notificado
 del mismo.
+
 (b) La notificación de embargo contendrá la cantidad total del crédito por deuda
 contributiva transferida, los intereses, recargos y costas, y una advertencia de que si no
 satisface el crédito por deuda contributiva transferida, con sus intereses, recargos y
@@ -20319,6 +20401,7 @@ costas, dentro del término de treinta (30) días a partir de la fecha de la not
 propiedad embargada, o la parte de ella estrictamente suficiente para cubrir la deuda,
 será vendida en pública subasta tan pronto como sea posible después de dicho período
 sin más aviso.
+
 (c) Tan pronto el embargo sea diligenciado en la forma antes indicada, el dueño del
 Certificado de Venta podrá incautarse de los bienes embargados, mediante el
 procedimiento descrito a continuación. El dueño del Certificado de Venta deberá
@@ -20332,7 +20415,6 @@ a la fecha de la citación. Si el Tribunal determinara que el contribuyente o du
 propiedad no ha satisfecho el crédito por deuda contributiva transferida, intereses y
 recargos, ordenará al alguacil que se incaute de los bienes muebles objeto del embargo
 y los entregue a un depositario judicial nombrado por el Tribunal para esos efectos. El
-
 alguacil consignará al dorso de la declaración jurada el hecho de la incautación y de la
 entrega de los referidos bienes, describiéndolos detalladamente, así como el lugar, día
 y hora de la incautación. Una copia de dicha declaración jurada y del diligenciamiento
@@ -20340,16 +20422,19 @@ al dorso de la misma será entregada al contribuyente y al dueño de la propieda
 otra persona. El alguacil, además, remitirá los documentos originales al Secretario del
 Tribunal para su notación. El alguacil cobrará diez (10) dólares por derechos que
 cancelará en sellos de rentas internas.
+
 (d) Si cualquier depositario de bienes embargados dispusiera de ellos sin autorización,
 incurrirá en un delito grave y, convicto que fuere, será sancionado con multa de tres
 mil (3,000) dólares y restitución del justo valor en el mercado de dichos bienes o pena
 de reclusión de tres (3) años, o ambas penas a discreción del Tribunal.
+
 (e) Todo contribuyente cuya propiedad mueble le hubiere sido embargada para el cobro de
 un crédito por deuda contributiva transferida podrá recurrir ante el Tribunal de Primera
 Instancia, Sala Superior, dentro del término de diez (10) días a partir de la notificación
 de embargo y obtener la disolución del embargo trabado, a menos que el dueño del
 Certificado de Venta pruebe los fundamentos legales suficientes que tuviese para
 efectuar el embargo, en la vista señalada por el Tribunal a esos efectos.
+
 (f) Si algún contribuyente deudor, o cualquiera de sus familiares o dependientes, impidiera
 el diligenciamiento del embargo, o si después de efectuado el embargo vendiera,
 escondiera, destruyera, traspasara, cediera sin la previa autorización escrita del dueño
@@ -20357,6 +20442,7 @@ del Certificado de Venta, o en cualquier otra forma enajenara dicha propiedad, i
 en un delito grave y, convicto que fuere, será sancionado con multa de tres mil (3,000)
 dólares y la restitución del justo valor de dichos bienes, o con pena de reclusión de tres
 (3) años, o ambas penas a discreción del Tribunal.
+
 (b) Propiedad inmueble.
 (a) Transcurrido el término concedido por el inciso (b) del Artículo 7.183 de este Capítulo,
 en los casos en que la propiedad a embargarse sea inmueble, el dueño del Certificado
@@ -20377,7 +20463,6 @@ certificación de embargo en el Registro de la Propiedad, ésta será suficiente
 notificación del embargo, luego de lo cual se podrá iniciar el procedimiento de apremio.
 Inmediatamente después del recibo de la certificación de embargo, el Registrador de la
 Propiedad deberá inscribirla y devolverla, en diez (10) días, al dueño del Certificado
-
 de Venta, con copia al CRIM, haciendo constar que la misma ha sido debidamente
 inscrita. El Registrador de la Propiedad no cobrará derecho alguno por tal servicio.
 (b) Una vez presentada la certificación de embargo en el Registro de la Propiedad, el dueño
@@ -20401,12 +20486,12 @@ nombrado por el dueño del Certificado de Venta, que cumpla con todos los térmi
 condiciones establecidos por el Artículo 7.173 de este Capítulo, mediante un
 procedimiento de venta en pública subasta ante el Tribunal de Primera Instancia, Sala
 Superior, según aquí se dispone.
+
 (e) En el caso de solicitar la venta en pública subasta de propiedad inmueble ante el
 Tribunal de Primera Instancia, el dueño del Certificado de Venta podrá dirigir una
 solicitud a la sala del Tribunal de Primera Instancia del lugar donde esté localizado el
 inmueble, solicitando que se dicte sentencia ordenando la venta en pública subasta del
 inmueble.
-
 (1) La solicitud deberá ser bajo juramento, y hará constar que:
 (i) El contribuyente o dueño de la propiedad no ha pagado el crédito por
 deuda contributiva transferida;
@@ -20419,16 +20504,15 @@ en el inciso (d) de este Artículo; y
 (iv) que la reclamación se hace de buena fe y está basada en información
 obtenida del CRIM. Se deberá incluir una copia del Certificado de Venta
 con la solicitud.
-
 (2) El juez a quien se hubiese presentado la solicitud examinará en un período de
 treinta (30) días la prueba documental en que se apoya el dueño del Certificado
 de Venta y, con el resultado de ella dictará, sin necesidad de celebrar vista una
 orden al alguacil del Tribunal para la venta en pública subasta de la propiedad
-
 embargada, en un plazo de tiempo no más tarde de sesenta (60) días a partir de
 la fecha de la orden y para que el alguacil proceda a poner al comprador en
 posesión de la propiedad vendida en un plazo de veinte (20) días desde el día
 de la venta en subasta pública.
+
 (c) Cuando la notificación al dueño o el embargo de la propiedad se hiciera en la forma dispuesta
 en este Artículo, el dueño del Certificado de Venta podrá cobrar, además del crédito por deuda
 contributiva transferida, intereses, y recargos, una cantidad suficiente para sufragar el costo de
@@ -20436,6 +20520,7 @@ la custodia y depósito de la propiedad embargada, y la cantidad equivalente a u
 (10%) del monto del crédito por deuda contributiva transferida, intereses y recargos para cubrir
 los costos del diligenciamiento del embargo, la cual se pagará al dueño del Certificado de
 Venta.
+
 (d) Si el contribuyente no estuviere conforme con la notificación del embargo realizada por el
 dueño del Certificado de Venta podrá impugnar única y exclusivamente el cumplimiento con
 el procedimiento de embargo o presentar todas las reclamaciones o defensas relacionadas con
@@ -20495,9 +20580,9 @@ crédito por deuda contributiva transferida, intereses, recargos y costas.
 (e) Si la cantidad obtenida en la venta en pública subasta a una tercera persona fuera insuficiente
 para cubrir el importe total del crédito por deuda contributiva transferida, intereses, recargos y
 costas, el dueño del Certificado de Venta podrá cobrar el balance pendiente de pago
+
 embargando bienes muebles o inmuebles embargables del contribuyente deudor, siguiendo el
 procedimiento de apremio y cobro establecido por el Artículo 7.173 de este Capítulo.
-
 (f) Al efectuarse el pago del precio de postura por los bienes muebles vendidos, la entrega de estos
 dará título y derecho al comprador sobre dichos bienes. Una vez satisfecho el crédito por deuda
 contributiva transferida, intereses, recargos y costas, si alguna parte de la propiedad mueble
@@ -20589,9 +20674,9 @@ Dicho certificado de compra contendrá la siguiente información: el nombre, nú
 social y dirección del comprador; la fecha de la venta; el precio de venta; el importe del crédito
 por deuda contributiva transferida, intereses, recargos y costas; y la descripción del bien
 incluyendo el número de finca, el folio y tomo en que aparece inscrito en el Registro de la
+
 Propiedad. Además, el certificado de compra hará constar que el comprador satisfizo el precio
 de venta. Dicho certificado de compra será autenticado ante un notario público.
-
 (b) Si el derecho de redención que más adelante se dispone no se ejerciere dentro del término
 prescrito, el certificado de compra constituirá título absoluto de dicha propiedad a favor del
 comprador, libre de toda carga o gravamen de rango inferior. Continuarán subsistentes y sin
@@ -20615,23 +20700,25 @@ como compensación al comprador.
 
 (b) Para redimir una propiedad, la persona interesada deberá enviar por correo certificado con
 acuse de recibo una notificación al dueño del certificado de compra, según conste de la
-
 notificación cursada conforme al Artículo 7.190 de este Capítulo. El precio de redención será
 satisfecho en quince (15) días a partir del envío de la notificación de redención. Si no
 encontrara al dueño del certificado de compra, o si éste se negara a aceptar la redención, la
 persona que interesa redimir la propiedad consignará el precio de redención en el Tribunal
 antes de expirar dicho término, conforme al procedimiento de consignación provisto en el
 Código Civil de Puerto Rico.
+
 (c) Al verificarse el pago del precio de redención, el que redimiese la propiedad tendrá derecho a
 recibir del comprador, sus herederos o cesionarios el certificado de compra mencionado en el
 Artículo 7.193 de este Capítulo. Al dorso del certificado de compra se hará constar ante notario
 público que se recibió el precio de redención. La persona que redima pagará al notario público
 sus honorarios.
+
 (d) El endoso al dorso del certificado de compra tendrá el efecto de carta de pago de todas las
 reclamaciones del dueño del certificado de compra sobre el título de propiedad del inmueble.
 La persona que redima la propiedad podrá presentar en el Registro de la Propiedad el
 certificado de compra endosado para su inscripción, previo el pago de los derechos
 correspondientes.
+
 (e) La propiedad así redimida quedará sujeta a todas las cargas, gravámenes y reclamaciones
 legales contra ella, excepto por los créditos por deudas contributivas transferidas en la misma
 extensión y forma, como si no se hubiere vendido dicha propiedad.
@@ -20662,7 +20749,6 @@ Corporación de Financiamiento Municipal no promulgue la referida reglamentació
 Código, continuarán en vigor todas las reglas, reglamentos, normas y directrices que hayan sido
 emitidas anteriormente por el CRIM, la Agencia del Financiamiento Municipal y la Corporación
 de Financiamiento Municipal, siempre y cuando correspondan a disposiciones de este Código que
-
 sean similares a las disposiciones correspondientes bajo leyes predecesoras y que no estuvieren en
 conflicto con las disposiciones de este Código.
 
@@ -20707,7 +20793,6 @@ negocios que se tengan tanto en la casa principal, así como en cualquier sucurs
 aquella, en el mismo municipio, la patente se impondrá únicamente a la casa principal, pero sobre
 la base del volumen de negocios total de las industrias o negocios que se tienen en la casa principal
 y en todas sus sucursales y almacenes. Sin embargo, cuando se trate de industrias o negocios con
-
 oficina principal establecida en determinado municipio y manteniendo otras organizaciones de
 industria o negocio, oficinas, sucursales o almacenes haciendo negocios en otros municipios que
 no sea donde radica la casa principal, la patente municipal debe ser impuesta por cada municipio
@@ -20730,6 +20815,7 @@ Artículo 7.200 —Volumen de Negocios (21 L.P.R.A. § 8162)
 (a) Regla general —
 (1)Volumen de Negocios — significa los ingresos brutos que se reciben o se devengan por la
 prestación de cualquier servicio, por la venta de cualquier bien, o por cualquier otra
+
 industria o negocio en el municipio donde la casa principal realiza sus operaciones, o
 los ingresos brutos que se reciban o devenguen por la casa principal en el municipio
 donde esta mantenga oficinas o donde realice ventas ocasionales y para ello mantenga
@@ -20752,24 +20838,19 @@ convocatoria, promoción, feria o lugar de ventas itinerante establecido en la
 jurisdicción de un municipio. Disponiéndose que lo anterior será de aplicación tanto a
 aquellas actividades temporeras que tengan establecidas una casa u oficina principal
 como a las que no tengan establecidas una casa u oficina principal.
-
 Se excluye de esta disposición a todo artesano o artesana, debidamente inscrito y con
 licencia vigente de la Oficina de Desarrollo Artesanal de la Compañía de Fomento Industrial
 de Puerto Rico.
 (b) Negocio financiero — Cuando se trate de negocio financiero, el volumen de negocios será el
 ingreso bruto recibido o devengado excluyendo:
-
 (1) El costo de la propiedad vendida, esto es, excluyendo el costo de los bienes inmuebles
 y el de los bienes muebles vendidos por el negocio financiero, los cuales puede
 consistir, entre otros valores, acciones y bonos.
-
 (2) Los reembolsos de anticipos, préstamos y créditos concedidos, pero sin que la suma
 deducida por estos conceptos exceda el principal de dichos anticipos, préstamos o
 créditos.
-
 (3) Los depósitos.
 (4) Las pérdidas incurridas en cualquier operación sobre valores, pero sin que la deducción
-
 que se haga por ese concepto exceda del total de las ganancias obtenidas por dichos
 valores.
 En el caso específico de bancos comerciales, asociaciones de ahorro y préstamos y
@@ -20777,6 +20858,7 @@ bancos mutualistas o de ahorro, el ingreso bruto significará los intereses reci
 devengados de préstamos, los cargos por servicios prestados, las rentas, el beneficio bruto en
 la venta de propiedades o valores y las ganancias, beneficios e ingresos derivados de cualquier
 otra procedencia dentro y fuera de Puerto Rico atribuibles a la operación en Puerto Rico.
+
 El ingreso bruto devengado por estas organizaciones sujeto al pago de patentes se
 distribuirá entre las sucursales de acuerdo con la proporción que guarden todas las clases de
 depósitos de la sucursal con los depósitos totales de la organización en Puerto Rico.
@@ -20801,7 +20883,6 @@ industria o negocio de acuerdo con la naturaleza de la industria o el negocio. E
 donde ubiquen más de un comercio en el mismo municipio regido bajo el mismo número de
 identificación patronal, la persona podrá solicitarle permiso al municipio para que se considere
 que posee un solo comercio. Si el municipio autoriza la solicitud, este se considerará como que
-
 posee un solo comercio, en cuyo caso, la patente original estará ubicada en una de ellas y las
 otras ubicarán copia de la patente.
 (e) Sucursales en distintos Municipios — El volumen de negocios de personas que mantienen
@@ -20822,6 +20903,7 @@ volumen de negocios total devengado por el concesionario de la operación, mante
 financiamiento, rehabilitación, y expansión de la carretera que transcurre por más de un
 municipio entre dos (2); (2) la mitad de dicho volumen de negocios se asignará entre los
 distintos municipios basado en una fórmula cuyo numerador será el número de kilómetros de
+
 la carretera que transcurre por el municipio y el denominador será el total de kilómetros de la
 carretera particular cubiertos por la concesión; y (3) la otra mitad del mencionado volumen de
 negocios se asignará entre los distintos municipios basado en una fórmula cuyo numerador
@@ -20848,17 +20930,13 @@ actividades:
 (i) Servicios telefónicos, incluyendo servicios de larga distancia intraestatal e
 interestatal.
 (ii) Venta y alquiler de equipo de telecomunicaciones.
-
 (iii) Servicios de telecomunicación personal, incluyendo servicios comerciales de
 radio móvil, tales como radiolocalizadores o bípers y telefonía celular.
-
 (iv) Cargos de acceso al sistema de telecomunicación.
 (v) Servicios de directorio telefónico.
 (vi) Cualquier otra actividad relacionada con las actividades de telecomunicación
-
 incluidas en los apartados (i) a (v) de este subpárrafo.
 (vii) Cualquier otro servicio o actividad de telecomunicación que no incluya los
-
 servicios de difusión mediante radio, televisión y los servicios incluidos en
 subpárrafo (1) de este párrafo.
 (viii) Ingresos provenientes de la inversión de los propios fondos de la persona que
@@ -20870,8 +20948,10 @@ servicios telefónicos de larga distancia intraestatal e interestatal el volumen
 negocios será el importe de lo recaudado por los servicios telefónicos de larga
 distancia intraestatal e interestatal en cada municipio donde se factura y cobra
 a los usuarios por tales servicios.
+
 (3) Otros servicios de comunicación. — En el caso de otros servicios de comunicación que
 no son los incluidos en los subpárrafos (i) y (ii) de este párrafo, el volumen de negocios
+
 será el importe de lo recaudado de dichos servicios de comunicación en cada municipio
 donde mantenga oficinas.
 (h) Operaciones llevadas a cabo en varios municipios, o ventas ocasionales para las que se
@@ -20896,7 +20976,6 @@ opera el negocio de servicios de telecomunicación. Esta fórmula no se aplicar�
 cuyo volumen de negocios pueda determinarse, según lo establecido en los párrafos (a) a (g)
 de esta cláusula. En los casos de empresas de desperdicios sólidos y compañías de
 telecomunicaciones, bien sea alámbricas o inalámbricas, que brinden servicios en más de un
-
 municipio, el cómputo de la patente será determinado en cada municipio por separado, a los
 efectos de que la oficina principal de la empresa correspondiente pague las patentes que
 corresponda al municipio donde se prestó el servicio. Cuando el servicio se haya prestado fuera
@@ -20906,14 +20985,12 @@ prorrateando el volumen de negocios, y se tomará como base el número de client
 cada municipio durante el periodo contributivo del año natural a la fecha de radicación de la
 patente.
 (i) Asignación de fondos a la Oficina de Gerencia y Presupuesto
-
 (a) El pago de patentes municipales por concepto de servicios de telecomunicaciones
 prestados fuera de Puerto Rico desde Puerto Rico por empresas de telecomunicaciones
 se realizarán en la Oficina de Gerencia y Presupuesto. Lo recaudado por dichos pagos
 será utilizado por esta Oficina para sufragar cualesquiera gastos operacionales de la
 Oficina de Gerencia Municipal. La Oficina de Gerencia y Presupuesto aprobará la
 reglamentación necesaria para el recaudo y manejo de dichos pagos.
-
 (b) La Oficina de Gerencia y Presupuesto debe preparar un informe anual sobre la cantidad
 y el uso detallado de los fondos consignados en este apartado dentro de los treinta (30)
 días luego de finalizado el Año Fiscal. El informe deberá ser remitido a la Oficina del
@@ -20967,6 +21044,7 @@ volumen de negocio que tenga el negocio que se desee incentivar dentro de la ind
 comercial a que éste pertenezca; la naturaleza del negocio o industria a que se dedica la persona
 o entidad y la ubicación geográfica del negocio y que esté al día de sus contribuciones estatales
 y municipales. Esta autorización incluye facultades para: (1) Promulgar tipos por volumen de
+
 negocio; (2) promulgar tipos de vigencia escalonada o progresiva dentro del mínimo vigente y
 el máximo autorizado hasta alcanzar en dos (2) años la tasa máxima, y (3) establecer tasas
 menores y hasta exonerar del pago de patentes cuando se desee incentivar nuevas inversiones,
@@ -20975,7 +21053,6 @@ municipal, todo ello con carácter prospectivo y sujeto al cumplimiento de las c
 formalidades que mediante Ordenanza disponga el municipio para esos fines. Disponiéndose,
 que la imposición de tasas menores o la exoneración del pago de patente será uniforme para
 negocios de la misma naturaleza dentro de cada industria y sector comercial.
-
 (d) En todos los casos cubiertos por este Artículo, el monto de la patente a cobrar será la cantidad
 que resulte del cómputo dispuesto en los incisos anteriores de este Artículo o veinticinco (25)
 dólares, lo que resulte mayor.
@@ -20993,32 +21070,28 @@ Artículo 7.204 — Cómputo de la Patente (21 L.P.R.A. § 8166)
 
 (a) La patente impuesta por autorización de este Código será computada por la persona sujeta a
 patente tomando como base el volumen de negocios realizado durante su año de contabilidad
-
 terminado dentro del año calendario inmediatamente anterior. El año de contabilidad debe ser
 igual al utilizado para preparar y rendir la planilla de contribución sobre ingresos al
 Departamento de Hacienda. Si no rinde dicha planilla de contribución sobre ingresos, entonces
 el año de contabilidad será el año natural.
-
 En aquellos casos en que una persona no hubiere llevado a cabo industria o negocio
 durante todo el año natural o económico inmediatamente anterior, la patente será computada
 tomando como base el volumen de negocios realizado durante el periodo en que llevó a cabo
 la industria o negocio, elevando dicho volumen a una base anual.
-
 (1) Reanudación de Operaciones — En aquellos casos donde una persona, según definido
 en este Código, reanudase operaciones y no hubiera llevado a cabo industria o negocio
 durante todo el año natural o económico inmediatamente anterior, esta vendrá obligada
 a computar su volumen de negocio según establecido en el párrafo anterior y según lo
 dispuesto en el Artículo 7.210.
-
 (2) Cese de operaciones temporero — Se entenderá por cese de operaciones temporero
 cuando la persona, según definida en este Código, cese sus operaciones por un periodo
 de tiempo no mayor a cinco (5) años y su intención es reanudar las operaciones en el
 mismo municipio donde cesó sus operaciones temporeras. Este cese temporero deberá
 notificarse por escrito al Director de Finanzas del municipio donde ubican las
 operaciones, en o antes de treinta (30) días luego de comenzar el próximo semestre. De
+
 reanudarse las operaciones el volumen de negocio será computado según dispuesto en
 el inciso (1).
-
 (3) Transferencia de operaciones — Se entenderá cuando se transfiere la operación de
 negocio de un municipio a otro municipio. El negocio o la industria deberá notificar al
 Director de Finanzas su cierre en o antes de treinta (30) días luego de comenzar el
@@ -21029,22 +21102,18 @@ estuvo en cumplimiento con el municipio hasta la fecha de su cierre. En caso de 
 esta transferencia se hiciera en medio de un semestre el nuevo municipio le emitirá una
 patente como si se hubiese pagado el semestre en ese municipio, y le dará el derecho
 de cobrar los semestres subsiguientes.
-
 (4) Cese de Operaciones Permanente — Se entenderá como la intención de cesar
 operaciones permanentemente en el municipio que opera y que no habrá de operar en
 ningún otro municipio. Esto conlleva el notificar por escrito su intención al Director de
 Finanzas donde opera y hacer entrega del certificado de patente.
 En el caso de los negocios de televisión por cable o satélite el volumen de negocios
-
 será el ingreso recaudado por concepto de facturación y cobro de los servicios de televisión
 por cable o satélite, la instalación y por el alquiler o venta del equipo relacionado a sus
 suscriptores. El valor de la patente será distribuido entre los municipios de acuerdo al volumen
 de negocios generado en cada municipio donde tiene suscriptores.
-
 Esta fórmula se utilizará independientemente de los municipios en los cuales el
 concesionario mantenga oficinas, almacenes, sucursales o cualquier otro tipo de organización
 de industria o negocio en Puerto Rico.
-
 (b) Créditos contra la patente — En casos de negocios financieros o industrias con sucursales
 fuera de Puerto Rico que paguen contribuciones de la misma naturaleza en otra jurisdicción,
 se le concederá un crédito que se determinará en la forma que sigue:
@@ -21088,25 +21157,19 @@ exceda de cinco mil (5,000) dólares.
 (3) Los ingresos recibidos o devengados de la prestación de servicios como empleado de
 un patrono según lo define la Ley 1-2011, según enmendada, conocida como “Código
 de Rentas Internas de Puerto Rico de 2011”.
-
 (4) La venta al detal o al por mayor de productos agrícolas vendidos directamente por el
 agricultor.
-
 (5) Toda persona natural o jurídica sobre la cual el Gobierno de Puerto Rico se ha reservado
 el derecho de prelación en materia de imposición de contribuciones según dispuesto en
 la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida como "Código de
 Seguros de Puerto Rico".
-
 (6) Organizaciones de trabajo, agrícolas, o de horticultura.
 (7) Sociedades, órdenes o asociaciones, fraternales y benéficas que:
-
 (i) Operen bajo el sistema de logia o para el beneficio exclusivo de los miembros
 de una fraternidad que a su vez opere bajo el sistema de logia, y
-
 (ii) Provean para el pago de beneficios de vida, enfermedad o accidente, u otros
 beneficios a los miembros de dicha sociedad, orden o asociación, o a sus
 dependientes.
-
 (8) Compañías de cementerios poseídas y explotadas exclusivamente para beneficio de sus
 miembros o que no sean explotadas con fines de lucro, y cualquier corporación
 autorizada exclusivamente para fines de enterramiento como una corporación de
@@ -21145,17 +21208,15 @@ organizadas y operadas bajo las disposiciones de dichas secciones.
 
 (15) Corporaciones organizadas con el fin exclusivo de retener el título sobre bienes,
 recaudar los ingresos procedentes de los mismos y entregar su importe total, menos los
-
 gastos, a una organización que esté a su vez exenta de la contribución impuesta por la
 Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas de Puerto
 Rico de 2011”.
+
 (16) Asociaciones voluntarias o benéficas de empleados que provean para el pago de
 beneficios de vida, enfermedad o accidente, u otros beneficios, a los miembros de dicha
 asociación o a sus dependientes, si:
-
 (i) Ninguna parte de sus utilidades netas redunda (que no sea mediante dichos
 pagos) en beneficio de algún accionista o individuo particular.
-
 (ii) El ochenta y cinco por ciento (85%) o más de sus ingresos provienen de
 cantidades cobradas a los miembros y cantidades aportadas a la asociación por
 el patrono de los miembros para el fin exclusivo de realizar dichos pagos de
@@ -21197,57 +21258,66 @@ sobre ingresos bajo el Código Federal de Rentas Internas.
 
 (21) Las asociaciones de fines no pecuniarios que provean viviendas para alquiler a familias
 de ingresos bajos o moderados que cualifiquen como tales bajo las Secciones 221(d)(3)
-
 o 236 de la “Ley Nacional de Hogares de 1974” (P.L. 93-383, 88 Stat. 659), cuando así
 lo certifique el Departamento de la Vivienda de Puerto Rico.
+
 (22) Las asociaciones de fines no pecuniarios que provean viviendas para alquiler a
 personas mayores de sesenta y dos (62) años, siempre que dichas corporaciones
 cualifiquen bajo la Sección 202 de la “Ley Nacional de Hogares de 1974” (P.L. 93-
 383, 88 Stat. 659), cuando así lo certifique el Departamento de la Vivienda de Puerto
 Rico.
+
 (23) Los talleres de artesanía, y los talleres de artes plásticas cuando su ingreso bruto anual
 no exceda de cincuenta mil (50,000) dólares, cuando sean operados directamente por
 el artesano o artista en el ejercicio de su oficio, aunque tuvieren el concurso de más de
 un artesano o artista, ya se haga la venta al por mayor o al detal.
+
 (24) Una entidad bancaria internacional que ha sido debidamente autorizada bajo la Ley
 Núm. 52 de 11 de agosto de 1989, según enmendada, conocida como "Ley Reguladora
 del Centro Bancario Internacional".
+
 (25) Los intereses sobre obligaciones del Gobierno de Puerto Rico, sus instrumentalidades
 y municipios, así como sobre las obligaciones del Gobierno de Estados Unidos de
 América, y sus respectivas instrumentalidades y subdivisiones políticas.
+
 (26) Las ganancias realizadas como resultado de transacciones exentas del pago de
 contribuciones sobre ingresos bajo la Ley 1-2011, según enmendada, conocida como
 “Código de Rentas Internas de Puerto Rico de 2011”.
+
 (27) Los ingresos, no atribuibles a operaciones en Puerto Rico, de corporaciones exentas
 bajo la Ley Núm. 8 de 24 de enero de 1987, según enmendada, conocida como “Ley
 de Incentivos Contributivos de Puerto Rico”, y leyes de incentivos industriales
 anteriores, de conformidad con las disposiciones de las Secciones 936 y 482 del Código
 de Rentas Internas Federal.
+
 (28) Los ingresos descritos en la Artículo 2(j) de la Ley Núm. 8 de 24 de enero de 1987,
 según enmendada, conocida como “Ley de Incentivos Contributivos de Puerto Rico”
 del Título 13 y las leyes anteriores de incentivos industriales recibidos o devengados
 por concesionarios de exención contributiva bajo dichas leyes.
+
 (29) Desarrollo de proyectos de construcción o rehabilitación de vivienda de interés social,
 según dispone la Ley Núm. 47 de 26 de junio de 1987, según enmendada, conocida
 como "Ley de Coparticipación del Sector Público y Privado para la Nueva Operación
 de Vivienda". Los municipios tendrán la facultad de conceder dicha exención, y de
 otorgarse la misma, esta podrá ser total o parcial, según lo apruebe la Legislatura
 Municipal mediante ordenanza.
+
 (30) Asociaciones de titulares de derechos de multipropiedad o clubes vacacionales,
 organizados según las disposiciones de la Ley 204-2016, conocida como “Ley de
 Propiedad Vacacional de Puerto Rico”, independientemente de si los derechos de
 multipropiedades de dichos titulares son de naturaleza contractual o si constituyen un
 tipo especial de propiedad.
+
 (31) Exclusivamente el ingreso derivado de la actividad de exportación generada de
 empresas localizadas en una Zona de Comercio Exterior, incluyendo el ingreso que
 generen los productos utilizados en el proceso de manufactura, mezcla o embalaje
 realizado dentro de la zona, establecida conforme a lo dispuesto en el Acta de Zonas
-
 de Comercio Exterior de 1934 (19 U.S.C. 819a), por una entidad incorporada bajo las
 leyes del Gobierno de Puerto Rico o por una compañía autorizada a hacer negocios en
 Puerto Rico, excluyendo a las compañías dedicadas a la compra y venta de crudo y sus
 derivados, cuyas operaciones se lleven a cabo a tenor con lo dispuesto en el Acta de
 Zonas de Comercio Exterior, supra.
+
 (32) Todo volumen de negocios generado a través de la compra y reventa (transferencia)
 de bienes a las cadenas voluntarias de detallistas y servicios que constituyen la entidad
 al detal organizados según las disposiciones de la Ley Núm. 77 de 25 de junio de 1964,
@@ -21256,10 +21326,13 @@ debidamente certificados por el Departamento de Desarrollo Económico y Comercio
 Esta exención es únicamente a los efectos de evitar la doble tributación por concepto
 de patentes municipales debido a que el detallista miembro de la entidad estará
 tributando sobre dichos ingresos al momento de vender los mismos al detal.
+
 (33) Toda planta o industria que se dedique al procesamiento de atún cuando estas tengan
 trescientos (300) o más empleados en una misma instalación física.
+
 (34) Los ingresos por concepto de renta recibidos por los dueños de propiedades adquiridas
 del Departamento de la Vivienda de Puerto Rico o la Administración de Vivienda
+
 Pública, en o después del 1 de agosto de 2008, para su rehabilitación como parte de un
 programa de financiamiento mixto conforme a la subparte F de la parte 941 del tomo
 24 del Código Federal de Regulaciones (24 C.F.R. 941 subparte F) en la medida en que
@@ -21285,21 +21358,25 @@ Artículo 7.207 — Radicación de Declaración (21 L.P.R.A. § 8169)
 (1) Regla general — Toda persona sujeta al pago de patente o su agente autorizado estará
 obligada a rendir una declaración de volumen de negocio, según se dispone en este
 Código, en o antes de los cinco (5) días laborables siguientes al 15 de abril de cada año
-contributivo. Para años contributivos comenzados luego del 31 de diciembre de 2021,
-si el Secretario de Hacienda emite una Determinación Administrativa conforme a lo
-
-dispuesto en la Secciones 6080.12(e) o 6051.11 del Código de Rentas Internas de
-Puerto Rico, cada municipio vendrá obligado a posponer la fecha de radicación de
-Declaración. La posposición para la radicación de la Declaración deberá ser por el
-mismo tiempo de la posposición de la planilla de contribución sobre ingresos
-establecida por el Secretario de Hacienda, dicha fecha pospuesta mediante
-Determinación Administrativa será considerada la fecha de radicación original para
-todos los propósitos de este Código.
+contributivo. En el caso de negocios cubiertos por un decreto de exención contributiva
+y que están sujetos a la radicación de la Planilla de Contribución sobre Ingresos bajo lo
+dispuesto en la Sección 1061.16(e) del Código de Rentas Internas de Puerto Rico, la
+fecha límite para la radicación de la Declaración de Volumen de Negocios será cinco
+(5) días laborables siguientes al 15 de junio de cada año contributivo. Para años
+contributivos comenzados luego del 31 de diciembre de 2021, si el Secretario de
+Hacienda emite una Determinación Administrativa conforme a lo dispuesto en la
+Secciones 6080.12(e) o 6051.11 del Código de Rentas Internas de Puerto Rico, cada
+municipio vendrá obligado a posponer la fecha de radicación de Declaración. La
+posposición para la radicación de la Declaración deberá ser por el mismo tiempo de la
+posposición de la planilla de contribución sobre ingresos establecida por el Secretario
+de Hacienda, dicha fecha pospuesta mediante Determinación Administrativa será
+considerada la fecha de radicación original para todos los propósitos de este Código.
 (2) Toda persona sujeta al pago de la patente o su agente autorizado estará obligado a rendir
 una declaración en la forma o modelo que establezca la Oficina de Gerencia y
 Presupuesto mediante la reglamentación que apruebe al efecto donde se certifique que
 lo contenido en la declaración ha ido completado de acuerdo a lo establecido en el
 Artículo 7.169. Salvo lo aquí dispuesto y a aquellas operaciones de negocios que
+
 exceptúe el municipio mediante ordenanza, toda declaración deberá estar acompañada
 por los documentos dispuestos en los apartados (b), (c) y (e) de este artículo.
 (b) Documentos obligatorios para todo negocio — Copia de las páginas o anejos donde se detallan
@@ -21331,33 +21408,38 @@ volumen de negocios se considerará como no radicada. Para efectos de este Códi
 por estados financieros auditados se entenderá un estado de situación, un estado de
 ganancias y pérdidas, y un estado de flujos de efectivo y las respectivas notas a los
 estados financieros.
-
 (2) información suplementaria, subyacente a los estados financieros y otros récords
 utilizados para preparar los estados financieros y sometida a los procedimientos de
 auditoría aplicados en la auditoría de los estados financieros realizada por un contador
 público autorizado con licencia vigente en Puerto Rico que establezca lo siguiente:
+
 (i) El total de ingresos brutos devengados por la prestación de cualquier servicio o
 la venta de cualquier bien (ventas brutas) u otra actividad de negocios;
+
 (ii) un desglose de las partidas que componen el renglón de otros ingresos;
 (iii) en caso de ventas de tiendas y casas de comercio, además de lo anterior, el total
+
 de las devoluciones;
 (iv) en caso de estaciones de gasolina, el número de galones de gasolina vendidos
+
 y lo indicado en el (I) y (II) anterior;
+
 (v) para los negocios que operen bajo un decreto o concesión de exención
 contributiva, un detalle de las partidas de ingresos generadas por la operación
 exenta y aquellas generadas por una operación tributable, si alguna.
 La información suplementaria dispuesta en esta cláusula (2) será presentada
+
 únicamente en el formulario de recopilación de datos Data Collection Form del
 Departamento de Hacienda. No obstante, el Departamento de Hacienda deberá proveer
 acceso a los municipios a toda la información suplementaria dispuesta en esta cláusula
 (2). A tales fines, deberá garantizarle a cada municipio, acceso mediante mecanismos
 electrónicos.
+
 Las disposiciones de este inciso (2) del apartado (c) relacionado a la obligación
 de someter información suplementaria aplicará únicamente en aquellos casos en que
 dicho informe suplementario sea requerido conforme a la Sección 1061.15 de la Ley 1-
 2011, según enmendada, conocida como “Código de Rentas Internas de Puerto Rico de
 2011.”
-
 (d) Prórroga. — El contribuyente podrá solicitar una prórroga automática, mediante aquellas
 reglas y reglamentos que la Oficina de Gerencia y Presupuesto establezca. A estos fines, del
 Director de Finanzas vendrá obligado a otorgar la misma y ninguna prórroga automática será
@@ -21377,7 +21459,6 @@ correo electrónico, si así fue provisto por el contribuyente en su solicitud d
 La notificación deberá exponer de forma sucinta las razones por la cual el contribuyente
 no esté en cumplimiento con el municipio y apercibirá del derecho a solicitar por escrito la
 reconsideración de la revocación de la prórroga al Director de Finanzas, radicando su solicitud
-
 ante el Oficial del Departamento de Recaudaciones. En los casos en que se deje sin efecto la
 revocación de la prórroga, la prórroga será válida y efectiva desde el día en que se presentó.
 No obstante, de confirmarse la revocación de la prórroga, su efecto será de no radicada y; el
@@ -21388,12 +21469,13 @@ patente que deberá al momento de radicar la declaración de volumen de negocios
 evidencia de que está al día en el pago de la contribución sobre la propiedad mueble e inmueble
 o que tiene un plan de pago vigente. Además, que ha radicado la planilla de bienes muebles
 debidamente cumplimentada si se tratara de un bien de esta naturaleza.
+
 (f) A quién rendir las declaraciones — Las declaraciones deberán ser rendidas al Director de
 Finanzas en donde está localizada la casa u oficina principal y una copia de dicha declaración
 deberá ser rendida al Director de Finanzas de cada municipio en donde la persona haya recibido
 o devengado ingresos sujetos a la patente impuesta por autorización de este Capítulo.
 
-[Enmiendas: Ley 52-2022 Art. 77; Ley 21-2024; Ley 215-2024]
+[Enmiendas: Ley 52-2022 Art. 77; Ley 21-2024; Ley 215-2024; Ley 65-2025]
 
 Artículo 7.208 — Pago de la Patente (21 L.P.R.A. § 8170)
 
@@ -21469,7 +21551,6 @@ que la Oficina de Gerencia Municipal establezca.
 La persona que no haga la notificación que requiere este Artículo, a menos que se demuestre
 que tal omisión se debe a causa razonable y no se debe a descuido involuntario incurrirá en delito
 menos grave y podrá ser condenada a una multa de quinientos (500) dólares o cárcel por un período
-
 no mayor de seis (6) meses o ambas penas a discreción del Tribunal, independientemente de otras
 penalidades que se le puedan imponer bajo otras secciones de este Código.
 
@@ -21484,6 +21565,7 @@ Artículo 7.211— Autorización para Suministrar Información (21 L.P.R.A. § 8
 El Secretario de Hacienda y cualesquiera otras agencias o instrumentalidades del Gobierno de
 Puerto Rico quedan autorizados para facilitar al Director de Finanzas o al Recaudador Oficial, a
 instancias de estos, aquella información de las planillas de la contribución sobre ingresos o de
+
 cualquier otra documentación que sea necesaria para determinar la patente que se autoriza imponer
 y cobrar por este Código.
 
@@ -21516,7 +21598,6 @@ en este Código:
 deficiencia con respecto a la patente impuesta por autorización de este Código, el
 Director de Finanzas notificará a la persona dicha deficiencia por correo certificado, y
 la persona podrá, dentro de los treinta (30) días siguientes a la fecha del depósito en el
-
 correo de dicha notificación o dentro de la prórroga que a tal fin le concede el Director
 de Finanzas, solicitar de este, por escrito, la reconsideración de dicha deficiencia o
 pedir una vista administrativa en relación con la misma. Si la persona no solicitare
@@ -21530,6 +21611,7 @@ la deficiencia computados por el periodo de un año adicional al nueve por cient
 anual.
 (2) Cuando una persona no estuviere conforme con una determinación final de deficiencia
 notificada por el Director de Finanzas en la forma provista en el párrafo (1), dicha
+
 persona podrá recurrir contra esa determinación ante el Tribunal de Primera Instancia,
 radicando demanda en la forma provista por ley dentro del término de treinta (30) días
 a partir de la fecha del depósito en el correo de la notificación de la determinación final,
@@ -21561,7 +21643,6 @@ el Director de Finanzas la hubiere rechazado antes de radicarse la demanda, la p
 podrá, no obstante, radicar su demanda en el Tribunal de Primera Instancia dentro del
 término anteriormente provisto, pero en tales casos deberá acompañar dicha demanda
 con una solicitud que será notificada al Director de Finanzas junto con la demanda,
-
 para que el Tribunal de Primera Instancia reduzca el monto de la fianza, o le exonere
 de prestarla, o apruebe la fianza prestada, según sea el caso, exponiendo las razones
 que tuviere para ello. Dentro de diez (10) días a partir de la fecha en que fuere notificado
@@ -21575,6 +21656,7 @@ prestación de la fianza, o bien aprobando la fianza que rechazó el Director de
 u ordenando a la persona que preste otra.
 (5) Si la persona hubiere prestado fianza por el monto requerido y antes de radicar su
 demanda dicha fianza no hubiere sido desaprobada, el Director de Finanzas tendrá un
+
 término de treinta (30) días a partir de la fecha en que fuere notificado de la demanda
 para radicar ante el Tribunal, con notificación a la persona, las objeciones que tuviere
 contra la fianza así prestada, y si dichas objeciones no fueren hechas dentro del término
@@ -21606,7 +21688,6 @@ para ello; o de otro modo no prestare fianza dentro de dicho término para recur
 el Tribunal; o dejare de cumplir con cualquiera de los requisitos impuestos por este
 inciso para que el Tribunal de Primera Instancia pueda conocer del asunto, será causa
 suficiente para que la demanda sea archivada. En los casos en que la sentencia de
-
 archivo sea dictada por el fundamento que la persona ha dejado de prestar cualquier
 fianza requerida por el Tribunal en virtud de resolución para cuya revisión se concede
 aquí el recurso de certiorari, dicha sentencia de archivo será final y firme.
@@ -21620,6 +21701,7 @@ Tribunal Supremo mediante recurso de certiorari.
 (9) Las sentencias finales del Tribunal de Primera Instancia dictadas en los méritos de la
 deficiencia podrán ser apeladas al foro apelativo con facultad para conocer en dicha
 apelación de acuerdo y conforme a lo dispuesto en la Ley 201-2003, según enmendada,
+
 conocida como “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de
 2003”, debiendo hacerse tal apelación en la forma y dentro del término provisto por las
 reglas adoptadas para tales fines, con sujeción, además, a los requisitos impuestos por
@@ -21650,7 +21732,6 @@ por el Tribunal, según fuere el caso, será tasada una vez que la sentencia sea
 deberá pagarse mediante notificación y requerimiento del Director de Finanzas.
 Ninguna parte de la cantidad determinada como deficiencia por el Director de Finanzas,
 pero rechazada como tal por decisión firme del Tribunal de Primera Instancia, será
-
 tasada o cobrada mediante procedimiento de apremio o mediante procedimiento en
 corte con o sin tasación.
 (2) En caso de apelación. — Cuando una persona apelare de la sentencia del Tribunal de
@@ -21665,6 +21746,7 @@ Instancia o parte de la misma, y la persona hubiere pagado total o parcialmente 
 deficiencia al apelar, el Director de Finanzas procederá a reintegrarle con cargo a
 cualesquiera fondos disponibles en el municipio, la cantidad que procede de
 conformidad con la sentencia del foro apelativo, más intereses al seis por ciento (6%)
+
 anual sobre el monto a reintegrarse computados desde la fecha del pago. Si el Director
 de Finanzas apelare de la sentencia del Tribunal de Primera Instancia determinando que
 no existe deficiencia en todo o en parte, o si habiendo apelado la persona esta no hubiere
@@ -21698,11 +21780,11 @@ razonable; o
 cualquiera de las formas anteriormente provistas en los incisos (i) y (ii). En el
 caso de una persona que hubiere sido exonerada de prestar fianza para litigar la
 deficiencia en el Tribunal de Primera Instancia y que demostrare que no puede
-
 pagar la patente, ni prestar fianza, si la apelación envuelve una cuestión
 sustancial, el Tribunal de Primera Instancia dispondrá que la apelación siga su
 curso hasta la disposición final de la misma en los méritos sin requisito alguno
 de pago o de prestación de fianza.
+
 (4) Si el Tribunal de Primera Instancia determina que la persona puede pagar la deficiencia,
 o parte de la misma, o que debe prestar una fianza, la persona deberá proceder al pago
 de la deficiencia o de la parte determinada, o a prestar la fianza dentro del término de
@@ -21713,6 +21795,7 @@ apelación a todos los fines de ley. Si dentro de dicho término de treinta (30)
 persona no efectuare el pago, o no prestare la fianza requerida, o si habiendo prestado
 una fianza que no fuere aceptada no prestare otra dentro del término que le concediere
 el Tribunal de Primera Instancia, el foro apelativo no tendrá facultad para conocer de
+
 la apelación en los méritos y será desestimada. Las resoluciones del Tribunal de
 Primera Instancia dictadas bajo las disposiciones de los párrafos (3) y (4) de este inciso
 no serán apelables, pero cualquier parte podrá, dentro de diez (10) días a partir de la
@@ -21743,7 +21826,6 @@ forma provista por este Código, el Director de Finanzas no tendrá derecho a de
 deficiencia adicional alguna con respecto al mismo año de contabilidad, en caso de fraude y
 excepto como se provee en el inciso (e) de este Artículo (referente a la facultad del Tribunal
 de Primera Instancia para determinar deficiencia) y el inciso (c) del Artículo 7.214 (Tasación
-
 de patente en peligro) Si la persona fuere notificada que debido a un error matemático aparece,
 de la faz de la declaración, una patente adeudada en exceso de aquella expresada en la
 declaración y que se ha hecho o se hará una tasación de la patente a base de lo que debió haber
@@ -21758,6 +21840,7 @@ considerará aquellos pagos hechos relacionados con las patentes para otros año
 según fuere necesario para determinar correctamente el monto de dicha deficiencia pero al así
 hacerlo no tendrá facultad para resolver si la patente para cualquier otro año de contabilidad
 ha sido pagada en exceso o de menos.
+
 (h) Prórroga para el pago de deficiencia. — Cuando se demostrare a satisfacción del Director de
 Finanzas que el pago de una deficiencia en la fecha prescrita para ello resultará en contratiempo
 indebido para la persona, el Director de Finanzas podrá conceder una prórroga para el pago de
@@ -21769,6 +21852,7 @@ de Finanzas juzgue necesario para asegurar el pago de la deficiencia de acuerdo 
 términos de la prórroga. No se concederá prórroga alguna si la deficiencia se debiere a
 negligencia, a menosprecio intencional de las reglas y reglamentos o a fraude con la intención
 de evadir la patente.
+
 (i) Dirección para notificar deficiencia. — En ausencia de notificación al Director de Finanzas
 bajo este Capítulo de la existencia de una relación fiduciaria, la notificación de una deficiencia
 con respecto a una patente impuesta por autorización de este Código será suficiente para los
@@ -21804,6 +21888,7 @@ inciso (a), de una deficiencia fuere hecha después de dictada sentencia por el 
 de Primera Instancia sobre los méritos de dicha deficiencia, la tasación podrá hacerse
 solamente respecto al monto de dicha deficiencia determinado por la sentencia del
 Tribunal.
+
 (2) Cantidad tasable antes de emitirse opinión por el Tribunal de Primera Instancia — La
 tasación a que se refiere el inciso (a) podrá ser hecha respecto a una deficiencia mayor
 o menor que aquella que haya sido notificada a la persona bajo el inciso (a) del Artículo
@@ -21850,14 +21935,13 @@ pagado cuyo cobro hubiera quedado suspendido por la fianza será cobrado mediant
 notificación y requerimiento del Director de Finanzas, y cualquier remanente de la tasación
 será cancelado. Si el monto ya cobrado excediere la cantidad determinada como la que debió
 tasarse, tal exceso será acreditado o reintegrado a la persona, según se provee en el Artículo
+
 7.231 (Reintegros y créditos) de este Código después de deducir cualesquiera créditos que el
 municipio tenga contra la persona sin que se tenga que radicar reclamación por dicho exceso.
-
 (g) En caso de apelación — Las disposiciones aplicables del Artículo 7.213 (b) (Tasación y cobro
 de deficiencia—Procedimiento en general) de este Capítulo regirán en caso de apelación por
 la persona de la sentencia del Tribunal de Primera Instancia sobre los méritos de una
 deficiencia que hubiere sido tasada bajo el apartado (a).
-
 (h) En ausencia de recurso — Si la persona no presentare demanda ante el Tribunal de Primera
 Instancia contra la determinación final del Director de Finanzas sobre una deficiencia tasada
 bajo el Artículo 7.213 (a), cualquier monto no pagado cuyo cobro hubiera quedado suspendido
@@ -21882,10 +21966,10 @@ días después de la fecha en que tal notificación del síndico fuere recibida 
 Finanzas; pero la suspensión bajo esta disposición no será en caso alguno por un período mayor
 de dos (2) años. Las reclamaciones por la deficiencia y por dichos intereses, cantidades
 adicionales o adiciones a la patente podrán ser presentadas, para ser decididas de acuerdo con
-
 la ley, al Tribunal ante el cual esté pendiente el procedimiento de quiebra o de sindicatura, no
 obstante, la pendencia de procedimientos ante el Tribunal de Primera Instancia sobre la
 deficiencia tasada.
+
 (b) Reclamaciones no pagadas — Cualquier parte de la reclamación concedida en dicho
 procedimiento de quiebra o de sindicatura que no fuere pagada será pagada por la persona
 mediante notificación y requerimiento del Director de Finanzas hecho después de la
@@ -21930,7 +22014,6 @@ propiamente aplicable a la misma, dicha patente podrá ser cobrada mediante proc
 apremio o mediante procedimiento en el tribunal siempre que se comience: (1) dentro de siete
 (7) años después de la tasación de la patente; o (2) con anterioridad a la expiración de cualquier
 período para el cobro que se acuerde por escrito antes de la expiración de dicho período de
-
 siete (7) años entre el Director de Finanzas y la persona. El período así acordado podrá
 prorrogarse por acuerdos escritos sucesivos hechos antes de la expiración del período
 previamente acordado.
@@ -21944,6 +22027,7 @@ correo de la notificación de la determinación final provista en el inciso (a) 
 este Capítulo o del envío de la notificación de cobro extrajudicial (cuando se trate de un cobro por
 falta de pago de la patente), interrumpido por el período durante el cual el Director de Finanzas
 está impedido de hacer la tasación o de comenzar el procedimiento de apremio o el procedimiento
+
 en el Tribunal (y en todo caso, si se recurriere ante el Tribunal de Primera Instancia hasta que la
 decisión del Tribunal sea firme), y por los sesenta (60) días siguientes.
 
@@ -21976,9 +22060,9 @@ intereses, recargos o penalidades para uno o varios periodos contributivos, el D
 Finanzas acreditará dichos pagos conforme a las instrucciones escritas que el contribuyente
 provea en conjunto al pago parcial. El Director de Finanzas establecerá la forma y manera en
 que una persona podrá solicitar hacer un pago voluntario designado mediante reglamento,
-
 determinación administrativa, carta circular, boletín informativo o cualquier otro
 pronunciamiento o documento oficial de carácter general.
+
 (d) Efectividad — Las disposiciones de esta sección serán efectivas para pagos efectuados luego
 del primero (1ero) de enero de 2021; disponiéndose, que nada de lo dispuesto en este Artículo
 se considerará una amnistía al pago de patentes, deficiencias, intereses, recargos o penalidades.
@@ -21991,6 +22075,7 @@ serán cobrados como parte de la patente, al tipo de diez por ciento (10%) anual
 prescrita para el pago del primer plazo de la patente hasta la fecha en que la deficiencia sea tasada,
 o, en el caso de una renuncia bajo el inciso (d) del Artículo 7.213 de este Capítulo, hasta el
 trigésimo día siguiente a la fecha de la radicación de dicha renuncia o hasta el día en que la
+
 deficiencia fuere tasada, cualquiera de ellos que sea el anterior. Si cualquier parte de la deficiencia
 tasada no ha de ser cobrada por razón de un pago anterior de la patente, en todo o en parte, el
 debido ajuste será hecho con respecto a los intereses sobre dicha parte.
@@ -22039,8 +22124,8 @@ misma forma en que se cobraren los intereses, los siguientes recargos:
 de sesenta (60) días, cinco por ciento (5%) del monto no pagado, o
 (iii) por una demora en el pago en exceso de sesenta (60) días, diez por ciento (10%)
 del monto no pagado.
-Este apartado no se aplicará en los casos en que se haya concedido prórroga para el
 
+Este apartado no se aplicará en los casos en que se haya concedido prórroga para el
 pago de la patente y se cumpla con los términos de la misma.
 
 Artículo 7.223 — Prórroga para Pagar la Patente Informada en la Declaración (21 L.P.R.A.
@@ -22070,7 +22155,6 @@ En el caso del monto cobrado bajo este Capítulo, se cobrará al mismo tiempo qu
 y como parte de la patente, intereses al tipo del o diez por ciento (10%) anual sobre dicho monto
 desde la fecha de la notificación de la tasación bajo este Capítulo hasta la fecha de la notificación
 y requerimiento bajo este Capítulo. Si el monto incluido en la notificación y requerimiento del
-
 Director de Finanzas bajo este Capítulo no fuere totalmente pagado dentro de diez (10) días
 laborables después de dicha notificación y requerimiento, entonces se cobrarán como parte de la
 patente, intereses sobre el monto no pagado al tipo del diez por ciento (10%) anual desde la fecha
@@ -22118,7 +22202,6 @@ Código, de la persona o sucesión a cuyo nombre actúa.
 (3) Responsabilidad de fiduciarios — Todo albacea, administrador, apoderado o
 cesionario, u otra persona que a sabiendas pagare cualquier suma adeudada por la
 persona o por la sucesión en representación de quien o de la cual él actúa con excepción
-
 de las contribuciones que por ley deben pagarse preferentemente, antes de satisfacer al
 municipio la patente impuesta por autorización de este Código, adeudada por dicha
 persona o sucesión, responderá personalmente y con sus bienes de la patente adeudada
@@ -22126,10 +22209,12 @@ impuesta por autorización de este Código, o de aquella parte de la misma que a
 vencida y no pagada.
 Cualesquiera de dichas obligaciones podrán ser bien en cuanto al monto de la patente
 declarada en la declaración o bien en cuanto a cualquier deficiencia en la patente.
+
 (b) Período de prescripción — El periodo de prescripción para la tasación de cualesquiera de tales
 obligaciones de un cesionario o de un fiduciario será como sigue:
 (1) En el caso de la obligación de un cesionario inicial de la propiedad de la persona, dentro
 de un (1) año después de expirar el periodo de prescripción para la tasación a la persona.
+
 (2) En el caso de la obligación del cesionario de un cesionario de la propiedad de la
 persona, dentro de un (1) año después de expirar el periodo de prescripción para la
 tasación al cesionario precedente, pero nunca después de dos (2) años de haber expirado
@@ -22140,41 +22225,48 @@ con respecto a la patente, contra la persona o contra el último cesionario ante
 respectivamente, entonces el periodo de prescripción para la tasación de la obligación
 del cesionario expirará un (1) año después del diligenciamiento de la ejecución en el
 procedimiento en el tribunal.
+
 (3) En el caso de la obligación de un fiduciario, no más tarde de un (1) año después de
 surgir la obligación, o no más tarde de la expiración del periodo para el cobro de la
 patente respecto a la cual surge dicha obligación, cualquiera de ellos que sea lo
 posterior.
+
 (4) Cuando antes de la expiración del período prescrito en el párrafo (1), (2) o (3) para tasar
 la obligación, ambos, el Director de Finanzas y cesionario o el fiduciario hubieren
 acordado por escrito tasar la obligación después de dicho periodo, la obligación podrá
 ser tasada en cualquier momento anterior a la expiración del periodo que se acuerde.
 El periodo así acordado podrá prorrogarse por acuerdos escritos sucesivos hechos antes
 de la expiración del periodo previamente acordado.
+
 (c) Periodo para la tasación a la persona — Para los fines de esta Artículo, si la persona hubiere
 fallecido, o en el caso de una corporación o de una sociedad si ya no existiere, el periodo de
 prescripción para la tasación a la persona será el periodo que hubiere sido de aplicación de no
 haber ocurrido el fallecimiento de la persona o de no haber terminado la existencia de la
 corporación o de la sociedad.
+
 (d) Interrupción del periodo de prescripción — El periodo de prescripción para tasar la obligación
 de un cesionario o de un fiduciario quedará, después del envío por correo al cesionario o al
 fiduciario de la notificación de la determinación final provista en este Capítulo, interrumpido
 por un periodo de sesenta (60) días a partir de la fecha del depósito en el correo de dicha
 notificación y si se recurriere ante el Tribunal de Primera Instancia contra dicha notificación,
 hasta que la decisión del Tribunal sea firme, y por los sesenta (60) días siguientes.
+
 (e) Dirección para notificar la obligación — En ausencia de notificación al Director de Finanzas
 bajo este Capítulo de la existencia de una relación fiduciaria, la notificación de una obligación
-
 exigible bajo este Artículo respecto a una patente impuesta por autorización de este Código,
 será suficiente para los fines de dichas secciones si hubiere sido enviada por correo a la persona
 responsable de la obligación a su última dirección conocida, aun cuando tal persona hubiere
 fallecido o estuviere legalmente incapacitada, o, en el caso de una corporación o de una
 sociedad aun cuando ya no existiere.
+
 (f) Definición de cesionario — Según se emplea en este Artículo, el término cesionario incluye
 un heredero legatario o participante.
+
 (g) Peso de la prueba — En un recurso ante el Tribunal de Primera Instancia, el Director de
 Finanzas tendrá el peso de la prueba para demostrar que el demandante es responsable como
 cesionario de propiedad de una persona, pero no para demostrar que la persona era responsable
 de la patente.
+
 (h) Evidencia — Previa solicitud al Tribunal de Primera Instancia, un cesionario de propiedad de
 una persona tendrá derecho a un examen preliminar de los libros, papeles, documentos,
 correspondencia y otra evidencia de la persona o de un cesionario anterior de la propiedad de
@@ -22210,11 +22302,11 @@ de los bienes del contribuyente), hasta que se notifique que la relación fiduci
 
 (b) Fiduciario del cesionario. — Al notificarse al Director de Finanzas que cualquier persona está
 actuando en capacidad fiduciaria para una persona responsable de la obligación especificada
-
 en este Capítulo, tal fiduciario asumirá a nombre de dicha persona los poderes, derechos,
 deberes y privilegios de dicha persona bajo dicho Artículo (excepto que la obligación será
 cobrada de los bienes de dicha persona) hasta que se notifique que la relación fiduciaria ha
 terminado.
+
 (c) Notificación. — La notificación bajo el inciso (a) o (b) de este Artículo se hará de acuerdo con
 los reglamentos prescritos por la Oficina de Gerencia Municipal.
 
@@ -22222,6 +22314,7 @@ Artículo 7.230 — Plazo Pagado en Exceso (21 L.P.R.A. § 8192)
 
 Si la persona hubiere pagado como un plazo de la patente más de la cantidad determinada como
 el monto correcto de dicho plazo, el pago en exceso se acreditará contra los plazos no pagados si
+
 los hubiere. Si la cantidad ya pagada, fuere o no a base de plazos, excediere de la cantidad
 determinada como el monto correcto de la patente, el pago en exceso se acreditará o se reintegrará
 según se provee en este Capítulo. Las disposiciones provistas, serán de aplicación únicamente
@@ -22255,21 +22348,19 @@ cuatro (4) años desde la fecha en que rindió la declaración—durante los cua
 reclamación no se radicó dentro de cuatro (4) años desde la fecha en que se
 rindió la declaración por la persona—durante los tres (3) años inmediatamente
 precedentes a la radicación de la reclamación.
-
 (iii) Si no se radicó reclamación y la concesión del crédito o reintegro se hace dentro
 de cuatro (4) años desde la fecha en que se rindió la declaración por la
 persona—durante los cuatro (4) años inmediatamente precedentes a la
 concesión del crédito o reintegro.
-
 (iv) Si no se radicó reclamación, (a) no se rindió declaración, o (b) la concesión del
 crédito o reintegro no se hace dentro de cuatro (4) años desde la fecha en que
 se rindió declaración por la persona—durante los tres (3) años inmediatamente
 precedentes a la concesión del crédito o reintegro.
-
 (3) Excepciones en el caso de renuncia al periodo de prescripción— Si dentro del periodo
 prescrito en el párrafo (1) para la radicación de una reclamación de crédito o reintegro,
 ambos, el Director de Finanzas y la persona, hubieren acordado por escrito bajo las
 disposiciones de este Capítulo prorrogar más allá del periodo prescrito en el Artículo
+
 7.216 sobre el Período de prescripción para la tasación y el cobro del período dentro
 del cual el Director de Finanzas puede hacer una tasación, entonces el periodo dentro
 del cual se podrá radicar una reclamación de crédito o reintegro o conceder o hacer un
@@ -22279,13 +22370,16 @@ prórroga de dicho periodo, y seis (6) meses después, excepto que las disposici
 párrafo (1) se aplicarán a cualquier reclamación radicada, o crédito o reintegro
 concedido o hecho, antes de la formalización de dicho acuerdo. El monto del crédito o
 reintegro no excederá del total de las partes de la patente pagada:
+
 (i) Durante los tres (3) años inmediatamente precedentes a la formalización de tal
 acuerdo, o si dicho acuerdo fue formalizado dentro de cuatro (4) años desde la
 fecha en que se rindió la declaración durante los cuatro (4) años inmediatamente
 precedentes a la formalización de dicho acuerdo;
+
 (ii) después de la formalización del acuerdo y antes de la expiración del período
 dentro del cual el Director de Finanzas pudiere hacer una tasación conforme a
 tal acuerdo o de cualquier prórroga de dicho periodo, y
+
 (iii) durante seis (6) meses después de la expiración de dicho período, excepto que
 las disposiciones del párrafo (2) se aplicarán a cualquier reclamación radicada,
 o a cualquier crédito o reintegro concedido, antes de la formalización del
@@ -22302,10 +22396,10 @@ periodo, pero el monto del crédito o reintegro no excederá la parte de la pate
 pagada durante los seis (6) meses inmediatamente precedentes a la radicación
 de la reclamación, o, si no se hubiere radicado reclamación (y el crédito o
 reintegro fuere concedido después de seis (6) meses desde la expiración del
-
 periodo dentro del cual el Director de Finanzas pudiere hacer la tasación),
 durante los seis (6) meses inmediatamente precedentes a la concesión del
 crédito o reintegro.
+
 (4) Declaración considerada como rendida en la fecha de vencimiento. — Para los fines,
 una declaración rendida antes del último día prescrito por ley para rendir la misma se
 considerará como rendida en dicho último día. Para los fines de los párrafos (2) y (3) y
@@ -22314,6 +22408,7 @@ la declaración hecha en la fecha en que tal declaración fue rendida se conside
 hecho en el último día prescrito por ley para el pago de la patente o si en el caso de la
 persona hubiere optado por pagar la patente a plazos, en el último día prescrito para el
 pago del primer plazo. Para los fines de esta cláusula, el último día por ley para rendir
+
 la declaración o para pagar la patente será determinado sin tomar en consideración
 cualquier prórroga concedida a la persona.
 (c) Pago en exceso determinado por el Tribunal de Primera Instancia.— Si el Tribunal de Primera
@@ -22326,20 +22421,24 @@ dicho pago en exceso, y dicho monto será, cuando la decisión del Tribunal de P
 sea firme, acreditado o reintegrado a la persona. No se hará tal crédito o reintegro de parte
 alguna de la persona a menos que el Tribunal de Primera Instancia determine en su decisión:
 (1) Que dicha parte fue pagada:
+
 (i) Dentro de tres (3) años antes de radicarse la reclamación, del envío por correo
 de la notificación de deficiencia o de la formalización de un acuerdo entre el
 Director de Finanzas y la persona conforme a la Artículo 7.209 de este Código
 para prorrogar más allá del período prescrito en el Artículo 7.208 el periodo
 dentro del cual el Director de Finanzas pudiere tasar la patente, cualquiera que
 fuere lo anterior; o
+
 (ii) dentro de cuatro (4) años antes de radicarse la reclamación, del envío por correo
 de la notificación de deficiencia o de la formalización del acuerdo, cualquiera
 que fuere lo anterior, si la reclamación fue radicada, la notificación de
 deficiencia enviada por correo, o el acuerdo formalizado, dentro de cuatro (4)
 años desde la fecha en que se rindió la declaración por la persona; o
+
 (iii) después de la formalización de tal acuerdo y antes de la expiración del período
 dentro del cual el Director de Finanzas pudiera hacer una tasación conforme a
 tal acuerdo o de cualquier prórroga de dicho periodo, o
+
 (iv) después del envío por correo de la notificación de deficiencia.
 
 Artículo 7.232 — Litigios por Reintegros (21 L.P.R.A. § 8194)
@@ -22347,11 +22446,11 @@ Artículo 7.232 — Litigios por Reintegros (21 L.P.R.A. § 8194)
 (a) Regla general — Si una reclamación de crédito o reintegro radicada por una persona fuere
 denegada en todo o en parte por el Director de Finanzas, este deberá notificar de ello a la
 persona por correo certificado, y la persona podrá recurrir contra dicha denegatoria ante el
-
 Tribunal de Primera Instancia, radicando una demanda en la forma provista por ley dentro de
 los treinta (30) días siguientes a la fecha del depósito en el correo de dicha notificación. La no
 radicación de la demanda dentro del término aquí provisto privará al Tribunal de Primera
 Instancia de facultad para conocer del asunto.
+
 (b) Limitación — No se considerará por el Tribunal de Primera Instancia recurso alguno para el
 crédito o reintegro de cualquier patente impuesta por autorización de este Código a menos que
 exista una denegatoria por el Director de Finanzas de tal crédito o reintegro, notificada según
@@ -22449,14 +22548,16 @@ suscrito por el Alcalde, el Director de Finanzas y la persona o personas respons
 establezcan por ordenanza el Alcalde y la Legislatura Municipal con la autorización de dos
 terceras (2/3) partes de sus miembros, podrá eximir, total o parcialmente, del pago de las
 patentes, penalidades, recargos, multas, o intereses sobre aquellas deudas que excedan de cinco
+
 (5) años cuando así sea en el mejor interés público y del municipio y se cumpla con las guías,
 normas y procedimientos aplicables, aprobados mediante reglamento.
-
 (c) Finalidad — Dicho acuerdo, una vez formalizado, será final y concluyente y, excepto cuando
 se demostrare fraude o engaño o falseamiento de un hecho pertinente:
+
 (1) El caso no será reabierto en cuanto a las materias acordadas ni el acuerdo modificado
 por funcionario, o empleado o agente alguno de los municipios del Gobierno de Puerto
 Rico, y
+
 (2) dicho acuerdo, o cualquier determinación, tasación, cobro, pago, reducción, reintegro
 o crédito hecho de conformidad con el mismo, no serán anulados, modificados, dejados
 sin efecto o ignorados en litigios, acción o procedimiento alguno.
@@ -22529,7 +22630,6 @@ reglas y reglamentos que prescriba la Oficina de Gerencia Municipal.
 (2) Responsabilidad en definitiva — si un cheque así recibido no fuere pagado por el banco
 contra el cual fuere librado, la persona que hubiere entregado dicho cheque en pago de
 su contribución seguirá siendo responsable del pago de la patente y de todas las
-
 penalidades y adiciones de ley en la misma extensión que si dicho cheque no hubiera
 sido entregado.
 
@@ -22541,6 +22641,7 @@ las patentes impuestas por autorización de este Código, incluyendo intereses,
 penalidades, cantidades adicionales y adiciones a dichas patentes, constituirá un
 gravamen preferente a favor del municipio correspondiente sobre todos los bienes
 inmuebles y derechos reales de la persona a partir de la fecha en que los recibos de
+
 patentes estén en poder del Recaudador Oficial y continuará en vigor hasta que el
 monto adeudado sea totalmente satisfecho, o hasta que haya expirado el término para
 el comienzo de un procedimiento de apremio o de un procedimiento en corte para su
@@ -22551,7 +22652,6 @@ inscrito en el Registro de la Propiedad a que se refiere el inciso (b) de este A
 pero en tal caso el gravamen será válido y tendrá preferencia únicamente desde y con
 posterioridad a la fecha de tal anotación o inscripción y solamente con respecto a
 gravámenes y cargas posteriores a tal fecha.
-
 (b) Cobro — Las patentes impuestas por autorización de este Código, incluyendo intereses,
 penalidades, cantidades adicionales y adiciones a dichas patentes, serán cobradas por el
 Director de Finanzas mediante el mismo procedimiento de apremio establecido por ley para el
@@ -22616,7 +22716,6 @@ todos los fines, de que efectivamente él firmó la declaración u otro document
 reglamentos prescritos, podrá exigir que cualquier declaración u otro documento que
 deba rendirse bajo cualquier disposición de este Código contenga o sea autenticado
 mediante una declaración escrita de que la declaración u otro documento se ha rendido
-
 bajo las penalidades de perjurio, y dicha declaración sustituirá a cualquier juramento
 de otro modo exigido.
 
@@ -22628,18 +22727,23 @@ Código:
 (1) Que incurriere en el delito de extorsión; o
 (2) que conspirare o pactare con cualquier otra persona para defraudar al gobierno
 municipal; o
+
 (3) que voluntariamente diere la oportunidad a cualquier persona para defraudar al
 gobierno municipal; o
+
 (4) que ejecutare o dejare de ejecutar cualquier acto con la intención de permitir a cualquier
 otra persona defraudar al gobierno municipal, o
+
 (5) que a sabiendas hiciere o firmare cualquier asiento falso en cualquier libro, o a
 sabiendas hiciere o firmare cualquier planilla o certificado falso, en cualquier caso en
 que por este Código o por reglamento viniere obligado a hacer tal asiento, planilla o
 certificado; o
+
 (6) que teniendo conocimiento o información de la violación de este Código por cualquier
 persona o de fraude cometido por cualquier persona contra el gobierno municipal bajo
 este Código, dejare de comunicar por escrito a su jefe inmediato el conocimiento o
 información que tuviere de tal violación o fraude; o
+
 (7) que directa o indirectamente aceptare o cobrare como pago, regalo o en cualquier otra
 forma, cualquier cantidad de dinero u otra cosa de valor por la transacción ajuste o
 arreglo de cualquier cargo o reclamación por cualquier violación o alegada violación
@@ -22661,7 +22765,6 @@ cualquier otra forma, cualquier cantidad de dinero u otra cosa de valor por la
 transacción, ajuste o arreglo de cualquier cargo o reclamación por cualquier violación
 o alegada violación de este Código, incurrirá en delito menos grave y será castigado
 con multa no menor de cien (100) dólares ni mayor de quinientos (500) dólares y con
-
 reclusión por no menos de un (1) mes ni más de seis (6) meses en la institución penal
 que designe el Secretario de Justicia.
 
@@ -22674,6 +22777,7 @@ forma no provista por ley a cualquier persona el monto o fuente de ingresos, las
 cualquier detalle de las mismas expuestas o reveladas en cualquier declaración requerida por este
 Código así como cualquier información que suministre el Secretario de Hacienda o cualquiera otra
 agencia o instrumentalidad del Gobierno de Puerto Rico, según provee este Capítulo, o cualquier
+
 libro conteniendo cualquier resumen o detalles de las mismas, o que permita que éstos sean vistos
 o examinados por persona alguna; y será ilegal que cualquier persona imprima o publique en forma
 alguna cualquier declaración requerida por este Código o por parte de las mismas o fuentes de los
@@ -22749,12 +22853,12 @@ Artículo 7.253— Creación de la Agencia (21 L.P.R.A. § 8222)
 
 (a) Por la presente se crea y establece una entidad corporativa y política que constituye una
 corporación pública e instrumentalidad gubernamental del Gobierno de Puerto Rico con el
-
 nombre de Agencia de Financiamiento Municipal de Puerto Rico. La Agencia se constituye
 como una instrumentalidad del Gobierno de Puerto Rico para ejercer funciones
 gubernamentales públicas y esenciales, y el ejercicio por la Agencia de los poderes concedidos
 por este Código se considerarán e interpretarán como una función esencial del Gobierno de
 Puerto Rico.
+
 (b) La Agencia estará dirigida por una Junta de Directores compuesta por el Director Ejecutivo de
 la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico o el funcionario público
 que este designe como su representante y cuatro (4) miembros adicionales nombrados por el
@@ -22775,6 +22879,7 @@ poderes de la Agencia serán ejercidos por la Junta de acuerdo con las disposici
 Código. Tres (3) miembros de la Junta constituirán quorum. Ninguna vacante de los miembros
 de la junta invalidará el derecho a quorum para ejercer todos los poderes y desempeñar todas
 las obligaciones de la Agencia.
+
 (c) El Director Ejecutivo de la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico
 será el Presidente de la Junta y de la Agencia. Si hubiese una vacante en el cargo del Director
 Ejecutivo de la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico o si dicho
@@ -22799,6 +22904,7 @@ Artículo 7.254 — Poderes de la Agencia (21 L.P.R.A. § 8223)
 Con el propósito de facilitar que la Agencia lleve a cabo los propósitos para la cual se establece
 la misma por la presente queda investida con todos los poderes inherentes a una corporación,
 incluyendo, pero sin limitación, el poder de demandar y ser demandada, celebrar contratos, adoptar
+
 y usar un sello corporativo así como alterar el mismo y se le confieren además los siguientes
 poderes:
 (a) Cobrar, o autorizar a fiduciario (Trustee) bajo cualquier contrato de fideicomiso (Trust
@@ -22839,12 +22945,12 @@ Artículo 7.255 — Compra de Bonos Municipales (21 L.P.R.A. § 8224)
 La Agencia queda autorizada para comprar bonos municipales o pagarés municipales en
 anticipación de bonos, con cualesquiera fondos de la misma disponibles para tal propósito en venta
 pública o privada por el precio y sujeto a aquellos términos que ella determine. La Agencia podrá
-
 comprometer, para el pago de los intereses y principal de cualesquiera bonos o pagarés en
 anticipación de bonos de la Agencia, todo o cualquier parte de los bonos municipales o pagarés
 municipales en anticipación de bonos que así compre, incluyendo el pago de principal e intereses
 sobre los mismos según vayan venciendo. La Agencia puede también, sujeto a tal compromiso,
 vender cualesquiera de dichos bonos municipales o pagarés municipales en anticipación de bonos
+
 que haya comprado y aplicar el producto de la venta para aquel propósito o propósitos y en aquella
 forma que se determine mediante resolución autorizando la emisión de bonos o pagarés en
 anticipación de bonos de la Agencia.
@@ -22888,12 +22994,12 @@ según lo determine la Agencia, y se puede disponer para el registro de bonos de
 al principal solamente así como en cuanto al principal e intereses y para la reconversión de bonos
 registrados en cuanto a principal e intereses, en bonos de cupones. La Agencia podrá vender tales
 bonos en la forma, bien a través de pública subasta o en venta privada, y por aquel precio
-
 determinado que es para los mejores intereses de la misma. El producto de la venta de tales bonos
 será desembolsado para los propósitos para los cuales fueron emitidos y sujeto a aquellas
 restricciones, si alguna, provista en la resolución autorizando los mismos o según dispuesto en el
 contrato de fideicomiso mencionado más adelante. Previa la emisión de bonos definitivos, la
 Agencia puede emitir bonos temporeros sujeto a las mismas restricciones, con o sin cupones,
+
 cambiables por bonos definitivos cuando éstos se otorguen y estén listos para su entrega. La
 Agencia puede también proveer para el reemplazo de cualquier bono después de haber sido
 mutilado, destituido o perdido. Tales bonos pueden ser emitidos sin la necesidad de observar
@@ -22936,12 +23042,12 @@ bonos, y
 contrato de fideicomiso o resolución autorizando la emisión de tales bonos puede proveer para
 el establecimiento y operación de aquellas reservas que la Agencia determine que son
 apropiadas, y puede incluir estipulaciones en cuanto a los deberes de la Agencia en relación
-
 con la adquisición de bonos municipales, o pagarés municipales en anticipación de bonos, la
 sustitución de cualesquiera bonos municipales o pagarés municipales en anticipación de bonos
 como garantía al pago de los bonos de la Agencia, y el cobro del principal y los intereses de
 cualesquiera bonos municipales o pagarés municipales en anticipación de bonos. Tal contrato
 de fideicomiso o resolución puede contener disposiciones relacionadas con la custodia,
+
 salvaguardia y aplicación de todos los dineros y valores incluyendo los bonos municipales o
 pagarés municipales en anticipación de bonos, comprados por la Agencia y aquellas otras
 disposiciones razonables y propias que no estén en conflicto con este Código relacionadas con
@@ -22984,15 +23090,16 @@ Artículo 7.260 — Fondo de Reserva (21 L.P.R.A. § 8229)
 La Agencia puede crear y establecer una o más reservas de fondos que se conocerán con el
 nombre de fondo de reserva para el pago del servicio de la deuda y podrá ingresar en tales fondos
 de reserva:
-(a) Cualesquiera dineros asignados y puestos a disposición por el Gobierno de Puerto Rico o por
 
-cualquier municipio para el propósito de dichos fondos;
+(a) Cualesquiera dineros asignados y puestos a disposición por el Gobierno de Puerto Rico o
+por cualquier municipio para el propósito de dichos fondos;
+
 (b) el producto de cualquier venta de bonos según provisto en la resolución de la Agencia
-
 autorizando su emisión; y
-(c) cualesquiera otros dineros que puedan ponerse a disposición de la Agencia para los propósitos
 
-de tales fondos de cualquier otra fuente o fuentes.
+(c) cualesquiera otros dineros que puedan ponerse a disposición de la Agencia para los
+propósitos de tales fondos de cualquier otra fuente o fuentes.
+
 Los dineros acumulados o acreditados a cualquier fondo de reserva para el pago del servicio
 de la deuda establecido bajo las disposiciones aquí establecidas, excepto según se dispone más
 adelante, serán usados exclusivamente para el pago del principal de los bonos de la Agencia
@@ -23009,6 +23116,7 @@ o incrementado por cualquiera de dichos fondos de reserva para el pago del servi
 proveniente de la inversión de los mismos, puede ser transferido a cualquier otro fondo o cuenta
 de la Agencia, hasta tanto no reduzca la cantidad de dicho fondo de reserva para el pago del servicio
 de la deuda por debajo de la cantidad máxima requerida a ser mantenida en dicho fondo.
+
 La Agencia no emitirá bonos en ningún momento a menos que no haya en el fondo de reserva
 para el pago del servicio de la deuda una cantidad igual a la reserva requerida para el pago del
 servicio de la deuda de todos los bonos entonces en circulación y los bonos a ser emitidos, a menos
@@ -23016,6 +23124,7 @@ que la Agencia, al momento de la emisión de tales bonos, deposite en dicho fond
 pago del servicio de la deuda, del producto de los bonos a ser emitidos, o en otra forma, una
 cantidad que conjuntamente con la cantidad entonces existente en el fondo de reserva para el pago
 del servicio de la deuda no sea menor que la reserva requerida para el pago del servicio de la deuda.
+
 Con el fin de asegurar aún más el mantenimiento de dichos fondos de reserva para el pago del
 servicio de la deuda al nivel requerido, deberá separarse y pagarse anualmente a la Agencia para
 ser depositado en cada uno de los fondos de reserva para el pago del servicio de la deuda, aquella
@@ -23026,12 +23135,12 @@ primero (1ero) de diciembre preparar y enviar al Secretario de Hacienda su certi
 determinando dicha cantidad, si alguna, que sea requerida para establecer cada uno de dichos
 fondos de reserva al nivel requerido para el pago del servicio de la deuda, y la cantidad o cantidades
 así certificadas, si algunas, serán separadas y pagadas a la Agencia de cualesquiera fondos
-
 disponibles o fondos no comprometidos en el fondo general del Tesoro Público durante el entonces
 año fiscal corriente del Gobierno de Puerto Rico, y si no hubiese fondos disponibles, el Secretario
 de Hacienda deberá solicitar la cantidad así certificada al Director de la Oficina de Gerencia y
 Presupuesto y este procederá a incluirla en el Presupuesto General de Gastos del Gobierno de
 Puerto Rico para el próximo año fiscal. El certificado del Presidente estará basado en una
+
 evaluación hecha por él de la inversión de cualesquiera dineros en dicho fondo, cuya evaluación
 será concluyente.
 
@@ -23111,7 +23220,6 @@ las finanzas municipales.
 Se declara como política pública del Gobierno de Puerto Rico que los municipios quedan
 autorizados a contratar empréstitos, a contraer obligaciones garantizadas con el producto de los
 ingresos o recursos derivados del impuesto municipal sobre ventas y uso al detal, y a emitir bonos
-
 o pagarés de obligación general, bonos de rentas, bonos de obligación especial y bonos de
 refinanciamiento, según se dispone en este Código.
 
@@ -23157,11 +23265,12 @@ Salvo otra cosa que disponga la AAFAF mediante reglamento, los municipios no pod
 autorizar Bonos, Pagarés o Instrumentos de Refinanciamiento a menos que el valor presente
 del agregado del principal y de los intereses sobre los Bonos, Pagarés o Instrumentos de
 Refinanciamiento sea menor que el valor presente del agregado del principal y de los intereses
-
 sobre los Bonos, Pagarés o Instrumentos vigentes a ser refinanciados. La AAFAF establecerá
 mediante reglamento el método de computar el valor presente.
+
 (e) Pagarés en Anticipación de Bonos para cualesquiera de los propósitos para los cuales se pueden
 autorizar bonos.
+
 (f) Pagarés o Instrumentos en Anticipación de Contribuciones e Ingresos para poder cumplir con
 las asignaciones del presupuesto del año fiscal del municipio sin tener que esperar al recibo
 del producto de las contribuciones y demás ingresos operacionales correspondientes a dicho
@@ -23326,31 +23435,53 @@ Bonos de Refinanciamiento
 refinanciado).
 
 (b) En el caso de obligaciones evidenciadas por Bonos o Pagarés de Obligación General
+
 Municipal, la ordenanza o resolución deberá establecer, además:
+
 (1) Que el municipio tiene margen prestatario disponible y capacidad de pago, certificados
+
 por la AAFAF, para incurrir en la obligación; disponiéndose que por capacidad de pago
+
 se entenderá que los depósitos corrientes en la cuenta del municipio en el Fondo de
+
 Redención y el producto anual de la Contribución Adicional Especial (CAE), según las
+
 proyecciones de la AAFAF, serán suficientes para el servicio de los bonos o pagarés
+
 vigentes y de los bonos y pagarés a ser emitidos hasta sus respectivos vencimientos; y
+
 (2) las disposiciones o acuerdos para el servicio de los bonos o pagarés, incluyendo la
+
 imposición de la Contribución Adicional Especial, según dispone este Capítulo.
 
 (c) En el caso de obligaciones evidenciadas por Bonos de Rentas, la ordenanza deberá establecer,
+
 además:
+
 (1) El uso y disposición de las rentas o ingresos del proyecto generador de rentas,
+
 incluyendo, pero sin limitarse a ello, disposiciones para el pago de reservas, cuentas de
+
 mantenimiento y gastos de operación y mantenimiento de dicho proyecto;
+
 (2) las disposiciones para la transferencia por el municipio a la cuenta o cuentas del
+
 proyecto generador de rentas de aquellas cantidades estipuladas por concepto del precio
+
 de arrendar o de otra forma proveer los bienes y servicios de dicho proyecto al
+
 municipio o cualquier departamento o dependencia de este;
+
 (3) la operación y mantenimiento de los proyectos generadores de rentas;
+
 (4) los términos y condiciones bajo los cuales los tenedores de todos o parte de los Bonos
+
 de Rentas, o el fiduciario de tales bonos, tendrán derecho a que un síndico o
+
 administrador judicial sea nombrado por un tribunal con jurisdicción y competencia
 
 para tomar control de la operación y mantenimiento del proyecto generador de rentas
+
 y, en la misma forma que lo podrá hacer el municipio, establecer las tarifas, cargos por
 servicios, cánones de arrendamiento o cualquier otros cargos o precios
 correspondientes, y cobrar o administrar los ingresos del proyecto generador de rentas;
@@ -23394,8 +23525,8 @@ recibo de los cuales se emitirán o contratarán los pagarés o instrumentos has
 cantidad necesaria para pagar el principal de y los intereses sobre dichos pagarés o
 instrumentos. A menos que sean necesarios para el servicio y redención de los Bonos
 o Pagarés de Obligación General Municipal o de Pagarés en Anticipación de Bonos de
-
 Obligación General Municipal de conformidad con este Capítulo, los depósitos en
+
 dicho fondo serán aplicados exclusivamente al servicio y redención de las obligaciones
 evidenciadas por los pagarés o instrumentos.
 
@@ -23445,6 +23576,7 @@ de los documentos requeridos para el trámite de certificaciones de obra.
 
 (e) Los municipios que cualifiquen para recibir anticipos, de acuerdo a lo establecido en el inciso
 (d) de este Artículo, podrán utilizar ingenieros y arquitectos municipales, debidamente
+
 licenciados para ejercer en Puerto Rico, para llevar a cabo las certificaciones requeridas por la
 AAFAF. Un municipio que no tenga disponible estos recursos podrá contratarlos externamente
 o podrá utilizar los provistos por la AAFAF.
@@ -23472,25 +23604,26 @@ ser sustancialmente en la forma que se dispone a continuación:
 
 AVISO DE APROBACIÓN
 
-La Ordenanza (Resolución) Núm. _____, Serie _____, intitulada “Ordenanza (Resolución)
-Autorizando la Emisión de $________ en Bonos (Pagarés) de (Obligación General) (Obligación
-Especial) (Renta) (Refinanciamiento) de 20 ___ del municipio de ____________________, Puerto
-Rico, (y la Emisión de $__________ en Pagarés en Anticipación de Bonos) y proveyendo para el
-pago del principal y de los intereses sobre dichos bonos (pagarés)” ha sido aprobada por la
-Legislatura el _____ de __________ de 20 ___ y aprobada por el Alcalde el _____ de __________
-de 20 ___.
+La Ordenanza (Resolución) Núm. _____, Serie _____, intitulada “Ordenanza
+(Resolución) Autorizando la Emisión de $________ en Bonos (Pagarés) de (Obligación
+General) (Obligación Especial) (Renta) (Refinanciamiento) de 20 ___ del municipio de
+____________________, Puerto Rico, (y la Emisión de $__________ en Pagarés en
+Anticipación de Bonos) y proveyendo para el pago del principal y de los intereses sobre
+dichos bonos (pagarés)” ha sido aprobada por la Legislatura el _____ de __________ de
+20 ___ y aprobada por el Alcalde el _____ de __________ de 20 ___.
 
-Esta ordenanza (resolución) entrará en vigor inmediatamente después de un término de diez
-(10) días a partir de la fecha de publicación de este Aviso de Aprobación.
+Esta ordenanza (resolución) entrará en vigor inmediatamente después de un término de
+diez (10) días a partir de la fecha de publicación de este Aviso de Aprobación.
 
 Ninguna acción o recurso basado en la nulidad de tal ordenanza (resolución) podrá ser
-planteado, ni la validez de tal ordenanza (resolución) o de cualesquiera de sus disposiciones,
-incluyendo las disposiciones para el pago de tales (bonos o pagarés u otros instrumentos), ni la
-validez de (los bonos o pagarés u otros instrumentos) autorizados por tal ordenanza (resolución),
-podrán ser cuestionadas bajo ninguna circunstancia en cualquier tribunal, excepto en una acción o
+planteado, ni la validez de tal ordenanza (resolución) o de cualesquiera de sus
+disposiciones, incluyendo las disposiciones para el pago de tales (bonos o pagarés u otros
+instrumentos), ni la validez de (los bonos o pagarés u otros instrumentos) autorizados por
+tal ordenanza (resolución), podrán ser cuestionadas bajo ninguna circunstancia en cualquier
+tribunal, excepto en una acción o procedimiento iniciado ante un tribunal con jurisdicción
+dentro de los diez (10) días siguientes a la fecha de publicación de este Aviso de
+Aprobación.
 
-procedimiento iniciado ante un tribunal con jurisdicción dentro de los diez (10) días siguientes a
-la fecha de publicación de este Aviso de Aprobación.
 ___________________
 Secretario Municipio de ________________
 
@@ -23535,9 +23668,9 @@ devengarán intereses a tal tasa o tasas o proveerán la fórmula o fórmulas pa
 tasa o tasas de interés; serán pagaderos en tal fecha o fechas; serán de tal o tales
 denominaciones; podrán estar sujetos a redención previa en tal o tales fechas y precios; el
 principal y los intereses serán pagaderos en aquel sitio o sitios, que podrán estar localizados
-
 dentro o fuera de Puerto Rico; podrán ser refrendados por aquel agente refrendador que podrá
 estar localizado dentro o fuera de Puerto Rico; y serán pagaderos en la moneda de curso legal
+
 de Estados Unidos de América que a la fecha de pago sea utilizada para el pago de deudas
 públicas y privadas, según se disponga en la ordenanza o en la resolución que autoriza los
 bonos o pagarés o en una resolución posterior de la Legislatura. La Legislatura está autorizada
@@ -23581,6 +23714,7 @@ Artículo 7.282 — Negociabilidad de los Bonos, Pagarés o Cualesquiera Otros I
 
 Salvo otra cosa se disponga mediante ordenanza o resolución, los bonos, pagarés o demás
 instrumentos autorizados al amparo de este Código, se considerarán como instrumentos
+
 negociables de conformidad con la ley general de instrumentos negociables en vigor al momento
 en que se adopte la ordenanza o resolución.
 
@@ -23622,12 +23756,13 @@ pago anual del principal y de los intereses sobre dichos bonos, pagarés o instr
 al pago anual del principal y de los intereses sobre todas las demás obligaciones evidenciadas
 por Bonos, Pagarés o Instrumentos de Obligación Especial hasta entonces vigentes del
 municipio, excede el cinco por ciento (5%) del promedio de los ingresos operacionales
-
 recurrentes del municipio de los dos (2) años fiscales inmediatamente anteriores al año fiscal
 corriente.
+
 (d) Pagarés o Instrumentos en Anticipación de Contribuciones e Ingresos — Ningún municipio
 podrá incurrir en una obligación evidenciada por Pagarés o Instrumentos en Anticipación de
 Contribuciones e Ingresos si el pago de los intereses sobre dichos pagarés o instrumentos, junto
+
 al pago anual del principal de y los intereses sobre todas las obligaciones evidenciadas por
 Bonos, Pagarés o Instrumentos de Obligación Especial hasta entonces vigentes del municipio,
 excede el cinco por ciento (5%) del promedio de los ingresos operacionales recurrentes del
@@ -23669,17 +23804,18 @@ Si el Fiduciario Designado determina que los depósitos en dicha cuenta en el Fo
 Redención no son suficientes para cubrir algún pago de principal de o intereses sobre cualquier
 Bono o Pagaré de Obligación General Municipal vigente o algún pago de intereses sobre
 cualquier Pagaré en Anticipación de Bonos de Obligación General Municipal vigente, el
-
 Fiduciario Designado notificará al CRIM y el CRIM deberá depositar en dicha cuenta una
 cantidad proveniente de los demás ingresos sujetos al primer gravamen establecido por este
 artículo que, junto con los depósitos en dicho fondo, sea suficiente para hacer dicho pago. La
 AAFAF, en consulta con el CRIM, establecerá mediante reglamento el procedimiento
 específico para la operación de este primer gravamen.
+
 (d) El Fiduciario Designado, como fideicomisario del Fondo de Redención, pagará el principal de
 y los intereses sobre los Bonos o Pagarés de Obligación General Municipal y el interés sobre
 todos los Pagarés en Anticipación de Bonos de Obligación General Municipal de los recursos
 depositados en la cuenta del municipio en el Fondo de Redención. El Fiduciario Designado
 hará dichos pagos a nombre del municipio.
+
 (e) Una vez asegurada la reserva o la porción equivalente al pago durante los doce (12) meses
 siguientes del principal y de los intereses de los empréstitos, y una vez garantizado el pago de
 la deuda pública municipal, según lo determine el Fiduciario Designado, de existir un exceso
@@ -23690,6 +23826,7 @@ corporaciones públicas. En caso de que el municipio haya provisto para el pago 
 podrá utilizar el Exceso del Fondo de Redención para cualquier obligación o actividad que
 persiga un fin municipal legítimo.
 Disponiéndose, que el municipio podrá invertir en todo o en parte los excesos anuales del
+
 Fondo de Redención de la Deuda Pública Municipal en uno (1) o varios fideicomisos creados para
 beneficio del municipio mediante escritura pública, cuyo propósito deberá ser acumular, devengar
 y proveer fondos para pagar el costo de adquirir cualquier equipo, desarrollar o construir cualquier
@@ -23699,6 +23836,7 @@ obras u otras obras municipales ya existentes, todo ello bajo los términos y co
 establezcan en las escrituras de los fideicomisos. Una vez se establezcan el o los fideicomisos, el
 municipio quedará obligado a cumplir con los términos, condiciones y propósitos del o de los
 fideicomisos por un término que no podrá excederá de veinte (20) años.
+
 Una vez transcurran los veinte (20) años, el municipio podrá, de así estimarlo pertinente y
 conveniente, modificar los términos, condiciones y propósitos del o de los fideicomisos, sujeto a
 que se aprueben los cambios por dos terceras (2/3) partes de los miembros de la Legislatura
@@ -23715,11 +23853,11 @@ Artículo 7.285— Proyectos Generadores de Rentas Autoliquidables (21 L.P.R.A. 
 
 La Legislatura de todo municipio que emita obligaciones evidenciadas por Bonos de Rentas
 por virtud de las disposiciones de este Código para pagar el costo de proyectos generadores de
-
 rentas, fijará y cobrará tarifas razonables, honorarios, cargos o cánones de arrendamiento por el
 uso de los servicios o facilidades provistos por tales proyectos generadores de rentas y revisará de
 tiempo en tiempo tales tarifas, honorarios, cargos o cánones de arrendamiento de manera que tales
 proyectos generadores de rentas se mantengan autoliquidables. Las tarifas, honorarios, cargos o
+
 cánones de arrendamiento serán en cantidades suficientes para que produzcan recursos para por lo
 menos:
 (a) Pagar todos los gastos de operación y de mantenimiento del proyecto generador de rentas y
@@ -23763,7 +23901,6 @@ Artículo 7.287 — Validez de la Pignoración de Ingresos de Proyectos Generado
 
 La pignoración o cesión de ingresos de un proyecto generador de rentas otorgada bajo las
 disposiciones de este Código será válida y efectiva sin necesidad de cualquier otro acto posterior.
-
 Los contratos de operación y/o arrendamiento otorgados por el Alcalde u otro funcionario
 debidamente autorizado con operadores o inquilinos de proyectos generadores de rentas serán
 válidos aun cuando los funcionarios otorgantes hayan cesado en sus funciones, siempre que el
@@ -23810,12 +23947,12 @@ cantidad no menor al dos por ciento (2%) del principal de los bonos o pagarés q
 propone comprar, con el propósito de resarcir al municipio por cualquier pérdida que
 pueda ser causada por el incumplimiento de los términos y condiciones de la oferta.
 Este depósito no se requerirá cuando el licitador sea la AAFAF, el Gobierno de Puerto
-
 Rico, el Gobierno de Estados Unidos de América, o cualesquiera de las agencias o
 instrumentalidades de estos dos (2) últimos. La Junta de Subasta adjudicará los bonos
 o pagarés al mejor postor que cumpla con los términos y condiciones de la venta. La
 Junta de Subastas podrá, no obstante, rechazar todas las ofertas sometidas ante su
 consideración. Las actuaciones de la Junta de Subastas, incluyendo la fijación del
+
 precio de venta en aquellos casos en los que le sea delegada la adjudicación de los
 bonos o pagarés, deberán ser ratificadas mediante resolución adoptada por la
 Legislatura y aprobada por el Alcalde.
@@ -23854,7 +23991,6 @@ que autoriza los bonos o pagarés; o
 (2) para cualquier propósito o propósitos para el cual se puedan emitir Bonos o Pagarés de
 Obligación General Municipal, según se dispone en el Artículo 7.269 de este Código;
 o
-
 (3) para pagar el principal de y los intereses sobre cualesquiera Bonos o Pagarés de
 Obligación General Municipal o los intereses sobre cualesquiera Pagarés en
 Anticipación de Bonos de Obligación General Municipal del municipio.
@@ -23862,26 +23998,25 @@ Anticipación de Bonos de Obligación General Municipal del municipio.
 (c) Si la cantidad utilizada para cualesquiera de los propósitos especificados en una ordenanza o
 resolución autorizando una obligación evidenciada por Bonos, Pagarés o Instrumentos de
 Obligación Especial es menor que la cantidad asignada para tal propósito en dicha ordenanza
+
 o resolución, la Legislatura podrá, con la aprobación de la AAFAF, disponer del sobrante de
 cualesquiera de las siguientes maneras mediante resolución a tales efectos:
+
 (1) Para cualesquiera de los demás propósitos especificados en la ordenanza o resolución
 que autoriza las obligaciones especiales; o
 (2) para cualquier propósito para el cual se puedan incurrir en Obligaciones Especiales,
 según se dispone en este Capítulo;
 (3) para pagar el principal de y los intereses sobre cualesquiera Bonos, Pagarés o
 Instrumentos de Obligación Especial vigentes del municipio.
-
 (d) Cuando los sobrantes a los que se refieren los incisos (b) y (c) de este artículo excedan de
 cuarenta mil (40,000) dólares, la Legislatura deberá celebrar una Vista Pública de conformidad
 con el procedimiento establecido en este Capítulo, antes de adoptar la resolución que autorice
 la utilización del sobrante.
-
 (e) Si la cantidad utilizada para cualesquiera de los propósitos especificados en una ordenanza o
 resolución autorizando una obligación evidenciada por Bonos de Rentas es menor a la cantidad
 asignada para tal propósito en dicha ordenanza o resolución, el sobrante deberá aplicarse al
 pago del principal de, los intereses sobre, y las primas de, si algunas, los Bonos de Rentas
 objeto de la emisión.
-
 (f) El municipio podrá desistir de uno o más propósitos especificados en una ordenanza o
 resolución autorizando una obligación evidenciada por Bonos o Pagarés de Obligación General
 Municipal, Pagarés en Anticipación de Bonos de Obligación General Municipal y Bonos o
@@ -23889,6 +24024,7 @@ Pagarés o Instrumentos de Obligación Especial, y aplicar a otros propósitos a
 producto asignado al propósito o propósitos de los que se propone desistir siempre que la
 Legislatura, con la aprobación de la AAFAF, cumpla con el siguiente procedimiento:
 (1) en casos de obligaciones evidenciadas por Bonos de Obligación General Municipal,
+
 Bonos de Obligación Especial, o de otros instrumentos con vencimientos mayores de
 ocho (8) años, la Legislatura deberá seguir el procedimiento de Aviso de Vista Pública,
 celebración de vista pública, adopción y aprobación de ordenanza y publicación de
@@ -23945,13 +24081,13 @@ Artículo 7.295 — Financiamiento para Emergencias (21 L.P.R.A. § 8269)
 
 (a) Cuando el Gobernador decrete un estado de emergencia en uno (1) o más municipios y
 mientras dure dicho estado de emergencia, las Legislaturas de los municipios declarados en
-
 estado de emergencia no estarán obligadas a cumplir con el requisito de vista pública del
 Artículo 7.272 de este Código ni con el requisito de publicación de Aviso de Aprobación del
 Artículo 7.277 de este Código para poder incurrir en obligaciones evidenciadas por bonos,
 pagarés o cualesquiera otros instrumentos cuyo propósito sea obtener fondos para atender las
 necesidades resultantes de dicho estado de emergencia. Si la Legislatura decide obviar el
 cumplimiento de uno (1) o ambos de estos requisitos, la ordenanza o resolución deberá hacer
+
 referencia al estado de emergencia e indicar que por esta razón no se cumplirán con dichos
 requisitos.
 (b) Cuando el Gobernador decrete un estado de emergencia y mientras dure dicho estado de
@@ -23991,7 +24127,6 @@ El Gobierno de Puerto Rico por el presente se compromete y conviene con cualquie
 o personas que suscriban o adquieran Bonos, Pagarés o Instrumentos autorizados bajo las
 disposiciones de este Código a no limitar ni alterar los derechos, obligaciones y facultades que por
 la presente se confieren a los municipios, al CRIM y a la AAFAF en forma tal que constituya una
-
 violación de los derechos de los tenedores de bonos, pagarés o instrumentos, hasta tanto dichos
 bonos, pagarés o instrumentos emitidos en cualquier fecha, conjuntamente con los intereses sobre
 los mismos, hayan sido totalmente redimidos.
@@ -24034,9 +24169,9 @@ Puerto Rico hará los depósitos a los fondos establecidos en las Secciones 4050
 4050.09 de la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas de
 Puerto Rico de 2011” mensualmente en la misma proporción que ingresaron dichos fondos
 municipales durante el periodo de primero (1ero) de febrero de 2013 hasta el 30 de junio de
-
 2013. Los municipios no tendrán obligación alguna de devolución de los fondos a ser
 depositados por el Gobierno de Puerto Rico bajo este Artículo inciso (b).
+
 (c) No obstante, cualquier disposición en contrario en este Código, la AAFAF no tendrá
 autorización alguna de hacer adelantos o anticipos pagaderos de los fondos depositados o a ser
 depositados en el FAM; disponiéndose que, cualquier adelanto o anticipo hecho antes de la
@@ -24078,7 +24213,6 @@ suma a su Fondo de Redención Municipal, conforme a la Sección 4050.08 de la Le
 2011”, y así aumentar el margen prestatario y/o satisfacer cualquier deficiencia en el
 Fondo de Redención para el servicio de la deuda municipal contraída, siempre y cuando
 dicho municipio ingrese una porción no menor del noventa por ciento (90%) de su IVU
-
 municipal en su fondo general. Dicha transferencia se hará conforme a las disposiciones
 que formarán parte de un reglamento a ser adoptado por la AAFAF.
 (3) Una cantidad equivalente a veinte por ciento (20%) del cero punto cinco por ciento
@@ -24087,6 +24221,7 @@ Municipales de cada municipio y distribuida conforme a la Sección 4050.09 de la
 1-2011, según enmendada, conocida como “Código de Rentas Internas de Puerto Rico
 de 2011”. En caso de que, como resultado de una insuficiencia en los recaudos del IVU
 municipal, para cualquier año fiscal, el servicio de la deuda de la Corporación de
+
 Financiamiento Municipal (la COFIM) exceda (a) el producto de (X) la cantidad del
 IVU municipal recaudado durante el año fiscal anterior multiplicado por (Y) una
 fracción cuyo numerador será el cero punto tres por ciento (0.3%) y cuyo denominador
@@ -24132,31 +24267,32 @@ y este Código, a base a la proporción de sus recaudos del IVU municipal.
 Artículo 7.300 — Excepción por Elección (21 L.P.R.A. § 8283)
 
 Efectivo el 1° de julio de 2014, los municipios a su discreción podrán elegir:
-(a) Anticipos o adelantos dos (2) veces al año que comprenda los estimados de recaudos de los
 
+(a) Anticipos o adelantos dos (2) veces al año que comprenda los estimados de recaudos de los
 seis (6) meses siguientes a base del mismo periodo del año inmediatamente anterior, los cuales
 nunca serán más tarde del 10 de julio y enero de cada año, sujeto a las condiciones y a la
 Corporación de Financiamiento Municipal;
+
 (b) derecho a retirar semestralmente cualquier exceso que surja del Fondo de Redención
 Municipal, según definido en el Artículo 7.299 inciso (2) de este Código, una vez satisfecho el
 servicio de la deuda;
+
 (c) de la AAFAF refinanciar los préstamos existentes cuya fuente de repago o garantía sea el
 cuarenta por ciento (40%) del cero punto cinco (0.5) por ciento del Impuesto sobre Ventas y
 Uso Estatal, según dispuesto en el Artículo 7.298 de este Código, la AAFAF asumirá cualquier
 incremento en la tasa de interés, pero solo hasta el vencimiento de dichas obligaciones; y
+
 (d) requerir prioridad en la distribución de los ingresos provenientes del uno por ciento (1%)
 correspondiente al IVU municipal luego de satisfacer la renta fija de la COFIM, sujeto a las
 siguientes dos (2) condiciones:
-
 (1) Ceder a favor de los otros municipios que no elijan esta opción las cantidades del Fondo
 de Desarrollo Municipal correspondientes al cuarenta por ciento (40%) del cero punto
 cinco por ciento (0.5%) del IVU estatal al cual se hace referencia en el Artículo 7.299
 inciso (1) de este Código; y
-
 (2) No recurrir a la AAFAF para obtener préstamos garantizados o pignorados por los
 ingresos generados por el IVU municipal.
-
 Para acogerse a esta opción los municipios que así lo elijan deberán firmar un convenio con la
+
 AAFAF después de la aprobación de este Código.
 
 Artículo 7.301— Responsabilidad del Fondo (21 L.P.R.A. § 8284)
@@ -24213,7 +24349,6 @@ serán Alcaldes, de los cuales dos (2) deberán pertenecer a la agrupación de A
 representa el partido político que obtuvo la mayor cantidad de votos para el cargo a Gobernador
 en las elecciones generales inmediatamente precedentes, a ser electos por la mayoría de los
 Alcaldes miembros de dicho partido político y (1) deberá ser perteneciente a la agrupación de
-
 Alcaldes que representa el partido de minoría, a ser electo por la mayoría de los alcaldes
 miembros de dicho partido político; y un (1) miembro representante del interés público,
 recomendado por los alcaldes de los partidos de mayoría y minoría y ratificado por el
@@ -24227,6 +24362,7 @@ todas las facultades, funciones y responsabilidades de este como miembro de la J
 Gobierno de la COFIM. El representante del interés público ejercerá sus funciones por el
 término que el Gobernador que lo nomina ocupe dicha posición, a menos que exista justa causa
 para la remoción del representante del interés público antes que dicho término expire. Todos
+
 los miembros de la Junta de Gobierno de la COFIM ocuparán su cargo hasta que su sucesor
 sea nombrado y tome posesión de su cargo. Cualquier vacante de los miembros de la Junta de
 Gobierno de la COFIM que no sea por expiración de su término será cubierta en la misma
@@ -24260,25 +24396,22 @@ haya de considerar el asunto.
 
 donación; y poseer y ejercer derechos de propiedad sobre los mismos y disponer de
 ellos.
-
 (3) Adquirir toda clase de bienes en pago o a cuenta de deudas previamente contraídas o
 en permuta por inversiones previamente hechas en el curso de sus negocios, cuando tal
 adquisición sea necesaria para disminuir o evitar una pérdida en conexión con las
 mismas, y para retener tales bienes por el tiempo que la Junta de Directores estime
 conveniente y para ejercer sobre ellos derechos de propiedad y disponer de los mismos.
-
 (4) Comprar, poseer, vender, cambiar o disponer en otra forma de bonos municipales y
 pagarés municipales bajo aquellos términos, precios y en la forma que la COFIM
 determine.
-
 (5) Comprar, poseer, arrendar, hipotecar, pignorar, ceder o de cualquier otra manera
 transmitir todos sus bienes y/o activos.
-
 (6) Demandar y ser demandado.
-(7) Nombrar, emplear y contratar los servicios de oficiales, agentes, empleados y auxiliares
 
+(7) Nombrar, emplear y contratar los servicios de oficiales, agentes, empleados y auxiliares
 profesionales y pagar por tales servicios aquella compensación que la Junta de
 Directores de COFIM determinare.
+
 (8) Adquirir, poseer y disponer de acciones y de certificaciones con derecho a adquirir
 acciones, participaciones (con o sin preferencia) en sociedades y empresas comunes,
 así como cédulas, cédulas convertibles y cualesquiera otros valores emitidos por
@@ -24289,10 +24422,12 @@ o de cualquier otro país del mundo dedicadas a proyectos que promuevan el desar
 económico de Puerto Rico y a ejercer todos y cada uno de los poderes y derechos
 relacionados a los mismos; así como garantizar, mediante garantía o carta de crédito,
 préstamos y otras obligaciones incurridas por entidades públicas y privadas.
+
 (9) Otorgar y hacer cumplir todo contrato que sea necesario o conveniente para llevar a
 cabo los propósitos de la COFIM o relacionados con cualquier préstamo a un municipio
 o la compra o venta de bonos municipales o pagarés municipales u otras inversiones o
 para llevar a cabo sus obligaciones.
+
 (10) Invertir sus fondos en obligaciones directas de Estados Unidos de América o en
 obligaciones garantizadas tanto en principal como en intereses por Estados Unidos de
 América, o en obligaciones de cualquier agencia, instrumentalidad, comisión,
@@ -24309,9 +24444,9 @@ en una de sus tres (3) escalas genéricas de más alto crédito, o en caso de qu
 clasificadas por tales agencias crediticias, deben ser de una calidad comparable a estas.
 La COFIM también podrá invertir sus fondos en aceptaciones u otras obligaciones
 bancarias o certificados de depósitos, endosados o emitidos, según sea el caso, por
-
 bancos organizados o autorizados a realizar negocios bajo las leyes del Gobierno de
 Puerto Rico, de Estados Unidos de América, o de Estados de la Unión Americana.
+
 (11) Tomar dinero a préstamo y contraer deudas, con o sin garantías, para sus fines
 corporativos bajo aquellos términos y condiciones que la Junta de la COFIM determine;
 disponer de sus obligaciones evidenciando tales préstamos, hacer, otorgar y entregar
@@ -24320,6 +24455,7 @@ dichos préstamos, contracción de deudas, emisión de bonos, pagarés, obligaci
 hipotecarias u otras obligaciones; y por la autoridad del Gobierno de Puerto Rico, que
 aquí se le otorga, emitir sus propios bonos, pagarés, obligaciones hipotecarias u otras
 obligaciones en la forma, con la garantía y bajo aquellos términos de redención, con o
+
 sin prima, y vender los mismos en venta pública o privada por el precio o precios, según
 se determinare para todo ello, por su Junta de Directores.
 (12) Entrar en transacciones de compra y venta de valores con pacto de retrocompra o
@@ -24354,7 +24490,6 @@ Código y de cualquiera de sus fondos disponibles.
 una firma de contadores públicos autorizados con licencia vigente en Puerto Rico auditará los
 estados financieros de la COFIM. No más tarde del 31 de octubre, luego de terminado el año
 fiscal, la referida firma de contadores públicos autorizados someterá a la Junta de Directores
-
 de la COFIM un informe de auditoría que incluirá, además de la opinión sobre los estados
 financieros, una opinión sobre el cumplimiento con los requisitos de este Código.
 
@@ -24365,6 +24500,7 @@ que bajo las disposiciones de este Capítulo se habrán de depositar en el Fondo
 COFIM. No obstante, lo anterior, no más tarde del 30 de junio de 2014, los municipios tenían la
 opción de retirar todos los balances disponibles acumulados en los fondos municipales creados por
 virtud de las Secciones 4050.07 y 4050.08 de la Ley 1-2011, según enmendada, conocida como
+
 “Código de Rentas Internas de Puerto Rico de 2011”, correspondientes al Fondo de Desarrollo
 Municipal y al Fondo de Redención Municipal, respectivamente. Por la presente se transfieren a,
 y serán propiedad de la COFIM en y desde el 1 de julio de 2014, o en la fecha que establezca la
@@ -24412,6 +24548,7 @@ Municipal, conforme a la Sección 4050.08 de la Ley 1-2011, según enmendada, co
 satisfacer cualquier deficiencia en el Fondo de Redención para el servicio de la deuda
 municipal contraída, siempre y cuando dicho municipio ingrese una porción no menor del
 noventa por ciento (90%) de su IVU municipal en su fondo general. Dicha transferencia se
+
 hará conforme a las disposiciones que formarán parte de un reglamento a ser adoptado por la
 Junta de Directores de la COFIM. No obstante lo anterior, en el caso de aquellos municipios
 que hayan permanentemente renunciado mediante convenio antes del primero (1ero) de febrero
@@ -24421,9 +24558,11 @@ corresponde del Fondo de Desarrollo Municipal conforme a la Sección 4050.07 de 
 la Transferencia Municipal correspondiente a estos municipios se distribuirá con prioridad a
 los otros municipios de manera que estos municipios reciban una cantidad equivalente a la
 totalidad de su IVU municipal (su uno por ciento (1%)) de la siguiente manera:
+
 (1) hasta tanto se le distribuya su IVU municipal (su uno por ciento (1%)) acumulado a la
 fecha que comienza la Transferencia Municipal, no se distribuirá porción de la
 Transferencia Municipal a los otros municipios; y
+
 (2) luego que se le haya distribuido a los municipios que se acogieron al Artículo 7.300 de
 este Código, su IVU municipal acumulado a la fecha que comienza la Transferencia
 Municipal, mensualmente se le distribuirá a dichos municipios su porción del IVU
@@ -24445,10 +24584,8 @@ y se utilizará exclusivamente para pagar o refinanciar, directa o indirectament
 de las obligaciones de la COFIM para cumplir con los propósitos establecidos en el Artículo
 7.302 de este Código. Por la presente, se autoriza a la COFIM a pignorar o de otra forma
 comprometer, todo o parte del depósito de la COFIM únicamente para el pago:
-
 (1) Del principal, intereses y prima de redención, si alguna, de dichos bonos; y
 (2) otras obligaciones que hayan sido incurridas con relación a dichos bonos para los
-
 propósitos contemplados en este Código y el pago de obligaciones incurridas bajo
 cualquier tipo de contrato de financiamiento, garantía o contrato de intercambio de
 tasas de interés otorgados con relación a dichos bonos u otras obligaciones incurridas
@@ -24458,6 +24595,7 @@ la COFIM así gravado, incluyendo aquellos que la COFIM reciba posteriormente,
 estarán inmediatamente sujetos a dicho gravamen, sin la necesidad de la entrega física
 de los mismos o de cualquier otro acto, y dicho gravamen será válido y obligatorio y
 prevalecerá contra cualquier tercero que tenga reclamación de cualquier clase por
+
 daños, incumplimiento de contrato u otro motivo contra la COFIM, irrespectivamente
 de que dicho tercero no haya sido notificado al respecto. Ningún contrato o escritura
 de fideicomiso, resolución o contrato de prenda, mediante el cual los derechos de la
@@ -24502,15 +24640,16 @@ el Artículo 7.303 de este Código.
 
 (b) En o antes del 30 de agosto de cada año fiscal, la AAFAF, como agente fiscal, determinará el
 depósito de la COFIM aplicable al año fiscal en curso. Una cantidad igual al depósito de la
+
 COFIM proveniente de los primeros recaudos del IVU municipal para dicho año fiscal será
 depositada en el Fondo de Redención de la COFIM.
-
 (c) El Gobierno de Puerto Rico por la presente acuerda y se compromete con cualquier persona,
 firma o corporación o con cualquier agencia de Estados Unidos de América o de cualquier
 estado o del Gobierno de Puerto Rico que suscriban o adquieran bonos de la COFIM o provean
 seguros, fuentes de repago o liquidez para dichos bonos, que hasta tanto dichos bonos, de
 cualquier fecha sean, conjuntamente con los intereses sobre los mismos, totalmente
 solventados y retirados, que:
+
 (1) No limitará ni restringirá los derechos o poderes de los funcionarios correspondientes
 del Gobierno de Puerto Rico o de los municipios del Gobierno de Puerto Rico de
 imponer, mantener, cobrar o recaudar los impuestos y otros ingresos constituyendo las
@@ -24526,6 +24665,7 @@ Directores de la COFIM, luego de tomar en consideración dicho límite o
 restricción, o de dichos impuestos, ingresos o colateral sustitutos son iguales a,
 o exceden el servicio de la deuda y otros cargos, y cualquier requerimiento de
 cubierta incluido en la documentación autorizando los bonos de la COFIM; o
+
 (2) no limitará o restringirá los poderes que por la presente se confieren en este Código o
 los derechos de la COFIM a cumplir con sus acuerdos con los tenedores de los bonos,
 hasta tanto dichos bonos, de cualquier fecha, sean conjuntamente con los intereses
@@ -24535,11 +24675,11 @@ menoscabará obligación alguna o compromisos de la COFIM.
 (d) Si el depósito de la COFIM resultare ser en cualquier momento mayor que las cantidades
 necesarias para pagar el principal de y los intereses sobre los bonos de la COFIM en
 circulación, si alguno, o hacer cualquier otro pago relacionado con otras obligaciones
-
 incurridas por la COFIM, incluyendo pagos bajo contratos de intercambio de tasas de interés,
 en relación con el dinero tomado a préstamo o los bonos emitidos por la COFIM para el pago
 de los cuales el depósito de la COFIM haya sido pignorado, dicho exceso se distribuirá
 inmediatamente conforme al Artículo 7.303(b) de este Código.
+
 (e) Si el depósito de la COFIM resultare ser en cualquier momento insuficiente para pagar el
 principal de y los intereses sobre los bonos de la COFIM en circulación o hacer cualquier otro
 pago relacionado con otras obligaciones incurridas por la COFIM, incluyendo pagos bajo
@@ -24548,6 +24688,7 @@ bonos emitidos por la COFIM para el pago de los cuales el depósito de la COFIM 
 pignorado, o en caso que los fondos de la reserva de la COFIM, si alguno, que se hayan
 establecido para el pago de los requerimientos de la deuda o dichas obligaciones se apliquen
 para cubrir la deficiencia en las cantidades que sean necesarias para hacer tales pagos, las
+
 asignaciones necesarias para cubrir dichas deficiencias se incluirán en el presupuesto del
 Gobierno de Puerto Rico recomendado para el año fiscal siguiente.
 
@@ -24568,2546 +24709,1557 @@ Vigencia
 Artículo 8.001 — Definiciones (21 L.P.R.A. § 8351)
 
 Los términos utilizados en este Código tendrán los significados que a continuación se expresa,
-
 excepto donde el contexto claramente indique otra definición; los términos en singular incluyen el
-
 plural y en la acepción masculina se incluye la femenina:
 
 1. AAFAF: Es la Autoridad de Asesoría Financiera y Agencia Fiscal de Puerto Rico.
-
 2. Acceso: Lugar público o privado, que sirve de entrada y salida a un sitio.
-
 3. Acción Disciplinaria: Es aquella sanción recomendada por el supervisor del empleado
 
 e impuesta por la autoridad nominadora. Las sanciones a aplicarse consistirán en
-
-amonestaciones orales y escritas, reprimendas escritas, suspensión de empleo y sueldo o
-
-destitución.
-
+amonestaciones orales y escritas, reprimendas escritas, suspensión de empleo y sueldo
+o destitución.
 4. Actividad de Construcción: El acto o actividad de construir, reconstruir, remodelar,
-
 reparar, remover, trasladar o relocalizar cualquier edificación, obra, estructura, casa o
+construcción de similar naturaleza fija y permanente, pública o privada, incluyendo,
+cualquier acto o actividad inherente o directamente relacionada a la formalización y
+ejecución de estas, realizada entre los límites territoriales de un municipio, y para la
+cual se requiera o no un permiso de construcción expedido por la Oficina de Gerencia
+de Permisos. Incluyendo, la pavimentación o repavimentación, construcción o
+reconstrucción de estacionamientos, puentes, calles, caminos, carreteras, aceras y
+encintados, tanto en propiedad pública como privada dentro de los límites territoriales
+de un municipio, y en las cuales ocurra cualquier material compactable, agregado o
+bituminoso que cree o permita la construcción de una superficie uniforme para el
+tránsito peatonal o vehicular. Incluye cualquier obra de excavación para instalación de
+tubería de cualquier tipo o cablería de cualquier naturaleza y que suponga la apertura
 
-construcción de similar naturaleza fija y permanente, pública o privada, incluyendo, cualquier
-
-acto o actividad inherente o directamente relacionada a la formalización y ejecución de estas,
-
-realizada entre los límites territoriales de un municipio, y para la cual se requiera o no un
-
-permiso de construcción expedido por la Oficina de Gerencia de Permisos. Incluyendo, la
-
-pavimentación o repavimentación, construcción o reconstrucción de estacionamientos,
-
-puentes, calles, caminos, carreteras, aceras y encintados, tanto en propiedad pública como
-
-privada dentro de los límites territoriales de un municipio, y en las cuales ocurra cualquier
-
-material compactable, agregado o bituminoso que cree o permita la construcción de una
-
-superficie uniforme para el tránsito peatonal o vehicular. Incluye cualquier obra de excavación
-
-para instalación de tubería de cualquier tipo o cablería de cualquier naturaleza y que suponga
-
-la apertura de huecos o zanjas por donde discurrirán las tuberías o cablerías dentro de los
-
-límites territoriales de un municipio.
-
+de huecos o zanjas por donde discurrirán las tuberías o cablerías dentro de los límites
+territoriales de un municipio.
 5. Acuerdo Final: Un acuerdo por escrito con cualquier persona en lo relativo a la
-
-responsabilidad de dicha persona, o de la persona a nombre de quien actúe, con respecto a la
-
-contribución sobre la propiedad mueble e inmueble tasada y vencida impuesta por ley
-
-correspondiente a cualquier año contributivo, siempre y cuando la contribución haya sido
-
-previamente notificada y esté vencida con sus respectivos intereses, recargos y penalidades.
-
+responsabilidad de dicha persona, o de la persona a nombre de quien actúe, con respecto
+a la contribución sobre la propiedad mueble e inmueble tasada y vencida impuesta por
+ley correspondiente a cualquier año contributivo, siempre y cuando la contribución
+haya sido previamente notificada y esté vencida con sus respectivos intereses, recargos
+y penalidades.
 6. Afinidad: Tipo de parentesco que se produce por un vínculo legal a través del
-
 matrimonio entre cada cónyuge y los parientes por consanguinidad del otro.
-
 7. Agencia Emisora Certificante: Significa toda agencia, dependencia o
-
-instrumentalidad del Gobierno de Puerto Rico, municipio o Corporación Pública que, a través
-
-de una certificación de cumplimiento u otro documento, por virtud de su ley orgánica u otra
-
-ley especial, valide que una persona natural o jurídica cumple con los requisitos para tener un
-
-incentivo o beneficio contributivo solicitado u otorgado para la promoción de una actividad
-
-incentivada. Sin que se entienda como una limitación a otras entidades que cumplan con la
-
-definición aquí establecida, para efectos del Portal Interagencial de Validación para la
-
-Concesión de Incentivos para el Desarrollo Económico de Puerto Rico se consideran agencias
-
-emisoras-certificantes las siguientes:
+instrumentalidad del Gobierno de Puerto Rico, municipio o Corporación Pública que,
+a través de una certificación de cumplimiento u otro documento, por virtud de su ley
+orgánica u otra ley especial, valide que una persona natural o jurídica cumple con los
+requisitos para tener un incentivo o beneficio contributivo solicitado u otorgado para la
+promoción de una actividad incentivada. Sin que se entienda como una limitación a
+otras entidades que cumplan con la definición aquí establecida, para efectos del Portal
+Interagencial de Validación para la Concesión de Incentivos para el Desarrollo
+Económico de Puerto Rico se consideran agencias emisoras-certificantes las siguientes:
 
 a. Departamento de Desarrollo Económico y Comercio, y su Oficina de Exención
-
 Contributiva Industrial.
 
 b. Compañía de Comercio y Exportación de Puerto Rico.
-
 c. Compañía de Fomento Industrial.
-
 d. Departamento de la Vivienda.
-
 e. Departamento de Agricultura de Puerto Rico.
-
 f. Oficina de la Reglamentación de la Industria Lechera.
-
 g. Departamento de Hacienda.
-
 h. Departamento de Recursos Naturales y Ambientales.
-
 i. Departamento de Salud.
-
 j. Compañía de Turismo de Puerto Rico.
-
 k. Departamento de Estado.
-
 l. Oficina del Comisionado de Instituciones Financieras.
-
 m. Autoridad de Puertos de Puerto Rico.
-
 n. Instituto de Cultura Puertorriqueña.
-
 o. Junta de Planificación de Puerto Rico.
-
 p. Junta de Calidad Ambiental.
-
 q. Oficina Estatal de Política Pública Energética.
-
 r. Fideicomiso de Conservación de Puerto Rico.
-
 8. Agencia Pública: Significa cualquier agencia, departamento, programa, negociado,
+oficina, junta, comisión, compañía, administración, autoridad, instituto, cuerpo,
+servicio, dependencia, corporación pública y subsidiaria de esta e instrumentalidad del
+Gobierno de Puerto Rico.
+9. Agencia Receptora: Otorgante: Significa toda agencia, dependencia o instrumentalidad del
+Gobierno de Puerto Rico, municipio o Corporación Pública que por virtud de su ley orgánica
 
-oficina, junta, comisión, compañía, administración, autoridad, instituto, cuerpo, servicio,
-
-dependencia, corporación pública y subsidiaria de esta e instrumentalidad del Gobierno de
-
-Puerto Rico.
-
-9. Agencia Receptora: Otorgante: Significa toda agencia, dependencia o
-
-instrumentalidad del Gobierno de Puerto Rico, municipio o Corporación Pública que por virtud
-
-de su ley orgánica u otra ley especial, es receptora de una certificación de cumplimiento
-
-vigente, y viene encargada de otorgar algún tipo de incentivo o beneficio contributivo a una
-
-persona natural o jurídica que cumpla con los requisitos correspondientes.
+u otra ley especial, es receptora de una certificación de cumplimiento vigente, y viene
+encargada de otorgar algún tipo de incentivo o beneficio contributivo a una persona natural o
+jurídica que cumpla con los requisitos correspondientes.
 
 Sin que se entienda como una limitación a otras entidades que cumplan con la
-
 definición aquí establecida, para efectos del Portal Interagencial de Validación para la
-
 Concesión de Incentivos para el Desarrollo Económico de Puerto Rico se consideran agencias
-
 receptoras-otorgantes las siguientes:
 
 a. Departamento de Hacienda
-
 b. Centro de Recaudación de Ingresos Municipales (CRIM)
-
 c. Municipios
-
 10. Agricultor: Aquella persona, natural o jurídica, que opera una (1) o más fincas
-
 agrícolas con fines de lucro.
-
 11. Ajustes Salariales: Modificaciones que se realizan sobre el salario base de un
-
 empleado.
-
 12. Año de Contabilidad: Año natural, o año económico terminado dentro de dicho año
-
-natural sobre cuya base se determina el volumen de negocios bajo este Código. En el caso de
-
-una declaración rendida por una fracción de un año bajo las disposiciones de este Código o
-
-bajo los reglamentos este término significa el período por el cual se rinde la declaración.
-
+natural sobre cuya base se determina el volumen de negocios bajo este Código. En el
+caso de una declaración rendida por una fracción de un año bajo las disposiciones de
+este Código o bajo los reglamentos este término significa el período por el cual se rinde
+la declaración.
 13. Año Económico: Período de contabilidad de doce (12) meses terminado en el último
-
 día de cualquier mes que no sea diciembre.
-
 14. Año Económico Corriente: Significa el año económico que va corriendo a la fecha de
-
-adquisición de la propiedad. Nótese que el año económico comienza en julio de un año y
-
-termina en junio del próximo año.
-
+adquisición de la propiedad. Nótese que el año económico comienza en julio de un año
+y termina en junio del próximo año.
 15. Año Fiscal: El período de doce (12) meses consecutivos que comienza el 1° de julio
-
 de cualquier año natural y termina el 30 de junio del año natural siguiente.
-
 16. Año Programa: Período de doce (12) meses que, en el caso de Puerto Rico, comprende
-
 desde el primero (1°) de julio de determinado año, al 30 de junio del año siguiente.
-
 17. Arbitrio de Construcción: Aquella contribución impuesta por los municipios a través
-
-de una ordenanza municipal aprobada con dos terceras (2/3) partes para ese fin, la cual recae
-
-sobre el derecho de llevar a cabo una actividad de construcción y/o una obra de construcción
-
-dentro de los límites territoriales del municipio. Esta contribución se considerará un acto
-
-separado y distinto a un objeto o actividad o cualquier renglón del objeto o actividad, que no
-
-priva o limita la facultad de los municipios para imponer contribuciones, arbitrios, impuestos,
-
-licencias, derechos, tasas y tarifas. La imposición de un arbitrio de construcción por un
-
-municipio constituirá también un acto separado y distinto a cualquier imposición contributiva
-
-que imponga el Estado, por lo cual ambas acciones impositivas serán compatibles.
-
+de una ordenanza municipal aprobada con dos terceras (2/3) partes para ese fin, la cual
+recae sobre el derecho de llevar a cabo una actividad de construcción y/o una obra de
+construcción dentro de los límites territoriales del municipio. Esta contribución se
+considerará un acto separado y distinto a un objeto o actividad o cualquier renglón del
+objeto o actividad, que no priva o limita la facultad de los municipios para imponer
+contribuciones, arbitrios, impuestos, licencias, derechos, tasas y tarifas. La imposición
+de un arbitrio de construcción por un municipio constituirá también un acto separado y
+distinto a cualquier imposición contributiva que imponga el Estado, por lo cual ambas
+acciones impositivas serán compatibles.
 18. Ascenso: El cambio de un empleado de un puesto en una clase a un puesto en otra clase
-
 con funciones o salario básico del nivel superior.
-
 19. Asignación: Cualquier suma de dinero autorizada por la Asamblea Legislativa, la
-
-Legislatura Municipal o el Gobierno federal para llevar a cabo una actividad específica o lograr
-
-ciertos objetivos.
+Legislatura Municipal o el Gobierno federal para llevar a cabo una actividad específica
+o lograr ciertos objetivos.
 
 20. Asignación de CDBG: Cantidad de fondos del Community Development Block Grant
-
-otorgados a Puerto Rico para ser utilizados en el programa estatal dirigido a municipios non-
-
-entitlement.
+otorgados a Puerto Rico para ser utilizados en el programa estatal dirigido a municipios
+non- entitlement.
 
 21. Asignación Presupuestaria: Los fondos asignados a las cuentas municipales, para
-
-gastos de funcionamiento y atención de las obligaciones generales del municipio que se
-
-incluyen anualmente en el presupuesto general de gastos.
+gastos de funcionamiento y atención de las obligaciones generales del municipio que
+se incluyen anualmente en el presupuesto general de gastos.
 
 22. Aumento de Sueldo dentro de la Escala: Un cambio en la retribución de un empleado
-
-a un tipo mayor dentro de la escala a la cual está asignada la clase a que pertenezca su puesto.
+a un tipo mayor dentro de la escala a la cual está asignada la clase a que pertenezca su
+puesto.
 
 23. Aumento de Sueldo por Mérito: Un incremento en la retribución directa que se
-
-concederá a un empleado en virtud de una evaluación de sus ejecutorias durante los doce (12)
-
-meses anteriores a la fecha de la evaluación.
+concederá a un empleado en virtud de una evaluación de sus ejecutorias durante los
+doce (12) meses anteriores a la fecha de la evaluación.
 
 24. Aumento por Competencias: Compensación adicional que será otorgada a un
-
-empleado que muestre los desarrollos de sus competencias y los comportamientos progresivos
-
-que el municipio considere importantes y procure un mejor servicio dentro de su área de trabajo
-
-o cualquier otra área de interés del municipio para mejorar la calidad de vida de sus ciudadanos.
-
-Este aumento formará parte del salario base del empleado.
+empleado que muestre los desarrollos de sus competencias y los comportamientos
+progresivos que el municipio considere importantes y procure un mejor servicio dentro
+de su área de trabajo o cualquier otra área de interés del municipio para mejorar la
+calidad de vida de sus ciudadanos. Este aumento formará parte del salario base del
+empleado.
 
 25. Aumento por Habilidades: Compensación adicional que será otorgada a un empleado
-
 que adquiera y desarrolle, por su propia iniciativa, habilidades y conocimientos que
-
-posteriormente utilizará para beneficio del municipio. Este aumento formará parte del salario
-
-base del empleado.
+posteriormente utilizará para beneficio del municipio. Este aumento formará parte del
+salario base del empleado.
 
 26. Autoridad Nominadora: La que posee la facultad legal para hacer nombramientos
-
-para puestos en el Gobierno. En la Rama Ejecutiva municipal, significará el Alcalde y en la
-
-Rama Legislativa, significará el Presidente de la Legislatura Municipal.
+para puestos en el Gobierno. En la Rama Ejecutiva municipal, significará el Alcalde y
+en la Rama Legislativa, significará el Presidente de la Legislatura Municipal.
 
 27. Avance del Plan: Documento que resume e ilustra las decisiones y recomendaciones
-
 preliminares más importantes de un Plan de Ordenación en desarrollo.
 
 28. Beca: Ayuda monetaria que se concede a una persona para que prosiga estudios
-
-superiores en una universidad o institución reconocida con el fin de ampliar su preparación
-
-profesional.
+superiores en una universidad o institución reconocida con el fin de ampliar su
+preparación profesional.
 
 29. Bienes Inmuebles: Comprende la tierra, el subsuelo, las edificaciones, los objetos,
-
 maquinaria e implementos adheridos al edificio o a la tierra de una manera que indique
+permanencia sin considerar si el dueño del objeto o maquinaria es dueño del edificio,
+o si el dueño de la edificación u otro objeto que descanse sobre la tierra es dueño del
+suelo; y sin considerar otros aspectos tales como la intención de las partes en contratos
+que afecten a dicha propiedad u otros aspectos que no sean condiciones objetivas de la
+propiedad misma en la forma en que la misma está adherida al edificio o suelo y que
+ayuden a la clasificación objetiva de la propiedad en sí como mueble o inmueble.
+También, significan bienes inmuebles la planta externa utilizada para servicios de
+telecomunicaciones por línea y telecomunicación personal, incluyendo, pero sin
+limitarse a, los postes, las líneas de telecomunicaciones aéreas y soterradas, torres y
+antenas, y las oficinas centrales utilizadas para servicios de telecomunicación por línea
+y de telecomunicación personal, y los teléfonos públicos de cualquier persona que
 
-permanencia sin considerar si el dueño del objeto o maquinaria es dueño del edificio, o si el
-
-dueño de la edificación u otro objeto que descanse sobre la tierra es dueño del suelo; y sin
-
-considerar otros aspectos tales como la intención de las partes en contratos que afecten a dicha
-
-propiedad u otros aspectos que no sean condiciones objetivas de la propiedad misma en la
-
-forma en que la misma está adherida al edificio o suelo y que ayuden a la clasificación objetiva
-
-de la propiedad en sí como mueble o inmueble. También, significan bienes inmuebles la planta
-
-externa utilizada para servicios de telecomunicaciones por línea y telecomunicación personal,
-
-incluyendo, pero sin limitarse a, los postes, las líneas de telecomunicaciones aéreas y
-
-soterradas, torres y antenas, y las oficinas centrales utilizadas para servicios de
-
-telecomunicación por línea y de telecomunicación personal, y los teléfonos públicos de
-
-cualquier persona que opera o provea cualquier servicio de telecomunicación en Puerto Rico.
-
-Además, los bienes inmuebles pueden serlo por su naturaleza o por el destino al cual son
-
-aplicables.
-
+opera o provea cualquier servicio de telecomunicación en Puerto Rico. Además, los
+bienes inmuebles pueden serlo por su naturaleza o por el destino al cual son aplicables.
 30. Bienes Inmuebles por su Destino: La clasificación de un equipo o maquinaria como
+inmueble por su destino depende de si el mismo está adherido a un bien inmueble por
+su naturaleza de forma que indique permanencia y no en la naturaleza del equipo de
+por sí. Esta clasificación puede variar por cambios en la tecnología de suerte que un
+bien inmueble por su destino en un futuro puede convertirse en un bien mueble. Dentro
+de esta clasificación existen dos categorías, a saber:
 
-inmueble por su destino depende de si el mismo está adherido a un bien inmueble por su
+a. Bienes inmuebles por su destino que sirven a la estructura- Aquellos muebles
+que se instalan en una estructura en forma permanente tales como escaleras
+eléctricas, ascensores, aires acondicionados y otros análogos que se destinan a
+proveerle un servicio a la estructura.
 
-naturaleza de forma que indique permanencia y no en la naturaleza del equipo de por sí. Esta
-
-clasificación puede variar por cambios en la tecnología de suerte que un bien inmueble por su
-
-destino en un futuro puede convertirse en un bien mueble. Dentro de esta clasificación existen
-
-dos categorías, a saber:
-
-a. Bienes inmuebles por su destino que sirven a la estructura- Aquellos muebles que se
-
-instalan en una estructura en forma permanente tales como escaleras eléctricas,
-
-ascensores, aires acondicionados y otros análogos que se destinan a proveerle un
-
-servicio a la estructura.
-
-b. Bienes inmuebles por su destino utilizados en la industria o negocio – Aquellos bienes
-
-que se adhieren a un inmueble de manera que denote un grado de permanencia y se
-
-utilizan en la explotación de un negocio o industria.
+b. Bienes inmuebles por su destino utilizados en la industria o negocio – Aquellos
+bienes que se adhieren a un inmueble de manera que denote un grado de
+permanencia y se utilizan en la explotación de un negocio o industria.
 
 31. Bienes Muebles: Comprenderán dichas maquinarias, vasijas, instrumentos o
-
-implementos no adheridos al edificio o suelo, de una manera que indique permanencia, el
-
-ganado en pie, el dinero, bien en poder del mismo dueño o de otra persona, o depositado en
-
-alguna institución, los bonos, acciones, certificados de crédito en sindicatos o sociedades no
-
-incorporadas, derechos de privilegio, marcas de fábrica, franquicias, concesiones y todas las
-
-demás materias y cosas susceptibles de ser propiedad privada, no comprendidas en la
-
-significado de la frase “bienes inmuebles”, pero no comprenderán los créditos en cuentas
-
-corrientes, cuentas de ahorros, depósitos a plazos fijos, pagarés, ni otros créditos personales.
-
-Para los efectos de la tasación para contribuciones, los cuadros telefónicos, los aparatos
-
-telefónicos, los bienes muebles adquiridos mediante contratos de arrendamiento que son
-
-esencialmente iguales a un contrato de compraventa, de cualquier persona que opere o provea
-
-cualquier servicio de telecomunicación en Puerto Rico.
+implementos no adheridos al edificio o suelo, de una manera que indique permanencia,
+el ganado en pie, el dinero, bien en poder del mismo dueño o de otra persona, o
+depositado en alguna institución, los bonos, acciones, certificados de crédito en
+sindicatos o sociedades no incorporadas, derechos de privilegio, marcas de fábrica,
+franquicias, concesiones y todas las demás materias y cosas susceptibles de ser
+propiedad privada, no comprendidas en la significado de la frase “bienes inmuebles”,
+pero no comprenderán los créditos en cuentas corrientes, cuentas de ahorros, depósitos
+a plazos fijos, pagarés, ni otros créditos personales.
+Para los efectos de la tasación para contribuciones, los cuadros telefónicos, los
+aparatos telefónicos, los bienes muebles adquiridos mediante contratos de
+arrendamiento que son esencialmente iguales a un contrato de compraventa, de
+cualquier persona que opere o provea cualquier servicio de telecomunicación en Puerto
+Rico.
 
 32. Bonos: Bonos emitidos de acuerdo con las disposiciones de este Código.
-
 33. Bonos de Rentas: Bonos que evidencian obligaciones del municipio para el pago
 
 puntual de las cuales los ingresos o rentas de un proyecto generador de rentas han sido
-
 comprometidas o pignoradas.
-
 34. Bonos Municipales: Bonos de un municipio garantizados por contribuciones ad
-
-valorem, sin limitación en cuanto a tipo o cantidad sobre toda propiedad sujeta a contribución
-
-dentro de un municipio y emitidos de acuerdo con las disposiciones de este Código.
-
+valorem, sin limitación en cuanto a tipo o cantidad sobre toda propiedad sujeta a
+contribución dentro de un municipio y emitidos de acuerdo con las disposiciones de
+este Código.
 35. Bonos o Pagarés de Obligación General Municipal: Aquellos bonos, pagarés o
-
-pagarés en anticipación de bonos que evidencian obligaciones del municipio para el pago
-
-puntual de las cuales la buena fe, el crédito y el poder de imponer contribuciones del municipio
-
-han sido comprometidos.
-
+pagarés en anticipación de bonos que evidencian obligaciones del municipio para el
+pago puntual de las cuales la buena fe, el crédito y el poder de imponer contribuciones
+del municipio han sido comprometidos.
 36. Bonos, Pagarés o Instrumentos de Obligación Especial: Aquellos bonos, pagarés,
+pagarés en anticipación de bonos o cualesquiera otros instrumentos de crédito que
+evidencian obligaciones del municipio para el pago puntual de las cuales han sido
 
-pagarés en anticipación de bonos o cualesquiera otros instrumentos de crédito que evidencian
-
-obligaciones del municipio para el pago puntual de las cuales han sido comprometidos
-
-únicamente ingresos o recursos derivados de una o más fuentes específicas de ingresos
-
-autorizados por este Código, o cualesquiera otras leyes del Gobierno de Puerto Rico o de
-
-Estados Unidos de América, incluyendo, pero sin limitarse a ello, la Contribución Básica;
-
-cualquier contribución especial sobre la propiedad mueble e inmueble dentro del territorio
-
-municipal, excepto la Contribución Adicional Especial y la Contribución Especial; las remesas
-
-de fondos operacionales hechas por el CRIM de conformidad con este Código; asignaciones o
-
-aportaciones de cualquier agencia, instrumentalidad u organismo del Gobierno de Puerto Rico
-
-o del Gobierno de Estados Unidos de América; y compensaciones de ciertas corporaciones
-
+comprometidos únicamente ingresos o recursos derivados de una o más fuentes
+específicas de ingresos autorizados por este Código, o cualesquiera otras leyes del
+Gobierno de Puerto Rico o de Estados Unidos de América, incluyendo, pero sin
+limitarse a ello, la Contribución Básica; cualquier contribución especial sobre la
+propiedad mueble e inmueble dentro del territorio municipal, excepto la Contribución
+Adicional Especial y la Contribución Especial; las remesas de fondos operacionales
+hechas por el CRIM de conformidad con este Código; asignaciones o aportaciones de
+cualquier agencia, instrumentalidad u organismo del Gobierno de Puerto Rico o del
+Gobierno de Estados Unidos de América; y compensaciones de ciertas corporaciones
 públicas del Gobierno de Puerto Rico.
-
 37. Bonos, Pagarés o Instrumentos de Refinanciamiento: Aquellos bonos, pagarés,
-
 pagarés en anticipación de bonos o cualesquiera otros instrumentos que evidencian
-
-obligaciones incurridas por el municipio con el propósito de proveer para el pago total o parcial
-
-del principal restante y/o los intereses sobre bonos, pagarés, pagarés en anticipación de bonos
-
-u otros instrumentos vigentes.
-
+obligaciones incurridas por el municipio con el propósito de proveer para el pago total
+o parcial del principal restante y/o los intereses sobre bonos, pagarés, pagarés en
+anticipación de bonos u otros instrumentos vigentes.
 38. Cadete: Miembro de la Policía Municipal que no haya cumplido el requisito de
-
 adiestramiento básico.
-
 39. Canon Periódico: Estipendio o pago regular que requiera el municipio por la
-
-concesión de una autorización para ubicar y operar un negocio ambulante en cualquier acera,
-
-vía, o facilidad municipal.
-
+concesión de una autorización para ubicar y operar un negocio ambulante en cualquier
+acera, vía, o facilidad municipal.
 40. Casa Principal: Entidad matriz que controla las sucursales, los almacenes u oficinas.
-
 41. Catastro: Es la representación y descripción gráfica, numérica, literal, estadística y
-
 digital de todas las propiedades de Puerto Rico. Sirve para los fines fiscales, jurídicos,
-
 económicos y administrativos.
-
 42. Certificación de Cumplimiento: Significa el documento suscrito por la Agencia
-
-Emisora-Certificante que valida que la persona natural o jurídica que solicita, enmienda, o
-
-desea mantener un incentivo o beneficio contributivo cumple con los requisitos de este Código
-
-y con los requisitos de todas las disposiciones de la ley que le confiere el referido privilegio
-
-contributivo.
-
+Emisora-Certificante que valida que la persona natural o jurídica que solicita,
+enmienda, o desea mantener un incentivo o beneficio contributivo cumple con los
+requisitos de este Código y con los requisitos de todas las disposiciones de la ley que
+le confiere el referido privilegio contributivo.
 43. Certificación de Elegibles: El proceso mediante el cual el municipio certifica, para
-
-cubrir los puestos vacantes y referir para entrevista, los nombres de los candidatos que estén
-
-en turno de certificación en el registro, en orden descendente de notas y que acepten las
-
-condiciones de empleo.
-
+cubrir los puestos vacantes y referir para entrevista, los nombres de los candidatos que
+estén en turno de certificación en el registro, en orden descendente de notas y que
+acepten las condiciones de empleo.
 44. Certificación Registral: Certificación que expide el Registrador de la Propiedad,
-
-respecto a lo que resulta del contenido del Registro, incluyendo los derechos y cargas que pesen
-
-sobre el inmueble o derecho inscrito, la existencia de cualquier documento presentado y
-
-pendiente de calificación, y cualquier otro aspecto que el Registrador incluya.
-
+respecto a lo que resulta del contenido del Registro, incluyendo los derechos y cargas
+que pesen sobre el inmueble o derecho inscrito, la existencia de cualquier documento
+presentado y pendiente de calificación, y cualquier otro aspecto que el Registrador
+incluya.
 45. Certificación Selectiva: El proceso mediante el cual la autoridad nominadora
-
-específica las cualificaciones especiales que el puesto particular a ser ocupado requiere del
-
-candidato. Para ello se proveerá una descripción clara de los deberes oficiales del puesto a la
-
-Oficina de Recursos Humanos, que contenga tales cualificaciones especiales.
+específica las cualificaciones especiales que el puesto particular a ser ocupado requiere
+del candidato. Para ello se proveerá una descripción clara de los deberes oficiales del
+puesto a la Oficina de Recursos Humanos, que contenga tales cualificaciones
+especiales.
 
 46. Clase o Clase de Puesto: Significará un grupo de puestos cuyos deberes, tipo de
-
-trabajo, autoridad y responsabilidad son iguales o semejantes, de forma tal que puedan incluirse
-
-bajo un mismo título o número; donde se exija a los aspirantes u ocupantes los mismos
-
-requisitos mínimos, que se le ofrezcan las mismas pruebas de aptitud para su selección y que
-
-estén incluidos bajo la misma escala de retribución.
+trabajo, autoridad y responsabilidad son iguales o semejantes, de forma tal que puedan
+incluirse bajo un mismo título o número; donde se exija a los aspirantes u ocupantes
+los mismos requisitos mínimos, que se le ofrezcan las mismas pruebas de aptitud para
+su selección y que estén incluidos bajo la misma escala de retribución.
 
 47. Clasificación de Puestos: Agrupación de puestos en clases con funciones iguales o
-
 similares, tomando en consideración sus deberes y responsabilidades.
 
 48. Comité Acuerdos Finales: Es el Comité de Evaluación de Acuerdos Finales del CRIM
-
-con la responsabilidad de evaluar todas las solicitudes de acuerdos finales y compromisos de
-
-pagos, para determinar si los mismos cumplen con los requisitos fiscales y administrativos para
-
-su aprobación utilizando como principio rector el mejor interés del municipio y el erario
-
-público.
+con la responsabilidad de evaluar todas las solicitudes de acuerdos finales y
+compromisos de pagos, para determinar si los mismos cumplen con los requisitos
+fiscales y administrativos para su aprobación utilizando como principio rector el mejor
+interés del municipio y el erario público.
 
 49. Competencia: Todo conocimiento o destreza adquirida que le permita al empleado
-
-ejercer con mayor eficiencia sus funciones de manera que pueda aportar consistentemente al
-
-logro de las metas y objetivos de su unidad de trabajo.
+ejercer con mayor eficiencia sus funciones de manera que pueda aportar
+consistentemente al logro de las metas y objetivos de su unidad de trabajo.
 
 50. Composta: Degradación microbiana controlada de desechos orgánicos para desarrollar
-
 un producto con valor potencial como acondicionador de terrenos.
 
 51. Concesionario: Negocio elegible al que se le ha concedido un decreto conforme a las
-
 disposiciones de este Código.
 
 52. Consorcio: Sociedad o entidad corporativa organizada por dos (2) o más municipios
-
 para efectuar los propósitos de este Código.
 
 53. Construcción: Significa acción y efecto de edificar, incluye alteración, ampliación,
-
-reconstrucción, rehabilitación, remodelación, restauración o traslado de estructuras, su pintura,
-
-cambios arquitectónicos, nueva construcción y las obras de urbanización para mejorar o
-
-acondicionar terrenos con propósito de edificar en estos.
+reconstrucción, rehabilitación, remodelación, restauración o traslado de estructuras, su
+pintura, cambios arquitectónicos, nueva construcción y las obras de urbanización para
+mejorar o acondicionar terrenos con propósito de edificar en estos.
 
 54. Contratos Contingentes: Aquellos en los que se provea para una obligación
-
 dependiente de los ingresos que se generen como resultado de la ejecución del contrato,
-
-incluyendo los que proveen un canon de arrendamiento basado en una cantidad fija o en el
-
-volumen de ventas y cualquier tipo de transacción económica que represente para el municipio
-
-un beneficio justo y razonable y cuya compensación dependa de los ingresos que se generen.
+incluyendo los que proveen un canon de arrendamiento basado en una cantidad fija o
+en el volumen de ventas y cualquier tipo de transacción económica que represente para
+el municipio un beneficio justo y razonable y cuya compensación dependa de los
+ingresos que se generen.
 
 55. Contribución Adicional Especial: Significa la contribución adicional especial sobre
-
-la propiedad que los municipios están autorizados a imponer con el propósito de pagar en
-
-primera instancia el principal y los intereses sobre las obligaciones evidenciadas por bonos o
-
-pagarés de obligación general municipal y los intereses sobre obligaciones evidenciadas por
-
-pagarés en anticipación de bonos de obligación general municipal en que los municipios
-
-puedan incurrir. En el caso de la porción que constituya “Exceso en el Fondo de Redención”
-
-ésta podrá utilizarse para los propósitos que se autoriza en este Código.
+la propiedad que los municipios están autorizados a imponer con el propósito de pagar
+en primera instancia el principal y los intereses sobre las obligaciones evidenciadas por
+bonos o pagarés de obligación general municipal y los intereses sobre obligaciones
+evidenciadas por pagarés en anticipación de bonos de obligación general municipal en
+que los municipios puedan incurrir. En el caso de la porción que constituya “Exceso en
+el Fondo de Redención” ésta podrá utilizarse para los propósitos que se autoriza en este
+Código.
 
 56. Contribución Básica: Significa la contribución básica sobre la propiedad que los
-
 municipios están autorizados a imponer.
 
 57. Contribuyente: Persona natural o jurídica obligada al pago del arbitrio sobre la
-
 actividad de la construcción cuando:
-
-a. Sea dueño de la obra y personalmente ejecute las labores de administración y las
-
-labores físicas e intelectuales inherentes a la actividad de construcción.
-
-b. Sea contratada para que realice las labores descritas en el apartado (a) de este inciso
-
-para beneficio del dueño de la obra, sea éste una persona particular o entidad
-
-gubernamental. El arbitrio formará parte del costo de la obra o sujeta al pago de
-
-contribuciones impuestas por ley. En los casos de sucesiones, el término contribuyente
-
-comprenderá todos los miembros de la sucesión que tengan capacidad legal.
+a. Sea dueño de la obra y personalmente ejecute las labores de administración y
+las labores físicas e intelectuales inherentes a la actividad de construcción.
+b. Sea contratada para que realice las labores descritas en el apartado (a) de este
+inciso para beneficio del dueño de la obra, sea éste una persona particular o
+entidad gubernamental. El arbitrio formará parte del costo de la obra o sujeta al
+pago de contribuciones impuestas por ley. En los casos de sucesiones, el
+término contribuyente comprenderá todos los miembros de la sucesión que
+tengan capacidad legal.
 
 58. Contribución sobre la Propiedad: Significa las contribuciones impuestas sobre la
-
 propiedad mueble e inmueble establecidas por este Código o por cualquier otra ley que
-
-imponga o haya impuesto contribuciones sobre la propiedad mueble e inmueble localizada en
-
-los municipios de Puerto Rico.
+imponga o haya impuesto contribuciones sobre la propiedad mueble e inmueble
+localizada en los municipios de Puerto Rico.
 
 59. Control de Acceso: Cualquier establecimiento de mecanismos para el control del
-
-tránsito de vehículos de motor y el acceso vehicular y peatonal desde y hacia las calles en
-
-urbanizaciones y/o comunidades residenciales públicas.
+tránsito de vehículos de motor y el acceso vehicular y peatonal desde y hacia las calles
+en urbanizaciones y/o comunidades residenciales públicas.
 
 60. Convocatoria: Documento donde constará oficialmente las determinaciones en cuanto
-
-a los requisitos mínimos y el tipo de examen, y todos aquellos aspectos que son necesarios o
-
-convenientes divulgar para anunciar las oportunidades de ingreso a una clase de puestos,
-
-vigentes o aplicables durante cierto tiempo.
+a los requisitos mínimos y el tipo de examen, y todos aquellos aspectos que son
+necesarios o convenientes divulgar para anunciar las oportunidades de ingreso a una
+clase de puestos, vigentes o aplicables durante cierto tiempo.
 
 61. Corporación: Entidad con personalidad jurídica para cumplir con un objetivo
-
-determinado. Incluye compañías limitadas, joint stock companies, sociedades anónimas,
-
-corporaciones privadas y cualesquiera otras asociaciones establecida al amparo de la Ley
-
-General de Corporaciones de Puerto Rico, según enmendada, y que reciban o devenguen
-
-ingresos sujetos a patentes, según dispone este Código. Los términos “asociación” y
-
-“corporación” incluyen, además de otras entidades análogas, cualquier organización que no
-
-sea una sociedad, creada con el propósito de efectuar transacciones o de lograr determinados
-
-fines, y las cuales, en forma similar a las corporaciones, continúan existiendo
-
-independientemente de los cambios de sus miembros, de sus participantes, y cuyos negocios
-
-son dirigidos por una persona, un comité, una junta o por cualquier otro organismo que actúe
-
-con capacidad representativa.
+determinado. Incluye compañías limitadas, joint stock companies, sociedades
+anónimas, corporaciones privadas y cualesquiera otras asociaciones establecida al
+amparo de la Ley General de Corporaciones de Puerto Rico, según enmendada, y que
+reciban o devenguen ingresos sujetos a patentes, según dispone este Código. Los
+términos “asociación” y “corporación” incluyen, además de otras entidades análogas,
+cualquier organización que no sea una sociedad, creada con el propósito de efectuar
+transacciones o de lograr determinados fines, y las cuales, en forma similar a las
+corporaciones, continúan existiendo independientemente de los cambios de sus
+miembros, de sus participantes, y cuyos negocios son dirigidos por una persona, un
+comité, una junta o por cualquier otro organismo que actúe con capacidad
+representativa.
 
 62. Corporación de Dividendos Limitados: Son aquellas organizaciones corporativas
-
-creadas exclusivamente con el propósito de proveer viviendas a familias de ingresos bajos o
-
-moderados, que estén limitadas en cuanto a la distribución de sus ingresos por la ley que
-
-autoriza su incorporación o por sus propios artículos de incorporación, siempre que las mismas
-
-cualifiquen bajo las Secciones 221(d)(3) o 236 de la “Ley Nacional de Hogares de 1974” (P.L.
-
-93-383, 88 Stat. 659), y operen de acuerdo con los reglamentos del Comisionado de la
-
-Administración Federal de Hogares en cuanto a distribución de sus ingresos, proveer viviendas
-
-a familias de ingresos bajos o moderados, fijación de rentas, tarifas, tasa de rendimiento (rate
-
-of return) y métodos de operación, según certificación expedida por el Departamento de la
-
-Vivienda de Puerto Rico.
+creadas exclusivamente con el propósito de proveer viviendas a familias de ingresos
+bajos o moderados, que estén limitadas en cuanto a la distribución de sus ingresos por
+la ley que autoriza su incorporación o por sus propios artículos de incorporación,
+siempre que las mismas cualifiquen bajo las Secciones 221(d)(3) o 236 de la “Ley
+Nacional de Hogares de 1974” (P.L. 93-383, 88 Stat. 659), y operen de acuerdo con los
+reglamentos del Comisionado de la Administración Federal de Hogares en cuanto a
+distribución de sus ingresos, proveer viviendas a familias de ingresos bajos o
+moderados, fijación de rentas, tarifas, tasa de rendimiento (rate of return) y métodos
+de operación, según certificación expedida por el Departamento de la Vivienda de
+Puerto Rico.
 
 63. Costo: Significa el costo de adquirir, desarrollar y/o construir una obra pública o
-
-proyecto generador de rentas, y aquellos costos incidentales a tal adquisición, desarrollo o
-
-construcción, incluyendo, pero sin limitarse a ello, las siguientes partidas:
-
-a. el precio de la compra y/o los costos del financiamiento de la compra de activo; el
-
-precio de compra, cuando tal compra sea necesaria, incluyendo el precio de cualquier
-
-opción de compra, o la compensación a pagar como resultado, judicial o extrajudicial,
-
-de un procedimiento de expropiación forzosa, para adquirir, el derecho de propiedad
-
-servidumbres u otros derechos reales, sobre todo o parte de fincas urbanas o rústicas,
-
-que sean necesarios y convenientes para el desarrollo y construcción de la obra pública
-
-o proyecto generador de rentas;
-
+proyecto generador de rentas, y aquellos costos incidentales a tal adquisición,
+desarrollo o construcción, incluyendo, pero sin limitarse a ello, las siguientes partidas:
+a. el precio de la compra y/o los costos del financiamiento de la compra de activo;
+el precio de compra, cuando tal compra sea necesaria, incluyendo el precio de
+cualquier opción de compra, o la compensación a pagar como resultado, judicial
+o extrajudicial, de un procedimiento de expropiación forzosa, para adquirir, el
+derecho de propiedad servidumbres u otros derechos reales, sobre todo o parte
+de fincas urbanas o rústicas, que sean necesarios y convenientes para el
+desarrollo y construcción de la obra pública o proyecto generador de rentas;
 b. las obligaciones incurridas con contratistas, desarrolladores, suplidores u otras
-
-personas por trabajo realizado y/o la adquisición de materiales relacionadas con la
-
-construcción de la obra pública o proyecto generador de rentas;
-
+personas por trabajo realizado y/o la adquisición de materiales relacionadas con
+la construcción de la obra pública o proyecto generador de rentas;
 c. la indemnización de cualquier daño por el cual el municipio sea legalmente
-
-responsable, causado por el desarrollo o construcción de la obra pública o proyecto
-
-generador de rentas;
-
-d. los honorarios y gastos del agente fiscal y/o del agente pagador; honorarios y gastos de
-
-abogados, honorarios y gastos de los consultores; cargos por financiamiento; gastos
-
-incurridos en la gestión de preparación y emisión de los bonos, pagarés o pagarés en
-
-anticipación de bonos para financiar la obra pública o proyecto generador de rentas; las
-
-primas u otros gastos en los que sea necesario incurrir para adquirir y mantener vigente
-
-cualquier seguro o garantía relacionada con los bonos, pagarés o pagarés en
-
-anticipación de bonos emitidos para financiar la obra pública o proyecto generador de
-
-rentas;
-
-e. los honorarios y gastos de arquitectos e ingenieros relacionados con la preparación de
-
-estudios, investigaciones y pruebas necesarias para la preparación de planos,
-
-especificaciones y la supervisión de la construcción, así como cualquier otro gasto de
-
-esta naturaleza relacionado con el diseño o construcción de la obra pública o proyecto
-
-generador de rentas;
-
+responsable, causado por el desarrollo o construcción de la obra pública o
+proyecto generador de rentas;
+d. los honorarios y gastos del agente fiscal y/o del agente pagador; honorarios y
+gastos de abogados, honorarios y gastos de los consultores; cargos por
+financiamiento; gastos incurridos en la gestión de preparación y emisión de los
+bonos, pagarés o pagarés en anticipación de bonos para financiar la obra pública
+o proyecto generador de rentas; las primas u otros gastos en los que sea
+necesario incurrir para adquirir y mantener vigente cualquier seguro o garantía
+relacionada con los bonos, pagarés o pagarés en anticipación de bonos emitidos
+para financiar la obra pública o proyecto generador de rentas;
+e. los honorarios y gastos de arquitectos e ingenieros relacionados con la
+preparación de estudios, investigaciones y pruebas necesarias para la
+preparación de planos, especificaciones y la supervisión de la construcción, así
+como cualquier otro gasto de esta naturaleza relacionado con el diseño o
+construcción de la obra pública o proyecto generador de rentas;
 f. las primas de seguros o de fianzas relacionadas con la obra pública o proyecto
-
 generador de rentas durante el período de construcción;
-
-g. los intereses sobre el financiamiento a ser pagados durante el período de construcción
-
-o desarrollo de la obra pública o proyecto generador de rentas y durante cualquier
-
-período adicional que el municipio determine mediante ordenanza o resolución a tales
-
-efectos;
-
-h. los gastos administrativos que razonablemente pueden ser cargados a la obra pública o
-
-proyecto generador de rentas y todos los demás gastos que de alguna forma no hayan
-
-sido especificados en esta definición, incidentales a la adquisición, desarrollo o
-
-construcción de la obra pública o proyecto generador de rentas hasta un máximo de un
-
-diez por ciento (10%); y
-
+g. los intereses sobre el financiamiento a ser pagados durante el período de
+construcción o desarrollo de la obra pública o proyecto generador de rentas y
+durante cualquier período adicional que el municipio determine mediante
+ordenanza o resolución a tales efectos;
+h. los gastos administrativos que razonablemente pueden ser cargados a la obra
+pública o proyecto generador de rentas y todos los demás gastos que de alguna
+forma no hayan sido especificados en esta definición, incidentales a la
+adquisición, desarrollo o construcción de la obra pública o proyecto generador
+de rentas hasta un máximo de un diez por ciento (10%); y
 i. cualquier obligación o gasto incurrido por el municipio y cualquier adelanto o
+aportación hecha por el municipio, el Gobierno de Puerto Rico o cualquiera de
+sus agencias o instrumentalidades, el Gobierno de Estados Unidos de América
 
-aportación hecha por el municipio, el Gobierno de Puerto Rico o cualquiera de sus
-
-agencias o instrumentalidades, el Gobierno de Estados Unidos de América o cualquiera
-
-de sus agencias o instrumentalidades, o por cualquier otra fuente, para cualesquiera de
-
-los propósitos señalados en esta definición.
-
+o cualquiera de sus agencias o instrumentalidades, o por cualquier otra fuente,
+para cualesquiera de los propósitos señalados en esta definición.
 64. Crédito: Significa aquella cantidad de dinero pagada por concepto de contribuciones
-
-en exceso por lo que el contribuyente tendría derecho a reembolso o reintegro o para aplicar a
-
-la deuda posterior.
-
+en exceso por lo que el contribuyente tendría derecho a reembolso o reintegro o para
+aplicar a la deuda posterior.
 65. Decreto: Documento emitido por el Comité de Selección conforme a las disposiciones
-
-de este Código y aceptado por el Concesionario, el cual contiene las obligaciones contractuales
-
-con fuerza vinculante entre el Gobierno y el Concesionario.
-
+de este Código y aceptado por el Concesionario, el cual contiene las obligaciones
+contractuales con fuerza vinculante entre el Gobierno y el Concesionario.
 66. Derecho de Redención: Significa el derecho que tiene el que fuese dueño a rescatar o
-
-liberar de nuevo un bien o propiedad el cual fue embargado a persona natural o jurídica o
-
-cedido al CRIM para el pago de contribuciones.
-
+liberar de nuevo un bien o propiedad el cual fue embargado a persona natural o jurídica
+o cedido al CRIM para el pago de contribuciones.
 67. Descenso: Cambio de un empleado de un puesto en una clase a un puesto en otra clase
-
 con funciones y salario básico de nivel inferior.
-
 68. Desperdicios o Residuos Sólidos: Basura, escombros, artículos inservibles como
-
-neveras, estufas, calentadores, congeladores y artefactos residenciales y comerciales similares,
-
-cenizas, cieno o cualquier material desechado no peligroso, sólido, líquido, semisólido o de
-
-contenido gaseoso resultante de operaciones domésticas, industriales, comerciales, mineras,
-
-agrícolas o gubernamentales.
-
+neveras, estufas, calentadores, congeladores y artefactos residenciales y comerciales
+similares, cenizas, cieno o cualquier material desechado no peligroso, sólido, líquido,
+semisólido o de contenido gaseoso resultante de operaciones domésticas, industriales,
+comerciales, mineras, agrícolas o gubernamentales.
 69. Deuda Morosa: En el caso de propiedad inmueble significa aquella contribución
-
-impuesta al cobro de la propiedad inmueble que no se satisface por el deudor dentro de los
-
-noventa (90) días después de su fecha de vencimiento, incluyendo los recargos e intereses
-
-acumulados. En el caso de propiedad mueble significa aquella contribución impuesta al cobro
-
-de la propiedad mueble que no se pagara en o antes de la fecha prescrita para su pago, según
-
-dispuesto en este Código.
-
+impuesta al cobro de la propiedad inmueble que no se satisface por el deudor dentro de
+los noventa (90) días después de su fecha de vencimiento, incluyendo los recargos e
+intereses acumulados. En el caso de propiedad mueble significa aquella contribución
+impuesta al cobro de la propiedad mueble que no se pagara en o antes de la fecha
+prescrita para su pago, según dispuesto en este Código.
 70. Deudas Contributivas Morosas Transferibles: Las contribuciones sobre la
-
-propiedad que estén vencidas, que no hayan sido pagadas dentro del término de un año a partir
-
-de la fecha en que se convirtieron en morosas, según se establece en este Código o cualquier
-
-otra ley aplicable en el momento de la imposición, y que no estén prescritas. El término incluirá
-
-los intereses, recargos y penalidades aplicables a las deudas contributivas morosas bajo este
-
-Código, o bajo la ley que las imponga o las haya impuesto.
-
+propiedad que estén vencidas, que no hayan sido pagadas dentro del término de un año
+a partir de la fecha en que se convirtieron en morosas, según se establece en este Código
+o cualquier otra ley aplicable en el momento de la imposición, y que no estén prescritas.
+El término incluirá los intereses, recargos y penalidades aplicables a las deudas
+contributivas morosas bajo este Código, o bajo la ley que las imponga o las haya
+impuesto.
 71. Deudas No Prescritas: Son deudas existentes en los registros del CRIM para las cuales
-
-se han hecho gestiones de cobro, ya sea por las oficinas de cobro de esta agencia o por oficinas
-
-municipales que tienen establecidos acuerdos de cooperación o convenios de trabajo. Incluye
-
-todas las deudas de contribuciones impuestas al cobro y notificadas sobre las propiedades,
-
-luego de expirados los términos concedidos por Ley.
-
+se han hecho gestiones de cobro, ya sea por las oficinas de cobro de esta agencia o por
+oficinas municipales que tienen establecidos acuerdos de cooperación o convenios de
+trabajo. Incluye todas las deudas de contribuciones impuestas al cobro y notificadas
+sobre las propiedades, luego de expirados los términos concedidos por Ley.
 72. Diferencial: La compensación especial y adicional, separada del sueldo que se podrá
-
-conceder cuando existan condiciones extraordinarias no permanentes o cuando un empleado
-
-desempeñe un puesto interinamente.
-
+conceder cuando existan condiciones extraordinarias no permanentes o cuando un
+empleado desempeñe un puesto interinamente.
 73. Diligenciamiento: Significa el trámite administrativo de notificación al contribuyente
-
-de anotación de los embargos ordenados o de cualesquiera otros procesos y constancia escrita
-
-de haberlos efectuados.
-
+de anotación de los embargos ordenados o de cualesquiera otros procesos y constancia
+escrita de haberlos efectuados.
 74. Director de Finanzas: Funcionario municipal nombrado por el Alcalde y confirmado
-
 por la Legislatura Municipal quien tendrá, entre otras funciones, la operación de cobro,
 
-depósito, control, custodia y desembolso de los fondos municipales incluyendo patentes
-
-municipales.
-
+depósito, control, custodia y desembolso de los fondos municipales incluyendo
+patentes municipales.
 75. Disposición Legal de Desperdicios: Depósito o procesamiento de desperdicios sólidos
-
-en instalaciones de disposición que cumplan con los requisitos establecidos en las leyes y
-
-reglamentos federales y estatales aplicables.
-
+en instalaciones de disposición que cumplan con los requisitos establecidos en las leyes
+y reglamentos federales y estatales aplicables.
 76. Disposición Ilegal de Desperdicios: Descarga no autorizada, depósito, inyección,
-
-derrame, filtración o el dejar algún desperdicio sólido dentro o sobre un cuerpo de agua o tierra
-
-de forma que dichos desperdicios o sus contaminantes puedan penetrar los terrenos, ser
-
-emitidos al aire o descargados en acuíferos.
-
+derrame, filtración o el dejar algún desperdicio sólido dentro o sobre un cuerpo de agua
+o tierra de forma que dichos desperdicios o sus contaminantes puedan penetrar los
+terrenos, ser emitidos al aire o descargados en acuíferos.
 77. Donación: Es un acto de liberalidad por el cual una persona dispone gratuitamente de
-
 una cosa o bien en favor de otra que la acepta.
-
 78. Droga o sustancia controlada: Toda droga o sustancia comprendida en las
-
 Clasificaciones I y II del Artículo 202 de la Ley Núm. 4 de 23 de junio de 1971, según
-
-enmendada, conocida como “Ley de Sustancias Controladas de Puerto Rico”, exceptuando el
-
-uso de sustancias controladas por prescripción médica u otro uso autorizado por ley.
-
+enmendada, conocida como “Ley de Sustancias Controladas de Puerto Rico”,
+exceptuando el uso de sustancias controladas por prescripción médica u otro uso
+autorizado por ley.
 79. Dueño: Significa la persona, natural o jurídica, con título sobre la propiedad mueble o
-
-inmueble, según corresponda. Incluye, sin limitarse: ambos cónyuges, todas las personas que
-
-adquieran una propiedad en común pro-indiviso o por herencia, cooperativas de vivienda,
-
-corporaciones de dividendos limitados, y asociaciones de fines no pecuniarios, entre otros.
-
+inmueble, según corresponda. Incluye, sin limitarse: ambos cónyuges, todas las
+personas que adquieran una propiedad en común pro-indiviso o por herencia,
+cooperativas de vivienda, corporaciones de dividendos limitados, y asociaciones de
+fines no pecuniarios, entre otros.
 80. Elegible: Persona cuyo nombre figura válidamente en el registro de elegibles.
-
 81. Embargo: Retención de un bien o propiedad por mandato judicial, o mediante
-
-prohibición gubernativa para comerciar o transportar mediante la anotación preventiva en el
-
-Registro de la Propiedad o mediante la anotación en el Libro de Embargos del CRIM.
-
-Entiéndase además, por embargo la gestión administrativa llevada a cabo a través del
-
-procedimiento de apremio por el CRIM requiriendo al banco o a la persona que estuviere en
-
-posesión de cualquier propiedad, derechos sobre propiedad, créditos o dinero pagaderos al
-
-contribuyente, no exentos de embargos, que retenga de tales bienes o derechos de cantidades
-
-que el CRIM le notifique a fin de cubrir la deuda contributiva pendiente de pago, previo la
-
-presentación de la acción judicial correspondiente y conforme a las disposiciones de leyes
-
-vigentes.
-
+prohibición gubernativa para comerciar o transportar mediante la anotación preventiva
+en el Registro de la Propiedad o mediante la anotación en el Libro de Embargos del
+CRIM. Entiéndase además, por embargo la gestión administrativa llevada a cabo a
+través del procedimiento de apremio por el CRIM requiriendo al banco o a la persona
+que estuviere en posesión de cualquier propiedad, derechos sobre propiedad, créditos
+o dinero pagaderos al contribuyente, no exentos de embargos, que retenga de tales
+bienes o derechos de cantidades que el CRIM le notifique a fin de cubrir la deuda
+contributiva pendiente de pago, previo la presentación de la acción judicial
+correspondiente y conforme a las disposiciones de leyes vigentes.
 82. Emergencia: Situación, suceso o la combinación de circunstancias que ocasione
-
-necesidades públicas inesperadas e imprevistas y requiera la acción inmediata del gobierno
-
-municipal, por estar en peligro la vida, la salud o la seguridad de los ciudadanos o por estar en
-
-peligro de suspenderse o afectarse el servicio público o la propiedad municipal y que no pueda
-
-cumplirse el procedimiento ordinario de compras y adquisiciones de bienes y servicios, con
-
-prontitud debido a la urgencia de la acción que debe tomarse. La emergencia puede ser causada
-
-por un caso fortuito o de fuerza mayor como un desastre natural, accidente catastrófico o
-
-cualquier otra situación o suceso que por razón de su ocurrencia inesperada e imprevista,
-
-impacto y magnitud ponga en inminente peligro la vida, salud, seguridad, tranquilidad o el
-
-bienestar de los ciudadanos, o se afecten en forma notoria los servicios a la comunidad,
-
-proyectos o programas municipales con fin público.
+necesidades públicas inesperadas e imprevistas y requiera la acción inmediata del
+gobierno municipal, por estar en peligro la vida, la salud o la seguridad de los
+ciudadanos o por estar en peligro de suspenderse o afectarse el servicio público o la
+propiedad municipal y que no pueda cumplirse el procedimiento ordinario de compras
+y adquisiciones de bienes y servicios, con prontitud debido a la urgencia de la acción
+que debe tomarse. La emergencia puede ser causada por un caso fortuito o de fuerza
+mayor como un desastre natural, accidente catastrófico o cualquier otra situación o
+suceso que por razón de su ocurrencia inesperada e imprevista, impacto y magnitud
+ponga en inminente peligro la vida, salud, seguridad, tranquilidad o el bienestar de los
+ciudadanos, o se afecten en forma notoria los servicios a la comunidad, proyectos o
+programas municipales con fin público.
 
 83. Empleado: Toda persona que ocupe un puesto y empleo en el gobierno municipal, que
-
-preste un servicio a cambio de salario, sueldo o cualquier otro tipo de remuneración que no
-
-esté investido de parte de la soberanía del gobierno municipal y comprende los empleados
-
-regulares, irregulares, de confianza, empleados con nombramientos transitorios y los que estén
-
-en período probatorio.
+preste un servicio a cambio de salario, sueldo o cualquier otro tipo de remuneración
+que no esté investido de parte de la soberanía del gobierno municipal y comprende los
+empleados regulares, irregulares, de confianza, empleados con nombramientos
+transitorios y los que estén en período probatorio.
 
 84. Empleados de las Empresas Municipales y/o Empleados de Franquicias: Los
-
-empleados de Empresas Municipales y/o empleados de Franquicias que se nombran, sin
-
-sujeción a este Código y la Ley 8-2017, según enmendada, conocida como “Ley para la
-
-Administración y Transformación de los Recursos Humanos en el Gobierno de Puerto Rico”.
+empleados de Empresas Municipales y/o empleados de Franquicias que se nombran,
+sin sujeción a este Código y la Ley 8-2017, según enmendada, conocida como “Ley
+para la Administración y Transformación de los Recursos Humanos en el Gobierno de
+Puerto Rico”.
 
 85. Empresas Comunitarias: Se refiere a cualquier gestión de origen comunitario que
-
-pretenda responder a la problemática de los desperdicios sólidos y a la vez pretenda mejorar
-
-las condiciones económicas y sociales de sus miembros y de su comunidad a través de procesos
-
-de reducción, reutilización, recuperación, separación, transformación, procesamiento,
-
-transportación, manufactura, mercadeo, composta, o cualquier otra actividad bona fide
-
-relacionada con el manejo de los desperdicios sólidos y en armonía con el programa de
-
-reducción y reciclaje del municipio y de la política pública de manejo y control de los
-
-desperdicios sólidos.
+pretenda responder a la problemática de los desperdicios sólidos y a la vez pretenda
+mejorar las condiciones económicas y sociales de sus miembros y de su comunidad a
+través de procesos de reducción, reutilización, recuperación, separación,
+transformación, procesamiento, transportación, manufactura, mercadeo, composta, o
+cualquier otra actividad bona fide relacionada con el manejo de los desperdicios sólidos
+y en armonía con el programa de reducción y reciclaje del municipio y de la política
+pública de manejo y control de los desperdicios sólidos.
 
 86. Empresas Municipales: Una instrumentalidad municipal o entidades corporativas con
-
 fines de lucro, cuya intención sea fomentar empresas y franquicias noveles.
 
 87. Enmienda al Plano de Ordenación: modificación menor de los límites geográficos
-
-de un plano para responder a nueva información técnica o de su contexto no disponibles al
-
-momento de su preparación original, y que dicho cambio no impacta significativamente el área
-
-donde ocurre.
+de un plano para responder a nueva información técnica o de su contexto no disponibles
+al momento de su preparación original, y que dicho cambio no impacta
+significativamente el área donde ocurre.
 
 88. Entidad Bancaria Internacional: Una persona, que no sea un individuo, incorporada
-
 u organizada bajo las leyes de Puerto Rico, de Estados Unidos de América o de un país
-
-extranjero, o una unidad de esa persona, a la cual se le ha expedido licencia para operar como
-
-entidad bancaria internacional a tenor con la Sección 7 de la Ley Núm. 52 del 11 de agosto de
-
-1989, según enmendada, conocida como “Ley Reguladora del Centro Bancario Internacional”
-
-y que no ha sido convertida en entidad financiera internacional a tenor con lo dispuesto en la
-
-Ley 273-2012, según enmendada, conocida como “Ley Reguladora del Centro Financiero
-
-Internacional”. A estos efectos, Estados Unidos de América incluye cualquier estado, el
-
-Distrito de Columbia y toda posesión, territorio, subdivisión política y agencia del mismo,
-
-excluyendo a Puerto Rico.
+extranjero, o una unidad de esa persona, a la cual se le ha expedido licencia para operar
+como entidad bancaria internacional a tenor con la Sección 7 de la Ley Núm. 52 del 11
+de agosto de 1989, según enmendada, conocida como “Ley Reguladora del Centro
+Bancario Internacional” y que no ha sido convertida en entidad financiera internacional
+a tenor con lo dispuesto en la Ley 273-2012, según enmendada, conocida como “Ley
+Reguladora del Centro Financiero Internacional”. A estos efectos, Estados Unidos de
+América incluye cualquier estado, el Distrito de Columbia y toda posesión, territorio,
+subdivisión política y agencia del mismo, excluyendo a Puerto Rico.
 
 89. Entidad Financiera Internacional: Cualquier persona, que no sea un individuo,
-
-incorporada u organizada bajo las Leyes de Puerto Rico, de Estados Unidos o de un país
-
-extranjero, o una unidad de dicha persona, a la cual se le ha expedido una licencia a tenor con
-
-la Ley 273-2012, según enmendada, conocida como “Ley Reguladora del Centro Financiero
-
-Internacional”.
+incorporada u organizada bajo las Leyes de Puerto Rico, de Estados Unidos o de un
+país extranjero, o una unidad de dicha persona, a la cual se le ha expedido una licencia
+a tenor con la Ley 273-2012, según enmendada, conocida como “Ley Reguladora del
+Centro Financiero Internacional”.
 
 90. Entidad Pública: Cualquier instrumentalidad del Gobierno de Puerto Rico,
-
-incluyendo, pero sin limitarse a cualquier corporación pública o sus subsidiarias o afiliadas.
+incluyendo, pero sin limitarse a cualquier corporación pública o sus subsidiarias o
+afiliadas.
 
 91. Entidad sin Fines de Lucro: Cualquier sociedad, asociación, organización,
+corporación, fundación, compañía, institución o grupo de personas, constituida de
 
-corporación, fundación, compañía, institución o grupo de personas, constituida de acuerdo a
-
-las leyes del Gobierno de Puerto Rico y registrada en el Departamento de Estado, que no sea
-
-partidista y se dedique en forma sustancial o total a la prestación directa de servicios
-
-educativos, caritativos, de salud o bienestar social, recreativos, culturales, o a servicios o fines
-
-públicos, que operen sin ánimo de lucro y presten sus servicios gratuitamente, al costo o a
-
-menos del costo real de los mismos.
-
+acuerdo a las leyes del Gobierno de Puerto Rico y registrada en el Departamento de
+Estado, que no sea partidista y se dedique en forma sustancial o total a la prestación
+directa de servicios educativos, caritativos, de salud o bienestar social, recreativos,
+culturales, o a servicios o fines públicos, que operen sin ánimo de lucro y presten sus
+servicios gratuitamente, al costo o a menos del costo real de los mismos.
 92. Error Manifiesto: Un error manifiesto será el que surge de la faz de la tarjeta u hoja
-
-de tasación, o del propio expediente; como un error de suma, resta, multiplicación o división;
-
-el uso incorrecto de cualquiera de los tipos contributivos sobre la propiedad; una entrada en la
-
-tarjeta u hoja de tasación de una partida que es inconsistente con otra entrada de la misma
-
-partida o de otra partida en la misma tasación.
-
+de tasación, o del propio expediente; como un error de suma, resta, multiplicación o
+división; el uso incorrecto de cualquiera de los tipos contributivos sobre la propiedad;
+una entrada en la tarjeta u hoja de tasación de una partida que es inconsistente con otra
+entrada de la misma partida o de otra partida en la misma tasación.
 93. Error Matemático: Significa un error de suma, resta, multiplicación o división que
-
 surja en una planilla; el uso incorrecto de cualquiera de los tipos contributivos sobre la
-
-propiedad mueble con respecto a cualquier planilla para el cómputo de la contribución para
-
-cada municipio; una entrada en la planilla de una partida que es inconsistente con otra entrada
-
-de la misma partida o de otra partida en la planilla; cualquier omisión de información requerida
-
-para justificar una entrada en una planilla; una entrada en una planilla de una exoneración o
-
-exención en una cantidad que exceda el límite otorgado por las leyes estatales y municipales,
-
-y la omisión en la planilla del número de cuenta o número de seguro social correcto, según
-
-requerido. Se considerará que un contribuyente ha omitido el número de cuenta o el número
-
-de seguro social correcto si la información sometida por el contribuyente no concuerda con la
-
-información que obtiene la agencia que emite el número de cuenta o el número de seguro
-
-social.
-
+propiedad mueble con respecto a cualquier planilla para el cómputo de la contribución
+para cada municipio; una entrada en la planilla de una partida que es inconsistente con
+otra entrada de la misma partida o de otra partida en la planilla; cualquier omisión de
+información requerida para justificar una entrada en una planilla; una entrada en una
+planilla de una exoneración o exención en una cantidad que exceda el límite otorgado
+por las leyes estatales y municipales, y la omisión en la planilla del número de cuenta
+o número de seguro social correcto, según requerido. Se considerará que un
+contribuyente ha omitido el número de cuenta o el número de seguro social correcto si
+la información sometida por el contribuyente no concuerda con la información que
+obtiene la agencia que emite el número de cuenta o el número de seguro social.
 94. Escala de Retribución: Margen retributivo que provee un tipo mínimo, uno máximo
-
-y varios niveles intermedios a fin de retribuir el nivel del trabajo que envuelve determinada
-
-clase de puestos y la adecuada y progresiva cantidad y calidad de trabajo que rindan los
-
-empleados en determinada clase de puestos.
-
+y varios niveles intermedios a fin de retribuir el nivel del trabajo que envuelve
+determinada clase de puestos y la adecuada y progresiva cantidad y calidad de trabajo
+que rindan los empleados en determinada clase de puestos.
 95. Especificación de Clase: Exposición escrita y narrativa en forma genérica que indica
-
-las características preponderantes del trabajo intrínseco de uno o más puestos en términos de
-
-naturaleza, complejidad, responsabilidad y autoridad, y las cualificaciones mínimas que deben
-
-poseer los candidatos a ocupar los puestos.
-
+las características preponderantes del trabajo intrínseco de uno o más puestos en
+términos de naturaleza, complejidad, responsabilidad y autoridad, y las cualificaciones
+mínimas que deben poseer los candidatos a ocupar los puestos.
 96. Establecimiento Comercial: Cualquier local, tienda o lugar análogo en que se lleven
-
-a cabo cualquier tipo de operación comercial u actos de comercio de venta o transferencia de
-
-artículos al por menor o al detalle o que pertenezca a una misma corporación o persona natural
-
-o jurídica.
-
+a cabo cualquier tipo de operación comercial u actos de comercio de venta o
+transferencia de artículos al por menor o al detalle o que pertenezca a una misma
+corporación o persona natural o jurídica.
 97. Estado de Emergencia: Significa un estado de emergencia decretado por el Presidente
-
 de Estados Unidos, el Gobernador o por los Alcaldes de Puerto Rico.
-
 98. Estorbo Público: Cualquier estructura abandonada o solar abandonado, yermo o
-
 baldío que es inadecuada para ser habitada o utilizada por seres humanos, por estar en
-
-condiciones de ruina, falta de reparación, defectos de construcción, o que es perjudicial a la
-
-salud o seguridad del público. Dichas condiciones pueden incluir, pero sin limitarse a, las
-
-siguientes: defectos en la estructura que aumentan los riesgos de incendios o accidentes; falta
-
-de adecuada ventilación o facilidades sanitarias; falta de energía eléctrica o agua potable; y
-
-falta de limpieza.
+condiciones de ruina, falta de reparación, defectos de construcción, o que es perjudicial
+a la salud o seguridad del público. Dichas condiciones pueden incluir, pero sin limitarse
+a, las siguientes: defectos en la estructura que aumentan los riesgos de incendios o
+accidentes; falta de adecuada ventilación o facilidades sanitarias; falta de energía
+eléctrica o agua potable; y falta de limpieza.
 
 99. Estructura Salarial o de Sueldos: Esquema retributivo compuesto por las diferentes
-
 escalas que habrán de utilizarse en la asignación de las clases de puestos de un Plan de
-
 Clasificación.
 
 100. Excepción: Autorización discrecional para utilizar una propiedad o para construir una
-
-estructura de forma diferente a lo usualmente permitido en un área por el Reglamento de
-
-Ordenación siempre que dicho uso o construcción sea permitido mediante una disposición de
-
-exoneración establecida por la propia reglamentación y siempre que se cumpla con los
-
-requisitos o condiciones establecidas para dicha autorización.
+estructura de forma diferente a lo usualmente permitido en un área por el Reglamento
+de Ordenación siempre que dicho uso o construcción sea permitido mediante una
+disposición de exoneración establecida por la propia reglamentación y siempre que se
+cumpla con los requisitos o condiciones establecidas para dicha autorización.
 
 101. Exceso en el Fondo de Redención: Significa aquella porción del producto anual de la
-
-contribución adicional especial y de los depósitos en el fondo de redención de la deuda pública
-
-municipal que no está directamente comprometida para el servicio de los bonos o pagarés de
-
-obligación general municipal vigentes y que por tanto está disponible: para la redención previa
-
-de bonos o pagarés de obligación general vigentes o para el servicio de nuevos bonos o pagarés
-
-de obligación general municipal que pueda emitir el municipio y, en segunda instancia, para el
-
-pago de cualquier otra deuda estatutaria o con el CRIM y, en caso de que el municipio haya
-
-provisto para el pago de tales deudas, para cualquier otro fin municipal.
+contribución adicional especial y de los depósitos en el fondo de redención de la deuda
+pública municipal que no está directamente comprometida para el servicio de los bonos
+o pagarés de obligación general municipal vigentes y que por tanto está disponible:
+para la redención previa de bonos o pagarés de obligación general vigentes o para el
+servicio de nuevos bonos o pagarés de obligación general municipal que pueda emitir
+el municipio y, en segunda instancia, para el pago de cualquier otra deuda estatutaria o
+con el CRIM y, en caso de que el municipio haya provisto para el pago de tales deudas,
+para cualquier otro fin municipal.
 
 102. Exención: Significa un privilegio excepcional al pago de contribuciones concedido. La
-
-exención puede ser total o parcial, por un término definido o indefinido mientras se cumplan
-
-con los requisitos aplicables, este Código y cualquier otra ley.
+exención puede ser total o parcial, por un término definido o indefinido mientras se
+cumplan con los requisitos aplicables, este Código y cualquier otra ley.
 
 103. Extensión de las Escalas: Ampliación de una escala de sueldo partiendo
-
 proporcionalmente del tipo máximo de la misma.
 
 104. Facilidad o Instalación Pública: Cualquier predio y parcela de terreno, finca, solar y
-
-remanente de éste y cualquier estructura, edificación, establecimiento, plantel, campo, centro,
-
-plaza, plazoleta, parque, estadio, estacionamiento, incluyendo todos sus anexos, propiedad del
-
-o en uso o usufructo por el Gobierno de Puerto Rico o de cualquier municipio para cualquier
-
-fin o utilidad pública.
+remanente de éste y cualquier estructura, edificación, establecimiento, plantel, campo,
+centro, plaza, plazoleta, parque, estadio, estacionamiento, incluyendo todos sus anexos,
+propiedad del o en uso o usufructo por el Gobierno de Puerto Rico o de cualquier
+municipio para cualquier fin o utilidad pública.
 
 105. Familia: Se refiere al núcleo íntimo de relación familiar inmediata del dueño, el cual
-
-contempla al cónyuge y parientes dentro del cuarto grado de consanguinidad o el segundo
-
-grado de afinidad.
+contempla al cónyuge y parientes dentro del cuarto grado de consanguinidad o el
+segundo grado de afinidad.
 
 106. Farináceos: Significará cualquiera de los siguientes productos: batatas, guineos,
-
 ñames, plátanos, yautías, yuca, apio y cualquier otro dentro de esa clasificación.
 
 107. Fideicomiso: Se refiere a un fideicomiso de fines públicos constituido por uno (1) o
-
 más municipios o consorcio municipal al amparo de la Ley de Fideicomisos.
 
 108. Fideicomiso de Conservación de Puerto Rico (FCPR): Se refiere a la entidad privada
-
 sin fines de lucro creada con la misión de asegurar la funcionalidad y la salud de los
-
 ecosistemas en Puerto Rico, entre otros fines.
 
 109. Fideicomiso para la Ciencia, Tecnología e Investigación de Puerto Rico: Se refiere
-
-al Fideicomiso establecido entre el Secretario del Departamento de Desarrollo Económico y
-
-Comercio de Puerto Rico y el Presidente de la Universidad de Puerto Rico en virtud de la Ley
-
-214-2004, según enmendada, conocida como “Ley del Fideicomiso para Ciencia, Tecnología
-
-e Investigación de Puerto Rico”.
+al Fideicomiso establecido entre el Secretario del Departamento de Desarrollo
+Económico y Comercio de Puerto Rico y el Presidente de la Universidad de Puerto
+Rico en virtud de la Ley 214-2004, según enmendada, conocida como “Ley del
+Fideicomiso para Ciencia, Tecnología e Investigación de Puerto Rico”.
 
 110. Fiduciario Designado: Significa la AAFAF o una o más instituciones financieras
-
 privadas designadas por la AAFAF, disponiéndose que dichas instituciones financieras
 
-deberán estar autorizadas para actuar como depositario de fondos públicos según dispuesto en
-
-la Ley 69-1991, según enmendada, conocida como “Ley para Regular el Depósito de Fondos
-
-Públicos y para Proveer su Seguridad”, y para actuar como fiduciario bajo las leyes del
-
-Gobierno de Puerto Rico. No obstante, lo anterior, AAFAF actuará como Fiduciario Designado
-
-o designará a una institución financiera que cumpla con los requisitos establecidos en la
-
-oración anterior para asumir dichas funciones.
-
+deberán estar autorizadas para actuar como depositario de fondos públicos según
+dispuesto en la Ley 69-1991, según enmendada, conocida como “Ley para Regular el
+Depósito de Fondos Públicos y para Proveer su Seguridad”, y para actuar como
+fiduciario bajo las leyes del Gobierno de Puerto Rico. No obstante, lo anterior, AAFAF
+actuará como Fiduciario Designado o designará a una institución financiera que cumpla
+con los requisitos establecidos en la oración anterior para asumir dichas funciones.
 111. Finca: Significa la unidad registral representada por la porción de terreno perteneciente
-
 a un titular o varios titulares proindiviso, inscrita en el Registro de la Propiedad.
-
 112. Fines Residenciales: Se entenderá que se dedica para "fines residenciales" cualquier
-
-estructura que el día 1ro. de enero del correspondiente año esté siendo utilizada como vivienda
-
-por su dueño o su familia, o cualquier nueva estructura, construida para la venta y tasada para
-
-fines contributivos a nombre de la entidad o persona que la construyó, si a la fecha de la
-
-expedición del recibo de contribuciones está siendo utilizada o está disponible para ser
-
-utilizada por el adquirente como su vivienda o la de su familia, siempre que el dueño no
-
-recibiera renta por su ocupación; incluyendo, en el caso de propiedades situadas en zona
-
-urbana, el solar donde dicha estructura radique, y, en el caso de propiedades situadas en zona
-
-rural y suburbana, el predio donde dicha estructura radique, hasta una cabida máxima de una
-
-(1) cuerda.
-
+estructura que el día 1ro. de enero del correspondiente año esté siendo utilizada como
+vivienda por su dueño o su familia, o cualquier nueva estructura, construida para la
+venta y tasada para fines contributivos a nombre de la entidad o persona que la
+construyó, si a la fecha de la expedición del recibo de contribuciones está siendo
+utilizada o está disponible para ser utilizada por el adquirente como su vivienda o la de
+su familia, siempre que el dueño no recibiera renta por su ocupación; incluyendo, en el
+caso de propiedades situadas en zona urbana, el solar donde dicha estructura radique,
+y, en el caso de propiedades situadas en zona rural y suburbana, el predio donde dicha
+estructura radique, hasta una cabida máxima de una (1) cuerda.
 113. Fines de Arrendamiento: Se refiere a aquella vivienda de nueva construcción o
-
-propiedad de nueva construcción destinada para arrendamiento, según declaración jurada del
-
-urbanizador, para que sea utilizada como vivienda del arrendatario o de su familia.
-
+propiedad de nueva construcción destinada para arrendamiento, según declaración
+jurada del urbanizador, para que sea utilizada como vivienda del arrendatario o de su
+familia.
 114. Fondo: Toda unidad contable donde se consigne una cantidad de dinero u otros
-
-recursos fiscales separados con el propósito de llevar a efecto una actividad específica o lograr
-
-ciertos objetivos de acuerdo con las leyes, reglamentos, ordenanzas, resoluciones, restricciones
-
-o limitaciones especiales y que constituyan una entidad fiscal y de contabilidad independiente,
-
-incluyendo, sin que se considere una limitación, las cuentas creadas para contabilizar el
-
-producto de las emisiones de bonos que sean autorizadas y las aportaciones federales.
-
+recursos fiscales separados con el propósito de llevar a efecto una actividad específica
+o lograr ciertos objetivos de acuerdo con las leyes, reglamentos, ordenanzas,
+resoluciones, restricciones o limitaciones especiales y que constituyan una entidad
+fiscal y de contabilidad independiente, incluyendo, sin que se considere una limitación,
+las cuentas creadas para contabilizar el producto de las emisiones de bonos que sean
+autorizadas y las aportaciones federales.
 115. Fondo de Equiparación: Fondo de Equiparación de Ingresos Municipales que se
-
 nutrirá de los dineros transferidos a los municipios de acuerdo con este Código.
-
 116. Fondo de Redención: Significa el fideicomiso conocido como el Fondo de Redención
-
-de la Deuda Pública Municipal establecido por el CRIM con el fiduciario designado. Este
-
-fideicomiso contiene una cuenta para cada municipio en la que el CRIM deposita todo el
-
-producto de la contribución adicional especial que imponga cada municipio y cualquier otro
-
-recurso procedente de otras fuentes, según establecido, que sea necesario para el servicio de
-
-las obligaciones evidenciadas por bonos o pagarés de obligación general municipal o por
-
-pagarés en anticipación de bonos de obligación general de cada municipio. El fiduciario
-
-designado remitirá trimestralmente a los municipios los intereses generados por los depósitos
-
-en sus cuentas en el fondo de redención.
+de la Deuda Pública Municipal establecido por el CRIM con el fiduciario designado.
+Este fideicomiso contiene una cuenta para cada municipio en la que el CRIM deposita
+todo el producto de la contribución adicional especial que imponga cada municipio y
+cualquier otro recurso procedente de otras fuentes, según establecido, que sea necesario
+para el servicio de las obligaciones evidenciadas por bonos o pagarés de obligación
+general municipal o por pagarés en anticipación de bonos de obligación general de cada
+municipio. El fiduciario designado remitirá trimestralmente a los municipios los
+intereses generados por los depósitos en sus cuentas en el fondo de redención.
 
 117. Fondos de Administración Estatal: Es un por ciento de la asignación del CDBG que
-
 la Ley y reglamentación federal autoriza a utilizar para cubrir las partidas de gastos de
-
-administración del estado y proveer asistencia técnica a los municipios para la implementación
-
-de los programas y actividades, según se establezca en el Plan de Acción Anual.
+administración del estado y proveer asistencia técnica a los municipios para la
+implementación de los programas y actividades, según se establezca en el Plan de
+Acción Anual.
 
 118. Franquicia: Un contrato o acuerdo expreso entre dos (2) o más partes, mediante el
-
-cual se otorga a un franquiciado o tenedor de franquicia el derecho a participar en el negocio
-
-de ofrecer, vender o distribuir bienes o servicios, bajo un plan o sistema de mercadeo suscrito
-
-en parte sustancial por el dueño de franquicia, asociado con la marca del negocio del dueño de
-
-franquicia, la marca del servicio, nombre comercial, logotipo, publicidad manual de
-
-procedimientos, menú, uniformidad en materiales y colores, uniformes u otro símbolo
-
-comercial designado al dueño de franquicia y/o sus afiliados.
+cual se otorga a un franquiciado o tenedor de franquicia el derecho a participar en el
+negocio de ofrecer, vender o distribuir bienes o servicios, bajo un plan o sistema de
+mercadeo suscrito en parte sustancial por el dueño de franquicia, asociado con la marca
+del negocio del dueño de franquicia, la marca del servicio, nombre comercial, logotipo,
+publicidad manual de procedimientos, menú, uniformidad en materiales y colores,
+uniformes u otro símbolo comercial designado al dueño de franquicia y/o sus afiliados.
 
 119. Frutas: Significará aguacates, cítricas, mango y cualquiera otra que dentro de esa
-
 clasificación el Secretario de Agricultura interese promover su siembra.
 
 120. Función Pública: Actividad inherente realizada en el ejercicio o en el desempeño de
-
-cualquier cargo, empleo, puesto o posición en el servicio público, ya sea en forma retribuida o
-
-gratuita, permanente o temporera, en virtud de cualquier tipo de nombramiento, contrato o
-
-designación en los municipios.
+cualquier cargo, empleo, puesto o posición en el servicio público, ya sea en forma
+retribuida o gratuita, permanente o temporera, en virtud de cualquier tipo de
+nombramiento, contrato o designación en los municipios.
 
 121. Funcionario Enlace: La persona cualificada designada por el Alcalde para que asista
-
-en la coordinación de la ayuda al empleado y del programa establecido en cada municipio
-
-conforme a lo dispuesto en este Código.
+en la coordinación de la ayuda al empleado y del programa establecido en cada
+municipio conforme a lo dispuesto en este Código.
 
 122. Funcionario Municipal: Toda persona que ocupe un cargo público electivo de nivel
-
 municipal, el Secretario de la Legislatura Municipal y los directores de las unidades
-
-administrativas de la Rama Ejecutiva Municipal, los empleados que cumplan con los criterios
-
-para el servicio de confianza y aquellos cuyos nombramientos requieran la confirmación de la
-
-Legislatura Municipal por disposición de este Código.
+administrativas de la Rama Ejecutiva Municipal, los empleados que cumplan con los
+criterios para el servicio de confianza y aquellos cuyos nombramientos requieran la
+confirmación de la Legislatura Municipal por disposición de este Código.
 
 123. Ganado Caballar de Sangre Pura de Carrera: Dedicado a la reproducción, aquel
-
-que esté inscrito en el Registro Genealógico de Ejemplares de Carreras de Puerto Rico que
-
-mantiene la Administración del Deporte Hípico, de conformidad con los reglamentos vigentes.
+que esté inscrito en el Registro Genealógico de Ejemplares de Carreras de Puerto Rico
+que mantiene la Administración del Deporte Hípico, de conformidad con los
+reglamentos vigentes.
 
 124. Gobierno Estatal: El Gobierno de Puerto Rico y sus agencias públicas, incluyendo las
-
 corporaciones públicas, así como las dependencias y oficinas adscritas a estas.
 
 125. Gobierno Federal: El Gobierno de Estados Unidos de América y cualesquiera de sus
-
-agencias, departamentos, oficinas, administraciones, negociados, comisiones, juntas, cuerpos,
-
-programas, corporaciones públicas e instrumentalidades.
+agencias, departamentos, oficinas, administraciones, negociados, comisiones, juntas,
+cuerpos, programas, corporaciones públicas e instrumentalidades.
 
 126. Gobierno Municipal: Es la entidad política y jurídica de gobierno local, compuesta
-
 por una Rama Legislativa y una Ejecutiva.
 
 127. Gravamen Fiscal Preferente: Significa el gravamen o hipoteca legal sobre la
+propiedad inmueble sujeta a la contribución sobre la propiedad por el año económico
+corriente y los cinco (5) años anteriores, según establecido en el Código. Es un
+gravamen con prelación sobre cualesquiera otros gravámenes anteriores o posteriores,
+los cuales pesen sobre una propiedad y será la responsabilidad contributiva a cobrarse
+al contribuyente. La deuda que quede luego de fijar esta responsabilidad contributiva
+se convierte en deuda personal. En los casos en donde personas o entidades adquieren
 
-propiedad inmueble sujeta a la contribución sobre la propiedad por el año económico corriente
-
-y los cinco (5) años anteriores, según establecido en el Código. Es un gravamen con prelación
-
-sobre cualesquiera otros gravámenes anteriores o posteriores, los cuales pesen sobre una
-
-propiedad y será la responsabilidad contributiva a cobrarse al contribuyente. La deuda que
-
-quede luego de fijar esta responsabilidad contributiva se convierte en deuda personal. En los
-
-casos en donde personas o entidades adquieren propiedades mediante una ejecución de
-
-hipoteca o venta judicial, se fijará la responsabilidad contributiva a base de la fecha de la
-
-escritura de venta judicial.
-
+propiedades mediante una ejecución de hipoteca o venta judicial, se fijará la
+responsabilidad contributiva a base de la fecha de la escritura de venta judicial.
 128. Hortalizas: Significará calabazas, pimientos, repollos, tomates y cualquiera otra que
-
 dentro de esa clasificación el Secretario de Agricultura interese promover su siembra.
-
 129. Impuesto Municipal sobre Ventas y Uso al Detal: El impuesto sobre ventas y uso al
-
-detal (IVU) impuesto por los municipios y cobrado por el Secretario de Hacienda depositados
-
-en el CRIM y en el Fondo de Desarrollo Municipal y el Fondo de Redención Municipal,
-
-establecidos y definidos en las Secciones 4050.07 y 4050.08 de la Ley 1-2011, según
-
-enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011”, disponible
-
-para el otorgamiento de préstamos de conformidad con lo preceptuado en dichas disposiciones.
-
+detal (IVU) impuesto por los municipios y cobrado por el Secretario de Hacienda
+depositados en el CRIM y en el Fondo de Desarrollo Municipal y el Fondo de
+Redención Municipal, establecidos y definidos en las Secciones 4050.07 y 4050.08 de
+la Ley 1-2011, según enmendada, conocida como “Código de Rentas Internas de Puerto
+Rico de 2011”, disponible para el otorgamiento de préstamos de conformidad con lo
+preceptuado en dichas disposiciones.
 130. Industrias Creativas: Se refiere a las empresas con potencial de creación de empleos
-
-y riqueza, principalmente a través de la exportación de bienes y servicios creativos en los
-
-siguientes sectores: diseño (gráfico, industrial, moda e interiores); artes (música, artes visuales,
-
-escénicas y publicaciones); medios (desarrollo de aplicaciones, videojuegos, medios en línea,
-
-contenido digital y multimedios); y servicios creativos (arquitectura y educación creativa).
-
+y riqueza, principalmente a través de la exportación de bienes y servicios creativos en
+los siguientes sectores: diseño (gráfico, industrial, moda e interiores); artes (música,
+artes visuales, escénicas y publicaciones); medios (desarrollo de aplicaciones,
+videojuegos, medios en línea, contenido digital y multimedios); y servicios creativos
+(arquitectura y educación creativa).
 131. Informe de Valoración Contributivo: Significa la tasación u opinión profesional
-
-sobre el valor de una propiedad, realizada por un técnico de valoración o especialista de
-
-valoración debidamente autorizado por el CRIM y aquellos municipios que suscriban
-
-convenios de trabajo con el CRIM.
-
+sobre el valor de una propiedad, realizada por un técnico de valoración o especialista
+de valoración debidamente autorizado por el CRIM y aquellos municipios que
+suscriban convenios de trabajo con el CRIM.
 132. Ingresos Atribuibles a la Operación: Significará la totalidad de los ingresos
-
-derivados dentro y fuera de Puerto Rico que reciba o devengue una persona relacionada con la
-
-explotación de una industria o negocio en Puerto Rico, tales como, pero no limitado a intereses
-
-sobre inversiones, pagarés u otras obligaciones excluyendo los intereses exentos, así como los
-
-dividendos o beneficios recibidos por dicha persona.
-
+derivados dentro y fuera de Puerto Rico que reciba o devengue una persona relacionada
+con la explotación de una industria o negocio en Puerto Rico, tales como, pero no
+limitado a intereses sobre inversiones, pagarés u otras obligaciones excluyendo los
+intereses exentos, así como los dividendos o beneficios recibidos por dicha persona.
 133. Ingresos Brutos: Totalidad de los ingresos de fuentes dentro y fuera de Puerto Rico
-
-que sean atribuibles a la operación que se lleva a cabo en cada municipio, excluyendo todos
-
-los ingresos, tales como intereses y dividendos provenientes de la inversión por un individuo
-
-de sus propios fondos, de la posesión de acciones corporativas u otros instrumentos de
-
-inversión.
-
+que sean atribuibles a la operación que se lleva a cabo en cada municipio, excluyendo
+todos los ingresos, tales como intereses y dividendos provenientes de la inversión por
+un individuo de sus propios fondos, de la posesión de acciones corporativas u otros
+instrumentos de inversión.
 134. Lugar Temporero de Negocios: Lugar donde se lleven a cabo, una (1) sola vez al año,
-
 ventas, órdenes o pedidos, de forma temporera o por el periodo de tiempo que dure la
-
-convocatoria, promoción, feria o lugar de ventas itinerante establecido en la jurisdicción de un
-
-municipio. Disponiéndose que lo anterior será de aplicación tanto a aquellas actividades
-
-temporeras que tengan establecidas una casa u oficina principal como a las que no tengan
-
-establecidas una casa u oficina principal. Se excluye de esta disposición a todo artesano o
-
-artesana, debidamente inscrito y con licencia vigente de la División de Desarrollo Artesanal
-
-de la Compañía de Fomento Industrial de Puerto Rico.
-
+convocatoria, promoción, feria o lugar de ventas itinerante establecido en la
+jurisdicción de un municipio. Disponiéndose que lo anterior será de aplicación tanto a
+aquellas actividades temporeras que tengan establecidas una casa u oficina principal
+como a las que no tengan establecidas una casa u oficina principal. Se excluye de esta
+disposición a todo artesano o artesana, debidamente inscrito y con licencia vigente de
+la División de Desarrollo Artesanal de la Compañía de Fomento Industrial de Puerto
+Rico.
 135. Instalaciones para el Manejo de Desperdicios Sólidos: Cualquier área provista para
+el sistema de relleno sanitario, planta reductora o de reciclaje, estación de trasbordo u
+otra instalación cuyo propósito sea la recuperación, procesamiento, almacenamiento o
+disposición de desperdicios sólidos. Incluirá terrenos, mejoras, estructuras, equipo,
 
-el sistema de relleno sanitario, planta reductora o de reciclaje, estación de trasbordo u otra
-
-instalación cuyo propósito sea la recuperación, procesamiento, almacenamiento o disposición
-
-de desperdicios sólidos. Incluirá terrenos, mejoras, estructuras, equipo, maquinaria, vehículos,
-
-o cualquier otra propiedad utilizada por cualquier entidad pública o privada autorizada por el
-
-Departamento de Recursos Naturales y Ambientales y el municipio para el manejo de dichos
-
-desperdicios.
-
+maquinaria, vehículos, o cualquier otra propiedad utilizada por cualquier entidad
+pública o privada autorizada por el Departamento de Recursos Naturales y Ambientales
+y el municipio para el manejo de dichos desperdicios.
 136. Instrumento o Instrumento de Crédito: Significa cualquier obligación de pagar
-
-dinero tomado a préstamo que no esté evidenciada por un bono o pagaré. AAFAF establecerá
-
-mediante reglamento los instrumentos de crédito que estarán sujetos a las disposiciones de este
-
-Código.
-
+dinero tomado a préstamo que no esté evidenciada por un bono o pagaré. AAFAF
+establecerá mediante reglamento los instrumentos de crédito que estarán sujetos a las
+disposiciones de este Código.
 137. Interinatos: Son los servicios temporeros que rinde un empleado de carrera o de
-
 confianza en un puesto cuya clasificación es superior a la del puesto para el cual tiene
-
-nombramiento oficial, en virtud de una designación escrita de parte de la autoridad nominadora
-
-o su representante autorizado y en cumplimiento de las demás condiciones legales aplicables.
-
+nombramiento oficial, en virtud de una designación escrita de parte de la autoridad
+nominadora o su representante autorizado y en cumplimiento de las demás condiciones
+legales aplicables.
 138. Inventario de Propiedades: Significa la cantidad de propiedades de nueva
-
 construcción pertenecientes a un urbanizador dedicadas a fines residenciales que estén
-
 disponibles para la venta o arrendamiento.
-
 139. Juego Nuevo o Juegos Nuevos: Juego nuevo o versión nueva a un juego existente a
-
 introducirse en la jurisdicción de Puerto Rico.
-
 140. Junta: Se refiere a la Junta de Gobierno del CRIM debidamente constituida en la forma
-
 dispuesta en este Código.
-
 141. Junta de Subastas: La Junta que tiene la responsabilidad principal de adjudicar las
-
-subastas de compras de bienes y servicios del municipio y los contratos de arrendamiento de
-
-propiedad mueble e inmueble y de servicios no profesionales del municipio.
-
+subastas de compras de bienes y servicios del municipio y los contratos de
+arrendamiento de propiedad mueble e inmueble y de servicios no profesionales del
+municipio.
 142. Jurisdicción: Territorio al que se extiende.
-
 143. Laboratorio: Cualquier entidad que se dedique a realizar análisis clínico y químico
-
 forense que procese pruebas para la detección de sustancias controladas, debidamente
-
-autorizada y licenciada por el Secretario de Salud y la Administración de Salud Mental y
-
-Contra la Adicción.
-
+autorizada y licenciada por el Secretario de Salud y la Administración de Salud Mental
+y Contra la Adicción.
 144. Legislatura Municipal: El Cuerpo electo y constituido en la forma establecida en este
-
-Código y el Código Electoral con la facultad para legislar sobre los asuntos de naturaleza
-
-municipal.
-
+Código y el Código Electoral con la facultad para legislar sobre los asuntos de
+naturaleza municipal.
 145. Licencia: Documento expedido por un municipio en virtud de los requisitos de ley,
-
-ordenanza y reglamento, autorizando a su tenedor para operar un negocio dentro de los límites
-
-territoriales del municipio de que se trate y de conformidad al tipo de licencia que se expida.
-
+ordenanza y reglamento, autorizando a su tenedor para operar un negocio dentro de los
+límites territoriales del municipio de que se trate y de conformidad al tipo de licencia
+que se expida.
 146. Lotificación : La división de una finca en dos (2) o más partes para la venta, traspaso,
-
-cesión, arrendamiento, donación, usufructo, uso, censo, fideicomiso, división de herencia o
-
-comunidad, o para cualquier otra transacción; así como para la construcción de uno (1) o más
-
-edificios; la constitución de una comunidad de bienes sobre un solar, predio o parcela de
-
-terreno, donde se le asignen lotes específicos a los comuneros; así como para la construcción
-
-de uno (1) o más edificios; e incluye también urbanización, según se define en la
-
-reglamentación aplicable y, además, una mera segregación.
+cesión, arrendamiento, donación, usufructo, uso, censo, fideicomiso, división de
+herencia o comunidad, o para cualquier otra transacción; así como para la construcción
+de uno (1) o más edificios; la constitución de una comunidad de bienes sobre un solar,
+predio o parcela de terreno, donde se le asignen lotes específicos a los comuneros; así
+como para la construcción de uno (1) o más edificios; e incluye también urbanización,
+según se define en la reglamentación aplicable y, además, una mera segregación.
 
 147. Lotificación Simple: Lotificación, en la cual ya están construidas todas las obras de
-
-urbanización, o en la cual tales obras resulten ser muy sencillas y que la misma no exceda de
-
-diez (10) solares, incluyendo remanente, tomándose en consideración para el cómputo de los
-
-diez (10) solares la subdivisión de los predios originalmente formados, así como las
-
-subdivisiones del remanente del precio original.
+urbanización, o en la cual tales obras resulten ser muy sencillas y que la misma no
+exceda de diez (10) solares, incluyendo remanente, tomándose en consideración para
+el cómputo de los diez (10) solares la subdivisión de los predios originalmente
+formados, así como las subdivisiones del remanente del precio original.
 
 148. Mallas: Artefactos de hilo entrelazado que se usan para el recogido de café dentro del
-
 cafetal y/o para la pesca.
 
 149. Manejo de Desperdicios Sólidos: La administración y control sistemático de todas las
-
-actividades asociadas a los desperdicios sólidos que incluyen, pero no se limitan a: generación,
-
-almacenamiento, separación en la fuente, recolección, transportación, trasbordo,
-
-procesamiento, recuperación y disposición final.
+actividades asociadas a los desperdicios sólidos que incluyen, pero no se limitan a:
+generación, almacenamiento, separación en la fuente, recolección, transportación,
+trasbordo, procesamiento, recuperación y disposición final.
 
 150. Mapa Base Catastral: Significa el mapa digitalizado desarrollado como parte de
-
-LIMS que se compone de niveles de información de red geodésica, ortofotos, planimetría y
-
-catastro, sobrepuestos con alta precisión sobre una referencia detallada y actualizada de
-
-coordenadas geográficas mantenida por el CRIM.
+LIMS que se compone de niveles de información de red geodésica, ortofotos,
+planimetría y catastro, sobrepuestos con alta precisión sobre una referencia detallada y
+actualizada de coordenadas geográficas mantenida por el CRIM.
 
 151. Materia Prima: Se entenderá por materia prima no solo los productos en su forma
-
-natural derivados de la agricultura o de las llamadas industrias extractivas, sino cualquier
-
-subproducto, cualquier producto parcialmente elaborado, o cualquier producto terminado,
-
-siempre y cuando que se utilice, bien como ingrediente o como parte integrante de otro
-
-producto industrial, de modo que al realizarse el proceso industrial, dicha materia prima pase
-
-totalmente y por completo a formar parte del producto terminado, o se consuma por completo,
-
-se extinga totalmente, y deje de existir.
+natural derivados de la agricultura o de las llamadas industrias extractivas, sino
+cualquier subproducto, cualquier producto parcialmente elaborado, o cualquier
+producto terminado, siempre y cuando que se utilice, bien como ingrediente o como
+parte integrante de otro producto industrial, de modo que al realizarse el proceso
+industrial, dicha materia prima pase totalmente y por completo a formar parte del
+producto terminado, o se consuma por completo, se extinga totalmente, y deje de
+existir.
 
 152. Material Post Consumidor: Cualquier tipo de producto generado por el sector
-
-privado, residencial o comercial que ha cumplido con el propósito para el cual fue fabricado y
-
-ha sido separado o desviado de la corriente de los desperdicios sólidos para propósitos de
-
-recolección, reciclaje y disposición. Esto incluye, además, residuos de manufactura que de otro
-
-modo irían a facilidades de disposición o tratamiento. Sin embargo, esto no incluye residuos
-
-de manufactura que regresan comúnmente al proceso industrial de manufactura.
+privado, residencial o comercial que ha cumplido con el propósito para el cual fue
+fabricado y ha sido separado o desviado de la corriente de los desperdicios sólidos para
+propósitos de recolección, reciclaje y disposición. Esto incluye, además, residuos de
+manufactura que de otro modo irían a facilidades de disposición o tratamiento. Sin
+embargo, esto no incluye residuos de manufactura que regresan comúnmente al proceso
+industrial de manufactura.
 
 153. Material Reciclable: Aquellos materiales potencialmente procesables y reutilizables
-
 como materia prima para la elaboración de otros productos.
 
 154. Material Recuperado: Aquel material potencialmente reciclable que ha sido
-
 removido del resto de los desperdicios para su venta, utilización o reutilización, ya sea
-
 mediante separación, recogido o procesamiento.
 
 155. Médico Revisor Oficial (M.R.O): Médico licenciado responsable de recibir los
-
-resultados del laboratorio, generados por un programa de detección de sustancias controladas,
-
-que debe tener los conocimientos de los desórdenes ocasionados por el abuso de drogas; y que
-
-haya recibido adiestramiento médico para interpretar y evaluar los resultados positivos
-
-tomando en cuenta el historial médico de la persona y cualquier otra información pertinente
-
-desde el punto de vista médico.
+resultados del laboratorio, generados por un programa de detección de sustancias
+controladas, que debe tener los conocimientos de los desórdenes ocasionados por el
+abuso de drogas; y que haya recibido adiestramiento médico para interpretar y evaluar
+los resultados positivos tomando en cuenta el historial médico de la persona y cualquier
+otra información pertinente desde el punto de vista médico.
 
 156. Medida Correctiva: Advertencia oral o escrita que realiza el supervisor al empleado,
-
-cuando este incurre o reincide en alguna infracción a las normas de conducta establecidas, y
-
-no forma parte del expediente del empleado.
+cuando este incurre o reincide en alguna infracción a las normas de conducta
+establecidas, y no forma parte del expediente del empleado.
 
 157. Memorando de Reconocimiento: Documentos, cartas o certificados en los que se le
-
 reconoce al empleado su nivel positivo de ejecución.
 
 158. Miembro: Será aquella persona que tiene participación y voto dentro del Consejo,
-
-Asociación o Junta de Residentes de un control de acceso o cualquier otra establecida mediante
-
-este Código.
+Asociación o Junta de Residentes de un control de acceso o cualquier otra establecida
+mediante este Código.
 
 159. Modificación al control de acceso: Cualquier cambio o alteración a los límites
-
-colindantes de un control de acceso ya existente, para corregir o remediar un requisito que no
-
-fue cumplido, o que fue cumplido parcial o incorrectamente y/o en la configuración u
-
-operación del mismo que vaya a ser realizado. Incluirá, pero no estará limitado a, una
-
-ampliación o reducción del control de acceso.
+colindantes de un control de acceso ya existente, para corregir o remediar un requisito
+que no fue cumplido, o que fue cumplido parcial o incorrectamente y/o en la
+configuración u operación del mismo que vaya a ser realizado. Incluirá, pero no estará
+limitado a, una ampliación o reducción del control de acceso.
 
 160. Muestra: Se refiere a la muestra de orina, sangre, cabello o cualquier otra sustancia
-
-del cuerpo que suple el funcionario o empleado para ser sometida a análisis, que se determine
-
-que cumple con los criterios de confiabilidad y precisión aceptados por el Registro federal para
-
-las Pruebas de Detección de Sustancias Controladas del Departamento de Salud federal y la
-
-reglamentación del Departamento de Salud de Puerto Rico.
+del cuerpo que suple el funcionario o empleado para ser sometida a análisis, que se
+determine que cumple con los criterios de confiabilidad y precisión aceptados por el
+Registro federal para las Pruebas de Detección de Sustancias Controladas del
+Departamento de Salud federal y la reglamentación del Departamento de Salud de
+Puerto Rico.
 
 161. Municipalización: Es la transferencia organizada, ordenada y efectiva de la titularidad
-
-de las facilidades recreativas, deportivas o comunitarias del Gobierno estatal a los municipios,
-
-conforme a la demarcación geográfica de estos.
+de las facilidades recreativas, deportivas o comunitarias del Gobierno estatal a los
+municipios, conforme a la demarcación geográfica de estos.
 
 162. Municipio: Es la demarcación geográfica con todos sus barrios, que tiene nombre
-
-particular y está regida por un gobierno local compuesto de un Poder Legislativo y un Poder
-
-Ejecutivo. Significará cualquiera de los setenta y ocho (78) municipios de Puerto Rico.
+particular y está regida por un gobierno local compuesto de un Poder Legislativo y un
+Poder Ejecutivo. Significará cualquiera de los setenta y ocho (78) municipios de Puerto
+Rico.
 
 163. Municipios Non-Entitlement: Serán aquellos municipios con una cantidad menor de
-
-cincuenta mil (50,000) habitantes y que hayan sido designados como tal por el Departamento
-
-de Vivienda Federal y Desarrollo Urbano (HUD).
+cincuenta mil (50,000) habitantes y que hayan sido designados como tal por el
+Departamento de Vivienda Federal y Desarrollo Urbano (HUD).
 
 164. Necesidad Urgente e Inaplazable: Aquellas acciones esenciales o indispensables que
-
-es menester efectuar en forma apremiante para cumplir con las funciones del municipio. No
-
-incluyen aquellas acciones que resulten meramente convenientes o ventajosas, cuya solución
-
-pueda aplazarse hasta que se realice el trámite ordinario.
+es menester efectuar en forma apremiante para cumplir con las funciones del municipio.
+No incluyen aquellas acciones que resulten meramente convenientes o ventajosas, cuya
+solución pueda aplazarse hasta que se realice el trámite ordinario.
 
 165. Negocio Ambulante: Cualquier operación comercial continua o temporera de venta al
-
-detal de bienes y servicios, sin establecimiento fijo y permanente, en unidades móviles, a pie
-
-o a mano o desde lugares que no estén adheridos a sitio o inmueble alguno, o que estándolo no
-
-tenga conexión continua de energía eléctrica, agua o facilidades sanitarias.
+detal de bienes y servicios, sin establecimiento fijo y permanente, en unidades móviles,
+a pie o a mano o desde lugares que no estén adheridos a sitio o inmueble alguno, o que
+estándolo no tenga conexión continua de energía eléctrica, agua o facilidades sanitarias.
 
 166. Negocio Financiero: Industria o negocio consistente en servicios y transacciones de
-
-bancos comerciales, asociaciones de ahorro y préstamos, bancos mutualistas o de ahorros,
-
-compañías de financiamiento, compañías de seguro, compañías de inversión, casas de
-
-corretaje, agencias de cobro y cualquier otra actividad de naturaleza similar llevada a cabo por
-
-cualquier industria o negocio. El término “negocio financiero” no incluirá actividades
-
-relacionadas con la inversión por una persona de sus propios fondos, cuando dicha inversión
-
-no constituya la actividad principal del negocio.
+bancos comerciales, asociaciones de ahorro y préstamos, bancos mutualistas o de
+ahorros, compañías de financiamiento, compañías de seguro, compañías de inversión,
+casas de corretaje, agencias de cobro y cualquier otra actividad de naturaleza similar
+llevada a cabo por cualquier industria o negocio. El término “negocio financiero” no
+incluirá actividades relacionadas con la inversión por una persona de sus propios
+fondos, cuando dicha inversión no constituya la actividad principal del negocio.
 
 167. Notificaciones y Requerimientos de Pagos Ordinarios y Corrientes: Son aquellas
+notificaciones y requerimientos de pagos expedidos anualmente en la fecha
+determinada por el CRIM, dentro del año económico a que corresponda la tasación y
 
-notificaciones y requerimientos de pagos expedidos anualmente en la fecha determinada por
-
-el CRIM, dentro del año económico a que corresponda la tasación y contribución. Las referidas
-
-notificaciones constituyen el cargo original para dicho año económico.
-
+contribución. Las referidas notificaciones constituyen el cargo original para dicho año
+económico.
 168. Notificaciones y Requerimientos de Pagos Suplementarios: Son aquellas
-
-notificaciones y requerimientos de pagos expedidos en cualquier fecha posterior a la fecha
-
-originalmente determinada por el CRIM para un año económico específico. Además, son
-
-aquellas notificaciones y requerimientos de pago que se expiden por una parte de la tasación y
-
-contribución que por alguna razón se quedaron sin tributar en las notificaciones ordinarias.
-
+notificaciones y requerimientos de pagos expedidos en cualquier fecha posterior a la
+fecha originalmente determinada por el CRIM para un año económico específico.
+Además, son aquellas notificaciones y requerimientos de pago que se expiden por una
+parte de la tasación y contribución que por alguna razón se quedaron sin tributar en las
+notificaciones ordinarias.
 169. Número Catastral o Número de Catastro: Identificación y/o codificación en forma
-
 numérica de todas las propiedades tasadas atándolas a un mapa contributivo.
-
 170. Obligación: Todo bono o pagaré, pago convenido bajo un contrato o instrumento de
-
-servicio o de arrendamiento, deuda, cargo u obligación de similar naturaleza del municipio.
-
-Todo compromiso contraído legalmente válido que esté representado por orden de compra,
-
-contrato o documento similar, pendiente de pago, debidamente firmado y autorizado por los
-
-funcionarios competentes para gravar las asignaciones y que es o puede convertirse en deuda
-
-exigible.
-
+servicio o de arrendamiento, deuda, cargo u obligación de similar naturaleza del
+municipio. Todo compromiso contraído legalmente válido que esté representado por
+orden de compra, contrato o documento similar, pendiente de pago, debidamente
+firmado y autorizado por los funcionarios competentes para gravar las asignaciones y
+que es o puede convertirse en deuda exigible.
 171. Obligaciones Estatutarias: Serán aquellas deudas vencidas, líquidas y exigibles del
-
-municipio, incluyendo deudas con el Centro de Recaudación de Ingresos Municipales o deudas
-
-con cualquier entidad, gubernamental corporaciones públicas, entidades, con o sin fines de
-
-lucro, y personas, naturales o jurídicas. A estos fines, se incluyen las siguientes: intereses,
-
-amortizaciones y retiro de la deuda pública municipal; otros gastos y obligaciones que la Ley
-
-exija su prelación y cumplimiento; el pago de las sentencias finales de los tribunales de justicia;
-
-la cantidad que fuere necesaria para cubrir cualquier déficit del año fiscal anterior; los gastos
-
-a que esté legalmente obligado el municipio por contratos ya celebrados; gastos de utilidades
-
-y servicios públicos; los gastos u obligaciones cuya inclusión se exige en este Código.
-
+municipio, incluyendo deudas con el Centro de Recaudación de Ingresos Municipales
+o deudas con cualquier entidad, gubernamental corporaciones públicas, entidades, con
+o sin fines de lucro, y personas, naturales o jurídicas. A estos fines, se incluyen las
+siguientes: intereses, amortizaciones y retiro de la deuda pública municipal; otros
+gastos y obligaciones que la Ley exija su prelación y cumplimiento; el pago de las
+sentencias finales de los tribunales de justicia; la cantidad que fuere necesaria para
+cubrir cualquier déficit del año fiscal anterior; los gastos a que esté legalmente obligado
+el municipio por contratos ya celebrados; gastos de utilidades y servicios públicos; los
+gastos u obligaciones cuya inclusión se exige en este Código.
 172. Oferta: Propuesta que informa la intención de pagar una suma determinada.
-
 173. Oficial u Oficiales: Los comandantes, inspectores, capitanes, tenientes y los sargentos
-
 del Cuerpo de la Policía Municipal.
-
 174. Oficina de Gerencia Municipal: Oficina adscrita a la Oficina de Gerencia y
-
-Presupuesto con la facultad de asesorar a los gobiernos municipales en los asuntos relacionados
-
-a la administración municipal.
-
+Presupuesto con la facultad de asesorar a los gobiernos municipales en los asuntos
+relacionados a la administración municipal.
 175. Oficina de Ordenación Territorial: Oficina que tiene la función y responsabilidad de
-
 atender los asuntos de planeamiento del territorio del municipio o municipios a que
-
 corresponda.
-
 176. Oficina de Permisos: Agencia, dependencia o unidad administrativa de uno o varios
-
-municipios con la función y responsabilidad de considerar y resolver lo que corresponda en los
-
-asuntos de autorizaciones y permisos de uso, construcción o instalaciones de rótulos y anuncios
-
-del municipio o municipios a que corresponda.
-
+municipios con la función y responsabilidad de considerar y resolver lo que
+corresponda en los asuntos de autorizaciones y permisos de uso, construcción o
+instalaciones de rótulos y anuncios del municipio o municipios a que corresponda.
 177. Operador: Persona natural que sin ser el dueño de un negocio ambulante lo opera,
-
 administra o tiene el control del mismo.
 
 178. Ordenación Territorial: Organización o regulación de los usos, bienes inmuebles y
-
-estructuras de un territorio para ordenarlo en forma útil, eficiente y estética, con el propósito
-
-de promover el desarrollo social y económico, lograr el buen uso de los suelos y mejorar la
-
-calidad de vida de sus habitantes presentes y futuros.
+estructuras de un territorio para ordenarlo en forma útil, eficiente y estética, con el
+propósito de promover el desarrollo social y económico, lograr el buen uso de los suelos
+y mejorar la calidad de vida de sus habitantes presentes y futuros.
 
 179. Ordenanza: Legislación de la jurisdicción municipal debidamente aprobada, cuyo
-
 asunto es de carácter general o específico y tiene vigencia indefinida.
 
 180. Organización Fiscal: El conjunto de unidades del municipio que se relacionan o
-
 intervienen con el trámite, control y contabilidad de fondos y propiedad municipal.
 
 181. Pagarés en Anticipación de Bonos: Significa aquellos pagarés que evidencian
-
-obligaciones del municipio, el principal de las cuales será pagado del producto de la emisión
-
-de bonos.
+obligaciones del municipio, el principal de las cuales será pagado del producto de la
+emisión de bonos.
 
 182. Pagarés Municipales en Anticipación de Bonos: Pagarés en anticipación de bonos
-
 de un municipio emitidos bajo los términos de este Código.
 
 183. Pagarés o Instrumentos en Anticipación de Contribuciones e Ingresos: Significa
-
-aquellos pagarés o cualesquiera otros instrumentos que evidencian obligaciones incurridas por
-
-el municipio en anticipación del cobro de la contribución básica u otros ingresos operacionales
-
-a ser cobrados o recibidos después de la fecha de dichos pagarés o instrumentos y para el pago
-
-puntual de los cuales está comprometido todo o parte de dicha contribución y/o dichos ingresos
-
-operacionales del municipio.
+aquellos pagarés o cualesquiera otros instrumentos que evidencian obligaciones
+incurridas por el municipio en anticipación del cobro de la contribución básica u otros
+ingresos operacionales a ser cobrados o recibidos después de la fecha de dichos pagarés
+o instrumentos y para el pago puntual de los cuales está comprometido todo o parte de
+dicha contribución y/o dichos ingresos operacionales del municipio.
 
 184. Pagos en Exceso: Se entenderá que se ha efectuado un pago en exceso solo en los casos
-
-en que se han pagado contribuciones sobre una propiedad expresamente exenta o exonerada
-
-por disposición de ley o que el pago en exceso se realiza debido a un error y como resultado
-
-de ello el tipo de contribución pagada es mayor al que establece la ley; o cuando a la fecha de
-
-pago se efectúan pagos provisionales mayores a la deuda.
+en que se han pagado contribuciones sobre una propiedad expresamente exenta o
+exonerada por disposición de ley o que el pago en exceso se realiza debido a un error
+y como resultado de ello el tipo de contribución pagada es mayor al que establece la
+ley; o cuando a la fecha de pago se efectúan pagos provisionales mayores a la deuda.
 
 185. Patente: Contribución impuesta y cobrada por el municipio bajo las disposiciones de
-
-este Código, a toda persona dedicada con fines de lucro a la prestación de cualquier servicio,
-
-a la venta de cualquier bien a cualquier negocio financiero o negocio en los municipios del
-
-Gobierno de Puerto Rico.
+este Código, a toda persona dedicada con fines de lucro a la prestación de cualquier
+servicio, a la venta de cualquier bien a cualquier negocio financiero o negocio en los
+municipios del Gobierno de Puerto Rico.
 
 186. Patente Provisional: Autorización otorgada por el municipio a toda persona que
-
-comenzare cualquier industria o negocio sujeto al pago de patente, la cual estará exenta de
-
-pago de patente por el semestre correspondiente a aquél en que comience dicha actividad.
+comenzare cualquier industria o negocio sujeto al pago de patente, la cual estará exenta
+de pago de patente por el semestre correspondiente a aquél en que comience dicha
+actividad.
 
 187. Parcela: Significa la unidad catastral representada por la porción de terreno que
-
-constituye una completa unidad física y que se encuentra delimitada por una línea que, sin
-
-interrupción, regresa a su punto de origen y pertenece a uno o varios titulares proindiviso o
-
-poseedores.
+constituye una completa unidad física y que se encuentra delimitada por una línea que,
+sin interrupción, regresa a su punto de origen y pertenece a uno o varios titulares
+proindiviso o poseedores.
 
 188. Persona con Derecho al Reintegro: Para solicitar un reintegro, la persona (natural o
-
-jurídica) debe ser el dueño de la propiedad. En casos en que la propiedad ha cambiado de dueño
-
-y el reclamante del reintegro es un dueño anterior, el CRIM podrá solicitar evidencia adicional
-
-para tramitar la solicitud.
+jurídica) debe ser el dueño de la propiedad. En casos en que la propiedad ha cambiado
+de dueño y el reclamante del reintegro es un dueño anterior, el CRIM podrá solicitar
+evidencia adicional para tramitar la solicitud.
 
 189. Periodo Probatorio: El término de tiempo que un empleado, al ser nombrado en un
-
-puesto, estará en período de adiestramiento y prueba, y sujeto a evaluaciones en el desempeño
-
-de sus deberes y funciones.
+puesto, estará en período de adiestramiento y prueba, y sujeto a evaluaciones en el
+desempeño de sus deberes y funciones.
 
 190. Persona: Toda persona, natural o jurídica, pública o privada, y cualquier agrupación
-
 de ellas.
 
 191. Plan de Área: Plan de Ordenación para disponer el uso del suelo en áreas del municipio
-
 que requieran atención especial.
 
 192. Plan de Retribución: Significará los sistemas adoptados por el municipio, mediante
-
-los que se fija y administra la retribución para los servicios de carrera y de confianza de acuerdo
-
-con las disposiciones de este Código y la reglamentación aplicable.
+los que se fija y administra la retribución para los servicios de carrera y de confianza
+de acuerdo con las disposiciones de este Código y la reglamentación aplicable.
 
 193. Prevaricación: Proponer que la falta perpetrada por un funcionario público que
-
-consiste en faltar a los deberes y obligaciones inherentes a su cargo con la plena consciencia
-
-de ello, o en su defecto por ignorancia o negligencia que de ningún modo puede ser excusada.
+consiste en faltar a los deberes y obligaciones inherentes a su cargo con la plena
+consciencia de ello, o en su defecto por ignorancia o negligencia que de ningún modo
+puede ser excusada.
 
 194. Plan de Clasificación o de Valoración de Puestos: Sistema mediante el que se
-
-analizan, ordenan y valoran en forma sistemática los diferentes puestos que integran una
-
-organización incluyendo sin limitarse, los establecidos a base de factores, puntos, etcétera.
+analizan, ordenan y valoran en forma sistemática los diferentes puestos que integran
+una organización incluyendo sin limitarse, los establecidos a base de factores, puntos,
+etcétera.
 
 195. Plan de Ensanche: Plan de ordenación para disponer el uso del suelo urbanizable
-
 programado del municipio a convertirse en suelo urbano.
 
 196. Plan de Ordenación: Plan de un municipio para disponer el uso del suelo dentro de
-
-sus límites territoriales y promover el bienestar social y económico de la población e incluirá
-
-el plan territorial, el plan de ensanche y el plan de área.
+sus límites territoriales y promover el bienestar social y económico de la población e
+incluirá el plan territorial, el plan de ensanche y el plan de área.
 
 197. Plan de Usos del Terreno: Documento de política pública adoptado por la Junta de
-
 Planificación de Puerto Rico y que, dependiendo de su alcance geográfico y propósito,
-
-designará la distribución, localización, extensión e intensidad de los usos del suelo y otros
-
-elementos, tales como la infraestructura, para propósitos urbanos, rurales, agrícolas, de
-
-explotación minera, bosques, conservación y para la protección de los recursos naturales,
-
-recreación, transportación y comunicaciones, generación de energía y para actividades
-
-residenciales, comerciales, industriales, educativas, públicas e institucionales, entre otros.
+designará la distribución, localización, extensión e intensidad de los usos del suelo y
+otros elementos, tales como la infraestructura, para propósitos urbanos, rurales,
+agrícolas, de explotación minera, bosques, conservación y para la protección de los
+recursos naturales, recreación, transportación y comunicaciones, generación de energía
+y para actividades residenciales, comerciales, industriales, educativas, públicas e
+institucionales, entre otros.
 
 198. Plan Territorial: Plan de ordenación que abarca un municipio en toda su extensión
-
-territorial, que enuncia y dispone la política pública sobre su desarrollo y sobre el uso del suelo.
+territorial, que enuncia y dispone la política pública sobre su desarrollo y sobre el uso
+del suelo.
 
 199. Plano de Clasificación de Suelo: Plano o serie de planos que formen parte del plan
-
 territorial y que demarquen el suelo urbano, urbanizable y rústico.
 
 200. Plano de Ordenación: Plano que forme parte de un plan de ordenación y demarque
-
-gráficamente la aplicación geográfica del reglamento de ordenación y de las políticas públicas
-
-sobre el uso del suelo.
+gráficamente la aplicación geográfica del reglamento de ordenación y de las políticas
+públicas sobre el uso del suelo.
 
 201. Planta Manufacturera: Uno o más edificios y/o estructuras con el equipo y/o
-
-maquinaria apropiada instalada en dicho lugar, para ser utilizada conjuntamente en operaciones
-
-industriales de producción de artículos de comercio, productos o grupo de productos
-
-relacionados.
+maquinaria apropiada instalada en dicho lugar, para ser utilizada conjuntamente en
+operaciones industriales de producción de artículos de comercio, productos o grupo de
+productos relacionados.
 
 202. Plataforma Digital o Red Social de Alto Alcance Público: Se refiere a una
-
-plataforma digital, o a una página o perfil de red social de alto alcance o sitio web administrada
-
-de manera oficial y continua por un gobierno municipal o por un periódico de circulación
-
-general en Puerto Rico en su versión digital.
+plataforma digital, o a una página o perfil de red social de alto alcance o sitio web
+administrada de manera oficial y continua por un gobierno municipal o por un periódico
+de circulación general en Puerto Rico en su versión digital.
 
 203. Policía Auxiliar: miembro de la policía municipal que no ha sido certificado por el
-
-Comisionado del Negociado de la Policía de Puerto Rico como miembro del cuerpo de la
-
-policía municipal.
+Comisionado del Negociado de la Policía de Puerto Rico como miembro del cuerpo de
+la policía municipal.
 
 204. Principio de Mérito: Se refiere al concepto de que todos los empleados públicos serán
-
-seleccionados, ascendidos, retenidos y tratados en todo lo referente a su empleo sobre la base
-
-de la capacidad, sin discrimen por razones de raza, color, sexo, nacimiento, edad, origen o
-
-condición social, por sus ideas políticas o religiosas, condición de veterano, por impedimento
-
-físico o mental, orientación sexual, identidad de género, o por ser víctima de violencia
-
-doméstica, agresión sexual o acecho, ni por tener peinados protectores y texturas de cabello
-
-que regularmente se asocian con identidades de raza y origen nacional particulares.
+seleccionados, ascendidos, retenidos y tratados en todo lo referente a su empleo sobre
+la base de la capacidad, sin discrimen por razones de raza, color, sexo, nacimiento,
+edad, origen o condición social, por sus ideas políticas o religiosas, condición de
+veterano, por impedimento físico o mental, orientación sexual, identidad de género, o
+por ser víctima de violencia doméstica, agresión sexual o acecho, ni por tener peinados
+protectores y texturas de cabello que regularmente se asocian con identidades de raza
+y origen nacional particulares.
 
 205. Procesamiento: Cualquier método, sistema o tratamiento utilizado para alterar las
-
 características físicas o el contenido químico de los desperdicios sólidos, incluyendo la
-
 remanufactura de productos.
 
 206. Procedimiento de Apremio: Ejercicio con mandamiento de autoridad, de procesos
-
 administrativos conducentes al cobro de las contribuciones sobre la propiedad que se
-
 encuentren morosas.
 
 207. Proceso Urbanizador: Desarrollo que transforme un suelo no urbano con obras, tales
-
-como desarrollo de vías, provisión de acueductos y alcantarillado sanitario, suministro de
-
-energía eléctrica, movimiento de tierra, y desarrollo de estructuras agrupadas que le den
-
-características de suelo urbano.
+como desarrollo de vías, provisión de acueductos y alcantarillado sanitario, suministro
+de energía eléctrica, movimiento de tierra, y desarrollo de estructuras agrupadas que le
+den características de suelo urbano.
 
 208. Producto Terminado: Aquel artículo para el comercio que se obtenga uniendo dos o
-
-más materias primas o sometiendo una o más de estas a procesos industriales, siempre que en
-
-uno u otro caso se usen métodos predeterminados, y se aplique mano de obra en forma directa
-
-o indirecta.
+más materias primas o sometiendo una o más de estas a procesos industriales, siempre
+que en uno u otro caso se usen métodos predeterminados, y se aplique mano de obra en
+forma directa o indirecta.
 
 209. Profesional Autorizado: para los efectos del Libro IV de este Código se refiere a los
-
 agrimensores, agrónomos, arquitectos, ingenieros, geólogos y planificadores, todos
-
-licenciados, así como cualquier profesional licenciado en áreas relacionadas a la construcción
-
-que obtengan la autorización del Director Ejecutivo de la Oficina de Gerencia de Permisos
-
-(OGPe).
+licenciados, así como cualquier profesional licenciado en áreas relacionadas a la
+construcción que obtengan la autorización del Director Ejecutivo de la Oficina de
+Gerencia de Permisos (OGPe).
 
 210. Programa de Capacitación y Educación Continuada Compulsoria: Cursos
-
-diseñados por la Oficina de Administración y Transformación de los Recursos Humanos o por
-
-la Oficina de Recursos Humanos del municipio, que sean requeridos para los puestos de
-
-directores de unidades administrativas o cualquier otro empleado municipal, y que se
-
-consideren imprescindibles para el adecuado desempeño de sus funciones.
+diseñados por la Oficina de Administración y Transformación de los Recursos
+Humanos o por la Oficina de Recursos Humanos del municipio, que sean requeridos
+para los puestos de directores de unidades administrativas o cualquier otro empleado
+municipal, y que se consideren imprescindibles para el adecuado desempeño de sus
+funciones.
 
 211. Programa de Ensanche: Programa en el plan territorial que cuantifique y cualifique
-
-las necesidades de desarrollo urbano en un terreno a urbanizarse y que sirva de fundamento a
-
-un plan de ensanche.
+las necesidades de desarrollo urbano en un terreno a urbanizarse y que sirva de
+fundamento a un plan de ensanche.
 
 212. Propiedad: Cualquier bien material o derecho sujeto a dominio. En el caso de
+inmueble, incluye tierras, solares, casas y otras construcciones y mejoras adheridas al
+suelo, así como todo lo que esté unido a un inmueble, de una manera fija, de suerte que
+no pueda separarse de él sin quebrantamiento de la materia o deterioro del objeto. En
+el caso de muebles incluye aquellos bienes que son susceptibles de apropiación y que
 
-inmueble, incluye tierras, solares, casas y otras construcciones y mejoras adheridas al suelo,
-
-así como todo lo que esté unido a un inmueble, de una manera fija, de suerte que no pueda
-
-separarse de él sin quebrantamiento de la materia o deterioro del objeto. En el caso de muebles
-
-incluye aquellos bienes que son susceptibles de apropiación y que pueden transportarse de un
-
-sitio a otro sin menoscabo del inmueble a que estuvieron unidos. Esto incluye, sin limitarse a,
-
-créditos o dinero pagadero al contribuyente, salarios y depósitos bancarios pagaderos o
-
-pertenecientes al contribuyente. También, se considera propiedad cualquier derecho real que
-
-puede ser vendido, cedido, arrendado o transmitido por cualquier medio cónsono con leyes y
-
-reglamentos del Gobierno de Puerto Rico.
-
+pueden transportarse de un sitio a otro sin menoscabo del inmueble a que estuvieron
+unidos. Esto incluye, sin limitarse a, créditos o dinero pagadero al contribuyente,
+salarios y depósitos bancarios pagaderos o pertenecientes al contribuyente. También,
+se considera propiedad cualquier derecho real que puede ser vendido, cedido, arrendado
+o transmitido por cualquier medio cónsono con leyes y reglamentos del Gobierno de
+Puerto Rico.
 213. Propiedad Municipal: Cualquier bien mueble o inmueble perteneciente al, o de valor
-
-para el municipio adquirido mediante compra, donación, permuta, traspaso, cesión o por
-
-cualquier otro medio legal.
-
+para el municipio adquirido mediante compra, donación, permuta, traspaso, cesión o
+por cualquier otro medio legal.
 214. Propiedad Patrimonial Comunitaria: Instalación propiedad del Departamento de
-
 Recreación y Deportes, tales como: parques, canchas, centros o áreas y terrenos cuya
-
-naturaleza o destino sea para uso recreativo o deportivo; que ubiquen en las comunidades y
-
-que por su tamaño y uso cotidiano sirven mayormente a los vecinos de las comunidades
-
-aledañas. Esta definición excluye los estadios, complejos deportivos o cualquier instalación
-
-que por su naturaleza o tamaño se utilizan mayormente para actividades regionales o
-
-nacionales.
-
+naturaleza o destino sea para uso recreativo o deportivo; que ubiquen en las
+comunidades y que por su tamaño y uso cotidiano sirven mayormente a los vecinos de
+las comunidades aledañas. Esta definición excluye los estadios, complejos deportivos
+o cualquier instalación que por su naturaleza o tamaño se utilizan mayormente para
+actividades regionales o nacionales.
 215. Propietario: Cualquier persona, natural o jurídica, que sea dueño de un interés legal o
-
-un uso productivo sobre propiedad inmueble. Para propósitos de votación deberá ser miembro
-
-de la Asociación, Junta o Consejo de Residentes y cada propietario se referirá a cada persona
-
-que aparezca en la escritura de la propiedad o la persona en quien él delegue. Será sinónimo
-
-de titular.
-
+un uso productivo sobre propiedad inmueble. Para propósitos de votación deberá ser
+miembro de la Asociación, Junta o Consejo de Residentes y cada propietario se referirá
+a cada persona que aparezca en la escritura de la propiedad o la persona en quien él
+delegue. Será sinónimo de titular.
 216. Proyecto de Desarrollo: Cambio o modificación física que haga el hombre a un solar,
-
-predio, parcela de terreno o estructura, mejoradas o sin mejorar, incluyendo sin que se entienda
-
-como una limitación, la segregación de solares, la construcción, ampliación o alteración de
-
-estructuras, el incremento en la intensidad de los usos del suelo o de las estructuras y las obras
-
-de utilización o alteración del terreno, tales como: agricultura, minería, dragado, relleno,
-
-deforestación, nivelación, pavimentación, excavación y perforaciones.
-
+predio, parcela de terreno o estructura, mejoradas o sin mejorar, incluyendo sin que se
+entienda como una limitación, la segregación de solares, la construcción, ampliación o
+alteración de estructuras, el incremento en la intensidad de los usos del suelo o de las
+estructuras y las obras de utilización o alteración del terreno, tales como: agricultura,
+minería, dragado, relleno, deforestación, nivelación, pavimentación, excavación y
+perforaciones.
 217. Proyectos Generadores de Rentas: Significa cualquier obra, estructura o proyecto,
-
-incluyendo equipo, que el municipio esté legalmente autorizado a adquirir, desarrollar o
-
-construir y que constituirá una fuente de ingresos para el municipio.
-
+incluyendo equipo, que el municipio esté legalmente autorizado a adquirir, desarrollar
+o construir y que constituirá una fuente de ingresos para el municipio.
 218. Proyectos o Programas Bona fides: Programa creado mediante orden administrativa
-
-o propuesta formal del Alcalde o de su representante autorizado para atender necesidades o
-
-proveer servicio no recurrente, en el que se indican los objetivos, la fecha de inicio y
-
-culminación, los recursos humanos y fiscales que se originan y los indicadores o medidas que
-
-permitirán comprobar logros de los objetivos.
-
+o propuesta formal del Alcalde o de su representante autorizado para atender
+necesidades o proveer servicio no recurrente, en el que se indican los objetivos, la fecha
+de inicio y culminación, los recursos humanos y fiscales que se originan y los
+indicadores o medidas que permitirán comprobar logros de los objetivos.
 219. Puesto: Un conjunto de deberes y responsabilidades asignadas o delegadas por la
-
 autoridad nominadora, que requieren el empleo de una persona.
-
 220. Puestos o Cargos Sensitivos: Aquellos que reúnen una o más de los siguientes
+requisitos: participación en la fabricación, custodia, manejo, distribución y acceso a
+sustancias controladas; manejo y acceso a equipos y materiales peligrosos, tóxicos,
+explosivos o inflamables o a cablería eléctrica de alto voltaje o equipo y materiales de
+naturaleza similar; transportación escolar y transporte aéreo, marítimo o terrestre de
+pasajeros, carga o maquinaria pesada y mecánica de tales vehículos de transporte o
 
-requisitos: participación en la fabricación, custodia, manejo, distribución y acceso a sustancias
-
-controladas; manejo y acceso a equipos y materiales peligrosos, tóxicos, explosivos o
-
-inflamables o a cablería eléctrica de alto voltaje o equipo y materiales de naturaleza similar;
-
-transportación escolar y transporte aéreo, marítimo o terrestre de pasajeros, carga o maquinaria
-
-pesada y mecánica de tales vehículos de transporte o carga; portación, acceso o incautación de
-
-armas de fuego; investigación o procesamiento de la actividad criminal y la delincuencia
-
-juvenil, el crimen organizado, las situaciones de corrupción gubernamental y toda situación de
-
-amenaza a la seguridad municipal; participación directa en la prestación de servicios médicos
-
-y de primeros auxilios, rescate o ambulancia; custodia y prestación directa de servicios de
-
-supervisión y rehabilitación para adictos, menores, víctimas de maltrato, personas con
-
-impedimentos, imputados, convictos o confinados; manejo directo de información altamente
-
-confidencial referente a asuntos de seguridad pública; relación directa con las salas de juegos
-
-de azar o casinos; trabajar en la Oficina del Alcalde; ser el funcionario designado por el Alcalde
-
-para ordenar la administración de pruebas o ser funcionario enlace; o cualesquiera otras
-
-posiciones de alto riesgo a la salud, seguridad pública u orden social, en las que una mínima
-
-disfunción de las facultades físicas o mentales del funcionario o empleado podría ocasionar un
-
-incidente o accidente que ponga en peligro la vida o seguridad de otros empleados, de la
-
-ciudadanía o la suya propia ; todos los conductores de vehículos pesados o livianos cuyos
-
-sueldos son sufragados con fondos federales, estatales y/o municipales.
-
+carga; portación, acceso o incautación de armas de fuego; investigación o
+procesamiento de la actividad criminal y la delincuencia juvenil, el crimen organizado,
+las situaciones de corrupción gubernamental y toda situación de amenaza a la seguridad
+municipal; participación directa en la prestación de servicios médicos y de primeros
+auxilios, rescate o ambulancia; custodia y prestación directa de servicios de supervisión
+y rehabilitación para adictos, menores, víctimas de maltrato, personas con
+impedimentos, imputados, convictos o confinados; manejo directo de información
+altamente confidencial referente a asuntos de seguridad pública; relación directa con
+las salas de juegos de azar o casinos; trabajar en la Oficina del Alcalde; ser el
+funcionario designado por el Alcalde para ordenar la administración de pruebas o ser
+funcionario enlace; o cualesquiera otras posiciones de alto riesgo a la salud, seguridad
+pública u orden social, en las que una mínima disfunción de las facultades físicas o
+mentales del funcionario o empleado podría ocasionar un incidente o accidente que
+ponga en peligro la vida o seguridad de otros empleados, de la ciudadanía o la suya
+propia ; todos los conductores de vehículos pesados o livianos cuyos sueldos son
+sufragados con fondos federales, estatales y/o municipales.
 221. Recaudador Oficial: Empleado municipal nombrado por el Alcalde para estar bajo la
-
-dirección del Director de Finanzas, al cual se le pueden delegar las funciones de cobro y
-
-depósito de fondos públicos municipales, incluyendo la recaudación o cobro de la patente
-
-municipal que en virtud de este Código imponga la Legislatura Municipal. El Recaudador
-
-Oficial desempeñará sus funciones y responsabilidades, bajo la supervisión directa del Director
-
-de Finanzas y efectuará sus funciones de conformidad a la reglamentación aplicable.
-
+dirección del Director de Finanzas, al cual se le pueden delegar las funciones de cobro
+y depósito de fondos públicos municipales, incluyendo la recaudación o cobro de la
+patente municipal que en virtud de este Código imponga la Legislatura Municipal. El
+Recaudador Oficial desempeñará sus funciones y responsabilidades, bajo la
+supervisión directa del Director de Finanzas y efectuará sus funciones de conformidad
+a la reglamentación aplicable.
 222. Reciclaje: Proceso mediante el cual los desperdicios sólidos son recogidos, separados,
-
 procesados y reutilizados en forma de materia prima o productos.
-
 223. Reclasificación: La acción de clasificar o valorar un puesto que había sido clasificado
-
-o valorado previamente. La reclasificación puede ser a un nivel superior, igual o inferior.
-
+o valorado previamente. La reclasificación puede ser a un nivel superior, igual o
+inferior.
 224. Reconstrucción: Significa producción fidedigna de una edificación o parte de ella que
-
 ha dejado de existir o está en estado de ruina irreparable.
-
 225. Recuperación: Proceso mediante el cual se rescata el material de los desperdicios
-
 sólidos.
-
 226. Reestructuración u Obras de Reestructuración: Se refiere a las obras que modifican
-
-tanto el espacio interior, fachadas o volumetría de edificios tradicionales que han sido alterados
-
-o de estructuras contemporáneas que no armonizan con su entorno, incluyendo la sustitución
-
-parcial o total de los elementos estructurales con el objetivo de adecuarlos al entorno
-
-tradicional edificado o para devolverles sus características tradicionales.
-
+tanto el espacio interior, fachadas o volumetría de edificios tradicionales que han sido
+alterados o de estructuras contemporáneas que no armonizan con su entorno,
+incluyendo la sustitución parcial o total de los elementos estructurales con el objetivo
+de adecuarlos al entorno tradicional edificado o para devolverles sus características
+tradicionales.
 227. Refinanciamiento: Significa el pago de cualesquiera obligaciones, en o antes de su
-
 fecha de vencimiento, con el producto de nuevas obligaciones.
-
 228. Registro de Elegibles: Lista de nombres de personas que han cualificado para ser
-
-considerados para nombramiento en una clase determinada, colocados en orden descendente
-
-de calificación.
+considerados para nombramiento en una clase determinada, colocados en orden
+descendente de calificación.
 
 229. Reglamento: Cualquier norma o conjunto de normas de aplicación general o específica
-
 que ejecute o interprete la política pública o la ley, o que regule los requisitos de los
-
-procedimientos, sistemas o prácticas administrativas del municipio o de una agencia pública.
+procedimientos, sistemas o prácticas administrativas del municipio o de una agencia
+pública.
 
 230. Reglamento de Ordenación: Disposiciones que indiquen las normas sobre el uso de
-
-suelo aplicables a un plan de ordenación, e incluirán normas sobre el uso e intensidad, y sobre
-
-las características de las estructuras y el espacio público, normas sobre las lotificaciones y
-
-sobre otras determinaciones de ordenación territorial relacionadas con procesos, mecanismos,
-
-aprovechamientos y otros factores relacionados.
+suelo aplicables a un plan de ordenación, e incluirán normas sobre el uso e intensidad,
+y sobre las características de las estructuras y el espacio público, normas sobre las
+lotificaciones y sobre otras determinaciones de ordenación territorial relacionadas con
+procesos, mecanismos, aprovechamientos y otros factores relacionados.
 
 231. Reingreso: Significará la reintegración o el retorno al servicio, mediante certificación,
-
 de cualquier empleado regular de carrera, después de haberse separado del mismo por
-
 cualesquiera de las siguientes causas:
-
 a. incapacidad que ha cesado
-
 b. cesantía por eliminación de puestos
-
 c. renuncia de un puesto de carrera que se ocupaba con estatus regular
-
-d. separación de un puesto de confianza sin haber ejercido el derecho a reinstalación
+d. separación de un puesto de confianza sin haber ejercido el derecho a
+reinstalación
 
 232. Reintegro: Significa aquella cantidad de dinero pagada por concepto de contribuciones
-
 en exceso por lo que el contribuyente tendría derecho a reembolso.
 
 233. Rentas internas netas: El total de las rentas del fondo general resultante luego de
-
-deducir los ingresos provenientes de fuentes externas, los ingresos no recurrentes y los ingresos
-
-con que se nutren las cuentas y fondos especiales.
+deducir los ingresos provenientes de fuentes externas, los ingresos no recurrentes y los
+ingresos con que se nutren las cuentas y fondos especiales.
 
 234. Reserva: Determinación o actuación de un organismo gubernamental competente
-
 mediante la cual se separan terrenos privados para uso público.
 
 235. Restauración u Obras de Restauración: Significa las necesarias para dotar a un
-
-edificio de su imagen y condiciones originales, llevándose a cabo a base de documentación o
-
-conocimientos comprobados.
+edificio de su imagen y condiciones originales, llevándose a cabo a base de
+documentación o conocimientos comprobados.
 
 236. Resolución: Legislación de la jurisdicción municipal que habrá de perder su vigencia
-
-al cumplirse su finalidad y cualquier medida, disposición u orden para regir el funcionamiento
-
-interno de la Legislatura Municipal.
+al cumplirse su finalidad y cualquier medida, disposición u orden para regir el
+funcionamiento interno de la Legislatura Municipal.
 
 237. Reutilización: Se refiere al uso, en más de una ocasión, de artículos para el propósito
-
 para el cual originalmente fueron creados o para cualquier otro uso que no requiera el
-
 procesamiento de dichos artículos.
 
 238. Revisión al Plan de Ordenación: La recopilación de nuevos datos, inventarios y
-
 necesidades; la enunciación de nuevas políticas; o la promulgación de reglamentos que
-
 sustituyan, amplíen o limiten significativamente un plan de ordenación vigente.
 
 239. Ruta: Lugares o vías públicas por los que puede transitar o circular un negocio
-
-ambulante pudiendo detenerse únicamente para realizar una venta cuando así se le solicite.
+ambulante pudiendo detenerse únicamente para realizar una venta cuando así se le
+solicite.
 
 240. Secretario: Significa, según sea el caso, la persona o personas que ocupen las
-
-posiciones de Secretario del municipio, Secretario de la Legislatura o Secretario de la Junta de
-
-Subastas.
+posiciones de Secretario del municipio, Secretario de la Legislatura o Secretario de la
+Junta de Subastas.
 
 241. Servicio de la Deuda: significa el pago periódico del principal de y los intereses sobre
-
-una obligación conforme los términos establecidos en el título constitutivo de la obligación.
+una obligación conforme los términos establecidos en el título constitutivo de la
+obligación.
 
 242. Separación en la Fuente: Clasificación sistemática de los desperdicios sólidos en el
-
 lugar donde se originan tales desperdicios.
 
 243. Servicio Activo: Cualquier período de servicio en que un empleado esté presente
-
-desempeñando las funciones de un puesto o vinculado al servicio mediante la concesión de
-
-cualquier tipo de licencia con sueldo.
+desempeñando las funciones de un puesto o vinculado al servicio mediante la concesión
+de cualquier tipo de licencia con sueldo.
 
 244. Servicio de Disposición de Desperdicios Sólidos: La disposición de desperdicios
-
 sólidos, por cualquier entidad pública o privada, incluyendo cualquier otro municipio,
-
-mediante la operación de plantas o instalaciones para la disposición de tales desperdicios.
+mediante la operación de plantas o instalaciones para la disposición de tales
+desperdicios.
 
 245. Servicios: Operaciones llevadas a cabo por toda industria o negocio de prestación de
-
-servicios al usuario o consumidor, inclusive, pero no limitados a, los servicios profesionales,
-
-siempre que no estén comprendidos por otros términos de este Código.
+servicios al usuario o consumidor, inclusive, pero no limitados a, los servicios
+profesionales, siempre que no estén comprendidos por otros términos de este Código.
 
 246. Servidumbre de Paso: Toda área, debajo o sobre las calles, encintados, aceras,
-
 cunetones, puentes, paseos, franjas de estacionamientos o entradas presentes y futura
-
-propiedad o a ser propiedad del municipio y adquirida, establecida, especializada o destinada
-
-para propósitos de servicios de utilidades o instalaciones de telecomunicaciones.
+propiedad o a ser propiedad del municipio y adquirida, establecida, especializada o
+destinada para propósitos de servicios de utilidades o instalaciones de
+telecomunicaciones.
 
 247. Servidumbre Municipal: El derecho que se le reconoce a los municipios para imponer
-
-el pago de una licencia o permiso a entidades privadas por el uso de servidumbres de paso
-
-aéreas, terreras o soterradas dentro de la jurisdicción municipal y ubicadas en vías públicas
-
-municipales.
+el pago de una licencia o permiso a entidades privadas por el uso de servidumbres de
+paso aéreas, terreras o soterradas dentro de la jurisdicción municipal y ubicadas en vías
+públicas municipales.
 
 248. Siembras de un solo Cultivo: Significará aquella área específica donde solo hay un
-
 tipo de producto sembrado y cultivado.
 
 249. Sistema de Lotería Adicional: Sistema de juego creado por la Ley Núm. 10 de 24 de
-
-mayo de 1989, según enmendada, conocida como “Ley para Autorizar el Sistema de Lotería
-
-Adicional”.
+mayo de 1989, según enmendada, conocida como “Ley para Autorizar el Sistema de
+Lotería Adicional”.
 
 250. Sociedad: Incluye sociedades civiles, agrícolas, mercantiles, industriales,
-
-profesionales o de cualquier otra índole, regulares colectivas o en comandita, conste o no su
-
-constitución en escritura pública o documento privado e incluirá además a dos (2) o más
-
-personas que se dediquen, bajo nombre común o no, a una empresa con fines de lucro.
+profesionales o de cualquier otra índole, regulares colectivas o en comandita, conste o
+no su constitución en escritura pública o documento privado e incluirá además a dos
+(2) o más personas que se dediquen, bajo nombre común o no, a una empresa con fines
+de lucro.
 
 251. Solar o Finca: Predio de terreno inscrito o inscribible en el Registro de la Propiedad
-
-de Puerto Rico como una finca independiente o cuya lotificación haya sido aprobada, de
-
-conformidad con las leyes y reglamentos aplicables.
+de Puerto Rico como una finca independiente o cuya lotificación haya sido aprobada,
+de conformidad con las leyes y reglamentos aplicables.
 
 252. Solicitud: Aquel requerimiento formal que sea realizado al municipio en el que ubica
-
-el control de acceso o en el que recae la jurisdicción, con el fin de obtener un permiso y
-
-autorización para realizar una modificación. Será sinónimo de petición.
+el control de acceso o en el que recae la jurisdicción, con el fin de obtener un permiso
+y autorización para realizar una modificación. Será sinónimo de petición.
 
 253. Suburbio: Área especializada de la ciudad desarrollada a una baja densidad y donde
-
 exista una segregación y separación de usos.
 
 254. Suelo: Superficie de la tierra, incluye tanto el terreno, como los cuerpos de agua, el
-
 espacio sobre éstos y el área bajo ellos.
 
 255. Suelo Rústico: Clasificación del terreno en el plan territorial y estará constituido por
-
-los terrenos que el plan territorial considere que deben ser expresamente protegidos del proceso
-
-urbanizador por razón, entre otros, de su valor agrícola y pecuario, actual o potencial; de su
-
-valor natural; de su valor recreativo, actual o potencial; de los riesgos a la seguridad o salud
-
-pública; o por no ser necesarios para atender las expectativas de crecimiento urbano en el futuro
-
-previsible de ocho (8) años. Esta clasificación del suelo incluirá las categorías de suelo rústico
-
-común y suelo rústico especialmente protegido.
+los terrenos que el plan territorial considere que deben ser expresamente protegidos del
+proceso urbanizador por razón, entre otros, de su valor agrícola y pecuario, actual o
+potencial; de su valor natural; de su valor recreativo, actual o potencial; de los riesgos
+a la seguridad o salud pública; o por no ser necesarios para atender las expectativas de
+crecimiento urbano en el futuro previsible de ocho (8) años. Esta clasificación del suelo
+incluirá las categorías de suelo rústico común y suelo rústico especialmente protegido.
 
 256. Suelo Urbanizable: Clasificación del terreno en el plan territorial y estará constituido
-
-por los terrenos a los que el plan territorial declare aptos para ser urbanizados a base de la
-
-necesidad de terrenos para acomodar el crecimiento del municipio en un período de ocho (8)
-
-años y cumplir con las metas y objetivos de la ordenación territorial. Esta clasificación del
-
-suelo incluye las categorías de suelo urbanizable programado y no programado.
+por los terrenos a los que el plan territorial declare aptos para ser urbanizados a base de
+la necesidad de terrenos para acomodar el crecimiento del municipio en un período de
+ocho (8) años y cumplir con las metas y objetivos de la ordenación territorial. Esta
+clasificación del suelo incluye las categorías de suelo urbanizable programado y no
+programado.
 
 257. Suelo Urbano: Clasificación del terreno en el plan territorial y estará constituido por
-
 los terrenos que cuenten con acceso vial, abastecimiento de agua, suministro de energía
-
 eléctrica y con otra infraestructura necesaria al desenvolvimiento de las actividades
-
 administrativas, económicas y sociales que en estos suelos se realizan, y que estén
-
 comprendidos en áreas consolidadas por la edificación.
 
 258. Terreno en Uso Agrícola Intensivo: Significará aquellos que se cultiven utilizando
-
 las recomendaciones técnicas promulgadas para cada cultivo.
 
-259. Unidad de Vivienda: Significa aquella vivienda de nueva construcción o propiedad de
+259. Transportación Colectiva: Significará aquellos servicios de transportación colectiva
+terrestre que actualmente ofrece, o que en el futuro puedan ser incorporados, por la
+Autoridad de Transporte Integrado, conforme a la Ley Núm. 123 de 3 de agosto de
+2014, según enmendada, conocida como la “Ley de la Autoridad de Transporte
+Integrado de Puerto Rico”, cualquier entidad sucesora de esta o cualquier otra entidad
+del Gobierno de Puerto Rico dedicada a tales fines.
 
-nueva construcción, apta para la convivencia familiar, que provea facilidades de vivienda con
+260. Transportación Vial: Significará aquellos servicios de transportación por tren que
+actualmente ofrece, o que en el futuro puedan ser incorporados, por la Autoridad de
+Transporte Integrado, conforme a la Ley Núm. 123 de 3 de agosto de 2014, según
+enmendada, conocida como la “Ley de la Autoridad de Transporte Integrado de Puerto
+Rico”, cualquier entidad sucesora de esta o cualquier otra entidad del Gobierno de
+Puerto Rico dedicada a tales fines.
 
-instalaciones independientes y completas para vivir, dormir, comer, cocinar y el saneamiento
+261. Unidad de Vivienda: Significa aquella vivienda de nueva construcción o propiedad de
+nueva construcción, apta para la convivencia familiar, que provea facilidades de
+vivienda con instalaciones independientes y completas para vivir, dormir, comer,
+cocinar y el saneamiento para una o más personas o una familia, que reúna los requisitos
+de construcción aplicables, y que cuente con los endosos, aprobaciones y permisos
+exigidos por ley o reglamentos aplicables.
 
-para una o más personas o una familia, que reúna los requisitos de construcción aplicables, y
-
-que cuente con los endosos, aprobaciones y permisos exigidos por ley o reglamentos
-
-aplicables.
-
-260. Urbanización: Segregación, división o subdivisión de un predio de terreno que, por
-
+262. Urbanización: Segregación, división o subdivisión de un predio de terreno que, por
 las obras a realizarse para la formación de solares, no esté comprendida en el término
+“lotificación simple”, según se define en este Código, e incluirá, además, el desarrollo
+de cualquier predio de terreno para la construcción de cualquier edificio o edificios de
+once (11) o más viviendas; el desarrollo de instalaciones de usos comerciales,
+industriales, institucionales o recreativos que excedan dos mil (2,000) metros
 
-“lotificación simple”, según se define en este Código, e incluirá, además, el desarrollo de
-
-cualquier predio de terreno para la construcción de cualquier edificio o edificios de once (11)
-
-o más viviendas; el desarrollo de instalaciones de usos comerciales, industriales, institucionales
-
-o recreativos que excedan dos mil (2,000) metros cuadrados de construcción; o el desarrollo
-
-de instalaciones en terrenos que excedan cuatro mil (4,000) metros cuadrados. Toda
-
-segregación, división o subdivisión de un predio de terreno que, por las obras a realizarse para
-
-la formación de solares, no esté comprendida en el término urbanización vía excepción, e
-
-incluirá, además, el desarrollo de cualquier predio de terreno para la construcción de cualquier
-
-edificio o edificios de tres (3) o más viviendas; el desarrollo de instalaciones de usos
-
-comerciales, industriales, institucionales o recreativos que excedan dos mil (2,000) metros
-
-cuadrados de construcción o el desarrollo de instalaciones en terrenos que excedan cuatro mil
-
-(4,000) metros cuadrados.
-
-261. Urbanizador: Significa toda persona, natural o jurídica, con la debida licencia de
-
-urbanizador, emitida por el Departamento de Asuntos del Consumidor, que se dedique al
-
-negocio de la construcción en calidad de empresario o principal responsable de la promoción,
-
-diseño, venta, construcción de obras de urbanización y proyectos de vivienda, bien del tipo
-
-individual o multipisos. Para propósitos de esta definición, el término urbanizador incluirá,
-
-además, aquellas instituciones financieras o cualquier persona natural o jurídica que, en virtud
-
-de un proceso judicial, extrajudicial o por acuerdo de dación en pago o transacción similar, se
-
-convierta en el sucesor en interés de un urbanizador.
-
-262. Uso del Suelo: Finalidad o utilidad a que se destine o dedique un terreno y en relación
-
-con planes de ordenación este término abarcará tanto el uso del suelo, como también las
-
-características de las estructuras y del espacio entre éstas, sea público o privado.
-
-263. Uso Dotacional: Instalación física para proveer a una comunidad de los servicios
-
-básicos para su desenvolvimiento y bienestar general. Estas instalaciones podrán comprender,
-
-entre otras, establecimientos, planteles o instalaciones educativas, culturales, recreativas,
-
-deportivas, de salud, seguridad, transporte, mantenimiento de los asentamientos, recogido de
-
-desperdicios sólidos y limpieza de vías públicas, así como de servicios de infraestructura, tales
-
-como agua, alcantarillado, red viaria, teléfono o electricidad. De estos usos dotacionales se
-
-distinguen los que atienden las necesidades del municipio en general y que se identifican como
-
-dotaciones generales.
-
-264. Valor en el Mercado: Precio que estaría dispuesta a pagar por una propiedad una
-
-persona, natural o jurídica, deseosa de comprar a otra deseosa de vender actuando ambas con
-
-entera libertad y con pleno conocimiento de todos los factores objeto de valoración si esta fuere
-
-puesta a la venta en un mercado libre. El valor en el mercado de una propiedad incluye, entre
-
-otros, los arbitrios pagados o gravados, fletes, acarreos y seguros.
-
-265. Valor en Libros: Costo de adquisición o producción de la propiedad ajustado por
-
-depreciación, obsolescencia u otros factores, según se refleja en los libros de contabilidad de
-
-acuerdo a los principios de contabilidad generalmente aceptados.
-
-266. Valor Tasado: El valor que el contribuyente o el CRIM ha asignado a la propiedad
-
+cuadrados de construcción; o el desarrollo de instalaciones en terrenos que excedan
+cuatro mil (4,000) metros cuadrados. Toda segregación, división o subdivisión de un
+predio de terreno que, por las obras a realizarse para la formación de solares, no esté
+comprendida en el término urbanización vía excepción, e incluirá, además, el desarrollo
+de cualquier predio de terreno para la construcción de cualquier edificio o edificios de
+tres (3) o más viviendas; el desarrollo de instalaciones de usos comerciales,
+industriales, institucionales o recreativos que excedan dos mil (2,000) metros
+cuadrados de construcción o el desarrollo de instalaciones en terrenos que excedan
+cuatro mil (4,000) metros cuadrados.
+263. Urbanizador: Significa toda persona, natural o jurídica, con la debida licencia de
+urbanizador, emitida por el Departamento de Asuntos del Consumidor, que se dedique
+al negocio de la construcción en calidad de empresario o principal responsable de la
+promoción, diseño, venta, construcción de obras de urbanización y proyectos de
+vivienda, bien del tipo individual o multipisos. Para propósitos de esta definición, el
+término urbanizador incluirá, además, aquellas instituciones financieras o cualquier
+persona natural o jurídica que, en virtud de un proceso judicial, extrajudicial o por
+acuerdo de dación en pago o transacción similar, se convierta en el sucesor en interés
+de un urbanizador.
+264. Uso del Suelo: Finalidad o utilidad a que se destine o dedique un terreno y en relación
+con planes de ordenación este término abarcará tanto el uso del suelo, como también
+las características de las estructuras y del espacio entre éstas, sea público o privado.
+265. Uso Dotacional: Instalación física para proveer a una comunidad de los servicios
+básicos para su desenvolvimiento y bienestar general. Estas instalaciones podrán
+comprender, entre otras, establecimientos, planteles o instalaciones educativas,
+culturales, recreativas, deportivas, de salud, seguridad, transporte, mantenimiento de
+los asentamientos, recogido de desperdicios sólidos y limpieza de vías públicas, así
+como de servicios de infraestructura, tales como agua, alcantarillado, red viaria,
+teléfono o electricidad. De estos usos dotacionales se distinguen los que atienden las
+necesidades del municipio en general y que se identifican como dotaciones generales.
+266. Valor en el Mercado: Precio que estaría dispuesta a pagar por una propiedad una
+persona, natural o jurídica, deseosa de comprar a otra deseosa de vender actuando
+ambas con entera libertad y con pleno conocimiento de todos los factores objeto de
+valoración si esta fuere puesta a la venta en un mercado libre. El valor en el mercado
+de una propiedad incluye, entre otros, los arbitrios pagados o gravados, fletes, acarreos
+y seguros.
+267. Valor en Libros: Costo de adquisición o producción de la propiedad ajustado por
+depreciación, obsolescencia u otros factores, según se refleja en los libros de
+contabilidad de acuerdo a los principios de contabilidad generalmente aceptados.
+268. Valor Tasado: El valor que el contribuyente o el CRIM ha asignado a la propiedad
 mueble al primero (1ero) de enero de cada año.
-
-267. Valoración: El monto del valor de la propiedad mueble sobre el cual se impondrá la
-
+269. Valoración: El monto del valor de la propiedad mueble sobre el cual se impondrá la
 contribución.
 
-268. Variación de Construcción o de Instalación de Rótulos y Anuncios: Autorización
+270. Variación de Construcción o de Instalación de Rótulos y Anuncios: Autorización
+que se conceda para la construcción de una estructura o parte de esta, o a la instalación
+de rótulos o anuncios, que no satisfaga los reglamentos y planos de ordenación
+establecidos, pero que, debido a la condición del solar, la ubicación especial o el uso
+particular confronte una dificultad práctica y amerite una consideración especial,
+garantizándole que no exista perjuicio a las propiedades vecinas. La variación no podrá
+afectar las características propias de un distrito y no podrá tener el efecto de convertir
+un distrito en otro.
 
-que se conceda para la construcción de una estructura o parte de esta, o a la instalación de
+271. Variación en Uso: Autorización para utilizar una propiedad para un uso no permitido
+por las restricciones impuestas a una zona o distrito y que se concede para evitar
+perjuicios a una propiedad donde, debido a circunstancias extraordinarias, la aplicación
+estricta de la reglamentación equivaldría a una confiscación de la propiedad; que se
+concede por la necesidad reconocida o apremiante de algún uso por una comunidad
+debido a las circunstancias particulares de dicha comunidad que no puede ser satisfecha
+si no se concede dicha variación; o que se concede para satisfacer una necesidad pública
+de carácter inaplazable.
 
-rótulos o anuncios, que no satisfaga los reglamentos y planos de ordenación establecidos, pero
-
-que, debido a la condición del solar, la ubicación especial o el uso particular confronte una
-
-dificultad práctica y amerite una consideración especial, garantizándole que no exista perjuicio
-
-a las propiedades vecinas. La variación no podrá afectar las características propias de un
-
-distrito y no podrá tener el efecto de convertir un distrito en otro.
-
-269. Variación en Uso: Autorización para utilizar una propiedad para un uso no permitido
-
-por las restricciones impuestas a una zona o distrito y que se concede para evitar perjuicios a
-
-una propiedad donde, debido a circunstancias extraordinarias, la aplicación estricta de la
-
-reglamentación equivaldría a una confiscación de la propiedad; que se concede por la
-
-necesidad reconocida o apremiante de algún uso por una comunidad debido a las circunstancias
-
-particulares de dicha comunidad que no puede ser satisfecha si no se concede dicha variación;
-
-o que se concede para satisfacer una necesidad pública de carácter inaplazable.
-
-270. Vendedor Ambulante: Persona, natural o jurídica, que opere o explote un negocio
-
+272. Vendedor Ambulante: Persona, natural o jurídica, que opere o explote un negocio
 ambulante de su propiedad o como empleado, agente, arrendatario, concesionario,
-
 usufructuario o bajo cualquier otra forma.
 
-271. Venta al Detal: Transacción de compra y venta de bienes y servicios directamente al
-
+273. Venta al Detal: Transacción de compra y venta de bienes y servicios directamente al
 consumidor.
 
-272. Venta o Compraventa: Significa aquel contrato entre dos (2) partes, urbanizador y
+274. Venta o Compraventa: Significa aquel contrato entre dos (2) partes, urbanizador y
+primer adquirente, formalizado mediante escritura pública ante notario público
+autorizado a ejercer la profesión en Puerto Rico, mediante el cual se transfiere el título
+y posesión de una unidad de vivienda en consideración a un precio cierto.
 
-primer adquirente, formalizado mediante escritura pública ante notario público autorizado a
-
-ejercer la profesión en Puerto Rico, mediante el cual se transfiere el título y posesión de una
-
-unidad de vivienda en consideración a un precio cierto.
-
-273. Ventas: Operaciones llevadas a cabo por toda industria o negocio consistente en la
-
+275. Ventas: Operaciones llevadas a cabo por toda industria o negocio consistente en la
 venta de bienes al detal o al por mayor.
 
-274. Vía Pública: Significará cualquier carretera, avenida, calle, camino, paseos, zaguanes,
+276. Vía Pública: Significará cualquier carretera, avenida, calle, camino, paseos, zaguanes,
+pasos para peatones, callejones, aceras y otros similares de uso público, ya sean
+municipales o estatales, excluyendo autopistas y carreteras expresos; y toda carretera,
+calle, callejón, puente, pavimento y suelo, residencial, conector, arteria, servidumbre u
+otro derecho de paso dentro del territorio municipal, pero bajo la jurisdicción y mando
+de una entidad gubernamental diferente al municipio.
 
-pasos para peatones, callejones, aceras y otros similares de uso público, ya sean municipales o
+277. Vías: Veredas, sendas, callejones, paseos, caminos, calles, carreteras, viaductos,
+puentes, avenidas, bulevares, autopistas y cualquier otro acceso utilizado por peatones
+o vehículos.
 
-estatales, excluyendo autopistas y carreteras expresos; y toda carretera, calle, callejón, puente,
+278. Vías Privadas: Vías operadas, conservadas o mantenidas por un Consejo, Asociación
+o Junta de Residentes, para beneficio de una urbanización u otra comunidad, sin que se
+utilicen fondos estatales o municipales para ello.
 
-pavimento y suelo, residencial, conector, arteria, servidumbre u otro derecho de paso dentro
-
-del territorio municipal, pero bajo la jurisdicción y mando de una entidad gubernamental
-
-diferente al municipio.
-
-275. Vías: Veredas, sendas, callejones, paseos, caminos, calles, carreteras, viaductos,
-
-puentes, avenidas, bulevares, autopistas y cualquier otro acceso utilizado por peatones o
-
-vehículos.
-
-276. Vías Privadas: Vías operadas, conservadas o mantenidas por un Consejo, Asociación
-
-o Junta de Residentes, para beneficio de una urbanización u otra comunidad, sin que se utilicen
-
-fondos estatales o municipales para ello.
-
-277. Vías Públicas: Vías operadas, conservadas o mantenidas para el uso general del
-
+279. Vías Públicas: Vías operadas, conservadas o mantenidas para el uso general del
 público, por el gobierno estatal o municipal.
 
-278. Vista Pública: Actividad en la cual se permitirá la participación a cualquier persona
-
+280. Vista Pública: Actividad en la cual se permitirá la participación a cualquier persona
 interesada y que solicite expresarse sobre un asunto en consideración.
 
-279. Vivienda: La estructura o parte de una estructura que contenga las facilidades mínimas
-
+281. Vivienda: La estructura o parte de una estructura que contenga las facilidades mínimas
 comunes de un hogar.
 
-280. Vivienda de Interés Social: Unidad de vivienda para aquellas familias que, por sus
+282. Vivienda de Interés Social: Unidad de vivienda para aquellas familias que, por sus
+características de ingresos, están impedidas o no cualifican para adquirir o gestionar
+una vivienda en el sector privado formal.
 
-características de ingresos, están impedidas o no cualifican para adquirir o gestionar una
+283. Zona de Influencia: Significará aquella área geográfica dentro de un radio de
+quinientos (500) metros medidos desde los límites de propiedad de los accesos a
+estaciones de tren, terminales de autobuses o estaciones intermodales o multimodales,
+incluyendo los terrenos y estructuras situados dentro y fuera del derecho de vía
+adquirido para dichas facilidades, así como el espacio aéreo sobre las mismas.
 
-vivienda en el sector privado formal.
+284. Zona Histórica de Puerto Rico: Propiedades que contienen un gran número de
+estructuras de valor histórico, artístico, cultural o ambiental que constituyen nuestro
+patrimonio edificado y urbanístico, según declaradas por la Junta de Planificación de
+Puerto Rico o por el Instituto de Cultura Puertorriqueña.
 
-281. Zona Histórica de Puerto Rico: Propiedades que contienen un gran número de
+285. Zona Libre de Comercio: La Zona Libre de Comercio es un área localizada dentro de
+la jurisdicción territorial de Estados Unidos de América, el Distrito de Columbia y
+Puerto Rico donde la mercancía doméstica y extranjera es considerada por el Gobierno
+de Estados Unidos de América como que está fuera del territorio aduanero de Estados
+Unidos de América y dentro del tráfico comercial internacional. En Puerto Rico es una
+instalación pública administrada por la Corporación de Crédito y Desarrollo Comercial
+y Agrícola de Puerto Rico, administrada por el Programa de Comercio y Exportación
+adscrito al Departamento de Desarrollo Económico y Comercio de Puerto Rico.
 
-estructuras de valor histórico, artístico, cultural o ambiental que constituyen nuestro patrimonio
-
-edificado y urbanístico, según declaradas por la Junta de Planificación de Puerto Rico o por el
-
-Instituto de Cultura Puertorriqueña.
-
-282. Zona Libre de Comercio: La Zona Libre de Comercio es un área localizada dentro de
-
-la jurisdicción territorial de Estados Unidos de América, el Distrito de Columbia y Puerto Rico
-
-donde la mercancía doméstica y extranjera es considerada por el Gobierno de Estados Unidos
-
-de América como que está fuera del territorio aduanero de Estados Unidos de América y dentro
-
-del tráfico comercial internacional. En Puerto Rico es una instalación pública administrada por
-
-la Corporación de Crédito y Desarrollo Comercial y Agrícola de Puerto Rico, administrada por
-
-el Programa de Comercio y Exportación adscrito al Departamento de Desarrollo Económico y
-
-Comercio de Puerto Rico.
-
-283. Zona Rural: Significa aquella zona cuya área de terrenos no ha sido clasificada por la
-
+286. Zona Rural: Significa aquella zona cuya área de terrenos no ha sido clasificada por la
 Junta de Planificación de Puerto Rico como zona urbana, ni como zona sub-urbana. Es
+sinónimo de área rural y comprende todos los terrenos dentro de la jurisdicción de
+Puerto Rico que no han sido designados por la Junta de Planificación de Puerto Rico,
+zona urbana o aquel que ha sido definido como suelo rústico en un plan de ordenación;
+incluye la zona marítimo-terrestre y el mar territorial de Puerto Rico.
 
-sinónimo de área rural y comprende todos los terrenos dentro de la jurisdicción de Puerto Rico
+287. Zona Suburbana: Significa aquella área de terrenos dentro de los límites que fueron
+fijados por la Junta de Planificación de Puerto Rico y clasificada por esta como zona
+urbana que no ha sido lotificada ni mejorada con edificaciones residenciales,
+comerciales e industriales. También incluye aquellas áreas a las salidas de los pueblos
+que están lotificadas y edificadas pero fuer a de los límites fijados y clasificados por la
+Junta de Planificación de Puerto Rico como zona urbana.
 
-que no han sido designados por la Junta de Planificación de Puerto Rico, zona urbana o aquel
+288. Zona Urbana: Significa aquella área de terreno lotificada y mejorada con
+edificaciones residenciales, comerciales e industriales dentro de los límites que fueron
+fijados por la Junta de Planificación de Puerto Rico y clasificados por esta como zona
+urbana.
 
-que ha sido definido como suelo rústico en un plan de ordenación; incluye la zona marítimo-
-
-terrestre y el mar territorial de Puerto Rico.
-
-284. Zona Suburbana: Significa aquella área de terrenos dentro de los límites que fueron
-
-fijados por la Junta de Planificación de Puerto Rico y clasificada por esta como zona urbana
-
-que no ha sido lotificada ni mejorada con edificaciones residenciales, comerciales e
-
-industriales. También incluye aquellas áreas a las salidas de los pueblos que están lotificadas
-
-y edificadas pero fuer a de los límites fijados y clasificados por la Junta de Planificación de
-
-Puerto Rico como zona urbana.
-
-285. Zona Urbana: Significa aquella área de terreno lotificada y mejorada con
-
-edificaciones residenciales, comerciales e industriales dentro de los límites que fueron fijados
-
-por la Junta de Planificación de Puerto Rico y clasificados por esta como zona urbana.
-
-[Enmiendas: Ley 170-2020; Ley 44-2021;Ley 106-2024; Ley 215-2024]
+[Enmiendas: Ley 170-2020; Ley 44-2021;Ley 106-2024; Ley 215-2024, Ley 45-2025]
 
 Artículo 8.002 — Tabla de Contenido
 
