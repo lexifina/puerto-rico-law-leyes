@@ -44,32 +44,33 @@ Ley Núm. 18 de 16 de enero de 2024
 Ley Núm. 64 de 2 de mayo de 2024
 Ley Núm. 126 de 5 de agosto de 2024
 Ley Núm. 138 de 8 de agosto de 2024
-Ley Núm. 172 de 26 de agosto de 2024)
+Ley Núm. 172 de 26 de agosto de 2024
+Ley Núm. 83 de 30 de Julio de 2025
+Ley Núm. 85 de 30 de Julio de 2025)
 
 Para establecer el Departamento de Seguridad Pública de Puerto Rico; a los fines de crear un
 nuevo sistema integrado por todos los componentes que administran la seguridad pública
 en Puerto Rico; permitirle compartir personal y gastos administrativos; crear el Negociado
-de la Policía de Puerto Rico; crear el Negociado del Cuerpo de Bomberos de Puerto Rico;
-crear el Negociado de Ciencias Forenses de Puerto Rico; crear el Negociado de Sistemas
-de Emergencia 9-1-1; crear el Negociado para el Manejo de Emergencias y Administración
-de Desastres; crear el Negociado del Cuerpo de Emergencias Médicas de Puerto Rico; crear
-el Negociado de Investigaciones Especiales de Puerto Rico; derogar la Ley 53-1996, según
-enmendada, conocida como “Ley de la Policía de Puerto Rico”; derogar la Ley Núm. 43
-de 21 de junio de 1988, según enmendada, conocida como “Ley del Cuerpo de Bomberos
-de Puerto Rico”; derogar la Ley 211-1999, según enmendada, conocida como “Ley de la
-Agencia Estatal para el Manejo de Emergencias y Administración de Desastres de Puerto
-Rico”; derogar la Ley 539-2004, según enmendada, conocida como “Ley del Cuerpo de
-Emergencias Médicas del Estado Libre Asociado de Puerto Rico”; derogar la Ley 144-
-1994; según enmendada, conocida como “Ley de llamadas 9-1-1”, derogar la Ley Núm. 13
-de 24 de julio de 1985, según enmendada, conocida como “Ley del Instituto de Ciencias
-Forenses de Puerto Rico”; derogar el Capítulo III del Plan 5-2011, mejor conocido como
-“Plan de Reorganización del Departamento de Justicia de 2011”; derogar el Plan de
-Reorganización 2-1993, según enmendado, conocido como “Comisión de Seguridad y
-Protección Pública”; disponer para la ordenada transición hacia la integración de las
-entidades que formarán parte del Departamento de Seguridad Pública en aras de lograr
-ahorros y eficiencias, mejorar los servicios que recibe la ciudadanía, cumplir con los
-requerimientos de la reforma de la Policía y salvaguardar los fondos federales; y para otros
-fines relacionados.
+del Cuerpo de Bomberos de Puerto Rico; crear el Negociado de Ciencias Forenses de
+Puerto Rico; crear el Negociado de Sistemas de Emergencia 9-1-1; crear el Negociado para
+el Manejo de Emergencias y Administración de Desastres; crear el Negociado del Cuerpo
+de Emergencias Médicas de Puerto Rico; crear el Negociado de Investigaciones Especiales
+de Puerto Rico; derogar la Ley 53-1996, según enmendada, conocida como “Ley de la
+Policía de Puerto Rico”; derogar la Ley Núm. 43 de 21 de junio de 1988, según enmendada,
+conocida como “Ley del Cuerpo de Bomberos de Puerto Rico”; derogar la Ley 211-1999,
+según enmendada, conocida como “Ley de la Agencia Estatal para el Manejo de
+Emergencias y Administración de Desastres de Puerto Rico”; derogar la Ley 539-2004,
+según enmendada, conocida como “Ley del Cuerpo de Emergencias Médicas del Estado
+Libre Asociado de Puerto Rico”; derogar la Ley 144-1994; según enmendada, conocida
+como “Ley de llamadas 9-1-1”, derogar la Ley Núm. 13 de 24 de julio de 1985, según
+enmendada, conocida como “Ley del Instituto de Ciencias Forenses de Puerto Rico”;
+derogar el Capítulo III del Plan 5-2011, mejor conocido como “Plan de Reorganización del
+Departamento de Justicia de 2011”; derogar el Plan de Reorganización 2-1993, según
+enmendado, conocido como “Comisión de Seguridad y Protección Pública”; disponer para
+la ordenada transición hacia la integración de las entidades que formarán parte del
+Departamento de Seguridad Pública en aras de lograr ahorros y eficiencias, mejorar los
+servicios que recibe la ciudadanía, cumplir con los requerimientos de la reforma de la
+Policía y salvaguardar los fondos federales; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -495,25 +496,11 @@ enmendada, y/o cualquier otro organismo u oficina que en el futuro le sustituya.
 (d) “Departamento” o “DSP” — Significa el Departamento de Seguridad Pública que se crea
 mediante esta Ley.
 (e) “Junta” —Significa la Junta de Evaluación Médica creada en esta ley.
-(f) “Policía” — Significa aquel servidor público del Negociado de la Policía que está debidamente
-adiestrado para llevar a cabo funciones de agente del orden público conforme los Reglamentos
-del Negociado de la Policía. Incluye únicamente al personal que directamente desempeña
-tareas encaminadas a la investigación criminal, mantener el orden público, proteger la vida y
-propiedades de los ciudadanos conforme los Reglamentos del Negociado de la Policía. A partir
-del 1ro de julio de 2021, un policía tendrá tres (3) años contados a partir de haber juramentado
-como cadete, para culminar el Grado Asociado o su equivalente en una universidad
-debidamente acreditada a nivel estatal y federal. De no cumplir con dicho requisito en el tiempo
-determinado anteriormente, será separado del servicio.
-(g) “Reforma” o “Reforma de la Policía” — Significa el Acuerdo para la Reforma Sostenible
-del Departamento de la Policía de Puerto Rico suscrito entre los Estados Unidos, el Gobierno
-de Puerto Rico y la Policía de Puerto Rico. Esta definición incluye cualquier enmienda futura
-u orden relacionada emitida por el Tribunal Federal para el Distrito de Puerto Rico.
-(h) “Secretario” — Significa el Secretario del Departamento de Seguridad Pública.
-(i) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario de
+(f) “Secretario” — Significa el Secretario del Departamento de Seguridad Pública.
+(g) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario de
 Salud y que ha sido entrenada en las fases de la tecnología de emergencia médica incluyendo,
 pero no limitando, a comunicación, cuidado de emergencia al paciente, mantenimiento del
 equipo de trabajo, técnicas y procedimientos de sala de emergencia, manejo y transportación
-
 de pacientes, conocimientos sobre procedimientos usados en obstetricia y asistencia en las
 emergencias respiratorias y cardíacas.
 Los tiempos usados en el presente incluyen también el futuro, y el género masculino incluye
@@ -528,18 +515,20 @@ funciones:
 
 nivel estatal para incrementar su capacidad, eficiencia y efectividad.
 (b) Integrar de manera efectiva todos los servicios que ofrece el Departamento y sus Negociados.
+
 (c) Operar como primera línea de defensa enfocada en prevenir el crimen, atender emergencias y
-
 proteger la ciudadanía.
+
 (d) Evitar el abuso y proteger los derechos y libertades de los ciudadanos para construir una base
-
 sólida con plena confianza de la sociedad.
-(e) Coordinar todos los recursos gubernamentales, así como con los del sector privado, para
 
+(e) Coordinar todos los recursos gubernamentales, así como con los del sector privado, para
 proveer de forma rápida y efectiva los servicios requeridos antes, durante y después de una
 emergencia de manera que se logre asegurar la vida y propiedad de los ciudadanos.
+
 (f) Coordinar con los Municipios y sus agencias de seguridad todos los servicios del
 Departamento.
+
 (g) Proteger la vida y propiedad de todos los ciudadanos.
 (h) Coordinar con agencias federales de seguridad pública para maximizar recursos.
 
@@ -564,13 +553,10 @@ cualquier sitio en que se encontrare dentro de la jurisdicción del Gobierno de 
 Como tal, podrá portar armas de fuego para su protección personal y la de su familia, aun
 después de haber cesado en dicha posición y mientras demuestre estar mental y moralmente
 capacitado.
-
 (b) Determinará mediante reglamento la organización funcional del Departamento y de sus
 componentes.
-
 (c) Establecerá el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 (d) Designará un Subsecretario; el cual garantizará la comunicación efectiva entre el
-
 Departamento y los negociados; además le podrá asignar las funciones que estime pertinentes.
 Como parte de sus facultades, el Subsecretario podrá portar armas de fuego para su protección
 personal y la de su familia, aún después de haber cesado en dicha posición, mientras demuestre
@@ -580,50 +566,61 @@ esta Ley.
 (f) Será el enlace directo entre el Gobernador y el Departamento de Seguridad Pública.
 (g) Desarrollará políticas de seguridad pública y manejo de emergencias, así como propondrá al
 Gobernador acciones, programas y estrategias para el desarrollo de estas políticas.
+
 (h) Planificará, organizará, supervisará, coordinará, administrará, dirigirá y controlará todas las
 actividades que se desarrollen en los Negociados que en virtud de esta Ley se crean.
+
 (i) Asegurará que el personal del Departamento y sus negociados sea uno altamente capacitado
 en asuntos de investigación, seguridad pública y protección a ciudadanos.
+
 (j) Manejará y supervisará los servicios gerenciales y fiscales, entre otros, de cada uno de los
 Negociados.
+
 (k) Aplicará las leyes, normas, reglamentos, memorandos de entendimiento y directrices
 relevantes a los servicios que prestan cada uno de los Negociados.
+
 (l) Administrará el presupuesto consignado a los Negociados para los servicios que éstos ofrecen
 y las proyecciones del mismo.
+
 (m)Adoptará las reglas y reglamentos que sean necesarios para ejecutar las funciones que le son
 delegadas y para el más alto nivel de calidad en los servicios a ser ofrecidos a la ciudadanía.
+
 (n) Adoptará los reglamentos internos que sean necesarios para garantizar el funcionamiento del
 Departamento y para integrar y ofrecer de manera efectiva todos sus servicios.
+
 (o) Adoptará las reglas y los reglamentos que sean necesarios para establecer los requisitos de
 ingreso, obligaciones, responsabilidad y conducta del personal del Departamento.
+
 (p) Dispondrá por reglamento interno todo lo concerniente a la contratación de los miembros de
 la Junta de Evaluación Médica y los procedimientos de esta.
+
 (q) Junto con el Gobernador de Puerto Rico, establecerá la política pública con respecto a todos
 los asuntos de seguridad estatal y nacional, emergencias, desastres e investigación criminal.
+
 (r) Implementará la política pública establecida por el Gobernador con respecto a todos los asuntos
 de seguridad, emergencia, desastres, e investigación criminal.
+
 (s) Integrará el sistema de seguridad local al sistema de seguridad nacional de los Estados Unidos.
 (t) Desarrollará e implementará los Planes de Estado incluyendo: Plan Anti-Crimen, Plan de
+
 Desastres Naturales, Plan de Catástrofes, Plan de Continuidad de Operaciones, Plan de
 Mitigación y cualquier otro que sea requerido por reglamentaciones estatales y federales.
 (u) Asesorará al Gobierno en cuanto a aquellas regulaciones, procesos y acciones relacionadas al
 Departamento.
 (v) Coordinará con las agencias federales para garantizar la seguridad pública del Pueblo de Puerto
 Rico.
-
 (w) Podrá conceder medallas por valor según se disponga mediante Reglamento.
 (x) Establecerá la Banda del Departamento de Seguridad Pública.
 (y) Establecerá el Cuerpo de Capellanes del Departamento de Seguridad Pública.
 (z) Podrá ejercer todo poder necesario para el buen funcionamiento del Departamento que no esté
-
 en conflicto con esta Ley.
 (aa) Debido a que el Secretario conservará su condición de agente del orden público en todo
-
 momento y de Supervisor de los Negociados en cualquier sitio en que se encontrare dentro de
 la jurisdicción del Gobierno de Puerto Rico, podrá utilizar un vehículo oficial asignado. Así
 mismo, tendrá la facultad de reglamentar el uso correcto de los vehículos de motor del
 Departamento de Seguridad Pública, conforme a la función y particularidades de cada uno de
 los Negociados que lo componen.
+
 (bb) Gestionará, en consulta con las organizaciones de trabajadores bona fide y uniones adscritas
 al Departamento de Seguridad Pública, directamente con las aseguradoras de servicios de
 salud, la negociación y contratación de planes de seguros médicos de salud a nombre de y para
@@ -634,24 +631,21 @@ privada.
 Artículo 1.06. — Conformación. (25 L.P.R.A. § 3506)
 
 El Departamento de Seguridad Pública será conformado por seis (6) negociados:
-(a) Negociado de la Policía de Puerto Rico, será el sucesor de la Policía de Puerto Rico que fuera
+(a) Negociado del Cuerpo de Bomberos, será el sucesor del Cuerpo de Bombero que fuera creado
 
-creada al amparo de la Ley 53-1996, según enmendada, conocida como “Ley de la Policía de
-Puerto Rico”.
-(b) Negociado del Cuerpo de Bomberos, será el sucesor del Cuerpo de Bombero que fuera creado
 al amparo de la Ley Núm. 43 de 21 de junio de 1988, según enmendada, conocida como “Ley
 del Cuerpo de Bomberos de Puerto Rico”.
-(c) Negociado de Manejo Emergencias y Administración de Desastres, será el sucesor de la
+(b) Negociado de Manejo Emergencias y Administración de Desastres, será el sucesor de la
 Administración para el Manejo de Emergencias y Desastres creada al amparo de la Ley 211-
 1999, según enmendada, conocida como “Ley de la Agencia Estatal para el Manejo de
 Emergencias y Administración de Desastres de Puerto Rico”.
-(d) Negociado del Cuerpo de Emergencias Médicas, será el sucesor del Cuerpo de Emergencias
+(c) Negociado del Cuerpo de Emergencias Médicas, será el sucesor del Cuerpo de Emergencias
 Médicas creado al amparo de la Ley 539-2004, según enmendada, conocida como “Ley del
 Cuerpo de Emergencias Médicas del Estado Libre Asociado de Puerto Rico”.
-(e) Negociado de Sistemas de Emergencias 9-1-1, será el sucesor de la Junta de Gobierno del
+(d) Negociado de Sistemas de Emergencias 9-1-1, será el sucesor de la Junta de Gobierno del
 Servicio 9-1-1 creada al amparo de la Ley 144-1994, según enmendada, conocida como “Ley
 de Llamadas 9-1-1”.
-(f) Negociado de Investigaciones Especiales, será el sucesor del Negociado de Investigaciones
+(e) Negociado de Investigaciones Especiales, será el sucesor del Negociado de Investigaciones
 Especiales dispuesto en el Capítulo III del Plan de Reorganización Núm. 5-2011, conocido
 como “Plan Reorganización del Departamento de Justicia de 2011”.
 
@@ -724,54 +718,45 @@ supervisión del Secretario y tendrá las siguientes funciones:
 maximizar los recursos del Departamento manteniendo aquellas facilidades secundarias que
 sean necesarias conforme a la naturaleza de los adiestramientos a ser ofrecidos.
 (b) Desarrollará un proceso de capacitación académica para el personal del Departamento.
-(c) Apoyará el cumplimiento del Acuerdo para la Reforma de la Policía.
-(d) Coordinará y brindará adiestramientos continuos para el personal de los distintos Negociados.
-(e) Desarrollará en el personal del Departamento los más altos valores morales, de disciplina y
+(c) Coordinará y brindará adiestramientos continuos para el personal de los distintos Negociados.
+(d) Desarrollará en el personal del Departamento los más altos valores morales, de disciplina y
 profesionalismo.
-(f) Fomentará los convenios educativos y conferencias dentro y fuera de Puerto Rico.
-(g) Educará profesionales en el campo de seguridad pública, ofreciendo las técnicas más modernas
+(e) Fomentará los convenios educativos y conferencias dentro y fuera de Puerto Rico.
+(f) Educará profesionales en el campo de seguridad pública, ofreciendo las técnicas más modernas
 y con un profundo entendimiento de los elementos que afectan el comportamiento humano.
-(h) Ofrecerá cursos en los cuales integrará plenamente la tecnología y cómo explotar la misma
-para adelantar las funciones del Departamento en beneficio de la sociedad.
-(i) Se encargará de la administración de los Programas de Profesionalización de los Negociados.
+(g) Ofrecerá cursos en los cuales integrará plenamente la tecnología y cómo utilizar la misma para
+adelantar las funciones del Departamento en beneficio de la sociedad.
+(h) Se encargará de la administración de los Programas de Profesionalización de los Negociados.
 Asimismo, se encargará de las Academias de los Negociados las cuales se integrarán y pasarán
 a ser parte del Centro de Capacitación y Desarrollo de Seguridad Pública.
-(j) Coordinará los adiestramientos en beneficio del personal de los distintos Negociados que por
+(i) Coordinará los adiestramientos en beneficio del personal de los distintos Negociados que por
 la presente Ley se crean.
-(k) Establecerá adiestramientos especializados para las distintas áreas de los seis (6) Negociados
+(j) Establecerá adiestramientos especializados para las distintas áreas de los cinco (5) Negociados
 con la ayuda de recursos externos e internos. Como parte de tales adiestramientos, personal
 debidamente cualificado en manejo de crisis de personas con autismo ofrecerá cursos sobre
 cómo intervenir e interactuar con personas diagnosticadas con autismo. Se dispone, además,
 que como parte de los adiestramientos de educación continua que reciben los miembros del
 Negociado de la Policía de Puerto Rico y de los distintos negociados del Departamento, se
 incluya, de manera compulsoria, un seminario anual de Lenguaje de Señas, a los fines de que
-
 estos se adiestren y atiendan apropiadamente a las personas sordas, con pérdida auditiva o
 impedimentos del habla.
-(l) Brindará seminarios de mediación de conflictos, para lo cual podrán establecer acuerdos
+(k) Brindará seminarios de mediación de conflictos, para lo cual podrán establecer acuerdos
 colaborativos con entidades públicas o privadas, con el propósito de dotar a los miembros de
 los distintos negociados con los conocimientos necesarios para orientar a la ciudadanía en
 aquellas instancias aplicables.
-(m) Ofrecerá cursos sobre el manejo del comportamiento suicida, a los fines de que los miembros
+(l) Ofrecerá cursos sobre el manejo del comportamiento suicida, a los fines de que los miembros
 de los distintos negociados puedan, en aquellas instancias aplicables, manejar y controlar con
 mayor preparación las emociones.
-(n) Fomentará entre sus miembros principios fundamentales de respeto a la dignidad humana y las
+(m)Fomentará entre sus miembros principios fundamentales de respeto a la dignidad humana y las
 libertades de una sociedad democrática, buscando que éstos se conviertan en agentes de cambio
 social para Puerto Rico.
-(o) Maximizará la actividad en las facilidades de las Academias y, a través de alianzas, procurará
-obtener el máximo rendimiento de los centros docentes. Se le faculta, autoriza y ordena
-expresamente, para que se asegure que la Academia del Negociado de la Policía pueda ofrecer
-y continuar ofreciendo cursos conducentes a la obtención de grados asociados, otorgando
-dichos grados y realizando graduaciones, de conformidad con las normas y procedimientos de
-la Middle States Association y/o cualquier otra entidad acreditadora reconocida en Estados
-Unidos de América. De igual forma, se faculta y autoriza a la Universidad de Puerto Rico, a
-las universidades privadas y a cualquier otra entidad debidamente acreditada para otorgar
-grados asociados, a que individualmente, o mediante la formación de consorcios o alianzas,
-ofrezcan y gradúen a estudiantes que ingresen en la Academia de la Policía con grados
-asociados relacionados a la seguridad pública.
-(p) Podrá cobrar por ofrecer adiestramientos a personas ajenas al Departamento y sus Negociados,
+(n) Maximizará la actividad en las facilidades de las Academias y, a través de alianzas, procurará
+obtener el máximo rendimiento de los centros docentes.
+
+(o) Podrá cobrar por ofrecer adiestramientos a personas ajenas al Departamento y sus Negociados,
 según se establezca mediante Reglamento.
-(q) Llevará a cabo cualquier otra función que le sea asignada por el Secretario y que sea consistente
+
+(p) Llevará a cabo cualquier otra función que le sea asignada por el Secretario y que sea consistente
 con los objetivos de esta Ley.
 
 Artículo 1.12. — Junta de Evaluación Médica. Aspectos Generales. (25 L.P.R.A. § 3512)
@@ -789,10 +774,10 @@ siguientes:
 (a) Evaluará y recomendará las solicitudes de retiro por incapacidad física de empleados
 del Departamento.
 
-(b) Realizará evaluaciones médicas a los policías, bomberos y técnicos de emergencias
-médicas que sean autorizados a trabajar por la Corporación del Fondo del Seguro del
-Estado a los fines de determinar si se pueden reintegrar completamente a sus funciones
-o si deben otorgársele algún acomodo.
+(b) Realizará evaluaciones médicas a los bomberos y técnicos de emergencias médicas que
+sean autorizados a trabajar por la Corporación del Fondo del Seguro del Estado a los
+fines de determinar si se pueden reintegrar completamente a sus funciones o si deben
+otorgársele algún acomodo.
 
 (c) Evaluará todos los candidatos a policía, bombero y técnico de emergencias médicas
 para determinar su aptitud y condición física. Esta evaluación podrá incluir pruebas de
@@ -839,6 +824,9 @@ El Comité Ejecutivo de Seguridad de Puerto Rico funcionará con el mismo presup
 destinado al Departamento de Seguridad Pública y operará hasta que el Gobernador determine que
 se ha completado la integración plena del Departamento y sus Negociados.
 
+[Nota: Véase copia del Informe del Comité Ejecutivo de Seguridad y la Orden Ejecutiva del Gobernador OE-2024-039 que decreta
+la plena integración del Departamento de Seguridad Pública y deja sin efecto el Comité Ejecutivo de Seguridad de Puerto Rico]
+
 Artículo 1.14. — Funciones del Comité Ejecutivo de Seguridad de Puerto Rico. (25 L.P.R.A.
 § 3514)
 
@@ -864,10 +852,12 @@ uniformidad a través de todos los Negociados que tienen regiones.
 10. Adoptar cualquier reglamento interno necesario para la operación de este Comité.
 11. Preparar un informe de progreso detallado cada sesenta (60) días y someterlo a la Oficina del
 Gobernador y en las respectivas secretarías de la Asamblea Legislativa.
+
 12. Analizará los programas de cada agencia y recomendará al Secretario los cambios en la
 estructura de programas y cuentas, con la colaboración de la Oficina de Gerencia y
 Presupuesto, de tal forma que se garantice la permanencia de fondos federales y otros fondos
 especiales.
+
 13. Realizar un inventario de todos los bienes muebles e inmuebles de todas las agencias que
 pasarán a ser de los Negociados del Departamento.
 
@@ -934,18 +924,16 @@ pureza de las investigaciones.
 Artículo 1.17. — Uniformes. (25 L.P.R.A. § 3517)
 
 Cada Negociado establecerá mediante Reglamento interno la vestimenta, uniforme y/o equipo
-a ser utilizado por su personal.
-
-Queda prohibido que cualquier persona natural o jurídica, sin la previa autorización del
-Secretario, incurra en la confección, distribución, venta o el uso de un uniforme o parte del mismo,
-en cuanto a su color y combinación de prendas exteriores, o de equipo, incluyendo el diseño, color
-e insignias de los vehículos de motor, igual o similar al prescrito para el uso de Negociado de la
-Policía de Puerto Rico, el Negociado del Cuerpo de Bomberos o el Negociado de Emergencias
-Médicas.
+a ser utilizado por su personal. Queda prohibido que cualquier persona natural o jurídica, sin la
+previa autorización del Secretario, incurra en la confección, distribución, venta o el uso de un
+uniforme o parte de este, en cuanto a su color y combinación de prendas exteriores, o de equipo,
+incluyendo el diseño, color e insignias de los vehículos de motor, igual o similar al prescrito para
+el uso del Negociado del Cuerpo de Bomberos o el Negociado de Emergencias Médicas.
 
 Cualquier persona que viole lo dispuesto en el párrafo precedente, será culpable de delito
-menos grave y convicta que fuere será castigada con multa máxima de cinco mil (5,000) dólares o
-reclusión por un término no mayor de seis (6) meses, o ambas penas a discreción del tribunal.
+menos grave y convicta con pena que será castigada con multa que no excederá de cinco mil
+(5,000) dólares o reclusión por un término que no excederá de seis (6) meses, o ambas penas a
+discreción del tribunal.
 
 Artículo 1.18. — Compensación por muerte en el cumplimiento del deber. (25 L.P.R.A. §
 3518)
@@ -955,33 +943,30 @@ empleado que falleciere en el cumplimiento del deber un pago correspondiente a v
 mensualidades del salario bruto que devengue este último para cubrir necesidades urgentes de la
 familia. Además de dicho pago, el Secretario está autorizado a sufragar los gastos del servicio
 fúnebre del empleado fallecido en el cumplimiento de su deber hasta un máximo de cinco mil
-(5,000) dólares, disponiéndose que dicha compensación aplicará a los policías municipales.
-
-El trámite de estos beneficios será independiente de cualquier otra compensación o beneficio
-a que tengan derecho el cónyuge o los dependientes de estos servidores públicos.
+(5,000) dólares. El trámite de estos beneficios será independiente de cualquier otra compensación
+o beneficio a que tengan derecho el cónyuge o los dependientes de estos servidores públicos.
 
 Artículo 1.19. — Municipios; Asistencia y Hospitalización. (25 L.P.R.A. § 3519)
 
-Será obligación de los municipios suministrar en sus facilidades hospitalarias sin costo
-alguno la asistencia médica y hospitalización adecuada y las medicinas que necesiten, previa
-prescripción facultativa y para su tratamiento, a los miembros del Negociado de la Policía de
-Puerto Rico y Negociado del Cuerpo de Bomberos, así como a sus cónyuges e hijos menores de
-edad, o hijos de veinticinco (25) años de edad o menos, que estén cursando estudios post
-secundarios u otros dependientes incapacitados. Asimismo, todos los hospitales o clínicas del
-Gobierno de Puerto Rico prestarán dichos servicios cuando éstos así lo solicitaren y sin costo
-alguno le despacharán las recetas y expedirán las certificaciones necesarias. Los beneficios
-provistos en este Artículo serán también aplicables a los miembros del Negociado de la Policía de
-Puerto Rico y al Negociado del Cuerpo de Bomberos que se hayan retirado con veinticinco (25)
-años de servicio honorable. Esta disposición también será aplicable a los miembros del Negociado
-de la Policía de Puerto Rico y del Negociado del Cuerpo de Bomberos que se retiren
-honorablemente de ésta por incapacitarse física o mentalmente como resultado de un accidente o
-condición de salud relacionado directamente con el desempeño de sus deberes oficiales mientras
-no realicen algún trabajo remunerado.
+Será obligación de los municipios suministrar en sus facilidades hospitalarias sin costo alguno
+la asistencia médica y hospitalización adecuada y las medicinas que necesiten, previa prescripción
 
-En el caso de que las personas a quienes se les reconoce este derecho estén acogidas a
-cualquier tipo de seguro médico prepagado, la institución estatal o municipal que les ofrezca
-cualquier servicio de salud podrá facturar a dicho plan los servicios prestados eximiendo a la
-persona en cuestión del pago correspondiente al deducible.
+facultativa y para su tratamiento, a los miembros del Negociado del Cuerpo de Bomberos, así como
+a sus cónyuges e hijos menores de edad, o hijos de veinticinco (25) años o menos, que estén
+cursando estudios post secundarios u otros dependientes incapacitados. Asimismo, todos los
+hospitales o clínicas del Gobierno de Puerto Rico prestarán dichos servicios cuando éstos así lo
+solicitaren y sin costo alguno le despacharán las recetas y expedirán las certificaciones necesarias.
+Los beneficios provistos en este Artículo serán también aplicables a los miembros del Negociado
+del Cuerpo de Bomberos que se hayan retirado con veinticinco (25) años de servicio honorable.
+Esta disposición también será aplicable a los miembros del Negociado del Cuerpo de Bomberos
+que se retiren honorablemente de ésta por incapacitarse física o mentalmente como resultado de
+un accidente o condición de salud relacionado directamente con el desempeño de sus deberes
+oficiales mientras no realicen algún trabajo remunerado.
+
+En el caso de que las personas a quienes se les reconoce este derecho estén acogidas a cualquier
+tipo de seguro médico prepagado, la institución estatal o municipal que les ofrezca cualquier
+servicio de salud podrá facturar a dicho plan los servicios prestados eximiendo a la persona en
+cuestión del pago correspondiente al deducible.
 
 Artículo 1.20. — Tarjeta de Identificación (25 L.P.R.A. § 3519a) [Nota: El Art. 1 de la Ley 79-2018
 
@@ -989,15 +974,14 @@ añadió este Artículo]
 
 Con el propósito de viabilizar el ofrecimiento de los servicios médicos gratuitos otorgados
 en el Artículo 1.19 de la presente Ley, se autoriza al Secretario a emitir tarjetas de identificación
-válidas para los cónyuges, hijos menores de edad, hijos menores de veintiún (21) años de edad que
-estén cursando estudios post secundarios y/o dependientes incapacitados de los miembros del
-Negociado de la Policía de Puerto Rico y del Negociado del Cuerpo de Bomberos de Puerto Rico.
-Además del nombre, la fecha de nacimiento y una fotografía del destinatario, la tarjeta de
-identificación deberá incluir el nombre del miembro del Negociado de la Policía de Puerto Rico o
-del Negociado del Cuerpo de Bomberos por el cual se emite la tarjeta, su número de placa o de
-bombero, según sea el caso, y el parentesco del destinatario con este. El Secretario determinará el
-precio de la tarjeta de identificación, que será costeado por el empleado y el cual bajo ningún
-concepto podrá exceder su costo de producción.
+válidas para los cónyuges, hijos menores de edad, hijos menores de veintiún (21) años que estén
+cursando estudios post secundarios o dependientes incapacitados de los miembros Negociado del
+Cuerpo de Bomberos de Puerto Rico. Además del nombre, la fecha de nacimiento y una fotografía
+del destinatario, la tarjeta de identificación deberá incluir el nombre del miembro del Negociado
+del Cuerpo de Bomberos por el cual se emite la tarjeta, su número de placa o de bombero, según
+sea el caso, y el parentesco del destinatario con este. El Secretario determinará el precio de la
+tarjeta de identificación, que será costeado por el empleado y el cual bajo ningún concepto podrá
+exceder su costo de producción.
 
 Artículo 1.21. — Facultad de Reglamentación. (25 L.P.R.A. § 3520)
 
@@ -1009,721 +993,12 @@ con el funcionamiento interno y administrativo de la agencia, deberán cumplir c
 de la Ley Núm. 170 del 12 de agosto de 1988, según enmendada, conocida como “Ley de
 Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
-CAPÍTULO 2. — NEGOCIADO DE LA POLICÍA DE PUERTO RICO
+* [Nota: La Ley 83-2025, “Ley de la Policía de Puerto Rico”, derogó el original Capítulo 2: “Negociado de la
+Policía de Puerto Rico”, y renumeró los Capítulos subsiguientes]
 
-Artículo 2.01. — Negociado de la Policía de Puerto Rico; Creación y Propósito. (25 L.P.R.A.
-§ 3531)
+CAPÍTULO 2. — NEGOCIADO DEL CUERPO DE BOMBEROS DE PUERTO RICO
 
-Se crea, en el Gobierno de Puerto Rico, un organismo civil de orden público que se denominará
-“Negociado de la Policía de Puerto Rico”. El Negociado estará adscrito al Departamento de
-Seguridad Pública de Puerto Rico, bajo la supervisión directa e indelegable del Secretario de
-Seguridad Pública. El Negociado tendrá el deber y obligación de proteger a las personas y a la
-propiedad, mantener y conservar el orden público, observar y procurar la más absoluta protección
-de los derechos civiles del ciudadano, prevenir, descubrir, investigar y perseguir el delito y, dentro
-de la esfera de sus atribuciones, compeler obediencia a las leyes, ordenanzas municipales, y
-reglamentos que conforme a éstas se promulguen.
-
-Artículo 2.02. — Negociado de la Policía de Puerto Rico; Autoridad. (25 L.P.R.A. § 3532)
-
-La autoridad suprema en cuanto a la dirección del Negociado de la Policía de Puerto Rico será
-ejercida por el Gobernador de Puerto Rico. La administración y supervisión inmediata estará
-delegada en el Secretario del Departamento de Seguridad Pública de Puerto Rico. Se crea el cargo
-de Comisionado de la Policía de Puerto Rico quien estará a cargo de las operaciones diarias del
-Negociado de la Policía de Puerto Rico. El Comisionado será nombrado por el Gobernador con el
-consejo y consentimiento del Senado de Puerto Rico y ocupará el cargo a discreción del
-Gobernador
-
-La persona que ocupe este cargo deberá tener el grado académico universitario de Bachillerato
-o al menos seis (6) años de experiencia en las áreas que maneja el Negociado, así como
-conocimiento y destrezas en administración y supervisión.
-
-El Comisionado de la Policía de Puerto Rico establecerá por reglamento el orden de sucesión
-en caso de su ausencia, incapacidad o muerte.
-
-Artículo 2.03. — Definiciones. (25 L.P.R.A. § 3533)
-
-Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
-se expresa, a menos que del contexto surja claramente otro significado:
-(a) “Comisionado” o “Comisionado de la Policía de Puerto Rico” — Significa el Comisionado
-
-del Negociado de la Policía del Departamento de Seguridad Pública de Puerto Rico.
-(b) “Comisionado Asociado” — Significa la persona nombrada por el Comisionado del
-
-Negociado de la Policía, con el consentimiento del Secretario quien, bajo su dirección, le
-asistirá en sus funciones de supervisar el Negociado de la Policía.
-(c) “Comisionado Auxiliar” — Significa el empleado designado por el Comisionado para dirigir
-alguna de las Jefaturas del Negociado.
-(d) “Entrenadores” — Significa aquellas personas debidamente adiestradas en las diferentes
-técnicas de adiestramiento de perros para controlar y modificar la conducta de perros.
-
-(e) “Negociado” o “Negociado de la Policía de Puerto Rico” — Significa el Negociado de la
-Policía del Departamento de Seguridad Pública de Puerto Rico.
-
-(f) “Negocio de venta, alquiler o entrenamiento de perros guardianes y de seguridad” —
-Significa todo negocio, debidamente incorporado, según las leyes del Estado Libre Asociado
-de Puerto Rico, o que no estándolo se dedique a la venta, alquiler y entrenamiento de perros
-guardianes, y de seguridad.
-
-(g) “Operadores” — significa aquellas personas naturales propietarios o no, que operen un
-negocio de venta, alquiler o ciertos entrenamientos de perros.
-
-(h) “Perros guardianes y de seguridad” — Significa aquellos perros conocidos también en el
-idioma inglés como “sentry dogs”, especialmente entrenados para trabajar, sin ninguna
-supervisión humana, en la protección y seguridad de propiedad debidamente cercada, ya sea
-industrial, comercial o residencial.
-
-(i) “Perros entrenados para detectar drogas, narcóticos y explosivos” — Significa aquellos
-perros especialmente adiestrados en el trabajo de seguridad de detectar y localizar drogas,
-narcóticos y explosivos mediante los sentidos del olfato y oído, o ambos.
-
-(j) “Plan AMBER” — Significa la alerta estatal para atender casos de emergencia relacionados
-con el secuestro de un menor.
-
-(k) “Plan SILVER” — Significa la alerta estatal para atender casos de personas desaparecidas
-que tengan impedimentos cognoscitivos.
-
-(l) “Plan Mayra Elías” — Significa la alerta estatal que se emite para notificar la localización de
-un accidente tipo “hit and run” y aquel detalle necesario que permita a la ciudadanía proveer
-información para lograr el arresto del causante.
-
-(m) Plan ROSA — significa el Plan para atender casos de mujeres de dieciocho (18)años o más,
-que se sospechan desaparecidas o secuestradas.
-
-(n) Plan de Alerta Ashanti — significa la alerta para atender casos de desaparición de una
-persona de dieciocho (18) años o más, que sufra de discapacidad física o mental comprobada;
-o en circunstancias que se pueda entender que la seguridad física del adulto desaparecido pueda
-estar comprometida; o que la desaparición del adulto haya sido involuntaria, incluyendo el
-secuestro.
-
-(ñ) Propietarios — Significa aquellas personas naturales o jurídicas propietarias de cualquier
-negocio dedicado a la venta, alquiler o entrenamiento de perros guardianes de seguridad y
-protectores.
-
-Artículo 2.04. — Comisionado del Negociado; Facultades y Deberes. (25 L.P.R.A. § 3534)
-
-El Comisionado del Negociado de la Policía de Puerto Rico tendrá las siguientes facultades y
-deberes:
-(a) Se asegurará que se cumpla con el debido procedimiento de ley en todo asunto de
-
-reglamentación y de adjudicación en el Negociado de la Policía de Puerto Rico.
-(b) Se asegurará del cumplimiento con el Acuerdo para la Reforma de la Policía.
-(c) Determinará, por reglamento, con el consentimiento del Secretario, la organización y
-
-estructura del Negociado de la Policía de Puerto Rico, las obligaciones, responsabilidades y
-conducta de sus miembros y empleados y cualquier otro asunto necesario para la adecuada
-operación del Negociado que no haya sido delegado al Secretario.
-
-(d) Determinará la ubicación y las funciones de todo miembro del Negociado de la Policía de
-Puerto Rico.
-
-(e) Determinará, mediante reglamento, con el consentimiento del Secretario y en cumplimiento
-con el Acuerdo para la Reforma de la Policía de Puerto Rico, el sistema de rango a ser utilizado.
-
-(f) Determinará mediante Reglamento el Uniforme y equipo de los miembros del Negociado.
-(g) Podrá portar armas de fuego para su protección personal y la de su familia, aun después de
-
-haber cesado en dicha posición y mientras demuestre estar mental y moralmente capacitado.
-(h) Podrá, mediante reglamento aprobado por el Secretario, crear y otorgar bonificaciones por
-
-servicios destacados y meritorios.
-(i) Desarrollará, en coordinación con el Comisionado de la Comisión Federal de Comunicaciones
-
-en Puerto Rico, o con el Comisionado del Negociado de Manejo de Emergencias y
-Administración de Desastres la implantación del Plan AMBER; Plan SILVER; Plan Mayra
-Elías, Plan ROSA y el Plan de Alerta Ashanti. Además, promoverá su adopción entre los
-distintos sistemas de cable, redes sociales, sistema de alerta de emergencia en celulares,
-radiodifusores, emisoras de radio y televisión local, hasta tanto la Comisión Federal de
-Comunicaciones (FFC) lo haga mandatorio mediante la aprobación de la reglamentación
-correspondiente.
-(j) Con el consentimiento del Secretario, negociará un acuerdo con los municipios con el
-propósito de asignar agentes del Cuerpo de la Policía Municipal para que, en coordinación con
-el Negociado de la Policía de Puerto Rico, presten vigilancia en los planteles escolares.
-(k) Como parte de sus funciones como custodio de la seguridad pública, el Comisionado de la
-Policía de Puerto Rico:
-
-(1) Establecerá enlaces y mantendrá la coordinación entre las agencias de seguridad
-estatales, federales y entidades internacionales, para estructurar y viabilizar un esfuerzo
-conjunto de vigilancia de las costas, aeropuertos y puertos marítimos y compartir e
-intercambiar información y datos necesarios para proteger las fronteras de Puerto Rico
-contra la entrada ilegal de drogas a la Isla;
-
-(2) Promoverá la coordinación entre las agencias de seguridad estatales y federales para la
-detección de las empresas criminales, el lavado de dinero y el tráfico de drogas y armas
-de fuego;
-
-(3) Coordinará los planes de acción y esfuerzos de los organismos gubernamentales
-relacionados con el control del tráfico ilegal de drogas;
-
-(4) Asesorará al Secretario y al Gobernador sobre mecanismos para el control de tráfico
-ilegal de drogas dirigido a la Isla y cada enero, rendirá al Secretario un informe sobre
-las gestiones realizadas al amparo de este inciso.
-
-(l) Asegurará que se establezca y mantenga un registro de la incidencia criminal en Puerto Rico,
-así como estadísticas por cada área policiaca del Negociado, sobre los delitos reportados
-detallados según la naturaleza del mismo y los récords porcentuales en materia de
-esclarecimiento de actos delictivos. Estas estadísticas deben servir para permitir al
-Comisionado del Negociado de la Policía de Puerto Rico establecer estrategias que le permitan
-combatir adecuadamente la criminalidad, así como implantar iniciativas preventivas en
-aquellas áreas de mayor incidencia delictiva. El Comisionado del Negociado de la Policía de
-Puerto Rico deberá preparar un informe mensual de los delitos reportados detallados según la
-naturaleza de los mismos y los récords porcentuales en materia de esclarecimiento de actos
-
-delictivos y remitirá el mismo al Secretario, dentro de los primeros quince (15) días del mes
-próximo.
-(m)El Comisionado del Negociado deberá adoptar un modelo de recopilación, compilación y
-reporte de las estadísticas de la actividad criminal detallada según la naturaleza del delito por
-cada área policíaca del Negociado y los récords porcentuales en materia de esclarecimiento de
-actos delictivos. Este modelo o sistema debe incluir mecanismos para asegurar que se
-mantienen los más altos criterios de control de calidad en la información estadística que se
-recopila y se divulga, incluyendo auditorías anuales, tanto internas como externas. Copia de
-los informes de las auditorías serán radicados en la Oficina del Secretario y en las Secretarías
-de la Cámara de Representantes y del Senado de Puerto Rico, no más tarde del 1ro. de febrero
-de cada año.
-
-En el caso de los datos estadísticos relacionados con asesinatos/homicidios, el
-Comisionado del Negociado deberá establecer un protocolo para garantizar que no existan
-discrepancias en los datos recopilados e informados por el Instituto de Ciencias Forenses y por
-el Departamento de Salud.
-
-El Comisionado del Negociado establecerá el procedimiento que corresponda para
-asegurar que los informes mensuales por cada área policíaca del Negociado y las estadísticas
-de la criminalidad, detalladas según la naturaleza del delito, y los récords porcentuales en
-materia de esclarecimiento de actos delictivos, estén disponibles de forma actualizada, a través
-del Internet y otros medios de difusión institucionales para facilitar a los ciudadanos un acceso
-constante de dichos datos.
-(n) Con la autorización del Secretario, podrá contratar con los municipios, departamentos,
-instrumentalidades y corporaciones públicas del Gobierno de Puerto Rico para la prestación
-de servicios de seguridad adicionales cuando ello no afecte los servicios regulares de los
-miembros del Negociado. El procedimiento y tarifa para estos servicios se dispondrá por
-Reglamento.
-(o) Se faculta al Comisionado del Negociado de la Policía de Puerto Rico a coordinar y establecer
-en conjunto con los municipios la creación de las áreas especializadas aquí descritas de la
-Policía Municipal; emitir las correspondientes certificaciones a los miembros de esos Cuerpos;
-ratificar cualquier Reglamento sobre los asuntos relacionados con los Cuerpos de la Policía
-Municipal; y velar por que se cumplan con las disposiciones de la Ley Núm. 19 de 12 de mayo
-de 1977, según enmendada, conocida como “Ley de la Policía Municipal de Puerto Rico”.
-(p) Podrá ejercer toda facultad o poder necesario para el buen funcionamiento del Negociado
-siempre que no esté en conflicto con las disposiciones de esta Ley.
-(q) El Comisionado en consulta con los Municipios deberá establecer las Guías Mínimas
-Uniformes de los Códigos de Orden Público.
-(r) Se faculta al Comisionado de la Policía de Puerto Rico a evaluar las áreas de alta incidencia
-criminal para sugerir al municipio afectado la implementación de un Código de Orden Público
-o el mejoramiento del mismo de ser el caso.
-(s) Establecerá y costeará el Registro Electrónico de Artículos Hurtados, el cual deberá ser
-actualizado semanalmente, con información sobre los artículos hurtados en las Regiones
-Policiacas de Puerto Rico y que le sean notificados mediante querella a tales efectos.
-Disponiéndose, que el Comisionado dispondrá mediante reglamentación la forma en que
-funcionará el registro, y que el mismo compare la información recibida de las querellas con la
-
-información provista por las casas de empeño a las que se le haya expedido una licencia para
-operar de conformidad con lo dispuesto en la Ley 23-2011, según enmendada, conocida como
-“Ley para Regular el Negocio y las Operaciones en las Casas de Empeño”, y de todo
-comprador al que se le haya expedido una licencia de comprador de metales preciosos o piedras
-preciosas de conformidad a la Ley Núm. 18 de 21 de septiembre de 1983, según enmendada,
-conocida como “Ley de Compra y Venta de Metales y Piedras Preciosas”. La información
-provista por las casas de empeño y compradores de metales y piedras preciosas, contendrá una
-descripción de todo artículo que sea comprado y recibido en prenda por estas. Las casas de
-empeño y los compradores de metales preciosos o piedras preciosas no tendrán acceso al
-Registro, más allá del requerido para ingresar la información aquí dispuesta. De igual forma,
-el reglamento deberá disponer qué personal del Negociado de la Policía deberá semanalmente
-visitar las casas de empeño y a los compradores de piedras preciosas con el propósito de
-corroborar que la información que ellos envían a través del Registro Electrónico de Artículos
-Hurtados refleja la totalidad de los artículos que estos han comprado o recibido en prenda.
-(t) Establecer una Unidad de Crímenes Contra la Mujer y Violencia Doméstica, adscrita al
-Negociado de la Policía de Puerto Rico del Departamento de Seguridad Pública. Esta unidad
-atenderá de manera prioritaria la investigación y procesamiento de los delitos perpetrados
-contra mujeres, incluyendo el de asesinato, homicidio, agresión sexual, los casos de mujeres
-desaparecidas, secuestros, entre otros; y los casos de Violencia Domestica. Los miembros del
-Negociado de la Policía que estén adscritos a dicha unidad, deberán contar con adiestramientos
-especializados para atender, investigar y procesar los casos contra mujeres que se reporten en
-la misma y los casos de Violencia Domestica.
-(u) Expedir licencias para autorizar y calificar a los dueños, operadores y entrenadores que
-administran o manejan negocios dirigidos a la venta, alquiler o entrenamiento de perros
-guardianes dedicados a la protección de propiedades industriales, comerciales y residenciales;
-así como entrenamiento en detección de drogas narcóticas y explosivos; y entrenamiento para
-la vigilancia preventiva y protección personal. Al momento de expedir la licencia, el
-Comisionado deberá verificar que la persona que solicita ha cumplido con las correspondientes
-leyes contributivas fiscales y otras de naturaleza similar, necesarias para operar negocios en
-Puerto Rico. Será deber de todo propietario, operador o entrenador de perros guardianes de
-vigilancia preventiva y protección personal o detectores de drogas narcóticas o explosivos,
-adquirir, mediante el pago de los correspondientes derechos, una licencia expedida por el
-Negociado de la Policía, autorizándole y acreditándole a ofrecer entrenamiento especializado
-de perros. Esta licencia será requisito esencial para todos dichos propietarios, operadores y
-entrenadores y la misma será en adición a cualquier otra licencia, certificado o diploma
-expedido según los criterios de alguna entidad profesional localizada en los Estados Unidos de
-América. El Comisionado será responsable de llevar y mantener al corriente un registro de
-todos los perros requeridos a registrarse, incluyendo, a su vez, todo el historial de venta y
-alquiler.
-
-El propietario del negocio de venta, alquiler o ciertos entrenamientos de perros deberá
-llevar un registro individual de cada uno de los perros en su posesión, incluyendo las fechas de
-compra, venta y alquiler. El propietario deberá registrar en el Negociado de la Policía cada
-perro que se encuentre en su posesión dentro de los quince (15) días siguientes a su adquisición.
-Será deber de todo propietario u operador de negocio de venta, alquiler o ciertos
-
-entrenamientos de perros, además, notificar al Negociado toda venta o alquiler de perros,
-ciertos entrenamientos de perros dentro de las setenta y dos (72) horas siguientes al momento
-de la venta o alquiler, incluyendo nombre y dirección del comprador o del arrendatario, y una
-descripción del perro, así como los datos registrales de dicho perro. En caso de alquiler de
-perro, la notificación deberá especificar el periodo de tiempo comprendido en el alquiler. Todo
-perro registrado, deberá estar identificado en todo momento. Todo propietario y operador que
-deba transportar perros para alquiler deberá asegurarse de tomar todas las medidas de seguridad
-razonables para prevenir una posible fuga de dicho animal.
-
-Cuando se trate de perros guardianes bajo un contrato de alquiler será deber del
-propietario, operador, entrenador o empleado adiestrado en el manejo y cuidado de los perros
-aquí mencionados, asegurarse que se efectúen por este personal visitas de seguimiento a los
-lugares donde los perros están prestando su trabajo de seguridad, a los fines de asegurarse sobre
-las condiciones físicas del perro, del medio ambiente que lo rodea y que el abastecimiento de
-agua y comida sean necesarios. En caso de que alguna de las condiciones arriba mencionadas
-no sea la más adecuada para la seguridad o salud del perro, será deber de dicha persona corregir
-inmediatamente la condición adversa.
-
-En adición a las disposiciones que anteceden, todo dueño, operador y entrenador que
-administra o maneja un negocio dirigido a la venta, alquiler o entrenamiento de perros
-guardianes dedicados a la protección de propiedades industriales, comerciales y residenciales,
-deberá seguir las siguientes medidas de seguridad adicionales:
-
-(1) Instalar en las entradas, paredes o verjas de la propiedad, en la cual se utilizarán los
-perros, letreros de un tamaño y diseño gráfico lo suficientemente razonable para
-advertir al público en general, que dicha clase de perro es utilizada en esa propiedad.
-Dichos letreros contendrán también el nombre del negocio arrendador, la dirección
-física del negocio y un número de teléfono accesible las 24 horas del día.
-
-(2) Se prohíbe a todo propietario de un establecimiento industrial o comercial abierto al
-público, poseer perros guardianes en dicho establecimiento o sus alrededores, a menos
-que se haya fijado en cada entrada de dicho edificio o sus alrededores letreros de un
-tamaño y un diseño gráfico lo suficientemente razonables para advertir al público en
-general, que dicha clase de perro es utilizada en ese establecimiento y sus alrededores.
-
-Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser delegadas
-en cualquier miembro del Negociado que el Comisionado determine.
-
-Artículo 2.05. — Comisionado Asociado del Negociado; Facultades y Deberes. (25 L.P.R.A.
-§ 3535)
-
-(a) El Comisionado del Negociado, con el consentimiento del Secretario, nombrará un
-Comisionado Asociado quien le asistirá en sus funciones operacionales y de supervisión. En
-caso de ausencia o incapacidad temporal del Comisionado del Negociado, el Comisionado
-Asociado le sustituirá y ejercerá todas las facultades, poderes y deberes de éste durante dicha
-ausencia o incapacidad. En caso de muerte, renuncia o separación del Comisionado del
-Negociado, el Comisionado Asociado ejercerá interinamente todas las funciones de aquél
-como Comisionado del Negociado, mientras dure dicha vacante.
-
-(b) El Comisionado Asociado tendrá a su cargo, además, todos aquellos asuntos que le sean
-encomendados por el Comisionado del Negociado que viabilicen el descargo y despacho de
-las funciones inherentes a su cargo, incluyendo aquellas funciones encomendadas
-expresamente por ley al Comisionado del Negociado. Devengará un salario anual a ser fijado
-por el Comisionado del Negociado, con el consentimiento del Secretario.
-
-(c) La posición de Comisionado Asociado será clasificada bajo el servicio de confianza y la
-persona nombrada a ésta ocupará el cargo a discreción del Comisionado del Negociado y con
-el consentimiento del Secretario. Empero, la persona que ocupe este cargo evidenciará haber
-obtenido, como mínimo, un grado académico de maestría de una institución universitaria
-debidamente acreditada.
-
-(d) El Comisionado Asociado podrá portar armas de fuego para su protección personal y la de su
-familia, aun después de haber cesado en su posición y mientras demuestre estar mental y
-moralmente capacitado.
-
-Artículo 2.06. — Comisionados Auxiliares. (25 L.P.R.A. § 3536)
-
-El Comisionado del Negociado, con el consentimiento del Secretario, podrá designar
-Comisionados Auxiliares que servirán en dichas posiciones a discreción del Comisionado. La
-posición de los Comisionados Auxiliares será clasificada bajo el servicio de confianza y su salario
-será fijado por el Comisionado del Negociado, con el consentimiento del Secretario, mediante
-reglamento, tomando en consideración la complejidad de las funciones asignadas. El salario
-asignado a los Comisionados Auxiliares nunca será igual o mayor al que recibe el Comisionado
-Asociado.
-
-Artículo 2.07. — Miembros del Negociado de la Policía; Ingreso y Reingreso. (25 L.P.R.A. §
-3537)
-
-El Secretario establecerá, mediante reglamento, los requisitos de ingreso y reingreso de todo
-miembro del Negociado de la Policía y tendrá la autoridad para entender en dichos asuntos. Sin
-embargo, dicha reglamentación establecerá que toda persona de dieciocho (18) años o más,
-ciudadano(a) americano(a) o extranjero(a) legalmente autorizado a trabajar conforme a la
-legislación aplicable, pueda solicitar ser cadete en el Negociado de la Policía, cumpliendo con el
-resto de los requisitos de reclutamiento existentes en el Reglamento vigente del NPPR. Dispondrá,
-además, que el policía tendrá que someter evidencia del progreso de cumplimiento con el requisito
-académico a los dos (2) años de su ingreso al NPPR. La edad máxima de ingreso al Negociado de
-la Policía será hasta los cuarenta y seis (46) años y la edad de reingreso hasta los cincuenta (50)
-años.
-
-Todos los miembros del Negociado de la Policía que ingresen a partir del 1ro de julio de 2021
-tendrán tres (3) años, contados a partir de haber juramentado como cadete, para terminar un grado
-asociado o su equivalente, debidamente otorgado por una institución acreditada a nivel estatal y
-federal. De no cumplir con dicho requisito en el tiempo determinado anteriormente, será separado
-del servicio.
-
-Artículo 2.08. — Traslados. (25 L.P.R.A. § 3538)
-
-Será política del Negociado la rotación de sus miembros a fin de capacitarlos en las variadas
-funciones operacionales del Negociado. El Comisionado tendrá amplia facultad y discreción para
-considerar y ordenar los traslados de cualquiera de los miembros del Negociado de la Policía que
-entienda necesarios para la mejor utilización y distribución del recurso humano mientras se
-garantiza la excelencia y eficiencia en la prestación de los servicios.
-
-En el caso de mujeres policías embarazadas que así lo soliciten, el Comisionado del Negociado
-de la Policía vendrá obligado a reubicarlas temporeramente a la unidad de trabajo más cercana a
-su residencia, una vez presenten un certificado médico que acredite su estado de gestación. Una
-vez culmine el tiempo de la licencia de maternidad a la que tiene derecho, ésta se reincorporará a
-la unidad de trabajo de procedencia, según lo requieran las necesidades de servicio.
-
-Salvo aquellos traslados que se realicen a petición del miembro del Negociado, todo traslado
-dispuesto por el Comisionado se presumirá que obedece a una exigencia de servicio.
-
-Artículo 2.09. — Jornada de Trabajo. (25 L.P.R.A. § 3539)
-
-(a) La jornada legal de trabajo de la Policía será no mayor de ocho (8) horas diarias, ni mayor de
-cuarenta (40) horas a la semana. Los miembros de la Policía que presten servicios de naturaleza
-administrativa, ejecutiva y de supervisión y los que estén sometidos a cursos de adiestramiento
-ofrecidos o auspiciados por el Departamento, estarán excluidos de las disposiciones de este
-Artículo, correspondiendo al Comisionado la fijación de sus respectivos horarios de trabajo,
-tanto diaria como semanalmente y la concesión de días libres. Los demás miembros de la
-Policía que trabajen en exceso de la jornada aquí establecida, tendrán derecho a que se les
-pague las horas trabajadas en exceso de tal jornada a razón de tiempo y medio.. Disponiéndose,
-que todo miembro de la Policía que trabaje en exceso de la jornada legal tendrá la opción de
-sustituir el pago en metálico de las horas extras a que tenga derecho por su equivalente en
-tiempo compensatorio.
-
-(b) El Comisionado del Negociado de la Policía de Puerto Rico, en consulta con el Secretario,
-determinará el procedimiento para la autorización, justificación y pago de horas extras. Toda
-solicitud de pago por horas extras que no cumpla con todos los requisitos dispuestos en el
-reglamento será nula y no procederá su pago.
-
-(c) El pago de las horas extras deberá hacerse dentro de un término máximo de cuarenta y cinco
-(45) días. Se exime del cumplimiento del término antes establecido cuando las horas en exceso
-de la jornada regular de trabajo sean prestadas en una situación donde, en aras de la seguridad
-nacional, resulta pertinente la prestación de vigilancia extraordinaria. El Gobernador deberá
-acreditar la existencia de tal situación de carácter excepcional para que el Secretario pueda ser
-eximido de los términos establecidos.
-
-(d) El ingreso devengado por concepto de las horas extras trabajadas por un Policía, según este
-funcionario es definido en esta Ley, no estará incluido en el ingreso bruto y estará exento de
-tributación.
-
-(e) Los miembros de la Policía vendrán obligados a trabajar en exceso de la jornada legal de
-trabajo aquí establecida, en los siguientes casos:
-
-(1) En caso de fuerza mayor o emergencia, tales como terremotos, incendios, inundaciones,
-huracanes, períodos eleccionarios, motines y cualesquiera otros que fueren declarados
-como tales por el Gobernador.
-
-(2) Cuando por necesidad del servicio y para beneficio del servicio público, ello fuere
-necesario, según lo determine el Comisionado de la Policía.
-
-(f) El tiempo que los miembros invierten en los tribunales de justicia en calidad de testigos, citados
-mediante orden para comparecer oficialmente ante cualquier funcionario, organismo o
-comisión gubernamental o municipal, se considerará como de naturaleza oficial y será
-computado a los efectos de la jornada legal de trabajo.
-
-(g) El tiempo que un miembro de la Policía que estuviere franco o disfrutando de licencia empleare
-en asuntos oficiales del servicio, le será considerado como tiempo trabajado a los fines de su
-jornada legal y para el cómputo del pago por cualesquiera horas trabajadas en exceso de ésta,
-siempre que presente el correspondiente informe acreditativo de su labor e intervención.
-
-Artículo 2.10. — Policías francos de servicio. (25 L.P.R.A. § 3540)
-
-Para los efectos de cualquier intervención a los fines del cumplimiento de las disposiciones de
-esta Ley, los miembros del Negociado de la Policía conservarán su condición como tales en todo
-momento y en cualquier sitio en que se encontraren dentro de la jurisdicción del Gobierno de
-Puerto Rico, aun cuando estuvieren francos de servicio. A esos efectos, tendrán todos los deberes
-y atribuciones que por las disposiciones de esta Ley se imponen a los miembros del Negociado de
-la Policía. No obstante lo aquí dispuesto, los miembros del Negociado de la Policía podrán
-dedicarse en su tiempo libre a otras tareas, oficios o profesiones en la empresa privada, siempre y
-cuando dichas funciones no sean contrarias a los objetivos y propósitos que por las disposiciones
-de esta Ley se le confieren al Negociado de la Policía.
-
-Se faculta al Comisionado, previa consulta con el Secretario, a establecer por reglamento
-interno las tareas, oficios y profesiones que, conforme a lo anteriormente dispuesto, podrán ejercer
-los miembros del Negociado de la Policía fuera de su jornada legal de trabajo, el máximo de horas
-que podrán trabajar y aquellas otras condiciones necesarias, según los propósitos de esta Ley.
-
-Los miembros del Negociado de la Policía autorizados por el Comisionado a dedicarse en su
-tiempo libre a otras tareas, oficios o profesiones en la empresa privada, no incompatibles con los
-objetivos o propósitos de esta Ley, podrán utilizar su arma de reglamento en el desempeño de tales
-funciones siempre que esta actividad esté protegida por un seguro de responsabilidad y se acredite
-fehacientemente este hecho al Comisionado.
-
-Artículo 2.11. — Rangos. (25 L.P.R.A. § 3541)
-
-(a) Los rangos de los miembros del Negociado de la Policía serán los que se establezcan
-administrativamente conforme a las mejores prácticas policiacas y lo requerido por el Acuerdo
-para la Reforma de la Policía.
-
-(b) El Negociado de la Policía estará constituido en un sistema de organización unificada en el
-cual el Comisionado, en consulta con el Secretario, podrá determinar el mejor uso de los
-recursos humanos según se dispone en esta Ley.
-
-(c) En lo que respecta a los miembros del Sistema de Rango, no aplicarán las disposiciones de la
-Ley 8-2017, conocida como “Ley para la Administración y Transformación de los Recursos
-Humanos en el Gobierno de Puerto Rico” en lo referente a movilidad, reclutamiento,
-evaluaciones, traslados y ascensos. Tales asuntos estarán regidos por la reglamentación interna
-que a esos efectos adopte el Comisionado.
-
-Artículo 2.12. — Prohibición para Organizar otros Cuerpos de Policía. (25 L.P.R.A. § 3542)
-
-Ningún municipio, departamento, agenda o instrumentalidad podrá organizar, ni comisionar
-cuerpo alguno de Policía, excepto en los casos autorizados por la Ley 107-2020, según enmendada.
-Ello será sin perjuicio del poder constitucional que ostenta la Asamblea Legislativa para
-reorganizar los departamentos ejecutivos de Puerto Rico.
-
-Artículo 2.13. — Agentes del Negociado de la Policía de Puerto Rico; facultades. (25 L.P.R.A.
-§ 3543)
-
-Las facultades, poderes y funciones de investigar delegadas en esta Ley al Negociado de la
-Policía de Puerto Rico, serán ejercidos por Agentes del Negociado que estarán facultados para:
-
-(1) denunciar;
-(2) arrestar;
-(3) diligenciar órdenes de los tribunales; y
-(4) poseer y portar armas de fuego.
-
-Artículo 2.14. — Agentes encubiertos; Disposiciones Especiales. (25 L.P.R.A. § 3544)
-
-El Secretario y el Comisionado deberán tomar todas las medidas administrativas necesarias
-para garantizar la seguridad y la secretividad de la identidad de los encubiertos, y en cumplimiento
-al Acuerdo para la Reforma de la Policía de Puerto Rico.
-
-Solamente se podrá utilizar a los agentes encubiertos para investigaciones de estricto orden
-criminal. Bajo ninguna circunstancia una persona menor de dieciocho (18) años podrá ser reclutada
-para realizar las labores de un agente encubierto.
-
-Artículo 2.15. — Agentes Especiales. (25 L.P.R.A. § 3545)
-
-El Gobernador podrá aumentar los miembros del Negociado de la Policía de Puerto Rico
-autorizando el alistamiento de agentes especiales por el tiempo que él juzgare necesario. Este
-alistamiento lo llevará a cabo el Secretario, de acuerdo con las disposiciones que al efecto contenga
-el Reglamento.
-
-Artículo 2.16. — Protección al Gobernador, Secretario, Funcionarios y Ex-funcionarios. (25
-L.P.R.A. § 3546)
-
-(a) El Negociado de la Policía de Puerto Rico tendrá la responsabilidad de proveer seguridad y
-protección al Gobernador de Puerto Rico y a su familia durante el término de su incumbencia.
-
-(b) Además, tendrá la responsabilidad de proveer seguridad y protección al Secretario de
-Seguridad durante el término de su incumbencia.
-
-(c) Aquellos funcionarios o ex funcionarios a quienes el Negociado de la Policía les provea
-servicio de escolta, seguridad y protección sólo tendrán derecho a recibirlo en la jurisdicción
-o territorio de Puerto Rico, con excepción del Gobernador de Puerto Rico.
-
-Artículo 2.17. — Reservistas. (25 L.P.R.A. § 3547)
-
-(a) El Comisionado, con el consentimiento del Secretario, podrá contratar a cualquier veterano del
-Negociado de la Policía de Puerto Rico que se haya pensionado por retiro obligatorio por razón
-de edad, o por años de servicio, bajo el sistema de pensión o retiro creado en virtud de las leyes
-de Puerto Rico, para trabajar en el Negociado de la Policía de Puerto Rico como reservista,
-previa evaluación y certificación de la Junta de Evaluación Médica de que sus condiciones
-físicas y mentales le permitan desempeñar sus labores sujeto a la reglamentación que éste
-establezca y sin menoscabo de la pensión que dicho pensionado recibe por disposición de ley.
-
-(b) El Comisionado del Negociado, con el consentimiento del Secretario, fijará el tiempo y
-retribución de los reservistas, los cuales no excederán de la jornada completa de ocho (8) horas
-ni del sueldo máximo que le correspondería a un empleado de jornada completa que
-desempeñare la misma labor.
-
-(c) El reservista contratado por disposición de este Artículo recibirá, además, la pensión a que
-tiene derecho bajo la Ley Núm. 447 de 15 de mayo de 1951, según enmendada, o bajo cualquier
-otro sistema de pensión o retiro creado en virtud de las leyes de Puerto Rico. A esos efectos,
-se exceptúan a los reservistas contratados de la aplicación del Artículo 1 de la Ley Núm. 187
-de 2 de mayo de 1952 y del Artículo 4 de la Ley Núm. 40 de 15 de junio de 1959, según
-enmendadas. La contratación de dicho reservista no menoscabará cualquier beneficio o
-derecho adquirido que disfrute como pensionado.
-
-(d) A las personas contratadas de conformidad con este Artículo no se les computará para efectos
-de retiro el tiempo que trabajen como reservistas, ni se les hará descuento alguno en ese sentido.
-
-Artículo 2.18. — Policías Auxiliares. (25 L.P.R.A. § 3548)
-
-El Policía Auxiliar tendrá responsabilidades similares a un agente del Negociado. Un
-ciudadano que desee ser Policía Auxiliar deberá cumplir con los requisitos establecidos mediante
-reglamento. Así mismo, los rangos de los Policías Auxiliares y los requisitos para su adjudicación
-serán conforme a las disposiciones de la reglamentación creada para ello.
-
-Una vez nombrado el candidato, éste deberá recibir un adiestramiento inicial según el
-programa aprobado por el Secretario quien establecerá los distintivos a ser utilizados por estos
-funcionarios estatales.
-
-Los Policías Auxiliares estarán incluidos en el concepto de “Agentes de Orden Público”,
-mientras se encuentren en el desempeño de sus deberes como tales y gozarán de absoluta
-protección y beneficio que por ley se proveen, incluyendo los beneficios de la Ley Núm. 45 de 18
-de abril de 1935, según enmendada, conocida como “Ley de Compensaciones por Accidentes del
-Trabajo”.
-
-En caso de accidente o enfermedad del trabajo y a los efectos del pago de dieta o compensación
-como tales, se estimará el salario semanal correspondiente a la compensación mínima establecida
-por ley. El Secretario negociará y pagará una prima anual para esos propósitos a la Corporación
-del Fondo del Seguro del Estado.
-
-Artículo 2.19. — Normas aplicables a Determinadas Gestiones de Miembros de la Policía.
-(25 L.P.R.A. § 3549)
-
-Dada la naturaleza especial de los servicios que presta la Policía de Puerto Rico, se establecen
-las siguientes normas:
-(a) Los miembros de la Policía no podrán hacer propaganda ni ninguna otra gestión a favor o en
-
-contra de cualquier partido político ni candidato a cargo público o político, mientras estén en
-servicio o en uniforme.
-(b) Se prohíbe toda gestión de parte de miembros de la Policía para que, mediante el uso o empleo
-de influencias extrañas a las normas establecidas mediante reglamento o ley, se les concedan
-traslados, ascensos o cualquier otro beneficio personal dentro de la Policía de Puerto Rico.
-(c) Los miembros de la Policía que estén en servicio podrán recibir descuentos en establecimientos
-de comida siempre y cuando dicho establecimiento así lo ofrezca voluntariamente. Ningún
-miembro de la Policía podrá ofrecer ningún servicio o beneficio a cambio de recibir dicho
-descuento.
-(d) Se autoriza a todo miembro del Negociado que haya recibido entrenamiento en el uso y manejo
-de armas de fuego, a que utilicen el arma de reglamento y adquieran municiones para
-propósitos de práctica en clubes, armerías u organizaciones de tiro al blanco, sujeto a la
-reglamentación que a esos efectos adopte el Comisionado del Negociado, con el
-consentimiento del Secretario.
-
-Artículo 2.20. — Medidas Disciplinarias. (25 L.P.R.A. § 3550)
-
-El Comisionado determinará por reglamento las faltas administrativas de los miembros del
-Negociado de la Policía de Puerto Rico que conllevaren medidas correctivas no punitivas y/o
-acciones disciplinarias. Dichas faltas estarán clasificadas en infracciones, faltas leves o faltas
-graves. El Reglamento, a su vez, dispondrá el procedimiento aplicable para la investigación y
-adjudicación, así como las sanciones aplicables a cada tipo de falta.
-
-De no estar conforme con alguna decisión del Comisionado imponiendo algún castigo, el
-miembro concernido podrá apelar el caso ante la Comisión de Investigación, Procesamiento y
-Apelación creada mediante la Ley Núm. 32 de 22 de mayo de 1972. La apelación deberá
-presentarse en o antes de treinta (30) días después de la notificación de la determinación final sobre
-la medida disciplinaria impuesta.
-
-El Comisionado tendrá autoridad para suspender sumariamente de empleo a cualquier
-miembro del Negociado de la Policía de Puerto Rico cuando la conducta del miembro de Policía
-de Puerto Rico consista en el uso ilegal de fondos públicos, si es que aún no se le ha determinado
-causa para arresto o acusación por un delito grave, o cuando exista base razonable para creer que
-este constituye un peligro real y significativo para la salud, vida o moral de los empleados o la
-ciudadanía. En tales casos, el Comisionado hará que se formulen los correspondientes cargos
-
-administrativos, los cuales investigará y resolverá a la brevedad posible, imponiendo la acción
-disciplinaria que estime razonable o disponiendo que vuelva al servicio dicha persona si a su juicio
-los hechos lo justificaren.
-
-El Comisionado tendrá autoridad para suspender sumariamente de empleo y sueldo a cualquier
-miembro del Negociado de la Policía de Puerto Rico cuando se haya encontrado causa para arresto
-o acusación por cometer un delito grave.
-
-Cuando un miembro estuviere suspendido de empleo, o de empleo y sueldo, estará inhabilitado
-para ejercer sus funciones. Tampoco disfrutará de los derechos y privilegios que por ley se
-conceden a los policías mientras dure la suspensión.
-
-Artículo 2.21. — Consejos Comunitarios de Seguridad, Creación. (25 L.P.R.A. § 3551)
-
-El Comisionado determinará mediante reglamentación interna todo lo relativo a los Consejos
-Comunitarios de Seguridad conforme a las mejores prácticas policiacas y lo dispuesto en el
-Acuerdo para la Reforma de la Policía.
-
-Al finalizar cada año fiscal, el Comisionado someterá al Secretario un informe sobre la relación
-de consejos comunitarios de seguridad por municipio. De igual forma, el informe debe contener
-los logros del año fiscal finalizado, al igual que las metas y objetivos del próximo año fiscal.
-
-Artículo 2.21-A. — Unidad de Códigos de Orden Público; creación, facultades, funciones,
-deberes y responsabilidades. (25 L.P.R.A. § 3551a)
-
-Se crea la Unidad de Códigos de Orden Público, adscrita al Negociado de la Policía de Puerto
-Rico, con el objetivo primordial de promover la adopción de Códigos de Orden Público por parte
-de los municipios, como instrumento de seguridad pública ciudadana de conformidad con las
-disposiciones de esta Ley.
-
-La Unidad de Códigos de Orden Público trabajará en estrecha colaboración con los alcaldes, y
-en los municipios en los que haya Policía Municipal, con el funcionario que el Municipio designe
-con el Comisionado de la Policía Municipal y con el Comandante de Distrito.
-
-Además, trabajará en estrecha colaboración con el Departamento de Justicia, el Departamento
-de la Familia, la Oficina para el Desarrollo Socioeconómico y Comunitario, el Departamento de
-Educación, el Departamento de la Vivienda, el Departamento de Transportación y Obras Públicas
-y cualquier otra agencia estatal o federal. Asimismo, se ordena a las demás agencias del Gobierno
-de Puerto Rico a brindar el apoyo necesario para el logro de los objetivos establecidos en este
-Artículo.
-
-La Unidad de Códigos de Orden Público tendrá las siguientes facultades, funciones, deberes y
-responsabilidades:
-
-a. Asesorar y asistir cuando sea necesario y a petición de los municipios, sobre los
-procesos de participación ciudadana para la elaboración e implantación de los Códigos
-de Orden Público. La Unidad de Códigos de Orden Público del Negociado de la Policía
-de Puerto Rico se encargará de que la participación ciudadana constituya un elemento
-fundamental en la configuración e implantación de los mismos. Igualmente, se
-asegurará de que los Códigos reflejen los intereses y necesidades de las comunidades
-en los entornos reglamentado por éstos.
-
-b. Promover y colaborar en la integración de todos los esfuerzos gubernamentales para
-lograr el rescate de los espacios públicos mediante la adopción de Códigos de Orden
-Público.
-
-c. Asistir a los municipios en las propuestas que éstos deseen someter para la utilización
-de fondos estatales o federales en la adopción e implantación de los Códigos de Orden
-Público.
-
-d. Realizar visitas periódicas para dar seguimiento a los resultados de la implantación de
-los Códigos de Orden Público para asegurar el logro de los objetivos del programa.
-
-e. Asegurar el fiel cumplimiento de las leyes que dispongan sobre el uso de los fondos
-para los propósitos de adopción de los Códigos de Orden Público, la compra de equipo
-o reclutamiento y adiestramiento de agentes de orden público.
-
-f. Asegurar que los agentes del orden público estatales y municipales estén debidamente
-adiestrados para asegurar el cumplimiento de los Códigos de Orden Público. Esto será
-mediante reuniones mensuales que serán coordinadas por el funcionario asignado por
-el municipio, el Comisionado Municipal y el Comandante de Distrito en coordinación
-con la Unidad de Códigos de Orden Público. Dichas reuniones mensuales serán
-conforme a lo establecido en la Orden Administrativa OA-2017-2 del Negociado de la
-Policía de Puerto Rico.
-
-g. Evaluar periódicamente la implantación, efectos y resultados de los Códigos de Orden
-Público en los municipios y referir los informes con sus conclusiones y
-recomendaciones a los alcaldes y legislaturas municipales correspondientes.
-
-h. La Unidad del Código de Orden Público en conjunto con los municipios deberán
-adoptar un programa permanente de orientación a las comunidades.
-
-i. Cualquier otra función o encomienda que entienda prudente y razonable para adelantar
-los propósitos y objetivos que se establecen en este Artículo.
-
-Artículo 2.22. — Acuerdos de Integración. [Nota: La Ley 64-2024 añadió este nuevo Artículo y renumeró el
-
-subsiguiente]
-
-Se faculta a los Municipios y al Negociado de la Policía de Puerto Rico a que, de manera
-voluntaria de ambas Partes, mediante la firma de un Acuerdo de Integración, y sujeto a la
-reglamentación que adopte el Comisionado, previa consulta con el Secretario, se transfieran
-policías municipales a dicho Negociado. Como parte de la reglamentación se establecerá, como
-requisitos mínimos los siguientes: que la firma del Acuerdo estará sujeto a la disponibilidad de
-fondos por parte del Negociado de la Policía de Puerto Rico; que el policía municipal a ser
-transferido tendrá que contar al menos con un Grado Asociado, y con un adiestramiento de
-novecientas (900) horas de la Academia del Negociado de la Policía de Puerto Rico, al amparo del
-Acuerdo de la Reforma Sostenible de la Policía de Puerto Rico; haber sido adiestrado con todos
-los cursos exigidos por dicho Acuerdo; cumplir con todos los requisitos de reclutamiento
-establecidos en el Reglamento de Personal de la Policía de Puerto Rico. Una vez pasen a formar
-parte del Negociado de la Policía de Puerto Rico, se regirá su conducta y deberes por toda la
-reglamentación existente en dicho Negociado.
-
-Artículo 2.23. — Cláusula de Salvedad. (25 L.P.R.A. § 3552)
-
-El Negociado de la Policía de Puerto Rico será el sucesor para todos los fines legales de la
-Policía de Puerto Rico, según dicho cuerpo operaba bajo la Ley 53-1996, según enmendada,
-conocida como “Ley de la Policía de Puerto Rico”.
-
-Cualquier referencia a la Policía de Puerto Rico y/o al Superintendente de la Policía en
-cualquier reglamento, Orden Ejecutiva u otro documento oficial del Gobierno de Puerto Rico, se
-entenderá que se refiere al Negociado de la Policía de Puerto Rico, creado mediante esta Ley.
-Igualmente se entenderá que toda ley en la cual se haga referencia a la Policía de Puerto Rico y/o
-al Superintendente de la Policía, queda enmendada a los efectos de ser sustituidas por el Negociado
-de la Policía de Puerto Rico y el Comisionado del Negociado de la Policía, respectivamente,
-siempre que sus disposiciones no estén en conflicto con las disposiciones o fines del mismo.
-
-En caso de duda la interpretación de esta Ley, se deberá optar por la interpretación que adelante
-los propósitos del estatuto y que sea consistente con el Acuerdo para la Reforma de la Policía.
-
-CAPÍTULO 3. — NEGOCIADO DEL CUERPO DE BOMBEROS DE PUERTO RICO
-
-Artículo 3.01. — Negociado del Cuerpo de Bomberos de Puerto Rico. (25 L.P.R.A. § 3561)
+Artículo 2.01. — Negociado del Cuerpo de Bomberos de Puerto Rico. (25 L.P.R.A. § 3561)
 
 Se crea, en el Gobierno de Puerto Rico, un organismo civil de orden público que se denominará
 “Negociado del Cuerpo de Bomberos de Puerto Rico”. El Negociado estará adscrito al
@@ -1733,7 +1008,7 @@ y combatir fuegos, salvar vidas, garantizar a los ciudadanos en general una prot
 contra incendios, así como determinar, una vez ocurrido el siniestro, el origen y las causas del
 incendio.
 
-Artículo 3.02. — Negociado del Cuerpo de Bomberos; Autoridad. (25 L.P.R.A. § 3562)
+Artículo 2.02. — Negociado del Cuerpo de Bomberos; Autoridad. (25 L.P.R.A. § 3562)
 
 La autoridad suprema en cuanto a la dirección del Negociado del Cuerpo de Bomberos será
 ejercida por el Gobernador de Puerto Rico, pero la administración y supervisión inmediata estará
@@ -1744,7 +1019,7 @@ las operaciones diarias del Negociado de Bomberos.
 El Comisionado del Negociado del Cuerpo de Bomberos será nombrado por el Gobernador
 con el consentimiento del Senado. La posición de Comisionado del Negociado será clasificada
 bajo el servicio de confianza y la persona nombrada ocupará el cargo a discreción del Gobernador.
-La persona que ocupe este cargo deberá tener el grado académico universitario de Bachillerato o
+La persona que oc upe este cargo deberá tener el grado académico universitario de Bachillerato o
 al menos seis (6) años de experiencia en las áreas que maneja el Negociado, así como
 conocimientos y destrezas en administración y supervisión.
 
@@ -1758,7 +1033,7 @@ Inspectores.
 Los rangos de Capitán, Teniente y Sargento estarán en el Servicios de Carrera y tendrán a su
 cargo las funciones que por reglamento se establezcan.
 
-Artículo 3.03. — Definiciones. (25 L.P.R.A. § 3563)
+Artículo 2.03. — Definiciones. (25 L.P.R.A. § 3563)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
@@ -1769,6 +1044,7 @@ luces y puertas de emergencia, así como válvulas y tubos de sistemas de rociad
 fuegos.
 (b) “Establecimiento comercial” — Significa cualquier edificio, estructura o solar cuyo uso sea
 para el expendio o venta de mercancía, para realizar transacciones de negocios o rendir
+
 servicios profesionales. Entre éstos se incluyen, pero no se limitan a, restaurantes, estaciones
 de gasolina, tiendas, bancos, barberías, estaciones de radio, estaciones de televisión,
 supermercados, ferreterías, farmacias, consultorios médicos y oficinas de abogados.
@@ -1797,13 +1073,12 @@ como tal por el Departamento de Transportación Federal e incluido en la Secció
 la Subparte B de la Parte 172 del Título 49 del Código de Reglamentación Federal, (49 CFR
 172.101) que exceda la cantidad máxima neta por sustancia permitida a ser transportada en una
 nave de carga aérea en un solo paquete, según lo dispuesto por esta reglamentación y que
-
 cumpla con los requerimientos de clase de peligro según se establecen en las Subpartes C a la
 J de la Parte 173 del Título 49 del Código de Reglamentación Federal. También será parte de
 esta definición cualquier químico peligroso según descrito en la Subparte A de la Parte 370 del
 Título 40 del Código de Reglamentación Federal, (40 CFR 370).
 
-Artículo 3.04. — Comisionado del Cuerpo de Bomberos; Deberes y Poderes. (25 L.P.R.A. §
+Artículo 2.04. — Comisionado del Cuerpo de Bomberos; Deberes y Poderes. (25 L.P.R.A. §
 3564)
 
 El Comisionado del Cuerpo de Bomberos tendrá entre sus funciones los deberes y poderes que
@@ -1815,6 +1090,7 @@ Bomberos y el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 
 pertinente para los miembros del Negociado, según sea necesario por las necesidades del
 servicio. No obstante, estas modificaciones no alterarán los derechos, rangos, compensación y
+
 beneficios que los miembros del Negociado del Cuerpo de Bomberos ostentaban previo a la
 vigencia de esta Ley.
 (c) Adoptar mediante reglamento interno, previa aprobación del Secretario, el uniforme que sus
@@ -1843,32 +1119,27 @@ isla, mientras dure el evento o la alarma de incendio, sobre todos los aparatos,
 personal encomendados. Podrá expedir de tiempo en tiempo las órdenes de emergencia que
 considere necesarias para el gobierno de los encargados de distrito, los bomberos a sueldo y
 los bomberos voluntarios.
-
 (i) Solicitar y recibir donativos de dinero y bienes muebles e inmuebles del gobierno federal o de
 cualquier persona natural, entidad pública o privada, ya sea en fideicomiso o en propiedad, o
 en cualquiera otra forma. Disponiéndose, que las donaciones se utilizarán exclusivamente para
 cumplir los objetivos de esta Ley.
-
 (j) Colaborar y asesorar a aquellas personas que así lo soliciten en la preparación de los planes de
 evacuación de edificios y estructuras en situaciones de incendio o emergencia y en la ejecución
 de los ejercicios de simulacro de estos planes.
-
 (k) Adoptar reglas y reglamentos para la observancia de las debidas condiciones de seguridad,
 medios de egreso y para evitar incendios en sitios de recreo y deportes, en las industrias,
 establecimientos comerciales, escuelas, hoteles, hospitales, en los edificios destinados a
 exhibiciones, asambleas o espectáculos públicos, edificios multipisos de uso comercial, así
 como áreas comunes de edificios multipisos de uso residencial, vías públicas, así como en
 cualquier otro edificio, estructura o solar que no sea de uso residencial.
-
 (l) Adoptar reglas y reglamentos para establecer la cabida máxima de personas permitida en
 aquellos edificios o estructuras destinados a exhibiciones, asambleas, espectáculos públicos o
+
 de uso comercial con el propósito de brindar las debidas condiciones de seguridad para un
 rápido desalojo de sus ocupantes.
-
 (m) Cobrar, conforme los reglamentos que se establezcan a dichos fines, por las inspecciones de
 edificaciones, apartamentos, locales, terrenos o cualquier estructura privada o cuasi pública
 que se realicen.
-
 (n) Solicitar y obtener de cualquier industria o establecimiento comercial que utilice, almacene o
 produzca materiales peligrosos, una notificación por escrito de la presencia de dichos
 materiales peligrosos en su solar, edificio o estructura. La notificación solicitada deberá
@@ -1896,17 +1167,15 @@ reparación de cualquier hidratante que así lo requiera.
 (q) Desarrollar un plan de orientación a la ciudadanía sobre la importancia de prevenir incendios
 y proteger los hidrantes.
 
-(r) Realizar Inspecciones según dispuesto en el Artículo 3.06 de esta Ley.
-
+(r) Realizar Inspecciones según dispuesto en el Artículo 2.06 de esta Ley.
 (s) Imponer multas hasta un máximo de diez mil (10,000) dólares por la violación de las leyes o
+
 reglamentos de seguridad o el incumplimiento a las órdenes, resoluciones o decisiones que
 emita al amparo de éstos.
-
 (t) Ordenar el desalojo temporero de cualquier solar, edificio o estructura que no sea de uso
 residencial, cuando se determine que la violación a leyes y reglamentos de seguridad y
 prevención de incendios constituye un grave riesgo a la seguridad de las personas o a la
 propiedad.
-
 (u) Por la presente se faculta al Comisionado de Bomberos de Puerto Rico, para administrar la
 flota vehicular del Negociado. Previa autorización del Secretario de Seguridad Pública, el
 Comisionado tendrá la responsabilidad de comprar y velar por el debido mantenimiento y
@@ -1915,23 +1184,22 @@ o contratar con talleres privados el mantenimiento y reparación de las unidades
 todas aquellas que se adquieran en el futuro. El Comisionado de Bomberos podrá adoptar la
 reglamentación que para estos propósitos ha establecido la Administración de Servicios
 Generales del Gobierno de Puerto Rico y se regirá estrictamente por las normas fiscales del
+
 Departamento de Hacienda. En la manera que estén disponibles fondos, sean estatales,
 federales, asignaciones especiales u otros, se incluirá en los camiones de extinción el equipo
 de rescate, incluyendo el equipo de extricación.
-
 (v) Con autorización del Secretario del Departamento, podrá formalizar contratos, acuerdos
 colaborativos y cualquier otro instrumento que fuere necesario o conveniente en el ejercicio de
 sus poderes, lo mismo que contratar los servicios profesionales necesarios con individuos,
 grupos, corporaciones, agencias federales, el Gobierno de los Estados Unidos de América y
 Puerto Rico, sus agencias o subdivisiones políticas.
-
 (w) Podrá ejercer toda facultad o poder necesario para el buen funcionamiento del Negociado
 siempre que no esté en conflicto con las disposiciones de esta Ley.
-Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser
 
+Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser
 delegadas en cualquier miembro del Negociado que el Comisionado determine.
 
-Artículo 3.05. — Bomberos Voluntarios. (25 L.P.R.A. § 3565)
+Artículo 2.05. — Bomberos Voluntarios. (25 L.P.R.A. § 3565)
 
 Se crea un Cuerpo de Bomberos Voluntarios al servicio de la comunidad puertorriqueña. Estará
 integrado por vecinos de la comunidad a la cual habrán de servir en calidad de voluntarios. El
@@ -1947,7 +1215,7 @@ o empleo regular. El Secretario, previo acuerdo con el Administrador de la Corpo
 del Seguro del Estado, pagará una prima anual como cubierta de protección para todos los
 Bomberos Voluntarios.
 
-Artículo 3.05A. — Jornada de Trabajo. (25 L.P.R.A. § 3565a) [Nota: La Ley 91-2020 añadió este nuevo
+Artículo 2.05A. — Jornada de Trabajo. (25 L.P.R.A. § 3565a) [Nota: La Ley 91-2020 añadió este nuevo
 
 Artículo]
 
@@ -1987,7 +1255,7 @@ mediante orden para comparecer oficialmente ante cualquier funcionario, organism
 comisión gubernamental o municipal, se considerará como de naturaleza oficial y será
 computado a los efectos de la jornada legal de trabajo.
 
-Artículo 3.06. — Inspecciones. (25 L.P.R.A. § 3566)
+Artículo 2.06. — Inspecciones. (25 L.P.R.A. § 3566)
 
 Cualquier miembro del Negociado que esté debidamente autorizado por el Comisionado
 realizará inspecciones e investigaciones de solares, edificios, y estructuras, durante horas regulares
@@ -2000,7 +1268,6 @@ la propiedad, así como para determinar el origen y causa de un incendio.
 El Negociado llevará a cabo por lo menos una inspección anual de los edificios comerciales,
 industriales o gubernamentales, así como los hoteles, hospitales, escuelas e instituciones de
 educación superior, los sitios de recreo y deportes y todos aquellos edificios destinados a la
-
 celebración de asambleas, exhibiciones o espectáculos públicos, edificios multipisos de uso
 comercial, así como las áreas comunes de edificios multipisos de uso residencial. Esta inspección
 tendrá el propósito de detectar cualquier violación a las leyes y reglamentos de seguridad y
@@ -2018,6 +1285,7 @@ uso residencial, con el propósito de obtener información o verificar investiga
 a la seguridad de las personas y velar por el estricto cumplimiento de aquellas reglas y reglamentos
 de seguridad que hubieren sido establecidos por el Negociado o de aquellos reglamentos adoptados
 por otra Agencia relacionados con el número de personas que pueden ocupar un lugar o área, la
+
 capacidad de las salidas, medios de egreso u otras disposiciones sobre la seguridad contra
 incendios en las edificaciones.
 
@@ -2051,7 +1319,7 @@ orden, resolución o decisión, a menos que el tribunal así lo ordene a solicit
 previa vista y determinación de que la parte contra la que se hubiere dictado sufrirá daños graves
 o irreparables de no decretarse tal suspensión.
 
-Artículo 3.07. — Cuerpo de Bomberitos. (25 L.P.R.A. § 3567)
+Artículo 2.07. — Cuerpo de Bomberitos. (25 L.P.R.A. § 3567)
 
 El Negociado del Cuerpo de Bomberos de Puerto Rico organizará un Cuerpo de Bomberitos
 cuyo propósito y fin primordial será el educar al mayor número posible de niños y adolescentes en
@@ -2064,7 +1332,7 @@ funcionamiento de este organismo. Los gastos de este programa serán sufragados 
 aportaciones de la empresa privada, donativos y recursos del Departamento, siempre y cuando no
 se afecten sus actividades operacionales.
 
-Artículo 3.08. — Coordinación interagencial; notificación de violación. (25 L.P.R.A. § 3568)
+Artículo 2.08. — Coordinación interagencial; notificación de violación. (25 L.P.R.A. § 3568)
 
 El Comisionado, o la persona en quien éste lo delegue, realizará los esfuerzos razonables para
 coordinar cualquier acción tomada bajo esta Ley con las demás agencias gubernamentales que
@@ -2072,7 +1340,7 @@ tengan algún tipo de jurisdicción sobre el caso, a los fines de evitar duplici
 conflictos en las ocasiones o requerimientos relacionados con la protección contra incendios que
 afecten la seguridad de la ciudadanía en general.
 
-Artículo 3.09. — Desalojo temporero. (25 L.P.R.A. § 3569)
+Artículo 2.09. — Desalojo temporero. (25 L.P.R.A. § 3569)
 
 El Negociado podrá ordenar el desalojo temporero de cualquier solar, edificio o estructura que
 no sea de uso residencial, cuando se determine que la violación a leyes y reglamentos de seguridad
@@ -2085,20 +1353,20 @@ extender el término de una orden de desalojo temporero cuando persista el grave
 seguridad de las personas o a la propiedad. Dicha orden se mantendrá en vigor hasta que se corrijan
 las deficiencias señaladas.
 
-Artículo 3.10. — Autoridad para Recibir Testimonios y Expedir Citaciones. (25 L.P.R.A. §
+Artículo 2.10. — Autoridad para Recibir Testimonios y Expedir Citaciones. (25 L.P.R.A. §
 3570)
 
 El Negociado o sus representantes autorizados tendrán facultad para recibir testimonios, tomar
 juramentos, expedir citaciones requiriendo la comparecencia de testigos o la presentación de
 evidencia documental o de otra índole que sea necesaria para lograr los propósitos de esta Ley.
 
-Artículo 3.11. — Autoridad para Recurrir al Tribunal. (25 L.P.R.A. § 3571)
+Artículo 2.11. — Autoridad para Recurrir al Tribunal. (25 L.P.R.A. § 3571)
 
 El Negociado, en coordinación la Oficina de Asesoramiento Legal del Departamento, podrá
 recurrir al Tribunal de Primera Instancia de Puerto Rico para solicitar que se ponga en vigor
 cualquier orden, resolución o decisión que haya emitido por virtud de esta Ley.
 
-Artículo 3.12. — Responsabilidad. (25 L.P.R.A. § 3572)
+Artículo 2.12. — Responsabilidad. (25 L.P.R.A. § 3572)
 
 Los dueños, sus representantes, administradores, encargados u ocupantes de solares, edificios
 o estructuras, sujetos a las disposiciones de esta Ley o de los reglamentos u órdenes, resoluciones
@@ -2109,6 +1377,7 @@ cumplan, respectivamente, los señalamientos prescritos en esta Ley, sus reglame
 Cualquier persona natural o jurídica que rehusare permitir la entrada a los sitios indicados en
 esta Ley, o que de cualquier otra manera interviniera con algún miembro del Negociado del Cuerpo
 de Bomberos de Puerto Rico, autorizado para hacer inspecciones e investigaciones, estorbando su
+
 entrada a cualquiera de los mismos, será culpable de un delito menos grave y convicto que fuere
 por la primera infracción será castigado con una multa no mayor de cinco mil (5,000) dólares o
 reclusión por un período no mayor de seis (6) meses, o ambas penas a discreción del tribunal.
@@ -2121,7 +1390,7 @@ persona jurídica quien incurra en violaciones subsiguientes a lo aquí dispuest
 estará sujeta a una pena de multa no menor de cinco mil (5,000) dólares ni mayor de diez mil
 (10,000) dólares.
 
-Artículo 3.13. — Cláusula de Salvedad. (25 L.P.R.A. § 3573)
+Artículo 2.13. — Cláusula de Salvedad. (25 L.P.R.A. § 3573)
 
 El Negociado del Cuerpo de Bomberos será el sucesor para todos los fines legales del Cuerpo
 de Bomberos, según dicho cuerpo operaba bajo la Ley Núm. 43 de 21 de junio de 1988, según
@@ -2136,7 +1405,7 @@ Bomberos del Departamento de Seguridad Pública de Puerto Rico y el Comisionado 
 del Cuerpo de Bomberos, respectivamente, siempre que sus disposiciones no estén en conflicto
 con las disposiciones o fines del mismo.
 
-Artículo 3.14. — Uso de Ingresos por Inspecciones. (25 L.P.R.A. § 3574) [Nota: Añadido por la
+Artículo 2.14. — Uso de Ingresos por Inspecciones. (25 L.P.R.A. § 3574) [Nota: Añadido por la
 
 Sec. 4 de la Ley 181-2019]
 
@@ -2146,12 +1415,12 @@ instancia, para sufragar el aumento de salario concedido mediante la “Ley de A
 los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico”. Cualquier sobrante
 ingresará al Fondo General.
 
-CAPÍTULO 4. — NEGOCIADO DE SISTEMAS DE EMERGENCIAS 9-1-1
-
-* [Nota: La Ley 135-2020, “Ley del Instituto de Ciencias Forenses de Puerto Rico”, derogó el anterior Capítulo 4:
+* [Nota: La Ley 135-2020, “Ley del Instituto de Ciencias Forenses de Puerto Rico”, derogó el original Capítulo 4:
 “Negociado de Ciencias Forenses”, y renumeró los Capítulos subsiguientes]
 
-Artículo 4.01. — Negociado de Sistemas de Emergencia; Creación y Propósito. (25 L.P.R.A.
+CAPÍTULO 3. — NEGOCIADO DE SISTEMAS DE EMERGENCIAS 9-1-1
+
+Artículo 3.01. — Negociado de Sistemas de Emergencia; Creación y Propósito. (25 L.P.R.A.
 § 3621)
 
 Se crea el “Negociado de Sistemas de Emergencia 9-1-1” el cual dirigirá y administrará la
@@ -2160,7 +1429,7 @@ llamadas a los Negociados del Departamento de Seguridad Pública, otras agencias
 instrumentalidades, otros proveedores de servicios de emergencias o cualquiera otro que sean
 autorizados por el Departamento para su eficaz atención.
 
-Artículo 4.02 — Negociado de Sistemas de Emergencias 9-1-1; Autoridad. (25 L.P.R.A. §
+Artículo 3.02 — Negociado de Sistemas de Emergencias 9-1-1; Autoridad. (25 L.P.R.A. §
 3622)
 
 La autoridad suprema en cuanto a la dirección del Negociado de Sistemas de Emergencia 9-1-
@@ -2181,7 +1450,7 @@ conocimientos y destrezas en administración y supervisión.
 El Comisionado de Sistemas de Emergencia establecerá por reglamento el orden de sucesión
 en caso de su ausencia, incapacidad o muerte.
 
-Artículo 4.03 — Definiciones. (25 L.P.R.A. § 3623)
+Artículo 3.03 — Definiciones. (25 L.P.R.A. § 3623)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
@@ -2196,6 +1465,7 @@ agencias de seguridad pública o negociados adscritos al Departamento, cuyos ser
 ofrecen mediante el uso del número telefónico de emergencias 9-1-1.
 (c) “Centro de recepción de llamadas”. — Significa el lugar o lugares en donde se ubica el
 personal y equipo telefónico y de información al cual se dirigen las llamadas 9-1-1 para
+
 respuesta en primera instancia y para el análisis de la naturaleza de la emergencia, antes de
 referir dicha llamada para ser atendida por un Negociado de seguridad pública para despacho
 de las unidades de servicio.
@@ -2209,7 +1479,7 @@ del Sistemas de Emergencia 9-1-1 del Departamento de Seguridad Pública de Puert
 (f) “Negociado” o “Negociado de Sistemas de Emergencia” — Significa el Negociado de
 Sistemas de Emergencia 9-1-1 del Departamento de Seguridad Pública de Puerto Rico.
 
-Artículo 4.04 — Funciones del Comisionado de Sistemas de Emergencia 9-1-1. (25 L.P.R.A.
+Artículo 3.04 — Funciones del Comisionado de Sistemas de Emergencia 9-1-1. (25 L.P.R.A.
 § 3624)
 
 El Comisionado queda facultado para:
@@ -2226,19 +1496,18 @@ estatales y que el Secretario considere prudente y conveniente integrar al 9-1-1
 (d) Organizar actividades y operaciones para generar fondos, aceptar donaciones y aportaciones
 de las entidades privadas y públicas que tengan facultad para efectuarlas.
 (e) Planificar e implantar los servicios y tecnologías que estime convenientes.
-
 (f) A través del Secretario, contratar los servicios profesionales, y otros que sean necesarios para
 la operación del sistema 9-1-1 y para cumplir con sus responsabilidades, incluyendo la
 adquisición, instalación y operación de equipo, sistemas, materiales y servicios pertinentes, sin
 excluir la operación del centro de recepción de llamadas al 9-1-1, ni la prestación de servicios
 de emergencia donde las condiciones así lo ameriten.
-
 (g) Adoptar aquellos reglamentos que sean necesarios para su funcionamiento interno y la
 eficiente prestación de servicios mediante la coordinación interagencial. Esto incluirá los
 cargos a los usuarios finales de servicios de telecomunicaciones para viabilizar las operaciones
 9-1-1 y las tecnologías necesarias en cada agencia para brindar un servicio de respuesta y
 atención adecuada y sufragar los gastos de operación y mantenimiento del servicio de dichas
 agencias.
+
 El Negociado, a través del Secretario, podrá contratar con compañías telefónicas para
 que provean servicios relacionados con los Servicios 9-1-1 de modo que se pueda, garantizar
 la disponibilidad de estos a los usuarios telefónicos y llevar a cabo el cobro de los cargos a
@@ -2261,7 +1530,7 @@ Departamento de Seguridad Pública sobre medidas, disposiciones, normas y reglam
 deberán ser objeto de revisión, mejora, derogación o adopción a fin de brindar un mejor
 servicio de respuesta a emergencias de seguridad pública.
 
-Artículo 4.05 — Disposiciones sobre los cargos a los abonados telefónicos. (25 L.P.R.A. §
+Artículo 3.05 — Disposiciones sobre los cargos a los abonados telefónicos. (25 L.P.R.A. §
 3625)
 
 (a) El Negociado de Sistemas de Emergencias en el ejercicio de las facultades que le otorga esta
@@ -2274,13 +1543,14 @@ un (1) año.
 (b) Los cargos por el Servicio 9-1-1 se harán contra cada línea en la cuenta telefónica, cuyo pago
 será responsabilidad del usuario final del producto, de forma uniforme dentro de cada categoría
 de abonado, como parte de los cargos mensuales a facturarse. Las llamadas de emergencia al
-
 Servicio 9-1-1 no conllevarán cargos individuales por el uso de las facilidades telefónicas para
 tal fin.
+
 (c) En la determinación de los cargos, el Negociado y el Departamento, tomarán en cuenta los
 gastos presupuestados y proyectados para los dos (2) años subsiguientes y tratará de proveer
 ingresos para cubrir dichos gastos, más una reserva razonable para contingencias, expansión
 del servicio y el reemplazo del equipo obsoleto o inservible.
+
 (d) El cargo básico por Servicio 9-1-1 por línea telefónica principal no excederá de cincuenta
 centavos ($0.50) mensuales para los abonados residenciales, organizaciones sin fines de lucro
 y religiosas, ni de un dólar ($1.00) mensual para los abonados comerciales, profesionales,
@@ -2288,9 +1558,11 @@ gubernamentales, cuyas tarifas serán igualmente aplicables a cada línea de tel
 prepagado o postpagado, líneas de teléfono con tecnología de voz sobre IP (VoIP) y a cualquier
 otra línea de comunicación interconectada al sistema de teléfono que permita generar y recibir
 llamadas telefónicas, según sus respectivas categorías o clasificaciones.
+
 (e) El cargo por Servicios 9-1-1 se identificará separadamente en cada factura por servicio
 telefónico, de contratar el Comisionado tal servicio de facturación con unas compañías
 telefónicas.
+
 (f) La compañía telefónica que provea el servicio recaudará los cargos por el Servicio 9- 1-1 de
 sus usuarios y, dentro de un período no mayor de treinta (30) días luego de efectuarse el pago
 por el abonado, los depositará en la cuenta que determine el Departamento. Disponiéndose que
@@ -2304,7 +1576,7 @@ récords de facturación, pago y depósitos de dichos cargos por el tiempo que s
 reglamento. Se les reembolsará a las compañías telefónicas el costo neto de la facturación y el
 cobro de los cargos, sin que estos excedan lo dispuesto por esta Ley.
 
-Artículo 4.06 — La distribución y uso de los fondos recaudados por concepto de cargos a los
+Artículo 3.06 — La distribución y uso de los fondos recaudados por concepto de cargos a los
 abonados telefónicos. (25 L.P.R.A. § 3626)
 
 (a) Los fondos recaudados por virtud de los cargos a los abonados telefónicos autorizados por la
@@ -2332,26 +1604,24 @@ sido activadas a través del servicio 9-1-1 para brindar servicios de ambulancia
 llegar a acuerdos colaborativos con los municipios que así lo soliciten para la compra de
 ambulancias y el adiestramiento del personal de emergencias.
 
-Artículo 4.07 — Centros de recepción de llamadas. (25 L.P.R.A. § 3627)
+Artículo 3.07 — Centros de recepción de llamadas. (25 L.P.R.A. § 3627)
 
 (a) Los centros de recepción de llamadas al Servicio 9-1-1 se establecerán y operarán de acuerdo
 a las determinaciones tomadas por el Comisionado, con la aprobación del Secretario de
 Seguridad Pública, luego del análisis de las necesidades del público en relación a los recursos
+
 disponibles a las agencias de seguridad pública. Los centros de recepción de llamadas serán el
 primer punto de contacto del público con el Servicio 9-1-1 y ofrecerán por igual sus servicios
 a todos los Negociados de seguridad pública, refiriéndoles para su atención individual o
 conjunta las llamadas allí recibidas.
-
 (b) Los centros de recepción de llamadas serán operados por personal del Departamento y/o sus
 negociados. El Departamento podrá contratar servicios privados para tal fin si lo estima
 beneficioso al amparo de los propósitos de esta Ley.
-
 (c) Las compañías telefónicas suplirán, al Centro de Recepción de Llamadas, los números de
 teléfonos y las direcciones de ubicación de los suscriptores que llamen al 9-1-1 para cada
 llamada recibida en dicho Centro. La información de identificación del número y localización
 se ofrecerá en forma computarizada compatible para su transmisión a los Centros de Atención
 de Llamadas y de Despacho de unidades de servicio.
-
 (d) El centro de recepción de llamadas filtrará, analizará y distribuirá las llamadas recibidas por el
 9-1-1 a las agencias o instrumentalidades concernidas , municipios y sus dependencias
 municipales, siempre y cuando, estos municipios ostente un convenio o acuerdo por labor
@@ -2363,10 +1633,10 @@ coordinación con la Oficina de Manejo de Información de Seguridad del Departam
 modo que se logre transmitir la mayor cantidad posible de datos sobre dichos incidentes a los
 centros de atención de llamadas y a los Negociados correspondientes, a la vez que transfieren
 la comunicación telefónica.
+
 Los municipios deberán cumplir con el Programa de Integración de Municipios (PIM)
 para lo cual, en la actualidad, el Negociado cuenta con una guía conocida como “Procedimiento
 P NSE Integración Certificación de Incidentes y Distribución de Fondos a las Agencias de
-
 Respuesta y Programas Municipales Adscritos al Sistema 9-1-1” que deben cumplir los
 municipios que interesen integrarse al sistema.
 (e) El centro de recepción de llamadas coordinará con la Oficina de Manejo de Información de
@@ -2386,7 +1656,7 @@ equipos necesarios para proveer un nivel de acceso adecuado al Servicio 9-1-1 en
 regiones. Estas líneas y equipo podrán ser facturadas al Negociado por las compañías
 telefónicas a tarifas que no excederán las tarifas regulares por dichos servicios.
 
-Artículo 4.08 — Grabación de llamadas. (25 L.P.R.A. § 3628)
+Artículo 3.08 — Grabación de llamadas. (25 L.P.R.A. § 3628)
 
 Para poder atender con mayor eficiencia y prontitud los reclamos de emergencia de los
 ciudadanos de Puerto Rico, se autoriza expresamente a rastrear, identificar por su número de origen
@@ -2400,7 +1670,7 @@ relevo y consentimiento expreso de la persona que efectúa dicha llamada a que l
 rastreada, identificada por su número de origen, grabada y utilizada para responder eficientemente
 a la emergencia y dar cumplimiento a los propósitos de esta Ley.
 
-Artículo 4.09 — Equipos y sistemas para atención y prestación de servicios. (25 L.P.R.A. § 3629)
+Artículo 3.09 — Equipos y sistemas para atención y prestación de servicios. (25 L.P.R.A. § 3629)
 
 (a) El Departamento proveerá los equipos, servicios y sistemas, así como su mantenimiento, que
 el Negociado requiera para la debida atención de llamadas y prestación de ayuda al ciudadano,
@@ -2415,7 +1685,7 @@ arriende, done o facilite para el cumplimiento de sus misiones.
 que directa o indirectamente supla, o ayude a suplir, para asegurar la mejor utilización de los
 mismos.
 
-Artículo 4.10 — Servicio de Emergencia mediante mensaje de texto. (25 L.P.R.A. § 3630)
+Artículo 3.10 — Servicio de Emergencia mediante mensaje de texto. (25 L.P.R.A. § 3630)
 
 El Negociado, en coordinación con el Departamento, tendrá la obligación de desarrollar los
 protocolos necesarios para la implementación un sistema que les permita a los ciudadanos poder
@@ -2425,7 +1695,7 @@ compañías de servicio de telefonía celular deberán ofrecer a sus suscriptore
 mensajes de texto como parte del servicio de comunicaciones de emergencia conforme a lo que
 establezca la Comisión Federal de Comunicaciones (FCC).
 
-Artículo 4.11 — Campaña Educativa. (25 L.P.R.A. § 3631)
+Artículo 3.11 — Campaña Educativa. (25 L.P.R.A. § 3631)
 
 El Negociado, en coordinación con el Departamento de Salud y los demás Negociados,
 realizará una campaña educativa anual a través de los medios de comunicación, para orientar y
@@ -2433,7 +1703,7 @@ educar a la ciudadanía sobre la importancia y conveniencia de utilizar apropiad
 de Atención de Llamadas 9-1-1, así como identificar cuándo existe una emergencia real que
 requiera la activación de este sistema.
 
-Artículo 4.12 — Cláusula de Salvedad. (25 L.P.R.A. § 3632)
+Artículo 3.12 — Cláusula de Salvedad. (25 L.P.R.A. § 3632)
 
 El Negociado de Sistemas de Emergencia 9-1-1 será el sucesor para todos los fines legales del
 Sistema de Emergencias 9-1-1, según dicho cuerpo operaba bajo la Ley 144-1994, según
@@ -2449,10 +1719,10 @@ Seguridad Pública de Puerto Rico y el Comisionado del Sistemas de Emergencias 9
 respectivamente, siempre que sus disposiciones no estén en conflicto con las disposiciones o fines
 del mismo.
 
-CAPÍTULO 5 — NEGOCIADO DE MANEJO DE EMERGENCIAS Y ADMINISTRACIÓN
+CAPÍTULO 4 — NEGOCIADO DE MANEJO DE EMERGENCIAS Y ADMINISTRACIÓN
 DE DESASTRES
 
-Artículo 5.01 — Negociado de Manejo de Emergencias y Administración de Desastres;
+Artículo 4.01 — Negociado de Manejo de Emergencias y Administración de Desastres;
 Creación y Propósito. (25 L.P.R.A. § 3641)
 
 Se crea, en el Gobierno de Puerto Rico, un organismo que se denominará “Negociado para el
@@ -2465,7 +1735,7 @@ asegurando la protección de vida y propiedades. De igual manera, gestionará la
 recuperación y estabilización de los servicios necesarios a los ciudadanos, industrias, negocios y
 actividades gubernamentales.
 
-Artículo 5.02 — Negociado de Manejo de Emergencias y Administración de Desastres;
+Artículo 4.02 — Negociado de Manejo de Emergencias y Administración de Desastres;
 Autoridad. (25 L.P.R.A. § 3642)
 
 La autoridad suprema en cuanto a la dirección del Negociado de Manejo de Emergencias
@@ -2476,6 +1746,7 @@ Seguridad Pública del Gobierno de Puerto Rico.
 Se crea el cargo de Comisionado de Manejo de Emergencias y Administración de Desastres
 quien estará a cargo de las operaciones diarias del Negociado. El Comisionado del Negociado de
 Manejo de Emergencias y Administración de Desastres será nombrado por el Gobernador, con el
+
 consejo y consentimiento del Senado de Puerto Rico. La posición de Comisionado del Negociado
 será clasificada bajo el servicio de confianza y la persona nombrada ocupará el cargo a discreción
 del Gobernador. La persona que ocupe este cargo deberá tener el grado académico universitario
@@ -2485,7 +1756,7 @@ como conocimientos y destrezas en administración y supervisión.
 El Comisionado del Negociado de Manejo de Emergencias y Administración de Desastres
 establecerá por reglamento el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 
-Artículo 5.02(a). — Identificación de los y las integrantes del Negociado de Manejo de
+Artículo 4.02(a). — Identificación de los y las integrantes del Negociado de Manejo de
 Emergencias y Administración de Desastres mediante el uso de una placa. (25 L.P.R.A. §
 3642a) [Nota: La Ley 58-2022 añadió este nuevo Artículo]
 
@@ -2494,7 +1765,6 @@ graduado de la Academia de Búsqueda y Rescate, puede identificarse mediante el 
 que llevará puesta sobre su uniforme. Las placas deberán contener un número único de
 identificación por cada empleado e igualmente deberán tener un distintivo que le identifique como
 integrantes del Negociado. Los empleados de las Oficinas Municipales para el Manejo de
-
 Emergencias y Administración de Desastres pueden identificarse mediante el uso de placas
 conforme a los reglamentos que adopte el Negociado.
 
@@ -2502,7 +1772,7 @@ El Negociado tendrá noventa (90) días contados a partir de la vigencia de la p
 para revisar y, de ser necesario, enmendar sus reglamentos o adoptar nueva reglamentación
 conforme a lo dispuesto en la presente Ley.
 
-Artículo 5.03 — Definiciones. (25 L.P.R.A. § 3643)
+Artículo 4.03 — Definiciones. (25 L.P.R.A. § 3643)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
@@ -2524,6 +1794,7 @@ población civil de zonas de peligro o potencialmente peligrosas y su recepción
 los esfuerzos estatales y municipales encaminados a salvar vidas y proteger propiedades, la
 salud y seguridad pública, o para minimizar o evitar el riesgo de que ocurra un desastre en
 cualquier parte de Puerto Rico.
+
 (f) “Función de Apoyo” — Significa el término conocido en inglés como “Emergency Support
 Function” (ESF). Se refiere a un área funcional dentro de las cuatro (4) fases del manejo de
 emergencias encaminado a facilitar el envió de ayuda o asistencia de forma coordinada cuando
@@ -2534,11 +1805,14 @@ los cuales los municipios o estados y territorios estarán más propensos a nece
 resultado del impacto que crearía un desastre en cuanto a los recursos internos disponibles. Las
 Funciones de Apoyo a Emergencias (ESF) están descritas y forman parte tanto del Plan de
 Respuesta Federal y del Plan Estatal para Manejo de Emergencias.
+
 (g) “Manejo de emergencias” — Se refiere al concepto que integra todas las acciones y medidas
 que se toman antes, durante y después de una emergencia o desastre a través de las cuatro (4)
 fases de manejo de emergencia: mitigación, preparación, respuesta y recuperación.
+
 (h) “Mitigación” — Significa todas aquellas actividades encaminadas a eliminar o reducir el
 impacto y la posibilidad de que ocurra una emergencia o desastre.
+
 (i) “Negociado” — Significa Negociado para el Manejo de Emergencias y Administración de
 Desastres.
 
@@ -2575,7 +1849,7 @@ técnicos en refrigeración, plomería, electricidad y construcción, entre otro
 voluntariamente se agrupen según lo disponga el Plan de Respuesta Estatal en cada municipio
 para laborar como voluntarios en el manejo de emergencias.
 
-Artículo 5.04. — Funciones del Negociado de Manejo de Emergencias y Desastres. (25
+Artículo 4.04. — Funciones del Negociado de Manejo de Emergencias y Desastres. (25
 L.P.R.A. § 3644)
 
 El Negociado tendrá las siguientes funciones:
@@ -2591,31 +1865,25 @@ desastre.
 esta Ley.
 (e) Solicitar, recibir y procesar ofertas de ayuda de personas naturales o jurídicas del sector privado
 de cualquier parte del mundo.
-
 (f) Coordinar el desalojo o evacuación de la población civil emitidas como parte de la ejecución
 de su plan en casos de emergencia o desastre. Se dispone, que aquellas personas menores de
 edad o incapacitadas podrán ser removidas en contra de la voluntad de sus padres, tutores,
 custodios o encargados, durante y una vez declarado el estado de emergencia por el
 Gobernador. Para fines de esta Ley, una “persona incapacitada” es un individuo que tiene un
 impedimento mental que le limita seriamente en su capacidad para obrar por sí.
-
 (g) Coordinar las labores de búsqueda, reconstrucción o evaluación e investigación de daños de
 agencias federales, estatales o municipales, mientras esté vigente un estado de emergencia
 promulgado por el Gobernador de Puerto Rico mediante una Orden Ejecutiva.
-
 (h) Coordinar con el Departamento de la Vivienda la administración y mantenimiento de viviendas
 provisionales de cualquier naturaleza para víctimas de emergencias o desastres que han sido
 trasladadas de sus casas a refugios temporeros. La responsabilidad primordial de administrar
 y operar dichas viviendas recaerá en el Secretario de la Vivienda.
-
 (i) Coordinar los esfuerzos del Gobierno de Puerto Rico en relación con las operaciones de
 búsqueda y rescate. También coordinará sus esfuerzos con los organismos federales o de
 cualquier otra índole que tengan funciones de búsqueda y rescate.
-
 (j) Establecer un plan de desalojo de edificios públicos dirigido específicamente a satisfacer las
 necesidades especiales de las personas con impedimentos en cuanto a lo que a ese proceso se
 refiere el cual deberá revisarse anualmente.
-
 (k) Establecer un programa educativo de prevención de desastres y manejo de emergencias, donde
 participen tanto entidades públicas como privadas y los medios de comunicación, e implantar
 gratuita y obligatoriamente tal programa en las escuelas, universidades e instituciones de
@@ -2640,7 +1908,7 @@ enmendada, conocida como “Ley de Condominios”, el cual estará disponible al
 (n) Asegurar la más efectiva utilización de los recursos disponibles dondequiera que estén dentro
 de las leyes, normas y reglamentos de Puerto Rico y Estados Unidos de América.
 
-Artículo 5.05. — Comisionado del Negociado; Facultades, Atribuciones y Deberes. (25
+Artículo 4.05. — Comisionado del Negociado; Facultades, Atribuciones y Deberes. (25
 L.P.R.A. § 3645)
 
 El Comisionado tendrá las responsabilidades y facultades necesarias y convenientes para
@@ -2673,19 +1941,23 @@ Negociado.
 (h) Establecer, consolidar, y/o eliminar, con la autorización del Secretario, aquellas oficinas
 regionales que considere convenientes o necesarias para llevar a cabo los propósitos de este
 Capítulo.
+
 (i) Solicitar y aceptar, fondos y donativos de cualquiera entidad gubernamental estatal o federal o
 de personas naturales o jurídicas particulares dentro y fuera de Puerto Rico.
+
 (j) Dirigir las acciones de coordinación de las agencias estatales y municipales establecidas en el
 Plan Estatal para el Manejo de Emergencias, armonizando los esfuerzos del Gobierno de
 Puerto Rico para proveer una recuperación rápida y efectiva.
+
 (k) Establecer directrices para la organización en cada uno de los Municipios de Puerto Rico, de
 Cuerpos de Voluntarios.
+
 (l) Presidir el Comité Interagencial para la Mitigación de Riesgos Estatal, que se establece en
-el Artículo 6.08 de esta Ley. De igual forma, ejercerá como el Oficial Estatal de Mitigación
+el Artículo 5.08 de esta Ley. De igual forma, ejercerá como el Oficial Estatal de Mitigación
 del Gobierno de Puerto Rico.
+
 (m) Recomendar la activación total o parcial de los recursos disponibles en la Fuerza Militar de
 Puerto Rico de acuerdo a lo expuesto en la Ley Núm. 62 de 23 de junio de 1969, según
-
 enmendada, conocida como “Código Militar de Puerto Rico”. [Nota: Derogada y sustituida por la Ley
 
 88-2023]
@@ -2715,33 +1987,35 @@ voluntarios que responden y atienden situaciones de emergencias.
 Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser delegadas
 en cualquier miembro del Negociado que el Comisionado determine.
 
-Artículo 5.06. — Coordinación de Esfuerzos entre el Gobierno de Puerto Rico y el Gobierno
+Artículo 4.06. — Coordinación de Esfuerzos entre el Gobierno de Puerto Rico y el Gobierno
 de los Estados Unidos de América. (25 L.P.R.A. § 3646)
 
 (a) Situación donde exista una declaración presidencial de emergencia o desastre:
-Hasta donde sea viable, los planes y programas de manejo de emergencias y desastres del
+Hasta donde sea viable, los planes y programas de manejo de emergencias y desastres
 
-Gobierno de Puerto Rico deberán coordinarse con los del Gobierno de los Estados Unidos de
-América. El Comisionado, será responsable por la coordinación y la implantación de dichos planes
-y programas, y actuará como enlace entre el Gobierno de Puerto Rico y el Gobierno de los Estados
-Unidos de América a este fin.
+del Gobierno de Puerto Rico deberán coordinarse con los del Gobierno de los Estados Unidos
+de América. El Comisionado, será responsable por la coordinación y la implantación de dichos
+planes y programas, y actuará como enlace entre el Gobierno de Puerto Rico y el Gobierno de
+los Estados Unidos de América a este fin.
 (b) Situación donde exista una declaración de estado de emergencia o desastre por el Gobernador
 de Puerto Rico:
 
-En situaciones donde la intervención del Negociado sea pertinente, el Gobernador de Puerto
-Rico decretará, mediante Orden Ejecutiva, una declaración de estado de emergencia o desastre y
-el Comisionado será responsable por la coordinación, implantación y administración de los planes
-y programas de manejo de emergencias y desastres.
+En situaciones donde la intervención del Negociado sea pertinente, el Gobernador de
+Puerto Rico decretará, mediante Orden Ejecutiva, una declaración de estado de emergencia o
 
-El Gobernador de Puerto Rico designará a la persona que será responsable de la administración
-del desastre y actuará como Representante Autorizado del Gobernador (Governor's Authorized
-Representative (GAR)) en todos los desastres, tanto bajo declaración presidencial como por el
-Gobernador, y será responsable por el manejo apropiado de los fondos asignados, tanto estatales
-como federales. Asimismo, el Gobernador designará a la persona que actuará como el Oficial de
-Enlace Estatal (State Coordinating Officer (SCO)), en toda emergencia o desastre donde sea
-solicitada ayuda federal para las funciones de respuesta, recuperación o mitigación.
+desastre y el Comisionado será responsable por la coordinación, implantación y administración
+de los planes y programas de manejo de emergencias y desastres.
 
-Artículo 5.07. — Designación de Coordinadores Interagenciales. (25 L.P.R.A. § 3647)
+El Gobernador de Puerto Rico designará a la persona que será responsable de la
+administración del desastre y actuará como Representante Autorizado del Gobernador
+(Governor's Authorized Representative (GAR)) en todos los desastres, tanto bajo declaración
+presidencial como por el Gobernador, y será responsable por el manejo apropiado de los fondos
+asignados, tanto estatales como federales. Asimismo, el Gobernador designará a la persona que
+actuará como el Oficial de Enlace Estatal (State Coordinating Officer (SCO)), en toda
+emergencia o desastre donde sea solicitada ayuda federal para las funciones de respuesta,
+recuperación o mitigación.
+
+Artículo 4.07. — Designación de Coordinadores Interagenciales. (25 L.P.R.A. § 3647)
 
 El Comisionado determinará los Negociados y las agencias a incluirse dentro del Plan Estatal
 de Manejo de Emergencias y asignará responsabilidades de acuerdo a la función de éstas. Al
@@ -2768,7 +2042,7 @@ normal en el menor tiempo posible. Este Plan se coordinará con la Agencia Estat
 integrado al Plan Estatal para el Manejo de Emergencias. El Coordinador Interagencial será
 responsable por el Plan y la coordinación aquí requerida.
 
-Artículo 5.08. — Creación del Comité Interagencial para la Mitigación de Riesgos Naturales
+Artículo 4.08. — Creación del Comité Interagencial para la Mitigación de Riesgos Naturales
 y Tecnológicos. (25 L.P.R.A. § 3648)
 
 Se crea el Comité Interagencial para la Mitigación de Riesgos Naturales y Tecnológicos. El
@@ -2776,6 +2050,7 @@ mismo estará compuesto por las siguientes agencias; Departamento de Educación,
 de Recursos Naturales y Ambientales, Departamento de Salud, Autoridad de Acueductos y
 Alcantarillados, Negociado para el Manejo de Emergencias y Administración de Desastres, y
 cualquier otra agencia del Gobierno, que el Comisionado del Negociado de Manejo de
+
 Emergencias y Administración de Desastres, entienda pertinente incluir en el referido Comité. Este
 Comité será responsable de:
 
@@ -2790,7 +2065,6 @@ actividades a efectuarse conforme a la designación del período comprendido ent
 de mayo hasta el 30 de julio de cada año como la “Temporada Educativa ante el paso
 de un Evento Natural”, a los fines de promover la prevención, establecer
 concienciación y fortalecer el empoderamiento de los ciudadanos en Puerto Rico. El
-
 Comité podrá constituir una directiva, así como establecer cualquier otro método
 organizativo que estime conveniente para lograr la mejor efectividad de iniciativas a
 llevarse a cabo.
@@ -2799,7 +2073,7 @@ para Asuntos de Mitigación. Este Coordinador será responsable de:
 a) Participar como miembro del Comité Interagencial de Mitigación de Riesgos Estatal.
 b) Coordinar y preparar planes y actividades de mitigación de sus respectivas agencias.
 
-Artículo 5.09. — Oficinas Municipales para el Manejo de Emergencias y Administración de
+Artículo 4.09. — Oficinas Municipales para el Manejo de Emergencias y Administración de
 Desastres. (25 L.P.R.A. § 3649)
 
 Se ordena a todos los municipios de Puerto Rico a establecer una Oficina Municipal para el
@@ -2841,7 +2115,6 @@ de Emergencias y de Desastres y remitir copia del mismo al Comisionado.
 (i) El Alcalde podrá aceptar donativos, para los propósitos de esta Ley, de bienes muebles e
 
 inmuebles, equipo, materiales, servicios, suministros y dinero de cualquier entidad
-
 gubernamental, dentro y fuera de Puerto Rico, y de personas naturales o jurídicas particulares
 dentro y fuera de Puerto Rico.
 (j) Se autoriza a cada uno de los Municipios de Puerto Rico, a organizar Cuerpos de Voluntarios,
@@ -2866,7 +2139,7 @@ liquidación anual del seguro a base de los gastos incurridos.
 extensivos a los miembros de cuerpos de emergencia provenientes de fuera de Puerto Rico y
 que presten servicios en nuestro territorio.
 
-Artículo 5.10. — Poderes Extraordinarios del Gobernador de Puerto Rico. (25 L.P.R.A. §
+Artículo 4.10. — Poderes Extraordinarios del Gobernador de Puerto Rico. (25 L.P.R.A. §
 3650)
 
 En situaciones de emergencia o de desastre, el Gobernador de Puerto Rico podrá decretar,
@@ -2874,16 +2147,19 @@ mediante proclama, que existe un estado de emergencia o desastre, según sea el 
 territorio de Puerto Rico o en parte del mismo. El Gobernador, mientras dure dicho estado de
 emergencia o desastre, tendrá, además de cualesquiera otros poderes conferidos por otras leyes,
 los siguientes:
-(a) Podrá solicitar del Presidente de los Estados Unidos de América todo tipo de ayuda federal que
 
+(a) Podrá solicitar del Presidente de los Estados Unidos de América todo tipo de ayuda federal que
 conceda la legislación federal vigente, aceptar dicha ayuda y utilizarla a su discreción y sujeto
 únicamente a las condiciones establecidas en la legislación federal bajo la cual se concede.
+
 (b) Podrá dictar, enmendar y revocar aquellos reglamentos y emitir, enmendar y rescindir aquellas
 órdenes que estime convenientes para regir durante el estado de emergencia o desastre. Los
 reglamentos dictados u órdenes emitidas durante un estado de emergencia o desastre tendrán
 fuerza de ley mientras dure dicho estado de emergencia o desastre.
+
 (c) Podrá darle vigencia a aquellos reglamentos, órdenes, planes o medidas estatales para
 situaciones de emergencia o desastre o variar los mismos a su juicio.
+
 (d) Podrá ordenar la remoción de ruinas o escombros que surjan como consecuencia de una
 situación de emergencia o desastre, sujeto a las condiciones que se estipulan más adelante.
 
@@ -2897,7 +2173,7 @@ o necesarios durante un estado de emergencia o desastre, conforme a las disposic
 Ley de 12 de marzo de 1903, conocida como “Ley General de Expropiación Forzosa”, según
 enmendada, y sujeto a las disposiciones adicionales que aparecen más adelante en esta Ley.
 
-Artículo 5.11. — Remoción de Ruinas y Escombros. (25 L.P.R.A. § 3651)
+Artículo 4.11. — Remoción de Ruinas y Escombros. (25 L.P.R.A. § 3651)
 
 El Gobernador de Puerto Rico, habiendo decretado que existe un estado de emergencia o
 desastre, podrá ordenar la remoción de ruinas o escombros que surjan como consecuencia de tal
@@ -2918,11 +2194,12 @@ Habiéndose obtenido el consentimiento del dueño de la propiedad privada, los a
 Gobernador estarán plenamente autorizados para entrar en dicha propiedad y llevar a cabo
 cualquier tarea que fuese necesaria para la limpieza o remoción de ruinas y escombros.
 
-Artículo 5.12. — Procedimientos de Expropiación Forzosa Durante Estados de Emergencia
+Artículo 4.12. — Procedimientos de Expropiación Forzosa Durante Estados de Emergencia
 o Desastre. (25 L.P.R.A. § 3652)
 
 El Gobernador de Puerto Rico, habiendo decretado que existe un estado de emergencia o
 desastre, podrá adquirir mediante el procedimiento de expropiación forzosa aquellos bienes
+
 muebles o inmuebles, o cualquier derecho sobre los mismos, que a su juicio considere útiles,
 convenientes o necesarios para llevar a cabo los propósitos de este Capítulo.
 
@@ -2938,7 +2215,7 @@ tanto, la declaración expresa de utilidad pública que se requiere en otros cas
 Los procedimientos de expropiación forzosa que se establecen a tenor con las disposiciones de
 esta Ley tendrán la más alta prioridad en el calendario del tribunal.
 
-Artículo 5.13. — Inmunidades. (25 L.P.R.A. § 3653)
+Artículo 4.13. — Inmunidades. (25 L.P.R.A. § 3653)
 
 Por este capítulo disponer que las funciones, actividades y medidas de manejo de emergencias
 y desastres son de índole gubernamental, se establecen las siguientes inmunidades para las
@@ -2971,7 +2248,7 @@ desempeño de sus funciones y actividades;
 
 (3) cualquier voluntario que preste servicios de manejo de emergencias.
 
-Artículo 5.14. — Violaciones y Penalidades. (25 L.P.R.A. § 3654)
+Artículo 4.14. — Violaciones y Penalidades. (25 L.P.R.A. § 3654)
 
 Será sancionada con pena de reclusión que no excederá de seis (6) meses o multa que no
 excederá de cinco mil (5,000) dólares o ambas penas a discreción del tribunal, toda persona, natural
@@ -2987,7 +2264,6 @@ o cualquier otro medio de difusión, publicación o distribución de informació
 o una falsa alarma, a sabiendas de que la información es falsa, cuando como
 consecuencia de su conducta ponga en riesgo inminente la vida, la salud, la integridad
 corporal o la seguridad de una o varias personas, o ponga en peligro inminente la
-
 propiedad pública o privada. En el caso de que el aviso o la falsa alarma resulte en
 daños al erario público, a terceros, o la propiedad pública o privada que excedan los
 diez mil (10,000) dólares, o cuando la conducta resulte en lesiones o daños físicos de
@@ -3002,24 +2278,30 @@ de emergencia. Además, incurrirá también en delito grave quien haya provisto 
 declaración falsa sobre una situación de emergencia general o particular, sin tener
 conocimiento de su falsedad, si posteriormente adquiere conocimiento de su falsedad
 y no notifica a las autoridades correspondientes sobre tal hecho.
+
 (b) No acate las órdenes de desalojo de la población civil emitidas por el Departamento o
 sus Negociados, como parte de la ejecución de su plan en casos de emergencia o
 desastre.
+
 (c) Obstruya medidas preventivas ordenadas por el Gobernador o las labores de desalojo,
 búsqueda, reconstrucción o evaluación e investigación de daños de agencias federales,
 estatales o municipales.
+
 (d) Persista en realizar cualquier actividad que ponga en peligro su vida o la de otras
 personas, después de haber sido alertada o prevenida por las autoridades.
+
 (e) Incumpla, desacate o desobedezca, un toque de queda mientras esté vigente un estado
 de emergencia o desastre.
+
 Para propósitos de este Artículo, se define “toque de queda” como una orden decretada
 mediante Orden Ejecutiva del Gobernador de Puerto Rico, dirigida a los residentes o personas que
 se encuentren en Puerto Rico, para que permanezcan en sus hogares. En la Orden Ejecutiva se
 establecerá expresamente el horario durante el cual se deberá permanecer en el hogar, cualquier
+
 restricción adicional de aplicación general, las excepciones al toque de queda y el tiempo de
 vigencia de la orden.
 
-Artículo 5.15. — Cláusula de Salvedad. (25 L.P.R.A. § 3655)
+Artículo 4.15. — Cláusula de Salvedad. (25 L.P.R.A. § 3655)
 
 El Negociado de Manejo de Emergencias y Administración de Desastres será el sucesor para
 todos los fines legales de la Agencia Estatal para el Manejo de Emergencias y Administración de
@@ -3033,15 +2315,14 @@ u otro documento oficial del Gobierno de Puerto Rico, se entenderá que se refie
 Manejo de Emergencias y Administración de Desastres, creado mediante esta Ley. Igualmente se
 entenderá que toda ley en la cual se haga referencia a la Agencia Estatal para el Manejo de
 Emergencias y Administración de Desastres de Puerto Rico y/o al Director de dicha entidad, queda
-
 enmendada a los efectos de ser sustituidas por el Negociado de Manejo de Emergencias y
 Administración de Desastres, y el Comisionado de Manejo de Emergencias y Administración de
 Desastres respectivamente, siempre que sus disposiciones no estén en conflicto con las
 disposiciones o fines del mismo.
 
-CAPÍTULO 6. — NEGOCIADO DEL CUERPO DE EMERGENCIAS MÉDICAS
+CAPÍTULO 5. — NEGOCIADO DEL CUERPO DE EMERGENCIAS MÉDICAS
 
-Artículo 6.01. — Negociado del Cuerpo de Emergencias Médicas; Creación y Propósito.
+Artículo 5.01. — Negociado del Cuerpo de Emergencias Médicas; Creación y Propósito.
 (25 L.P.R.A. § 3671)
 
 Se crea en el Gobierno de Puerto Rico, un organismo que se denominará el “Negociado del
@@ -3053,7 +2334,7 @@ y/o transporte a una facilidad médica hospitalaria adecuada para preservar su s
 daño o incapacidad permanente que pueda surgir como consecuencia de una enfermedad o
 accidente.
 
-Artículo 6.02. — Negociado del Cuerpo de Emergencias Médicas; Autoridad. (25 L.P.R.A. § 3672)
+Artículo 5.02. — Negociado del Cuerpo de Emergencias Médicas; Autoridad. (25 L.P.R.A. § 3672)
 
 La autoridad suprema en cuanto a la dirección del Negociado del Cuerpo de Emergencias
 Médicas será ejercida por el Gobernador de Puerto Rico, pero la administración y supervisión
@@ -3061,6 +2342,7 @@ inmediata estará delegada en el Secretario del Departamento de Seguridad Públi
 Se crea el cargo de Comisionado del Cuerpo de Emergencias Médicas quien estará a cargo de las
 operaciones diarias del Negociado. El Comisionado del Negociado del Cuerpo de Emergencias
 Médicas será nombrado por el Gobernador, con el consejo y consentimiento del Senado de Puerto
+
 Rico. La posición de Comisionado del Negociado será clasificada bajo el servicio de confianza y
 la persona nombrada ocupará el cargo a discreción del Gobernador de Puerto Rico.
 
@@ -3072,30 +2354,26 @@ El Comisionado determinará por reglamento la organización funcional del Negoci
 Cuerpo de Emergencias Médicas y establecerá el orden de sucesión en caso de ausencia,
 incapacidad o muerte.
 
-Artículo 6.03. — Definiciones. (25 L.P.R.A. § 3673)
+Artículo 5.03. — Definiciones. (25 L.P.R.A. § 3673)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
 (a) “Comisionado” — Significa el Comisionado del Negociado del Cuerpo de Emergencias
 
 Médicas de Puerto Rico.
-
 (b) “Emergencia médica” — Significa aquella condición de la salud en que de una forma no
+
 prevista se hace necesaria la asistencia médica o cuidado médico prehospitalario y transporte
 a una facilidad médica hospitalaria adecuada o primeros auxilios para preservar su salud o
 disminuir un daño o incapacidad permanente que pueda surgir como consecuencia de una
 enfermedad o accidente.
-
 (c) “Facilidades de salud” — Significa aquellas facilidades identificadas y definidas como tales
 en la Ley Número 101 de 26 de junio de 1965, según enmendada, conocida como “Ley de
 Facilidades de Puerto Rico”, o lo dispuesto en cualquier legislación futura sobre dicha materia.
-
 (d) “Negociado” o “Negociado de Emergencias Médicas” — Significa el Negociado del Cuerpo
 de Emergencias Médicas de Puerto Rico.
-
 (e) “Policía” — Significa un miembro del Negociado de la Policía de Puerto Rico.
 (f) “Profesional de la salud” — Significa cualquier practicante debidamente admitido a ejercer
-
 en Puerto Rico, de conformidad con las leyes y reglamentos aplicables, cualquiera de las
 profesiones del campo de la salud y el cuidado médico, tales como, pero sin limitarse a,
 médicos cirujanos, dentistas, farmacéuticos, enfermeras y tecnólogos médicos, según
@@ -3103,7 +2381,7 @@ autorización de las correspondientes leyes de Puerto Rico.
 (g) “Proveedor” — Significa cualquier persona o entidad autorizada por las leyes de Puerto Rico
 a prestar o proveer servicios de cuidado de salud médico-hospitalarios en Puerto Rico.
 
-Artículo 6.04. — Facultades y responsabilidades del Negociado del Cuerpo de Emergencias
+Artículo 5.04. — Facultades y responsabilidades del Negociado del Cuerpo de Emergencias
 Médicas. (25 L.P.R.A. § 3674)
 
 El Negociado del Cuerpo de Emergencias Médicas tendrá las facultades necesarias y
@@ -3113,24 +2391,27 @@ a) Adoptar, alterar y usar un sello oficial.
 b) A través del Secretario, arrendar o subarrendar bienes muebles e inmuebles para su propia
 
 utilización.
-c) Concertar convenios y acuerdos con departamentos, agencias, corporaciones, organismos y
 
+c) Concertar convenios y acuerdos con departamentos, agencias, corporaciones, organismos y
 municipios de Puerto Rico, de los Estados de la Unión y del Gobierno de los Estados Unidos
 de América, y con instituciones privadas, con o sin fines de lucro, cuando se determine que los
 mismos son necesarios para alcanzar los objetivos de este Capítulo.
+
 d) Gestionar, aceptar y recibir de cualquier fuente, donaciones o ayuda, en dinero, bienes o
 servicios conforme a las leyes y reglamentos aplicables.
+
 e) El Negociado del Cuerpo de Emergencias Médicas tendrá facultad para generar recursos
 propios y para cobrar a terceros por los servicios prestados. Los fondos recaudados bajo esta
 disposición serán utilizados de acuerdo a las prioridades que establezcan el Secretario y el
 Comisionado.
+
 f) Con autorización del Secretario, podrá formalizar contratos, acuerdos colaborativos y
 cualquier otro instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo
 mismo que contratar los servicios profesionales necesarios con individuos, grupos,
 corporaciones, agencias federales, el Gobierno de los Estados Unidos de América y Puerto
 Rico, sus agencias o subdivisiones políticas.
 
-Artículo 6.05. — Facultades y responsabilidades del Comisionado. (25 L.P.R.A. § 3675)
+Artículo 5.05. — Facultades y responsabilidades del Comisionado. (25 L.P.R.A. § 3675)
 
 Dentro del marco de esta Ley, el Comisionado tendrá las siguientes facultades y
 responsabilidades:
@@ -3147,7 +2428,7 @@ de esta Ley.
 (d) Podrá ejercer toda facultad o poder necesario para el buen funcionamiento del Negociado
 siempre que no esté en conflicto con las disposiciones de esta Ley.
 
-Artículo 6.06. — Comisionado; facultades y deberes. (25 L.P.R.A. § 3676)
+Artículo 5.06. — Comisionado; facultades y deberes. (25 L.P.R.A. § 3676)
 
 El Comisionado tendrá las siguientes facultades y deberes:
 (a) Velará y se asegurará que se cumpla con el debido procedimiento de ley en todo asunto de
@@ -3161,6 +2442,7 @@ cualquier otro asunto necesario para el funcionamiento del Negociado.
 relacionados con las mismas, incluyendo estadísticas sobre la extensión de dichas emergencias.
 Dicho registro se nutrirá de los informes que rindan los encargados de cada región. Los
 informes antes mencionados serán documentos públicos, salvo aquellos regulados por la Ley
+
 “Health Insurance Portability and Accountability Act (HIPPA) of 1996”, (Public Law 104-
 191).
 (d) Realizará las investigaciones necesarias para determinar la causa de origen de las emergencias,
@@ -3177,7 +2459,6 @@ durante el año natural anterior, con aquellas estadísticas que correspondan.
 (g) Podrá solicitar y recibir donativos de dinero y bienes muebles del gobierno federal o de
 cualquiera persona natural, entidad pública o privada, ya sea en fideicomiso o en propiedad, o
 en cualquier otra forma, en coordinación con el Secretario de Seguridad Pública.
-
 Disponiéndose, que las donaciones se utilizarán exclusivamente para cumplir los objetivos de
 esta Ley.
 (h) Solicitar y obtener los servicios técnicos de cualesquiera de los funcionarios y empleados del
@@ -3206,13 +2487,13 @@ entienda convenientes para agilizar la prestación de servicios.
 incorporará un sistema de localización por satélite para identificar la ubicación de las unidades
 de emergencias médicas, a fin de responder con mayor eficiencia.
 
-Artículo 6.07. — Vigencia de acuerdos, convenios y otros. (25 L.P.R.A. § 3677)
+Artículo 5.07. — Vigencia de acuerdos, convenios y otros. (25 L.P.R.A. § 3677)
 
 Ninguna disposición de este capítulo se entenderá como que modifica, altera o invalida
 cualquier acuerdo, contrato, convenio o reclamación en vigor a la fecha de aprobación de esta Ley
 y durante el período de transferencia.
 
-Artículo 6.08. — Cláusula de Salvedad. (25 L.P.R.A. § 3678)
+Artículo 5.08. — Cláusula de Salvedad. (25 L.P.R.A. § 3678)
 
 El Negociado del Cuerpo de Emergencias Médicas será el sucesor para todos los fines legales
 del Cuerpo de Emergencias Médicas de Puerto Rico, según dicho cuerpo operaba bajo la Ley 539-
@@ -3223,16 +2504,15 @@ Cualquier referencia al Cuerpo de Emergencias Médicas y/o al Director Ejecutivo
 cuerpo en cualquier reglamento, Orden Ejecutiva u otro documento oficial del Gobierno de Puerto
 Rico, se entenderá que se refiere al Negociado del Cuerpo de Emergencias Médicas, creado
 mediante esta Ley. Igualmente se entenderá que toda ley en la cual se haga referencia al Cuerpo
-
 de Emergencias Médicas y/o al Director Ejecutivo de dicho Cuerpo, queda enmendada a los
 efectos de ser sustituidas por el Negociado del Cuerpo de Emergencias Médicas del Departamento
 de Seguridad Pública de Puerto Rico y el Comisionado del Cuerpo de Emergencias Médicas,
 respectivamente, siempre que sus disposiciones no estén en conflicto con las disposiciones o fines
 del mismo.
 
-CAPÍTULO 7. — NEGOCIADO DE INVESTIGACIONES ESPECIALES
+CAPÍTULO 6. — NEGOCIADO DE INVESTIGACIONES ESPECIALES
 
-Artículo 7.01. — Negociado de Investigaciones Especiales; Creación. (25 L.P.R.A. § 3691)
+Artículo 6.01. — Negociado de Investigaciones Especiales; Creación. (25 L.P.R.A. § 3691)
 
 Se crea, en el Gobierno de Puerto Rico, un cuerpo civil de orden público que se denominará
 “Negociado de Investigaciones Especiales de Puerto Rico”. Dicho Negociado, estará adscrito al
@@ -3245,7 +2525,7 @@ que le asigna esta ley. También servirá como centro especializado para investi
 requieran alto grado de peritaje, así como para identificar posibles áreas de vulnerabilidad en la
 lucha contra el crimen.
 
-Artículo 7.02. — Negociado de Investigaciones Especiales; Autoridad. (25 L.P.R.A. § 3692)
+Artículo 6.02. — Negociado de Investigaciones Especiales; Autoridad. (25 L.P.R.A. § 3692)
 
 La autoridad suprema en cuanto a la dirección del Negociado de Investigaciones Especiales
 será ejercida por el Gobernador de Puerto Rico, pero la administración y dirección inmediata de la
@@ -3266,7 +2546,7 @@ experiencia en el ejercicio de la profesión de abogado en el campo criminal; o 
 con no menos de diez (10) años de experiencia en el ámbito de la investigación criminal. Además,
 deberá poseer conocimiento y destrezas en administración.
 
-Artículo 7.03. — Definiciones. (25 L.P.R.A. § 3693)
+Artículo 6.03. — Definiciones. (25 L.P.R.A. § 3693)
 
 (a) “Agente del Negociado” — significa servidor público adscrito al Negociado de
 Investigaciones Especiales, quien tendrá facultad para investigar, denunciar, arrestar,
@@ -3282,7 +2562,7 @@ Negociado de Investigaciones Especiales.
 (c) “Negociado” o “Negociado de Investigaciones Especiales” — significa el Negociado de
 Investigaciones Especiales del Departamento de Seguridad Pública de Puerto Rico.
 
-Artículo 7.04. — Negociado de Investigaciones Especiales; Jurisdicción. (25 L.P.R.A. § 3694)
+Artículo 6.04. — Negociado de Investigaciones Especiales; Jurisdicción. (25 L.P.R.A. § 3694)
 
 (a) El Negociado de Investigaciones Especiales tendrá jurisdicción concurrente sobre los
 siguientes asuntos:
@@ -3299,23 +2579,25 @@ de odio y asesinato;
 información privilegiada relacionada con la economía, biotecnología, marcas de
 fábrica y demás actividades sujetas a dicha práctica;
 9. Violaciones a la Ley antimonopolística;
+
 10. Violaciones de comunicación privada y divulgación o publicación de comunicaciones
 privadas;
+
 11. Delitos contra la integridad pública o función pública; o que puedan afectar el buen
 funcionamiento del Gobierno, incluyendo la omisión o negligencia de funcionarios
 públicos en el cumplimiento del deber cuando dicha omisión o negligencia esté
 tipificada como delito;
+
 12. Actos de corrupción gubernamental;
 13. Amenazas, agresiones, secuestros o muertes de un funcionario o empleado público,
+
 exempleado o ex funcionario público, cuando el delito se relacione razonablemente con
 sus funciones, deberes y obligaciones como tal;
 14. Soborno de empleados o funcionarios públicos;
 15. Cualquier delito contra la propiedad pública;
-
 16. Cuando surja como parte de una investigación en proceso, el Negociado podrá
 investigar a personas naturales y/o jurídicas contratantes con el Gobierno de Puerto
 Rico o haciendo negocios con éste;
-
 17. Cuando se impute mal uso o abuso de la autoridad a un exmiembro del Negociado de
 la Policía o de la Policía Municipal. El Negociado de Investigaciones Especiales
 adoptará mediante reglamento el procedimiento interno para la investigación de estos
@@ -3323,16 +2605,16 @@ casos. Disponiéndose que iniciada la investigación, se le notificará por escr
 Secretario del Departamento de Seguridad Pública, al Comisionado de la Policía o al
 Comisionado de la Policía Municipal, según corresponda, que se ha asumido
 jurisdicción del asunto;
-
 18. Sabotaje de servicios públicos esenciales; y
 19. Crimen organizado.
+20. Casos de explotación financiera de adultos mayores en los que estén involucrados
+personal de un establecimiento residencial, hogar sustituto, o instituciones dedicadas al
+cuido de adultos mayores durante las veinticuatro (24) horas del día o parte de éstas.
 (b) El Negociado de Investigaciones Especiales tendrá jurisdicción exclusiva para investigar los
 siguientes casos:
 (1) Cuando se impute mal uso o abuso de la autoridad a un miembro del Negociado de la
-
 Policía o de la Policía Municipal;
 (2) Cuando se impute la comisión de un delito a un agente del Negociado de
-
 Investigaciones Especiales, en cuyo caso la investigación se realizará en coordinación
 con el Negociado de la Policía; y
 (3) Cualquier investigación relacionada con actividad o conducta que aparezca tipificada
@@ -3345,13 +2627,14 @@ delegados por ley al Negociado de la Policía de Puerto Rico o a cualquier otro 
 estatal o municipal cuya función sea la de velar por el cumplimiento de las leyes. No obstante,
 cuando un caso recaiga bajo la jurisdicción exclusiva del Negociado, éste tendrá potestad para
 asumir el liderato de la investigación.
+
 (d) El Negociado de Investigaciones Especiales deberá mantener una comunicación, cooperación
 y coordinación estrecha con los demás Negociados bajo el Departamento, con la Oficina del
 Panel del Fiscal Especial Independiente y con todas las agencias encargadas de la
 administración de la Justicia Criminal en Puerto Rico y en el resto de las jurisdicciones de los
 Estados Unidos.
 
-Artículo 7.05. — Comisionado del Negociado de Investigaciones Especiales; Facultades. (25
+Artículo 6.05. — Comisionado del Negociado de Investigaciones Especiales; Facultades. (25
 L.P.R.A. § 3695)
 
 El Comisionado del Negociado de Investigaciones Especiales tendrá las siguientes facultades:
@@ -3360,20 +2643,17 @@ El Comisionado del Negociado de Investigaciones Especiales tendrá las siguiente
 básica del Negociado de Investigaciones Especiales, y creará secciones de investigación,
 conforme lo entienda prudente para cumplir debidamente con las disposiciones de esta Ley.
 (b) Establecerá por reglamento el orden de sucesión en caso de su ausencia, incapacidad o muerte.
-
 (c) Ordenará la comparecencia y declaración de testigos y la presentación de papeles, libros,
 documentos u otra evidencia mediante subpoena.
-
 (d) Podrá portar armas de fuego para su protección personal y la de su familia, aún después de
 haber cesado en dicha posición y mientras demuestre estar mental y moralmente capacitado.
-
 (e) Con autorización del Secretario, podrá formalizar contratos, acuerdos colaborativos y
 cualquier otro instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo
 mismo que contratar los servicios profesionales necesarios con individuos, grupos,
 corporaciones, agencias federales, el Gobierno de Estados Unidos de América y Puerto Rico,
 sus agencias o subdivisiones políticas.
 
-Artículo 7.06. — Negociado de Investigaciones Especiales; Deberes y Facultades. (25 L.P.R.A.
+Artículo 6.06. — Negociado de Investigaciones Especiales; Deberes y Facultades. (25 L.P.R.A.
 § 3696)
 
 El Negociado de Investigaciones Especiales tendrá los siguientes deberes y facultades:
@@ -3393,44 +2673,55 @@ combatir el crimen, o asistir en las realizaciones de éstas;
 (e) Actuar como organismo investigativo de enlace entre el Gobierno de Puerto Rico, la
 Organización Internacional de Policía Criminal (Interpol) y otros organismos de investigación
 internacionales;
+
 (f) Referir, cuando se entienda prudente o necesario, información obtenida de investigaciones a
 agencias dedicadas a combatir crímenes federales o de otras jurisdicciones de los Estados
 Unidos de América;
+
 (g) Mejorar la capacidad de investigación y la acción gubernamental del Estado contra el crimen,
 el conocimiento y la comprensión sobre la actividad criminal; reunir, cotejar información,
 estadísticas, realizar estudios sobre la actividad criminal; y desarrollar programas educativos,
 seminarios y conferencias, entre otros, en torno a la actividad criminal y sobre la forma de
 lograr la más efectiva cooperación entre todas las entidades gubernamentales;
+
 (h) En materia de crimen organizado, el Negociado de Investigaciones Especiales evaluará las
 ganancias calculadas como resultado de la infiltración y el aumento previsto de la actividad
 criminal;
+
 (i) Reunir evidencia en aquellos procesos judiciales y procedimientos administrativos en que el
 Estado sea parte interesada;
+
 (j) Llevar a cabo todas las gestiones pertinentes y necesarias para mantener un grado óptimo de
 profesionalismo y conocimiento especializado en el personal del Negociado de Investigaciones
-
 Especiales y demás personal encargado de la implantación del sistema de justicia criminal
 respecto a las áreas bajo la competencia del Negociado;
+
 (k) Presentar al Comisionado del Negociado de Investigaciones Especiales y al Secretario
 recomendaciones sobre la coordinación de las actividades de inteligencia (recopilar, analizar,
 evaluar y diseminar toda información de carácter criminal) o de seguridad de las diferentes
 agencias del Gobierno de Puerto Rico;
+
 (l) Informar periódicamente al Secretario y al Gobernador sobre asuntos extraordinarios
 relacionados con las actividades de seguridad de las diferentes agencias del Gobierno de Puerto
 Rico;
+
 (m) Llevar a cabo todos los servicios adicionales que sean necesarios y que el Secretario determine
 que pueden llevarse a cabo más efectivamente de forma centralizada, para el beneficio de los
 organismos de seguridad existentes;
+
 (n) Efectuar aquellas otras funciones y deberes relacionados con seguridad o inteligencia que el
 Comisionado del Negociado de Investigaciones Especiales y el Secretario de tiempo en tiempo
 le asigne o que sean imprescindibles para el debido cumplimiento con las disposiciones de esta
 Ley;
+
 (o) Actuar en coordinación y colaboración con el Departamento de Hacienda para investigar el
 rastro del dinero (follow the money trail) utilizado en las actividades criminales o que sea
 producto directo o indirecto de las mismas, incluyendo, pero sin limitarse al lavado de dinero;
+
 (p) Colaborar con la Oficina del Panel del Fiscal Especial Independiente, según solicitado por esta,
 en la investigación y procesamiento de los delitos contra funcionarios bajo la jurisdicción de
 dicha Oficina.
+
 (q) A través de la División de Interpol, establecerá alianzas (task force) con otros negociados del
 Departamento y con otras agencias públicas, estatales, federales e internacionales, dirigidas a
 desarrollar estrategias para la prevención y erradicación de la explotación sexual comercial de
@@ -3472,7 +2763,7 @@ comercial de niños, niñas y adolescentes.
 El Secretario adoptará las medidas administrativas necesarias para hacer posible el adecuado
 funcionamiento de las alianzas aquí autorizadas a crearse.
 
-Artículo 7.07. — Agentes del Negociado de Investigaciones Especiales, facultades. (25
+Artículo 6.07. — Agentes del Negociado de Investigaciones Especiales, facultades. (25
 L.P.R.A. § 3697)
 
 Las facultades, poderes y funciones de investigar delegadas en esta Ley al Negociado de
@@ -3485,7 +2776,7 @@ para:
 (4) poseer y portar armas de fuego; y
 (5) tomar juramento a testigos potenciales en casos bajo investigación por el Negociado.
 
-Artículo 7.08. — Comparecencia de Testigos. (25 L.P.R.A. § 3698)
+Artículo 6.08. — Comparecencia de Testigos. (25 L.P.R.A. § 3698)
 
 Cuando un testigo citado por el Comisionado del Negociado de Investigaciones Especiales o
 alguno de sus agentes autorizados no compareciere a testificar o no produjere la evidencia
@@ -3501,13 +2792,12 @@ ordenando al testigo para que comparezca y declare o para que produzca la eviden
 ambas cosas. Cualquier desobediencia a la orden dictada por el tribunal será castigada por éste
 como desacato.
 
-Artículo 7.09. — Negociado de Investigaciones Especiales; acceso a archivos, expedientes y
+Artículo 6.09. — Negociado de Investigaciones Especiales; acceso a archivos, expedientes y
 récords para inspección. (25 L.P.R.A. § 3699)
 
 El Negociado de Investigaciones Especiales tendrá acceso para inspección a los archivos,
 expedientes o récords de las agencias del Gobierno de Puerto Rico, incluyendo del Negociado de
 la Policía de Puerto Rico o cualquier otro organismo municipal o estatal cuya función sea la de
-
 velar por el cumplimiento de las leyes, dentro de los parámetros que establezca el Secretario y
 apruebe el Gobernador de Puerto Rico. No obstante, no tendrá acceso a los archivos, expedientes
 o récords del Gobernador ni tampoco podrá inspeccionarlos, excepto que el Gobernador en
@@ -3517,7 +2807,7 @@ En todo caso, el Negociado de Investigaciones Especiales adoptará las medidas c
 garanticen la confidencialidad del contenido de los archivos, expedientes o récords a los que se
 hace referencia en el párrafo anterior.
 
-Artículo 7.10. — Negociado de Investigaciones Especiales; autorización para la divulgación
+Artículo 6.10. — Negociado de Investigaciones Especiales; autorización para la divulgación
 de información. (25 L.P.R.A. § 3700)
 
 (a) Cualquier empleado, funcionario, oficial o persona que por descuido u omisión o
@@ -3533,10 +2823,11 @@ constitucional del pueblo y la prensa a tener acceso a la información pública.
 (b) Toda persona que utilice u ordene el uso de cualquiera de los poderes, facultades o funciones
 conferidos en esta Ley al Negociado de Investigaciones Especiales para violentar los derechos
 civiles de un ciudadano o ciudadana, para fines político partidistas, para intereses particulares
+
 o familiares de cualquier índole o para cualquier otro propósito ajeno a los de esta Ley,
 incurrirá en delito grave.
 
-Artículo 7.11. — Cláusula de Salvedad. (25 L.P.R.A. § 3701)
+Artículo 6.11. — Cláusula de Salvedad. (25 L.P.R.A. § 3701)
 
 Cualquier referencia al Negociado de Investigaciones Especiales del Departamento de Justicia
 o al Director del Negociado de Investigaciones Especiales en cualquier reglamento, Orden
@@ -3550,9 +2841,9 @@ Comisionado del Negociado de Investigaciones Especiales respectivamente conforme
 disposiciones de esta Ley y siempre que sus disposiciones no estén en conflicto con las
 disposiciones o fines del mismo.
 
-CAPÍTULO 8. — DISPOSICIONES FINALES
+CAPÍTULO 7. — DISPOSICIONES FINALES
 
-Artículo 8.01. — Derogaciones. —
+Artículo 7.01. — Derogaciones. —
 
 Se deroga la Ley 53-1996, según enmendada, conocida como “Ley de la Policía de Puerto
 Rico”, la Ley Núm. 43 de 21 de junio de 1988, según enmendada, conocida como “Ley del Cuerpo
@@ -3564,7 +2855,7 @@ Puerto Rico”, el Plan de Reorganización 2-1993, según enmendado, conocido co
 Seguridad y Protección Pública”; y el Capítulo III del Plan 5-2011, conocido como “Plan de
 Reorganización del Departamento de Justicia de 2011”.
 
-Artículo 8.02. — Disposiciones Transitorias. (25 L.P.R.A. § 3711)
+Artículo 7.02. — Disposiciones Transitorias. (25 L.P.R.A. § 3711)
 
 Dentro de los sesenta (60) días de la aprobación de esta Ley, el Comité Ejecutivo habrá de
 presentar un Informe al Gobernador, en el cual se recoja la evaluación realizada en las agencias
@@ -3576,6 +2867,7 @@ listo para asumir las funciones que se le delegan mediante esta Ley.
 No se comenzará con la consolidación de las agencias, entidades o instrumentalidades
 incluidas bajo el Departamento de Seguridad Pública hasta tanto la Oficina de Gerencia y
 Presupuesto certifique las economías estimadas mediante esta consolidación y el Comité Ejecutivo
+
 certifique que el Departamento está listo para asumir las funciones que se le delegan mediante esta
 Ley y se garantice la continuidad en el flujo y el recibo de los fondos federales de cada agencia.
 El Secretario de Seguridad Pública certificará al Gobernador cuando estos requisitos hayan sido
@@ -3599,7 +2891,7 @@ Durante los años fiscales subsiguientes, será deber del Secretario preparar, s
 recibir, formular y ejecutar el presupuesto correspondiente al Departamento, incluyendo sus
 Negociados.
 
-Artículo 8.03. — Jefes de las Agencias cuyas leyes orgánicas quedaron derogadas. (25
+Artículo 7.03. — Jefes de las Agencias cuyas leyes orgánicas quedaron derogadas. (25
 L.P.R.A. § 3712)
 
 Los Jefes de Agencias que al momento de la aprobación de esta Ley hayan sido confirmados
@@ -3607,7 +2899,7 @@ en sus puestos por el Senado de Puerto Rico bajo la legislación previa, pasará
 del Negociado sucesor sin que sea necesario que el Senado vuelva a prestar su consentimiento a
 su designación.
 
-Artículo 8.04. — Reglamentos adoptados bajo leyes previas. (25 L.P.R.A. § 3713)
+Artículo 7.04. — Reglamentos adoptados bajo leyes previas. (25 L.P.R.A. § 3713)
 
 Todos los reglamentos, órdenes, resoluciones, cartas circulares y demás documentos
 administrativos de las agencias que por la presente Ley se convierten en Negociados y pasan a
@@ -3615,7 +2907,7 @@ integrar el Departamento de Seguridad Pública, siempre que sean cónsonos con e
 mantendrán vigentes hasta que éstos sean expresamente enmendados, suplementados, derogados
 o dejados sin efecto por el Secretario.
 
-Artículo 8.05. — Disposiciones especiales. (25 L.P.R.A. § 3714)
+Artículo 7.05. — Disposiciones especiales. (25 L.P.R.A. § 3714)
 
 Ninguna disposición de esta Ley modificará, alterará o invalidará cualquier acuerdo, convenio
 o contrato debidamente otorgado por agencias que por la presente Ley se convierten en Negociados
@@ -3624,10 +2916,11 @@ esta Ley.
 
 Nada de lo dispuesto en esta Ley, limita o modifica las facultades de la Oficina de Gerencia y
 Presupuesto, así como cualquier agencia del Gobierno de Puerto Rico con facultades de supervisar
+
 las finanzas públicas, para evaluar y autorizar todas aquellas transacciones que sean requeridas por
 cualquier Ley, Reglamento, Orden Ejecutiva, Carta Circular u Orden Administrativa.
 
-Artículo 8.06. — Separabilidad. —
+Artículo 7.06. — Separabilidad. —
 
 Si cualquier cláusula, párrafo, subpárrafo, oración, palabra, letra, artículo, disposición, sección,
 subsección, título, capítulo, subcapítulo, acápite o parte de esta Ley fuera anulada o declarada
@@ -3640,7 +2933,6 @@ subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsec
 subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada inconstitucional, la
 resolución, dictamen o sentencia a tal efecto dictada no afectará ni invalidará la aplicación del
 remanente de esta Ley a aquellas personas o circunstancias en que se pueda aplicar válidamente.
-
 Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales hagan cumplir
 las disposiciones y la aplicación de esta Ley en la mayor medida posible, aunque se deje sin efecto,
 anule, invalide, perjudique o declare inconstitucional alguna de sus partes, o aunque se deje sin
@@ -3648,7 +2940,7 @@ efecto, invalide o declare inconstitucional su aplicación a alguna persona o ci
 Asamblea Legislativa hubiera aprobado esta Ley sin importar la determinación de separabilidad
 que el Tribunal pueda hacer.
 
-Artículo 8.07. — Vigencia. —
+Artículo 7.07. — Vigencia. —
 
 Esta Ley comenzará a regir ciento ochenta (180) días después de su aprobación. No obstante,
 los Artículos 1.03, 1.04, 1.13, 1.14, y 9.02 comenzarán a regir inmediatamente. Se autoriza al
@@ -3663,13 +2955,12 @@ TABLA DE CONTENIDO
 Página
 Exposición de Motivos............................................................................................................ 2
 Capítulo 1. — Departamento de Seguridad Pública................................................................ 9
-Capítulo 2. — Negociado de la Policía de Puerto Rico.......................................................... 21
-Capítulo 3. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 35
-Capítulo 4. — Negociado de Sistemas de Emergencias 9-1-1................................................ 44
-Capítulo 5. — Negociado de Manejo de Emergencias y Administración de Desastres......... 51
-Capítulo 6. — Negociado del Cuerpo de Emergencias Médicas............................................. 63
-Capítulo 7. — Negociado de Investigaciones Especiales......................................................... 67
-Capítulo 8. — Disposiciones Finales......................................................................................... 74
+Capítulo 2. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 20
+Capítulo 3. — Negociado de Sistemas de Emergencias 9-1-1................................................ 29
+Capítulo 4. — Negociado de Manejo de Emergencias y Administración de Desastres......... 35
+Capítulo 5. — Negociado del Cuerpo de Emergencias Médicas............................................. 47
+Capítulo 6. — Negociado de Investigaciones Especiales......................................................... 51
+Capítulo 7. — Disposiciones Finales......................................................................................... 58
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley del Departamento de Seguridad Pública de Puerto
 Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
