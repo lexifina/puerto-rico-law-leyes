@@ -1,0 +1,25 @@
+# Título y exposición de motivos
+
+Ley Núm. 83 de 30 de julio de 2025
+
+Para crear la “Ley de la Policía de Puerto Rico” definir sus funciones y deberes; asignar los recursos necesarios para su constitución y operación; establecer penalidades; enmendar los Artículos 1.02, 1.06, 1.11, 1.12, 1.17, 1.18, 1.19 y 1.20; eliminar el Capítulo 2 y reenumerar los Capítulos 3 al 8, como los Capítulos 2 al 7, respectivamente; reenumerar los actuales Artículos del 3.01 al 8.07 como los nuevos Artículos 2.01 al 7.07, respectivamente, en la Ley Núm. 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”, con el propósito de atemperar dicha Ley con la creación de la Policía de Puerto Rico; derogar la Ley 103-2010, según enmendada, mejor conocida como “Ley para la Educación Continua de los Miembros de la Policía de Puerto Rico”; enmendar el Artículo 2-104 de la Ley Núm. 447 de 15 de mayo de 1951, según enmendada; establecer las normas de transición aplicables para la implantación de esta ley; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”, se aprobó con el objetivo de transformar las actividades gubernamentales de seguridad y unificarlas en un solo Departamento, cuya misión principal es promover un sistema de seguridad más efectivo, eficiente, funcional y que trabaje de forma integrada entre los componentes de seguridad y con otras agencias del Gobierno de Puerto Rico. El establecimiento de este Departamento buscó, también, utilizar mejor los recursos fiscales y el capital humano, reuniendo el esfuerzo, trabajo y colaboración de seis (6) agencias de gobierno, en un sólo componente de seguridad pública.
+
+En términos generales, la razón para crear el Departamento de Seguridad Pública fue integrar las funciones administrativas de los componentes de seguridad pública en la Isla, compartiendo personal y gastos administrativos. Esto con el objetivo de alcanzar ahorros y eficiencias para así lograr mejorar los servicios al pueblo, facilitando el cumplimiento con los requerimientos del Acuerdo para la Reforma Sostenible de la Policía de Puerto Rico y salvaguardando los fondos federales.
+
+A su vez, la Ley 20-2017, supra, creó, un organismo de orden público que se denominó “Negociado de la Policía de Puerto Rico”. Actualmente, el Negociado está adscrito al Departamento de Seguridad Pública de Puerto Rico bajo la supervisión directa e indelegable del Secretario de Seguridad Pública. El Negociado tiene el deber y obligación de proteger a las personas y a la propiedad, mantener y conservar el orden público, observar y procurar la más absoluta protección de los derechos civiles del ciudadano, prevenir, descubrir, investigar y perseguir el delito y, dentro de la esfera de sus atribuciones, compeler obediencia a las leyes, ordenanzas municipales, y reglamentos que conforme a éstas se promulguen.
+
+Aunque reconocemos que la citada Ley 20-2017, supra, ha logrado importantes avances en el ámbito de la seguridad de Puerto Rico entre sus componentes y con otras agencias gubernamentales, es importante distinguir que, en lo que respecta al funcionamiento del Negociado de la Policía de Puerto Rico, éste ha enfrentado serios tropiezos desde su conversión de una entidad autónoma a un Negociado adscrito a otra dependencia gubernamental.
+
+Siendo la misión principal de esta Administración devolverle el sentido de seguridad a nuestras comunidades, es imperativo contar con una nueva Policía de Puerto Rico que atienda y promueva la investigación objetiva de las actividades delictivas y el encausamiento civilizado y justo de los que transgreden la ley, maximizando así la operación del Gobierno de Puerto Rico.
+
+La creación de este nuevo componente policiaco busca, utilizar mejor los recursos fiscales y humanos, en un solo componente gubernamental. De igual forma, la creación de la Policía de Puerto Rico le dará los poderes necesarios a su Superintendente, para que lleve a cabo cualesquiera actividades y funciones dirigidas a la erradicación e investigación de actividades criminales.
+
+Con esta Ley, promoveremos la maximización de los recursos y se identificarán recursos adicionales para proveerles a nuestros agentes de orden público las herramientas necesarias para que puedan cumplir cabalmente con su misión de proteger la vida y propiedad de todos los puertorriqueños.
+
+Esta legislación se aprueba en aras de que pueda cumplir con el propósito fundamental de proteger a las personas y a la propiedad. Por lo tanto, la Policía de Puerto Rico aquí creada, operará con autonomía administrativa y fiscal. Por tal motivo, sus fondos procederán del presupuesto general de gastos del Gobierno de Puerto Rico. Su autoridad suprema será ejercida por el Gobernador(a) de Puerto Rico, mientras la administración y supervisión inmediata estará delegada al Superintendente.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
