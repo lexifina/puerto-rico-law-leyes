@@ -14,7 +14,8 @@ Ley Núm. 130 de 7 de agosto de 2024
 Ley Núm. 195 de 5 de septiembre de 2024
 Ley Núm. 214 de 17 de septiembre de 2024
 
-Ley Núm. 17 de 14 de mayo de 2025)
+Ley Núm. 17 de 14 de mayo de 2025
+Ley Núm. 85 de 30 de Julio de 2025)
 
 Para establecer la Política Pública y la Carta de Derechos de los Adultos Mayores; establecer las
 responsabilidades de las agencias e instrumentalidades del Gobierno; establecer el proceso de
