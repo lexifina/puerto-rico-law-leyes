@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 97 de 1 de agosto de 2025
+
+Para añadir un nuevo inciso (j), y reenumerar los actuales incisos (j) al (w), como los incisos (k) al (x), en el Artículo 4 de la Ley Núm. 74 de 23 de junio de 1965, según enmendada, conocida como “Ley de la Autoridad de Carreteras y Transportación de Puerto Rico”, a los fines de facultar expresamente a la Autoridad de Carreteras y Transportación de Puerto Rico, a llevar a cabo expropiaciones forzosas a nombre del Departamento de Transportación y Obras Públicas, cuando sean necesarias para la ejecución de proyectos de reconstrucción, mantenimiento y desarrollo vial financiados con fondos estatales o federales; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Autoridad de Carreteras y Transportación de Puerto Rico (ACT) ha jugado un papel fundamental en la planificación, construcción, modernización y mantenimiento de la infraestructura vial de Puerto Rico. Como entidad gubernamental, su misión principal es garantizar la seguridad, accesibilidad y sostenibilidad de la red de carreteras, puentes y otras infraestructuras relacionadas con el transporte público y privado.
+
+Actualmente, la ACT tiene la facultad de llevar a cabo expropiaciones forzosas con el fin de adquirir derechos de vía, tanto para proyectos de infraestructura propios como para aquellos promovidos por entidades privadas. Esta facultad ha sido clave para la ejecución eficiente y oportuna de múltiples proyectos de transportación en Puerto Rico, incluyendo la expansión y mejora de autopistas, la construcción de nuevos accesos viales y la renovación de puentes y túneles. Además, la ACT trabaja en colaboración con agencias federales y locales para obtener fondos y asegurar que los proyectos sean viables, sostenibles y alineados con las necesidades de movilidad de la población.
+
+El Departamento de Transportación y Obras Públicas (DTOP) de Puerto Rico es el encargado de la planificación, ejecución y supervisión de proyectos de construcción y reconstrucción de carreteras. Sus responsabilidades son similares a las de la Autoridad de Carreteras y Transportación (ACT), con el objetivo común de mejorar la infraestructura vial de la isla y garantizar una movilidad segura y eficiente para todos los ciudadanos. A través de sus proyectos, el DTOP busca satisfacer las crecientes demandas de transporte en Puerto Rico, optimizando la red vial y respondiendo a las necesidades de los usuarios.
+
+Por su parte, la ACT posee los recursos técnicos, administrativos y especializados necesarios para llevar a cabo expropiaciones de derechos de vía de manera eficiente y conforme a los requisitos legales establecidos. Esta capacidad le permite gestionar los procesos de adquisición de terrenos necesarios para la construcción y reconstrucción de carreteras de forma ágil, reduciendo posibles demoras en los proyectos y asegurando su ejecución conforme a los plazos previstos.
+
+Este proyecto de ley tiene como objetivo enmendar la Ley de la Autoridad de Carreteras y Transportación (ACT) para facultarla expresamente a llevar a cabo expropiaciones forzosas a nombre del Departamento de Transportación y Obras Públicas (DTOP), cuando estas sean necesarias para la ejecución de proyectos de reconstrucción, mantenimiento y desarrollo vial financiados con fondos estatales o federales.
+
+Con esta enmienda, se busca garantizar una mayor eficiencia en la gestión de estos proyectos y optimizar el uso de los recursos gubernamentales, al permitir una coordinación más directa y ágil entre ambas entidades. Se aclara que el uso de la ACT como mecanismo para realizar expropiaciones será opcional y complementario a los mecanismos existentes del DTOP, incluyendo el proceso tradicional a través del Departamento de Justicia. Además, la ley valida cualquier proceso de expropiación que esté llevando a cabo la ACT en nombre del DTOP, a través de convenios vigentes entre ambas partes, lo que asegura la continuidad y el respaldo legal de estas iniciativas. Esta medida refuerza el marco legal necesario para que los proyectos de infraestructura vial se lleven a cabo sin obstáculos, contribuyendo a la mejora de la red de transporte de Puerto Rico.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
