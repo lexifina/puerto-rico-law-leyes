@@ -27,7 +27,8 @@ Ley Núm. 77 de 10 de Mayo de 2024
 Ley Núm. 106 de 23 de Julio de 2024
 
 Ley Núm. 22 de 2 de Junio de 2025
-Ley Núm. 40 de 8 de Julio de 2025)
+Ley Núm. 40 de 8 de Julio de 2025
+Ley Núm. 87 de 1 de Agosto de 2025)
 
 Para adoptar la “Ley para la Administración y Transformación de los Recursos Humanos en el
 Gobierno de Puerto Rico”, y a su vez instituir al Gobierno como Empleador Único y
