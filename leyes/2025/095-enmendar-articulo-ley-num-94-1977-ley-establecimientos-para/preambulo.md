@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 95 de 1 de agosto de 2025
+
+Para enmendar el Artículo de la Ley Núm. 94 de 22 de junio de 1977, según enmendada, conocida como “Ley de Establecimientos para Personas de Edad Avanzada”, a los fines de ordenar a todos los establecimientos de cuidado de adultos mayores en Puerto Rico a que rindan ante el Departamento de la Familia, Oficina de Licenciamiento, sus planes de contingencia para lidiar con la temporada de huracanes y emergencias en o antes del primero (1) de mayo de cada año; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La atención y protección de las personas de edad avanzada es una responsabilidad que debe ser atendida con prioridad por la sociedad en su conjunto, particularmente durante situaciones de emergencia que puedan comprometer su seguridad y bienestar. En Puerto Rico, los establecimientos de cuidado de adultos mayores han experimentado un notable crecimiento, convirtiéndose en una opción crucial para aquellas familias que buscan un entorno seguro y confiable para sus seres queridos. No obstante, este aumento en la demanda también requiere medidas concretas que garanticen que estas instituciones estén plenamente preparadas para enfrentar escenarios de crisis.
+
+Las lecciones derivadas de eventos recientes han puesto de manifiesto serias deficiencias en la capacidad de los establecimientos que nos atañen, para responder adecuadamente a emergencias, especialmente durante desastres naturales como huracanes. En muchos casos, la falta de preparación ha resultado en situaciones críticas, donde los establecimientos no han podido satisfacer las necesidades básicas de sus residentes, recurriendo a medidas como solicitar ayuda estatal o devolver a los adultos mayores a sus familiares, lo que genera desafíos adicionales para las familias afectadas.
+
+La población atendida en estas facilidades presenta características particulares, como condiciones de salud delicadas y movilidad reducida, que requieren protocolos específicos para garantizar su seguridad. La implementación de un plan de contingencia efectivo, adaptado a las necesidades de los residentes, es esencial para asegurar que puedan recibir los servicios necesarios durante emergencias, minimizando la dependencia inicial del gobierno. Es indispensable que los planes de contingencia a los que aspira esta medida contengan al menos, los protocolos de emergencia, suplido de combustible, disponibilidad de medicamentos y alimentos, capacidad de operación sin servicios básicos, entre otros.
+
+Por ello, esta ley busca establecer un requisito obligatorio para que todos los establecimientos de cuidado de adultos mayores presenten anualmente un plan de contingencia detallado ante el Departamento de la Familia, a través de su Oficina de Licenciamiento. Dichos planes deberán incluir estrategias específicas para operar sin interrupciones en el suministro de energía eléctrica y agua potable, garantizar el acceso continuo a combustible para generadores, y definir protocolos claros para la entrada y salida de residentes antes, durante y después de eventos adversos. Asimismo, estos informes deberán detallar acciones relacionadas con la provisión de medicamentos, alimentos, personal capacitado y medidas de mitigación de daños a las instalaciones.
+
+El cumplimiento de este requisito no solo beneficiará a los residentes de estos lugares, quienes representan una de las poblaciones más vulnerables durante emergencias, sino que también permitirá una mejor coordinación entre el gobierno y estas instituciones privadas. Conociendo de antemano los recursos y limitaciones de cada facilidad, las autoridades podrán intervenir de manera más eficiente y estratégica cuando sea necesario, optimizando la respuesta en situaciones críticas.
+
+Finalmente, esta ley busca promover la autosuficiencia y la planificación proactiva de los establecimientos de cuidado de adultos mayores, fortaleciendo su capacidad de resiliencia y garantizando un servicio de calidad a sus residentes. De esta manera, se contribuye a proteger la vida y dignidad de las personas mayores, ofreciendo tranquilidad a las familias que confían en estas facilidades y entidades para el cuidado de sus seres queridos.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
