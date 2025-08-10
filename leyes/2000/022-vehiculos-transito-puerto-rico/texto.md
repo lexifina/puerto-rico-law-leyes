@@ -23,10 +23,11 @@ Ley Núm. 277 de 18 de Septiembre de 2003
 Ley Núm. 10 de 8 de Enero de 2004
 Ley Núm. 132 de 3 de Junio de 2004
 Ley Núm. 158 de 24 de Junio de 2004
-
 Ley Núm. 188 de 4 de Agosto de 2004
+
 Ley Núm. 213 de 13 de Agosto de 2004
 Ley Núm. 292 de 15 de Septiembre de 2004
+
 Ley Núm. 42 de 1 de Agosto de 2005
 Ley Núm. 56 de 19 de Agosto de 2005
 Ley Núm. 57 de 19 de Agosto de 2005
@@ -43,7 +44,6 @@ Ley Núm. 204 de 27 de Septiembre de 2006
 Ley Núm. 205 de 27 de Septiembre de 2006
 Ley Núm. 266 de 14 de Diciembre de 2006
 Ley Núm. 306 de 27 de Diciembre de 2006
-
 Ley Núm. 5 de 2 de Febrero de 2007
 Ley Núm. 53 de 27 de Junio de 2007
 Ley Núm. 55 de 29 de Junio de 2007
@@ -192,7 +192,10 @@ Ley Núm. 174 de 26 de Agosto de 2024
 Ley Núm. 199 de 9 de Septiembre de 2024
 Ley Núm. 211 de 17 de Septiembre de 2024
 
-Ley Núm. 19 de 14 de Mayo de 2025)
+Ley Núm. 19 de 14 de Mayo de 2025
+Ley Núm. 52 de 12 de Julio de 2025
+Ley Núm. 54 de 13 de Julio de 2025
+Ley Núm. 110 de 10 de Agosto de 2025)
 
 Para adoptar la “Ley de Vehículos y Tránsito de Puerto Rico”; y derogar la Ley Número 141
 de 20 de julio de 1960, según enmendada, conocida como “Ley de Vehículos y Tránsito de
@@ -1361,10 +1364,11 @@ transportación de carga mediante paga.
 
 Artículo 1.111-A. — Vehículo "todo terreno". [9 L.P.R.A § 5001 Inciso (108a)]
 
-"Vehículos 'todo terreno'" Significará todo vehículo de motor de tres (3) o cuatro (4) ruedas,
-con un asiento tipo motocicleta en el que el operador monta en horquillas; con manubrio para el
-control y manejo, con un motor de gasolina de alta eficiencia, destinado, específicamente, para ser
-utilizado fuera de las carreteras pavimentadas, o mejor conocidas como "off road".
+“Vehículos 'todo terreno'” Significará todo vehículo de motor de dos (2), tres (3) o cuatro (4)
+ruedas, con un asiento tipo motocicleta en el que el operador monta en horquillas; con manubrio
+para el control y manejo, con un motor de gasolina de alta eficiencia, destinado, específicamente,
+para ser utilizado fuera de las carreteras pavimentadas, o mejor conocidas como “off road”
+conforme a lo dispuesto por el fabricante.
 
 Artículo 1.112. — Vehículos transportadores de automóviles. [9 L.P.R.A § 5001 Inciso (109)]
 
@@ -1392,7 +1396,6 @@ Artículo 1.116. — Vía pública. [9 L.P.R.A § 5001 Inciso (113)]
 
 "Vía Pública" Significará cualquier calle, camino o carretera estatal o municipal, así como
 cualquier calle, camino o carretera ubicada en terrenos pertenecientes a corporaciones públicas
-
 creadas por ley y sus subsidiarias, y comprenderá el ancho total entre las líneas de colindancia de
 toda vía de propiedad pública abierta al uso público para el tránsito de vehículos o vehículos de
 motor.
@@ -1482,7 +1485,6 @@ El Secretario expedirá certificados de título para todo vehículo de motor, ar
 en Puerto Rico, y mantendrá un Registro de todos los certificados expedidos. Además, organizará
 y conservará cualesquiera índices o registros que le faciliten ordenar la información sobre los
 vehículos de motor, arrastre o semiarrastre de acuerdo con las disposiciones de esta Ley, de leyes
-
 fiscales o de la Ley Núm. 109 de 28 de junio de 1962, según enmendada, conocida como la “Ley
 de Servicio Público de Puerto Rico”.
 
@@ -1524,18 +1526,17 @@ mostrar, sobre su faz, el nombre del solicitante, así como indicar si el títul
 transferido y si existe o existía un gravamen. En caso de gravamen, éste deberá aparecer
 cancelado, o en su defecto, deberá incluir una certificación de la entidad que financió
 la compra del vehículo o vehículo de motor, haciendo constar su autorización para que
+
 el vehículo o vehículo de motor fuera trasladado a Puerto Rico. En caso de no tener el
 título, deberá tramitar una solicitud ante el Tribunal de Primera Instancia para la
 autorización de la inscripción con notificación al Ministerio Público y al Departamento.
 (2) Documento de registro, con el sello del Estado y el documento de compraventa (bill of
 sale) reconocido ante notario, cuya firma esté autenticada, para aquellos casos en que
 el vehículo proviene de un Estado o país que no utiliza el sistema de título.
-
 (3) Documento de subasta pública que identifique debidamente al subastador autorizado.
 (4) Certificado de cesión (certificate of release).
 (5) Documento de compraventa de la compañía de seguro.
 (6) Cualquier otro documento, que a juicio del Secretario, sea suficiente para probar la
-
 titularidad del vehículo o vehículo de motor, según se establezca mediante reglamento.
 
 Artículo 2.05. — Registro de vehículos. (9 L.P.R.A § 5006) [Nota: Enmendado por la Ley 23-2020 y la Ley
@@ -1580,9 +1581,9 @@ o de cualesquiera otras leyes aplicables.
 número de seguro social.
 (3) Gravámenes, características, uso autorizado, así como cualquier información necesaria
 para darle efecto a las disposiciones de esta Ley, de leyes fiscales o de servicio público,
-
 de cualesquiera otras leyes aplicables, o que a juicio del Secretario sea conveniente o
 necesario incluir, según se establezca mediante reglamento.
+
 (e) Todo propietario de vehículo de motor tendrá que notificar al Secretario, así como a la
 compañía aseguradora del vehículo, de todo cambio de color o carrocería realizado a dicho
 vehículo que altere su aspecto, dentro de los treinta (30) días de llevado a cabo tales cambios.
@@ -1591,6 +1592,7 @@ al Secretario del Departamento de Transportación y Obras Públicas copia de un 
 taller donde se realizó el cambio, de la factura o del recibo otorgado por el taller o una
 declaración del individuo que realizó el cambio. El incumplimiento de esta disposición
 implicará falta administrativa, que conllevará una multa de quinientos (500) dólares.
+
 (f) Todo propietario deberá utilizar cada tablilla en aquel automóvil en que esté registrada y no
 podrá colocarla en cualquier otro vehículo de su pertenencia. En caso de venta, donación o
 cesión del vehículo de motor, arrastre o semiarrastre, el propietario de la tablilla deberá
@@ -1625,7 +1627,6 @@ Toda solicitud de inscripción de un vehículo pesado de motor con o sin arrastr
 vehículos de motor comercial, camiones livianos y camiones pesados, así como el permiso de los
 mismos que se expida por el Secretario, deberá expresar el peso del vehículo descargado y la
 capacidad máxima de carga, de acuerdo con sus especificaciones de fábrica o según sea dispuesto
-
 por el Secretario mediante reglamento. Esta información deberá consignarse, además, en el lado
 izquierdo y derecho de todo vehículo pesado de motor.
 
@@ -1767,7 +1768,7 @@ El permiso concedido a los vehículos de motor, arrastre o semiarrastre para tra
 vías públicas, tendrá una fecha de expedición y de expiración.
 
 Artículo 2.14. — Renovación de autorización de vehículos de motor, arrastres o
-semiarrastres. (9 L.P.R.A § 5015) [Nota: Enmendado por la Ley 23-2020]
+semiarrastres. (9 L.P.R.A § 5015) [Nota: Enmendado por la Ley 23-2020 y la Ley 110-2025]
 
 A solicitud del dueño o conductor certificado de cualquier vehículo de motor, arrastre o
 semiarrastre y previo el pago de los derechos correspondientes, el Secretario podrá renovar el
@@ -1775,7 +1776,6 @@ permiso a ese vehículo de motor, arrastre o semiarrastre. No será necesario la
 nuevo permiso cuando el vehículo de motor, arrastre o semiarrastre cambie de dueño. Pero si será
 necesario un nuevo permiso cuando se altere el uso para el cual se autorizó originalmente su
 tránsito por las vías públicas, o cuando expire el término para el cual fue expedida originalmente
-
 la autorización. En todas las situaciones antes mencionadas, será deber del Secretario expedirle un
 certificado de título a aquellos vehículos de motor, arrastre o semiarrastre que no lo tuvieren por
 haber sido inscritos en el Registro de Vehículos de Motor, Arrastres o Semiarrastres con
@@ -1793,7 +1793,10 @@ Durante el último mes antes de la fecha de expiración del permiso, podrán tra
 los permisos y tablillas del año próximo, aquellos vehículos de motor, arrastres o semiarrastre
 cuyos dueños los hubieren obtenido del Secretario, pero toda gestión relacionada con las
 disposiciones de esta Ley que hiciese necesario el uso del permiso se llevará a cabo usando el
-vigente, el cual no será descartado hasta terminar la vigencia del mismo.
+vigente, el cual no será descartado hasta terminar la vigencia del mismo. En el caso de las
+motocicletas, será obligatorio contar con el endoso M1 o M2, según lo establecido en la
+reglamentación del Departamento de Transportación y Obras Públicas (DTOP), para poder renovar
+el marbete.
 
 Artículo 2.15. — Permiso provisional para transitar a vehículos de motor, arrastres o
 semiarrastre importados para la venta. (9 L.P.R.A § 5016) [Nota: Enmendado por la Ley 23-2020]
@@ -1813,6 +1816,7 @@ o semiarrastre transitar por las vías públicas, si no ha sido inscrito en el D
 Los permisos provisionales serán autorizados a aquellos vehículos de motor, arrastres o
 semiarrastre nuevos o usados que sean importados o destinados para la venta y que no hubieran
 sido registrados previamente en Puerto Rico, y en aquellas otras circunstancias autorizadas por
+
 esta Ley como es el caso cuando se utiliza la tablilla de un dueño o conductor certificado en un
 vehículo nuevo o usado. Conjuntamente con el permiso provisional, el Secretario autorizará y
 registrará las tablillas correspondientes, las cuales podrán ser usadas durante la vigencia del
@@ -1825,7 +1829,6 @@ que tienen los dueños o conductores certificados.
 
 Cuando un vehículo de motor nuevo o usado sea adquirido por un concesionario de la
 Comisión para dedicarlo al servicio público, podrá transitar con la autorización para sustituir que
-
 le haya expedido dicha Comisión. Dicha autorización le servirá de permiso provisional hasta la
 tramitación final de la sustitución en el Departamento.
 
@@ -1865,18 +1868,17 @@ fin de que el Secretario conozca todas las transacciones que realicen los distri
 concesionarios de vehículos de motor, arrastres o de semiarrastres se autoriza al Secretario
 para establecer mediante reglamentación los requisitos necesarios para obtener, renovar y
 conservar las licencias de distribuidores y concesionarios de vehículos, arrastres y
+
 semiarrastres, las cuales serán revocables o suspendidas por el Secretario previa celebración
 de vista. Las licencias de concesionarios de vehículos de motor, arrastres y semi arrastres
 vencerán anualmente durante sus primeros cinco (5) años de operación. Luego del quinto año,
 las licencias de los concesionarios de vehículos de motor, arrastres y semi arrastres tendrán
 una vigencia que se extenderá por tres (3) años.
-
 (E) Todo concesionario o distribuidor de vehículos de motor, arrastres o semiarrastre que posea
 vehículos que de otra forma estuvieren sujetos a inscripción en el Registro de Vehículos de
 Motor, Arrastres y Semiarrastre, podrá operar o mover dichos vehículos por las vías públicas
 únicamente para fines de transportación desde el lugar de arribo a Puerto Rico hasta el lugar
 de negocios del concesionario o el distribuidor, o para fines de reparación y mejoras, sin el
-
 requisito de inscribir dichos vehículos, sujeto a las condiciones que por reglamento disponga
 el Secretario. Será deber de la persona que está operando un vehículo en estas circunstancias
 portar una copia de la autorización conferida por el Secretario, según éste lo haya dispuesto
@@ -1923,7 +1925,6 @@ vehículos de motor, arrastres o semiarrastres que podrán salvar, reparar, reco
 anualmente dichos concesionarios especiales; la cual nunca podrá ser mayor de doce (12)
 vehículos de motor, arrastres o semiarrastres al año, así como todo lo relacionado con el
 otorgamiento de licencias y supervisión por el Secretario de tales licencias, las cuales serán
-
 revocables por éste, incluyendo los requisitos necesarios para obtener, renovar y conservar las
 licencias, y los fundamentos y procedimientos para denegar, suspender y revocar las mismas. El
 Secretario podrá suspender sumariamente la licencia o autorización concedida para ello cuando se
@@ -1976,11 +1977,10 @@ semiarrastre, las tablillas correspondientes adscritas a los propietarios, en lo
 
 (a) Cuando se inscriba el vehículo de motor, arrastre o semiarrastre.
 (b) Al renovarse el permiso del vehículo de motor, arrastre o semiarrastre.
-
 (c) Cuando se altere el uso para el cual se autorizó a transitar el vehículo de motor, arrastre o
+
 semiarrastre, si esta Ley o cualquier otra ley requiriese una identificación especial para el
 nuevo uso que se autoriza.
-
 (d) Cuando en un traspaso de vehículo de motor, arrastre o semiarrastre el adquirente no posea
 tablilla.
 
@@ -2074,7 +2074,6 @@ Para la expedición de la referida tablilla no se cancelará comprobante alguno 
 De estar gravado el vehículo, el gravamen se transferirá y anotará a la nueva tablilla. El
 Secretario establecerá un procedimiento que garantice la confidencialidad de la víctima para
 notificar el cambio de tablilla al acreedor con gravamen sobre el vehículo, a la Administración de
-
 Compensación por Administración de Compensaciones por Accidentes de Automóviles (ACAA)
 y a la Administración de Suscripción Conjunta (ASC).
 
@@ -2103,6 +2102,7 @@ renovación y cancelación de dichos rótulos removibles.
 (f) Todo miembro de la prensa general activa a quien el Secretario expida un rótulo
 removible, vendrá obligado a devolverlo al Secretario cuando cesare en sus funciones
 o perdiese su acreditación como miembro de la prensa general activa. El
+
 incumplimiento de esta disposición dará lugar a la cancelación de la autorización para
 el uso del rótulo removible.
 (g) Toda persona que exhiba un rótulo removible para miembros de la prensa general activa
@@ -2151,14 +2151,19 @@ ambulación, por lo menos, el uso de abrazaderas o equipo asistivo.
 (4) Hemiplégicos que requieran para su ambulación equipo asistivo.
 (5) Condiciones pulmonares severas que limiten la capacidad vital en un sesenta
 por ciento (60%) o más.
+
 (6) Fallos renales crónicos severos que requieran tratamientos de hemodiálisis o
 diálisis peritoneal un mínimo de dos (2) veces por semana.
+
 (7) Condiciones cardiovasculares grado III-C en adelante.
 (8) Implantación de prótesis de tobillo, cadera o rodilla que afecte severa o
+
 permanentemente la ambulación.
 (9) Lesiones o secuelas de cirugías en la columna vertebral en las cuales quede
+
 deficiencia neuromuscular severa o permanente que limite la ambulación.
 (10) Deformidades congénitas, adquiridas y secuelas de cirugía de cualquiera de las
+
 articulaciones de las extremidades inferiores que limiten marcadamente la
 ambulación.
 (11) Condiciones de claudicación intermitente y periferovascular que afecten
@@ -2168,15 +2173,12 @@ marcadamente la ambulación.
 más ancho.
 (13) Lesiones al sistema nervioso central periférico que afecten severa o
 permanentemente la ambulación.
-
 (14) Autismo.
 (15) Xeroderma pigmentoso, conocido también como “Síndrome De Sanctis-
-
 Cacchione”.
 (16) Síndrome de Down en su modalidad severa.
 (17) Trastorno del desarrollo intelectual en su modalidad severa.
 (18) Condiciones de fibromialgia, síndrome de fatiga crónica, lupus eritematoso
-
 sistémico o artritis reumatoide previo examen clínico que determine
 incapacidad de ambulación severa o permanente. El examen clínico será
 realizado por un médico fisiatra o reumatólogo.
@@ -2198,6 +2200,7 @@ al cuido o transportación de personas con impedimentos físicos, utilizarán el
 removible de la persona que estén cuidando o transportando, mientras estén realizando
 dicha acción. Esta disposición no se aplicará a los vehículos de programas especiales
 de transportación de personas con impedimentos de la Autoridad Metropolitana de
+
 Autobuses o de cualquier otra entidad o agencia Gobierno de Puerto Rico, incluyendo
 los municipios.
 (e) Merecerán entera fe y crédito, y tendrán plena validez y vigencia automática en Puerto
@@ -2215,24 +2218,20 @@ costo no podrá exceder de cinco (5) dólares. La expedición de un duplicado po
 de robo o apropiación ilegal será libre de costo, por lo cual deberán presentar copia
 oficial de la querella formulada ante la Policía de Puerto Rico por tal incidente
 delictivo.
-
 (h) El Secretario expedirá un distintivo especial, en dicho rótulo removible, en los casos
 de condiciones físicas permanentes que obliguen al portador a utilizar una silla de
 ruedas para trasladarse. Disponiéndose que solamente las personas que posean dicho
 distintivo especial en su rótulo removible podrán utilizar las áreas designadas como “de
 acceso a van”, según definidas en la ADA Accessibility Guidelines for Building and
 Facilities.
-
 (i) El Secretario dispondrá mediante reglamento todo lo concerniente al diseño,
 tramitación, procesamiento y certificación del permiso de estacionamiento en forma de
 rótulo removible, incluyendo su contenido, tamaño, colores, expedición, renovación y
 cancelación.
-
 (j) El permiso de estacionamiento en forma de rótulo removible aquí dispuesto será
 expedido por un término de diez (10) años, renovable por periodos sucesivos de diez
 (10) años, de manera escalonada, de acuerdo con la fecha de nacimiento de la persona
 autorizada.
-
 (k) A solicitud de la persona con impedimentos, una vez expedido el rótulo removible, el
 Secretario podrá hacer constar en su licencia o identificación que se trata de una persona
 con impedimentos. La licencia o tarjeta de identificación con dicha constancia
@@ -2246,6 +2245,7 @@ autorizando estacionar en áreas designadas para personas con impedimentos. (9 L
 
 El Secretario expedirá permisos de carácter temporero para estacionar en áreas designadas para
 personas con impedimentos en forma de rótulos removibles, a toda persona que adquiera alguna
+
 condición médica de duración temporera y que dicha condición limite sustancialmente su
 capacidad de movimiento, dificultándole el acceso a lugares o edificios, con sujeción a las
 siguientes normas:
@@ -2316,7 +2316,6 @@ generalista.
 (c) Será necesaria una nueva certificación médica al momento de renovar el rótulo
 removible, excepto en las siguientes condiciones permanentes:
 (1) Perlesía cerebral
-
 (2) Tetraplejía o Cuadriplejía
 (3) Paraplejía
 (4) Amputación de extremidades inferiores o su reemplazo por prótesis
@@ -2324,13 +2323,13 @@ removible, excepto en las siguientes condiciones permanentes:
 (6) Ceguera total
 (7) Xeroderma Pigmentoso
 (8) Trastornos Generalizados del Desarrollo tales como: Trastorno Autismo,
-
 Trastorno de Rett, Trastorno Desintegrativo de la Niñez, Trastorno de Asperger
 y Trastorno Generalizado del Desarrollo No Especificado, conocido por sus
 siglas en inglés (PDDNOS).
 (9) Poliomelitis (polio)
 (10) Enanismo.
 (11) Esclerosis múltiple
+
 (d) Cumplir con cualesquiera otros requisitos que establezca el Secretario, previa
 coordinación y consulta con el Defensor para las Personas con Impedimentos, mediante
 reglamentación al efecto.
@@ -2346,12 +2345,14 @@ estacionamiento, deberá entregar dicho rótulo al Secretario cuando:
 (b) Expire el término de vigencia y no se haya procesado la renovación de acuerdo con esta
 
 Ley o los reglamentos aplicables.
-(c) No se reciba la certificación médica o, de presentarse la misma, ésta indique que el
 
+(c) No se reciba la certificación médica o, de presentarse la misma, ésta indique que el
 impedimento ha desaparecido o ya no es de la naturaleza o la severidad requerida por
 esta Ley o por los reglamentos aplicables.
+
 (d) El rótulo removible de estacionamiento no sea o no pueda ser usado por la persona con
 impedimento físico.
+
 (e) Sea requerido por el Secretario, por existir alguna de las causas antes enumeradas.
 
 Artículo 2.29. — Actos ilegales y penalidades. (9 L.P.R.A § 5030)
@@ -2413,7 +2414,6 @@ clásico o motocicleta clásica, todo automóvil o motocicleta que haya sido con
 treinta y cinco (35) años antes de la fecha de expedición de la tablilla. Se entenderá por automóvil
 clásico modificado o motocicleta clásica modificada, todo automóvil o motocicleta que haya sido
 construido por lo menos veinticinco (25) años antes de la fecha de expedición de la tablilla, el cual
-
 haya sido mejorado sustancialmente o restaurado con piezas o aditamentos que no sean producidos
 por la misma fábrica donde se construyó el vehículo o la motocicleta.
 
@@ -2461,7 +2461,6 @@ Rico acreditando al cónsul solicitante.
 utilizado por el cónsul o funcionario consular de mayor rango acreditado en Puerto
 Rico, y dicho privilegio no será extensivo a miembros de su familia u otras personas o
 funcionarios del consulado. El privilegio del uso de dicha tablilla o distintivo no
-
 implica necesariamente otro beneficio relacionado con vehículos para uso del cuerpo
 consular.
 (e) El uso de tal tablilla especial o distintivo en las vías públicas de Puerto Rico queda
@@ -2613,14 +2612,11 @@ según aplique.
 Departamento Federal de Asuntos de Veteranos o, en caso de integrantes en servicio,
 de la rama correspondiente de las Fuerzas Armadas o cuerpos de reserva. Esta solicitud
 contendrá, pero sin limitarse a, el distintivo de veterano y veterana.
-
 (f) El uso de tal tablilla especial en las vías públicas de Puerto Rico queda autorizado
 únicamente durante el período de vigencia de la tablilla oficial.
-
 (g) El Secretario podrá cancelar o revocar la autorización para el uso de dicha tablilla
 especial en caso de incumplimiento con las disposiciones de este Artículo, según se
 disponga mediante reglamento.
-
 (h) Toda persona que exhiba una tablilla especial para veteranos y veteranas o una
 imitación o simulación de la misma sin estar autorizada para ello, incurrirá en delito
 menos grave y convicta que fuere será sancionada con pena de multa de quinientos
@@ -2643,32 +2639,27 @@ tablilla distintiva con el registro oficial del vehículo de motor correspondien
 (c) La tablilla especial provista en esta Sección no requerirá para su expedición el pago
 dispuesto por ley para tablillas de vehículos de uso privado. Solamente, una tablilla
 estará exenta del pago correspondiente para el veterano y la veterana. Cualquier tablilla
+
 adicional tendrá un costo de diez (10) dólares. El veterano y la veterana deberá
 presentar evidencia de que el vehículo está registrado a su nombre o que el mismo esté
 a nombre del(a) tutor(a). Si el veterano y la veterana fallece, ningún heredero u otra
 persona podrán hacer uso de la tablilla especial.
-
 (d) El(a) Secretario(a) dispondrá mediante reglamento todo lo concerniente al diseño,
 tamaño, colores, expedición, uso, renovación y cancelación de las referidas tablillas
 distintivas, así como todos aquellos detalles que éste(a) considere necesarios. En cuanto
 al diseño se refiere, el(la) Secretario(a) recibirá y evaluará propuestas de las
 agrupaciones representativas de los veteranos y veteranas puertorriqueños(as). De igual
 forma, el(la) Secretario(a) incluirá la palabra veterana o veterano según aplique.
-
 (e) Toda solicitud para dichas tablillas distintivas deberá incluir la debida certificación del
 Departamento Federal de Asuntos de Veteranos o la Forma DD-214 expedida por el
 Departamento de Defensa de los Estados Unidos.
-
 (f) El uso de tal tablilla distintiva en las vías públicas de Puerto Rico queda autorizado
 únicamente durante el período de vigencia.
-
 (g) El(la) Secretario(a) podrá cancelar o revocar la autorización para el uso de dicha tablilla
 distintiva en caso de incumplimiento con las disposiciones de este Artículo, según se
 disponga mediante reglamento.
-
 (h) Una vez el veterano obtenga la tablilla distintiva le pertenece a éste. Al momento de
 vender el automóvil el veterano autorizado, retendrá la misma.
-
 (i) Toda persona que exhiba una tablilla distintiva para veteranos sin estar autorizada para
 ello, incurrirá en delito menos grave y convicta que fuere será sancionada con pena de
 multa de quinientos (500) dólares.
@@ -2721,30 +2712,29 @@ disponga mediante reglamento.
 
 (h) Una vez el conductor con impedimento físico permanente obtenga la tablilla distintiva,
 la misma será para su uso exclusivo. Al momento de vender el vehículo de motor, el
-
 poseedor autorizado retendrá la misma para ser usada en el nuevo vehículo; en caso de
 fallecer la persona o no comprar otro vehículo deberá devolverla al Departamento.
+
 (i) Toda persona que utilice o exhiba una tablilla distintiva para personas con
 impedimentos físicos permanentes en su vehículo sin estar autorizada para ello,
 incurrirá en delito menos grave y será sancionada con pena de multa de quinientos
 (500) dólares.
+
 (j) Al solicitar la tablilla distintiva para personas con impedimentos físicos permanentes
 por primera vez, el solicitante deberá proveer:
-
 (1) Solicitud debidamente cumplimentada.
 (2) Original y copia del certificado del Departamento de Salud o un médico
-
 especialista.
 (3) Comprobante de rentas internas por el valor que determine el Secretario por
-
 reglamento.
 (4) Original de la licencia de conducir vigente del conductor y del vehículo de
-
 motor de su propiedad.
 (5) Tablilla regular del vehículo.
 (6) Evidencia de pago de multas o cancelación de gravámenes, si alguno.
+
 (k) La tablilla distintiva se renovará anualmente mediante la compra del marbete.
 (l) En caso de pérdida o hurto de la tablilla distintiva, la persona podrá solicitar un
+
 duplicado presentando una declaración jurada haciendo constar la pérdida o hurto de la
 tablilla distintiva y el número de la querella de la Policía de Puerto Rico. Además,
 deberá presentar un comprobante de rentas internas por el valor que determine el
@@ -2774,19 +2764,23 @@ u otra persona podrán hacer uso de la tablilla especial.
 (d) El Secretario dispondrá mediante reglamento todo lo concerniente al diseño, tamaño,
 colores, expedición, uso, renovación y cancelación de las referidas tablillas distintivas,
 así como todos aquellos detalles que este considere necesario. Disponiéndose que, en
-
 cuanto al diseño se refiere, el Secretario recibirá y evaluará propuestas de las
 agrupaciones representativas de los policías en Puerto Rico.
+
 (e) Toda solicitud para dichas tablillas distintivas deberá incluir una certificación del
 Comisionado de la Policía de Puerto Rico donde se haga constar que el policía formó
 parte de la Uniformada y que se retiró de forma honrosa de dicho Cuerpo.
+
 (f) El uso de tal tablilla distintiva en las vías públicas de Puerto Rico queda autorizado
 únicamente durante el periodo de vigencia.
+
 (g) El Departamento de Transportación y Obras Públicas podrá cancelar o revocar la
 autorización para el uso de dicha tablilla distintiva en caso de incumplimiento con las
 disposiciones de este Artículo, según se disponga mediante reglamento.
+
 (h) Una vez el policía veterano obtenga la tablilla distintiva y en el futuro venda o traspase
 el automóvil, el policía retendrá la misma.
+
 (i) Toda persona que exhiba una tablilla distintiva para policías sin estar autorizada para
 ello, incurrirá en delito menos grave y será sancionada con pena de multa de quinientos
 (500) dólares.
@@ -2851,15 +2845,14 @@ tablilla, deberá solicitar al Secretario, en el momento del traspaso, una tabli
 a su nombre. En el caso de un concesionario y de los acreedores financieros de
 vehículos de motor estos no tendrán que solicitar tablilla para el vehículo mientras la
 unidad pertenezca a su inventario. De estar gravado el vehículo con multas
+
 administrativas, dicho gravamen se transferirá y anotará a la tablilla del dueño o
 conductor certificado anterior.
-
 (b) El propietario expresará su voluntad de traspasar al adquiriente el vehículo de motor,
 arrastre o el semiarrastre. Si luego de realizada la venta, éste no continua como
 propietario de cualquier otro vehículo de motor, arrastre o semiarrastre, deberá
 devolver su tablilla al Secretario mediante el procedimiento reglamentario establecido
 al respecto.
-
 (c) El adquiriente, excepto en el caso de concesionario y del acreedor financiero, expresará
 su voluntad de aceptar dicha propiedad y de que el vehículo de motor, arrastre o
 semiarrastre se inscriba a su nombre y con su número de licencia de conducir en el
@@ -2872,11 +2865,9 @@ los vehículos formen parte de su inventario. En los casos en que el vehículo e
 financiado, el adquiriente deberá tener su tablilla; de no tenerla, deberá solicitar una al
 Secretario dentro de diez (10) días laborables de la fecha de la adquisición, y no podrá
 transitar por las vías públicas sin una tablilla.
-
 (d) Si no fuere posible realizar el traspaso, ya sea cuando desapareciere o se negare a firmar
 el dueño registral antes de completar la formalización del traspaso, el Secretario
 procederá con la tramitación del traspaso, siempre y cuando, ese hecho quedo
-
 expresado en documento fehaciente a satisfacción del Secretario, requiriéndose, a tales
 efectos, una declaración jurada del solicitante.
 (e) En los casos en que un concesionario de venta de vehículos de motor tome unidades
@@ -2898,8 +2889,10 @@ números o marcas de identificación de la unidad o de sus piezas. El concesiona
 tendrá que ponerle tablilla a las unidades recibidas como pronto pago del precio ya que
 estas formarán parte de su inventario al igual que las unidades nuevas o usadas
 importadas que tampoco se les asignan tablillas hasta que son vendidas.
+
 (f) Una vez formalizado el traspaso en la forma expresada, el Secretario procederá a
 inscribirlo y a anotar aquellas modificaciones que resulten de la transacción.
+
 (g) Todo vehículo de motor cuyo traspaso no haya sido perfeccionado en el Certificado de
 Título y se realice mediante declaración jurada ante notario, requerirá el cotejo previo
 por un funcionario de DISCO del expediente que obra en el Departamento donde
@@ -2908,11 +2901,13 @@ inspeccionado y verificar la descripción del mismo contra lo indicado en dicha
 declaración jurada. El Secretario establecerá mediante reglamento las normas y
 procedimientos necesarios para efectuar la inspección y verificación, así como la
 cantidad que pagará el peticionario por dicho cotejo.
+
 (h) Salvo lo dispuesto en el inciso (a) de este Artículo, una vez impuesto un gravamen
 sobre una tablilla, el propietario de la misma no podrá solicitar que se autorice su uso
 en un vehículo diferente al cual estaba asignada al momento de la inscripción del
 gravamen ni podrá entregarla al Secretario y solicitar una nueva, sin haber satisfecho
 la deuda objeto del gravamen.
+
 (i) Salvo en el caso de los concesionarios y acreedores financieros, una vez formalizado
 el documento de traspaso del vehículo, el mismo deberá ser radicado en el
 Departamento por el nuevo adquiriente dentro de los quince (15) días siguientes a dicha
@@ -2921,12 +2916,12 @@ provisional que, para ello, expedirá el Secretario a tenor con el Artículo 2.0
 Ley. Del adquiriente no poseer tablilla deberá solicitar una al Secretario dentro del
 plazo establecido en esta Ley. Cuando el adquiriente radicase el traspaso en el
 Departamento transcurrido quince (15) días de haberse formalizado el mismo, vendrá
-
 obligado a pagar la cantidad de diez (10) dólares adicionales por cada mes o fracción
 de mes que haya transcurrido. Para computar dicho cargo, se tomará como base la fecha
 en que fue formalizado dicho traspaso. El cargo antes mencionado deberá pagarse
 mediante comprobante de rentas internas cuyos fondos se depositarán en una cuenta
 especial a favor de la Directoría de Servicios al Conductor (DISCO).
+
 (j) En el caso de los concesionarios y acreedores financieros, el traspaso del vehículo de
 motor, arrastre o semiarrastre se tramitará en el Departamento dentro de los treinta (30)
 días de haberse realizado el mismo. El adquiriente podrá utilizar la tablilla de su
@@ -2939,6 +2934,7 @@ realizado el mismo, vendrá obligado a pagar la cantidad de diez (10) dólares a
 por cada mes o fracción de mes que haya transcurrido. El cargo antes mencionado
 deberá pagarse mediante comprobante de rentas internas cuyos fondos se depositarán
 en una cuenta especial a favor de la Directoría de Servicios al Conductor (DISCO).
+
 (k) El vehículo de motor, arrastre o semiarrastre para el cual se tramita el traspaso podrá
 transitar por las vías públicas de Puerto Rico con la tablilla del adquiriente, mediante
 un registro provisional que otorgará el Secretario al momento de la compraventa,
@@ -2997,12 +2993,12 @@ estuviese gravado con cualquier tipo de gravamen, incluyendo cualquier deuda
 pendiente ante la Comisión, ya sea de los peticionarios o de la unidad. Excepto, cuando
 se trate de gravámenes por multas administrativas de un vehículo de motor dado como
 pronto pago para la compra de un vehículo nuevo a un concesionario de vehículos de
+
 motor y/o acreedor financiero, en cuyo caso dicho gravamen se transferirá y anotará a
 la tablilla del dueño o conductor certificado anterior. Esta excepción será de aplicación
 siempre y cuando la tablilla del dueño o conductor certificado anterior a la cual se le
 anota el gravamen sea colocada y vinculada al vehículo nuevo recién adquirido por
 este.
-
 En todo caso en que no se hubieren cumplido los requisitos necesarios para la inscripción del
 traspaso, el Secretario así se lo comunicará por escrito a las partes interesadas.
 
@@ -3047,30 +3043,26 @@ certificación del conductor del vehículo de motor asegurando que el arrastre o
 semiarrastre ha sido debidamente inspeccionado. La omisión de esta certificación
 conllevará una multa de cuatrocientos (400) dólares al conductor del vehículo pesado
 de motor. Se le podrá requerir al conductor del vehículo de motor que muestre el
+
 documento de intercambio (Equipment Interchange Receipt), el cual deberá portar en
 todo momento cuando transporte este tipo de vehículo por las vías de Puerto Rico.
-
 (g) Cada compañía de transportación marítima, operador de terminal o dueño de flota de
 arrastres y semiarrastres someterá al Departamento, no más tarde del 15 de julio del
 año en curso, un cálculo del número de arrastres y semiarrastres de acuerdo con el
 inciso (d) de esta Sección. Será responsabilidad de dichas compañías o de sus agentes
 autorizados pagar al Secretario del Departamento de Hacienda la cantidad adeudada,
 según dispuesto en el inciso (d).
-
 (h) Es responsabilidad de cada compañía de transportación marítima, operador de
 Terminal y/o dueño de flota de arrastres y semiarrastres mantener un registro de todos
 los arrastres o semiarrastres que han transitado las vías de Puerto Rico durante los
 últimos cinco (5) años.
-
 (i) El Departamento realizará auditorías periódicas para velar por el fiel cumplimiento de
 la Ley y sus reglamentos. Si dicha auditoría refleja pago en exceso se le concederá un
 crédito. De ser el caso contrario, el Departamento emitirá un aviso de cobro por el
 balance pendiente. Lo anterior procederá, siempre que la Compañía demuestre que no
 hubo intención de someter información falsa o de defraudar al Departamento.
-
 (j) Realizados los pagos correspondientes conforme al inciso (d), los arrastres y
 semiarrastres de uso comercial en tránsito entre Puerto Rico, Estados Unidos o de
-
 cualquier país extranjero podrán circular por las vías públicas de Puerto Rico por un
 período máximo de un (1) año.
 (k) Las compañías marítimas, operadores de terminal o dueños de flota de arrastres y
@@ -3096,6 +3088,7 @@ El Secretario diseñará y expedirá membretes o calcomanías para uso de vehíc
 arrastres o semiarrastres pertenecientes a personas no residentes y al personal de las Fuerzas
 Armadas de los Estados Unidos de América, mientras dichos vehículos tengan licencia válida del
 Estado o territorio donde estuvieren registrados. Dichos membretes o calcomanías tendrán la
+
 misma validez que tienen las tablillas en uso durante cada año fiscal. Además del membrete o
 calcomanía, estos vehículos llevarán la placa de número que le fuera expedida por el Estado o
 territorio correspondiente. En todo caso, dichos vehículos serán inscritos en el Departamento no
@@ -3150,6 +3143,7 @@ revocada.
 
 Cuando el Secretario hubiere revocado el permiso ordinario o provisional a un vehículo de
 motor, arrastre o semiarrastre por razón de lo dispuesto en los incisos (c), (d) y (e) del Artículo
+
 2.40 de esta Ley, podrá autorizar nuevamente el tránsito de dicho vehículo por las vías públicas,
 si se le comprobare en documento autorizado bajo juramento o afirmación ante notario, el traspaso
 de dicho vehículo a un nuevo dueño. En los demás casos, el Secretario podrá autorizar nuevamente
@@ -3172,7 +3166,6 @@ Será ilegal realizar cualquiera de los siguientes actos:
 (a) Conducir un vehículo de motor o tirar de un arrastre o semiarrastre por las vías públicas de
 
 Puerto Rico cuando dicho vehículo, vehículo de motor, arrastre o semiarrastre no esté
-
 autorizado por el Secretario a transitar por éstas. Toda persona que viole esta disposición
 incurrirá en falta administrativa y será sancionada con multa de cien (100) dólares.
 (b) Conducir un vehículo de motor o tirar de un arrastre o semiarrastre por las vías públicas
@@ -3199,6 +3192,7 @@ con la propiedad de los vehículos de motor, arrastres o semiarrastres o con el 
 los mismos en las vías públicas. Toda persona que viole esta disposición incurrirá en delito
 menos grave y será sancionada con pena de multa no menor de quinientos (500) dólares ni
 mayor de cinco mil (5,000) dólares.
+
 (g) Intencionalmente borrar o alterar la información contenida en cualquier certificado de permiso
 de vehículos de motor, arrastres o semiarrastre, o en cualquier documento que certifique la
 concesión de una autorización a un vehículo de motor, arrastre o semiarrastres, para transitar
@@ -3207,10 +3201,12 @@ permiso o autorización, así como añadir información a dichos certificados o 
 persona que viole esta disposición incurrirá en delito menos grave y convicta que fuere será
 sancionada con pena de multa no menor de quinientos (500) dólares ni mayor de cinco mil
 (5,000) dólares.
+
 (h) Colocar las tablillas de vehículos de motor, arrastres o semiarrastres, expedidas por virtud de
 esta Ley y sus reglamentos, en cualquier vehículo de motor, arrastre o semiarrastre no
 autorizado a llevarlas. Toda persona que viole esta disposición incurrirá en falta administrativa
 y será sancionada con multa de mil (1,000) dólares.
+
 (i) Hurtar o mutilar, alterar o cubrir las tablillas de vehículos de motor, arrastres o semiarrastres
 expedidas por virtud de esta Ley y sus reglamentos mientras su uso esté autorizado o requerido
 por esta Ley y sus reglamentos. Toda persona que viole esta disposición incurrirá en delito
@@ -3247,19 +3243,17 @@ ordinario o provisional de un vehículo de motor, arrastre o semiarrastre expedi
 con esta Ley y de la Ley Núm. 109 de 28 de junio de 1962, según enmendada, conocida como
 “Ley de Servicio Público de Puerto Rico” o sus reglamentos, cuando el contenido de dichos
 documentos tuviere vigencia o validez. Toda persona que viole esta disposición incurrirá en
+
 un delito menos grave y convicta que fuere será sancionada con pena de multa no menor de
 quinientos (500) dólares ni mayor de cinco mil (5,000) dólares.
-
 (o) Dejar de gestionar el vendedor de un vehículo de motor, arrastre o semiarrastre, dentro de los
 treinta (30) días a partir de la fecha de venta, la inscripción del mismo en el Departamento,
 cuando el vendedor fuere una persona dedicada a la venta de vehículos de motor, arrastres o
 semiarrastres. Toda persona que viole esta disposición incurrirá en falta administrativa y será
 sancionada con multa de cien (100) dólares.
-
 (p) Dejar de tramitar el traspaso en el plazo de quince (15) días que requiere esta Ley. Toda persona
 que adquiera un vehículo de motor, arrastre o semiarrastre y viole esta disposición, incurrirá
 en falta administrativa y será sancionada con multa de cincuenta (50) dólares.
-
 (q) No devolver las tablillas asignadas a cualquier vehículo de motor, arrastre o semiarrastre que
 dejare de usarse como tal por su dueño o que se dispusiere del mismo como chatarra, de
 acuerdo con lo dispuesto en el Artículo 2.22 de esta Ley, o cuya devolución hubiere sido
@@ -3268,7 +3262,6 @@ desautorizado para transitar por las vías públicas, o cuando dichas registraci
 revocadas o suspendidas. Toda persona que viole esta disposición incurrirá en falta
 administrativa y será sancionada con multa de cien (100) dólares, además de satisfacer
 cualquier gravamen o multa pendiente de pago ante el Departamento y/o la Comisión.
-
 (r) Conducir por las vías públicas un vehículo de motor o tirar de un arrastre o semiarrastre cuyo
 permiso haya sido suspendido o revocado. Toda persona que viole esta disposición incurrirá
 en delito menos grave y convicta que fuere será sancionada con multa de doscientos cincuenta
@@ -3277,32 +3270,28 @@ anteriormente por la misma, incurrirá en delito menos grave y convicta que fuer
 sancionada con pena de multa de quinientos (500) dólares. La penalidad aquí dispuesta no será
 de aplicación cuando la persona hubiese obtenido un permiso provisional para mover el
 vehículo.
-
 (s) Exhibir en el exterior de un vehículo de motor, arrastre o semiarrastre otras placas de número
 que las prescritas por esta Ley, con excepción de las que otorgue la Comisión o que fueren
 autorizadas por otras leyes aplicables o sus reglamentos. Toda persona que viole esta
 disposición incurrirá en falta administrativa y será sancionada con multa de doscientos (200)
 dólares.
-
 (t) Conducir un vehículo pesado de motor, excepto tractor o remolcador, por las vías públicas sin
 tener consignado en ambos costados del vehículo, su peso descargado y su capacidad máxima
 de carga. Toda persona que viole esta disposición incurrirá en falta administrativa y será
 sancionada con multa de cien (100) dólares.
-
 (u) Conducir un vehículo de motor, arrastre o semiarrastre por las vías públicas con tablillas
 especiales por un período mayor que el autorizado por esta Ley. Toda persona que viole esta
 disposición incurrirá en falta administrativa y será sancionada con multa de cincuenta (50)
 dólares.
-
 (v) Conducir un vehículo de motor, arrastre o semiarrastre sin portar el permiso del mismo una
 vez hayan transcurrido treinta (30) días después que dicho vehículo haya sido inscrito por el
 concesionario o institución financiera en el Departamento. Toda persona que viole esta
 disposición incurrirá en falta administrativa y será sancionada con multa de cincuenta (50)
 dólares. Los vehículos de servicio público podrán transitar con la autorización para sustituir
+
 que les haya sido expedida por la Comisión de Servicio Público hasta la tramitación final de la
 sustitución, siempre y cuando el titular del vehículo no tenga deuda alguna pendiente de pago
 ante dicha agencia.
-
 (w) Mantener estacionado en las vías públicas cualquier vehículo de motor, arrastre o semiarrastre
 cuyos permisos o licencias hayan vencido. Toda persona que viole esta disposición incurrirá
 en falta administrativa y será sancionada con multa de ciento cincuenta (150) dólares. Además,
@@ -3310,7 +3299,6 @@ dicho vehículo será removido de la vía pública, en conformidad a la reglamen
 efectos dispongan el Departamento y la Policía de Puerto Rico. El dueño de un vehículo así
 removido podrá recuperar el mismo, previo el pago de los gastos de almacenaje, remoción o
 remolque y de la multa aquí dispuesta.
-
 (x) Realizar la reproducción gráfica o publicitaria, por computadora o cualquier otra tecnología,
 de los símbolos que expide el secretario para la identificación de los vehículos de motor y
 arrastre. Toda persona que viole esta disposición incurrirá en delito menos grave y convicta
@@ -3348,12 +3336,12 @@ con paga, para renovar su licencia de conducir.
 (c) Podrá obtener información clara y precisa de cualquier multa administrativa de tránsito
 de la cual se le reclame el pago, al momento de realizar cualquier transacción sobre su
 certificado de licencia de conducir o tablilla. El Departamento proveerá copia del boleto
+
 expedido por cualquier medio mecánico o electrónico a su disposición, en la que se
 informará la fecha, hora y lugar de su expedición, así como el nombre y número de
 placa del funcionario que expidió el boleto. La ausencia de esta información o cualquier
 imprecisión en la misma o cualquiera de sus componentes, exonerará automáticamente
 del pago de la multa.
-
 (d) Al renovar el permiso de un vehículo de motor o arrastre, el dueño o propietario del
 mismo vendrá obligado a pagar toda deuda garantizada por gravámenes anotados a la
 tablilla del propietario del vehículo y sólo aquellas multas expedidas contra la tablilla
@@ -3366,13 +3354,11 @@ de renovar el permiso de un vehículo de motor, salvo que el Departamento demues
 que nunca fueron pagadas porque no se renovó el permiso del vehículo donde aparece
 la multa, excepto que el dueño registral presente prueba de haber renovado dicho
 permiso.
-
 (e) Toda persona que renueve su licencia de conducir sólo vendrá obligado a pagar aquellas
 multas correspondientes al término de la vigencia de su permiso. Ninguna persona
 vendrá obligada a pagar multas de años anteriores a dicho periodo, salvo que el
 Departamento demuestre que nunca fueron pagadas porque no se renovó la licencia de
 conducir correspondiente al periodo donde aparece la multa.
-
 (f) Se podrá anotar gravamen en el expediente del conductor certificado o dueño registral,
 en los casos en que dicho gravamen estuviere previamente aceptado por éste, según
 conste en documento al efecto mediante declaración jurada o formulario del DTOP
@@ -3383,24 +3369,21 @@ titular registral, a la dirección que aparezca en el registro de vehículos de 
 arrastres, su intención al respecto y que así lo evidencie al Secretario o su representante
 autorizado, a menos, que medie una orden judicial a tales efectos. La ausencia de
 prueba de haberse cumplido con este requisito anulará el trámite.
-
 (g) Todo título de vehículo de motor incluirá información de la procedencia u origen del
 mismo, así como la condición del vehículo a fin de que pueda determinarse si éste es
 nuevo, usado, importado o salvamento reconstruido, para conocimiento de cualquier
 adquirente o parte interesada.
-
 (h) Todo permiso de vehículo de motor incluirá información referente a la cantidad que
 conforme a la clasificación del vehículo en cuestión, se deberá pagar por el seguro que
 cubra el mismo, incluyendo el seguro obligatorio de responsabilidad implantado
 mediante la Ley 253-1995, según enmendada. Además, deberá incluir el nombre o
 abreviatura de la aseguradora de preferencia del asegurado al momento que este efectúe
 el pago de los derechos de la licencia.
-
 (i) Todo boleto que se le expida por haber incurrido en una falta administrativa detallará
 claramente el nombre y número de placa del miembro de la Policía o Policía Municipal
+
 u otro funcionario autorizado que lo ha intervenido, y la disposición específica de esta
 Ley que se ha violado.
-
 (j) Si transcurridos los treinta (30) días que tiene un ciudadano para pagar un boleto por
 infracción a esta Ley, no tuviera la capacidad económica para satisfacer la deuda, podrá
 solicitar acogerse a un plan de pago.
@@ -3418,8 +3401,8 @@ Se establecen las siguientes clasificaciones de los certificados de licencias de
 (2) De conductor de vehículos pesados de motor tipo II
 (3) De conductor de vehículos pesados de motor tipo III
 (e) De conductor de motocicletas.
-
 (f) De conductor de tractor o remolcador con o sin arrastre o semiarrastre.
+
 El Secretario autorizará un endoso especial a toda persona que cualifique para transportar
 materiales peligrosos. En el caso de la licencia especial aquí requerida para transportar materiales
 peligrosos, se tomarán en cuenta las definiciones y reglamentación que en dicha materia establezca
@@ -3447,11 +3430,13 @@ Artículo 3.05. — Exenciones del requisito de licencia. (9 L.P.R.A § 5055) [N
 enmendó el último párrafo]
 
 Quedan excluidos de las disposiciones del Artículo 3.01 de esta Ley.
+
 (a) Los miembros de las Fuerzas Armadas de los Estados Unidos de América, los
 miembros de la Reserva de las Fuerzas Armadas y de la Guardia Nacional de Puerto
 Rico, mientras conduzcan en servicio activo vehículos de motor operados por o
 pertenecientes al Gobierno de los Estados Unidos o a la Guardia Nacional de Puerto
 Rico.
+
 (b) Toda persona que esté debidamente autorizada por ley para conducir vehículos de
 motor en cualquier estado o territorio de los Estados Unidos en el cual la expedición o
 concesión de licencias de conducir se rija conforme a lo dispuesto en la Ley Pública
@@ -3460,14 +3445,15 @@ siempre y cuando en dicho estado o territorio se exijan requisitos sustancialmen
 similares a los establecidos en esta Ley para la concesión de licencias de conducir y la
 persona posea y lleve consigo una licencia autorizada y en vigor de dicho estado o
 territorio expedida de conformidad con la antes citada ley federal.
+
 (c) Toda persona que esté debidamente autorizada por ley para conducir vehículos de
 motor en cualquier Estado o territorio de los Estados Unidos, o en cualquier país
 extranjero, donde se exijan requisitos sustancialmente similares a los establecidos en
 esta Ley para la concesión de licencias de conducir, con cuyo Estado o territorio de los
 Estados Unidos o país extranjero existan relaciones de reciprocidad, según más
-
 adelante se dispone, y que posea y lleve consigo una licencia autorizada y en vigor de
 dicho estado, territorio o país.
+
 (d) Los miembros de las Fuerzas Armadas de los Estados Unidos que hayan sido asignados
 a prestar servicios en Puerto Rico, pero no estén domiciliados en Puerto Rico, así como
 sus cónyuges e hijos mayores de dieciséis (16) años de edad, cuando éstos posean una
@@ -3475,16 +3461,19 @@ licencia de conducir vehículos de motor vigente y haya sido expedida por autori
 competente en cualquier Estado o territorio de los Estados Unidos, en cualquier país
 extranjero, o en el lugar donde ingresó en las Fuerzas Armadas, con el cual se hubieren
 establecido relaciones de reciprocidad.
+
 Si una persona no residente, incluida en el inciso (b) de este Artículo, poseyere una licencia de
 conducir de un estado o territorio, excepto licencia de aprendizaje, endosos a motociclistas,
 categoría comercial pesado y aquellas jurisdicciones en las cuales no se requiera examen visual
 para la expedición de la licencia de conducir, obtendrá una licencia de conducir sin más requisito
 que el pago de los derechos correspondientes, prueba de ciudadanía o presencia legal y la entrega
 de cualquier licencia de conducir que posea.
+
 Si una persona no residente, incluida en el inciso (b) de este Artículo, poseyera una licencia de
 conducir de un país con el cual se hubiesen establecido relaciones de reciprocidad, obtendrá una
 licencia de conducir al cumplir con los requisitos y condiciones establecidos mediante reglamento
 autorizado por el Secretario.
+
 En el caso de un residente de Puerto Rico o de un Estado o territorio de los Estados Unidos,
 esta exención solo tendrá vigencia durante los primeros ciento ochenta (180) días desde su llegada
 a Puerto Rico, y en el caso de un residente de un país extranjero, esta exención solo tendrá vigencia
@@ -3515,7 +3504,6 @@ asistencia obligatoria a las escuelas que impone la Ley Núm. 149 de 15 de julio
 Puerto Rico” [Nota: Derogada y sustituida por la Ley 85-2018, “Ley de Reforma Educativa de Puerto Rico”]
 o se haya graduado de escuela superior, y presente documentación que así lo pruebe,
 cuando dicho vehículo sea de uso privado, siempre y cuando se cumpla con todos los
-
 requisitos establecidos por esta Ley y por los reglamentos que el Secretario establezca,
 y la persona bajo cuya patria potestad se encuentre el menor, acceda, mediante escrito
 presentado al Secretario, a hacerse responsable de todas las multas que se impusieren
@@ -3539,6 +3527,7 @@ duración. Disponiéndose que dicho curso podrá ofrecerse de forma electrónica
 Departamento de Transportación y Obras Públicas de conformidad a la reglamentación
 que el Secretario adopte a esos fines. En el caso de estudiantes, éstos podrán tomar el
 curso en sus respectivas escuelas, las cuales expedirán una certificación acreditando
+
 que el estudiante ha participado en un curso no menor de una hora de duración
 relacionado con el uso y abuso de sustancias controladas y el alcoholismo.
 
@@ -3611,13 +3600,10 @@ en otro medio.
 (d) Presente una identificación con foto, nombre completo y fecha de nacimiento,
 de tener alguna.
 (e) Presente un certificado de nacimiento.
-
 (f) Presente una tarjeta de Seguro Social, o un documento que verifique que el aspirante
 no es elegible o no se le aplica asignarle un número de Seguro Social.
-
 (g) Presente documentación que demuestre su nombre con la dirección residencial.
 (h) Presente documentación que demuestre que es ciudadano o nacional de los Estados
-
 Unidos, o un extranjero con estado legal permanente o temporal o una visa válida, o
 que ha solicitado o se le ha concedido el asilo y es un refugiado.
 (i) Cumpla con un taller sobre la “Carta de Derechos del Ciclistas y Obligaciones del
@@ -3640,6 +3626,7 @@ vencido dicho término, la persona deberá obtener una nueva licencia de aprendi
 licencia de aprendizaje provisional, según fuere el caso, si interesa continuar practicando.
 La licencia de aprendizaje otorgada a una persona con impedimento físico significativo tendrá
 vigencia por un término de cinco (5) años y podrá ser renovada por un término de dos (2) años
+
 adicionales, cuando la persona con impedimento físico significativo presente declaración jurada
 estableciendo las causas atribuibles al estado y/ o las razones excepcionales por las cuales no ha
 podido tramitar la licencia de conducir. Transcurrido dicho término, la persona con impedimento
@@ -3659,7 +3646,6 @@ dispone el Artículo 3.12 de esta Ley.
 
 Cuando se solicite una licencia de conducir, el Secretario podrá requerir un examen médico a
 todo solicitante exento del requisito de la licencia de aprendizaje, siempre y cuando no hayan
-
 transcurrido más de diez (10) años de la fecha de expiración de la licencia que posee el solicitante.
 El requerimiento de examen médico no será necesario cuando se trate de la licencia de conducir
 categoría 3 renovada mediante el “Sistema de Renovación de Licencias en Línea”.
@@ -3689,14 +3675,16 @@ miembros, no afectará el derecho de los miembros restantes a ejercer todos los 
 Junta. Los acuerdos de la Junta se tomarán por el voto de la mayoría de los miembros presentes.
 
 (d) La Junta tendrá los siguientes deberes y facultades:
+
 (1) Asesorar al Secretario sobre cuestiones médicas, utilización de equipos de asistencia
 tecnológica para personas con impedimentos y normas de la visión relacionadas con la
 autorización de los conductores.
+
 (2) Llevar un registro oficial de los casos sometidos por el Secretario para evaluación así
 como un récord de las deliberaciones de la Junta.
+
 (3) Seleccionar un presidente de entre sus miembros.
 (4) Cualquier otro deber o facultad delegado por el Secretario.
-
 (e) Si el Secretario tuviese motivos fundados para creer que un conductor autorizado o un aspirante
 a conductor no está física o mentalmente capacitado para poseer licencia de conducir, éste
 solicitará el consejo y asesoramiento de la Junta notificándoselo así por escrito al conductor o
@@ -3707,11 +3695,9 @@ seleccione. Cuando la condición sea de la visión, el examen deberá ser realiz
 optómetra u oftalmólogo. El resultado del examen será debidamente considerado por la Junta,
 conjuntamente con cualesquiera otros informes que tuviere para emitir su opinión. Este
 procedimiento no deberá extenderse de noventa (90) días.
-
 (f) Los miembros de la Junta así como aquellas personas que examinen al conductor autorizado o
 aspirante no serán responsables y, por lo tanto, no podrán ser demandadas por las opiniones y
 recomendaciones que sometan a la Junta.
-
 (g) Aquellos informes recibidos o realizados por la Junta o sus miembros con el propósito de asistir
 al Secretario en la determinación de si una persona está capacitada para obtener licencia de
 conductor serán de carácter confidencial y para el uso exclusivo de la Junta o el Secretario y
@@ -3736,29 +3722,31 @@ dispuesto en el Artículo 3.08(c) pero no tendrá que obtener la licencia de apr
 
 (b) La solicitud para examen se hará en el formulario y vendrá acompañada de las fotografías y
 documentos que el Secretario disponga mediante reglamento. Una vez radicada la solicitud, el
+
 Secretario fijará la fecha y hora en que el mismo habrá de celebrarse y se lo notificará al
 solicitante.
-
 (c) Durante el examen, todo aspirante deberá demostrar que puede conducir con seguridad el
 vehículo de motor para el cual solicita la licencia de conducir, y que cumple con todas las
 disposiciones de esta Ley y con los reglamentos que fueren promulgados por el Secretario.
-
 (d) Cuando se trate de una persona menor de dieciocho (18) años, pero mayor de dieciséis (16)
 años de edad, ésta podrá solicitar un examen práctico para la expedición de un Certificado de
 Licencia de Conducir por el Secretario, luego de transcurridos seis (6) meses desde la fecha de
 expedición de la licencia de aprendizaje, siempre y cuando al momento de solicitar el examen
 práctico no haya incurrido en alguna de las siguientes violaciones:
+
 (1) haber causado o estado involucrado en accidentes de tránsito;
 (2) conducir bajo los efectos de bebidas embriagantes, drogas o sustancias controladas;
 (3) realizar carreras de competencia o regateo, concursos de velocidad y de aceleración;
 (4) conducir de forma imprudente y temeraria, según se dispone en el Artículo 5.08 de esta
+
 Ley;
 (5) conducir sin estar acompañado en el asiento delantero del pasajero por un conductor
+
 autorizado de veintiún (21) años de edad o más;
 (6) conducir fuera de los límites máximos legales de velocidad dispuestos en el Capítulo
+
 V de esta Ley;
 (7) conducir sin utilizar el cinturón de seguridad; y
-
 (8) cualquier otra que el Secretario determine por Reglamento que impedirá la solicitud
 del examen práctico por un menor de edad.
 De tener un expediente con sentencia o falta administrativa por alguna de las infracciones antes
@@ -3785,6 +3773,7 @@ que se dediquen a cumplimentar las certificaciones médicas antes mencionadas.
 
 Todo conductor, a quien se expida una licencia bajo las condiciones de este Artículo, vendrá
 obligado a cumplir cabalmente con las restricciones impuestas en la licencia para la cual se le ha
+
 considerado. El incumplimiento con dichas restricciones podrá conllevar la revocación de la
 licencia concedida al tenor de este Artículo.
 
@@ -3808,7 +3797,6 @@ y veteranas (para aquellas personas que cualifiquen y presenten evidencia como v
 veteranas de las Fuerzas Armadas mediante la certificación DD214 que evidencie que el servicio
 se caracterizó como honorable), tipo de licencia concedida, restricciones aplicables, si alguna, y
 fechas de expedición y expiración de la misma. Además, el(la) Secretario(a) incluirá en el
-
 certificado de licencia de conducir aquella información que a su juicio estime pertinente,
 incluyendo, como mínimo, si es o no donante de órganos anatómicos o tejidos, de acuerdo con las
 leyes aplicables. Así también, el(la) Secretario(a) incluirá con el fin de claramente identificar si
@@ -3834,6 +3822,7 @@ esta Ley. El Secretario podrá establecer mediante reglamento los requisitos que
 a las personas que se dediquen a cumplimentar las certificaciones médicas antes mencionadas. En
 aquellos casos en los que la persona que solicita el certificado de licencia de conducir esté inscrita
 en el Registro de Personas Convictas por Delitos Sexuales y Abuso contra Menores, el Secretario
+
 ordenará que se anote una restricción en su certificado que será codificada de forma alfanumérica,
 la cual significará que la persona no podrá conducir vehículos dedicados a transporte de escolares
 o vehículos comerciales que transporten pasajeros. Cuando el certificado expedido bajo este
@@ -3857,7 +3846,6 @@ tridimensional del conductor, que podrá ser girada de lado a lado para facilita
 dirección residencial, tipo de sangre, si es o no donante de órganos anatómicos o tejidos, número
 de identificación de la licencia que haya designado el(la) Secretario(a) mediante reglamento,
 designación de veteranos y veteranas (para aquellas personas que cualifiquen y presenten
-
 evidencia como veteranos y veteranas de las Fuerzas Armadas mediante la certificación DD214
 que evidencie que el servicio se caracterizó como honorable), tipo de licencia concedida,
 restricciones aplicables si alguna, y fechas de expedición y expiración de la misma. El número de
@@ -3935,6 +3923,7 @@ el solicitante deberá realizar la renovación de la licencia de conducir en el 
 
 El Secretario podrá exigirle a cualquier persona que solicite la renovación de una licencia de
 conducir un examen teórico en formato escrito o en otro medio que para tales fines disponga. Cada
+
 vez que se renovare la licencia de conducir, o una licencia de conducir provisional, se le expedirá
 al solicitante un nuevo certificado de acuerdo con las disposiciones del Artículo 3.13 de esta Ley,
 pero conteniendo aquellas modificaciones propias de la renovación que el Secretario considere
@@ -3983,9 +3972,11 @@ otra ley o sus reglamentos.
 licencia fuere falsa o insuficiente.
 (c) Cuando no se hubiere cumplido con los requisitos de esta Ley.
 (d) Cuando no se hubieren pagado los derechos de expedición o renovación de la licencia.
+
 (e) Cuando el solicitante, en virtud de informes oficiales en su contra, constituya una
 amenaza para la seguridad pública o haya demostrado descuido o negligencia habitual
 en el manejo de vehículos de motor.
+
 (f) Cuando el solicitante tenga cualquier deuda pendiente ante la Comisión, no hubiere
 cumplido con los requerimientos y reglamentación de la Comisión, o cuando en virtud
 de los informes oficiales de la Comisión haya incumplido con los requerimientos o
@@ -4012,7 +4003,6 @@ esta Ley, con los siguientes requisitos adicionales:
 (c) Someter prueba acreditativa de que ha tomado, con una frecuencia no menor de cada
 
 dos (2) años, cursos o entrenamientos, ofrecidos o aprobados por la Comisión,
-
 relacionados con el manejo y transporte de materiales peligrosos, así como
 adiestramientos sobre procedimientos en casos de emergencia.
 (d) Radicar un certificado negativo de antecedentes penales, expedido por la Policía de
@@ -4031,6 +4021,7 @@ rigurosos, administrados por aquellos médicos que seleccione el Departamento, p
 determinar si se encuentra capacitado física y mentalmente para conducir vehículos de
 motor pesados que transporten materiales peligrosos, o para conducir cualquier otro
 tipo de vehículo que transporte dicha carga.
+
 El Secretario, actuando en conjunto con la Comisión, establecerá mediante reglamento los
 procedimientos necesarios para la implantación de las disposiciones de este Artículo, así como
 cualesquiera otros requisitos o condiciones razonables que sean necesarios para la expedición o
@@ -4058,21 +4049,18 @@ de establecerse la oficina principal del negocio, la identificación del solicit
 identificación de cada uno de sus agentes autorizados, así como toda otra información que el
 Secretario requiera. No se concederá una licencia para operar un negocio de gestores en un
 establecimiento, localidad o dirección que se encuentre a menos de doscientos (200) metros de
-
 distancia de cualquier otro establecimiento previamente establecido y debidamente autorizado
 por el Secretario para operar este mismo tipo de negocio o de cualquier CESCO o del
 Departamento.
-
 Toda solicitud de examen de licencia, renovación y las correspondientes tarjetas de
 identificación deberán incluir un comprobante de rentas internas para el pago de los derechos
 que se establecen en el Artículo 23.02 de esta Ley.
-
 Toda solicitud de renovación de este tipo de licencia y tarjetas de identificación deberá
 radicarse no más tarde de treinta (30) días, previo a la expiración de la misma.
-
 La licencia deberá exhibirse en un lugar visible al público en el lugar del negocio y será
 intransferible. La tarjeta de identificación la deberá llevar sobre su persona el agente autorizado
 mientras esté en el desempeño de sus funciones.
+
 (c) No se concederá una licencia a ninguna persona si ésta o cualquiera de los agentes autorizados
 de la misma ha sido convicto en cualquier jurisdicción del delito de falsificación, fraude,
 impostura, apropiación ilegal en cualquiera de sus modalidades, extorsión, escalamiento en
@@ -4080,6 +4068,7 @@ cualquiera de sus modalidades, robo en cualquiera de sus modalidades, o soborno.
 se concederán licencias a funcionarios o empleados del Departamento o a ex funcionarios o ex
 empleados del Departamento hasta transcurridos dos (2) años de haberse separado de la
 agencia. Tampoco se concederán a personas que se dediquen a la venta, distribución o
+
 financiamiento de vehículos de motor, ni a sus agentes, empleados o familiares dentro del
 cuarto grado de consanguinidad o segundo de afinidad.
 (d) El Secretario podrá suspender, revocar o rehusar expedir o renovar una licencia o autorización
@@ -4107,7 +4096,6 @@ culpabilidad, cada una por hechos separados, en el término de un (1) año en lo
 tribunales de justicia por violaciones a las disposiciones de esta Ley o sus reglamentos.
 (d) Cuando la persona autorizada hubiese sido convicta de violaciones a las leyes o
 reglamentos de cualquier jurisdicción de los Estados Unidos, incluyendo estados de la
-
 Unión y territorios, por actos u omisiones que constituyeren, bajo las leyes de Puerto
 Rico, delitos que justificaren la suspensión o revocación de la licencia.
 (e) Cuando la persona hubiese sido autorizada bajo las disposiciones del Artículo 3.12 de
@@ -4126,6 +4114,7 @@ que vivan con familiares enfermos que requieran de su cuidado o con familiares c
 necesidades especiales. El Secretario de Transportación y Obras Públicas podrá
 disponer, mediante reglamento, cualquier circunstancia extraordinaria adicional que
 amerite, por vía de excepción, eximir administrativamente a una persona menor de
+
 dieciocho (18) años, pero mayor de dieciséis (16) años de edad, de los requisitos
 establecidos en este Artículo.
 (h) Cuando la persona autorizada acumule la cantidad de mil (1,000) dólares en multas de
@@ -4174,6 +4163,7 @@ Artículo 3.22. — Escala de evaluación (point system). (9 L.P.R.A § 5072)
 El Secretario establecerá, mediante reglamento, un sistema de puntos o escala de evaluación
 para fijar los puntos o deméritos que se habrán de acumular en contra de los conductores por cada
 infracción que conlleve una falta administrativa, o por la convicción por un delito menos grave en
+
 virtud de esta Ley, y dispondrá cuáles serían las providencias a tomar cuando un infractor acumule
 distintos niveles de puntuación, que podrían ser, desde un aviso escrito, hasta la suspensión y
 revocación de la licencia de conducir.
@@ -4200,7 +4190,6 @@ hubiere sido convicta anteriormente del mismo delito, será sancionada con pena 
 cuatrocientos (400) dólares. Además, dicho vehículo será removido de la vía pública, en
 conformidad a la reglamentación que a tales efectos dispongan el Departamento y el Negociado
 de la Policía de Puerto Rico. El dueño de un vehículo así removido podrá recuperar el mismo,
-
 previo el pago de los gastos de almacenaje, remoción o remolque y la multa aquí dispuesta más
 el pago total de la cantidad que deba el individuo al momento de la comisión del delito por
 concepto de infracciones a esta Ley, si alguna.
@@ -4220,6 +4209,7 @@ cualquier documento con el fin de que lo utilice engañosamente en la obtención
 de cualquier licencia de conducir. Toda persona que viole esta disposición incurrirá en delito
 menos grave y convicta que fuere será sancionada con pena de multa de quinientos (500)
 dólares.
+
 (e) Que la persona en posesión de un vehículo de motor permita que éste sea conducido por una
 persona que no esté legalmente autorizada para ello. Toda persona que viole esta disposición
 incurrirá en falta administrativa y será sancionada con multa doscientos (200) dólares. Además,
@@ -4227,19 +4217,24 @@ dicho vehículo será removido de la vía pública, en conformidad a la reglamen
 efectos dispongan el Departamento y el Negociado de la Policía de Puerto Rico. El dueño de
 un vehículo así removido podrá recuperar el mismo, previo el pago de los gastos de almacenaje,
 remoción o remolque y la multa aquí dispuesta.”
+
 (f) Que una persona autorizada a conducir un vehículo de motor no informe al Secretario, en el
 tiempo y forma que dispone esta Ley, cualquier cambio en su dirección residencial. Toda
 persona que viole esta disposición incurrirá en falta administrativa y será sancionada con multa
 de cincuenta (50) dólares.
+
 (g) No devolver al Secretario un certificado de licencia cuando por ley así se requiriese. Toda
 persona que viole esta disposición incurrirá en una falta administrativa y será sancionada con
 una multa de cincuenta (50) dólares.
+
 (h) No llevar consigo el certificado de licencia de conducir cuando estuviere manejando un
 vehículo de motor. Toda persona que viole esta disposición incurrirá en falta administrativa y
 será sancionada con multa de cincuenta (50) dólares.
+
 (i) Que un aspirante a conductor o su acompañante viole las disposiciones contenidas en el
 Artículo 3.08 de esta Ley. Toda persona que viole esta disposición incurrirá en falta
 administrativa y será sancionada con multa de cien (100) dólares.
+
 (j) Que un aprendiz o su acompañante no lleven consigo la licencia de aprendizaje o de conducir,
 respectivamente. Toda persona que viole esta disposición incurrirá en falta administrativa y
 será sancionada con multa de cincuenta (50) dólares.
@@ -4364,19 +4359,17 @@ C. Limitaciones. Las licencias de conducir provisionales expedidas conforme a es
 estarán excluidas de las disposiciones del REAL ID Act en lo concerniente a requisitos de
 expedición y almacenamiento de datos de los conductores a quienes se les expida la licencia.
 Asimismo, contendrán en su faz un aviso claro a los efectos de que éstas podrían no ser
+
 aceptadas por una agencia federal para propósitos de identificación o cualquier otro propósito
 oficial. Además, la licencia de conducir provisional deberá tener un diseño único o indicador
 de color que lo distinga del resto de las licencias de conducir, conforme a la reglamentación
 que a esos efectos promulgue el Secretario.
-
 D. Tipos de licencia. En cuanto a los tipos de licencia, la licencia provisional dispuesta en este
 Artículo se limita las categorías dispuestas en los incisos (a), (b) y (e) del Artículo 1.54 de esta
 Ley.
-
 E. Vigencia. Toda licencia de conducir provisional que expida el Secretario bajo este Artículo, se
 expedirá por un término de tres (3) años, y podrá ser renovada por periodos sucesivos de tres
 (3) años.
-
 F. Renovación. Toda persona que posea una licencia de conducir provisional expedida bajo este
 Artículo, deberá renovar la misma dentro de los treinta (30) días de la fecha de expiración
 luego de pagar los derechos mencionados en el Artículo 23.02 de esta Ley.
@@ -4390,15 +4383,13 @@ elegible o no se le aplica asignarle un número de seguro social; y (iii) no pos
 que demuestre que es ciudadano de los Estados Unidos de América, o documentación expedida
 por el Servicio de Ciudadanía e Inmigración de los Estados Unidos de América (United States
 Citizenship and Immigration Services) que autorice su presencia en los Estados Unidos de
-
 América, podrá solicitar, previo cumplimiento con los requisitos dispuestos en este Artículo,
 una licencia de aprendizaje provisional.
+
 B. Requisitos para la expedición de una licencia de aprendizaje provisional. Toda persona que
 solicite una licencia de aprendizaje provisional bajo este Artículo deberá:
-
 i. Cumplir con los requisitos establecidos en el Artículo 3.08 de esta Ley, excepto los
 incisos (d), (g) e (i).
-
 ii. Poseer un pasaporte vigente de su país de ciudadanía o una identificación consular
 vigente expedida por un consulado de su país de ciudadanía con el propósito de
 identificar a la persona. Para que la identificación consular sea válida, ésta deberá
@@ -4415,12 +4406,12 @@ solicitante.
 C. Limitaciones. Las licencias de aprendizaje provisionales expedidas conforme a este Artículo
 estarán excluidas de las disposiciones del REAL ID Act en lo concerniente a requisitos de
 expedición y almacenamiento de datos de los conductores a quienes se les expida la licencia.
+
 Asimismo, contendrán en su faz un aviso claro a los efectos de que éstas podrían no ser
 aceptadas por una agencia federal para propósitos de identificación o cualquier otro propósito
 oficial. Además, la licencia de aprendizaje provisional deberá tener un diseño único o indicador
 de color que lo distinga del resto de las licencias de conducir, conforme a la reglamentación
 que a esos efectos promulgue el Secretario.
-
 D. Vigencia. Toda licencia de aprendizaje provisional que expida el Secretario bajo este Artículo,
 se expedirá por un término de dos (2) años.
 
@@ -4460,11 +4451,11 @@ funcionamiento fisiológico, físico o mental de una persona. También, incluye 
 que envuelva un riesgo sustancial de muerte, pérdida de la conciencia, dolor físico extremo,
 desfiguración prolongada y obvia, pérdida prolongada o incapacidad de la función de un
 miembro del cuerpo, órgano o facultad mental.
+
 Al registrarse una convicción por violación o infracción a este inciso, el Secretario
 revocará la licencia o el permiso de conducir y todo privilegio de conducir concedido a un
 residente o no residente por un término no menor de dos (2) años ni mayor de cinco (5) años,
 contados a partir de la fecha en que culmine de cumplir la sentencia en cárcel.
-
 (c) Todo conductor que no parare su vehículo en las circunstancias expuestas en el Artículo 4.01
 de esta Ley y como consecuencia del accidente resultare muerta una persona, incurrirá en delito
 grave y convicto que fuere será sancionado con pena de reclusión por un término fijo de quince
@@ -4561,10 +4552,10 @@ informarlo al cuartel de la policía más cercano dentro de un período de veint
 siguientes a la llegada de dicho vehículo al taller. El policía a cargo del cuartel deberá llenar
 un informe con la descripción del vehículo, así como la marca, número de tablilla y el nombre
 y dirección del dueño o conductor que llevare el vehículo a dicho garaje o taller de
-
 reparaciones. Copia de este informe será enviada mensualmente al Departamento y a la Policía
 de Puerto Rico.
 Cualquier persona que viole las disposiciones de este Artículo incurrirá en delito menos grave
+
 y convicta que fuere será sancionada con pena de reclusión por un término no mayor de seis (6)
 meses, pena de multa no menor de quinientos (500) dólares ni mayor de cinco mil (5,000) dólares,
 o ambas penas a discreción del tribunal.
@@ -4608,7 +4599,6 @@ Cuando un miembro de la Policía o Policía Municipal tenga motivos fundados par
 determinado vehículo ha estado involucrado en un accidente en que el conductor se dio a la fuga,
 y dicho vehículo tenga alguna señal aparente de haber estado involucrado en un accidente, el
 agente tendrá facultad para removerlo de la vía pública y llevarlo a un sitio adecuado para
-
 inspección. El dueño no será privado de la posesión del vehículo por más de cuarenta y ocho (48)
 horas.
 
@@ -4685,6 +4675,7 @@ Secretario determine que la velocidad máxima sea hasta de cincuenta y cinco (55
 hora.
 (c) Quince (15) millas por hora en una zona escolar ubicada en una zona urbana, mientras que en
 una zona rural, será de veinticinco (25) millas por hora, según la identifique la autoridad
+
 correspondiente, de seis de la mañana (6:00 A. M.) a siete de la tarde (7:00 P. M.) durante los
 días de clases u otras horas o períodos que se señalen o identifiquen por medio de rótulos con
 mensajes fijos, rótulos con mensajes variables, semáforos de luz amarilla intermitente u otros
@@ -4700,7 +4691,6 @@ se cumpla con los criterios vigentes de la Asociación Americana de Funcionarios
 Transportación (AASHTO por sus siglas en inglés).
 (f) La velocidad máxima para todo vehículo pesado de motor, ómnibus público o privado, o
 transporte escolar, será siempre diez (10) millas por hora menos que la permitida en cualquier
-
 zona, excepto en las zonas escolares en donde la velocidad máxima será de quince (15) millas
 por hora.
 (g) Toda persona que maneje un vehículo de motor en exceso de la velocidad máxima permitida
@@ -4734,6 +4724,7 @@ conducir por un término de un (1) mes.
 (2) Por la segunda infracción, con pena de multa no menor de quinientos (500) dólares ni
 mayor de mil (1,000) dólares y la suspensión de la licencia de conducir por un término
 de seis (6) meses.
+
 (3) Por la tercera infracción, con pena de multa no menor de mil (1,000) dólares ni mayor
 de cinco mil (5,000) dólares y la suspensión de la licencia de conducir de por vida.
 
@@ -4750,10 +4741,10 @@ Artículo 5.03. — Velocidad muy lenta y penalidades. (9 L.P.R.A § 5123)
 menor de veinte (20) millas por debajo del límite máximo de velocidad establecido en la vía
 pública. Esta disposición no aplica cuando sea necesaria la velocidad reducida para la
 conducción segura, o por tratarse de una cuesta, o cuando se trate de un vehículo pesado de
-
 motor que por necesidad, o en cumplimiento de ley, transite a una velocidad lenta. La
 infracción a esta disposición será sancionada como falta administrativa, con una multa de cien
 (100) dólares.
+
 (b) Cuando el Secretario o las autoridades locales, dentro de sus respectivas jurisdicciones,
 determinen, a base de una investigación de ingeniería de tránsito, que velocidades reducidas
 en cualquier parte de una vía pública consistentemente impiden el movimiento normal y
@@ -4762,6 +4753,7 @@ límite de velocidad mínimo bajo el cual ninguna persona podrá conducir un veh
 cuando fuere necesario para conducir con seguridad o en cumplimiento de la ley. La infracción
 a un límite de velocidad mínimo será sancionada como falta administrativa con una multa de
 cien (100) dólares.
+
 (c) En aquellas vías públicas en donde existan dos (2) o más carriles para transitar en la misma
 dirección, será ilegal transitar por el carril izquierdo a una velocidad menor del límite máximo
 de velocidad establecido en la vía pública. Esta disposición no aplica cuando sea necesaria la
@@ -4780,6 +4772,7 @@ en el sitio señales apropiadas. Dicho límite máximo de velocidad será establ
 efectividad a toda hora, o a las horas que indiquen dichas señales, y se podrán establecer límites
 distintos para diferentes horas, distintos tipos de vehículos, diferentes condiciones del tiempo y
 otros factores pertinentes a una velocidad segura, los que estarán en vigor cuando se indiquen
+
 mediante señales fijas o removibles. No obstante, los límites máximos que establezca el Secretario
 nunca podrán exceder a los establecidos en esta Ley.
 
@@ -4800,14 +4793,18 @@ Artículo 5.06. — Carreras de competencia o regateo, concursos de velocidad y 
 aceleración. (9 L.P.R.A § 5126)
 
 (A) Se prohíben terminantemente las carreras de competencia, los concursos de velocidad y los
-concursos de aceleración en las carreteras estatales y municipales de Puerto Rico cuando las
-mismas no sean autorizadas por el Secretario. Toda persona que viole la disposición de este
-Artículo incurrirá en delito menos grave y convicta que fuere será sancionada con pena de
-multa fija de cinco mil (5,000) dólares y se le suspenderá por un término de seis (6) meses la
-licencia de conducir. Cualquier vehículo utilizado en contravención a las disposiciones de este
-Artículo, será incautado por los agentes del orden público, para fines de investigación e iniciar
-el proceso de confiscación a tenor con las disposiciones contenidas en la Ley 119-2011, según
-enmendada, conocida como “Ley Uniforme de Confiscaciones”.
+concursos de aceleración y acrobacias o maniobras, tales como “wheelies”, “stoppies”,
+“burnouts” o cualquiera actividad similar en las carreteras estatales y municipales de Puerto
+Rico cuando las mismas no sean autorizadas por el Secretario. Toda persona que viole la
+disposición de este Artículo incurrirá en delito menos grave y convicta que fuere será
+sancionada con pena de multa fija de cinco mil (5,000) dólares y se le suspenderá por un
+término de seis (6) meses la licencia de conducir. Cualquier vehículo utilizado en
+contravención a las disposiciones de este Artículo, será incautado por los agentes del orden
+público, para fines de investigación e iniciar el proceso de confiscación a tenor con las
+disposiciones contenidas en la Ley 119-2011, según enmendada, conocida como “Ley
+Uniforme de Confiscaciones”. Toda persona que ayude o incite a otra a violentar las
+disposiciones de este Artículo cometerá una falta administrativa y será sancionada con una
+multa de tres mil (3,000) dólares.
 Toda persona que ayude, incite a otra a violentar las disposiciones de este Artículo cometerá
 una falta administrativa y será sancionada con una multa de tres mil (3,000) dólares.
 
@@ -4844,17 +4841,14 @@ convicta que fuere será sancionada con pena de multa no menor de quinientos (50
 mayor de mil (1,000) dólares. No obstante lo anterior, será sancionada con pena de multa no
 menor de mil (1,000) dólares ni mayor de dos mil (2,000) dólares toda persona que conduzca
 un vehículo o vehículo de motor de forma imprudente o negligente y cause daño a:
-
 (a) Cualquier otra persona que esté realizando labores de reconstrucción, ampliación,
 repavimentación, mantenimiento u otra relacionada en una autopista, carretera,
 avenida, calle, acera u otra vía pública abierta al tránsito de vehículos o vehículos de
 motor.
-
 (b) Cualquier miembro o empleado de una agencia de servicios de seguridad pública que
 esté atendiendo un accidente de tránsito o prestando cualquier servicio de emergencia
 en las mismas.
 En caso de una segunda convicción y subsiguientes, la pena será de multa no menor de
-
 mil (1,000) dólares ni mayor de cinco mil (5,000) dólares o de reclusión por un término no
 mayor de seis (6) meses, o ambas penas a discreción del tribunal. En estos casos, además de
 las penas establecidas en esta Ley, el Secretario suspenderá a la persona así convicta toda
@@ -4863,6 +4857,7 @@ meses, en caso de que una persona sea convicta en tres (3) o más ocasiones, se 
 licencia de conducir permanentemente. Luego de transcurridos tres (3) años a partir de una
 convicción bajo las disposiciones de esta sección, la misma, no se tomará en consideración
 para convicciones subsiguientes.
+
 (B) En aquellos casos en que la persona que condujere un vehículo de forma imprudente o
 negligentemente ocasione a otra persona una lesión corporal que requiera hospitalización,
 tratamiento prolongado o genere un daño permanente o lesiones mutilantes, incurrirá en delito
@@ -4871,6 +4866,7 @@ permiso o privilegio de conducir por igual término. No obstante, lo anterior, s
 condujere un vehículo de forma imprudente o negligente, con menosprecio a la seguridad, que
 ocasione a otra persona una lesión corporal que requiera hospitalización, tratamiento
 prolongado o genere un daño permanente o lesiones mutilantes, se va a la fuga, incurrirá en
+
 delito grave con pena fija de (5) años de reclusión y el Secretario le revocará todo permiso o
 privilegio de conducir por igual término. Este término de reclusión deberá cumplirse de forma
 consecutiva con cualquier otro término de reclusión por los mismos hechos.
@@ -4891,7 +4887,6 @@ como parte de los mismos hechos.
 será de quince mil (15,000) dólares, con una pena fija de veinte (20) años de reclusión cuando
 se haya incumplido con lo dispuesto en el Artículo 4.01 de esta Ley en ambas convicciones, y
 el Secretario revocará permanentemente la licencia, o permiso de conducir, y todo privilegio
-
 de conducir concedido. Este término de reclusión deberá cumplirse de forma consecutiva con
 cualquier otro término de reclusión impuesto por otro delito cometido como parte de los
 mismos hechos.
@@ -4917,6 +4912,7 @@ movimiento normal y razonable del tránsito, de acuerdo con las disposiciones de
 Sobre cualquier zona de rodaje que esté dividida en cuatro (4) o más carriles para el
 movimiento del tránsito en direcciones opuestas, ningún vehículo podrá ser conducido por la
 izquierda de la línea del centro de la zona de rodaje, excepto cuando así se autorice mediante
+
 dispositivos oficiales para regular el tránsito autorizando uno o más carriles a la izquierda del
 centro de la zona de rodaje para el uso del tránsito que de otra manera no le sería permitido utilizar
 dichos carriles, o excepto según se permite bajo el inciso (b) del Artículo 6.02. No obstante, se
@@ -4938,15 +4934,12 @@ cuyo caso toda persona que así transite cederá el derecho de paso a todo vehí
 por su izquierda sobre aquella parte de la zona de rodaje libre de obstrucción y que se encuentre
 a distancia tal que pueda constituir un peligro inmediato.
 (c) En zona de rodaje en que el tránsito discurra en una sola dirección.
-
 (d) Cuando la zona de rodaje fuere tan estrecha que lo impidiere, en cuyo caso será permisible que
 el vehículo transite por el centro mientras la zona de rodaje sea recta y mientras no tenga que
 dar paso a otro vehículo que transite en dirección contraria o en la misma dirección.
-
 (e) En zonas de rodaje divididas en tres (3) carriles marcados para tránsito en direcciones opuestas
 sujeto a las disposiciones del Artículo 6.06 de esta Ley.
 Toda persona que viole las disposiciones de este Artículo incurrirá en falta administrativa y
-
 será sancionada con una multa de cincuenta (50) dólares.
 
 Artículo 6.03. — Alcanzar y pasar por la izquierda. (9 L.P.R.A § 5153)
@@ -5007,7 +5000,7 @@ momento por el área verde o área de terrenos anexa al “Paseo”.
 Todo conductor que viole lo dispuesto en este Artículo incurrirá en falta administrativa que
 conllevará una multa de quinientos (500) dólares.
 
-Artículo 6.04 A. — Cuándo se permite pasar por la derecha. (9 L.P.R.A § 5154a)
+Artículo 6.04-A. — Cuándo se permite pasar por la derecha. (9 L.P.R.A § 5154a)
 
 El conductor de un vehículo puede alcanzar y pasar por la derecha de otro vehículo en una vía
 pública solamente bajo las siguientes condiciones:
@@ -5042,7 +5035,6 @@ todo vehículo obedecerá las indicaciones de las mismas.
 
 En aquellas secciones donde hayan sido instaladas señales o marcas sobre el pavimento para
 indicar una zona de no pasar, según lo establecido anteriormente en este Artículo, ningún
-
 conductor podrá en momento alguno conducir por el lado izquierdo de la zona de rodaje dentro de
 dicha zona de no pasar, o por el lado izquierdo de cualquier línea marcada sobre el pavimento para
 señalar dicha zona de no pasar en toda su extensión.
@@ -5075,13 +5067,16 @@ excepto:
 (1) Para alcanzar y pasar otro vehículo cuando tuviere visibilidad y espacio razonable.
 (2) Para doblar a la izquierda.
 (3) Cuando se autorizare por medio de señal o marca al efecto.
+
 Se podrán instalar dispositivos oficiales para regular el tránsito disponiendo que el tránsito que
 discurra en cierta dirección utilice un carril específico o para designar aquellos carriles que deberán
 usar los vehículos que discurran en una dirección específica, independientemente del centro de la
 zona de rodaje, y los conductores obedecerán las indicaciones de cada uno de dichos dispositivos.
+
 Podrán instalarse dispositivos oficiales para regular el tránsito prohibiendo el cambiar de
 carriles en ciertas secciones de una zona de rodaje y todo conductor de vehículo obedecerá las
 indicaciones de cada uno de dichos dispositivos.
+
 Toda persona que viole las disposiciones de este Artículo incurrirá en falta administrativa y
 será sancionada con una multa de cincuenta (50) dólares.
 
@@ -5239,41 +5234,33 @@ gradual y tomándose las siguientes precauciones:
 
 no menor de cien (100) pies antes de hacer el viraje, se aproximará al borde del encintado u
 orilla a su derecha y tomará la curva bordeando dicho encintado u orilla.
-
 (b) Toda persona que condujere un vehículo en vías públicas de tránsito en direcciones opuestas
 y fuere a virar hacia la izquierda, se mantendrá arrimado al centro de la vía pública, o cuando
 hubiere más de un carril en la misma dirección, en el carril de la extrema izquierda. Lo
 requerido en este inciso se hará por lo menos cien (100) pies antes de llegar a la intersección.
-
 (c) En vías públicas de una sola dirección que tengan dos (2) o más carriles, el conductor tomará
 el carril de la extrema izquierda. Lo requerido en este inciso se hará por lo menos cien (100)
 pies antes de llegar a la intersección.
-
 (d) En todo caso, luego de entrar en la intersección y siempre que sea posible, el viraje a la
 izquierda deberá hacerse a la izquierda del centro de la intersección. Al terminar el viraje y
 entrar en la nueva calzada, se tomará el carril de la extrema izquierda en que legalmente se
 permita discurrir en la dirección que lleva.
-
 (e) No podrá hacerse ningún viraje para proseguir en dirección opuesta cuando tal viraje se
 prohibiera por señal específica autorizada por el Secretario, o en una zona escolar, o a menos
 de quinientos (500) pies de distancia de una curva o lomo de una pendiente de vía pública
 donde la visibilidad no fuere clara, o cuando un vehículo que se aproxime.
-
 (f) No podrá hacerse un viraje con el fin de cambiar la dirección utilizando para ello las entradas
 de garajes privados en la zona urbana, excepto en calles sin salidas que no tengan área de viraje.
-
 (g) No podrá hacerse ningún viraje antes de llegar a una intersección transitando por un área
 dedicada a expendio de gasolina, estacionamiento, solar yermo o a cualquier otra actividad y
 que se encuentre situada en una esquina de la intersección, eludiendo en esa forma un
 semáforo, cualquier otra señal de tránsito o la presencia de un agente del orden público, o para
 adelantarse a otros vehículos.
-
 (h) No obstante lo dispuesto en los incisos (a) y (b) de este Artículo, el Secretario y las autoridades
 locales, en las vías públicas bajo su jurisdicción, podrán autorizar el uso de más de un carril de
 tránsito desde los cuales se permita hacer virajes hacia la izquierda o hacia la derecha, mediante
 marcas al efecto en el pavimento o señales dentro o adyacentes a la intersección.
 Toda persona que viole las disposiciones de este Artículo incurrirá en falta administrativa y
-
 será sancionada con una multa de cincuenta (50) dólares.
 
 Artículo 6.17. — Señales que han de hacer los conductores. (9 L.P.R.A § 5167)
@@ -5295,7 +5282,6 @@ dedos unidos.
 Las señales requeridas en este Artículo podrán ser sustituidas por señales eléctricas, excepto
 para vehículos de más de quince (15) pies de largo, para los cuales las señales eléctricas serán
 obligatorias. Esta medida aplicará a todo vehículo o combinación de vehículos. Toda señal de
-
 viraje deberá hacerse en la vía pública continuamente en el trayecto de los últimos cien (100) pies
 inmediatamente antes de virar. Toda persona que viole las disposiciones de este Artículo incurrirá
 en falta administrativa y será sancionada con una multa de cincuenta (50) dólares.
@@ -5305,6 +5291,7 @@ Artículo 6.18. — Forma de detenerse. (9 L.P.R.A § 5168)
 Toda persona que redujere la velocidad de un vehículo o vehículo de motor o lo detuviere en
 una vía pública, deberá hacerlo en forma gradual. Toda persona que viole las disposiciones de este
 Artículo incurrirá en falta administrativa y será sancionada con multa de cincuenta (50) dólares.
+
 Artículo 6.19. — Parar, detener o estacionar en sitios específicos. (9 L.P.R.A § 5169)
 
 Las siguientes reglas serán de aplicación al parar, detener o estacionar un vehículo en los
@@ -5329,44 +5316,50 @@ detenerse, pararse o estacionarse pueda causar interrupción al tránsito en
 general.
 (7) Paralelo a o contiguo a un vehículo parado o estacionado en una vía pública.
 (8) Sobre un puente o estructura elevada, en una carretera o en un túnel.
+
 (9) A más de un (1) pie o treinta punto cinco (30.5) centímetros del borde de la
 acera o encintado.
+
 (10) Sobre todas las isletas que separan circulaciones del tránsito, isletas,
 canalizadores del tránsito y áreas de siembra adyacentes a las aceras, excepto
 en las áreas de siembra de aquellas avenidas principales que disponga el
 Secretario.
+
 (11) Dentro de una distancia de dieciséis punto cuatro (16.4) pies o cinco (5) metros
 de una boca de incendio.
+
 (12) Frente a un parque de bombas de incendio, incluyendo el frente y lado opuesto
 a la vía pública, el ancho de las entradas del parque, más veinte (20) pies o seis
 punto cero noventa y seis (6.096) metros adicionales a ambos lados de dichas
 entradas.
+
 (13) A menos de tres (3) pies o noventa y uno punto cuatro (91.4) centímetros de
 cualquier entrada o salida de un garaje. Esta prohibición será aplicable tanto al
 frente como al lado opuesto de la entrada o salida de dicho garaje, cuando la vía
 pública fuere tan estrecha que al estacionar un vehículo en dichos lugares, éste
-
 obstruya la entrada o salida de los vehículos. Esta disposición no cubrirá al
 conductor o dueño de un vehículo cuando éste lo estacione en la entrada del
 garaje de su residencia, y siempre que no haya disposición legal, reglamento y
 ordenanza municipal prohibiendo el estacionamiento de vehículos en el lado de
 la vía pública y a la hora que dicho conductor o dueño haya estacionado su
 vehículo.
+
 (14) Frente a la entrada a un templo religioso, institución educativa pública o
 privada, cine teatro, instituciones bancarias, áreas de estacionamiento o de
 servicio para la venta de gasolina y sitios donde se celebren actos públicos.
+
 (15) En los sitios destinados para las paradas de ómnibus debidamente marcadas,
 pintadas o rotuladas, extendiéndose a una distancia de cinco metros antes y
 después de esos sitios.
+
 (16) Dentro de una distancia de dieciséis punto cuatro (16.4) pies o cinco (5) metros
 antes y después de un semáforo de tiempo fijo o de luz intermitente, señal de
 pare o señal de ceda el paso medidos desde la orilla del encintado o paseo.
-(17) En cualquier vía pública:
 
+(17) En cualquier vía pública:
 (1) Cuando tal estacionamiento resulte en el uso de la vía pública para el
 negocio de venta, anuncio, demostración o arrendamiento de vehículos
 o cualquier otra mercancía.
-
 (2) Con el propósito de lavar, limpiar, engrasar o reparar dicho vehículo,
 excepto una reparación de emergencia.
 
@@ -5378,26 +5371,23 @@ los terrenos del Capitolio, durante sus horas laborables.
 
 (19) En las áreas de estacionamiento de edificios privados que hayan sido
 debidamente identificadas mediante avisos legibles en uno o varios sitios
+
 visibles de las referidas áreas de estacionamiento, para uso privado de una
 persona en particular o para uso exclusivo del ocupante y ocupantes del edificio
 a que pertenece el área de estacionamiento. Sólo podrán estacionarse en los
 estacionamientos de edificios privados la persona o personas indicadas en los
 avisos o cualquier otra debidamente autorizada o que tenga el consentimiento
 de la persona para la cual ha sido designada dicha área de estacionamiento.
-
 (20) A menos de tres (3) pies o noventa y uno punto cuatro (91.4) centímetros de
 cualquier otro vehículo estacionado, salvo que en otra forma fuere autorizado
 por el Secretario.
-
 (21) En cualquier sitio donde estuviese prohibido estacionarse por señales oficiales.
 (22) En los sitios específicamente prohibidos por señales oficiales y que carezcan de
-
 estacionamientos para impedidos, excepto que lo dispuesto en este inciso no
 aplicará a personas que carezcan de movimientos en ambas piernas o que les
 falten ambas piernas y que posean licencia especial de conducir en virtud del
 Artículo 3.12 de esta Ley. En todo caso, no obstante esta excepción, el
 estacionamiento no podrá hacerse en las autopistas de peaje, en carreteras
-
 expresos, en carriles reversibles, ni en las de mayor tránsito cuando existan
 otros sitios cercanos disponibles autorizados para estacionamiento.
 (23) De manera tal que obstruya una facilidad peatonal para personas con
@@ -5425,17 +5415,21 @@ deberá ser estacionado en una distancia menor de cinco (5) pies o uno punto qui
 veinticuatro (1.524) metros de la porción transitada de una vía pública, excepto por períodos
 breves de tiempo cuando las necesidades de la operación requieran que el vehículo sea
 estacionado y sea imposible o impráctico estacionarlo en otro lugar.
+
 Este Artículo no se aplicará al conductor de un vehículo que se averíe y fuera necesario
 repararlo en el pavimento o zona de rodaje de una vía pública desprovista de paseos, siempre y
 cuando tal operación pueda hacerse dentro de una (1) hora y cuando el vehículo no se encuentre
 en un puente, estructura elevada, túnel o intersección, en cuyo caso deberá ser removido
 inmediatamente.
+
 Toda persona que viole las disposiciones de este Artículo, con excepción de los sub-incisos (a)
 (1), (a)(10), (a)(11), (a)(12) y (a)(15), incurrirá en falta administrativa y será sancionada con multa
 de ciento cincuenta (150) dólares.
+
 Toda persona que viole las disposiciones de los sub-incisos (a)(1), (a)(10), (a)(11), (a)(12) y
 (a)(15) de este Artículo, incurrirá en falta administrativa y será sancionada con multa de doscientos
 (200) dólares.
+
 Toda persona que viole las disposiciones del sub-inciso (a) (23) de este Artículo incurrirá en
 falta administrativa y será sancionada con multa de quinientos (500) dólares.
 
@@ -5564,21 +5558,23 @@ abandonados por los que hubieren cometido el hurto, por un período de diez (10)
 haber sido notificado fehacientemente su dueño, conductor certificado o la persona que
 aparezca en el registro de vehículos de motor y arrastres del Departamento como dueña del
 vehículo.
+
 (d) Los pagos hechos a la Policía por concepto de depósito y custodia, recargo y servicio de
 remolque serán retenidos por ésta para sufragar los costos de dichos servicios de remolque,
 depósito y custodia. Asimismo, los municipios retendrán con idénticos fines los pagos que les
 hayan sido hechos por el mismo concepto.
+
 (e) El dueño de todo vehículo así removido deberá ser notificado dentro de las veinticuatro (24)
 horas de su remoción por la Policía a su dirección, según ésta conste en los récords del
 Departamento, apercibiéndosele de que de no reclamar su entrega de la autoridad municipal
 correspondiente o de la Policía dentro del término improrrogable de sesenta (60) días contados
 desde la fecha de la notificación, el vehículo podrá ser vendido por el municipio o la Policía
-
 en pública subasta para satisfacer del importe de todos los gastos, incluyendo el importe del
 servicio de remolque, recargo, depósito y custodia, así como los gastos en que se incurra en tal
 subasta. Los vehículos depositados que por su condición no puedan venderse en pública
 subasta, podrán ser decomisados y procederse a su disposición o de cualquier parte de éstos
 según estime conveniente el municipio o la Policía.
+
 (f) Expirado el término de sesenta (60) días desde la notificación fehaciente de la remoción sin
 que el vehículo haya sido reclamado por su dueño, el municipio o la Policía procederán a
 vender el mismo en pública subasta. El aviso de subasta se publicará en un diario de circulación
@@ -5586,16 +5582,20 @@ general en Puerto Rico con sesenta (60) días de antelación a la celebración d
 dicho aviso se deberá indicar la marca y año de fabricación del vehículo, el número de la
 tablilla, si la tuviere, y el nombre del dueño del vehículo, según conste en los récords del
 Departamento.
+
 (g) Los gastos por concepto de remolque, depósito y custodia, recargos y gastos de subasta serán
 satisfechos del importe de la venta. Cualquier sobrante que resultare de la venta, si alguno,
 luego de descontados los referidos gastos, dicho sobrante ingresará en el fondo ordinario del
 municipio de que se trate o en el Fondo General del Gobierno de Puerto Rico, en el caso de
 subastas efectuadas por la Policía.
+
 (h) Se ordena a los municipios y a la Policía a adoptar aquellas reglas y reglamentos que sean
 necesarios para poner en vigor las disposiciones contenidas en los párrafos anteriores que
 correspondan a la competencia particular de cada uno de ellos.
+
 (i) Se autoriza a la Policía o al municipio, a contratar grúas, remolques u otros aparatos mecánicos
 autorizados por la Comisión para la remoción de estos vehículos.
+
 (j) Se considerará que toda persona que conduzca un vehículo y que todo dueño de vehículo
 autorizado a transitar por las vías públicas habrá dado su consentimiento para que la Policía de
 Puerto Rico o la Policía Municipal, remueva su vehículo en los casos y en las formas dispuestas
@@ -5617,7 +5617,6 @@ propiedades de todos los ciudadanos, así como la tranquilidad y la paz social.
 
 Será ilegal y constituirá delito menos grave que será sancionado de conformidad con las penas
 dispuestas en el Artículo 7.04 el que cualquier persona bajo los efectos de bebidas embriagantes,
-
 drogas o sustancias controladas conduzca o haga funcionar cualquier vehículo, vehículo de motor,
 o vehículo todo terreno.
 
@@ -5669,7 +5668,6 @@ sustituyó por uno nuevo. La Ley 42-2017, Art. 27 enmendó posteriormente este A
 Será ilegal que cualquier persona que esté bajo los efectos de cualquier droga narcótica,
 marihuana, cannabis medicinal, sustancia estimulante o deprimente, o cualquier sustancia química
 o sustancia controlada, capaz de incapacitarlo para conducir un vehículo con seguridad, conduzca
-
 o tenga el control físico y real de un vehículo de motor por las vías públicas. El hecho de que una
 persona acusada de violar las disposiciones de este Artículo tuviere o haya tenido derecho a usar
 dicha droga narcótica, marihuana, sustancia estimulante o deprimente, o sustancia química o
@@ -5700,6 +5698,7 @@ establecido por ley, y pena de restitución de ser aplicable, así como la asist
 compulsoria a un programa de orientación debidamente certificado que el
 Departamento establecerá para tales casos, en conjunto con la Administración de
 Servicios de Salud Mental y contra la Adicción, dicho programa podrá tener un costo
+
 no mayor de (50) dólares si es ofrecido por el Departamento. Además, se le suspenderá
 la licencia por un término que no excederá de treinta (30) días y, de no cumplir con las
 condiciones de la sentencia y la rehabilitación impuestas, se le impondrá una pena de
@@ -5710,29 +5709,32 @@ concentración de alcohol establecidas por ley, y cárcel por un término de qui
 treinta (30) días y pena de restitución, de ser aplicable. Además, se suspenderá la
 licencia de conducir por un término no menor de un (1) año o se le impondrá una pena
 combinada que consista, por lo menos, de las siguientes restricciones:
+
 (i) se le suspenderán todos los privilegios concedidos para conducir vehículos de
 motor y arrastres por los primeros cuarenta y cinco (45) días del período de la
 suspensión, seguida por la restitución limitada de dichos privilegios para
 propósitos de ir y regresar de su lugar de empleo, de estudio o programa contra
 la adicción al alcohol, siempre y cuando un dispositivo interconector de
-
 ignición sea instalado en cada uno de los vehículos de motor propiedad del
 convicto y/o que sean operados por éste;
+
 (ii) estará sujeto a una evaluación para determinar el grado de abuso de alcohol que
 padece y se le ordenará recibir tratamiento para ello, según su caso;
+
 (iii) deberá, como parte de la sentencia, prestar servicios comunitarios por un
 periodo no menor de treinta (30) días en el caso de una segunda convicción y
 en el caso de una tercera o subsiguiente convicción, deberá prestar servicios
 comunitarios por un periodo no menor de sesenta (60) días.
 En aquellos casos que el Tribunal permita el uso del dispositivo de interbloqueo
-de ignición, la persona deberá cumplir con las siguientes condiciones:
 
+de ignición, la persona deberá cumplir con las siguientes condiciones:
 aa. Deberá conducir únicamente el (los) vehículo (s) donde se instale el
 dispositivo.
 bb. Deberá asumir el costo de adquisición e instalación del dispositivo, así
 como el mantenimiento del mismo y deberá someter evidencia de dicha
 instalación ante el Tribunal en o antes de cinco (5) días luego de dictarse la
 sentencia.
+
 (3) Por la tercera convicción y subsiguientes, con pena de multa no menor de dos mil
 (2,000) dólares ni mayor de cinco mil (5,000) dólares más cincuenta (50) dólares por
 cada centésima adicional sobre el límite de concentración de alcohol establecidas por
@@ -5740,12 +5742,14 @@ ley y cárcel por un término no menor de sesenta (60) días ni mayor de seis (6
 pena de restitución, de ser aplicable. Además, como parte de la sentencia, el tribunal le
 ordenará prestar servicios comunitarios por un periodo no menor de sesenta (60) días
 y se le revocará el privilegio de la licencia de conducir de forma indefinida.
+
 (4) En casos de segunda convicción y subsiguientes, el Tribunal también ordenará la
 confiscación del vehículo de motor que conducía el convicto bajo los efectos del
 alcohol o bajo los efectos de sustancias controladas, al momento de ser intervenido,
 con sujeción a la Ley 119-2011, según enmendada, conocida como “Ley Uniforme de
 Confiscaciones de 2011”, si dicho vehículo está inscrito en el Registro de Vehículos de
 Motor a nombre del convicto y la convicción anterior fue adjudicada en el período de
+
 cinco (5) años anteriores a la fecha de la nueva convicción. Para que proceda la
 confiscación, la reincidencia no tiene que ser alegada por el fiscal en la denuncia. Esta
 se evidenciará en el informe pre sentencia.
@@ -5761,7 +5765,6 @@ esta Ley y, además, estuviere manejando el vehículo de motor en compañía de 
 quince (15) años de edad o menos o una mujer en estado de gestación, será sancionada con una
 multa de mil (1,000) dólares más cincuenta (50) dólares por cada centésima adicional sobre el
 límite de concentración de alcohol establecidas por ley y cuarenta y ocho (48) horas de cárcel.
-
 El Secretario dispondrá mediante reglamento todo lo relacionado al proceso de confiscación
 de vehículos de motor que se establece en el inciso (b)(4) de esta Sección, incluyendo las
 excepciones necesarias con el fin de evitar penalizar a un individuo que dependa
@@ -5791,6 +5794,7 @@ ante un Programa de Panel de Impacto a Víctimas coordinado por la Comisión par
 Seguridad en el Tránsito en colaboración con organizaciones de base comunitaria, sin fines de
 lucro o privadas. La persona convicta tendrá que pagar el costo del mismo, el cual no excederá
 de cincuenta (50) dólares. Cuando el convicto demuestre su incapacidad para sufragar el costo
+
 del programa, el mismo estará sujeto a horas de servicio comunitario en calidad de pago por el
 costo del programa. Será responsabilidad del convicto presentar evidencia ante el Tribunal de
 la participación en el referido Panel como condición indispensable para la devolución de su
@@ -5838,6 +5842,7 @@ condición indispensable para la devolución de su licencia de conducir.
 Para los efectos de esta Ley, “grave daño corporal” significará aquel daño que resulte en la
 incapacidad física o mental, ya sea parcial o total, temporal o permanente, que afecte severamente
 el funcionamiento fisiológico, físico o mental de una persona. También, incluye un daño corporal
+
 que envuelva un riesgo sustancial de muerte, pérdida de la conciencia, dolor físico extremo,
 desfiguración prolongada y obvia, pérdida prolongada o incapacidad de la función de un miembro
 del cuerpo, órgano o facultad mental.
@@ -5855,8 +5860,8 @@ de evaluada la prueba durante un juicio, el Tribunal deberá dictar sentencia e 
 aplicable bajo esta Ley.
 
 Antes de dictar sentencia, se llevarán a cabo los siguientes procedimientos:
-
 (a) El Tribunal ordenará a la Administración de Servicios de Salud Mental y Contra la Adicción
+
 que se efectúe una investigación minuciosa y le rinda un informe dentro de los treinta (30) días
 siguientes a la orden. Dicho informe incluirá los antecedentes penales e historial de la persona
 convicta en relación con el uso de bebidas embriagantes o de drogas narcóticas, marihuana o
@@ -5867,17 +5872,14 @@ Transportación y Obras Públicas. En el informe se hará constar si el convicto
 Para los efectos de este Artículo, “rehabilitación” significará cualquier tipo de tratamiento,
 orientación, consejería o asesoramiento que determine el organismo a cargo de la
 rehabilitación.
-
 (b) El Tribunal citará para el acto de imposición de sentencia y dictará la misma de acuerdo a las
 penalidades dispuestas en los Artículos 7.04, 7.05 y 7.06 de esta Ley, según sea el caso, dentro
 de un período no mayor de diez (10) días contados desde la fecha en que se deba rendir dicho
 informe.
-
 (c) En todos los casos, si luego de examinar el informe requerido por este Artículo, el tribunal
 determina que la persona es un bebedor o adicto que necesite del programa de rehabilitación
 establecido por la Administración de Servicios de Salud Mental y Contra la Adicción, dictará
 sentencia.
-
 (d) Si durante el proceso de rehabilitación, la Administración de Servicios de Salud Mental y
 Contra la Adicción determinare que la persona necesita ser hospitalizada, y si la persona no
 accediera voluntariamente a ser hospitalizada, la Administración de Servicios de Salud Mental
@@ -5888,19 +5890,21 @@ la Adicción. Si la persona considera que no necesita de la hospitalización y p
 testimonio médico a tales efectos, le solicitará al Tribunal que le dispense de dicha
 hospitalización y le permita continuar bajo el programa de tratamiento ambulatorio. En ningún
 caso podrá una persona ser hospitalizada para tratamiento, bajo las disposiciones de este
+
 Artículo, por un período mayor de tres (3) meses en forma consecutiva. A solicitud de la
 persona hospitalizada, o en consideración al progreso obtenido por la persona bajo tratamiento,
 el tribunal podrá en cualquier momento, a su discreción, revisar, modificar o dejar sin efecto
 la orden de hospitalización y disponer que la persona continúe bajo tratamiento ambulatorio
 en el organismo dispuesto por la Administración de Servicios de Salud Mental y Contra la
 Adicción.
-
 (e) Se considerará “bebedor o adicto” toda persona que admita voluntariamente su condición de
 alcohólico o adicto a drogas o sustancias controladas, o que haya sido objeto de un diagnóstico
 médico como tal. En los demás casos, para la determinación de si el convicto es “bebedor o
 adicto”, el Tribunal podrá tomar en consideración las siguientes circunstancias:
+
 (1) Historial de contactos previos con agencias de servicios sociales o médicos debido a
 problemas con la bebida, drogas o sustancias controladas.
+
 (2) Informes sobre dificultades de índice legal, familiar, social, financiera o de trabajo a
 causa de uso de bebidas alcohólicas, drogas o sustancias controladas.
 
@@ -5937,9 +5941,9 @@ la misma.
 conducir vehículos de motor, cuando la persona apruebe el curso de mejoramiento para
 conductores establecido por el Departamento, o cuando por acción u omisión del Departamento
 el curso de mejoramiento de conductores no se inicie o no se complete dentro del término
+
 provisto en este Artículo, el Secretario restituirá inmediatamente a dicha persona su licencia
 de conducir, sin las restricciones anteriormente impuestas, si algunas.
-
 (j) Se ordena al Director de la Administración de Servicios de Salud Mental y Contra la Adicción,
 en consulta con el Secretario, a promulgar los reglamentos que sean necesarios para poner en
 vigor la imposición y cobro de derechos a los conductores que participen en el curso de
@@ -5987,6 +5991,7 @@ un vehículo, un vehículo de motor, un vehículo pesado de motor o un vehículo
 prestado su consentimiento para someterse a la prueba de campo estandarizada de sobriedad
 (Standard Field Sobriety Test) así como al análisis químico o físico de su sangre, o de su aliento o
 de cualquier sustancia de su cuerpo, para los fines que se expresan en este Capítulo. La prueba de
+
 campo estandarizada de sobriedad, así como la prueba inicial del aliento serán practicadas en el
 lugar de la detención, por el agente del orden público o cualquier otro funcionario autorizado por
 ley. Si por circunstancias de seguridad no se puede realizar en el lugar de la detención se podrá
@@ -6002,7 +6007,6 @@ controladas, será arrestado con el fin de trasladarle a una facilidad médico-h
 que el personal certificado por el Departamento de Salud proceda a extraerle las muestras
 pertinentes, previa orden judicial. Una vez extraídas las muestras, el intervenido será dejado
 en libertad pero, si después de obtener las muestras de sangre o haber realizado la prueba de
-
 aliento, el intervenido mostrare síntomas de no estar capacitado para manejar un vehículo o
 vehículo de motor será retenido en el cuartel hasta que la intoxicación desaparezca.
 (b) Toda persona muerta o inconsciente se considerará que no ha retirado su consentimiento, según
@@ -6037,11 +6041,11 @@ dicho agente:
 (1) Tiene motivo fundado para sospechar que la persona ha ingerido alcohol o ha utilizado
 
 sustancias controladas; o
+
 (2) Si ocurre un accidente y la persona se hallaba conduciendo uno de los vehículos
-
 involucrados en el accidente.
-(f) Si el resultado de la prueba inicial del aliento o cualquier otro análisis indicare una posible
 
+(f) Si el resultado de la prueba inicial del aliento o cualquier otro análisis indicare una posible
 concentración de ocho centésimas (0.08) o más del uno por ciento (1%) de alcohol por
 volumen, o dos centésimas del uno por ciento (.02%) o más, en caso de conductores de
 camiones, ómnibus escolares, vehículos pesados de servicio público y vehículos pesados de
@@ -6049,11 +6053,9 @@ motor; o alguna concentración de alcohol en la sangre en casos de menores de di
 años; el agente del orden público le podrá requerir al conductor que se someta a un análisis
 posterior. Los resultados de ambos exámenes podrán ser utilizados para demostrar que la
 persona ha estado conduciendo en violación a los Artículos 7.01 al 7.06 de esta Ley.
-
 Si luego de realizar la prueba de campo estandarizada de sobriedad (Standard Field
 Sobriety Test), y la prueba de aliento y/o cualquier otra prueba establecida, las mismas
 reflejasen que el conductor no estaba bajo los efectos de las bebidas embriagantes y aun así
-
 diera indicios de estar intoxicado, el agente del orden público podrá tener motivos fundados
 para estar en la creencia de que el conductor se encuentra bajo los efectos de drogas o
 sustancias controladas. En tal situación, el agente del orden público someterá a la persona
@@ -6067,6 +6069,7 @@ un reglamento que sea aplicable al proceso de la prueba de campo, incluyendo el 
 de campo estandarizada de sobriedad (Standard Field Sobriety Test). El Departamento de
 Salud, junto al Instituto de Ciencias Forenses, deberá aprobar un reglamento que establezca el
 procedimiento para la obtención de las muestras de sangre requeridas por este Artículo.
+
 (g) Se ordena al Secretario del Departamento de Salud a reglamentar la forma y sitio en que habrán
 de tomarse, envasarse y analizarse las muestras de sangre o las de cualquier otra sustancia del
 cuerpo, así como aquellos otros procedimientos afines al análisis químico o físico, pero con
@@ -6077,14 +6080,17 @@ así como de drogas o sustancias controladas de los conductores que fueren deten
 conducir o hacer funcionar vehículos bajo los efectos de bebidas embriagantes, drogas o
 sustancias controladas. Esta facultad se extiende al instrumento que utilizará el agente del
 orden público para hacer la prueba inicial del aliento, según lo dispuesto en este Artículo.
+
 (h) Las instituciones de servicios de salud, públicas y privadas, y su personal quedarán sujetos a
 las reglas y reglamentos que promulgue bajo la autoridad del inciso (g) de este Artículo el
 Secretario del Departamento de Salud.
+
 (i) Toda muestra obtenida de una persona, excepto la de aliento, será dividida en tres (3) partes:
 una será entregada a la persona detenida para que pueda disponer sus análisis y las otras dos
 (2) serán reservadas para el uso del Departamento de Salud y del Instituto de Ciencias Forenses,
 una de ellas con el propósito de ser usada en el análisis químico o físico requerido por este
 Artículo, y la otra se conservará para ser analizada únicamente por instrucciones del tribunal
+
 en caso de que existiere discrepancia entre el análisis oficial y el análisis hecho privadamente
 por instrucciones del acusado.
 (j) Solamente el personal debidamente certificado por el Departamento de Salud, actuando a
@@ -6097,7 +6103,6 @@ orina o aliento.
 (k) Copia del resultado del análisis químico del aliento, de la sangre o de cualquier otra sustancia
 del cuerpo del detenido, según fuere el caso, le será remitido al fiscal del distrito
 correspondiente al lugar donde ocurrieron los hechos, para su debida incorporación al
-
 expediente del caso. El conductor tendrá derecho a que se le suministre a él o a su abogado,
 información completa sobre el análisis o los análisis practicados.
 (l) Todo documento en el que el Departamento de Salud o el del Instituto de Ciencias Forenses
@@ -6130,21 +6135,19 @@ peatones de la manera siguiente:
 
 (1) El conductor de todo vehículo frente a lentes exhibiendo luz verde continuará en la
 misma dirección o podrá doblar hacia la derecha o su izquierda para entrar a otra vía
+
 pública, siempre que no haya avisos prohibiendo tales virajes y que con su movimiento
 no cierre u obstruya el tránsito dentro de la intersección. Deberá, además, ceder el paso
 a vehículos y peatones que se encontraren legalmente dentro de la intersección o sobre
 un paso de peatones adyacentes al momento del cambio de luz.
-
 (2) Los peatones frente a lentes exhibiendo luz verde, excepto que otra cosa les sea
 indicada, cruzarán la vía pública por paso de peatones, marcado o no, con rapidez
 razonable.
-
 (b) Luz roja:
 (1) El conductor de todo vehículo frente a lentes exhibiendo luz roja deberá detener su
 marcha en el lugar marcado para ese fin en el pavimento o en el indicado por señal de
 “PARE AQUI CON LUZ ROJA” de existir tal señal, o antes de llegar al paso de
 peatones más cercano de la intersección si no hubiere tal marca o señal. Si no existiere
-
 tal marca ni tampoco hubiere un paso de peatones marcado, ni señal de “Pare Aquí”, lo
 hará al comienzo de la intersección y no reanudará la marcha hasta que se encienda la
 luz verde, excepto en los casos a que se refiere el Artículo 8.04 de esta Ley.
@@ -6176,6 +6179,7 @@ la seguridad, el conductor podrá continuar su marcha y cruzar la intersección 
 todas las precauciones posibles.
 (2) Los peatones frente a lentes exhibiendo luz amarilla se abstendrán de iniciar el cruce
 de la vía pública.
+
 (d) Flecha verde, con o sin luz roja:
 (1) El conductor de todo vehículo frente a lentes exhibiendo una flecha verde encendida,
 sencilla o combinada con otra indicación, podrá entrar a una intersección solamente en
@@ -6188,7 +6192,6 @@ intersección.
 estuviere marcado o no, excepto en los casos en que hubiere un semáforo para peatones
 u otro dispositivo indique otra cosa o cuando la única indicación verde sea una flecha
 que indique un viraje.
-
 (3) Los lentes exhibiendo una flecha amarilla encendida, sencilla combinada con otra
 indicación, le advierten al conductor que ha terminado el tránsito en la dirección
 indicada por la flecha verde y que inmediatamente después se encenderá la luz roja o
@@ -6196,10 +6199,8 @@ una flecha roja prohibiendo que entre a la intersección para continuar su march
 dirección mencionada. El conductor de todo vehículo frente a un lente exhibiendo
 flecha amarilla encendida deberá detenerse según lo requiere el inciso (c)(1) de esta
 Sección.
-
 (4) Los peatones frente a lentes exhibiendo una flecha amarilla encendida se abstendrán de
 iniciar el cruce de la vía pública.
-
 (5) El conductor de todo vehículo frente a lentes con flecha roja encendida no podrá
 continuar su marcha en la dirección indicada por la flecha y deberá detenerse en el lugar
 marcado para ese fin en el pavimento o antes de llegar al paso de peatones más cercano
@@ -6207,7 +6208,6 @@ de la intersección si no hubiere tal marca. Si no existiere tal marca, ni tampo
 un paso de peatones marcado, lo hará al comienzo de la intersección y no reanudará la
 marcha en la dirección apropiada hasta que se encienda el lente con flecha verde
 correspondiente o con luz verde.
-
 (6) Los peatones frente a lentes exhibiendo flecha roja encendida y a la vez frente a lentes
 exhibiendo luz o flechas verdes encendidas combinadamente, podrán cruzar la vía
 pública por el paso de peatones, estuviere marcado o no, excepto en los casos en que
@@ -6226,21 +6226,19 @@ detendrá en una línea de pare claramente marcada, o si no la hubiere, lo hará
 llegar al paso de peatones más cercano a la intersección. Si no hubiere paso de peatones,
 entonces lo hará en el punto más cercano de la vía pública que cruza donde el conductor
 pueda observar el tránsito que por ésta se aproxima antes de entrar a la intersección y,
+
 en tal caso, el derecho a continuar estará sujeto a las reglas aplicables cuando se hace
 una parada ante una señal de pare.
 (2) Lo aquí dispuesto no aplicará en los cruces ferroviarios o del Tren Urbano según lo
 disponga el Secretario.
-
 (g) Semáforo inteligente.
 Con el establecimiento del Tren Urbano comenzará un sistema de “Semáforos
-
 Inteligentes”, los cuales pueden ser operados mediante el uso de un artefacto electrónico por
 los conductores de los autobuses de la Autoridad Metropolitana de Autobuses (AMA) o por
 los oficiales del Cuerpo de Ordenamiento de Tránsito (COT), descongestionándose así el
 tránsito en las inmediaciones de las estaciones del Tren Urbano.
 (h) Las disposiciones de esta sección aplicarán también cuando se trate de semáforos que se
 hubieren instalado en lugares que no sean intersecciones, excepto aquellas disposiciones que
-
 por su propia naturaleza no sean aplicables. Toda parada requerida se hará en el lugar indicado
 por una señal o marca sobre el pavimento, pero en ausencia de dicha señal o marca, la parada
 se hará antes de llegar al semáforo.
@@ -6320,6 +6318,7 @@ hacerlo en la línea de pare que hubiere marcada sobre el pavimento, pero si no 
 de entrar al paso de peatones más cercano a la intersección. Si no hubiere ni una ni otra cosa,
 entonces se detendrá en el punto más cercano a la zona de rodaje que cruza desde donde el
 conductor pueda observar el tránsito que se aproxima por esta última. Luego de reducir o
+
 pararse, el conductor cederá el derecho de paso a todo vehículo que se hallare dentro de la
 intersección o que se aproxime por otra vía pública a una distancia tal que constituya un peligro
 inmediato durante el tiempo que dicho conductor estuviere cruzando o moviéndose dentro de
@@ -6333,7 +6332,6 @@ disposiciones de esta Ley, a menos que un agente del orden público le ordene ot
 (e) Se autoriza al Secretario y a las autoridades locales, con la aprobación del Secretario, a designar
 cruces peligrosos entre vías públicas y vías ferroviarias y a instalar señales de “Pare” en tales
 sitios. Cuando se instalen dichas señales, el conductor de todo vehículo deberá detenerse dentro
-
 de una distancia de cincuenta (50) pies, pero nunca a menos de quince (15) pies de la vía más
 cercana de dicho ferrocarril, y continuará la marcha sólo ejerciendo el debido cuidado.
 (f) Ninguna de las disposiciones de esta Ley en las que se requiera la existencia de dispositivos
@@ -6409,21 +6407,24 @@ controlada por semáforos, cruzará únicamente con la luz verde o indicaciones 
 favor según se dispone en los Artículos 8.02 y 8.03 de esta Ley.
 (c) Entre intersecciones consecutivas cualquiera de las cuales estuviere controlada por semáforos
 cruzará únicamente por los pasos de peatones marcados sobre el pavimento.
+
 (d) Cuando hubiere túneles u otras estructuras construidas para el paso de peatones, éstos deberán
 utilizar los mismos. A tales fines, se prohíbe el uso de dichos túneles o estructuras elevadas
 por personas montadas en bicicletas, autociclos o motonetas, motocicletas y vehículos
 similares.
+
 (e) Ningún peatón cruzará la zona de rodaje en una intersección diagonalmente, a menos que ello
 fuere autorizado mediante dispositivos oficiales para regular el tránsito. Cuando se autorice a
 cruzar diagonalmente, los peatones cruzarán únicamente de acuerdo con los dispositivos
 oficiales que regulen estos cruces.
+
 (f) Todo peatón transitará por las aceras únicamente, y cuando no las hubiere, mientras sea posible
 y práctico, caminará por el borde o paseo izquierdo de la vía pública, de frente al tránsito y no
 abandonará las mismas brusca y rápidamente cuando viniere un vehículo tan cerca que al
 conductor le sea imposible ceder el paso. En las comitivas fúnebres a pie, los peatones
-
 caminarán por el lado derecho de las vías públicas, ocupando no más de la mitad de la zona de
 rodaje.
+
 (g) Cualquier peatón que al transitar por las vías públicas lo hiciere en forma negligente y
 temeraria sin seguir las normas debidas de atención y cuidado, incurrirá en una falta
 administrativa y será sancionado con multa de cien (100) dólares. Si ocasionare un accidente
@@ -6468,10 +6469,10 @@ Artículo 9.05. — Disposiciones adicionales. (9 L.P.R.A § 5255)
 Ninguna persona se situará en la zona de rodaje de una vía pública con el fin de:
 (a) Solicitar pasaje gratis u ofrecerse a custodiar vehículos o vehículos de motor gratis o
 mediante paga.
-
 (b) Hacer colectas de cualquier índole.
 (c) Distribuir propaganda de cualquier clase.
 (d) Acostarse o sentarse en la zona de rodaje de la vía pública con cualquier fin.
+
 El Secretario establecerá la reglamentación necesaria para autorizar el uso de una vía pública
 para que una persona pueda vender u ofrecer para la venta productos, objetos o artículos de
 cualquier clase. Nunca se prohibirá la distribución mediante venta de periódicos en la vía pública
@@ -6546,6 +6547,7 @@ denegados cuando el orden público así lo requiera, o el tránsito principal qu
 sustancialmente afectado. Los permisos que se expresan en este inciso podrán denegarse si
 fueren solicitados con menos de cuarenta y ocho (48) horas de anticipación a la hora señalada
 para el acto.
+
 (d) Todo conductor de un vehículo que no cediere el paso a una comitiva fúnebre, procesión
 religiosa de peatones, a una manifestación cívica, política u obrera, o a un convoy militar que
 estuviere ejerciendo los derechos que se le conceden en este Artículo incurrirá en falta
@@ -6613,7 +6615,6 @@ un vehículo o vehículo de motor cumple con lo establecido en este Artículo. A
 dispondrá mediante reglamento todo lo concerniente a la solicitud, expedición, costo de
 tramitación y cobro, características, uso, así como un procedimiento eficiente y agilizado de
 renovación y cancelación de las certificaciones y permisos que aquí se autorizan, los cuales
-
 deberán ser renovados cada cinco (5) años desde la expedición de la certificación, con excepción
 de los pacientes de lupus eritematoso sistemático, lupus eritematoso cutáneo o discoide, melanoma
 maligno, vitíligo, psoriasis en todas sus modalidades, albinismo y esclerosis múltiple, a quienes
@@ -6644,6 +6645,7 @@ Artículo 10.06. — Paso sobre mangueras de incendio. (9 L.P.R.A § 5286)
 Todo conductor que al transitar por las vías públicas pase su vehículo sobre una manguera del
 Cuerpo de Bomberos cuando ésta estuviere siendo utilizada en ocasión de un incendio, alarma o
 simulacro de incendio, u otra emergencia, salvo cuando dicha manguera estuviere debidamente
+
 protegida o cuando un miembro del Cuerpo de Bomberos u oficial del orden público autorizare el
 paso, incurrirá en falta administrativa y será sancionado con multa de cincuenta (50) dólares.
 
@@ -6691,6 +6693,7 @@ luces rojas intermitentes de tal intensidad que sean visibles a quinientos (500)
 (c) Todo conductor de un vehículo que transite por una vía pública con zonas de rodaje separadas
 físicamente o de accesos controlados no tendrá que detenerse al encontrarse con o pasar un
 ómnibus o transporte escolar que estuviere en una zona de rodaje diferente, o cuando el
+
 ómnibus o transporte escolar estuviere detenido en una zona de carga y descarga que forme
 parte de o estuviere contigua a dicha vía pública y donde no se permita el cruce de peatones.
 
@@ -6758,7 +6761,6 @@ Público cuyos deberes estén relacionados en alguna forma con la emergencia exi
 
 Asimismo, se prohíbe la aglomeración de personas en las vías públicas en ocasión de un
 incendio o en escena del mismo, de un accidente de automóviles, desastre o catástrofe de cualquier
-
 naturaleza con el propósito de observar o curiosear el trabajo y maniobras de las personas que se
 encuentren en el desempeño de sus obligaciones oficiales en el sitio del incendio, accidente,
 desastre o catástrofe. Quedan exceptuados de esta disposición las personas que teniendo familia o
@@ -6787,6 +6789,7 @@ tendrán que utilizar gafas protectoras o en su lugar, utilizar un casco protect
 dispositivo o visera capaz de proteger los ojos. Además, tendrá que utilizar guantes protectores
 en ambas manos que cubran la palma de la mano, calzado que se extienda hasta cubrir los
 tobillos y pantalones largos que se extiendan hasta el área del tobillo. Disponiéndose que los
+
 conductores y pasajeros que hagan uso de una motocicleta alquilada para fines turísticos en las
 Islas Municipios de Vieques y Culebra sólo deberán utilizar el casco protector para la cabeza
 y las gafas protectoras o en su lugar, un casco protector que contenga un dispositivo o visera
@@ -6805,23 +6808,20 @@ transitar de forma escalonada por un mismo carril.
 o vehículo de motor por el mismo carril que ocupe el vehículo a ser rebasado.
 (h) Ninguna persona podrá conducir una motocicleta entre carriles de tránsito o entre líneas
 adyacentes o hileras de vehículos.
-
 (i) No podrán conducirse motocicletas una al lado de la otra por un mismo carril.
 (j) Los incisos (g) y (h) de esta Sección no son aplicables a los agentes del orden público que
-
 estuvieren en el desempeño de sus funciones oficiales.
 (k) Ninguna persona que viaje en una motocicleta podrá agarrarse o unir dicha motocicleta a otro
-
 vehículo en una zona de rodaje.
 (l) Ninguna persona podrá conducir una motocicleta con manubrios de más de quince pulgadas
-
 (15'') de altura sobre la parte del asiento ocupada por el conductor.
 (m)Todo conductor de motocicleta mantendrá los faroles delantero y trasero de la misma
-
 encendidos en todo momento, mientras la motocicleta esté en movimiento, irrespectivo de que
 sea de día o de noche.
 (n) Todo conductor de carruaje o jinete está obligado a utilizar equipo reflector tanto en su persona
-como en su carruaje.
+como en su carruaje. Todo motociclista y pasajero estarán obligados a utilizar un chaleco o
+cinta reflectiva cuando opere su motocicleta entre las seis de la tarde (6:00 pm) y las seis de la
+mañana (6:00 am).
 (o) Se prohíbe transitar en las vías públicas toda motocicleta o vehículo de motor que contengan
 sistemas de enfriamiento que utilicen cualquier elemento o sistema no instalado de fábrica para
 aumentar los caballos de fuerza del motor de dicha motocicleta o vehículo.
@@ -6832,36 +6832,32 @@ Artículo 10.16. — Uso de vehículos todos terrenos, autociclos o motonetas. (
 
 (a) El uso de los vehículos todo terreno, sólo estará permitido en predios de terreno o instalaciones
 públicas destinadas para su disfrute o en instalaciones privadas previa autorización de sus
-dueños, y serán éstos responsables de tomar las medidas de seguridad correspondientes para
-evitar accidentes. Los vehículos todo terreno, autociclos o motonetas no podrán transitar por
-las autopistas, carreteras estatales o demás vías públicas, estatales o municipales, que estén
-pavimentadas. Esta prohibición no será de aplicación a aquellos vehículos todo terreno
-propiedad de los departamentos, agencias, instrumentalidades, municipios o entidades del
-Gobierno de Puerto Rico o del Gobierno Federal, que se utilizan para funciones de orden
-público o para garantizar la conservación de recursos naturales en zonas protegidas. Los
-vehículos todo terreno no podrán transitar en áreas naturales protegidas, tales como Reservas
-Naturales, Bosques Estatales, Refugios de Vida Silvestre y cauces de ríos, ecosistemas de
-dunas o humedales, entre otras áreas, según designadas o protegidas mediante ley, reglamento,
-orden administrativa u ordenanza municipal. Se exceptúa de esta disposición los vehículos
-utilizados por funcionarios públicos para facilitar el cumplimiento de sus funciones
-relacionadas a la seguridad pública o a la conservación de las zonas protegidas.
+dueños, y serán estos responsables de tomar las medidas de seguridad correspondientes para
+evitar accidentes. Los vehículos todo terreno, Motoras Scrambler conforme a lo dispuesto por
 
+el fabricante, autociclos o motonetas no podrán transitar por las autopistas, carreteras estatales
+o demás vías públicas, estatales o municipales, que estén pavimentadas. Esta prohibición no
+será de aplicación a aquellos vehículos todo terreno propiedad de los departamentos, agencias,
+instrumentalidades, municipios o entidades del Gobierno de Puerto Rico o del Gobierno
+Federal, que se utilizan para funciones de orden público o para garantizar la conservación de
+recursos naturales en zonas protegidas. Los vehículos todo terreno no podrán transitar en áreas
+naturales protegidas, tales como Reservas Naturales, Bosques Estatales, Refugios de Vida
+Silvestre y cauces de ríos, ecosistemas de dunas o humedales, entre otras áreas, según
+designadas o protegidas mediante ley, reglamento, orden administrativa u ordenanza
+municipal. Se exceptúa de esta disposición los vehículos utilizados por funcionarios públicos
+para facilitar el cumplimiento de sus funciones relacionadas a la seguridad pública o a la
+conservación de las zonas protegidas.
 (b) Está prohibida la transportación de bebidas alcohólicas en los vehículos todo terreno.
 (c) Se prohíbe transportar pasajeros en un vehículo todo terreno, salvo cuando dicho vehículo esté
-
 diseñado para transportar la cantidad de pasajeros que estén siendo transportados.
 (d) Se prohíbe transportar como pasajero en un vehículo todo terreno a personas menores de
-
 dieciséis (16) años de edad.
 (e) La transportación de un vehículo todo terreno a través de las vías públicas, aceras o paseos o
-
 para trasladarlo de un predio de terreno autorizado para operar este tipo de vehículo a otro
 predio de terreno autorizado, se llevará a cabo utilizando un vehículo de motor con facilidades
 de carga o de arrastre debidamente autorizado a transitar por las vías públicas.
-
 (f) El conductor de un vehículo todo terreno utilizará en todo momento el equipo de seguridad
 que el Departamento de Transportación y Obras Públicas establezca mediante Reglamento.
-
 (g) La edad mínima para operar un vehículo todo terreno que cuente con una capacidad de motor
 de más de cien (100) centímetros cúbicos en los lugares autorizados para ello, será a los
 dieciséis (16) años, siempre y cuando el conductor tenga un certificado de licencia de conducir
@@ -6874,17 +6870,15 @@ circunstancias agravantes por negligencia, o cuando por imprudencia temeraria, e
 se vea involucrado en cualquier evento en el que se produzca un daño físico o material a otra
 persona o su propiedad.
 Si como resultado de la violación de este Artículo se causa a otra persona una lesión física que
-
 requiere hospitalización, tratamiento prolongado, genera un daño permanente o lesiones
 mutilantes, el conductor incurrirá en un delito grave con una pena fija de tres (3) años. Si como
 resultado de la violación a este Artículo se causa la muerte a alguna persona, se incurrirá en delito
 grave con pena de ocho (8) años.
-
 Toda persona que viole las disposiciones de los restantes incisos de este Artículo incurrirá en
 una falta administrativa y será sancionada con una multa de quinientos (500) dólares.
-
 Toda persona que en violación de ley, maneje un vehículo todo terreno, en cualquiera de las
 vías públicas de Puerto Rico o transitara por la misma mientras estuviese en estado de embriaguez
+
 o bajo los efectos de drogas o sustancias controladas, se le podrá aplicar los procedimientos,
 pruebas y penalidades descritas en el Capítulo VII de esta Ley.
 
@@ -6909,7 +6903,6 @@ cumplir con lo aquí dispuesto.
 el vehículo cualquier objeto que constituya un riesgo o estorbo para el tránsito.
 (c) Será ilegal que cualquier persona viaje en un vehículo de motor en una posición tal que
 entorpezca la visión o que limite los movimientos del conductor, o que dificulte o intervenga
-
 en cualquier forma con el dominio del mecanismo del vehículo. Asimismo, será ilegal conducir
 un vehículo de motor bajo las condiciones indicadas en este inciso.
 (d) Es ilegal que cualquier persona viaje en un vehículo o vehículo de motor con las piernas fuera
@@ -6959,7 +6952,6 @@ Rico o la Policía Municipal, no fuere removido por dicho dueño en un plazo de 
 (24) horas, podrá ser removido por la misma Policía de Puerto Rico o por el municipio. El
 vehículo será remolcado al sitio seleccionado por la Policía de Puerto Rico o por el municipio,
 en cuyo lugar permanecerá en depósito y a disposición de su dueño, según las disposiciones
-
 del Artículo 6.28 de esta Ley. De identificarse la persona titular del vehículo, según apareciere
 en los récords del Departamento, se le notificará a la última dirección postal conocida de su
 obligación de buscar su vehículo en el término improrrogable de sesenta (60) días y de
@@ -7030,6 +7022,7 @@ obstrucción al tránsito. Esta falta administrativa conllevará una multa de ci
 Los agentes de la Policía, Policía Municipal y el Cuerpo de Vigilantes quedan facultados, además
 de la expedición del boleto, a ordenarle al infractor el recogido de los desperdicios lanzados. De
 no cumplir con tal orden, se obviará la expedición del boleto y se procederá a la radicación de una
+
 denuncia como delito menos grave y convicta que fuera será sancionada con pena de multa no
 menor de doscientos cincuenta (250) dólares ni mayor de quinientos (500) dólares.
 
@@ -7059,7 +7052,6 @@ públicas estatales ni sus paseos, excepto cuando medie autorización específic
 cumplan con todos los reglamentos promulgados por el Secretario al efecto. En aquellos casos en
 que el municipio autorice la operación de estos establecimientos en las vías municipales, el
 municipio velará que el movimiento vehicular pueda discurrir por otras vías alternas que estén
-
 disponibles y seguras. Además, el municipio correspondiente notificará al Departamento, donde
 obtendrá la autorización del Secretario o de la persona en que éste delegue dicha función, y a la
 Policía sobre el uso de la vía estatal con no menos de diez (10) días de anticipación a la fecha en
@@ -7179,6 +7171,7 @@ motor. (9 L.P.R.A § 5305)
 
 Ninguna persona conducirá un vehículo de motor haciendo uso del teléfono móvil o
 inalámbrico, excepto en los casos en que un usuario atienda o genere una llamada utilizando un
+
 equipo o sistema de manos libres conocido como “hands free”. Esta disposición no será de
 aplicación:
 
@@ -7251,8 +7244,8 @@ Capítulo.
 (h) Identificar y mejorar las calles, caminos y carreteras de forma tal que puedan ser utilizadas por
 
 los ciclistas.
-
 (i) Planificar y desarrollar carriles exclusivos de bicicletas como vías paralelas o vías alternas a
+
 una carretera de acceso controlado.
 
 Artículo 11.03. — Uso de bicicletas en las vías públicas. (9 L.P.R.A § 5322)
@@ -7276,10 +7269,13 @@ o una dicho vehículo a otro en una vía pública.
 dispositivo capaz de emitir una señal audible a una distancia de cien (100) pies, excepto que
 ninguna bicicleta podrá ser equipada con una sirena, ni ninguna persona usará una bicicleta
 que hubiere sido equipada con dicha clase de dispositivos.
+
 (f) Usar innecesariamente el timbre u otro dispositivo que requiere el inciso (e) de este Artículo
 en la zona urbana.
+
 (g) Correr por las aceras o por estructuras elevadas destinadas exclusivamente para el paso de
 peatones.
+
 (h) No llevar, durante horas de la noche, una luz blanca en la parte delantera capaz de emitir una
 luz blanca visible desde una distancia no menor de quinientos (500) pies por el frente y una
 luz o reflector rojo en la parte posterior, el cual deberá ser visible desde cualquier punto
@@ -7287,10 +7283,13 @@ comprendido a una distancia de cien (100) pies a seiscientos (600) pies de la pa
 la bicicleta cuando ésta sea alumbrada directamente por las luces bajas de los faroles delanteros
 de un vehículo de motor. Podrá usarse un farol que emita una luz roja visible desde una
 distancia de quinientos (500) pies de la parte trasera de la bicicleta además del reflector rojo.
+
 (i) Conducir una bicicleta con frenos defectuosos incapaces de hacer detener las ruedas de frenaje
 sobre el pavimento seco, llano y limpio.
+
 (j) Conducir una bicicleta si no se está sentado en un asiento permanente y regular que se hubiere
 unido a la misma.
+
 (k) Conducir una bicicleta por vías públicas o centros recreativos sin estar provisto de un casco
 protector que cumpla con los requisitos establecidos mediante reglamento por el Secretario, a
 tono con las normas de la American Standards Association para cascos protectores, publicados
@@ -7322,6 +7321,7 @@ Artículo 11.04. — Carta de Derechos del Ciclista y Obligaciones del Conductor
 
 Las personas que practiquen el deporte del ciclismo tienen los siguientes derechos y
 obligaciones. Los conductores, por su parte, tienen que cumplir con las obligaciones que se
+
 detallan en esta sección. Esta parte se conocerá como la Carta de Derechos del Ciclista y
 Obligaciones del Conductor.
 (A) Derechos del Ciclista
@@ -7347,63 +7347,68 @@ una vía pública, siempre que realice las debidas señales de mano.
 
 (5) Cualquier grupo de dos (2) o más ciclistas tiene el derecho a utilizar el carril designado
 para vehículos lentos apareándose de dos (2) en dos (2). No obstante, este grupo de
-
 ciclistas tiene que conducir por lo menos a la velocidad mínima permitida a los
 vehículos de motor que transiten en esa vía pública, de manera que no obstaculice el
 libre flujo del tránsito. Será obligación de todo conductor de un vehículo de motor
 ejercer la debida precaución al pasarle.
+
 (6) Todo ciclista tiene el derecho a conducir la bicicleta por la acera derecha o por la
 porción de la vía pública destinada a peatones en cualquiera de las siguientes
 circunstancias:
-
 (a) Para detenerse, parar o estacionarse.
 (b) Para acelerar antes de entrar a una vía pública transitada.
 (c) Para evadir un vehículo de motor detenido en el lado derecho o que fuese a
-
 hacer un viraje a la derecha.
 (d) Para permitir que otro vehículo que transita más rápido le pase.
 (e) Cuando se lo permita un funcionario del orden público.
 (f) Para evitar un accidente.
+
 (7) Todo ciclista tiene el derecho a conducir la bicicleta por la acera izquierda o por la
 porción de la vía pública destinada a peatones en cualquiera de las siguientes
 circunstancias:
-(a) Para desacelerar o detenerse si se han detenido los vehículos y el tráfico u otra
 
+(a) Para desacelerar o detenerse si se han detenido los vehículos y el tráfico u otra
 circunstancia prohíbe o no permite el tránsito seguro por el lado derecho de la
 vía de rodaje.
+
 (b) Cuando se lo autorice un funcionario del orden público.
 (c) Para evitar un accidente.
 (B) Obligaciones del Ciclista
 (1) Todo ciclista cumplirá con todas las disposiciones aplicables de esta Ley.
+
 Especial énfasis en:
 i: no pasar luces rojas
 ii: no conducir bajos efectos de alcohol, drogas y/o sustancias controladas
+
 (2) Todo ciclista utilizará el carril exclusivo para bicicletas, siempre que haya uno
 disponible y el mismo se encuentre en condiciones transitables.
+
 (3) Todo ciclista conducirá la bicicleta a favor del tránsito en el carril derecho de la vía
 pública.
+
 (4) Todo ciclista hará las señales de mano, según éstas se definen en el Artículo 6.17 de
 esta Ley, cuando vaya a detenerse o cuando se proponga hacer cualquier tipo de viraje
 o cambio de dirección.
+
 (5) Todo ciclista se asegurará que su bicicleta está en condiciones óptimas para transitar
 en una vía pública.
+
 (6) Todo ciclista o conductor que así lo desee podrá aportar voluntariamente una cantidad
 de dinero al fondo especial creado en el Artículo 23.02-g para beneficio de las salas de
 Traumas autorizadas por el Secretario de Salud. Esta cantidad es adicional a los cargos
 obligatorios de esta Ley.
+
 (C) Obligaciones del Conductor
 Toda persona que conduzca un vehículo o vehículo de motor por la vía pública tiene
-que cumplir las siguientes obligaciones en relación a los ciclistas:
 
+que cumplir las siguientes obligaciones en relación a los ciclistas:
 (1) Todo conductor de un vehículo tiene la obligación de ceder el derecho de paso,
 reduciendo la velocidad o parando si fuere necesario, a todo ciclista que estuviere
 cruzando la zona de rodaje en un punto donde no haya semáforos instalados o éstos no
 estuvieren funcionando.
-
 (2) Todo conductor de un vehículo tiene que dejar un espacio de tres (3) pies entre el lado
 derecho de su vehículo y el ciclista cuando tenga que pasarle. No le pasará a un ciclista
 cuando se aproximen vehículos por el carril izquierdo en dirección contraria.
-
 (3) Todo conductor de un vehículo que le vaya a pasar a un ciclista por su derecha, tiene
 que verificar que le haya dado por lo menos diez (10) pies entre la parte posterior de su
 vehículo y el ciclista antes de retomar el carril. No le pasará a un ciclista si va a realizar
@@ -7412,17 +7417,14 @@ ciclista continuará transitando en línea recta, a menos que éste, presente se
 contrario. Cuando vaya a realizar un viraje a la izquierda, todo conductor de vehículo
 tiene que ceder el paso a un ciclista que esté en tránsito, al igual que lo haría con otros
 vehículos.
-
 (4) Todo conductor de vehículo o vehículo de motor tomará todas las precauciones para
 no arrollar o causar accidentes a los ciclistas, debiendo tomar precauciones especiales
 cuando las condiciones del tiempo no sean favorables. Además, deberá ser paciente con
 los ciclistas y permitirles el espacio necesario para transitar, al igual que lo haría con
 otros vehículos lentos.
-
 (5) Todo conductor de vehículo evitará tocar súbitamente su bocina al aproximarse a un
 ciclista. En las carreteras estrechas y en casos de emergencia y a una distancia prudente,
 deberá alertar de su proximidad con un breve toque de su bocina.
-
 (6) Todo conductor de vehículo tomará todas las precauciones necesarias antes de abrir las
 puertas de su vehículo para no causar accidentes a los ciclistas.
 
@@ -7541,7 +7543,6 @@ de Puerto Rico. En estos casos, el Secretario podrá expedir el marbete correspo
 del vehículo sin necesidad de este último someter un certificado de inspección. No obstante, el
 titular del vehículo o arrendador no podrá entregarle el marbete al arrendatario del vehículo
 hasta tanto este último le entregue el certificado de inspección aprobada. Será obligación de
-
 las compañías que se dedican al arrendamiento de vehículos someter al Secretario, cada treinta
 (30) días, una certificación que incluirá los originales de los certificados de inspección
 correspondientes a los vehículos cuyos marbetes fueron entregados a los arrendatarios dentro
@@ -7569,6 +7570,7 @@ de tales deficiencias. Tampoco podrán transitar los que no se hayan sometido a 
 las fechas señaladas por el Secretario y/o la Comisión, en cuanto a las unidades bajo su
 jurisdicción. A tal efecto, la determinación de que un vehículo no cumple con las condiciones de
 seguridad y de control de emisiones de contaminantes requerido por ley tendrá las mismas
+
 consecuencias legales que si no se hubiese expedido licencia al vehículo para transitar por las vías
 públicas.
 
@@ -7590,8 +7592,8 @@ Enmendado por la Ley 8-2022]
 
 Con relación a la designación de estaciones oficiales de inspección, se seguirán las normas
 siguientes:
-
 (a) El Secretario podrá conceder autorización a personas o entidades privadas para la operación
+
 de estaciones oficiales de inspección de vehículos, según en esta Ley se dispone, y para la
 expedición de cualquiera de los certificados oficiales dispuestos en esta Ley sobre dicha
 inspección y la condición mecánica adecuada de los vehículos inspeccionados, así como los
@@ -7604,7 +7606,6 @@ de renovación de los permisos de los vehículos de motor, los cuales, se expedi
 del Secretario de Hacienda. La autorización para operar una estación oficial de inspección será
 válida por un periodo de cuatro (4) años a partir de su otorgamiento, y podrá ser renovada por
 el mismo término, subsiguiente.
-
 (b) La solicitud para operar una estación de inspección se hará por escrito en un formulario oficial,
 y la misma no será concedida por el Secretario a menos que el solicitante demuestre tener el
 equipo adecuado y los técnicos autorizados certificados necesarios para realizar las referidas
@@ -7615,25 +7616,22 @@ Certificado de Técnico Autorizado Certificado, y la prestación de una póliza 
 de sesenta mil (60,000) dólares que responda de los daños y perjuicios que sufra cualquier
 vehículo de motor como resultado de la culpa o negligencia del solicitante, sus agentes o
 empleados, al someter dicho vehículo a inspección.
-
 (c) El Secretario supervisará e inspeccionará, cuantas veces sea necesario, las estaciones de
 inspección a los fines de asegurarse que las mismas están operando correctamente y
+
 cumpliendo con las disposiciones de esta Ley, así como las leyes federales sobre emisión de
 gases y los reglamentos correspondientes.
-
 (d) El Secretario podrá revocar, previa notificación y vista administrativa, la autorización
 concedida para operar una estación de inspección en cualquier momento en que, a su juicio, la
 referida estación deje de reunir las condiciones necesarias para realizar dichas inspecciones
 adecuadamente. En aquellos casos en que sea necesario para garantizar la seguridad pública,
 el Secretario podrá suspender provisionalmente una autorización, sujeto a que posteriormente
 se conceda la vista administrativa correspondiente.
-
 (e) Ningún permiso para la operación de una estación de inspección de vehículos de motor podrá
 ser cedido o traspasado sin la autorización previa del Secretario. Ningún permiso de referencia
 dará derecho a operar una estación de inspección, excepto en el sitio designado en el permiso.
 Los referidos permisos deberán ser exhibidos en forma ostensible en el lugar donde esté
 establecida la estación de inspección.
-
 (f) Cada estación de inspección deberá estar ubicada a una distancia radial igual o mayor a cinco
 (5) millas con relación a la ubicación de cualquier otra estación de inspección sin excepción.
 Lo dispuesto en este inciso no servirá de impedimento para la renovación de aquellos permisos
@@ -7668,6 +7666,7 @@ persona asignada por el Secretario para inspeccionar tales estaciones.
 (e) El Secretario fijará la cantidad que se habrá de pagar por cada inspección, la cual no será menor
 de doce (12) dólares, ni excederá los veinte (20) dólares. En el caso de que vehículos que el
 Departamento catalogue como vehículos pesados, que excedan un peso de diez mil y una
+
 (10,001) libras, el Secretario fijará la cantidad que se habrá de pagar por cada inspección, la
 cual no será menor de doce (12) dólares, ni excederá los cuarenta (40) dólares. Las sumas que
 por este concepto ingresen en las estaciones de inspección que sean establecidas en escuelas
@@ -7688,7 +7687,6 @@ recargar los sellos electrónicos del sistema de AutoExpreso, así como a recibi
 multas expedidas por el sistema, mediando un acuerdo debidamente establecido con el
 Departamento y el operador de AutoExpreso, ello de conformidad con la reglamentación que
 establezca el Secretario a esos fines. Nada de lo aquí dispuesto podrá interpretarse como un
-
 cargo adicional que deberá pagar el consumidor por los servicios prestados relacionado a
 AutoExpreso.
 
@@ -7743,30 +7741,34 @@ de multa no menor de quinientos (500) dólares ni mayor de cinco mil (5,000) dó
 
 (i) Cuando la persona convicta por el inciso anterior fuere un técnico o mecánico automotriz, el
 tribunal notificará tal convicción a la Junta Examinadora de Técnicos Automotrices, creada
-
 mediante la Ley Núm. 40 de 25 de mayo de 1972, según enmendada, la cual vendrá obligada
 a suspenderle la licencia expedida por un término de dos (2) años, contados a partir del recibo
 de la notificación.
+
 (j) Cualquier dueño, administrador o empleado de un centro oficial de inspección que cobre en
 exceso al precio que establece esta Ley en el Artículo 12.06 inciso (e) por las inspecciones
 periódicas de vehículos de motor incurrirá en delito menos grave y convicta que fuere será
 sancionada con pena de multa de quinientos (500) dólares.
+
 (k) Cualquier dueño de una estación oficial de inspección que se niegue a instalar y exhibir en un
 lugar visible al público el rótulo con las advertencias, según se dispone en el Artículo 12.08 de
 esta Ley, incurrirá en falta administrativa y será sancionado con multa de quinientos (500)
 dólares.
+
 (l) Toda persona que simule estar autorizada como proveedor de servicios en estaciones oficiales
 de inspección y certificare haber instalado, actualizado o reparado el equipo de inspección de
 vehículos de motor, o haber prestado cualquier otro servicio necesario para establecer u operar
 una estación oficial de inspección sin estar debidamente autorizado para ello por el Secretario,
 incurrirá en delito grave y convicta que fuere, será sancionada con pena de multa no menor de
 quinientos (500) dólares ni mayor de cinco mil (5,000) dólares.
+
 (m)Toda persona que intencionalmente, altere, interfiera u obstruya el equipo de inspección de
 vehículos de motor, o el vehículo de motor objeto de inspección, con el propósito de defraudar
 o impedir la medición o evaluación correcta del vehículo de motor en el proceso de inspección,
 incurrirá en delito menos grave y convicta que fuere, será sancionada con pena de multa no
 menor de cinco mil (5,000) dólares ni mayor de diez mil (10,000) dólares. Para fines de este
 Artículo se considerará como una alteración, interferencia u obstrucción, todo acto efectuado
+
 a cualquier equipo de inspección de vehículos de motor o a cualquier vehículo de motor objeto
 de inspección consistente en:
 
@@ -7794,7 +7796,6 @@ adecuado del vehículo en conformidad con las disposiciones de esta Ley.
 La conducta constitutiva de delito dispuesta en este Artículo comprenderá, además, la
 
 alteración, interferencia, u obstrucción del Sistema de computadoras, base de datos o
-
 telecomunicación de la Estación de Inspección de Vehículos de Motor, con la intención de
 defraudar, o impedir la medición o evaluación correcta del vehículo de motor en el proceso de
 inspección.
@@ -7838,23 +7839,19 @@ sobre la falda y sobre los hombros para uso en el asiento delantero.
 que se manufacture y ensamble localmente después del 1ro de enero de 1971, de componentes
 y piezas nuevas o de piezas y partes de otros vehículos, deberá estar equipado con cinturones
 de seguridad según se requiere en los anteriores incisos (b) y (c) de este Artículo.
-
 (e) Ninguna persona distribuirá, tendrá para la venta, ofrecerá para la venta, ni venderá ningún
 tipo de cinturones de seguridad para uso en vehículos de motor a menos que los mismos estén
 de acuerdo con las normas mínimas y especificaciones aprobadas por el Secretario. La
 violación a este inciso constituirá delito menos grave y conllevará pena de multa de doscientos
 cincuenta (250) dólares.
-
 (f) Todo dueño de vehículo de motor, el cual deba estar equipado con cinturones de seguridad de
 acuerdo con este Artículo, vendrá obligado a mantener dichos cinturones y su instalación en
 buenas condiciones, de manera que puedan ser utilizados por el conductor y los pasajeros.
-
 (g) Se autoriza al Secretario a exceptuar mediante reglamento al efecto ciertos tipos de vehículos
 de motor o posiciones para conductores o pasajeros dentro de dichos vehículos de los requisitos
 exigidos por los anteriores incisos (a), (b), (c) y (d) de este Artículo cuando, por la naturaleza
 de éstos o por su diseño o construcción en su origen, no pueda utilizarse o instalarse
 determinado tipo de cinturones de seguridad.
-
 (h) Ningún concesionario de vehículo público autorizado por la Comisión de Servicio Público
 podrá remover bajo ninguna circunstancia los cinturones de seguridad que vienen instalados
 en los mismos. La violación a este inciso conllevará una multa administrativa de quinientos
@@ -7864,8 +7861,8 @@ Artículo 13.02. — Uso de cinturones de seguridad. (9 L.P.R.A. § 5382)
 
 El uso de cinturones de seguridad y de asientos protectores de niños se llevará a cabo de
 conformidad con las normas siguientes:
-(a) Toda persona que conduzca o viaje como pasajero por las vías públicas en un vehículo de
 
+(a) Toda persona que conduzca o viaje como pasajero por las vías públicas en un vehículo de
 motor que deba estar equipado con cinturones de seguridad de acuerdo con el Artículo 13.01
 de esta Ley, cuyos cinturones estén disponibles y en condiciones para su uso, vendrá obligada
 a ajustarse y abrocharse correctamente dichos cinturones mientras el vehículo se está
@@ -7874,11 +7871,10 @@ vehículo usar el cinturón de seguridad disponible, por cuyo incumplimiento és
 responsable. Además, será deber de todo conductor que no viaje en el vehículo de motor que
 conduce, más pasajeros que el número de cinturones de seguridad funcionales que tiene dicho
 vehículo de motor.
-(b) Esta sección no aplicará en los siguientes casos:
 
+(b) Esta sección no aplicará en los siguientes casos:
 (1) A conductores o pasajeros que estén impedidos del uso de cinturones de seguridad por
 razones médicas o físicas y que posean una certificación médica que así lo certifique.
-
 (2) A conductores y pasajeros de vehículos de servicio público, mientras se hallen
 prestando servicio en rutas cortas autorizadas por la Comisión de Servicio Público,
 según autorizadas por ésta a petición de las partes interesadas. Al definir lo que es una
@@ -7889,7 +7885,6 @@ Servicio Público.
 (iii) Naturaleza o condiciones particulares de la ruta o área de operaciones, los
 pasajeros, vehículos y otras condiciones análogas.
 (iv) Tarifas autorizadas.
-
 (v) Si la forma de operar la ruta o en el área de operaciones requiere el constante
 detenerse para tomar o dejar pasajeros a través de toda la extensión de la ruta o
 en toda el área de operaciones.
@@ -7988,7 +7983,6 @@ este Artículo.
 (c) Los frenos de todo arrastre conocido como furgón deberán estar construidos en forma tal que
 puedan ser operados desde la cabina de dirección del camión propulsor y, de tal manera, que
 operen independientemente de los frenos del camión propulsor. Dichos frenos serán diseñados
-
 y conectados de tal manera que, en caso de que el arrastre se desprenda accidentalmente del
 vehículo propulsor, los mismos puedan funcionar automáticamente.
 (d) Los demás vehículos no considerados como vehículos de motor estarán provistos de un sistema
@@ -8005,9 +7999,10 @@ caso de las motocicletas, dentro de los siguientes límites de distancia:
 treinta (30) pies.
 (3) Vehículos en una sola unidad, de dos (2) ejes, con capacidad de peso bruto de fábrica
 de cinco (5) toneladas, y ómnibus, cuarenta (40) pies.
-(4) Toda otra combinación de vehículos, cincuenta (50) pies.
 
+(4) Toda otra combinación de vehículos, cincuenta (50) pies.
 (b) Cualquier inspección para determinar las condiciones de los frenos de los vehículos deberá
+
 hacerse en vías públicas secas, planas, sin pendientes y de superficie pavimentada, sin que haya
 sobre las mismas materias sueltas, tales como arena, gravilla y otras.
 
@@ -8035,7 +8030,6 @@ o reglamento se le requiriese que señale su posición.
 (d) Queda prohibido en las vías públicas alumbradas el uso de luces de alta intensidad, incluyendo
 el uso de barras de luces LED (Light Emitting Diode) o HID (High Intensity Discharge). Esta
 prohibición no será aplicable a aquellos vehículos de motor cuyo manufacturero incluya las
-
 mencionadas luces como un aditamento de fábrica. Toda persona que viole las disposiciones
 de este inciso incurrirá en una falta administrativa y será sancionada con una multa de
 doscientos cincuenta (250) dólares.
@@ -8053,6 +8047,7 @@ la parte posterior central del vehículo.
 (b) Queda prohibido el uso de luces de alta intensidad, incluyendo el uso de barras de luces LED
 (Light Emitting Diode) o HID (High Intensity Discharge). Esta prohibición no será aplicable a
 aquellos vehículos de motor cuyo manufacturero incluya las mencionadas luces como un
+
 aditamento de fábrica. Toda persona que viole las disposiciones de este inciso incurrirá en una
 falta administrativa y será sancionada con una multa de doscientos cincuenta (250) dólares.
 (c) Todo vehículo llevará, además, alumbrada la tablilla posterior por medio de una luz incolora,
@@ -8081,19 +8076,15 @@ total sea de ochenta pulgadas (80”) o más deberá llevar dos (2) luces adicio
 dos (2) luces en la parte posterior del vehículo. Los tractores deberán llevar solamente las luces
 adicionales delanteras.
 (b) Dichas luces adicionales deberán ser de color ámbar al frente y rojas en la parte trasera.
-
 (c) En los casos de ómnibus, ómnibus o transporte escolar, y vehículos pesados de motor o arrastre
 del tipo de caja cerrada, estas luces adicionales deberán estar colocadas en tal forma que
 indiquen lo más aproximadamente posible el ancho y alto del vehículo.
-
 (d) En los casos de vehículos pesados de motor y arrastre del tipo de plataforma, estas luces
 adicionales deberán estar colocadas en la estructura permanente del vehículo y en tal forma
 que indiquen el ancho de éste.
-
 (e) A los efectos de este Artículo, los furgones deberán ser considerados como carga, y estarán
 excluidos de la aplicación del mismo, pero siempre deberán estar provistos de los
 correspondientes reflectores de luz.
-
 (f) Queda prohibido el uso de luces de alta intensidad, incluyendo el uso de barras de luces LED
 (Light Emitting Diode) o HID (High Intensity Discharge). Esta prohibición no será aplicable a
 aquellos vehículos de motor cuyo manufacturero incluya las mencionadas luces como un
@@ -8128,7 +8119,6 @@ doce (12) pulgadas. Los parachoques frontales exhibirán líneas reflectoras col
 (d) En aquellos vehículos que carezcan de parachoques traseros, las líneas reflectoras deberán
 colocarse en la parte inferior trasera, de manera que puedan ser vistas a una distancia de
 quinientos (500) pies.
-
 (e) Los ómnibus o transportes escolares exhibirán las líneas reflectoras, según las normas y colores
 que establece el Consejo de Seguridad Nacional y los reglamentos promulgados por la
 Comisión para esos fines.
@@ -8145,16 +8135,18 @@ Ninguna persona podrá conducir un vehículo por una vía pública provista de c
 artefacto, lámpara, biombo o bombo o farol que emita o refleje una luz fija o intermitente, o de
 cualquier color visible desde cualquier ángulo. Con relación a tales artefactos, lámparas, biombos
 o bombos o faroles, a modo de excepción se observarán las normas siguientes:
+
 (a) El uso de una luz azul queda reservado, exclusivamente, para los vehículos del Negociado de
-
 la Policía, el Instituto de Ciencias Forenses, legisladores, alcaldes, jueces y fiscales.
-(b) El uso de la luz verde queda reservado exclusivamente para los vehículos de la Administración
 
+(b) El uso de la luz verde queda reservado exclusivamente para los vehículos de la Administración
 de Corrección, las Policías Municipales y el Cuerpo de Vigilantes del Departamento de
 Recursos Naturales y Ambientales.
+
 (c) El uso de una luz roja queda reservado, exclusivamente, para los restantes vehículos de
 emergencia enumerados en el Artículo 1.102 de esta Ley, y que no se mencionan expresamente
 en este Artículo.
+
 (d) El uso de la luz ámbar queda reservado para vehículos oficiales de la Comisión de Servicio
 Público, el Cuerpo de Ordenamiento del Tránsito, las grúas que se encuentran transportando
 un vehículo según autorizado por la Comisión, agencias, e instrumentalidades del Gobierno
@@ -8162,23 +8154,24 @@ para la prestación de servicios públicos, ómnibus o transportes escolares, in
 de su dimensión, y agencias privadas de seguridad. No obstante, que los vehículos utilizados
 por los inspectores de la Comisión podrán combinar el uso de la luz color ámbar con una luz
 color azul.
+
 (e) Ningún vehículo podrá ser equipado o conducido por una vía pública, con luces intermitentes
 que no sean las destinadas para las señales direccionales. Quedan exceptuados de las
 disposiciones de este inciso los vehículos siguientes:
-
 (1) Vehículos de la Policía o vehículos de emergencia.
 (2) Vehículos reservados para el uso exclusivo de las Policías Municipales, del Cuerpo de
-
 Vigilantes del Departamento de Recursos Naturales y Ambientales, vehículos oficiales
 reservados para el uso exclusivo de la Administración de Corrección y los vehículos
 autorizados por la Junta de Calidad Ambiental.
+
 (f) La Agencia Estatal para el Manejo de Emergencia y Administración de Desastres y las oficinas
 municipales de emergencias y desastres podrán utilizar la combinación de luces rojas y azules
 en sus vehículos oficiales.
+
 (g) Los vehículos del Gobierno Federal se regirán por sus correspondientes normas y reglamentos
 en lo relacionado con faroles, sirenas y demás equipos regulados por este Artículo.
-
 Toda persona que viole las disposiciones de este Artículo incurrirá en falta administrativa y
+
 será sancionada con multa de doscientos (200) dólares.
 
 Artículo 14.13. — Luces proyectoras. (9 L.P.R.A. § 5413)
@@ -8224,7 +8217,6 @@ Artículo 14.17. — Espejo de retrovisión. (9 L.P.R.A. § 5417)
 
 Todo vehículo de motor que transite por las vías públicas deberá estar provisto de, por lo
 menos, un espejo de retrovisión situado de forma tal que el conductor pueda tener una vista de la
-
 vía pública hasta, por lo menos, una distancia de doscientos (200) pies hacia la parte posterior de
 dicho vehículo.
 
@@ -8244,6 +8236,7 @@ vehículo a ser remolcado.
 consecuencia de cualquier accidente se hubiere derramado sobre el pavimento de la vía
 pública.
 (c) Un extintor de incendios en buenas condiciones de funcionamiento.
+
 (d) Rotulación de acuerdo a la reglamentación aprobada por la Comisión.
 (e) [Nota: La Ley 48-2016 eliminó este inciso]
 
@@ -8338,30 +8331,34 @@ ciento veintisiete (4.127) metros.
 cuarenta (40) pies o doce punto ciento noventa y dos (12.192) metros.
 
 (3) Más de tres (3) vehículos conectados entre sí.
-(4) Tres (3) vehículos conectados entre sí con los aditamentos de seguridad adecuados para
 
+(4) Tres (3) vehículos conectados entre sí con los aditamentos de seguridad adecuados para
 esta conexión cuyo largo combinado, incluyendo la carga, exceda de ochenta (80) pies
 o veinticuatro punto treinta y ocho (24.38) metros.
+
 (5) Ningún vehículo, o vehículo de motor o combinación de vehículos, cuando la carga
 sobre ellos se proyecte más de tres (3) pies o punto novecientos catorce (.914) metros
 hacia el frente del vehículo, o cuya carga se proyecte más de seis (6) pies o uno punto
 ochocientos veintiocho (1.828) metros hacia atrás desde el extremo posterior del
 vehículo.
+
 (6) Ningún vehículo, vehículo de motor, arrastre o semiarrastre que en su total longitud
 exceda un ancho total mayor de ocho (8) pies y seis (6) pulgadas o dos punto cincuenta
 y nueve (2.59) metros.
+
 (7) Ningún vehículo, vehículo de motor, arrastre o semiarrastre que lleve carga que se
 proyecte más de seis (6) pulgadas o quince punto veinticuatro (15.24) centímetros fuera
 de la línea por los guardalodos.
+
 (8) Ningún vehículo, vehículo de motor, arrastre o semiarrastre cuya carga se proyecte
 hacia la parte posterior sin que al extremo de la carga que así se proyecte se coloque
 una bandera roja no menor de doce (12) pulgadas o treinta (30) centímetros de largo
 por doce (12) pulgadas o treinta (30) centímetros de ancho y una luz roja, según
 requerida por esta Ley.
+
 (9) Ningún vehículo que conduzca carga de explosivos transitará por las vías públicas, sin
 estar provisto de una bandera roja cuyo ancho será de dieciocho (18) pulgadas o
 cuarenta y cinco punto siete (45.7) centímetros, por lo menos, y con un largo de treinta
-
 (30) pulgadas o setenta y seis punto dos (76.2) centímetros. Dicha bandera deberá estar
 marcada con la palabra “peligro” en letras de doce (12) pulgadas o treinta (30)
 centímetros de alto, por lo menos, y colocado al frente en un asta vertical y a una
@@ -8375,6 +8372,7 @@ durante las horas de la noche. No se llevará ningún pasajero o pasajeros en, o
 ningún vehículo con explosivos. La velocidad de tales vehículos no será mayor de
 treinta (30) millas por hora en la zona rural. Deberán también dichos vehículos cumplir
 con los requisitos adicionales ya establecidos por reglamentos y leyes sobre la materia.
+
 (10) Ningún vehículo, vehículo de motor, arrastre o semiarrastre dedicado a la carga o
 transportación de basura, escombros, tierra, barro, lodo, arena, cemento, asfalto, piedra
 en bruto, triturada o tosca, o cualquier otra materia análoga, sin estar equipado de una
@@ -8384,6 +8382,7 @@ consiste de polvillo, arena, cal, cemento, asfalto o basura o cualquier otra mat
 análoga, dicha carga será cubierta por un toldo, encerado o lienzo que cubra totalmente
 la carga de manera que ésta no se derrame o disemine por la atmósfera en detrimento
 o perjuicio de la salud y seguridad pública. Si el terreno de donde procede o donde se
+
 deposita la carga tuviere lodo o material que se adhiera a las llantas del vehículo, éstas
 deberán limpiarse en tal forma que el lodo o la tierra no se desprenda sobre la vía
 pública. Será responsabilidad de los dueños o personas que administran los sitios donde
@@ -8405,22 +8404,17 @@ por las vías públicas o cualesquiera otra restricción aplicable.
 (b) Las anteriores limitaciones referentes al largo del vehículo y carga, no regirán cuando hubieren
 de transportarse piezas estructurales que no puedan dividirse y siempre que dichas piezas o postes
 a transportarse no excediesen de los ochenta (80) pies o veinticuatro punto trescientos ochenta y
-
 cuatro (24.384) metros de largo, en cuyo caso deberá obtenerse un permiso especial, según más
 adelante se dispone.
 (c) Salvo la concesión de Permiso Especial, no podrá transitar por las vías públicas:
-
 (1) Ningún vehículo o combinación de vehículos con un peso bruto mayor del especificado
 por fábrica o mediante reglamento hasta un máximo de ciento diez mil (110,000) libras.
-
 (2) Ningún vehículo que lleve carga en exceso de la certificada por el fabricante y
 autorizada en su certificado de registro según inscrito en la licencia que emite DISCO
 o mediante reglamento promulgado a estos efectos por el Secretario.
-
 (3) Ningún vehículo o combinación de vehículos cuyo peso bruto por eje exceda los límites
 establecidos por el Secretario en el Reglamento de Dimensiones y Pesos de los
 vehículos que transitan por las vías públicas.
-
 (d) Todo vehículo que transporte carga, deberá estar provisto de barandas adecuadas de suficiente
 altura y rigidez en sus cuatro (4) lados, sogas o cualesquiera aditamentos de seguridad
 necesarios para transportarlo de manera segura en una vía pública. Cuando la naturaleza de la
@@ -8433,6 +8427,7 @@ El Secretario podrá conceder permisos especiales por tiempo limitado autorizand
 de vehículos, vehículos de motor, arrastres o semiarrastres con carga contra lo dispuesto en este
 Capítulo y los reglamentos que en él se autorizan. Todo permiso así concedido, deberá llevarse en
 el vehículo correspondiente y mostrarse para su inspección a cualquier oficial o agente del orden
+
 público y ninguna persona concesionaria de tal permiso o conductor del vehículo violará los
 términos o condiciones del mismo. La expedición de cada permiso cancelará un comprobante de
 Rentas Internas por la cantidad de cincuenta (50) dólares.
@@ -8456,7 +8451,6 @@ será sancionada con multa de quinientos (500) dólares por cada infracción.
 
 Salvo que el Secretario les hubiese expedido un permiso especial, una violación al Artículo
 15.02 o a cualquier reglamento sobre los límites al peso total, conllevará la multa del párrafo
-
 anterior o una multa de cincuenta y cinco (55) dólares más cinco (5) centavos por cada libra en
 exceso de los límites establecidos por cada eje y peso total, la que sea mayor.
 
@@ -8483,6 +8477,7 @@ Policía, por la Policía Municipal, por el Cuerpo de Ordenamiento del Tránsito
 inspectores de la Comisión o por empleados debidamente autorizados por el Secretario que así se
 identifiquen, e inspeccionado con el fin de determinar si dicha carga, dispositivos y aditamentos
 de seguridad violan las disposiciones de esta Ley y los reglamentos que en él se autorizan. Todo
+
 conductor de vehículo pesado de motor, arrastre o semiarrastre que no se detuviese después de
 haber sido así requerido por los funcionarios antes indicados, cometerá un delito menos grave y
 convicto que fuere, será sancionado con una pena de multa no menor de doscientos cincuenta (250)
@@ -8504,7 +8499,6 @@ de los organismos competentes antes mencionados y se determine que lleva carga e
 autorizado por Reglamento, atentando contra la seguridad pública; la multa que se imponga recaerá
 en aquella persona natural o jurídica responsable de colocar la carga (generador de carga) o sobre
 el conductor o dueño del vehículo si transportaba carga en exceso de su conduce o mandamiento.
-
 En el caso de los arrastres o semiarrastres, la responsabilidad del exceso de carga recaerá sobre el
 generador y/o recibidor de la carga.
 
@@ -8532,6 +8526,7 @@ motor, arrastre o semiarrastre y espacio provisto para la sobrecarga; cargos rel
 vigilancia; y cualesquiera otros costos y gastos que incurra el Departamento hasta la disposición
 final. Queda expresamente dispuesto que el Departamento, el Estado Libre Asociado de Puerto
 Rico, sus funcionarios, empleados o agentes no son responsables por las pérdidas, condiciones de
+
 almacenamiento, daños y perjuicios que pueda sufrir el vehículo pesado de motor, arrastre o
 semiarrastre y la sobrecarga mientras se encuentre en el lugar designado para ello por el
 Departamento.
@@ -8624,6 +8619,7 @@ Artículo 16.04. — Revocación o suspensión de permisos. (9 L.P.R.A. § 5484)
 
 Los Inspectores y funcionarios autorizados de la Comisión quedan autorizados para incautar
 de forma inmediata u ordenar la incautación del permiso y/o tablilla de cualquier vehículo cuando
+
 su permiso, certificado de conveniencia y necesidad pública o franquicia haya vencido o hubiera
 sido revocada o suspendida o cuando el vehículo esté en condiciones tales que constituya un
 peligro para la seguridad pública. Una vez incautado el permiso y/o la tablilla, la Comisión retendrá
@@ -8641,7 +8637,6 @@ u ordenará al Secretario la expedición de éstos.
 En cualquier caso en que se ordenare la revocación o suspensión del permiso de cualquiera de
 los vehículos de motor a que se refiere este Artículo, el dueño del mismo tendrá derecho a que se
 le reembolse por el Secretario del Departamento de Hacienda de Puerto Rico la cantidad
-
 proporcional correspondiente a los meses que faltaren para la terminación del año económico
 corriente del total satisfecho por dicho dueño.
 
@@ -8688,7 +8683,6 @@ tránsito, a tenor con esta Ley y sus reglamentos, con particular énfasis en lo
 
 Cualquier persona a quien se le deniegue o se le cancele dicho permiso podrá solicitar, dentro
 de los veinte (20) días siguientes a la fecha de la notificación de dicha denegación o cancelación,
-
 la reconsideración de la determinación del Secretario, quien deberá resolver la misma dentro de
 los veinte (20) días de haber sido solicitada. Sólo después de resuelta la reconsideración podrá
 hacerse uso del recurso de revisión en la forma en que se establece en el Artículo 2.41 de esta Ley.
@@ -8734,7 +8728,6 @@ quien los alquile, y autorizada por la Comisión, deberá llevar un expediente c
 de la tablilla del vehículo de motor alquilado, el número de la licencia de conducir de la persona
 que lo alquilara con su nombre y dirección y el lugar o jurisdicción en la que le haya sido expedida
 la referida licencia de conducir. Dicho expediente deberá estar siempre disponible para inspección
-
 por los miembros de la Policía, Policía Municipal o cualquier personal del Departamento
 designado por el Secretario.
 
@@ -8760,6 +8753,7 @@ arrendatario y cualquier eventualidad o suceso acaecido en relación al arrendat
 motocicleta. El dueño del negocio o de la compañía de alquiler de motocicletas deberá exigir por
 escrito a las personas a las cuales le va a rentar las motocicletas, que cumplan con el equipo y las
 medidas de seguridad establecidas en el Artículo 10.16 de esta Ley. Estos registros podrán ser
+
 inspeccionados por la Compañía de Turismo de Puerto Rico, el Departamento de Transportación
 y Obras Públicas, la Policía de Puerto Rico, la Policía Municipal de Culebra o Vieques (en sus
 respectivas jurisdicciones), el Senado de Puerto Rico y la Cámara de Representantes de Puerto
@@ -8781,7 +8775,6 @@ Cuando por virtud de las disposiciones de esta Ley, la “Ley de Servicio Públi
 Rico”, Ley Núm. 109 de 28 de junio de 1962, según enmendada, o los reglamentos aprobados en
 virtud de éstas, un tribunal suspendiere o revocare la licencia de una persona autorizada a conducir
 vehículos de motor, el juez se incautará de la licencia del conductor afectado y el secretario de la
-
 Sala sentenciadora la enviará al Secretario o la Comisión, en el caso de choferes, conductores de
 vehículos pesados u operadores de vehículos de motor autorizados por la Comisión a ofrecer un
 servicio público, junto con una copia certificada de la sentencia y/o resolución donde se expresen
@@ -8851,6 +8844,7 @@ concerniente a la velocidad a que habrán de transitar los vehículos, direcció
 a vías públicas, estacionamiento y tránsito de toda clase de vehículos, preferencia de paso al
 tránsito de determinadas vías públicas, señales o indicaciones a ser hechas por los conductores
 personalmente o por medio de instrumentos, limitaciones en el uso de puentes, medidas especiales
+
 de seguridad en determinadas áreas o en relación con determinados tipos de vehículos o personas,
 zonas urbanas y rurales para los efectos de esta Ley únicamente, uso de bocina y aparatos de
 alarmas en lugares específicos o por determinados vehículos y uso de los accesos a las vías
@@ -8873,7 +8867,6 @@ reglamento, aquellas disposiciones necesarias al uso y la disponibilidad de los 
 y carriles especiales, de acuerdo con las necesidades de la seguridad pública, el buen orden en el
 tránsito, el desarrollo del transporte colectivo, las características de dichos carriles exclusivos y
 carriles especiales, los lugares específicos en que estén ubicados, y las características de los
-
 autobuses y vehículos autorizados por el Secretario que podrán utilizar los referidos carriles. En
 caso de una situación de emergencia, según decretada por el Gobernador, el Secretario podrá
 adoptar el procedimiento que aplicará al uso y disponibilidad de los carriles exclusivos y carriles
@@ -8902,6 +8895,7 @@ y sus reglamentos, puedan:
 
 intersección como una de pare o ceda el paso.
 (5) Reglamentar el uso de bicicletas.
+
 (6) Reglamentar o prohibir los virajes.
 (7) Variar o establecer límites de velocidad.
 (8) Designar zonas de no pasar.
@@ -8926,11 +8920,11 @@ vehículos de juguete.
 (17) Adoptar y poner en vigor reglamentos temporeros o experimentales, según se
 
 considere necesario para cubrir emergencias o condiciones especiales.
-
 (18) Adoptar cualquier otra reglamentación de tránsito autorizada específicamente por esta
-Ley.
 
+Ley.
 (19) Instalar o autorizar la instalación por entidades privadas o públicas, previa autorización
+
 del Secretario, de badenes o dispositivos especiales para controlar la velocidad a que
 puedan transitar los vehículos de motor. El Secretario, a base de estudios de tránsito,
 incidencia de accidentes, población escolar y facilidades viales existentes, determinará
@@ -8939,15 +8933,12 @@ especiales y así lo certificará al municipio correspondiente. Se autoriza al S
 determinar mediante reglamento las especificaciones que deban reunir los badenes y
 dispositivos especiales, sitio de ubicación, distancia a que podrán ser instalados unos
 de otros y los requisitos mínimos que justifiquen su instalación.
-
 (20) Imponer multas administrativas por las violaciones a las ordenanzas municipales
 relativas al tránsito, conforme a las disposiciones de esta Ley.
-
 (b) Toda ordenanza municipal vigente al tiempo de la aprobación de esta Ley y que confligiere
 total o parcialmente con sus disposiciones y las de los reglamentos que fueran aprobados por
 el Secretario se considerará nula y sin efecto legal alguno en cuanto a las disposiciones en
 conflicto.
-
 (c) Las ordenanzas sobre estacionamiento o dirección del tránsito serán efectivas sólo cuando se
 coloquen y mientras se conserven los rótulos, señales o marcas adecuadas en los sitios
 reglamentados por las mismas. Las autoridades locales instalarán en las vías públicas bajo sus
@@ -9004,6 +8995,7 @@ responsable le hubiere notificado sobre la celebración de una vista.
 
 Toda persona que opere un ómnibus o transporte escolar que no esté bajo contrato con el
 Departamento de Educación, que infrinja cualesquiera de las disposiciones de dicha
+
 reglamentación, incurrirá en delito menos grave y convicta que fuere, será sancionada con pena de
 multa no mayor de quinientos (500) dólares.
 
@@ -9052,6 +9044,7 @@ juramento o a declarar; se negare a responder a cualquier pregunta en relación 
 vista administrativa, dejare de obedecer una citación con apercibimiento para
 comparecer ante el Secretario o ante su delegado, se negare a presentar cualquier libro
 o documento cuando así se le ordenare u ocultare o destruyere dichos libros o
+
 documentos, se ausentare fuera de la jurisdicción de Puerto Rico o se ocultare con el
 fin de evadir la notificación de una citación con apercibimiento.
 El Secretario fijará, con la aprobación del Gobernador, los tipos de dietas y millajes que se
@@ -9184,22 +9177,19 @@ de pago de AutoExpreso se venderán desactivados. Una vez adquiridos por el usua
 será obligación de éste activarlo y registrar el mismo conforme a lo antes dispuesto.
 (i) El Secretario tendrá la facultad para desactivar sellos que no se encuentren
 registrados. Al desactivar un sello, el Secretario le enviará una notificación
+
 adecuada al usuario sobre la acción tomada. Si el Secretario desactiva un sello,
 cualquier balance se congelará y podrá ser utilizado cuando el sello sea
 posteriormente registrado y reactivado. Transitar con un sello desactivado será
 equivalente a transitar sin sello.
-
 (2) Toda persona que viole las disposiciones de este Artículo, excluyendo lo dispuesto en el inciso
 1 (b), incurrirá en falta administrativa y será sancionada con multa de quince (15) dólares por
 cada infracción más el pago del peaje dejado de pagar correspondiente a cada infracción.
-
 (3) La Autoridad de Carreteras ni ninguna persona natural o jurídica en su representación o por
 autorización de esta podrá cobrar cargos adicionales de ninguna naturaleza a los aquí
 establecidos relacionados con la utilización de peajes y del sistema de Auto Expreso.
-
 (4) En aquellos casos en que los vehículos de motor con los cuales se cometieron las violaciones
 a las disposiciones de este Artículo estén sujetos a contratos de arrendamiento financiero, de
-
 renta diaria o de ventas al por menor a plazos, las multas a ser impuestas no constituirán un
 gravamen sobre el título de los vehículos con los que se haya cometido la infracción ni una
 prohibición para traspasar dicho título o para transferir o liberar la tablilla registrada con dicho
@@ -9208,21 +9198,17 @@ vehículo de motor del conductor certificado y/o usuario del sistema de Auto Exp
 del cual está registrado el sello o aditamento adherido al vehículo.
 (5) En casos de emergencia quedan autorizados a utilizar el carril de Auto Expreso debidamente
 identificado los siguientes vehículos:
-
 a) Los vehículos de extinción de incendios, rescate y salvamento, reacción a emergencias,
 vehículos oficiales del Tribunal General de Justicia debidamente identificados, siempre
 y cuando se encuentren transportando confinados y ambulancias de los Gobiernos
 Municipales, Estatal y Federal, cuando se encontraren respondiendo a un llamado de
 emergencia.
-
 b) Los convoyes militares de las Fuerzas Armadas, incluyendo las unidades de la Guardia
 Nacional, durante períodos de movilización o de emergencia estatal, así declarados por
 el Gobernador de Puerto Rico o el Presidente de los Estados Unidos.
 El Secretario establecerá, en coordinación con las agencias concernientes, una tarifa
-
 especial a pagar en estos casos que no debe ser mayor a los gastos operacionales que incurra
 la Autoridad por el uso del peaje.
-
 El Secretario reglamentará la aplicación de dicha tarifa especial. Además designará un
 carril de Auto Expreso para que sea utilizado exclusivamente por los vehículos que respondan
 a una emergencia o situación de rescate, o transportación de confinados. Todo aquel
@@ -9236,6 +9222,7 @@ pago de peajes o tarifas de AutoExpreso en todos los casos de emergencia debida 
 naturales, tales como terremotos, tsunamis, huracanes y otros fenómenos de la naturaleza que
 produzcan un estado de emergencia nacional y una declaración de zona de desastre, siempre y
 cuando los mismos estén debidamente rotulados, y mientras dure la emergencia y declaración
+
 de desastre, cuando se encontraren respondiendo a dicho llamado de emergencia, así declarado
 por el Gobernador de Puerto Rico o el Presidente de los Estados Unidos.
 El Secretario del Departamento de Transportación y Obras Públicas otorgará un sello que
@@ -9248,7 +9235,6 @@ velocidad máxima establecida en las plazas de peaje y en los carriles de Auto E
 el costo de dicho peaje, conforme la regulación federal pertinente.
 (8) El Departamento de Transportación y Obras Públicas, en coordinación con la Autoridad de
 Carreteras y Transportación y el concesionario de autopista en aquellos casos que aplique,
-
 deberá instalar y mantener un sistema que permita a los usuarios conocer si tiene balance bajo
 en cada estación de peaje. A tales efectos instalará por lo menos un aviso tipo semáforo y de
 cualquier otra índole que avise si se cuenta con balance bajo en el momento de pasar en las
@@ -9282,12 +9268,14 @@ por la Autoridad para estos fines.
 (f) Vehículos transportando animales, víveres u otra carga que no esté debidamente resguardada
 
 o protegida.
-(g) Equipo agrícola o industrial, u otro equipo similar que no haya sido diseñado para ser utilizado
 
+(g) Equipo agrícola o industrial, u otro equipo similar que no haya sido diseñado para ser utilizado
 en la transportación por carreteras, excepto cuando se trate de equipo utilizado en trabajos de
 construcción, conservación, reparación o servicios en las autopistas de peaje.
+
 (h) Ganado.
 (i) Vehículos con llantas de metal, llantas de goma sólida, neumáticos desinflados, neumáticos
+
 que tengan un desgaste menor de 2/32” en las ranuras principales de la banda de rodamiento,
 según dispuesto en el reglamento de la agencia y vehículos con pisadores de tractor, excepto
 si son transportados sobre un arrastre o semiarrastre de tipo plataforma o “flat bed”.”
@@ -9296,7 +9284,6 @@ de vehículos y carga que el Secretario determine y reglamente para transitar po
 de peaje.
 (k) Cualquier otro vehículo que a juicio del funcionario autorizado a cargo de la estación de cobro
 de peaje de las autopistas constituya un riesgo para la seguridad de las personas o la propiedad
-
 y que convierta la vía en una insegura. Ninguna persona podrá utilizar las autopistas de peaje
 como pista de aterrizaje o despegue de aviones o helicópteros.
 (l) Vehículos arrastrados, remolcados o de alguna otra manera trasladados por las autopistas de
@@ -9327,24 +9314,25 @@ CAPITULO XXIII. — COBRO DE DERECHOS.
 
 Artículo 23.01. — Procedimiento para el pago de derechos. (9 L.P.R.A. § 5681) [Nota:
 
-Enmendado por la Ley 205-2018 ;la Ley 23-2020 y la Ley 102-2022]
+Enmendado por Ley 205-2018 ; Ley 23-2020; Ley 102-2022 y Ley 54-2025]
 
-Todo dueño de un vehículo de motor sujeto al pago de derechos anuales de permiso pagará en
-cualquier colecturía de rentas internas de cualquier municipio, en el lugar que designe el Secretario
-del Departamento de Hacienda, en las estaciones oficiales de inspección, bancos, o en el lugar que
-designe el Secretario, los derechos que correspondan al vehículo para cada año, según se indican
-estos en la notificación que al efecto deberá enviarle el Secretario. Los derechos por este concepto
-se pagarán anticipadamente por todo el año, excepto que cuando al momento de pagar los derechos
-resten menos de seis (6) meses para la próxima renovación, solo se requerirá el pago equivalente
-a los meses que resten por transcurrir en la fecha en que se devengan, contándose las fracciones
-de meses como un mes completo. Esta disposición aplicará a todos los vehículos de motor,
-independientemente de la cantidad que paguen por derecho de licencia por año. Al recibo de los
-derechos correspondientes, el colector expedirá el permiso para vehículo de motor que consistirá
-del formulario de notificación emitido por el Secretario, con las debidas anotaciones y firma del
-
-colector, indicativas de que se ha efectuado el pago de los derechos. Junto con el permiso, el
-colector entregará el correspondiente marbete o placas de número, según sea el caso. Sólo se
-exhibirá un (1) marbete del vehículo de motor durante el año de vigencia del pago de derechos.
+Todo dueño de un vehículo de motor sujeto al pago de derechos anuales de permiso pagará
+en cualquier colecturía de rentas internas de cualquier municipio, en el lugar que designe el
+Secretario del Departamento de Hacienda, en las estaciones oficiales de inspección, bancos, o en
+el lugar que designe el Secretario, los derechos que correspondan al vehículo para cada año, según
+se indican estos en la notificación electrónica que emitirá el Secretario. Dicha notificación deberá
+realizarse, como mínimo, por dos de las siguientes vías: aplicación de CESCO Digital, correo
+electrónico o mensaje de texto. La notificación se hará treinta y un (31) días y siete (7) días antes
+de la fecha de expiración del marbete. Se utilizará la información de contacto disponible en los
+registros oficiales de DTOP. Los derechos por este concepto se pagarán anticipadamente por todo
+el año, excepto que cuando al momento de pagar los derechos resten menos de seis (6) meses para
+la próxima renovación, solo se requerirá el pago equivalente a los meses que resten por transcurrir
+en la fecha en que se devengan, contándose las fracciones de meses como un mes completo. Esta
+disposición aplicará a todos los vehículos de motor, independientemente de la cantidad que paguen
+por derecho de licencia por año. Al recibo de los derechos correspondientes, el colector expedirá
+el permiso para vehículo de motor que consistirá del formulario de notificación emitido por el
+Secretario, con las debidas anotaciones y firma del colector, indicativas de que se ha efectuado el
+pago de los derechos. Junto con el permiso, el colector entregará las placas de número, de aplicar.
 
 Se autoriza al Secretario a que, previa consulta con el Secretario de Hacienda, adopte un
 Reglamento a los fines de conceder un descuento de hasta diez por ciento (10%) a aquellos
@@ -9368,40 +9356,33 @@ renovación de la licencia vehicular.
 persona que solicitará el Incentivo de Responsabilidad Vial. La certificación será
 expedida por el Departamento de Transportación y Obras Públicas y presentada dentro
 de los treinta (30) días de haber sido despachada, certificando que el vehículo sobre el
+
 que es expedida no tiene infracciones de tránsito en el periodo de doce (12) meses
 previos a la renovación de la licencia vehicular.
-
 (c) El descuento de Incentivo de Responsabilidad Vial estará disponible para uso en un
 solo vehículo registrado a nombre de la persona a quien se le reconocerá el descuento
 durante el periodo de vigencia del marbete.
-
 (d) El descuento de Incentivo de Responsabilidad Vial aplicará únicamente al cargo base
 por concepto de renovación de licencia vehicular, contenido en el Artículo 23.02, inciso
 (a), subinciso (1) de la presente legislación.
-
 El Secretario, previa consulta con el Secretario de Hacienda, adoptará un reglamento o
 realizará las enmiendas pertinentes a cualquier reglamento vigente y relacionado, a los fines de
 establecer el procedimiento para ejecutar el Incentivo de Responsabilidad Vial que autoriza la
 concesión del descuento de treinta por ciento (30%) en el pago total de cargo base de derechos
 anuales por concepto de renovación de licencia vehicular.
-
 El dueño de la estación de inspección depositará en una cuenta especial para que el
 Departamento de Hacienda haga transferencias diarias de los marbetes expedidos. El
 Departamento de Hacienda aprobará un reglamento para estos fines, en el cual requerirá una fianza
 y seguros para garantizar que se reciban los recaudos de los marbetes vendidos. El cargo por
 servicio que cobre la estación de inspección, el banco o cualquier otro lugar que designe el
 Secretario de Hacienda no será mayor de cinco dólares ($5).
-
 En los casos referentes a derechos de exámenes, incluyendo licencias de aprendizaje,
 expedición de duplicado de licencias, renovación de licencias de conducir, traspaso de vehículos
-
 y todo otro cobro de derechos, se utilizarán comprobantes de pago, sellos de rentas internas o
 cualquier otro mecanismo de pago que establezca el Secretario de Hacienda.
-
 A menos que se disponga en contrario en esta Ley, el importe de los derechos recaudados de
 acuerdo con los Artículos 23.01 y 23.02 de esta Ley ingresarán en su totalidad en un Depósito
 Especial a nombre y para beneficio de la Autoridad de Carreteras y Transportación.
-
 Se autoriza a la Autoridad a comprometer o pignorar el producto de la recaudación recibida
 para el pago del principal y los intereses de bonos a otras obligaciones o para cualquier otro
 propósito lícito de la Autoridad. Tal compromiso o pignoración quedará sujeto a la disposición de
@@ -9413,7 +9394,6 @@ tales fines. De lo contrario, el producto de tal recaudación, en la cantidad qu
 usará solamente para el pago del principal y los intereses de bonos y otras obligaciones de la
 Autoridad y para cumplir con cualesquiera estipulaciones convenidas por esta con los tenedores
 de dichos bonos u otras obligaciones.
-
 El Estado Libre Asociado de Puerto Rico por la presente acuerda y se compromete con
 cualquier persona o con cualquier agencia de los Estados Unidos de América o de cualquier estado
 o del Estado Libre Asociado de Puerto Rico, que suscriben o adquieran bonos de la Autoridad para
@@ -9438,7 +9418,7 @@ sobre el cobro de derechos.
 
 Artículo 23.02. — Derechos a pagar. (9 L.P.R.A. § 5682) [Nota: La Ley 24-2017, Sec. 27 derogó el anterior
 
-Cap. XXIII y lo sustituyó por uno nuevo. Enmendado por la Ley 23-2020, la Ley 53-2021 y la Ley 102-2022]
+Cap. XXIII y lo sustituyó por uno nuevo. Enmendado por Ley 23-2020, Ley 53-2021 y Ley 102-2022]
 
 Con relación a los derechos a pagar bajo esta Ley, se seguirán las normas siguientes:
 (a) Por los vehículos que se indican a continuación, se pagarán los siguientes derechos:
@@ -9475,10 +9455,13 @@ año, setenta y dos (72) dólares.
 por año, doscientos cuarenta (240) dólares.
 (v) Más de cuatro (4) toneladas, pero no excediendo de cinco (5) toneladas,
 por año, trescientos cuarenta y cinco (345) dólares.
+
 (vi) Más de cinco (5) toneladas, pero no excediendo de ocho (8) toneladas,
 por año, cuatrocientos cincuenta y cinco (455) dólares.
+
 (vii) Más de ocho (8) toneladas, pero no excediendo de diez (10) toneladas,
 por año, quinientos sesenta y cinco (565) dólares.
+
 (viii) Más de diez (10) toneladas, por año, setecientos ochenta y cinco (785)
 dólares.
 
@@ -9498,17 +9481,21 @@ año, un (1) dólar.
 furgones de uso comercial procedentes de los Estados Unidos o de
 cualquier país extranjero se computarán a base de ciento diez (110)
 dólares multiplicados por el promedio diario de arrastres y semiarrastres
-
 que la compañía mantuvo transitando en las carreteras de la jurisdicción
 de Puerto Rico durante el año calendario inmediatamente anterior.
+
 (9) Por permiso de motocicletas, por año, treinta y cinco (35) dólares.
 (10) Por permiso de motocicletas equipadas para transportar mercancía de cualquier clase,
+
 por año, cuarenta (40) dólares.
 (11) Por permiso de vehículos comerciales dedicados al servicio privado, por año,
+
 cincuenta y seis (56) dólares.
 (12) Por permiso de vehículos comerciales dedicados al servicio público, por año, setenta
+
 y siete (77) dólares.
 (13) Por permiso de vehículos pesados de motor dedicados al servicio privado y de una
+
 capacidad de carga de más de una tonelada, pero no excediendo de dos (2) toneladas,
 por año, ochenta y tres (83) dólares.
 (14) Por permiso de vehículos pesados de motor dedicados al servicio privado con una
@@ -9520,16 +9507,21 @@ público con una capacidad de carga de más de una tonelada, pero no excediendo 
 (16) Por permiso de vehículos pesados de motor o comerciales dedicados al servicio
 público con una capacidad de carga de más de dos (2) toneladas, pero no excediendo
 seis (6) toneladas, por año, ciento treinta y siete (137) dólares.
+
 (17) Por cada tonelada o fracción de tonelada de capacidad de carga en exceso de seis (6)
 toneladas, en vehículos pesados de motor dedicados tanto al servicio público como al
 servicio privado, por año, cuarenta (40) dólares.
+
 (18) Por permiso de vehículos pesados de motor que es el instrumento de trabajo de su
 dueño, según se determina en el Artículo 16.02 de esta Ley, ciento diez (110) dólares
 por año.
+
 (19) Por inscripción de traspaso de propiedad de un vehículo de motor, quince (15) dólares.
 (20) Por derecho a tomar examen de chófer, conductor, chófer de vehículos pesados de
+
 motor o conductor de motocicletas, quince (15) dólares.
 (21) Por derecho a tomar examen de chófer, conductor, chófer de vehículos pesados de
+
 motor o conductor de motocicleta, a la persona que no haya aprobado su primer
 examen, seis (6) dólares.
 (22) Por duplicado de cualquier clase de inscripción, licencia, o título, seis (6) dólares.
@@ -9543,7 +9535,6 @@ dólares.
 días de su vencimiento, treinta y cinco (35) dólares.
 (27) Por renovación de licencia para manejar vehículos de motor dentro del término de
 treinta (30) días, a contar de la fecha de vencimiento de la vigencia de la misma,
-
 incluyendo la solicitud en el portal cibernético de una cita para la renovación de manera
 presencial en un CESCO dentro de dicho término, once (11) dólares.
 (28) Por licencia para gestores, por año, cincuenta y cinco (55) dólares.
@@ -9597,11 +9588,10 @@ modificados, según lo dispuesto en el Artículo 2.30 de esta Ley, por año, dos
 dólares.
 (43) Por la expedición o el reemplazo de tablilla perdida o hurtada o destruida, once (11)
 dólares.
-
 (44) Por registro de vehículos todo terreno, por año, doscientos setenta y cinco (275)
 dólares.
-
 (45) Por renovar las licencias en línea a través del portal cibernético (pr.gov):
+
 (A) Por la renovación de la licencia de conducir categoría 3, once (11) dólares
 adicionales a los derechos a pagar cuando se renueva personalmente en un
 CESCO.
@@ -9622,23 +9612,20 @@ impuestos sobre vehículos, de acuerdo con la Sección 3030.07 de la Ley 1-2011,
 enmendada, “Código de Rentas Internas de Puerto Rico de 2011”, no pagarán derechos de
 licencia. Si el(la) dueño(a) de un automóvil sobre el cual no se hubieran pagado derechos bajo
 las disposiciones de este inciso vende, traspasa o en otra forma enajena el automóvil, se
+
 impondrá por derechos de licencia sobre dicho vehículo el monto de los derechos del año que
 le corresponda de acuerdo con las disposiciones de este Artículo.
-
 (c) Cualquier persona que tenga que mover un vehículo de motor de su localización y cuyo
 permiso se encuentre vencido, lo podrá hacer adquiriendo un permiso provisional mediante el
 pago de diecisiete (17) dólares. Dicho permiso provisional será válido por tres (3) días y solo
 podrá utilizarse con el fin de mover el vehículo de motor de su localización hasta el centro de
 inspección o taller de mecánica.
-
 (d) El Secretario dictará las reglas y reglamentos que fueren necesarios para poner en vigor las
 disposiciones de los Artículos 23.01 y 23.02 de esta ley, las cuales una vez promulgadas,
 tendrán fuerza de ley.
-
 (e) Se crea el cargo adicional especial de dos (2) dólares para beneficio del Centro de Trauma del
 Centro Médico y aquellas otras salas autorizadas por el Secretario del Departamento de Salud.
 Estos dos (2) dólares serán aplicables a los derechos a pagar en este Artículo 23.02.
-
 (f) Se crea el Depósito Especial para beneficio del Centro de Trauma del Centro Médico y aquellas
 otras salas autorizadas por el Secretario del Departamento de Salud en donde se ingresará la
 cantidad de (2) dos dólares por cada derecho a pagar de este Artículo 23.02. Dicho cargo
@@ -9650,7 +9637,6 @@ Artículo 23.03. — Conversión de faltas administrativas a delitos menos grave
 Cuando el conductor de un vehículo de motor o de arrastre incurriere en una infracción que
 constituye una falta administrativa y como consecuencia de ella causare o contribuyere a causar
 un accidente que resultare en la lesión de una persona o daños a la propiedad ajena, dicha falta
-
 administrativa se convertirá en delito menos grave, punible con pena de multa no menor de
 quinientos (500) dólares ni mayor de cinco mil (5,000) dólares, pena de reclusión por un término
 no mayor de seis (6) meses, o ambas penas, a discreción del tribunal. Además, el tribunal podrá
@@ -9702,7 +9688,6 @@ el procedimiento a seguir, según se establece en este Artículo. Esta informaci
 los idiomas español e inglés.
 (b) Copia del boleto será entregada al conductor del vehículo. En caso de un vehículo estacionado,
 el agente del orden público, de conformidad a lo dispuesto en el inciso (d) de este Artículo,
-
 fijará el boleto en un sitio conspicuo de dicho vehículo. La copia así entregada o fijada
 contendrá instrucciones para solicitar recurso de revisión judicial, según se provee en el inciso
 (l) de este Artículo. Si el conductor es menor de edad y no estuviere acompañado de las
@@ -9749,7 +9734,6 @@ de tránsito y las multas administrativas impuestas por la Comisión que le sean
 inscripción, el cual estará disponible para información fiscal de los municipios y para
 inspección pública. También establecerá un registro de las multas administrativas emitidas
 contra aquellos pasajeros que violen las disposiciones del Capítulo XIII de esta Ley o su
-
 reglamento. Será deber del Secretario informar por escrito, a cualquier solicitante interesado,
 sobre la existencia de cualquier tipo de gravamen o anotación. Se hará constar en ese registro
 que las multas o gravámenes anotados a la tablilla serán únicamente responsabilidad del dueño
@@ -9768,6 +9752,7 @@ remita el boleto al Departamento para que se establezca el gravamen.
 (g) Las infracciones de movimiento consideradas como faltas administrativas se adjudicarán a los
 récords de identidad de las personas autorizadas a conducir vehículos de motor que de hecho
 hayan cometido la alegada infracción. Será deber del oficial de orden público que expida el
+
 boleto de faltas administrativas de tránsito en tales casos, requerir la licencia de conducir de la
 persona que alegadamente cometió la infracción; requerirle al infractor la licencia de conducir
 junto con copia del boleto firmado y finalmente llevar el boleto al Cuartel de la Policía de la
@@ -9815,6 +9800,7 @@ año tras año o el Departamento haya enviado notificación de cobro.
 
 Para que se eliminen esas multas del récord de su vehículo, no será necesario presentar
 evidencia de pago al momento de renovar el permiso de un vehículo de motor, salvo que el
+
 Departamento demuestre que nunca fueron pagadas porque no se renovó el permiso del
 vehículo donde aparece la multa, excepto que el dueño registral presente prueba de haber
 renovado dicho permiso.
@@ -9863,6 +9849,7 @@ Tribunal Supremo.
 Cuando el peticionario sea dueño del vehículo, de la tablilla, conductor certificado o
 pasajero y la resolución del Tribunal le sea favorable, tan pronto el Secretario reciba la
 correspondiente notificación del Tribunal, procederá a cancelar el gravamen o la anotación
+
 creada por la multa administrativa cuya nulidad ha decretado el Tribunal y procederá, además,
 a dar aviso por escrito de ello al interesado. Además, el Secretario tomará medidas para, y se
 asegurará de que, la multa o gravamen no aparezca en el documento que anualmente se envía
@@ -9888,18 +9875,15 @@ el uso de una tarjeta de crédito o débito, cheque o giro postal o enviando por
 cheque o giro postal a nombre del Secretario de Hacienda.
 
 (2) En cualquier colecturía de rentas internas.
-
 (3) En cualquier estación de pago estatal, municipal o privada establecida mediante
+
 acuerdo con los municipios, consorcios municipales u otra entidad realizando el pago
 en la forma que determine el Secretario de Hacienda.
-
 (4) Mediante el servicio cibernético instituido por el Departamento de Transportación y
 Obras Públicas (DTOP) según dispuesto en el inciso (r) de este Artículo.
-
 (5) Mediante cualquier otro mecanismo electrónico que el Secretario y el Secretario de
 Hacienda establezcan.
 Al efectuarse el pago en una colecturía o estación de pago deberá mostrarse el boleto
-
 expedido o la notificación del establecimiento del gravamen por el Secretario. Al efectuarse el
 cobro por el recaudador del Departamento o por el Colector de Rentas Internas o cobrador
 delegado en una estación de pago municipal deberán indicarse en él comprobante de pago
@@ -9908,7 +9892,6 @@ violación a esta Ley o a una ordenanza municipal. Lo recaudado por concepto de 
 penalidades por violaciones a ordenanzas municipales deberá remesarse mensualmente al
 municipio correspondiente con indicación precisa de la procedencia de cada entidad,
 especificando el boleto cuya multa pagó el infractor.
-
 Si el pago de la multa se efectuare en una Colecturía de Rentas Internas, el Colector
 entregará a la persona interesada o a su agente el original del comprobante de pago, en el cual
 se hará constar el número de la notificación o el número de la licencia de conductor, de tablilla
@@ -9939,7 +9922,6 @@ Secretario, se autoriza igualmente a éste a establecer mediante reglamento un p
 especial a seguirse para la notificación de las faltas administrativas incurridas con anterioridad
 a la fecha en que el vehículo pasó por transferencia a dicho concesionario, y para
 responsabilizar a los concesionarios de ventas de vehículos de motor por las faltas
-
 administrativas incurridas por los usuarios de vehículos no registrados en el Departamento, así
 como aquellas incurridas si estuvieren usando un vehículo con tablilla de exhibición o con
 tablilla de concesionario.
@@ -9963,6 +9945,7 @@ institución bancaria o financiera, sujeto a las limitaciones establecidas en es
 de multas administrativas por conceptos de infracciones de tránsito y por faltas administrativas
 contempladas en los incisos previos de este Artículo, a través del servicio cibernético instituido
 por el Departamento de Transportación y Obras Públicas para esta finalidad o en el portal
+
 cibernético para renovar la licencia en línea (pr.gov). El referido servicio cibernético contendrá
 acopio de toda infracción de tránsito o falta administrativa, de forma tal que los conductores
 puedan identificar sus deudas por tales infracciones y constatar la corrección y veracidad de
@@ -9987,11 +9970,9 @@ de las multas. El Secretario podrá ordenar la suspensión de la licencia de con
 persona que no salde la cantidad acumulada o no se acoja al plan de pago aplazado. Se autoriza
 al Secretario a enviar estas notificaciones por correo electrónico a aquellas personas que así lo
 soliciten.
-
 (t) Será deber del Secretario notificar anualmente mediante correo ordinario a todo infractor que
 haya acumulado entre un (1) y novecientos noventa y nueve (999) dólares durante un año
 natural, exhortándole a cumplir con el deber ciudadano del pago de multas.
-
 (u) Las disposiciones de este Artículo relacionadas a los procedimientos para la imposición de
 multas y revisión y/o reconsideración no son de aplicación a los boletos expedidos por los
 Inspectores de la Comisión ni a las multas administrativas impuestas mediante resolución por
@@ -10000,7 +9981,6 @@ dicha agencia, los cuales se regirán por la “Ley de Servicio Público de Puer
 Ninguna persona podrá renovar su licencia de conducir ni el permiso de su vehículo de motor
 si mantiene alguna deuda ante la Comisión. El Secretario deberá asegurarse de establecer los
 mecanismos adecuados para cumplir con esta directriz.
-
 (v) El Secretario establecerá mediante reglamento las normas relacionadas tanto con el
 funcionamiento y operación del Cuerpo de Ordenamiento del Tránsito, que será una entidad
 adscrita al Departamento, como con el reclutamiento del personal necesario que será conforme
@@ -10010,9 +9990,9 @@ la efectividad operacional y productividad del Cuerpo de Ordenamiento de Tránsi
 resultado de estas evaluaciones será remitido a la Asamblea Legislativa. Queda expresamente
 prohibida la contratación de entidades privadas para desempeñar las funciones y
 responsabilidades del Cuerpo de Ordenamiento de Tránsito.
-
 (w) El dinero recaudado por concepto de las multas emitidas por los integrantes del Cuerpo de
 Ordenamiento de Tránsito será depositado en el Fondo Especial permanente de dicho Cuerpo
+
 que se utilizará, en primera instancia, para sufragar los costos operacionales de nómina y gastos
 propios del mismo, incluyendo la compra de equipos electrónicos y materiales para la
 expedición de multas, la adquisición de vehículos para facilitar la labor del personal, la compra
@@ -10027,43 +10007,75 @@ de asfalto para la reparación de carreteras, labores de conservación y manteni
 infraestructura de transportación, según sean necesarias y conforme a las prioridades que se
 establezcan.
 
-Artículo 23.06. — Planes de Pago. (9 L.P.R.A. § 5686) [Nota: La Ley 134-2019, derogó en su totalidad
+Artículo 23.06. — Planes de Pago. (9 L.P.R.A. § 5686) [Nota: La Ley 134-2019 y la Ley 52-2025
 
-este Art. 23.06 y lo sustituyó por uno nuevo]
+derogaron en su totalidad este Art. 23.06 y lo sustituyeron por uno nuevo]
 
 Toda persona que al momento de renovar y/o solicitar un duplicado de su licencia de conducir
 o permiso de su vehículo de motor mantenga balance de deuda por concepto de multas sobre su
-licencia de conducir o vehículo de motor podrá acogerse a un plan de pago sujeto a las condiciones
+licencia de conducir o vehículo de motor, podrá acogerse a un plan de pago sujeto a las condiciones
 que se establecen a continuación:
 
-Cuando el balance de la deuda sea de cien (100) dólares hasta quinientos (500) dólares, el plan
-de pago consistirá de un pago inicial equivalente al veinticinco por ciento (25%) de la totalidad de
+(i) Cuando el balance de la deuda sea de quinientos (500) dólares o menos, el plan de pago
+consistirá de un pago inicial equivalente al veinticinco por ciento (25%) de la totalidad
+de la deuda y los plazos adicionales que establezca el Secretario de Hacienda para el
+saldo de la deuda restante no excederán los seis (6) meses cuando se trate de una deuda
+gravada al expediente del Conductor y no será mayor de noventa (90) días cuando la
+deuda sea por concepto de multas al registro del vehículo. Durante el término
+establecido por el plan de pago no se aplicarán recargos por concepto de la deuda
+asumida.
 
-la deuda y los plazos adicionales que establezca el Secretario de Hacienda para el saldo de la deuda
-restante que no excederá de los cuatro (4) meses cuando se trate de una deuda por concepto de
-multas al registro del vehículo, ni de doce (12) meses cuando se trate de una deuda gravada al
-expediente del Conductor por concepto de multas a la licencia de conducir.
+(ii) Cuando el balance de la deuda sea entre quinientos y un (501) dólar hasta mil (1,000)
+dólares, el plan de pago consistirá de un pago inicial equivalente al veinticinco por
+ciento (25%) de la totalidad de la deuda y los plazos adicionales que establezca el
+Secretario de Hacienda para saldar la deuda restante no excederán los doce (12) meses
+una vez la deuda sea gravada al expediente del Conductor y no será mayor de ciento
+ochenta (180) días cuando la deuda sea por concepto de multas al registro del vehículo.
+Durante el término establecido por el plan de pago, no se aplicarán recargos por
+concepto de la deuda asumida.
 
-Cuando el balance de la deuda sea entre quinientos un (501) dólares hasta tres mil (3,000)
-dólares, el plan de pago consistirá de un pago inicial equivalente al veinte por ciento (20%) de la
-totalidad de la deuda y los plazos adicionales que establezca el Secretario de Hacienda para el
-saldo de la deuda restante que no excederá de los seis (6) meses cuando se trate de una deuda por
-concepto de multas al registro del vehículo, ni treinta y seis (36) meses cuando se trate de una
-deuda gravada al expediente del Conductor por concepto de multas a la licencia de conducir.
+(iii) Cuando el balance de la deuda sea mayor de mil (1,000) dólares, el plan de pago
+consistirá de un pago inicial equivalente al quince por ciento (15%) de la totalidad de
+la deuda y los plazos adicionales que establezca el Secretario de Hacienda para saldar
+la deuda restante no excederán los cuarenta y ocho (48) meses una vez la deuda sea
+gravada al expediente del Conductor y no será mayor de trescientos sesenta y cinco
+(365) días cuando la deuda sea por concepto de multas al registro del vehículo. Durante
+el término establecido por el plan de pago, no se aplicarán recargos por concepto de la
+deuda asumida.
 
-Cuando el balance de la deuda sea mayor de tres mil un (3,001) dólares, el plan de pago
-consistirá de un pago inicial equivalente al quince por ciento (15%) de la totalidad de la deuda y
-los plazos adicionales que establezca el Secretario de Hacienda para saldar la deuda restante no
-excederá de ocho (8) meses cuando la deuda sea por concepto de multas al registro del vehículo,
-ni cuarenta y ocho (48) meses cuando se trate de una deuda gravada al expediente del Conductor
-por concepto de multas a la licencia de conducir.
-
-Todo Conductor que sea multado luego de haberse acogido a un plan de pago deberá pagar la
-totalidad de dicha multa antes de renovar su licencia.
+En los casos donde el plan de pago exceda los seis (6) meses, la licencia de conducir solo se
+expedirá por un periodo de doce (12) meses. El Conductor podrá renovarla presentando evidencia
+mediante certificación emitida por el Departamento de Hacienda del cumplimiento con su plan de
+pago. Además, deberá pagar el comprobante correspondiente de la renovación de licencia. El
+Conductor que incumple con el plan de pago no podrá renovar su licencia de conducir, hasta que
+el mismo satisfaga la deuda en su totalidad. Cuando, al momento de renovar o solicitar un
+duplicado de un permiso de vehículo de motor la persona se acoja a un plan de pago, el
+Departamento de Transportación y Obras Públicas expedirá el permiso anual, pero si la persona
+incumpliese con el pago de dos (2) o más plazos consecutivos, el permiso anual será revocado, sin
+derecho a que se le devuelva porción alguna del importe pagado por el mismo. El vehículo con el
+permiso revocado quedará impedido de transitar por las vías públicas, lo cual se hará constar en el
+Registro de Vehículos de Motor. Si la persona dejara de cumplir con el plan de pago, se le
+acumulará a la deuda los recargos correspondientes, desde el momento que incumplió con el plan.
 
 Al momento de realizar un traspaso o cesión de derechos, la persona a quien se le haya
 concedido un plan de pago sobre multas gravadas contra el permiso de un vehículo de motor o su
-tablilla tendrá que satisfacer la deuda en su totalidad.
+tablilla, tendrá que satisfacer la deuda en su totalidad o el adquiriente deberá gestionar un plan de
+pago asumiendo la deuda como suya.
+
+El Departamento notificará al Conductor sobre el balance de deuda por concepto de multas
+sobre su licencia de conducir o vehículo de motor que tenga más de treinta (30) días de vencida al
+30 de junio de 2025. Para la notificación, podrá utilizar cualesquiera de los siguientes medios:
+correo electrónico o correo general. A partir de la fecha de la notificación, el ciudadano tendrá
+treinta (30) días para acogerse a un descuento de un diez por ciento (10%) del total del balance de
+sus multas y establecer un plan de pago de acuerdo con lo establecido en esta Artículo. Las
+notificaciones sobre multas expedidas después del 30 de junio de 2025, se harán de conformidad
+a lo dispuesto en el Artículo 23.05 de esta Ley.
+
+Los primeros ciento treinta y seis (136) millones de dólares que se recauden por virtud de los
+planes de pago que se establecen en este Artículo, para deuda que tenga más de treinta (30) días
+de vencida al 30 de junio de 2025, serán ingresados al Fondo General para ser utilizados para el
+pago de las aportaciones del Gobierno de Puerto Rico a los planes médicos de los empleados
+públicos.
 
 Artículo 23.07. — Eliminación de faltas administrativas del récord del conductor. (9 L.P.R.A.
 § 5687) [Nota: La Ley 24-2017 derogó el anterior Cap. XXIII y lo sustituyó por uno nuevo]
@@ -10078,8 +10090,8 @@ siguiente:
 
 administrativas, no delitos.
 3. El solicitante goza de buena reputación moral en la comunidad.
-4. Las multas impuestas a causa de dichas faltas administrativas han sido pagadas.
 
+4. Las multas impuestas a causa de dichas faltas administrativas han sido pagadas.
 Disponiéndose que el conductor deberá mostrar evidencia del pago correspondiente a
 dichas multas.
 
@@ -10092,10 +10104,8 @@ esta Ley, a utilizar y operar sistemas automáticos de control de tránsito en l
 peaje de las autopistas y en las intersecciones de las vías públicas que estadísticamente
 representen “alto riesgo” para conductores y peatones, que incluya el uso de aparatos
 electrónicos y/o mecanizados de probada exactitud, a los fines de expedir boletos de multas
-
 administrativas por las violaciones de los Artículos de esta Ley que puedan ser detectadas de
 esta forma.
-
 Previo a la instalación de algún sistema automático de control de tránsito en las
 intersecciones de las vías públicas de Puerto Rico, el Secretario deberá preparar un reglamento
 para designar dichas intersecciones de “Alto Riesgo”, el cual incluirá el método de evaluación
@@ -10103,6 +10113,7 @@ de estadísticas e información, tales como, pero sin limitarse a las siguientes
 en esa zona, las intervenciones por violación a la ley, la cantidad de accidentes que por dichas
 violaciones se han reportado en dichas áreas y la duración de la luz amarilla. Dicho reglamento
 será publicado, circulado y sometido a vistas públicas antes de hacerse oficial.
+
 (b) Detectada una violación a esta Ley mediante el uso de los sistemas a que se refiere el inciso
 (a) anterior, se emitirá una certificación juramentada por un representante del Secretario o la
 Autoridad de Carreteras y Transportación de Puerto Rico, o del operador por contrato o de la
@@ -10124,6 +10135,7 @@ Expreso a nombre del cual está el sello electrónico, si éste puede ser identi
 del vehículo fehacientemente o del conductor certificado, en aquellos casos en que el vehículo
 con el cual se cometió la infracción está sujeto a un contrato de arrendamiento financiero o de
 ventas al por menor a plazos.
+
 (c) El proceso de notificación de infracción e imposición de multas bajo el sistema AutoExpreso
 se llevará a cabo de la siguiente forma:
 
@@ -10172,24 +10184,26 @@ el número de registro de tal vehículo según surge de los registros del
 DTOP, balance de la tarjeta de Auto Expreso y la velocidad en que
 discurrió por la estación automatizada;
 iii. la fecha, lugar y hora en que tal violación ocurrió;
+
 iv. el número de identificación de la unidad o equipo que tomó las fotos,
 microfotos, imágenes de video o de similar naturaleza en que se basa la
 determinación de infracción;
+
 v. el número del caso asignado por el Departamento de Transportación y
 Obras Públicas, la Autoridad de Carreteras y Transportación o la entidad
 contratada por éstos para operar el sistema AutoExpreso;
+
 vi. se le advertirá de su derecho a solicitar una revisión de la multa dentro
 de los treinta (30) días siguientes a la notificación o que de lo contrario
 la multa advendrá final y firme y no podrá ser cuestionada.
+
 vii. la parte que impugne la multa tendrá el peso de la prueba para demostrar
 que la violación imputada no se cometió.
 
 (d) Si el dueño del vehículo o el conductor certificado afectado por la notificación de multa
 considera que no se ha cometido la violación que se le imputa, podrá solicitar una revisión de
-
 la misma dentro de los treinta (30) días siguientes a la notificación, la cual será libre de costo.
 Para las solicitudes de revisión de estas multas se seguirá el siguiente procedimiento:
-
 (1) El dueño del vehículo o el conductor certificado afectado por la notificación solicitará
 la revisión de la multa mediante correo certificado, fax o correo electrónico, siempre
 que dicha solicitud se someta a través de los contactos específicos provistos para esos
@@ -10197,7 +10211,6 @@ propósitos por el Departamento de Transportación y Obras Públicas, la Autorid
 Carreteras y Transportación o la entidad contratada por éstos para operar el sistema
 AutoExpreso. En la solicitud de revisión se expondrán los fundamentos en que se apoya
 la impugnación de la multa.
-
 (2) Una vez el dueño del vehículo o el conductor certificado presente su solicitud de
 revisión, el Departamento de Transportación y Obras Públicas, la Autoridad de
 Carreteras y Transportación o la entidad contratada por éstos para operar el sistema
@@ -10214,29 +10227,26 @@ de Carreteras y Transportación o la entidad contratada por éstos para operar e
 AutoExpreso informará al dueño del vehículo o el conductor certificado sobre su
 derecho a solicitar una vista administrativa dentro del término de veinte (20) días
 contados a partir de la notificación.
-
 (3) Si el dueño del vehículo o el conductor certificado no está conforme con el resultado
 de la investigación, deberá solicitar por escrito una solicitud de vista administrativa.
 Toda solicitud de vista administrativa deberá presentarse dentro del término de veinte
 (20) días contados a partir de la notificación de la decisión sosteniendo la multa
 impugnada. La solicitud de vista administrativa no conllevará costo y podrá ser
 presentada mediante correo certificado, fax o correo electrónico, siempre que dicha
+
 solicitud se someta a través de los contactos específicos provistos para esos propósitos
 por el Departamento de Transportación y Obras Públicas, la Autoridad de Carreteras y
 Transportación o la entidad contratada por éstos para operar el sistema AutoExpreso.
-
 (4) Previo a la vista administrativa el Departamento de Transportación y Obras Públicas,
 la Autoridad de Carreteras y Transportación o la entidad contratada para operar el
 sistema de AutoExpreso deberán proveer al dueño del vehículo o al conductor
 certificado cualquier evidencia correspondiente a la cuenta de AutoExpreso, según
 surja de los registros del sistema de AutoExpreso.
-
 (5) Si la multa queda eliminada bajo las disposiciones de esta Sección de la Ley o la vista
 administrativa es adjudicada a favor del dueño del vehículo o del conductor certificado
 que impugnara la misma, el Secretario procederá a inmediatamente cancelar el
 gravamen o la anotación creada por la multa administrativa objeto de la revisión y
 procederá, además, a dar aviso por escrito de ello al interesado. Por el contrario, si el
-
 resultado de la solicitud de revisión es adversa al peticionario, subsistirá el gravamen
 o la anotación, el cual sólo podrá ser cancelado mediante el pago de la multa o multas
 correspondientes.
@@ -10271,6 +10281,7 @@ continuación se establece:
 (1) El funcionario o empleado autorizado del Departamento hará las diligencias razonables
 en el área inmediata en donde esté el vehículo para localizar a su conductor y solicitarle
 que lo remueva. Si no lograre localizar al conductor o habiéndolo localizado éste
+
 estuviere por cualquier razón impedido para conducir el vehículo o se negare a ello, el
 funcionario autorizado podrá remover dicho vehículo mediante el uso de grúas u otros
 aparatos mecánicos o por cualquier otro medio adecuado.
@@ -10284,7 +10295,6 @@ presentación del comprobante de pago al Secretario del Departamento de Hacienda
 la cantidad de quince (15) dólares por concepto del depósito y custodia del vehículo,
 se permita al dueño o custodio retirarlo, previa identificación adecuada. También
 deberá pagar antes del retiro del vehículo o vehículo de motor los cargos
-
 correspondientes al servicio de remolque. El Secretario establecerá mediante
 reglamento los cargos a cobrarse por tal concepto tomando en consideración, entre
 otros, el tamaño y el peso del vehículo, y la distancia entre el lugar de remoción y el
@@ -10316,6 +10326,7 @@ cargos adicionales y gastos en que se incurra en la subasta.
 (8) Se faculta al Departamento a vender en subasta pública todo vehículo removido que no
 haya sido reclamado al Departamento y para el cual no se hayan pagado los cargos de
 remoción, depósitos y custodia, así como los cargos adicionales que correspondan,
+
 luego de transcurridos noventa (90) días contados a partir de la fecha de la notificación.
 Los vehículos depositados que por su condición no puedan venderse en pública subasta
 podrán ser decomisados.
@@ -10329,11 +10340,9 @@ informarse la fecha, hora y lugar en que se celebrará la subasta pública.
 gastos por concepto de remoción, depósito, custodia, cargos adicionales y gastos en
 que se incurra en la subasta. Cualquier sobrante que resultare, ingresará al Fondo
 General.
-
 (b) Se faculta al Departamento a contratar el servicio de grúas, remolques u otros aparatos
 mecánicos necesarios autorizados por la Comisión para la remoción de vehículos de
 conformidad con lo dispuesto en esta Sección.
-
 (c) Se presumirá que toda persona que conduzca un vehículo y que todo titular registral de
 vehículo autorizado a transitar por las vías públicas en Puerto Rico ha dado su consentimiento
 para que el Departamento remueva y custodie su vehículo en los casos y en la forma establecida
@@ -10401,6 +10410,7 @@ como mínimo lo siguiente:
 a) Nombre completo del infractor
 b) Fecha de la infracción
 c) Naturaleza de la infracción y fundamento legal de la infracción
+
 d) Cuantía a pagar
 
 Artículo 25.04. — Responsabilidad del conductor sobre su información de contacto. (9
@@ -10487,6 +10497,7 @@ Artículo 27.02. — Política Pública de innovación tecnológica. (9 L.P.R.A.
 Será política pública del Departamento el continuo mejoramiento de sus sistemas de
 informática. El Departamento deberá evaluar continuamente las alternativas tecnológicas
 disponibles para agilizar los trámites que le han sido encomendados en esta Ley de manera que se
+
 logren reducir los gastos del Departamento mientras se logra prestar servicios más rápidos y
 eficientes a la ciudadanía.
 
@@ -10559,29 +10570,29 @@ CAPITULO IV. — Disposiciones sobre accidentes de tránsito. ………………
 CAPITULO V. — Disposiciones sobre tránsito y velocidad. ……………….. 99
 CAPITULO VI. — Disposiciones sobre tránsito de vehículos. ……………… 104
 CAPITULO VII. — Conducción de vehículos de motor bajo efectos de bebidas
-embriagantes, drogas o sustancias controladas…………… 118
+embriagantes, drogas o sustancias controladas…………… 119
 CAPITULO VIII. — Semáforos, señales y marcas……………………………… 129
 CAPITULO IX. — Deberes de los peatones y de los conductores hacia estos… 135
 CAPITULO X. — Reglas y disposiciones misceláneas………………………. 137
 CAPITULO XI. — Disposiciones relativas al uso de bicicletas………………. 152
-CAPITULO XII. — Inspección de vehículos………………………………….. 157
-CAPITULO XIII. — Cinturones de seguridad. ………………………………… 164
-CAPITULO XIV. — Disposiciones sobre equipo de vehículos de motor. …….. 167
+CAPITULO XII. — Inspección de vehículos………………………………….. 158
+CAPITULO XIII. — Cinturones de seguridad. ………………………………… 165
+CAPITULO XIV. — Disposiciones sobre equipo de vehículos de motor. …….. 168
 CAPITULO XV. — Dimensiones y peso de los vehículos y sus cargas. ……… 175
 CAPITULO XVI. — Vehículos dedicados al servicio público. ………………… 180
-CAPITULO XVII. — Escuelas de conductores. ………………………………… 182
-CAPITULO XVIII. — Disposiciones sobre alquiler de vehículos de motor. ……. 183
+CAPITULO XVII. — Escuelas de conductores. ………………………………… 183
+CAPITULO XVIII. — Disposiciones sobre alquiler de vehículos de motor. ……. 184
 CAPITULO XIX. — Suspensiones y revocaciones de licencias y notificación de
-sentencia y renovación de permisos o autorización especial.. 184
+sentencia y renovación de permisos o autorización especial.. 185
 CAPITULO XX. — Poderes estatales y locales. ………………………………. 186
 CAPITULO XXI. — Disposiciones generales. ………………………………… 191
 CAPITULO XXII. — Autopistas de peaje y limitaciones a su uso……………… 193
-CAPITULO XXIII. — Cobro de derechos……………………………………….. 196
-CAPITULO XXIV. — Carriles exclusivos………………………………………. 217
+CAPITULO XXIII. — Cobro de derechos……………………………………….. 197
+CAPITULO XXIV. — Carriles exclusivos………………………………………. 218
 CAPÍTULO XXV — Procedimiento de notificación de multas y periodo de
-prescripción de las mismas……………………………… 218
-CAPITULO XXVI. — Carriles especiales………………………………………. 219
-CAPITULO XXVII. — Disposiciones finales…………………………………… 220
+prescripción de las mismas……………………………… 219
+CAPITULO XXVI. — Carriles especiales………………………………………. 220
+CAPITULO XXVII. — Disposiciones finales…………………………………… 221
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley de Vehículos y Tránsito de Puerto Rico”,
 se incluye aquí para la facilidad de los usuarios de este documento.
