@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 108 de 10 de agosto de 2025
+
+Para enmendar los Artículos 2.01 y 4.01 de la Ley Núm. 4-2022, según enmendada, conocida como "Ley del Fondo de Becas para Mitigar el Alza en Matrículas del Plan Fiscal", con el fin de aclarar la responsabilidad de la Universidad de Puerto Rico sobre la distribución de los fondos; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley Núm. 4-2022, según enmendada, conocida como "Ley del Fondo de Becas para Mitigar el Alza en Matrículas del Plan Fiscal", fue aprobada con la intención de establecer un nuevo Programa de Becas con el fin de que sea utilizado para costear los gastos de matrícula y demás costos relacionados para estudiantes con aprovechamiento académico favorable y necesidades económicas que cursen sus estudios subgraduados o graduados en la Universidad de Puerto Rico (en adelante, “UPR”).
+
+La legislación aprobada le otorga ciertas responsabilidades puntuales a distintas entidades gubernamentales, tales como: la UPR, la Autoridad de Asesoría Financiera y Agencia Fiscal (en adelante, AAFAF), el Departamento de Hacienda (en adelante, Hacienda) y la Oficina del Principal Oficial Financiero (en adelante, Chief Financial Officer o CFO, por sus siglas en inglés), dentro de las que se incluye el desarrollar las métricas, requisitos de cumplimiento y el seguimiento financiero necesario para el Programa de Becas para Mitigar el Alza en Matrículas del Plan Fiscal. De igual modo, se les ordena vigilar la distribución de los activos de los fondos y las alternativas de inversión de este. Ahora bien, la medida también requiere que todas las citadas entidades gubernamentales salvaguarden el uso de los fondos para que los mismos sean distribuidos solamente a estudiantes con progreso académico satisfactorio y necesidades económicas.
+
+Exceptuando a la UPR, las citadas entidades gubernamentales tienen a su cargo deberes ministeriales puntuales como agencias fiscales del Ejecutivo. Reconocemos su deber y capacidad de éstas para asistir a la UPR en asuntos financieros relacionados con el fondo creado. Sin embargo, ordenar que dichas agencias sean responsables de salvaguardar el uso de los fondos, para que los mismos sean distribuidos solamente a estudiantes con progreso académico satisfactorio que demuestren necesidad económica les impone una carga innecesaria. Estas entidades atienden múltiples asuntos en beneficio de las finanzas gubernamentales. Además, una vez se transfieren los fondos a la UPR, una corporación pública, las citadas entidades gubernamentales pierden visibilidad sobre los mismos por operación contable.
+
+La UPR es la entidad encargada, según la ley, de crear el Programa de Becas, y tiene la responsabilidad de velar por el desempeño académico de los estudiantes. Por lo tanto, debe ser ésta quien, bajo el estricto cumplimiento de las guías específicas que se establezcan, se encargue de la distribución adecuada de los fondos. En consecuencia, mediante esta Ley aclaramos dicha responsabilidad, imponiendo a la Universidad de Puerto Rico el deber de cumplir con los requisitos necesarios de distribución, y ordenando la notificación periódica de informes a la AAFAF, a Hacienda y al CFO, que evidencien el cumplimiento con los requisitos en cuanto a la distribución de los fondos.
+
+Asimismo, mediante esta Ley se le ordena a la UPR a establecer requisitos de cualificación de las becas, a tenor con los requisitos establecidos en la Ley, para salvaguardar el uso de los fondos y garantizar que estos sean distribuidos exclusivamente a estudiantes con progreso académico satisfactorio, y que demuestren necesidad económica. La UPR deberá enviar informes periódicos a la AAFAF, a Hacienda y al CFO que evidencien el cumplimiento de los requisitos de cualificación por parte de los beneficiarios del programa de becas creado mediante esta Ley.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
