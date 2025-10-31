@@ -1,0 +1,23 @@
+# Título y exposición de motivos
+
+Ley Núm. 123 de 31 de octubre de 2025
+
+Para enmendar el inciso (y) del Artículo 1.05, añadir un nuevo Artículo 1.17, y reenumerar los actuales artículos del 1.17 al 1.21, como los artículos del 1.18 al 1.22, respectivamente, de la Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”, con el propósito de proveer, formalmente, para la creación del “Cuerpo Interdenominacional de Capellanes de Puerto Rico” adscrito al Departamento de Seguridad Pública, cuyos integrantes brindarán a la ciudadanía en general y a todos los empleados del Gobierno de Puerto Rico y a sus familias, servicios voluntarios de consejería en situaciones de emergencias, desastres naturales y crisis; disponer que todos los Cuerpos de Capellanes de las distintas agencias del Gobierno serán parte del “Cuerpo Interdenominacional de Capellanes de Puerto Rico”; derogar la Ley 168-2012, conocida como “Ley para la Creación del Cuerpo Voluntario de Capellanes del Gobierno de Puerto Rico”; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+En momentos de emergencia o crisis, la consejería, cuidado emocional y orientación espiritual son elementos claves para la recuperación. Diversas situaciones que acontecen tienen repercusiones en las personas y en la sociedad puertorriqueña en general. A tales efectos, el Gobierno de Puerto Rico ha entendido apropiado, hacer disponible el servicio voluntario de aquellos ciudadanos capacitados para intervenir en el manejo y control de situaciones de emergencia o crisis, mediante la atención oportuna y el consejo espiritual.
+
+En Puerto Rico, los capellanes han servido de fuente de sosiego y tranquilidad en distintas situaciones. Los representantes de nuestras comunidades de base de fe aportan con su apoyo y dedicación en los eventos antes mencionados, más cuando resulta necesario obrar con serenidad, tolerancia y unidad.
+
+Cabe mencionar que con la aprobación de la Ley 168-2012, se creó un denominado “Cuerpo Voluntario de Capellanes del Gobierno de Puerto Rico”, el cual se supone se encuentre adscrito a la ahora inexistente Agencia Estatal para el Manejo de Emergencias y Administración de Desastres (AEMEAD).
+
+En su origen, la OE 2003-23 creó un Cuerpo Interreligioso de Capellanes del Estado Libre Asociado de Puerto Rico, adscrito a la AEMEAD, cuyo propósito era ofrecer a los ciudadanos consejería y orientación espiritual en situaciones de emergencia y crisis. Más adelante, la OE 2006-02 estableció que dicho Cuerpo, se transferiría a la Oficina del Comisionado de Asuntos Municipales (OCAM). No obstante, se entendió, posteriormente, que las funciones del Cuerpo Voluntario están más estrechamente relacionadas a la AEMEAD, y no a las de OCAM. La incongruencia entre las labores del Cuerpo Voluntario y las de OCAM era tan evidente que se tuvo que devolver el Cuerpo a la AEMEAD.
+
+Ahora bien, es de notar que, aunque la Ley 168, creó formalmente, un “Cuerpo Voluntario de Capellanes del Gobierno de Puerto Rico”, este se encuentra adscrito a una entidad que fue abolida por la Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”. En estos momentos, el inciso (y) del Artículo 1.05 de la Ley 20, antes citada, le confirió al Secretario del Departamento de Seguridad Pública de Puerto Rico, la responsabilidad de establecer un “Cuerpo de Capellanes”. Sin embargo, en la Ley no se hace alusión a la misión o visión de este Cuerpo, ni a sus funciones, facultades u obligaciones u organización.
+
+Expuesto lo anterior, es el propósito de esta Ley darle forma al Cuerpo de Capellanes que se supone exista, adscrito al Departamento de Seguridad Pública, y disponer sobre las responsabilidades y requisitos de los capellanes, y crear un Consejo Asesor que asista al Secretario, en la promulgación de cualquier reglamentación que estime necesaria, y en la definición de la política pública dirigida a ofrecer los servicios de Capellanía en situaciones de emergencia, desastres naturales, incidentes, eventos de catástrofe o crisis.
+
+Con esta Ley, reconocemos la importancia de ofrecer a la ciudadanía, servicios voluntarios de consejería y cuidado emocional y espiritual en situaciones de emergencias, desastres naturales y crisis. De esta forma, aclaramos el fundamento jurídico del organismo oficial que facilite las alianzas entre diferentes entidades de base de fe, con el fin de proveer cuidado emocional y espiritual en situaciones, incidentes o eventos, entre otros, a nivel local, estatal y federal que así lo ameriten.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
