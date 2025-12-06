@@ -16,8 +16,9 @@ Ley Núm. 243 de 3 de septiembre de 2003
 
 Ley Núm. 70 de 29 de febrero de 2004
 Ley Núm. 78 de 27 de julio de 2007
+Ley Núm. 127 de 5 de agosto de 2024
 
-Ley Núm. 127 de 5 de agosto de 2024)
+Ley Núm. 145 de 6 de diciembre de 2025)
 
 Para definir, establecer y diseñar un procedimiento sobre Controversias y Estados
 Provisionales de Derecho; facultar la intervención de los Jueces Municipales y de Distrito
@@ -50,8 +51,8 @@ procedimientos clásicos y judiciales tendrá una vida útil efímera.
 Las fallas y críticas del sistema de jueces de paz prevaleciente no desvirtúan una de las
 características principales de la institución que se evidencia en los pueblos de poca o relativa
 concentración poblacional o en aquellos municipios del centro de la Isla. Nos referimos al grado
-de compenetración que se desarrolla entre la ciudadanía de estas áreas y el Juez de Paz, quien en
 
+de compenetración que se desarrolla entre la ciudadanía de estas áreas y el Juez de Paz, quien en
 muchas ocasiones es consultado con relación a múltiples problemas. Factores tales como la
 ausencia de abogados disponibles o la escasez de dinero contribuyen a este fenómeno.
 
