@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 152 de 13 de diciembre de 2025
+
+Para enmendar los artículos 1.02, 1.03, 1.04, 2.03, 2.04 y 2.05 de la Ley 122-2017, conocida como “Ley del Nuevo Gobierno de Puerto Rico”, con el propósito de disponer sobre la política pública que regirá en Puerto Rico, con respecto a la identificación y derogación de aquellas leyes que puedan catalogarse como obsoletas o inoficiosas o que riñan con los Planes de Reorganización, promulgados en virtud de esta Ley, o con las acciones, programas y estrategias desarrolladas a su amparo; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+Puerto Rico es una jurisdicción altamente legislada, lo que tiene resultados perjudiciales para la administración pública, puesto que dificulta el análisis y la codificación de las leyes y complica el proceso de determinar cuál es el ordenamiento que rige algún tema o actividad. Por tanto, la presente legislación tiene la intención de enmendar la “Ley del Nuevo Gobierno de Puerto Rico”, con el propósito de disponer sobre la política pública que regirá en Puerto Rico con respecto a la identificación y derogación de aquellas leyes que puedan catalogarse como obsoletas o inoficiosas o que riñan con los Planes de Reorganización, promulgados en virtud de esta Ley, o con las acciones, programas y estrategias desarrolladas a su amparo.
+
+Cabe indicar que, la Ley 122-2017, conocida como “Ley del Nuevo Gobierno de Puerto Rico”, regula y establece guías claras al proceso de organización y funcionamiento de la Rama Ejecutiva del Gobierno de Puerto Rico. Asimismo, persigue bajar significativamente el gasto público, que sea ágil, eficiente y menos burocrático, y que mejore sustancialmente la prestación de servicios al pueblo. Para lograr esto, se requiere la evaluación concienzuda de los servicios que provee el Gobierno, a fin de determinar cuáles pueden ser consolidados y delegados a otros sectores. Todo ello, sin que conlleve despidos de empleados públicos, sino la movilización de éstos, acorde con la necesidad de servicios de nuestros ciudadanos. De igual forma, la Ley busca permitir que se externalicen aquellos servicios que puedan ser provistos con mayor eficiencia por entidades sin fines de lucro, municipios u otras entidades.
+
+Tomando en cuenta que, como parte del proceso de reorganización de la Rama Ejecutiva, se requiere la realización de un examen exhaustivo de las leyes que, de una forma u otra, pueden incidir sobre la entidad gubernamental a impactarse, estimamos que hacer el ejercicio de identificar leyes obsoletas o inoficiosas, debe ser uno poco complicado. Una vez identificadas, estas deberán ser sometidas a la Asamblea Legislativa para que les imparta su aprobación o desaprobación, según mejor se entienda.
+
+Definitivamente, es forzoso concluir que nuestro ordenamiento jurídico incluye leyes, normas o reglamentos obsoletos y anacrónicos que no se ajustan a la realidad actual. En otras leyes derogatorias ya se ha planteado que cuando leyes vigentes pierden su efectividad, esto puede ser el resultado de legislación o decisiones judiciales posteriores; o de que la realidad social, económica, tecnológica o cultural cambia, de tal manera que, el objetivo o los medios para lograrlo hacen de algunas leyes unas inaplicables, académicas, o insostenibles; o de que dentro de la administración pública se han desarrollado mecanismos o procedimientos que permiten alcanzar esos fines de manera más eficaz y justa. Sea cual fuere la causa, es imperativo que haya un proceso de depuración que conduzca a derogar de modo expreso esas leyes o disposiciones.
+
+Por lo anterior, nos parece prudente y razonable identificar y derogar aquellas leyes que puedan catalogarse como obsoletas o inoficiosas o que, inclusive, riñen las unas con las otras. Mas allá, esa debe ser la política pública que rija, de ahora en adelante, en Puerto Rico.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
