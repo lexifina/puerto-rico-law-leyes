@@ -1,0 +1,21 @@
+# Título y exposición de motivos
+
+Ley Núm. 167 de 19 de diciembre de 2025
+
+Para enmendar el Artículo 204 de la Ley 146-2012, según enmendada, conocida como el “Código Penal de Puerto Rico”, a los fines de establecer que, cuando la obra fue contratada bajo un esquema de reembolso de costos más un porcentaje de ganancia (‘cost plus’), incurrirá en el delito de fraude en la ejecución de obras toda persona que, con el propósito de defraudar, altere, manipule o presente información falsa o engañosa sobre los costos incurridos, con el fin de aumentar artificialmente el importe total de la obra y, por ende, su margen de ganancia; y que en los casos de fraude en la ejecución de obras, el resarcimiento a la parte perjudicada será obligatorio, independientemente de que la persona natural o jurídica resulte convicta, o se acoja a alguna pena sustitutiva o alternativa a la reclusión, según aplique; y establecer obligaciones al tribunal de notificar las sentencias en estos casos a ciertas agencias y entidades para procedimientos de revocación de licencias, si fuere aplicable así como ofrecer protecciones adicionales a los consumidores.
+
+EXPOSICIÓN DE MOTIVOS
+
+El delito de fraude en la ejecución de obras de construcción fue incluido en nuestro ordenamiento jurídico mediante la Ley Núm. 63 de 5 de julio de 1988. Esta Ley tuvo el objetivo de tipificar y penalizar como delito los actos de aquellas personas inescrupulosas que se obligaban a llevar a cabo obras de construcción. Después de recibir dinero como pago parcial o total de la obra, tales personas incumplían las obligaciones pactadas con sus clientes.
+
+El delito de fraude en la ejecución de obras de construcción es un delito de intención específica. Su configuración requiere, además de la intención general, que la intención específica de la persona al actuar fue defraudar. Pueblo v. Padilla Soto, 138 DPR 344 (1995). Los delitos de intención específica son aquellos cuyo resultado delictivo fue previsto y querido por la persona como consecuencia de su conducta. Id.
+
+Hay una tendencia reciente entre las personas acusadas de fraude en la ejecución de obras de aceptar o acogerse a penas sustitutivas o alternativas a la reclusión.[1] En tales casos, puede que no se les considere como convictas. Esta práctica busca eludir lo establecido en el segundo párrafo del Artículo 204 del Código Penal de Puerto Rico, que estipula que es la persona convicta quien debe indemnizar a la parte perjudicada con el doble del monto recibido para realizar el trabajo contratado.
+
+Siendo el delito de fraude en la ejecución de obras uno de intención específica, no podemos permitir que existan vacíos legales que faciliten que estas personas evadan la intención establecida en las disposiciones del referido Artículo. Por lo tanto, es necesario enmendar el Artículo 204 del Código Penal de Puerto Rico para que el tribunal ordene que la persona indemnice a la parte perjudicada con el doble del monto recibido, sin importar si la persona es convicta o se acoge a alguna pena sustitutiva o alternativa a la reclusión. Esta modificación asegurará justicia para todas las personas afectadas por esta conducta.
+
+Además, buscamos tipificar como delito grave actos en los que la obra de construcción fue contratada bajo un esquema de reembolso de costos más un porcentaje de ganancia (‘cost plus’). Esto, si la persona que se supone que ejecute, con el propósito de defraudar, altere, manipule o presente información falsa o engañosa sobre los costos incurridos, con el fin de aumentar artificialmente el importe total de la obra y, por ende, aumente su margen de ganancia.
+
+Por último, se le ordena al tribunal a que notifique por medios electrónicos copia del dictamen final y firme bajo el Artículo 204 del Código Penal de Puerto Rico al Departamento de Asuntos del Consumidor. Esto, para que tal departamento tome las medidas necesarias y pertinentes, lo cual incluye dar publicidad del dictamen para proteger a los consumidores. Similarmente, el tribunal deberá notificar por medios electrónicos el referido dictamen final y firme a ciertas juntas examinadoras y gremios. Específicamente, las que agrupan y regulan algunas de las profesiones asociadas al Artículo 204 del Código Penal de Puerto Rico para que tomen las medidas pertinentes.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
