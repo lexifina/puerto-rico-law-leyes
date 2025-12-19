@@ -29,7 +29,9 @@ Ley Núm. 61 de 18 de julio de 2022
 Ley Núm. 117 de 23 de diciembre de 2022
 Ley Núm. 29 de 13 de enero de 2023
 Ley Núm. 129 de 13 de noviembre de 2023
-Ley Núm. 87 de 1 de agosto de 2025)
+Ley Núm. 87 de 1 de agosto de 2025
+Ley Núm. 171 de 19 de diciembre de 2025
+Ley Núm. 181 de 19 de diciembre de 2025)
 
 [Enmiendas No Incorporadas:
 Ley Núm. 119 de 23 de diciembre de 2022 (Nota: Véase el ME 1-2024 de la OATRH)]
@@ -44,9 +46,9 @@ Gobierno de Puerto Rico, con excepción de la Universidad de Puerto Rico; enmend
 Sección 4.3 inciso 2 (a) (e) (m) del Artículo 4, la Sección 5.2 del Artículo 5, la Sección 6.4
 inciso 1 (d) y 4 (1) , 6.8 inciso 2 (b) y 6.9 del Artículo 6, la Sección 7.2 inciso 3 y 5 del
 Artículo 7, se añade un nuevo Artículo 2.11(a) a los fines de enmendar el Artículo 3 de la
+
 Ley 125 de 10 de junio de 1967, según enmendada, suspender la vigencia del Artículo 9 y
 Sección 10.2 de la Ley 8-2017, conocida como “Ley para la Administración y
-
 Transformación de los Recursos Humanos en el Gobierno de Puerto Rico”; reenumerar los
 actuales Artículos 10 al 20 como Artículos 9 al 19; derogar la Ley 89-2016, conocida como
 “Ley de Empleo Temporal en el Servicio Público”; enmendar los Artículos 3, 6 y 7 de la
@@ -89,8 +91,8 @@ como para desalentar el uso de cigarrillos; enmendar el Artículo 2 de la Ley N�
 21 de junio de 1966, según enmendada, para disponer que hasta el Año Fiscal 2020-2021
 la aportación anual al Fondo de Emergencia será por la cantidad de diez millones de
 dólares ($10,000,000) y que a partir del Año Fiscal 2020-2021, dicha aportación será no
-menor de cero punto cinco por ciento (0.5%) del estimado de rentas netas sometido por el
 
+menor de cero punto cinco por ciento (0.5%) del estimado de rentas netas sometido por el
 Departamento de Hacienda para la preparación del Presupuesto Recomendado con cargo
 al Fondo General; y para otros fines relacionados.
 
@@ -2183,6 +2185,13 @@ Para cumplir con esta política pública, se autoriza el diseño de un procedimi
 eficaz de venta de propiedades inmuebles, donde imperen los principios de competencia,
 transparencia, desarrollo económico, creación de empleo, bienestar e interés público.
 
+Se autoriza la utilización de edificios y escuelas en desuso para establecer contratos de alianza,
+en virtud de la Ley 29-2009, conocida como “Ley de Alianzas Público Privadas”, según
+enmendada, para la construcción, mantenimiento u operación de viviendas destinadas a adultos
+mayores (60 años o más), como también para la construcción, mantenimiento u operación de
+edificaciones cuyo único propósito sea el establecimiento de hogares sustitutos, grupales o centros
+de cuido prolongado para adultos mayores (60 años o más).
+
 Artículo 5.02. — Definiciones. (3 L.P.R.A. § 9501)
 
 Para fines de este Capítulo las siguientes palabras tendrán los siguientes significados:
@@ -2196,10 +2205,12 @@ Rico.
 B. Comité – Se refiere al Comité de Evaluación y Disposición de Propiedades Inmuebles.
 C. Disposición – Proceso mediante el cual, el Gobierno de Puerto Rico cede el título de propiedad,
 posesión, uso o disfrute de bienes inmuebles para su mejor utilización.
+
 D. Subasta Pública a Viva Voz – Proceso donde se reúnen físicamente varios licitadores en un
 lugar y hora previamente acordada a hacer oferta directa por determinada bien inmueble
 anunciada previa a la subasta. La oferta se hace a viva voz, donde los restantes licitadores
 escuchan y conocen las ofertas.
+
 E. Subasta Pública en Sobre Sellado – Proceso de subasta donde los licitadores hacen su oferta
 secreta en un sobre sellado, cuyo procedimiento se establecerá por reglamento.
 
@@ -2244,6 +2255,7 @@ El Comité tendrá las siguientes facultades:
 a. Aprobar las reglas, reglamentos, cartas circulares y normas que sean necesarias para el
 
 ejercicio de sus funciones y deberes.
+
 b. Adoptar un sello oficial y alterar el mismo a su conveniencia.
 c. Demandar y ser demandado bajo su propio nombre.
 d. Negociar, otorgar contratos, tramitar la disposición de propiedad inmueble de la Rama
@@ -2251,23 +2263,18 @@ d. Negociar, otorgar contratos, tramitar la disposición de propiedad inmueble d
 Ejecutiva del Gobierno de Puerto Rico y todos aquellos otros instrumentos y acuerdos con
 cualquier persona natural o jurídica necesarios o convenientes para ejercer los poderes y
 funciones conferidas en esta Ley.
-
 e. Entablar cualquier acción judicial para proteger o poner en vigor la política pública establecida
 en esta Ley.
-
 f. Nombrar aquellos oficiales, agentes y empleados que sean necesarios para el adecuado
 cumplimiento de los fines y propósitos para los cuales se ha creado y para fijar sus poderes,
 facultades y deberes y los términos y condiciones de trabajo que establece esta Ley.
 Disponiéndose que los nombramientos deberán realizarse de conformidad con lo dispuesto en
 la Ley 8-2017.
-
 g. Contratar para llevar a cabo las subastas públicas a viva voz, conforme a las disposiciones de
 este Capítulo y los reglamentos a esos fines.
-
 h. Crear fideicomisos de inversión en bienes raíces de naturaleza similar a los fideicomisos
 definidos en la Sección 1082.01(a) de la Ley 1-2011, según enmendada, conocida como
 “Código de Rentas Internas para un Nuevo Puerto Rico”.
-
 i. Aportar bienes inmuebles a cualquier fideicomiso de inversión en bienes raíces creado a tenor
 con el Artículo 5.05 (h) de esta Ley. La empresa que aporte conforme a este inciso el Gobierno
 tendrá participación en el desarrollo que realice.
@@ -2283,22 +2290,39 @@ Puerto Rico, ya sea mediante subasta pública a viva voz, subasta pública en so
 mediante venta directa. Dicho procedimiento deberá proveer un sistema justo de competencia
 que garantice el interés público. El Comité deberá disponer claramente cuándo se podrá hacer
 una venta directa.
-b. Deberá coordinar, junto con la Junta Revisora de Propiedad Inmueble creada en virtud de la
-Ley 235-2014, la preparación y/o actualización de un inventario oficial de todas las
-propiedades inmuebles de todas las agencias, dependencias, instrumentalidades, y
-corporaciones públicas de la Rama Ejecutiva del Gobierno de Puerto Rico, excluyendo las
-propiedades de la Universidad de Puerto Rico.
-c. Deberá obtener por parte de la Junta Revisora de Propiedad Inmueble, una certificación en la
-que se incluyan todas las propiedades inmuebles que están disponibles para su disposición por
-razón de no ser necesitadas para ser habilitadas por alguna agencia, dependencia,
-instrumentalidad o corporación pública de la Rama Ejecutiva del Gobierno de Puerto Rico.
+b. Deberá coordinar, junto con la Oficina de Gerencia y Presupuesto (OGP) la preparación y/o
+actualización de un inventario oficial de todas las propiedades inmuebles de todas las agencias,
+dependencias, instrumentalidades, y corporaciones públicas de la Rama Ejecutiva del
+Gobierno de Puerto Rico, excluyendo las propiedades de la Universidad de Puerto Rico.
+Además, el Comité podrá crear y administrar un inventario sobre propiedades inmuebles
+pertenecientes a aquellos municipios que opten por remitirle su inventario correspondiente. En
+esta encomienda, el Comité y la OGP contarán con la asesoría y apoyo de la Puerto Rico
+Innovation and Technology Service (PRITS).
+c. El inventario a cargo del Comité y la OGP deberá detallar aquellas propiedades inmuebles que
+están disponibles para su disposición por razón de no ser necesitadas para ser habilitadas por
+alguna agencia, dependencia, instrumentalidad o corporación pública de la Rama Ejecutiva del
+Gobierno de Puerto Rico.
+
 d. Deberá evaluar toda solicitud de compraventa, arrendamiento, u otra forma de traspaso de
 posesión, de propiedad inmueble que le sea sometida por cualquier persona natural o jurídica,
 con o sin fines de lucro, incluyendo municipios, y asegurarse que cumpla con esta Ley y todas
-las normas y reglamentos que sean aprobados por el Comité.
+las normas y reglamentos que sean aprobados por el Comité. Sin embargo, en casos de alianzas
+público-privadas que involucren el arrendamiento, usufructo, u otra forma de disfrute de la
+propiedad, para la construcción, mantenimiento u operación de viviendas destinadas a adultos
+mayores (60 años o más), como también para la construcción, mantenimiento u operación de
+edificaciones cuyo único propósito sea el establecimiento de hogares sustitutos, grupales o
+centros de cuido prolongado para adultos mayores (60 años o más), será el Comité de Alianza,
+constituido mediante la Ley 29-2009, conocida como “Ley de Alianzas Público Privadas”,
+según enmendada, el organismo encargado de evaluar, aprobar y tomar decisiones respecto a
+los contratos relacionados a dichas iniciativas.
+
 e. Realizar cualquier tipo de estudio, inspección, análisis, u otra gestión sobre las propiedades
-inmuebles, incluyendo el asegurarse que estén debidamente inscritas en el Registro de la
+inmuebles, incluyendo el asegurarse que estén debidamente inscritas en el registro de la
 Propiedad y que tengan el título y cualquier otro requerimiento exigido por ley al corriente.
+En los casos en los que se disponga de bienes inmuebles utilizando como base el justo valor
+en el mercado, el Comité podrá solicitar a los titulares el reembolso por los gastos razonables
+en los que haya incurrido en tal gestión.
+
 f. Tasar los bienes inmuebles objeto de disposición. Para ello podrá requerir y utilizar el personal
 necesario, utilizando el mecanismo establecido en la Ley 8-2017.
 
@@ -2426,7 +2450,6 @@ Artículo 10.03. — Incompatibilidad. (3 L.P.R.A. § 9513)
 
 Por la presente se deroga cualquier ley orgánica, general o especial, artículo o sección de ley,
 normativa, convenios colectivos, acuerdos, acuerdos suplementarios, órdenes administrativas,
-
 políticas, manuales de empleo, cartas circulares, certificaciones, reglamentos, reglas y condiciones
 de empleo, cartas normativas, planes de clasificación o retribución, cartas contractuales, y/o
 disposiciones aplicables que vayan en contra de las disposiciones de esta Ley.
@@ -2450,6 +2473,7 @@ subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsec
 subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada inconstitucional, la
 resolución, dictamen o sentencia a tal efecto dictada no afectará ni invalidará la aplicación del
 remanente de esta Ley a aquellas personas o circunstancias en que se pueda aplicar válidamente.
+
 Es la voluntad expresa e inequívoca de esta Asamblea Legislativa que los tribunales hagan cumplir
 las disposiciones y la aplicación de esta Ley en la mayor medida posible, aunque se deje sin efecto,
 anule, invalide, perjudique o declare inconstitucional alguna de sus partes, o aunque se deje sin
