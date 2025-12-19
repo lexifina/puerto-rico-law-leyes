@@ -3,11 +3,13 @@
 “Ley de Política Pública Energética de Puerto Rico”
 
 Ley Núm. 17 de 11 de abril de 2019, según enmendada
-(Contiene enmiendas incorporadas por las siguientes leyes:
-
-Ley Núm. 1 de 19 de marzo de 2025)
 
 {Ir a Tabla de Contenido}
+
+(Contiene enmiendas incorporadas por las siguientes leyes:
+Ley Núm. 1 de 19 de marzo de 2025
+
+Ley Núm. 176 de 19 de diciembre de 2025)
 
 Para crear la “Ley de Política Pública Energética de Puerto Rico”; a los fines de establecer la
 política pública energética de Puerto Rico para crear los parámetros que guiarán a un
@@ -43,8 +45,8 @@ energía, y erradicar el uso de carbón como fuente de energía a partir del 202
 el Artículo 1.4, reenumerar el Capítulo III como Capítulo IV, reenumerar los Artículos 3.1,
 3.2, 3.3, 3.4, 3.5 y 3.6 como 4.1, 4.2, 4.3, 4.4 y 4.5, respectivamente, de la Ley 83-2010,
 según enmendada, y añadir un nuevo Capítulo III para crear el Fideicomiso de Energía
-Verde; enmendar la Sección 4030.17 del Capítulo 3 del Subtítulo D de la Ley 1-2011,
 
+Verde; enmendar la Sección 4030.17 del Capítulo 3 del Subtítulo D de la Ley 1-2011,
 según enmendada para aclarar que los equipos solares eléctricos para almacenamiento
 están exentos del Impuesto sobre Ventas y Uso; sustituir el contenido del Artículo 1.2,
 enmendar los Artículos 1.3, 1.4, 3.4, 4.1, 4.2, 4.3, el Capítulo VI, eliminar el contenido del
@@ -89,8 +91,8 @@ gases de efecto invernadero.
 
 La contaminación provocada por la Autoridad contribuye a incrementar los efectos del cambio
 climático. Según el Informe del Grupo Intergubernamental de Expertos sobre el Cambio Climático
-de las Naciones Unidas, publicado el 8 de octubre de 2018, si no se toman acciones concretas y
 
+de las Naciones Unidas, publicado el 8 de octubre de 2018, si no se toman acciones concretas y
 abarcadoras para reducir la emisión de gases de efecto invernadero, las temperaturas continuarán
 aumentando, provocando el desarrollo de mayores y más frecuentes fenómenos atmosféricos tales
 como aumentos en el nivel del mar, huracanes y sequías. Los efectos del cambio climático son
@@ -194,10 +196,10 @@ política pública energética.
 
 Tal transformación resulta inminente y necesaria ante la disminución de la demanda por los
 pasados 10 años. Las métricas del rendimiento del sistema eléctrico de Puerto Rico demuestran
-que estamos muy por debajo de la de los Estados Unidos en todos los renglones del System Average
-Interruption Duration Index (SAIDI, por sus siglas en inglés), el System Average Interruption
-Frequency Index (SAIFI, por sus siglas en inglés) y el Customer Average Interruption Duration
-Index (CAIDI, por sus siglas en inglés). Estos índices son usados como indicadores de
+que estamos muy por debajo de la de los Estados Unidos en todos los renglones del System
+Average Interruption Duration Index (SAIDI, por sus siglas en inglés), el System Average
+Interruption Frequency Index (SAIFI, por sus siglas en inglés) y el Customer Average Interruption
+Duration Index (CAIDI, por sus siglas en inglés). Estos índices son usados como indicadores de
 confiabilidad por las empresas de energía eléctrica para reflejar la duración promedio de
 interrupción para cada cliente atendido, el número promedio de interrupciones que un cliente
 experimentaría y la duración promedio de la interrupción que experimentaría cualquier cliente con
@@ -275,109 +277,118 @@ Artículo 1.2. — Definiciones. (22 L.P.R.A. § 1141a)
 Las siguientes palabras o términos tendrán los significados que se indican a continuación,
 excepto disposición en contrario o donde el contexto claramente indique otra cosa. Las palabras
 usadas en el singular incluirán el plural y viceversa:
-(a) Activos de Generación Legados: Significará aquellos Activos de la Autoridad de Energía
 
-Eléctrica, según dicho término es definido en la Ley 120-2018, que estén relacionados con la
-generación de energía y que la Autoridad no venda como parte del proceso de transformación
-autorizado bajo la Ley 120-2018. La operación de estos activos será transferida a una o más
-compañías de energía con el único propósito de que sean operados por el término de su vida
-útil, según este sea dispuesto en el Plan Integrado de Recursos.
+(a) Activos de Generación Legados: Significará aquellos Activos de la Autoridad de
+Energía Eléctrica, según dicho término es definido en la Ley 120-2018, que estén
+relacionados con la generación de energía y que la Autoridad no venda como parte del
+proceso de transformación autorizado bajo la Ley 120-2018. La operación de estos
+activos será transferida a una o más compañías de energía con el único propósito de
 
-(b) Autoridad o la AEE: La Autoridad de Energía Eléctrica de Puerto Rico creada por la Ley
-Núm. 83 de 2 de mayo de 1941, según enmendada, y cualquiera de sus subsidiarias y sus
-actividades, sean o no comerciales.
+que sean operados por el término de su vida útil, según este sea dispuesto en el Plan
+Integrado de Recursos.
 
-(c) Compañías de Servicio Eléctrico o Compañía de Energía: Significará cualquier persona o
-entidad, natural o jurídica, incluyendo las cooperativas de energía, dedicada a ofrecer servicios
-de generación, servicios de transmisión y distribución, facturación, trasbordo de energía,
-servicios de red (“grid services”), almacenamiento de energía, reventa de energía eléctrica, así
-como cualquier otro servicio eléctrico según definido por el Negociado. La Autoridad de
-Energía Eléctrica o su sucesora, así como cualquier operador de la red de transmisión y
-distribución eléctrica, se considerarán como Compañías de servicio eléctrico para los
-propósitos de esta Ley.
+(b) Autoridad o la AEE: La Autoridad de Energía Eléctrica de Puerto Rico creada por la
+Ley Núm. 83 de 2 de mayo de 1941, según enmendada, y cualquiera de sus subsidiarias
+y sus actividades, sean o no comerciales.
 
-(d) Contratante: Tiene el significado otorgado a dicho término en la Ley 29-2009, disponiéndose
-que para propósitos de esta Ley se refiere a aquellas personas naturales o jurídicas que otorguen
-Contratos de Alianza con respecto a las Transacciones de la AEE.
+(c) Compañías de Servicio Eléctrico o Compañía de Energía: Significará cualquier
+persona o entidad, natural o jurídica, incluyendo las cooperativas de energía, dedicada
+a ofrecer servicios de generación, servicios de transmisión y distribución, facturación,
+trasbordo de energía, servicios de red (“grid services”), almacenamiento de energía,
+reventa de energía eléctrica, así como cualquier otro servicio eléctrico según definido
+por el Negociado. La Autoridad de Energía Eléctrica o su sucesora, así como cualquier
+operador de la red de transmisión y distribución eléctrica, se considerarán como
+Compañías de servicio eléctrico para los propósitos de esta Ley.
 
-(e) Contrato de Alianza: Tiene el significado otorgado a dicho término en la Ley 29-2009,
-disponiéndose que en el caso de una Transacción de la Autoridad, requerirá el Certificado de
-Cumplimiento de Energía dispuesto en la Ley 120-2018.
+(d) Contratante: Tiene el significado otorgado a dicho término en la Ley 29-2009,
+disponiéndose que para propósitos de esta Ley se refiere a aquellas personas naturales
+o jurídicas que otorguen Contratos de Alianza con respecto a las Transacciones de la
+AEE.
 
-(f) Energía renovable: Incluye conjuntamente los términos “energía renovable sostenible”,
-“energía renovable alterna” y “energía renovable distribuida” según estos términos son
-definidos en la Ley 82-2010, según enmendada, conocida como “Ley de Política Pública de
-Diversificación Energética por Medio de la Energía Renovable Sostenible y Alterna en Puerto
-Rico”.
+(e) Contrato de Alianza: Tiene el significado otorgado a dicho término en la Ley 29-
+2009, disponiéndose que en el caso de una Transacción de la Autoridad, requerirá el
+Certificado de Cumplimiento de Energía dispuesto en la Ley 120-2018.
+
+(f) Energía renovable: Incluye conjuntamente los términos “energía renovable
+sostenible”, “energía renovable alterna” y “energía renovable distribuida” según estos
+términos son definidos en la Ley 82-2010, según enmendada, conocida como “Ley de
+Política Pública de Diversificación Energética por Medio de la Energía Renovable
+Sostenible y Alterna en Puerto Rico”.
 
 (g) Generación distribuida: Se refiere a la generación de energía que alimenta la red de
-distribución desde una instalación de una fuente de energía cercana al lugar en el que será
-consumida.
+distribución desde una instalación de una fuente de energía cercana al lugar en el que
+será consumida.
 
-(h) Instalaciones de Servicios Indispensables: Significará las instalaciones de salud, estaciones
-de policía y fuerzas armadas, estaciones de bomberos, oficinas de manejo de emergencias,
-refugios para manejo de emergencias, prisiones, puertos, aeropuertos, instalaciones utilizadas
-para proveer servicios de telecomunicaciones, instalaciones para el suministro y tratamiento
-de agua y tratamiento de aguas residuales e instalaciones educativas y cualquier otra instalación
-que se designe por el Negociado de Energía como una “Instalación de Servicios
-Indispensables” mediante reglamento.
+(h) Instalaciones de Servicios Indispensables: Significará las instalaciones de salud,
+estaciones de policía y fuerzas armadas, estaciones de bomberos, oficinas de manejo
+de emergencias, refugios para manejo de emergencias, prisiones, puertos, aeropuertos,
+instalaciones utilizadas para proveer servicios de telecomunicaciones, instalaciones
+para el suministro y tratamiento de agua y tratamiento de aguas residuales, instalaciones
+educativas, instalaciones de la cadena de producción, distribución, venta y suplido de
+alimentos, y cualquier otra instalación que se designe por el Negociado de Energía
+como una “Instalación de Servicios Indispensables” mediante reglamento.
 
-(i) Ley 29-2009: Significará la Ley 29-2009, según enmendada, conocida como “Ley de Alianzas
-Público Privadas”.
+(i) Ley 29-2009: Significará la Ley 29-2009, según enmendada, conocida como “Ley de
+Alianzas Público Privadas”.
 
 (j) Ley 57-2014: Significará la Ley 57-2014, según enmendada, conocida como “Ley de
 Transformación y ALIVIO Energético de Puerto Rico”.
 
-(k) Ley 82-2010: Significará la Ley Núm. 82-2010, según enmendada conocida como “Ley de
-Política Pública de Diversificación Energética por Medio de la Energía Renovable Sostenible
-y Alterna en Puerto Rico”.
+(k) Ley 82-2010: Significará la Ley Núm. 82-2010, según enmendada conocida como
+“Ley de Política Pública de Diversificación Energética por Medio de la Energía
+Renovable Sostenible y Alterna en Puerto Rico”.
 
-(l) Ley 83: Significará la Ley Núm. 83 de 2 de mayo de 1941, según enmendada, conocida como
-“Ley de la Autoridad de Energía Eléctrica de Puerto Rico”.
+(l) Ley 83: Significará la Ley Núm. 83 de 2 de mayo de 1941, según enmendada, conocida
+como “Ley de la Autoridad de Energía Eléctrica de Puerto Rico”.
 
-(m)Ley 120-2018: Significará la Ley 120-2018, según enmendada, conocida como “Ley para
-Transformar el Sistema Eléctrico de Puerto Rico”.
+(m) Ley 120-2018: Significará la Ley 120-2018, según enmendada, conocida como “Ley
+para Transformar el Sistema Eléctrico de Puerto Rico”.
 
-(n) Microredes: Tiene el significado otorgado a dicho término en el Artículo 1.4 de la Ley 82-
-2010.
+(n) Microredes: Tiene el significado otorgado a dicho término en el Artículo 1.4 de la Ley
+82-2010.
 
-(o) Negociado: Significará el Negociado de Energía de Puerto Rico establecido en virtud del Plan
-de Reorganización de la Junta Reglamentadora de Servicio Público de Puerto Rico y de la Ley
-211-2018, antes Comisión de Energía de Puerto Rico creada por la Ley 57-2014, según
-enmendada, que es un ente independiente especializado encargado de reglamentar, supervisar
-y hacer cumplir la política pública energética del Gobierno de Puerto Rico.
+(o) Negociado: Significará el Negociado de Energía de Puerto Rico establecido en virtud
+del Plan de Reorganización de la Junta Reglamentadora de Servicio Público de Puerto
+Rico y de la Ley 211-2018, antes Comisión de Energía de Puerto Rico creada por la
+Ley 57-2014, según enmendada, que es un ente independiente especializado encargado
+de reglamentar, supervisar y hacer cumplir la política pública energética del Gobierno
+de Puerto Rico.
 
-(p) Plan integrado de recursos o “PIR”: Significará un plan que considere todos los recursos
-razonables para satisfacer la demanda de los servicios eléctricos durante determinado período
-de tiempo, incluyendo aquéllos relacionados a la oferta energética, ya sean los recursos
-existentes, tradicionales y/o nuevos, y aquellos relacionados a la demanda energética, tales
-como conservación y eficiencia energética, respuesta a la demanda o “demand response”, y la
-generación distribuida por parte del cliente industrial, comercial o residencial. Todo plan
-integrado de recursos (PIR) estará sujeto a las disposiciones de esta Ley y a las reglas
-establecidas por el Negociado, que deberá aprobar el mismo. Todo plan deberá hacerse con
-amplia participación ciudadana y de todos los grupos de interés.
+(p) Plan integrado de recursos o “PIR”: Significará un plan que considere todos los
+recursos razonables para satisfacer la demanda de los servicios eléctricos durante
+determinado período de tiempo, incluyendo aquéllos relacionados a la oferta
+energética, ya sean los recursos existentes, tradicionales y/o nuevos, y aquellos
+relacionados a la demanda energética, tales como conservación y eficiencia energética,
+respuesta a la demanda o “demand response”, y la generación distribuida por parte del
+cliente industrial, comercial o residencial. Todo plan integrado de recursos (PIR) estará
+sujeto a las disposiciones de esta Ley y a las reglas establecidas por el Negociado, que
+deberá aprobar el mismo. Todo plan deberá hacerse con amplia participación ciudadana
+y de todos los grupos de interés.
 
-(q) Programa de Política Pública Energética: Significará el Programa de Política Pública
-Energética del Departamento de Desarrollo Económico y Comercio de Puerto Rico, en virtud
-del Plan de Reorganización de la Junta Reglamentadora de Servicio Público de Puerto Rico y
-la Ley 211-2018, antes conocido como la Oficina Estatal de Política Pública Energética,
-encargado de desarrollar y difundir la política pública energética del Gobierno de Puerto Rico.
+(q) Programa de Política Pública Energética: Significará el Programa de Política
+Pública Energética del Departamento de Desarrollo Económico y Comercio de Puerto
+Rico, en virtud del Plan de Reorganización de la Junta Reglamentadora de Servicio
+Público de Puerto Rico y la Ley 211-2018, antes conocido como la Oficina Estatal de
+Política Pública Energética, encargado de desarrollar y difundir la política pública
+energética del Gobierno de Puerto Rico.
 
-(r) Prosumidor: Se refiere a todo usuario o consumidor del Sistema Eléctrico que cuente con la
-capacidad de generar energía eléctrica para su propio consumo y, a su vez, con la capacidad
-de suplir cualquier excedente de energía a través de la red eléctrica.
+(r) Prosumidor: Se refiere a todo usuario o consumidor del Sistema Eléctrico que cuente
+con la capacidad de generar energía eléctrica para su propio consumo y, a su vez, con
+la capacidad de suplir cualquier excedente de energía a través de la red eléctrica.
 
-(s) Servicio Eléctrico: Se refiere al conjunto de actividades que comprenden un sistema eléctrico
-y que permiten a un cliente recibir y consumir energía eléctrica. El término servicio eléctrico
-incluye, pero no se limita a, todas aquellas actividades relacionadas a la generación,
-transmisión, distribución, comercialización, facturación, almacenamiento y trasbordo de
-energía eléctrica.
+(s) Servicio Eléctrico: Se refiere al conjunto de actividades que comprenden un sistema
+eléctrico y que permiten a un cliente recibir y consumir energía eléctrica. El término
+servicio eléctrico incluye, pero no se limita a, todas aquellas actividades relacionadas
+a la generación, transmisión, distribución, comercialización, facturación,
+almacenamiento y trasbordo de energía eléctrica.
 
-(t) Transacción(es) de la AEE: Cualquiera y toda transacción mediante la cual la AEE o el
-Gobierno de Puerto Rico establezca una o más Alianzas con respecto a cualquier función,
-servicio o instalación de la AEE o un Contrato de Venta de los activos de la AEE relacionados
-a la generación de energía, y que se lleve a cabo conforme a las disposiciones de la Ley 29-
-2009, y la Ley 120-2018.
+(t) Transacción(es) de la AEE: Cualquiera y toda transacción mediante la cual la AEE o
+el Gobierno de Puerto Rico establezca una o más Alianzas con respecto a cualquier
+función, servicio o instalación de la AEE o un Contrato de Venta de los activos de la
+AEE relacionados a la generación de energía, y que se lleve a cabo conforme a las
+disposiciones de la Ley 29-2009, y la Ley 120-2018.
+
+[Enmiendas: Ley 176-2025]
 
 Artículo 1.3. — El Sistema Eléctrico de Puerto Rico. (22 L.P.R.A. § 1141b)
 
@@ -388,7 +399,6 @@ se fundamenta el desarrollo sostenible del pueblo puertorriqueño, por lo que to
 del Sistema Eléctrico son de interés público e importancia estratégica para toda función privada o
 gubernamental. Sin embargo, a partir de la aprobación de esta Ley, la Autoridad no poseerá el
 derecho exclusivo de producir, transmitir, distribuir y comercializar el suministro de energía
-
 eléctrica. El Sistema Eléctrico de Puerto Rico funcionará de manera abierta y no discriminatoria,
 pero sujeto a la regulación del Negociado de Energía de Puerto Rico.
 
@@ -397,36 +407,31 @@ Artículo 1.4. — Principios rectores del Sistema Eléctrico de Puerto Rico. (2
 
 Las actividades o funciones relacionadas con el servicio de electricidad se regirán por
 principios de eficiencia, calidad, continuidad, adaptabilidad, imparcialidad, solidaridad y equidad.
+i) El principio de eficiencia obliga a la correcta asignación y utilización de los recursos de tal
 
-i) El principio de eficiencia obliga a la correcta asignación y utilización de los recursos
-de tal forma que se garantice la prestación del servicio al menor costo económico
-posible y a que las inversiones en el desarrollo de los recursos que componen el Sistema
-Eléctrico respondan a las mejores prácticas de la industria;
+forma que se garantice la prestación del servicio al menor costo económico posible y a que las
+inversiones en el desarrollo de los recursos que componen el Sistema Eléctrico respondan a las
+mejores prácticas de la industria;
+ii) En virtud del principio de calidad, el servicio eléctrico debe cumplir con los requisitos técnicos
+y los estándares de confiabilidad y calidad que se establezcan para él;
+iii) El principio de continuidad implica que el servicio se deberá prestar aun en casos de quiebra,
+liquidación, intervención, sustitución o terminación de contratos de las empresas responsables
+del mismo, sin interrupciones diferentes a las programadas por razones técnicas, fuerza mayor,
 
-ii) En virtud del principio de calidad, el servicio eléctrico debe cumplir con los requisitos
-técnicos y los estándares de confiabilidad y calidad que se establezcan para él;
-
-iii) El principio de continuidad implica que el servicio se deberá prestar aun en casos de
-quiebra, liquidación, intervención, sustitución o terminación de contratos de las
-empresas responsables del mismo, sin interrupciones diferentes a las programadas por
-razones técnicas, fuerza mayor, caso fortuito, o por las sanciones impuestas al
-consumidor por el incumplimiento de sus obligaciones;
-
-iv) El principio de adaptabilidad conduce a la incorporación de los avances de la ciencia y
-de la tecnología que aporten mayor calidad y eficiencia en la prestación del servicio al
-menor costo económico;
-
-v) El principio de imparcialidad exige, dentro de las mismas condiciones, un tratamiento
-igual para los consumidores, independientemente de su condición social y poder
-adquisitivo o de las condiciones y características técnicas de la prestación del servicio;
-
-vi) El principio de solidaridad entiende que al diseñar el régimen tarifario se tendrá en
-cuenta el objetivo de que los precios del servicio eléctrico sean asequibles para todos
-los consumidores, en especial aquellos de menores ingresos;
-
-vii) El principio de equidad promueve que se alcance una cobertura equilibrada y adecuada
-en los servicios de energía en las diferentes regiones y sectores de la isla, para garantizar
-la satisfacción de las necesidades básicas de toda la población.
+caso fortuito, o por las sanciones impuestas al consumidor por el incumplimiento de sus
+obligaciones;
+iv) El principio de adaptabilidad conduce a la incorporación de los avances de la ciencia y de la
+tecnología que aporten mayor calidad y eficiencia en la prestación del servicio al menor costo
+económico;
+v) El principio de imparcialidad exige, dentro de las mismas condiciones, un tratamiento igual
+para los consumidores, independientemente de su condición social y poder adquisitivo o de las
+condiciones y características técnicas de la prestación del servicio;
+vi) El principio de solidaridad entiende que al diseñar el régimen tarifario se tendrá en cuenta el
+objetivo de que los precios del servicio eléctrico sean asequibles para todos los consumidores,
+en especial aquellos de menores ingresos;
+vii) El principio de equidad promueve que se alcance una cobertura equilibrada y adecuada en los
+servicios de energía en las diferentes regiones y sectores de la isla, para garantizar la
+satisfacción de las necesidades básicas de toda la población.
 
 Artículo 1.5. — Política Pública Energética 2050. (22 L.P.R.A. § 1141d)
 
@@ -441,35 +446,43 @@ energía para que dichos derechos, rentas, tarifas y cualquier otro tipo de carg
 acerquen lo más posible a la meta aspiracional de veinte (20) centavos el kilovatio hora
 incluido en el Plan Fiscal Certificado para la Autoridad de Energía Eléctrica de Puerto
 Rico. En última instancia, el Negociado será responsable de asegurar que los derechos,
-
 rentas, tarifas y cualquier otro tipo de cargo cobrados por una compañía de energía sean
 justos y razonables y consistentes con prácticas fiscales y operacionales acertadas que
 proporcionen un servicio confiable, al menor costo razonable;
+
 (b) Asegurar al pueblo de Puerto Rico la disponibilidad de abastos e insumos energéticos;
 2) Modelo de Servicio Eléctrico
+
 (a) Promover los cambios necesarios para transformar al Sistema Eléctrico en uno que
 responda a las necesidades energéticas de Puerto Rico en el Siglo XXI;
+
 (b) Velar por la implantación de estrategias para lograr eficiencia en la generación,
 transmisión y distribución de la energía eléctrica, de manera que se asegure su
 disponibilidad y su suministro a un costo asequible, justo y razonable;
+
 (c) Utilizar adecuadamente todas las aportaciones, subsidios o contribuciones directas o
 indirectas de servicio eléctrico conforme a los objetivos para los cuales fueron creadas;
+
 (d) Establecer las consecuencias penales, tanto a nivel personal como a nivel corporativo,
 por el incumplimiento con los mandatos legales por parte de las compañías de servicio
 eléctrico o por parte de cualquier persona, natural o jurídica, que directa o
 indirectamente intervenga en la prestación del servicio eléctrico;
+
 (e) Establecer un modelo de Sistema Eléctrico en el que se maximice el aprovechamiento
 de los recursos energéticos disponibles y se empodere al consumidor a que forme parte
 de la cartera de recursos energéticos mediante la adopción de estrategias de eficiencia
 energética, respuesta a la demanda, la instalación de generadores distribuidos, entre
 otras;
+
 (f) Diseñar una red eléctrica que contemple el desarrollo e integración de comunidades
 solares, el trasbordo de energía y la creación de microredes, cooperativas eléctricas o
 cooperativas de energía, como alternativas y herramientas para aumentar el acceso a
 energía renovable, y para contribuir a su resiliencia ante desastres naturales;
+
 (g) Asegurar que el establecimiento e implementación de la política pública energética sea
 un proceso continuo de planificación, consulta, ejecución, evaluación y mejoramiento
 en todos los asuntos energéticos;
+
 3) Regulador de Energía y Regulación Basada en el Rendimiento
 (a) El Negociado de Energía será la entidad independiente encargada de regular el mercado
 de energía en Puerto Rico. El Negociado contará con amplios poderes y deberes, así
@@ -485,7 +498,6 @@ la red eléctrica, así como los planes elaborados para satisfacer dichas necesi
 regulación tarifaria a base de los costos del servicio (“cost-based regulation”) para el
 cumplimiento y la implementación de las métricas y los objetivos establecidos en esta
 Ley;
-
 (d) Cuando así lo estime apropiado, en los procesos de regulación tarifaria, el Negociado
 establecerá mecanismos de incentivos y penalización basados en métricas de
 desempeño a las compañías de servicio eléctrico y de cumplimiento fiel con las órdenes
@@ -504,6 +516,7 @@ oceánica, entre otras tecnologías de generación sustentables para maximizar s
 5) Programas de Generación de Energía, Eficiencia y Respuesta a la Demanda
 (a) Reducir nuestra dependencia en fuentes de energía derivadas de combustibles fósiles,
 y desarrollar planes a corto, mediano y largo plazo que permitan establecer una cartera
+
 de energía balanceada y óptima basada en el desarrollo de energía renovable para el
 Sistema Eléctrico de Puerto Rico;
 (b) Requerir que las unidades de generación a base de combustibles fósiles, tanto existentes
@@ -527,18 +540,15 @@ en la industria de servicio eléctrico;
 energética que contemplen metas a corto, mediano y largo plazo e incentiven a los
 clientes a consumir de manera eficiente con un enfoque que resulte en una reducción
 de costos, reducción en el consumo eléctrico, mayor estabilidad y confiabilidad;
-
 6) Responsabilidad Ambiental
 (a) El Gobierno de Puerto Rico, sus agencias, municipios y corporaciones públicas, así
 como de toda persona natural o jurídica, cumplirán con todas las leyes y reglamentos
 ambientales aplicables, en aras de mejorar la calidad de vida de todos los
 puertorriqueños y de los ecosistemas de Puerto Rico;
-
-(b) Reducir agresivamente el uso de combustibles fósiles, minimizar las emisiones de
-gases de efecto de invernadero y apoyar las iniciativas de Puerto Rico con respecto a
-la problemática del cambio climático en las vertientes de mitigación, adaptación y
+(b) Reducir agresivamente el uso de combustibles fósiles, minimizar las emisiones de gases
+de efecto de invernadero y apoyar las iniciativas de Puerto Rico con respecto a la
+problemática del cambio climático en las vertientes de mitigación, adaptación y
 resiliencia;
-
 7) Uso de la Energía en el Sector Público
 (a) El Gobierno de Puerto Rico, sus agencias, municipios y corporaciones públicas serán
 un consumidor eficiente y responsable y promoverá la conservación y la eficiencia
@@ -548,10 +558,10 @@ como en la ciudadanía en general;
 a luces electroluminiscentes (“light emitting diode”, LED, por sus siglas en inglés) o
 renovables, a fin de reducir el costo general de la iluminación a nivel municipal y
 estatal;
-
 8) Energía Distribuida, Almacenamiento de Energía e Integración de Tecnología
 (a) Asegurar la integración de energía renovable al Sistema Eléctrico de forma segura,
 confiable, a un costo razonable, e identificar las tecnologías y los lugares aptos para
+
 viabilizar la integración en atención a los mejores intereses de Puerto Rico, tales como
 sistemas de relleno sanitario no operacionales y aquellos terrenos previamente
 contaminados; procurar que se lleven a cabo las mejoras necesarias para cumplir con
@@ -570,7 +580,6 @@ adopción de medidas concretas de seguridad cibernética de manera que puedan
 prevenir y manejar efectivamente los ataques cibernéticos;
 (e) Realizar los estudios correspondientes para establecer los objetivos específicos de
 almacenamiento de energía que mejor se adapten a las necesidades de Puerto Rico;
-
 9) Diseño de la infraestructura, resiliencia, mantenimiento y seguridad
 (a) Garantizar la seguridad y confiabilidad de la infraestructura eléctrica mediante la
 utilización de herramientas tecnológicas modernas que propulsen una operación
@@ -580,11 +589,9 @@ fenómenos atmosféricos y otros desastres, procurando aplicar y adoptar código
 diseño que cumplan con las normas vigentes reconocidas a nivel Nacional, así como
 los requisitos de seguridad en los postes de distribución que tengan infraestructura
 eléctrica, de telecomunicaciones, y otros;
-
 (c) Planificar el Sistema Eléctrico abordando las interdependencias entre el sistema de
 energía eléctrica y otras instalaciones de servicios indispensables, para contrarrestar los
 efectos de la pérdida de energía;
-
 (d) Realizar los estudios de planificación pertinentes a los voltajes operacionales del
 sistema de transmisión y distribución, de manera que se pueda asegurar una operación
 confiable del mismo; especificar y mantener un inventario de componentes del Sistema
@@ -593,7 +600,6 @@ Unidos Continentales, que facilite el reemplazo de los mismos por mantenimiento
 regular o por daños ocasionados por eventos mayores, tales como tormentas y
 huracanes; disponiéndose, que no se excluye el posible uso de Volt-Var Optimization
 de voltaje como una tecnología de eficiencia.
-
 (e) Mantener la infraestructura eléctrica en condiciones óptimas para asegurar la
 confiabilidad, resiliencia y seguridad del servicio eléctrico; se requerirá que los
 proveedores de servicio eléctrico presenten anualmente planes de aseguramiento
@@ -631,7 +637,6 @@ iniciales:
 
 de transmisión y distribución de la red para desarrollar un sistema robusto, flexible que pueda
 integrar nuevas tecnologías, generación distribuida, fuentes de energía renovable, mecanismos
-
 de eficiencia energética y provea a los consumidores alternativas en el sector energético
 maximizando los recursos estatales y federales disponibles.
 2) Promover el uso de centrales eléctricas de menor escala, que tengan la capacidad de operar con
@@ -648,9 +653,11 @@ detrás del contador (“behind-the-meter”), entre otros mecanismos disponible
 disponibles en un futuro.
 5) Establecer prioridades en el mantenimiento de la infraestructura del Sistema Eléctrico y crear
 programas de manejo de vegetación.
+
 6) Requerir a las compañías de servicio eléctrico adoptar medidas de seguridad cibernética para
 prevenir y manejar efectivamente los ataques cibernéticos que puedan afectar las redes de
 tecnología de la información y operativa.
+
 7) Mientras la tecnología permita sin comprometer la confiabilidad, estabilidad, continuidad del
 sistema eléctrico, reducir el uso de combustibles fósiles para la generación de energía,
 mediante la integración de energía renovable de forma ordenada y progresiva, garantizando la
@@ -658,20 +665,25 @@ estabilidad del Sistema Eléctrico a un costo razonable mientras se maximizan lo
 energía renovable a corto, mediano y largo plazo. Para ello, se establece una Cartera de Energía
 Renovable con el fin de alcanzar un cien por ciento (100%) de la producción para suplir la
 demanda en o antes del 2050.
+
 8) Facilitar la interconexión de generación distribuida a la red eléctrica por cualquier mecanismo
 disponible, incluyendo, pero sin limitarse a la generación distribuida, fuentes de energía
 renovable, medición neta y el uso de microredes mediante la implementación de los
 mecanismos, estrategias y tecnologías disponibles en la industria eléctrica para estos
 propósitos.
+
 9) Impulsar el uso de tecnología para almacenamiento de energía en todos los niveles de
 consumidores para facilitar y acelerar la integración de fuentes de energía renovable y
 capitalizar su capacidad como mecanismo de energía distribuida.
+
 10) Promover programas de respuesta a la demanda y eficiencia energética con un calendario
 definido e incentivos para viabilizar los programas a corto, mediano y largo plazo enfocándose
 en los beneficios que tales programas proveen a los consumidores y al Sistema Eléctrico.
+
 11) Uniformar el equipo y el diseño con los parámetros del USDA Rural Utilities Service (RUS),
 cuando sea factible y apropiado, para ayudar con el reemplazo en situaciones regulares y de
 emergencia;
+
 12) Robustecer las facultades y funciones del Negociado de Energía de Puerto Rico para viabilizar
 y ejecutar la implementación de la política pública energética de Puerto Rico concediéndole
 mayor autonomía presupuestaria, ampliando sus poderes para investigar, incentivar, fiscalizar
@@ -694,6 +706,7 @@ transmisión y distribución de la energía eléctrica, son funciones estratégi
 tiene un interés legítimo. Por tal razón, el Gobierno de Puerto Rico, por sí o a través de la Autoridad
 u otra corporación pública afiliada a la Autoridad, mantendrá la titularidad sobre los activos
 relacionados a la transmisión y distribución y podrá retener la titularidad sobre los activos de
+
 generación legados. La Autoridad delegará o transferirá la operación, administración y/o
 mantenimiento de las funciones de , generación, transmisión y distribución, comercialización y
 operación del Sistema Eléctrico mediante contratos otorgados y perfeccionados según lo dispuesto
@@ -725,7 +738,6 @@ o afiliada, podrá controlar el cincuenta por ciento (50%) o más de la capacida
 de generación, con excepción de la Autoridad, y solo cuando se trate de activos de generación
 legados. No obstante, la Autoridad deberá transferir su función de operación, administración
 y/o mantenimiento de activos de generación legados en o antes del 31 de diciembre de 2020.
-
 El porcentaje máximo que una compañía de servicio eléctrico, su subsidiaria o afiliada podrá
 controlar de la capacidad de activos de generación podrá ser revisado por el Negociado para
 impedir el establecimiento de un monopolio en la generación, pero en ningún caso podrá
@@ -734,6 +746,7 @@ compañías de servicio eléctrico, los generadores distribuidos y las microrede
 soliciten, tendrán el derecho de exigir la interconexión a la red de transmisión y/o distribución
 en condiciones no discriminatorias, cuando ello sea técnicamente factible, consistente con el
 Plan Integrado de Recursos y la reglamentación del Negociado así lo permita.
+
 (b) Concesión de la transmisión, distribución y venta de energía, así como de la operación del
 sistema. Al 31 de diciembre de 2019 o a la fecha más próxima a esta, la Autoridad deberá, al
 amparo de lo dispuesto en esta Ley, la Ley 120-2018, la Ley 29-2009, y los reglamentos
@@ -741,6 +754,7 @@ correspondientes, perfeccionar uno o varios Contratos de Alianza, mediante los c
 transfieren las funciones de transmisión, distribución, así como la venta de la energía eléctrica,
 la operación del Centro de Control Energético y todas aquellas actividades relacionadas a estas
 funciones. Lo aquí dispuesto no impide que las concesiones de las diferentes funciones se
+
 lleven a cabo de manera separada y en fechas distintas. La Autoridad retendrá el personal que
 fuere necesario para cumplir con su responsabilidad como Entidad Gubernamental
 Participante, según dicho término es definido en la Ley 29-2009 de asistir a la Autoridad para
@@ -770,7 +784,6 @@ Artículo 1.9. — Planificación a largo plazo del Sistema Eléctrico. (22 L.P.
 
 (1) General. La planificación a largo plazo del Sistema Eléctrico es un elemento indispensable
 para implementar la Política Pública Energética adoptada en esta Ley y facilitar que el Sistema
-
 Eléctrico permita el desarrollo sostenible del pueblo de Puerto Rico. Dicha planificación
 consistirá de un Plan Integrado de Recursos, de conformidad con lo dispuesto en esta Ley, la
 Ley 57-2014 y la Ley 83. El Plan Integrado de Recursos será elaborado por la compañía de
@@ -784,8 +797,10 @@ pública adoptada por la Asamblea Legislativa en la Sección 3 de la Ley 120-201
 13 de la Ley 29-2009 en cuanto a las protecciones y consideraciones aplicables a los Contratos
 de Alianza, y la política pública enunciada en esta Ley. El Negociado podrá otorgar dispensas
 o exenciones al Plan Integrado de Recursos por justa causa.
+
 (2) Término y revisión continua. El Plan Integrado de Recursos contemplará un horizonte de
 planificación de hasta veinte (20) años. El Plan Integrado de Recursos describirá la
+
 combinación de recursos de suministro de energía y de conservación que satisfaga a corto,
 mediano y largo plazo las necesidades actuales y futuras del sistema energético de Puerto Rico
 y de sus clientes al menor costo razonable. El Plan Integrado de Recursos deberá ser revisado
@@ -802,11 +817,11 @@ industria eléctrica.
 (3) Contenido del Plan Integrado de Recursos. Todo plan integrado de recursos incluirá, pero no
 se limitará a:
 
-(A) Una gama de pronósticos de la demanda futura establecidos mediante el uso de métodos
-que examinen el efecto de las fuerzas económicas en el consumo de electricidad, así
-como el efecto del uso de los terrenos al amparo del Plan de Uso de Terrenos para
-Puerto Rico vigente, y de los cambios de dirección, el tipo y la eficiencia de la
-electricidad y sus usos finales.
+(A) Una gama de pronósticos de la demanda futura establecidos mediante el uso de
+métodos que examinen el efecto de las fuerzas económicas en el consumo de
+electricidad, así como el efecto del uso de los terrenos al amparo del Plan de Uso de
+Terrenos para Puerto Rico vigente, y de los cambios de dirección, el tipo y la eficiencia
+de la electricidad y sus usos finales.
 
 (B) Una evaluación de los recursos de conservación disponibles en el mercado, incluyendo
 el manejo de demanda eléctrica, así como una evaluación de los programas vigentes y
@@ -819,28 +834,24 @@ convencionales que estén disponibles en el mercado.
 (E) Una evaluación comparativa de los recursos de suministro de energía, y de transmisión
 
 y distribución.
-
 (F) Una evaluación de la combinación de recursos que se designan para promover
+
 diversificación de fuentes de energía; estabilizar los costos energéticos; y mejorar la
 confiabilidad y estabilidad de la red eléctrica.
-
 (G) Una evaluación de las plantas o instalaciones eléctricas existentes de la Autoridad y
 privadas o concesionadas, que estime las mejoras en la infraestructura y en la eficiencia
 operacional de las plantas generatrices, su vida útil y la fecha de retiro y costos de
 decomiso de las mismas, si fuere aplicable.
-
 (H) Evaluación de impactos ambientales de la Autoridad y las compañías de servicio
 eléctrico relacionados a emisiones al aire y consumo de agua, desperdicios sólidos, y
 otros factores ambientales como el cambio climático.
-
 (I) Evaluación de la interconexión de proyectos de generación distribuida y energía
 renovable a la red eléctrica para cumplir con la Ley 82-2010, según enmendada, y de
 otros productores independientes.
-
 (J) Proyecciones sobre integración de recursos de generación distribuida a la red eléctrica.
 (K) Identificación de instalaciones de servicios indispensables en toda la isla y medidas a
-
 implementarse para que el servicio eléctrico a dichas instalaciones sea más resiliente
+
 tales como el establecimiento de microredes, generación distribuida y soterrado de
 líneas de distribución.
 (L) Una evaluación de las acciones necesarias para implementar las metas sobre sistemas
@@ -885,18 +896,22 @@ otras jurisdicciones;
 distribuidos y productores de energía independiente a la red eléctrica;
 (e) Asegurar la continuidad y confiabilidad del servicio eléctrico, facilitando y promoviendo la
 construcción de infraestructura eficiente y resiliente;
-(f) Cumplir cabalmente con las normas, reglamentos, órdenes, mandatos, solicitudes y
-penalidades emitidas por el Negociado en el ejercicio de sus deberes de regular y fiscalizar el
-sistema eléctrico de la isla, y abstenerse de toda acción que pueda negar, paralizar, entorpecer,
-retrasar u obstaculizar las órdenes del Negociado;
+
+(f) Cumplir cabalmente con las normas, reglamentos, órdenes, mandatos, solicitudes y penalidades
+emitidas por el Negociado en el ejercicio de sus deberes de regular y fiscalizar el sistema
+eléctrico de la isla, y abstenerse de toda acción que pueda negar, paralizar, entorpecer, retrasar
+u obstaculizar las órdenes del Negociado;
+
 (g) Cumplir con toda legislación y regulación ambiental aplicable, incluyendo, pero sin limitarse
 a, los Estándares de Mercurio y Tóxicos de Aire (conocido en inglés como los “Mercury and
 Air Toxic Standards” o M.A.T.S.), fiscalizados por la Agencia de Protección Ambiental de
 Estados Unidos (EPA, por sus siglas en inglés).
+
 (h) Establecer, con la aprobación del Negociado, una factura de energía eléctrica para cada tipo de
 cliente que identifique de manera clara y detallada las categorías de los diferentes cargos y
 créditos al consumidor conforme lo establezca el Negociado. La factura deberá ser totalmente
 transparente y deberá ser aprobada por el Negociado.
+
 (i) Proveer documentos e información que sean solicitados por los clientes, con excepción de: (i)
 información que sea privilegiada a tenor con lo dispuesto en las Reglas de Evidencia de Puerto
 Rico; (ii) información relacionada con la negociación de convenios colectivos, con disputas
@@ -916,28 +931,25 @@ entenderla;
 
 (j) Tener y mantener un portal de Internet con acceso libre de costo, a través del cual se provea,
 como mínimo, lo siguiente:
-(i) Una plataforma para pagar las facturas, examinar el historial del consumo,
-verificar el patrón de uso, y obtener información relacionada con la factura tal
-como la lectura del contador al iniciarse y terminar el período de facturación,
-las fechas y los días comprendidos en el período, la constante del contador, la
-tarifa, la fecha de la próxima lectura, así como cualquier otro dato que facilite
-la verificación de la lectura;
-(ii) datos en tiempo real relacionados con la capacidad y el margen de reserva de
-energía;
-(iii) estatus de los procesos internos para implantar los cambios requeridos con
-legislación para reformar el sistema energético de Puerto Rico;
-(iv) Acceso a una plataforma mediante la cual los clientes puedan solicitar
-información y documentos públicos que no se encuentren disponibles en el
-portal;
+(i) Una plataforma para pagar las facturas, examinar el historial del consumo, verificar el
+patrón de uso, y obtener información relacionada con la factura tal como la lectura del
+contador al iniciarse y terminar el período de facturación, las fechas y los días
+comprendidos en el período, la constante del contador, la tarifa, la fecha de la próxima
+lectura, así como cualquier otro dato que facilite la verificación de la lectura;
+(ii) datos en tiempo real relacionados con la capacidad y el margen de reserva de energía;
+(iii) estatus de los procesos internos para implantar los cambios requeridos con legislación
+para reformar el sistema energético de Puerto Rico;
+(iv) Acceso a una plataforma mediante la cual los clientes puedan solicitar información y
+documentos públicos que no se encuentren disponibles en el portal;
 
 (k) Notificar al público, con por lo menos cuarenta y ocho (48) horas de antelación, sobre
 interrupciones del servicio programadas, a través de su portal de Internet, por las redes sociales,
 y cualquier otro medio de comunicación.
 
-(l) Cumplir con un plan integrado de recursos de acuerdo a los parámetros y requisitos
-establecidos por el Negociado de conformidad con la política pública energética.
+(l) Cumplir con un plan integrado de recursos de acuerdo a los parámetros y requisitos establecidos
+por el Negociado de conformidad con la política pública energética.
 
-(m)Cuando los cargos contenidos en una factura incluyan tres (3) o más mensualidades vencidas
+(m) Cuando los cargos contenidos en una factura incluyan tres (3) o más mensualidades vencidas
 por servicios que, por error u omisión de la compañía de energía, no fueron previamente
 facturados, esta deberá ofrecerle al cliente un plan de pago razonable en atención a su
 capacidad económica. No obstante lo anterior, las compañías de energía tendrán un máximo
@@ -981,6 +993,7 @@ generación, de nueva construcción o existente, a la fecha de aprobación de es
 sea una que opere exclusivamente con fuentes de energía renovable, deberá tener la capacidad
 de operar a base de dos (2) o más combustibles, donde uno de estos debe ser gas natural,
 considerando que a partir de la aprobación de esta Ley, se prohíbe la concesión de nuevos
+
 contratos y/o permisos para el establecimiento de plantas de generación de energía a base de
 carbón, y que ningún permiso o enmienda a contrato existente a la fecha de aprobación de esta
 Ley podrá autorizar o contemplar la quema de carbón como fuente para la generación de
@@ -994,7 +1007,6 @@ inicial aquellos Contratantes que optaron por modernizar las plantas deberán su
 plantas altamente eficientes en un periodo que no excederá de cinco (5) años a partir de
 culminado el periodo inicial. No obstante, esto no aplicará a los operadores de los activos de
 generación legados.
-
 (b) Contratos de Compra de Energía. Todo contrato de compra de energía o toda enmienda o
 extensión a un contrato de compra de energía otorgado previo a la aprobación de la Ley 57-
 2014, entre la Autoridad, o el Contratante de la red de transmisión y distribución, y cualquier
@@ -1003,20 +1015,17 @@ Artículo 6.32 de la Ley 57-2014 y la reglamentación adoptada por el Negociado 
 dicho Artículo. No obstante, cuando un contrato de compra de energía forme parte de una
 Transacción de la AEE, bastará el Certificado de Cumplimiento de Energía conforme a lo
 dispuesto en la Ley 120-2018.
-El Negociado deberá establecer parámetros claros sobre precios, ajustes, escaladores y
-margen de ganancia para los contratos de compra de energía. Dichos parámetros serán
-conforme con los escaladores o ajustes de precios utilizados normalmente por la industria para
-estos fines, así como con cualquier otro parámetro o metodología para regular la ganancia
-
-atribuible al contrato de compra de energía para asegurar que dicho contrato sea por un precio
-adecuado y razonable. Ninguna Compañía de Energía realizará ganancia alguna atribuible al
-combustible. El margen de ganancia de los generadores independientes en los acuerdos de
-compra de energía cumplirá con los parámetros establecidos por el Negociado.
-
-Ningún contrato para el establecimiento de nuevas plantas de generación podrá
-constituir un impedimento para el cumplimiento con la cartera de energía renovable y la
-integración de generación distribuida, microredes o cooperativas de energía.
-
+El Negociado deberá establecer parámetros claros sobre precios, ajustes, escaladores y margen
+de ganancia para los contratos de compra de energía. Dichos parámetros serán conforme con
+los escaladores o ajustes de precios utilizados normalmente por la industria para estos fines,
+así como con cualquier otro parámetro o metodología para regular la ganancia atribuible al
+contrato de compra de energía para asegurar que dicho contrato sea por un precio adecuado y
+razonable. Ninguna Compañía de Energía realizará ganancia alguna atribuible al combustible.
+El margen de ganancia de los generadores independientes en los acuerdos de compra de energía
+cumplirá con los parámetros establecidos por el Negociado.
+Ningún contrato para el establecimiento de nuevas plantas de generación podrá constituir un
+impedimento para el cumplimiento con la cartera de energía renovable y la integración de
+generación distribuida, microredes o cooperativas de energía.
 Los contratos de compra de energía se otorgarán considerando las metas y mandatos
 establecidos en la Cartera de Energía Renovable, que obligan a una transición de la generación
 de energía anclada en combustibles fósiles, a la integración agresiva de energía renovable,
@@ -1029,6 +1038,7 @@ mantener dicha reserva, asegurando la continuidad y confiabilidad del servicio e
 Puerto Rico.
 (d) Energía Renovable. La Autoridad, o el Contratante de la red de transmisión y distribución,
 deberá maximizar el uso de energía renovable, en cumplimento con las leyes locales y federales
+
 aplicables, asegurando su integración a la red eléctrica de forma segura y confiable, y
 garantizando la estabilidad de la red de transmisión y distribución de energía, por ejemplo,
 permitiendo la instalación del equipo y tecnología necesaria para asegurar la conexión a la red
@@ -1054,7 +1064,6 @@ Negociado. La Autoridad, o el Contratante de la red de transmisión y distribuci
 las maneras más efectivas y económicas de hacer que la infraestructura eléctrica de Puerto
 Rico sea más distribuida, inteligente, resiliente, confiable, y que se fomente el uso y la
 integración estratégica de tecnologías y prácticas energéticas sostenibles, de conformidad con
-
 la reglamentación del Negociado. En el cumplimiento de este deber, la Autoridad o el
 Contratante de la red de transmisión y distribución, llevará a cabo la planificación,
 construcción y actualización de los sistemas de distribución para asegurar el despliegue
@@ -1075,9 +1084,9 @@ permisos, consultas, variaciones, endosos, certificaciones, concesiones y/o
 autorizaciones para los proyectos de energía renovable provisto bajo esta Ley, es sin
 perjuicio para el proponente de un proyecto de energía renovable, del beneficio del
 trámite expedito de permisos que pueda obtener mediante la designación de su proyecto
+
 como un proyecto crítico a tenor con lo dispuesto en el Artículo V del Puerto Rico
 Oversight, Management, and Economic Stability Act (PROMESA).
-
 (2) La Oficina de Gerencia de Permisos y las agencias concernidas podrán atender
 solicitudes de permisos, consultas, variaciones, endosos, certificaciones, concesiones
 y/o autorizaciones para proyectos de energía renovable utilizando los procesos
@@ -1166,18 +1175,21 @@ Sistema Eléctrico, la Autoridad o el Contratante de la red de transmisión y di
 que se lleven a cabo las mejoras específicas al Sistema Eléctrico para que este sea robusto,
 resiliente y estable, conforme a las prioridades de modernización y reconstrucción que se
 establecen a continuación:
-(a) Reemplazar las torres de transmisión eléctrica temporalmente instaladas por monopostes y los
 
+(a) Reemplazar las torres de transmisión eléctrica temporalmente instaladas por monopostes y los
 postes con un material y diseño resistente a vientos sostenidos de 150 mph y evitar su
 sobrecarga.
+
 (b) Reemplazar y mantener los sistemas de anclaje de la infraestructura de transmisión para
 mantener la resiliencia del sistema.
+
 (c) Implementar programas para mitigar la corrosión de la infraestructura de la red eléctrica.
 (d) Reforzar los activos de las subestaciones, incluyendo los transformadores, interruptores de
+
 circuito, aparatos y accesorios electrónicos (“switch gear”) y, especialmente, el equipo de
 control tales como los interruptores de protección (“relays”) y los equipos de comunicación.
-(e) Mantener la estandarización y compatibilidad del voltaje de la infraestructura de transmisión
-y distribución con los estados de la Nación.
+(e) Mantener la estandarización y compatibilidad del voltaje de la infraestructura de transmisión y
+distribución con los estados de la Nación.
 (f) Realizar una segmentación sincronizada y planificación selectiva del sistema de transmisión
 que incluya una diversificación de generación, unidades de respuesta de arranque (“black-start
 capable units”) y se considere la carga, de forma que en se pueda mantener una generación
@@ -1191,31 +1203,26 @@ altamente eficiente y con al menos dos (2) combustibles fósiles, donde al menos
 debe ser gas natural, que minimicen los gases de efecto de invernadero excluyendo el uso de
 carbón y que integren generación distribuida, incluyendo fuentes de energía renovable para
 reducir significativamente los costos de producción y la dependencia en combustibles fósiles.
-
 (i) Integrar el uso de microredes como medio para hacer el Sistema Eléctrico más resiliente ante
 eventos mayores, tales como tormentas y huracanes, permitiendo la continuidad del servicio o
 un rápido restablecimiento del mismo a instalaciones de servicios indispensables, sectores
 industriales y áreas remotas para facilitar la integración de generación distribuida, robustecer
 el sistema y evitar la interdependencia de servicios.
-
 (j) Evaluar la viabilidad de sustituir la generación existente mediante la integración de activos de
 generación de menor escala, más flexibles e inteligentes que puedan producir energía más
 eficientemente, a un costo menor, y que reduzcan y respondan efectivamente a las fallas críticas
 del sistema.
-
 (k) Evaluar la viabilidad de reubicar las líneas de transmisión donde se facilite su fácil y pronto
 acceso para su reparación y mantenimiento.
-
 (l) Realizar las obras necesarias para la reubicación, elevación e impermeabilización de las
-subestaciones ubicadas en zonas inundables por encima del que sea mayor entre el “Base
-Flood Elevation” (BFE, por sus siglas en inglés) +3.0 pies o .02% del nivel de inundación
-(“flood elevation”).
-
-(m)Determinar la carga segura (“safe load”) que los postes de transmisión pueden sostener.
+subestaciones ubicadas en zonas inundables por encima del que sea mayor entre el “Base Flood
+Elevation” (BFE, por sus siglas en inglés) +3.0 pies o .02% del nivel de inundación (“flood
+elevation”).
+(m) Determinar la carga segura (“safe load”) que los postes de transmisión pueden sostener.
 (n) Uniformar el equipo y el diseño con los parámetros del USDA Rural Utilities Service (RUS),
-
 cuando sea factible y apropiado, para ayudar con el reemplazo en situaciones regulares y de
 emergencia.
+
 (o) Adoptar tecnologías, en coordinación con el Negociado de Energía, que puedan mejorar la
 estabilidad del sistema, su resiliencia, eficiencia y habilidad para integrar generación
 distribuida y energía renovable a la red, siempre y cuando la utilización de los recursos
@@ -1224,6 +1231,7 @@ Management System” (DERMS, por sus siglas en inglés), el “Advanced Distribu
 Management System” (ADMS, por sus siglas en inglés); “Fault Location Isolation and Service
 Restoration” (FLISR, por sus siglas en inglés); el “Volt-Var Optimization” (VVO, por sus
 siglas en inglés); y otras tecnologías.
+
 (p) Adoptar tecnologías que mejoren los servicios al cliente, incluyendo y sin limitarse, al uso de
 contadores inteligentes, acceso a través del internet y minimizar el tiempo de espera necesario
 para obtener algún servicio de atención al cliente.
@@ -1237,18 +1245,15 @@ industria para proteger la integridad de los activos de la red. El programa de m
 deberá ordenar, entre otros, lo siguiente:
 (a) Mantener al menos diez (10) pies de distancia entre los árboles y las servidumbres para líneas
 
-de transmisión conforme al National Electrical Safety Code Standard (NESC, por sus siglas
-en inglés);
+de transmisión conforme al National Electrical Safety Code Standard (NESC, por sus siglas en
+inglés);
 (b) Patrullar y desenganchar rutinariamente cualquier vegetación o material que esté próximo al
 tendido eléctrico;
-
 (c) Adoptar las recomendaciones para la poda de árboles establecidas por estándares de la industria
 aceptados, tal como los establecidos por el American National Standard (ANSI, por sus siglas
 en inglés);
-
 (d) Producir informes periódicos y detallados del cumplimiento con el programa de vegetación; y
 (e) Establecer un fondo adecuado e independiente para el programa de manejo de vegetación.
-
 El Negociado revisará que el programa comprensivo para el manejo de vegetación cumpla con
 los requisitos de la industria y por su implementación.
 
@@ -1281,35 +1286,30 @@ antes del 30 de junio de 2025.
 Capítulo II – Enmiendas a la Ley Núm. 83 de 2 de mayo de 1941
 `
 
-Artículo 2.1. — Omitido. [Nota: Enmienda la Sección 2 de la Ley Núm. 83 de 2 de mayo de 1941, según
+Artículo 2.1. — Omitido. [Nota: Enmienda la Sec. 2 de la Ley 83 de 2 de mayo de 1941, según enmendada]
 
-enmendada]
+Artículo 2.2. — Omitido. [Nota: Enmienda la Sección 3 de la Ley 83 de 2 de mayo de 1941, según enmendada]
 
-Artículo 2.2. — Omitido. [Nota: Enmienda la Sección 3 de la Ley Núm. 83 de 2 de mayo de 1941, según
-
-enmendada]
-
-Artículo 2.3. — Omitido. [Nota: Enmienda la Sección 4 de la Ley Núm. 83 de 2 de mayo de 1941, según
-
-enmendada]
+Artículo 2.3. — Omitido. [Nota: Enmienda la Sección 4 de la Ley 83 de 2 de mayo de 1941, según enmendada]
 
 Artículo 2.4. — Se reenumera la Sección 5 de la Ley Núm. 83 de 2 de mayo de 1941, según
 enmendada, como Sección 4A.
+
 Artículo 2.5. — Se reenumera la Sección 5A como Sección 4B de la Ley Núm. 83 de 2 de mayo
 de 1941, según enmendada.
-Artículo 2.6. — Omitido. [Nota: Añade una nueva Sección 5 a la Ley Núm. 83 de 2 de mayo de 1941, según
 
-enmendada]
+Artículo 2.6. — Omitido. [Nota: Añade una nueva Sec. 5 a la Ley 83 de 2 de mayo de 1941, según enmendada]
 
 Artículo 2.7. — Se deroga la Sección 5B de la Ley Núm. 83 de 2 de mayo de 1941, según
 enmendada.
-Artículo 2.8. — Omitido. [Nota: Elimina el contenido de la Sección 6 de la Ley Núm. 83 de 2 de mayo de 1941,
 
-según enmendada y se sustituye por una nueva Sección 6]
+Artículo 2.8. — Omitido. [Nota: Elimina el contenido de la Sección 6 de la Ley 83 de 2 de mayo de 1941, según
 
-Artículo 2.9. — Omitido. [Nota: Elimina el contenido de la Sección 6B de la Ley Núm. 83 de 2 de mayo de
+enmendada y se sustituye por una nueva Sección 6]
 
-1941, según enmendada y se sustituye por una nueva Sección 6B]
+Artículo 2.9. — Omitido. [Nota: Elimina el contenido de la Sección 6B de la Ley 83 de 2 de mayo de 1941,
+
+según enmendada y se sustituye por una nueva Sección 6B]
 
 Capítulo III — Enmiendas a la Ley 114-2007
 
@@ -1323,24 +1323,17 @@ Artículo 3.7. — Omitido. [Nota: Enmienda el Artículo 7 de la Ley 114-2007, s
 Artículo 3.8. — Omitido. [Nota: Enmienda el Artículo 8 de la Ley 114-2007, según enmendada]
 Artículo 3.9. — Omitido. [Nota: Enmienda el Artículo 9 de la Ley 114-2007, según enmendada]
 Artículo 3.10. — Omitido. [Nota: Enmienda el Artículo 10 de la Ley 114-2007, según enmendada]
-
 Artículo 3.11. — Se deroga el Artículo 11 de la Ley 114-2007, según enmendada.
-
 Artículo 3.12. — Se reenumeran los Artículos 12 y 13 de la Ley 114-2007, según enmendada,
 como Artículos 11 y 12, respectivamente.
 
 Capítulo IV — Enmiendas a la Ley 82-2010 y a la Ley 83-2010
 
 Artículo 4.1. — Omitido. [Nota: Enmienda el Artículo 1.4 de la Ley 82-2010, según enmendada]
-
 Artículo 4.2. — Omitido. [Nota: Enmienda el Artículo 2.3 de la Ley 82-2010, según enmendada]
-
 Artículo 4.3. — Omitido. [Nota: Enmienda el Artículo 2.4 de la Ley 82-2010, según enmendada]
-
 Artículo 4.4. — Omitido. [Nota: Enmienda el Artículo 2.5 de la Ley 82-2010, según enmendada]
-
 Artículo 4.5. — Se deroga el Artículo 2.6 de la Ley 82-2010, según enmendada.
-
 Artículo 4.6. — Se reenumeran los Artículos 2.7 y 2.8 de la Ley 82-2010, según enmendada, como
 Artículos 2.6 y 2.7, respectivamente.
 
@@ -1350,25 +1343,18 @@ enmendada, y se enmienda]
 
 Artículo 4.8. — Se reenumera el Artículo 2.10 como Artículo 2.9 de la Ley 82-2010, según
 enmendada.
-
 Artículo 4.9. — Omitido. [Nota: Reenumera el Artículo 2.11 como Artículo 2.8 de la Ley 82-2010, según
 
 enmendada, y se enmienda]
 
 Artículo 4.10. — Omitido. [Nota: Añade un nuevo Artículo 2.12 a la Ley 82-2010, según enmendada]
-
 Artículo 4.11. — Omitido. [Nota: Añade un nuevo Artículo 2.13 a la Ley 82-2010, según enmendada]
-
 Artículo 4.12. — Se reenumeran los Artículos 2.12 y 2.13 de la Ley 82-2010, según enmendada,
 como Artículos 2.14 y 2.15, respectivamente.
-
 Artículo 4.13. — Omitido. [Nota: Enmienda el Artículo 1.4 de la Ley 82-2010, según enmendada]
-
 Artículo 4.14. — Se reenumera el anterior Capítulo III como Capítulo IV de la Ley 83-2010 según
 enmendada.
-
 Artículo 4.15. — Omitido. [Nota: Añade un nuevo Capítulo III a la Ley 83-2010, según enmendada]
-
 Artículo 4.16. — Se reenumeran los Artículos 3.1, 3.2, 3.3, 3.4, 3.5 y 3.6 de la Ley 83-2010 como
 Artículos 4.1, 4.2, 4.3, 4.4, 4.5 y 4.6, respectivamente.
 
@@ -1384,6 +1370,7 @@ Artículo 5.4. — Omitido. [Nota: Enmienda el Artículo 3.4 de la Ley 57-2014, 
 Artículo 5.5. — Omitido. [Nota: Enmienda el Artículo 4.1 de la Ley 57-2014, según enmendada,]
 Artículo 5.6. — Omitido. [Nota: Enmienda el Artículo 4.2 de la Ley 57-2014, según enmendada,]
 Artículo 5.7. — Omitido. [Nota: Enmienda el Artículo 4.3 de la Ley 57-2014, según enmendada,]
+
 Artículo 5.8. — Omitido. [Nota: Enmienda el Capítulo VI de la Ley 57-2014, según enmendada,]
 Artículo 5.9. — Se elimina el contenido del Subcapítulo A del Capítulo VI y sus Artículos 6.1 y
 6.2 de la Ley 57-2014, según enmendada, y se deja reservado.
@@ -1396,7 +1383,6 @@ Artículo 5.15. — Omitido. [Nota: Enmienda el Artículo 6.11 de la Ley 57-2014
 Artículo 5.16. — Omitido. [Nota: Enmienda el Artículo 6.16 de la Ley 57-2014, según enmendada,]
 Artículo 5.17. — Omitido. [Nota: Enmienda el Artículo 6.22 de la Ley 57-2014, según enmendada,]
 Artículo 5.18. — Omitido. [Nota: Enmienda el Artículo 6.23 de la Ley 57-2014, según enmendada,]
-
 Artículo 5.19. — Omitido. [Nota: Enmienda el Artículo 6.24 de la Ley 57-2014, según enmendada,]
 Artículo 5.20. — Omitido. [Nota: Enmienda el Artículo 6.25 de la Ley 57-2014, según enmendada,]
 Artículo 5.21. — Omitido. [Nota: Añade un Artículo 6.25B a la Ley 57-2014, según enmendada]
@@ -1408,6 +1394,7 @@ Artículo 5.26. — Omitido. [Nota: Enmienda el Artículo 6.30 de la Ley 57-2014
 Artículo 5.27. — Omitido. [Nota: Enmienda el Artículo 6.31 de la Ley 57-2014, según enmendada,]
 Artículo 5.28. — Omitido. [Nota: Enmienda el Artículo 6.32 de la Ley 57-2014, según enmendada,]
 Artículo 5.29. — Omitido. [Nota: Enmienda el Artículo 1.3 de la Ley 57-2014, según enmendada,]
+
 Artículo 5.30. — Omitido. [Nota: Enmienda el Artículo 6.34 de la Ley 57-2014, según enmendada,]
 Artículo 5.31. — Omitido. [Nota: Enmienda el Artículo 6.35 de la Ley 57-2014, según enmendada,]
 Artículo 5.32. — Omitido. [Nota: Enmienda el Artículo 6.36 de la Ley 57-2014, según enmendada,]
@@ -1456,7 +1443,6 @@ otorgados en una Transacción de la AEE. Igualmente, mediante la presente Ley, l
 Legislativa reafirma la intención legislativa y política pública del Gobierno de Puerto Rico al
 amparo de la Sección 3 de la Ley 120-2018 donde se consigna que los Contratos de Alianza o de
 Venta que sean otorgados en una Transacción de la AEE bajo la Ley 120-2018 estarán revestidos
-
 y protegidos con la máxima consideración de nuestro ordenamiento constitucional en lo
 relacionado con el disfrute de la propiedad, el debido proceso de ley y la no aprobación de leyes
 que menoscaben las obligaciones contractuales legítimamente pactadas. Por lo cual se establece
@@ -1482,6 +1468,7 @@ capítulo, subcapítulo, acápite o parte de esta Ley fuera anulada o declarada 
 resolución, dictamen o sentencia a tal efecto dictada no afectará, perjudicará, ni invalidará el
 remanente de esta Ley. El efecto de dicha sentencia quedará limitado a la cláusula, párrafo,
 subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsección, título, capítulo,
+
 subcapítulo, acápite o parte de la misma que así hubiere sido anulada o declarada inconstitucional.
 Si la aplicación a una persona o a una circunstancia de cualquier cláusula, párrafo, subpárrafo,
 oración, palabra, letra, artículo, disposición, sección, subsección, título, capítulo, subcapítulo,
@@ -1508,35 +1495,35 @@ Exposición de Motivos
 
 Capítulo I Disposiciones Generales
 
-Artículo 1.1 Título................................................................................................. 6
+Artículo 1.1 Título.................................................................................................. 6
 Artículo 1.2 Definiciones....................................................................................... 6
-Artículo 1.3 El Sistema Eléctrico de Puerto Rico.................................................. 8
+Artículo 1.3 El Sistema Eléctrico de Puerto Rico.................................................. 9
 Artículo 1.4 Principios rectores del Sistema Eléctrico de Puerto Rico.................. 9
-Artículo 1.5 Política Pública Energética 2050....................................................... 9
-Artículo 1.6 Objetivos iniciales............................................................................. 13
+Artículo 1.5 Política Pública Energética 2050....................................................... 10
+Artículo 1.6 Objetivos iniciales............................................................................. 14
 Artículo 1.7 Planificación y operación del Sistema Eléctrico............................... 15
-Artículo 1.8 Desagregación y Transformación del Sistema Eléctrico................... 15
-Artículo 1.9 Planificación a largo plazo del Sistema Eléctrico.............................. 16
+Artículo 1.8 Desagregación y Transformación del Sistema Eléctrico................... 16
+Artículo 1.9 Planificación a largo plazo del Sistema Eléctrico.............................. 17
 Artículo 1.10 Deberes y responsabilidades de las compañías de servicio eléctrico. 19
 Artículo 1.11 Generación de energía........................................................................ 21
-Artículo 1.12 Interconexión de Microredes.............................................................. 23
-Artículo 1.13 Reglamentación para la Interconexión de Microredes........................ 24
+Artículo 1.12 Interconexión de Microredes.............................................................. 24
+Artículo 1.13 Reglamentación para la Interconexión de Microredes....................... 25
 Artículo 1.14 Penalidades incumplimiento con interconexión de generadores
 
 distribuidos o microredes.................................................................... 25
 Artículo 1.15 Infraestructura del Sistema Eléctrico.................................................. 25
-Artículo 1.16 Programa de Manejo de Vegetación................................................... 26
+Artículo 1.16 Programa de Manejo de Vegetación................................................... 27
 Artículo 1.17 Estudio conjunto sobre capacidad de carga de los postes................... 27
-Artículo 1.18 Estudio sobre la contribución en lugar de impuestos y otros subsidios
-Artículo 1.19 Futuro establecimiento de un mercado eléctrico................................. 27
+Artículo 1.18 Estudio sobre la contribución en lugar de impuestos y otros subsidios 28
+Artículo 1.19 Futuro establecimiento de un mercado eléctrico.................................. 28
 
-Capítulo II Enmiendas a la Ley Núm. 83 de 2 de mayo de 1941………………. 27
-Capítulo III Enmiendas a la Ley 114-2007……………………………………… 28
-Capítulo IV Enmiendas a la Ley 82-2010 y a la Ley 83-2010………………….. 29
-Capítulo V Enmiendas a la Ley 57-2014………………………………………. 30
-Capítulo VI Enmiendas a la Ley 120-2018…………………………………….. 32
-Capítulo VII Enmiendas a la Ley 211-2018…………………………………….. 32
-Capítulo VIII Enmiendas adicionales y otras disposiciones…………………….. 32
+Capítulo II Enmiendas a la Ley Núm. 83 de 2 de mayo de 1941
+Capítulo III Enmiendas a la Ley 114-2007
+Capítulo IV Enmiendas a la Ley 82-2010 y a la Ley 83-2010
+Capítulo V Enmiendas a la Ley 57-2014
+Capítulo VI Enmiendas a la Ley 120-2018
+Capítulo VII Enmiendas a la Ley 211-2018
+Capítulo VIII Enmiendas adicionales y otras disposiciones
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley de Política Pública Energética de Puerto Rico”,
 se incluye aquí para la facilidad de los usuarios de este documento.
@@ -1546,17 +1533,19 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato. En el mismo se han incorporado todas las enmiendas hechas a la Ley a
-fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales de dicha ley y a la colección
-de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre corchetes añadidas al texto, no
-forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley fue derogada y ha sido sustituida
-por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes gubernamentales. Los enlaces a las leyes
-enmendatorias pertenecen a la página web de la Oficina de Servicios Legislativos de la Asamblea Legislativa de
-Puerto Rico. Los enlaces a las leyes federales pertenecen a la página web de la US Government Publishing Office
-GPO de los Estados Unidos de Norteamérica. Los enlaces a los Reglamentos y Ordenes Ejecutivas del Gobernador,
-pertenecen a la página web del Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-de la Oficina de Gerencia y Presupuesto.
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
+
+Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
 
