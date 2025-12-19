@@ -22,7 +22,9 @@ Ley Núm. 105 de 3 de mayo de 2004
 
 Ley Núm. 236 de 13 de septiembre de 2012
 Ley Núm. 147 de 28 de agosto de 2014
-Ley Núm. 94 de 30 de julio de 2016)
+Ley Núm. 94 de 30 de julio de 2016
+
+Ley Núm. 174 de 19 de diciembre de 2025)
 
 Para Reglamentar la práctica de la contabilidad pública; Crear una Junta Insular de
 Contabilidad y prescribir sus facultades y deberes; para Imponer penalidades por la
