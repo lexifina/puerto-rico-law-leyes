@@ -45,8 +45,12 @@ Ley Núm. 64 de 2 de mayo de 2024
 Ley Núm. 126 de 5 de agosto de 2024
 Ley Núm. 138 de 8 de agosto de 2024
 Ley Núm. 172 de 26 de agosto de 2024
-Ley Núm. 83 de 30 de Julio de 2025
-Ley Núm. 85 de 30 de Julio de 2025)
+Ley Núm. 83 de 30 de julio de 2025
+Ley Núm. 85 de 30 de julio de 2025
+Ley Núm. 123 de 31 de octubre de 2025
+
+Ley Núm. 125 de 7 de noviembre de 2025
+Ley Núm. 9 de 4 de enero de 2026)
 
 Para establecer el Departamento de Seguridad Pública de Puerto Rico; a los fines de crear un
 nuevo sistema integrado por todos los componentes que administran la seguridad pública
@@ -88,6 +92,7 @@ hoy se ve amenazado por diversos factores que atentan contra la tranquilidad y e
 ciudadanos a la vez que impiden que estos gocen del libre ejercicio de sus derechos dentro de su
 entorno social. La discusión del tema de seguridad en Puerto Rico se ha centrado principalmente
 en el aspecto social, económico, cultural y político. Conforme los datos estadísticos disponibles
+
 más recientes, la violencia ha ido incrementando a un nivel tal que ha sido necesario incorporar en
 la agenda gubernamental este tema como uno prioritario.
 
@@ -137,9 +142,9 @@ preciso profesionalizar al personal de seguridad de Puerto Rico y proveerles los
 adiestramiento necesario para realizar sus funciones de forma eficaz. Debemos contar con agentes
 del orden público con el más alto grado de educación y profesionalismo necesarios para el
 adecuado esclarecimiento de crímenes y que, a la misma vez, exhiban el respeto por los derechos
+
 civiles que todos esperamos de ellos. También debemos garantizar que la evidencia obtenida en
 sus investigaciones sea analizada con el más estricto rigor científico para que el Pueblo viva en la
-
 tranquilidad de que se hace justicia. Finalmente, es preciso que nuestro profesional de respuesta a
 emergencias cuente con todas las herramientas y adiestramiento para proveer auxilio cuando
 circunstancias naturales o creadas por el humano pongan en peligro la seguridad individual o
@@ -187,8 +192,8 @@ MULTIDIMENSIONAL Y LA ORGANIZACION DE LOS ESTADOS AMERICANOS
 La seguridad pública es un derecho que el Estado debe garantizar a todos sus habitantes,
 ciudadanos y extranjeros (residentes y turistas) para poder gozar de una vida tranquila, en cuanto
 al ejercicio pacífico de todos sus derechos, sin tener que sufrir el avasallamiento de ellos por parte
-de terceros, y en caso de que esto suceda, tener la convicción que el Estado utilizará sus estructuras
 
+de terceros, y en caso de que esto suceda, tener la convicción que el Estado utilizará sus estructuras
 contra quienes no cumplen las normas establecidas, en resguardo de las víctimas y ofrecerá pronta
 atención a cualquiera que necesite sus servicios de emergencia.
 
@@ -483,26 +488,31 @@ Artículo 1.02. — Definiciones. (25 L.P.R.A. § 3502)
 
 Para fines de esta Ley, los siguientes términos tendrán el significado que a continuación se
 expresa, a menos que del contexto surja claramente otro significado:
-(a) “Bombero” — Significa aquel miembro del Negociado de Bomberos que está debidamente
 
-adiestrado y que directamente desempeña tareas encaminadas a garantizar la protección de los
-ciudadanos contra incendios, prevenir y combatir fuegos, salvar vidas y determinar el origen y
-causa del incendio. Esta definición incluye aquellos bomberos que se desempeñan como
-Inspectores.
-(b) “DISCO” — Significa la Directoría de Servicios al Conductor según definido y legislado en
-la Ley 22-2000, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, según
-enmendada, y/o cualquier otro organismo u oficina que en el futuro le sustituya.
+(a) “Bombero” — Significa aquel miembro del Negociado de Bomberos que está
+debidamente adiestrado y que directamente desempeña tareas encaminadas a garantizar
+la protección de los ciudadanos contra incendios, prevenir y combatir fuegos, salvar
+vidas y determinar el origen y causa del incendio. Esta definición incluye aquellos
+bomberos que se desempeñan como Inspectores.
+
+(b) “DISCO” — Significa la Directoría de Servicios al Conductor según definido y
+legislado en la Ley 22-2000, conocida como “Ley de Vehículos y Tránsito de Puerto
+Rico”, según enmendada, y/o cualquier otro organismo u oficina que en el futuro le
+sustituya.
+
 (c) “Gobernador” — Significa el Gobernador de Puerto Rico.
-(d) “Departamento” o “DSP” — Significa el Departamento de Seguridad Pública que se crea
-mediante esta Ley.
+(d) “Departamento” o “DSP” — Significa el Departamento de Seguridad Pública que se
+
+crea mediante esta Ley.
 (e) “Junta” —Significa la Junta de Evaluación Médica creada en esta ley.
 (f) “Secretario” — Significa el Secretario del Departamento de Seguridad Pública.
-(g) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario de
-Salud y que ha sido entrenada en las fases de la tecnología de emergencia médica incluyendo,
-pero no limitando, a comunicación, cuidado de emergencia al paciente, mantenimiento del
-equipo de trabajo, técnicas y procedimientos de sala de emergencia, manejo y transportación
-de pacientes, conocimientos sobre procedimientos usados en obstetricia y asistencia en las
-emergencias respiratorias y cardíacas.
+(g) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario
+
+de Salud y que ha sido entrenada en las fases de la tecnología de emergencia médica
+incluyendo, pero no limitando, a comunicación, cuidado de emergencia al paciente,
+mantenimiento del equipo de trabajo, técnicas y procedimientos de sala de emergencia,
+manejo y transportación de pacientes, conocimientos sobre procedimientos usados en
+obstetricia y asistencia en las emergencias respiratorias y cardíacas.
 Los tiempos usados en el presente incluyen también el futuro, y el género masculino incluye
 el femenino, salvo en aquellos casos que tal interpretación resultase absurda. El número singular
 incluye el plural y el plural el singular.
@@ -511,24 +521,23 @@ Artículo 1.03. — Departamento de Seguridad Pública. (25 L.P.R.A. § 3503)
 
 Se crea el Departamento de Seguridad Pública que tendrá, sin limitarse a, las siguientes
 funciones:
+
 (a) Reorganizar, reformar, modernizar y fortalecer nuestros instrumentos de seguridad pública a
-
 nivel estatal para incrementar su capacidad, eficiencia y efectividad.
+
 (b) Integrar de manera efectiva todos los servicios que ofrece el Departamento y sus Negociados.
-
 (c) Operar como primera línea de defensa enfocada en prevenir el crimen, atender emergencias y
+
 proteger la ciudadanía.
-
 (d) Evitar el abuso y proteger los derechos y libertades de los ciudadanos para construir una base
-sólida con plena confianza de la sociedad.
 
+sólida con plena confianza de la sociedad.
 (e) Coordinar todos los recursos gubernamentales, así como con los del sector privado, para
+
 proveer de forma rápida y efectiva los servicios requeridos antes, durante y después de una
 emergencia de manera que se logre asegurar la vida y propiedad de los ciudadanos.
-
 (f) Coordinar con los Municipios y sus agencias de seguridad todos los servicios del
 Departamento.
-
 (g) Proteger la vida y propiedad de todos los ciudadanos.
 (h) Coordinar con agencias federales de seguridad pública para maximizar recursos.
 
@@ -563,43 +572,44 @@ personal y la de su familia, aún después de haber cesado en dicha posición, m
 estar mental y moralmente capacitado.
 (e) Designará todo el personal que sea necesario para cumplir efectivamente con los propósitos de
 esta Ley.
+
 (f) Será el enlace directo entre el Gobernador y el Departamento de Seguridad Pública.
 (g) Desarrollará políticas de seguridad pública y manejo de emergencias, así como propondrá al
+
 Gobernador acciones, programas y estrategias para el desarrollo de estas políticas.
-
 (h) Planificará, organizará, supervisará, coordinará, administrará, dirigirá y controlará todas las
+
 actividades que se desarrollen en los Negociados que en virtud de esta Ley se crean.
-
 (i) Asegurará que el personal del Departamento y sus negociados sea uno altamente capacitado
+
 en asuntos de investigación, seguridad pública y protección a ciudadanos.
-
 (j) Manejará y supervisará los servicios gerenciales y fiscales, entre otros, de cada uno de los
+
 Negociados.
-
 (k) Aplicará las leyes, normas, reglamentos, memorandos de entendimiento y directrices
+
 relevantes a los servicios que prestan cada uno de los Negociados.
-
 (l) Administrará el presupuesto consignado a los Negociados para los servicios que éstos ofrecen
+
 y las proyecciones del mismo.
-
 (m)Adoptará las reglas y reglamentos que sean necesarios para ejecutar las funciones que le son
+
 delegadas y para el más alto nivel de calidad en los servicios a ser ofrecidos a la ciudadanía.
-
 (n) Adoptará los reglamentos internos que sean necesarios para garantizar el funcionamiento del
+
 Departamento y para integrar y ofrecer de manera efectiva todos sus servicios.
-
 (o) Adoptará las reglas y los reglamentos que sean necesarios para establecer los requisitos de
+
 ingreso, obligaciones, responsabilidad y conducta del personal del Departamento.
-
 (p) Dispondrá por reglamento interno todo lo concerniente a la contratación de los miembros de
+
 la Junta de Evaluación Médica y los procedimientos de esta.
-
 (q) Junto con el Gobernador de Puerto Rico, establecerá la política pública con respecto a todos
+
 los asuntos de seguridad estatal y nacional, emergencias, desastres e investigación criminal.
-
 (r) Implementará la política pública establecida por el Gobernador con respecto a todos los asuntos
-de seguridad, emergencia, desastres, e investigación criminal.
 
+de seguridad, emergencia, desastres, e investigación criminal.
 (s) Integrará el sistema de seguridad local al sistema de seguridad nacional de los Estados Unidos.
 (t) Desarrollará e implementará los Planes de Estado incluyendo: Plan Anti-Crimen, Plan de
 
@@ -611,16 +621,20 @@ Departamento.
 Rico.
 (w) Podrá conceder medallas por valor según se disponga mediante Reglamento.
 (x) Establecerá la Banda del Departamento de Seguridad Pública.
-(y) Establecerá el Cuerpo de Capellanes del Departamento de Seguridad Pública.
+(y) Establecerá el Cuerpo Interdenominacional de Capellanes de Puerto Rico adscrito al
+Departamento de Seguridad Pública, cuyos integrantes podrán brindar a la ciudadanía en
+general y a todos los empleados del Gobierno de Puerto Rico y a sus familias, servicios
+voluntarios de consejería, cuidado emocional y orientación espiritual en situaciones de
+emergencias, desastres naturales y crisis.
 (z) Podrá ejercer todo poder necesario para el buen funcionamiento del Departamento que no esté
 en conflicto con esta Ley.
 (aa) Debido a que el Secretario conservará su condición de agente del orden público en todo
 momento y de Supervisor de los Negociados en cualquier sitio en que se encontrare dentro de
+
 la jurisdicción del Gobierno de Puerto Rico, podrá utilizar un vehículo oficial asignado. Así
 mismo, tendrá la facultad de reglamentar el uso correcto de los vehículos de motor del
 Departamento de Seguridad Pública, conforme a la función y particularidades de cada uno de
 los Negociados que lo componen.
-
 (bb) Gestionará, en consulta con las organizaciones de trabajadores bona fide y uniones adscritas
 al Departamento de Seguridad Pública, directamente con las aseguradoras de servicios de
 salud, la negociación y contratación de planes de seguros médicos de salud a nombre de y para
@@ -663,6 +677,7 @@ Los empleados transferidos conservarán todos los derechos adquiridos conforme a
 normas y reglamentos que les sean aplicables, así como los privilegios, obligaciones y estatus
 respecto a cualquier sistema existente de pensión, retiro o fondo de ahorro y préstamo establecidos
 por ley, a los cuales estuvieren acogidos antes de la aprobación de esta Ley. El personal transferido
+
 que sea parte de una unidad apropiada certificada por la Comisión Apelativa del Servicio Público
 conservará ese derecho.
 
@@ -867,9 +882,10 @@ Se crea, en el Departamento de Seguridad Pública, una oficina que se denominar�
 Manejo de Información de Seguridad. Dicha Oficina estará a cargo de la política de
 comunicaciones entre los Negociados; se asegurará de la interoperabilidad de los sistemas y el
 data sharing. Además, tendrá el deber y obligación de facilitar y proveer a los demás Negociados
-el acceso y la interconexión de sistemas de información a los fines de servir de herramienta en la
-lucha por erradicar el crimen y garantizar la seguridad pública proveyendo la información
-simultánea a los Negociados cuando estos así lo requieran.
+y a la Policía de Puerto Rico el acceso y la interconexión de sistemas de información a los fines de
+servir de herramienta en la lucha por erradicar el crimen y garantizar la seguridad pública
+proveyendo la información simultánea a los Negociados y a la Policía de Puerto Rico cuando estos
+así lo requieran.
 
 La Oficina de Manejo de Información de Seguridad tendrá, sin que se entienda como
 limitación, las siguientes funciones:
@@ -879,8 +895,12 @@ diferentes Negociados a los fines de que cada uno de ellos pueda cumplir con las
 funciones, obligaciones y deberes que se le imponen en esta Ley.
 
 (b) Establecer aquellos sistemas de comunicaciones que faciliten la operación eficiente del
-DSP y sus negociados y que, además, permitan y faciliten la comunicación
-interagencial durante situaciones de emergencia o desastre.
+DSP, sus negociados y la Policía de Puerto Rico y que, además, permitan y faciliten la
+comunicación interagencial durante situaciones de emergencia o desastre, incluyendo
+uniformar los equipos de comunicaciones en términos de funciones y calidad
+incorporando la estandarización de bandas de frecuencia de transmisión con el fin de
+garantizar una comunicación efectiva entre todos los negociados y la Policía de Puerto
+Rico al momento de atender una emergencia.
 
 (c) Servir de enlace con las agencias federales para coordinar y compartir la información
 entre las distintas bases de datos estatales y federales.
@@ -899,6 +919,7 @@ el compartir de información, entre aquel personal autorizado.
 
 El Departamento de Transportación y Obras Públicas y el Departamento de Corrección y
 Rehabilitación (DCR) deberán proveerle a la Oficina de Manejo de Información de Seguridad del
+
 DSP, sin costo, el más amplio acceso a sus recursos de inteligencia, informática y bases de datos.
 Además, se faculta al DSP a llevar a cabo aquellos acuerdos interagenciales que sean necesarios a
 los fines de lograr el más amplio acceso a otras distintas bases de datos y sistemas de información
@@ -921,7 +942,99 @@ el Negociado de Investigaciones Especiales se mantendrán separados e independie
 los negociados que comprenden el Departamento, a los fines de garantizar la confidencialidad y
 pureza de las investigaciones.
 
-Artículo 1.17. — Uniformes. (25 L.P.R.A. § 3517)
+Artículo 1.17. — Cuerpo Interdenominacional de Capellanes de Puerto Rico. [Nota: La Ley 123-
+
+2025 añadió este nuevo Artículo 1.17 y renumeró los subsiguientes]
+
+Se crea, un Cuerpo Interdenominacional de Capellanes de Puerto Rico, cuyo propósito será
+brindar a la ciudadanía en general y a todos los empleados del Gobierno de Puerto Rico, y a sus
+familias, servicios voluntarios de consejería, cuidado emocional y orientación espiritual en
+situaciones de emergencia y crisis de manera organizada y coordinada. Este cuerpo estará adscrito
+al Departamento.
+
+Además, se reconoce la validez y vigencia de los cuerpos de capellanía adscritos a las
+diferentes agencias del gobierno por mandato de otras leyes, órdenes administrativas o reglamentos
+internos, si estos fueron aprobados de conformidad con el estado de derecho vigente al momento
+de su aprobación. De igual manera, todos los Cuerpos de Capellanes de las agencias del Gobierno
+de Puerto Rico formarán parte del Cuerpo Interdenominacional de Capellanes de Puerto Rico.
+
+(a) Los Capellanes que voluntariamente formen parte de los trabajos que realice el Cuerpo
+aquí creado, tendrán las siguientes responsabilidades:
+1. Proveer cuidado emocional y espiritual, además de orientación espiritual,
+cuando la persona lo solicite, y consejería a la ciudadanía en general y a todos
+los empleados del Gobierno de Puerto Rico y a sus familias que experimentan
+necesidades físicas, emocionales, espirituales y otras necesidades en medio de
+una emergencia, incidente o evento de crisis, sea debido a que estos empleados
+trabajan directamente asistiendo a otros en dichos eventos o por algún asunto
+laboral o personal que le provoque solicitar los servicios de orientación pastoral
+y consejería antes descritos.
+2. Proveer cuidado emocional y espiritual, además de consejería a todas las
+personas que experimentan necesidades físicas, emocionales, espirituales y
+
+otras necesidades en medio de una emergencia, incidente o evento de crisis. Los
+servicios de orientación pastoral se darán si la persona lo solicita.
+3. Intervenir para brindar consuelo y orientación espiritual antes, durante y
+después de situaciones traumáticas.
+4. Trabajar en escenarios de incidencias como parte de un equipo
+interdisciplinario, junto a los equipos de respuestas que se establezcan.
+5. De necesitar asistencia médica especializada, el Capellán deberá referir la
+víctima a un profesional de la salud. El Capellán no podrá interrumpir ni
+intervenir en las funciones que realizan estos profesionales, a menos que tenga
+el peritaje en estas áreas.
+6. Mantener una atmósfera de respeto, confianza y confidencialidad de cualquier
+información provista por el participante. La confidencialidad se regirá dentro
+del marco de las leyes locales, estatales y federales. De incumplir con las
+responsabilidades señaladas o cometer actos o conducta criminal o negligente,
+el Departamento ni el Gobierno de Puerto Rico, responderá por tales actos.
+7. Los servicios que brindará el capellán sobre el apoyo emocional y espiritual se
+hará con el mayor de los respetos a la dignidad y credos de las personas a servir.
+8. Los capellanes que ofrezcan sus servicios deberán contar con la aceptación
+expresa de la persona o personas que recibirán sus servicios, previo a que los
+mismos sean brindados.
+(b) Requisitos de los Capellanes
+Los candidatos a Capellanes deberán cumplir con los siguientes requisitos:
+1. Formación teológica o requisito de educación de una institución debidamente
+acreditada.
+2. Ser ministro, sacerdote o rabino debidamente certificado por su organismo de
+Fe, incorporado en el Departamento de Estado o en su defecto, tener formación
+teológica o cursos de Capellanía debidamente aprobados.
+3. Endoso Eclesiástico.
+4. Certificado negativo de antecedentes penales e historial delictivo expedido por
+la Policía de Puerto Rico.
+5. Certificado de Salud.
+6. Debe estar accesible y disponible para responder a cualquier tipo de situación
+de manejo de incidente o evento.
+7. Ser sensible a la necesidad emocional y espiritual de la persona en respuesta a
+una situación de crisis, emergencia, accidente o desastre.
+8. Disposición para tomar cursos de educación continua y adiestramientos de
+manejo de “stress” e incidentes críticos, consejería, manejo de emergencias y
+cualquier tópico relacionado al servicio de capellanía.
+(c) Consejo Asesor del Cuerpo Interdenominacional de Capellanes de Puerto Rico.
+El Secretario del Departamento establecerá un Consejo Asesor que le asista en la
+promulgación de cualquier reglamentación que estime necesaria, para lograr la cabal
+consecución de los objetivos de esta Ley, por los cuales se crea el Cuerpo
+Interdenominacional de Capellanes de Puerto Rico, y en la definición de la política
+pública dirigida a ofrecer los servicios de Capellanía en situaciones de emergencia,
+
+desastres naturales, incidentes, eventos de catástrofe o crisis. Este Consejo Asesor,
+estará compuesto por los representantes de las siguientes entidades religiosas:
+
+1. Un representante de la Iglesia Católica;
+2. Un representante de la Fraternidad Pentecostal;
+3. Un representante de la Iglesia Episcopal;
+4. Un representante del Concilio de Iglesias de Puerto Rico;
+5. Un representante de la Iglesia Adventista del Séptimo Día;
+6. Un representante de la Comunidad Hebrea en Puerto Rico;
+7. Un representante de la Comunidad Musulmana en Puerto Rico;
+8. Un representante de la Iglesia Independiente; y
+9. Un representante de cualquier otra entidad religiosa inscrita en el Departamento
+
+de Estado que interese ser parte del Cuerpo aquí creado.
+El Secretario deberá coordinar todos estos esfuerzos con la Oficina del Tercer Sector y Base
+de Fe de La Fortaleza, así como con las respectivas oficinas de bases de fe de los municipios,
+existentes o que en el futuro puedan crearse.
+
+Artículo 1.18. — Uniformes. (25 L.P.R.A. § 3517)
 
 Cada Negociado establecerá mediante Reglamento interno la vestimenta, uniforme y/o equipo
 a ser utilizado por su personal. Queda prohibido que cualquier persona natural o jurídica, sin la
@@ -935,7 +1048,7 @@ menos grave y convicta con pena que será castigada con multa que no excederá d
 (5,000) dólares o reclusión por un término que no excederá de seis (6) meses, o ambas penas a
 discreción del tribunal.
 
-Artículo 1.18. — Compensación por muerte en el cumplimiento del deber. (25 L.P.R.A. §
+Artículo 1.19. — Compensación por muerte en el cumplimiento del deber. (25 L.P.R.A. §
 3518)
 
 El Secretario desembolsará al cónyuge supérstite o, en su ausencia, a los dependientes del
@@ -946,7 +1059,7 @@ fúnebre del empleado fallecido en el cumplimiento de su deber hasta un máximo 
 (5,000) dólares. El trámite de estos beneficios será independiente de cualquier otra compensación
 o beneficio a que tengan derecho el cónyuge o los dependientes de estos servidores públicos.
 
-Artículo 1.19. — Municipios; Asistencia y Hospitalización. (25 L.P.R.A. § 3519)
+Artículo 1.20. — Municipios; Asistencia y Hospitalización. (25 L.P.R.A. § 3519)
 
 Será obligación de los municipios suministrar en sus facilidades hospitalarias sin costo alguno
 la asistencia médica y hospitalización adecuada y las medicinas que necesiten, previa prescripción
@@ -968,9 +1081,48 @@ tipo de seguro médico prepagado, la institución estatal o municipal que les of
 servicio de salud podrá facturar a dicho plan los servicios prestados eximiendo a la persona en
 cuestión del pago correspondiente al deducible.
 
-Artículo 1.20. — Tarjeta de Identificación (25 L.P.R.A. § 3519a) [Nota: El Art. 1 de la Ley 79-2018
+Artículo 1.21. — Programa Experience del Departamento de Seguridad Pública. [Nota: La Ley
 
-añadió este Artículo]
+9-2026 añadió este nuevo Art. 1.21 y renumeró los subsiguientes]
+
+El Secretario creará el Programa Experience del Departamento de Seguridad Pública, un
+programa clasificado como programa educativo, preventivo y de reclutamiento (EPR) diseñado
+estratégicamente para jóvenes de 15 a 18 años donde vivirán diferentes experiencias educativas y
+preventivas a través de los Negociados del Departamento: Negociado del Cuerpo de Bomberos de
+Puerto Rico, Negociado del Cuerpo de Emergencias Médicas de Puerto Rico, Negociado para el
+Manejo de Emergencias y Administración de Desastres, Negociado del Sistema de Emergencias
+9-1-1 y el Negociado de Investigaciones Especiales.
+
+Este programa se desarrollará e implementará en todas las regiones que conforman el
+Departamento de Seguridad Pública y será confeccionado de forma tal que no interrumpa o
+interfiera con el calendario escolar del participante.
+
+El Secretario designará el recurso humano necesario para cumplir con los servicios y funciones
+del Programa Experience incluyendo, entre otros, la designación de un Director del Programa que
+será el encargado de dirigir todo lo relacionado con el Programa Experience, así como
+coordinadores regionales, entre otros.
+
+Todo participante del Programa Experience deberá tener entre quince (15) a dieciocho (18)
+años y la previa autorización del padre, madre o tutor. El Secretario podrá imponer otros requisitos
+de admisión al Programa Experience, mediante reglamento u orden administrativa, incluyendo,
+entre otros, requisitos de servicio comunitario para los participantes.
+
+Como parte del Programa Experience, el Secretario diseñará e implementará los módulos
+educativos, así como requisitos de servicio comunitario para los participantes. El participante que
+haya completado los módulos educativos y las horas de servicio comunitario requeridos obtendrá
+el privilegio de estar en una lista especial como participante del programa. Al surgir alguna
+convocatoria para un puesto en algún Negociado, el participante del Programa Experience que se
+incluya en la lista, obtendrá una bonificación especial que serán sumadas a la puntuación total
+obtenida en su evaluación para ingreso a cualquiera de los Negociados.
+
+Todos los Comisionados de los respectivos Negociados del Departamento de Seguridad
+Pública tienen el deber y la responsabilidad de fomentar la colaboración y brindar las herramientas
+necesarias para promover la implementación del Programa Experience en todas las regiones que
+conformarán el Departamento de Seguridad Pública.
+
+Artículo 1.22. — Tarjeta de Identificación (25 L.P.R.A. § 3519a) [Nota: El Art. 1 de la Ley 79-2018
+
+añadió este Artículo como Art. 1.21, la Ley 9-2026 lo renumeró como Art. 1.22]
 
 Con el propósito de viabilizar el ofrecimiento de los servicios médicos gratuitos otorgados
 en el Artículo 1.19 de la presente Ley, se autoriza al Secretario a emitir tarjetas de identificación
@@ -983,7 +1135,7 @@ sea el caso, y el parentesco del destinatario con este. El Secretario determinar
 tarjeta de identificación, que será costeado por el empleado y el cual bajo ningún concepto podrá
 exceder su costo de producción.
 
-Artículo 1.21. — Facultad de Reglamentación. (25 L.P.R.A. § 3520)
+Artículo 1.23. — Facultad de Reglamentación. (25 L.P.R.A. § 3520)
 
 Se autoriza al Secretario a promulgar los reglamentos que sean necesarios para cumplir con los
 propósitos de esta Ley.
@@ -2955,12 +3107,12 @@ TABLA DE CONTENIDO
 Página
 Exposición de Motivos............................................................................................................ 2
 Capítulo 1. — Departamento de Seguridad Pública................................................................ 9
-Capítulo 2. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 20
-Capítulo 3. — Negociado de Sistemas de Emergencias 9-1-1................................................ 29
-Capítulo 4. — Negociado de Manejo de Emergencias y Administración de Desastres......... 35
-Capítulo 5. — Negociado del Cuerpo de Emergencias Médicas............................................. 47
-Capítulo 6. — Negociado de Investigaciones Especiales......................................................... 51
-Capítulo 7. — Disposiciones Finales......................................................................................... 58
+Capítulo 2. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 22
+Capítulo 3. — Negociado de Sistemas de Emergencias 9-1-1................................................ 31
+Capítulo 4. — Negociado de Manejo de Emergencias y Administración de Desastres......... 37
+Capítulo 5. — Negociado del Cuerpo de Emergencias Médicas............................................. 49
+Capítulo 6. — Negociado de Investigaciones Especiales......................................................... 53
+Capítulo 7. — Disposiciones Finales......................................................................................... 60
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley del Departamento de Seguridad Pública de Puerto
 Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
