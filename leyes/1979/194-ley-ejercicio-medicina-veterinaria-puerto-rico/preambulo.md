@@ -13,7 +13,9 @@ Ley Núm. 91 de 22 de junio de 2002
 
 Ley Núm. 229 de 19 de diciembre de 2015
 Ley Núm. 94 de 30 de julio de 2016
-Ley Núm. 86 de 4 de agosto de 2020)
+Ley Núm. 86 de 4 de agosto de 2020
+
+Ley Núm. 25 de 18 de febrero de 2026)
 
 Para reglamentar la práctica de la Medicina Veterinaria en Puerto Rico; crear la Junta
 Examinadora de Médicos Veterinarios, fijar sus facultades y deberes, derogar la Ley Núm.
