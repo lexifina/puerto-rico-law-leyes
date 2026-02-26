@@ -1,5 +1,7 @@
 # Título y exposición de motivos
 
+«english»
+
 “Ley de Acueductos y Alcantarillados de Puerto Rico”
 
 Ley Núm. 40 de 1 de Mayo de 1945, según enmendada
@@ -31,7 +33,9 @@ Ley Núm. 228 de 21 de Noviembre de 2011
 Ley Núm. 15 de 6 de Mayo de 2013
 Ley Núm. 68 de 12 de Julio de 2016
 Ley Núm. 107 de 30 de Mayo de 2018
-Ley Núm. 207 de 5 de Agosto de 2018)
+Ley Núm. 207 de 5 de Agosto de 2018
+Ley Núm. 34 de 30 de Junio de 2025
+Ley Núm. 27 de 26 de Febrero de 2026)
 
 Ley para crear la Autoridad de Acueductos y Alcantarillados de Puerto Rico; facultándola para
 emitir sus bonos de renta; definiendo su status facultades y deberes y disponiendo para el
