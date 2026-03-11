@@ -40,7 +40,10 @@ Ley Núm. 191 de 22 de Diciembre de 2009
 Ley Núm. 92 de 16 de Junio de 2011
 Ley Núm. 85 de 9 de Julio de 2014
 
-Ley Núm. 208 de 28 de Diciembre de 2016)
+Ley Núm. 208 de 28 de Diciembre de 2016
+Ley Núm. 114 de 5 de Septiembre de 2025
+
+Ley Núm. 42 de 11 de Marzo de 2026)
 
 Disponiendo lo necesario para la inscripción de nacimientos, casamientos y defunciones, y
 para otros fines.
