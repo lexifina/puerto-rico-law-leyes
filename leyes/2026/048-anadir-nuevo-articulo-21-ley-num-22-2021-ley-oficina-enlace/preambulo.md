@@ -1,0 +1,19 @@
+# Título y exposición de motivos
+
+Ley Núm. 48 de 27 de marzo de 2026
+
+Para añadir un nuevo Artículo 21 a la Ley 22-2021, conocida como “Ley de la Oficina Enlace de la Comunidad Sorda con el Gobierno de Puerto Rico” a los fines de requerirle a la Oficina Enlace de la Comunidad Sorda con el Gobierno de Puerto Rico, la creación y publicación obligatoria de un catálogo de todos los servicios gubernamentales disponibles dirigidos a la comunidad sorda de Puerto Rico; reenumerar los actuales Artículos 21, 22, 23 y 24 como Artículos 22, 23 24 y 25, respectivamente; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La Ley 22-2021 se aprobó con el propósito de atender el problema de la falta de accesibilidad que enfrenta la comunidad sorda en Puerto Rico en cuanto a los servicios que provee el Gobierno. Así las cosas, se creó la Oficina Enlace de la Comunidad Sorda con el Gobierno de Puerto Rico. La Oficina tiene la misión de ejecutar la Política Pública del Poder Ejecutivo en favor de las personas sordas.
+
+En ese sentido, brinda servicios de interpretación, enlace, gestoría, referidos y coordinación de servicios a los sordos entre las diferentes agencias del Gobierno de Puerto Rico, de manera que ninguna persona, por razón de su impedimento auditivo o sordera, quede excluida de recibir los servicios básicos del Gobierno. A su vez, esta Oficina Enlace brinda servicios de capacitación y adiestramiento de personal a dichas agencias para que la persona sorda que acuda a solicitar servicios pueda ser atendida, además de recopilar informes a ser producidos por las agencias públicas sobre las necesidades específicas de los sordos en cada dependencia, documentar la prestación de servicios y preparar y ofrecer talleres de capacitación a la comunidad sorda sobre cómo interactuar efectivamente con las agencias de Gobierno, entre otras facultades y responsabilidades.
+
+Lamentablemente en Puerto Rico no existe un censo reciente que nos permita saber cuántas personas sordas existen en la isla. El Departamento de Salud en el año 1974 llevó a cabo un estudio que reveló que para esa época había en Puerto Rico unas 97,962 personas con problemas auditivos severos. Según datos ofrecidos por la Defensoría de las Personas con Impedimentos, en Puerto Rico existe una población de personas sordas estimadas entre 189,000 a 200,000. Los Estados Unidos de Norteamérica contabilizaron más de 150,000 personas sordas aproximadamente en el censo del 2010. Sin embargo, en el censo del 2020 no se incluyeron los sordos. Se entiende que esta población va en incremento. Según datos del Instituto de Estadísticas de Puerto Rico para el año 2018 se estimó un aumento de 68,495 personas sordas y representando un 8.4% de la población. Según estudios de la Universidad Interamericana, la cantidad de personas que reflejan alguna pérdida de audición significativa asciende a 340,000. (LA COMUNIDAD SORDA DE PUERTO RICO Y EL ACCESO A LOS SERVICIOS - OFICINA ENLACE DE LA COMUNIDAD SORDA CON EL GOBIERNO DE PUERTO RICO - Lcdo. Juan José Troche Villeneuve - Director Ejecutivo).
+
+Esta comunidad no solo enfrenta obstáculos para acceder a los servicios gubernamentales, sino que a su vez desconoce de todos los servicios que están disponibles para la ciudadanía en general y a los cuales ellos también tienen derecho.
+
+Ante esta necesidad, resulta imprescindible que la Oficina Enlace de la Comunidad Sorda con el Gobierno de Puerto Rico cree un Catálogo de Servicios Gubernamentales de la Comunidad Sorda dirigido exclusivamente a dicha comunidad para que ellos puedan conocer todos los servicios que ofrece el Gobierno de Puerto Rico para sus constituyentes y que se publique dicho catálogo en todas las plataformas, medios y recursos disponibles.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
