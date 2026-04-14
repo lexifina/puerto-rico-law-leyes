@@ -7,7 +7,9 @@ Ley Núm. 2 de 4 de enero de 2018, según enmendada
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 144 de 6 de septiembre de 2019
 Ley Núm. 11 de 12 de enero de 2023
-Ley Núm. 102 de 30 de agosto de 2023)
+Ley Núm. 102 de 30 de agosto de 2023
+Ley Núm. 84 de 30 de julio de 2025
+Ley Núm. 54 de 14 de abril de 2026)
 
 Para consolidar las disposiciones anticorrupción de distintas leyes en un “Código
 Anticorrupción para el Nuevo Puerto Rico”; enmendar el Artículo 1.1 de la Ley 1-2012,
@@ -45,7 +47,6 @@ organizados.
 Puerto Rico tiene una tasa considerablemente alta de corrupción, usualmente relacionada al
 mal uso de fondos públicos. La modalidad de corrupción más frecuente en el país es la que se da
 a través de sobornos entre una empresa privada y un funcionario público. La mayoría de los casos
-
 que han llegado a los tribunales y ciertamente los más notables, se relacionan con la otorgación de
 contratos. Sin embargo, la corrupción no se limita al proceso de contratación de servicios, por lo
 que probablemente otros actos corruptos pasan desapercibidos.
@@ -98,7 +99,6 @@ los whistleblowers, pues fortalece las protecciones contra represalias para todo
 públicos y cualquier otra persona que denuncie actos de corrupción gubernamental. Por otro lado,
 facilitamos los mecanismos legales para que el Estado sea resarcido por aquellos que con su
 conducta, además de fallarle a la confianza depositada por el pueblo, afectan el erario público.
-
 Sobre el particular, se dispone que el Gobierno podrá reclamar civilmente para obtener
 compensación por el triple del daño causado al erario, siendo suficiente para probar la reclamación
 la sentencia de convicción por la conducta que causó la pérdida.
@@ -137,7 +137,9 @@ estará compuesto por los siguientes Títulos:
 I. Título y Alcance
 II. Ley Orgánica de la Oficina de Ética Gubernamental
 III. Código de Ética para Contratistas Suplidores y Solicitantes de Incentivos Económicos
+
 del Gobierno de Puerto Rico
+
 IV. Protecciones Contra Represalias
 V. Acciones Civiles por Daños Ocasionados al Estado
 VI. Registro de Personas Convictas por Corrupción y Delitos Relacionados
@@ -152,13 +154,7 @@ Artículo 2.1. — (3 L.P.R.A. § 1882)
 La conducta de los servidores y ex servidores públicos de la Rama Ejecutiva se regirá por lo
 dispuesto en la Ley 1-2012, según enmendada.
 
-Artículo 2.2. — Se enmienda el Artículo 1.1 de la Ley 1-2012, según enmendada, para que lea
-como sigue:
-
-“Artículo 1.1. — Título.
-
-Esta Ley se conocerá como la “Ley Orgánica de la Oficina de Ética Gubernamental de
-Puerto Rico”.
+Artículo 2.2. — Omitido. [Se enmienda el Artículo 1.1 de la Ley 1-2012, según enmendada]
 
 TÍTULO III — CÓDIGO DE ÉTICA PARA CONTRATISTAS, SUPLIDORES, Y SOLICITANTES
 DE INCENTIVOS ECONÓMICOS DEL GOBIERNO DE PUERTO RICO
@@ -167,109 +163,134 @@ Artículo 3.1. — Definiciones. (3 L.P.R.A. § 1883)
 
 Para fines de este Título, los siguientes términos tendrán el significado que a continuación se
 expresa, a menos que del contexto surja claramente otro significado:
-(a) Agencias ejecutivas: los organismos y entidades de la Rama ejecutiva del Gobierno de Puerto
-Rico, incluyendo a las corporaciones públicas, departamentos, agencias, oficinas, municipios u
-otras instrumentalidades.
+
+(a) Agencias ejecutivas: los organismos y entidades de la Rama ejecutiva del Gobierno
+de Puerto Rico, incluyendo a las corporaciones públicas, departamentos, agencias,
+oficinas, municipios u otras instrumentalidades.
+
 (b) Conflicto de intereses: situación en la que el interés personal o económico está o puede
 razonablemente estar en pugna con el interés público.
-(c) Contrato: pacto, convenio o negocio jurídico en el que las partes se obligan a dar alguna cosa,
-o en hacer o dejar de hacer determinado acto, y que es otorgado con el consentimiento de los
-contratantes, en relación a un objeto cierto, materia del contrato, y en virtud de la causa que se
-establezca.
-(d) Contribución: cualquier pago, regalo, suscripción, comisión, concesión, beneficio, propina,
-préstamo, adelanto, soborno o cualquier promesa o acuerdo de concederlo.
-(e) Empleado público: persona que ocupa un cargo o está empleada en las agencias ejecutivas
-del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial y no está investida con
-parte de la soberanía del Estado, comprende a los empleados públicos regulares e irregulares, los
-que prestan servicios por contrato que equivalen a un puesto o cargo regular, los de nombramiento
-transitorio y los que se encuentran en período probatorio.
-(f) Ex servidor público: persona que haya fungido como funcionario o empleado público en las
-agencias ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial.
 
-(g) Fondo para Servicios contra Enfermedades Catastróficas Remediables: Fondo creado
-mediante la Ley Núm. 150 de 19 de agosto de 1996, según enmendada, adscrito al Departamento
-de Salud.
-(h) Funcionario: persona investida con parte de la soberanía del Estado, por lo que interviene en
-la formulación e implantación de política pública, y ocupa un cargo, o está empleada, en el
-Gobierno de Puerto Rico.
-(i) Información confidencial: aquella así declarada por ley; la que está protegida por alguno de
-los privilegios de Derecho Probatorio; aquella que, si se revela, puede lesionar los derechos
-fundamentales de terceros o el derecho a la intimidad y a la vida privada; aquella cobijada por el
-privilegio ejecutivo; aquella información que sea parte del proceso deliberativo en la formulación
-de la política pública; aquella cuya divulgación pueda poner en peligro la vida o la integridad de
-alguna persona, aquella cuya divulgación pueda afectar investigaciones criminales o
-administrativas en curso, aquella cuya divulgación pueda la seguridad del país o afectar
-transacciones de negocios o gestiones oficiales del Estado que están en proceso durante la
-solicitud.
-(j) Ingreso: todo lo recibido, ya sea lícito, ilícito, exento o tributable de cualquier fuente. Incluye
-ganancias, beneficios e ingresos derivados de sueldos, jornales o compensación por servicios
-personales de cualquier clase y cualquiera que sea la forma en que se pagaren, o de profesiones,
-oficios, industrias, negocios, comercio o ventas, o de operaciones en propiedad, bien sea mueble
-o inmueble, que surjan de la posesión o uso o del interés en tal propiedad; también los derivados
-de intereses, rentas, dividendos, beneficios de sociedades, valores o la operación de cualquier
-negocio explotado con fines de lucro o utilidad y ganancias o beneficios e ingresos derivados de
-cualquier procedencia. Incluye la retribución recibida por servicios prestados como funcionario o
-empleado del Gobierno de Puerto Rico, de cualquier estado de los Estados Unidos de América, o
-de cualquier subdivisión política de los mismos, o de cualquier agencia o instrumentalidad de
-cualesquiera de las mencionadas entidades.
-(k) Persona: persona natural, jurídica, o grupos de personas o asociaciones, que interesen entablar
-con las agencias ejecutivas una relación contractual, comercial o financiera, o que han
-perfeccionado un contrato para la prestación de bienes o servicios con el Estado, así como las
-entidades que reciban o interesen recibir algún incentivo económico de las agencias ejecutivas del
-gobierno. Incluye también a las personas naturales o jurídicas que son, o vayan a ser, afectadas por
-alguna reglamentación establecida por las agencias ejecutivas del Gobierno de Puerto Rico.
-(l) “Persona natural”: toda persona definida como tal en cualquier ley aplicable, incluyendo el
-Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vicepresidente,
-director, director ejecutivo, o a todo miembro de una Junta de Oficiales o Junta de Directores, o
-persona que desempeñe funciones equivalentes.
-(m) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
-civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
-cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
-que constituyan para estos fines un alter ego de la persona jurídica, afiliadas o subsidiarias de la
-misma.
+(c) Contrato: pacto, convenio o negocio jurídico en el que las partes se obligan a dar
+alguna cosa, o en hacer o dejar de hacer determinado acto, y que es otorgado con el
+consentimiento de los contratantes, en relación a un objeto cierto, materia del contrato,
+y en virtud de la causa que se establezca.
+
+(d) Contribución: cualquier pago, regalo, suscripción, comisión, concesión, beneficio,
+propina, préstamo, adelanto, soborno o cualquier promesa o acuerdo de concederlo.
+
+(e) Empleado público: persona que ocupa un cargo o está empleada en las agencias
+ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial
+y no está investida con parte de la soberanía del Estado, comprende a los empleados
+públicos regulares e irregulares, los que prestan servicios por contrato que equivalen a
+un puesto o cargo regular, los de nombramiento transitorio y los que se encuentran en
+período probatorio.
+
+(f) Ex servidor público: persona que haya fungido como funcionario o empleado público
+en las agencias ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la
+Rama Judicial.
+
+(g) Fondo para Servicios contra Enfermedades Catastróficas Remediables: Fondo
+creado mediante la Ley Núm. 150 de 19 de agosto de 1996, según enmendada, adscrito
+al Departamento de Salud.
+
+(h) Funcionario: persona investida con parte de la soberanía del Estado, por lo que
+interviene en la formulación e implantación de política pública, y ocupa un cargo, o
+está empleada, en el Gobierno de Puerto Rico.
+
+(i) Información confidencial: aquella así declarada por ley; la que está protegida por
+alguno de los privilegios de Derecho Probatorio; aquella que, si se revela, puede
+lesionar los derechos fundamentales de terceros o el derecho a la intimidad y a la vida
+privada; aquella cobijada por el privilegio ejecutivo; aquella información que sea parte
+del proceso deliberativo en la formulación de la política pública; aquella cuya
+divulgación pueda poner en peligro la vida o la integridad de alguna persona, aquella
+cuya divulgación pueda afectar investigaciones criminales o administrativas en curso,
+aquella cuya divulgación pueda la seguridad del país o afectar transacciones de
+negocios o gestiones oficiales del Estado que están en proceso durante la solicitud.
+
+(j) Ingreso: todo lo recibido, ya sea lícito, ilícito, exento o tributable de cualquier fuente.
+Incluye ganancias, beneficios e ingresos derivados de sueldos, jornales o compensación
+por servicios personales de cualquier clase y cualquiera que sea la forma en que se
+pagaren, o de profesiones, oficios, industrias, negocios, comercio o ventas, o de
+operaciones en propiedad, bien sea mueble o inmueble, que surjan de la posesión o uso
+o del interés en tal propiedad; también los derivados de intereses, rentas, dividendos,
+beneficios de sociedades, valores o la operación de cualquier negocio explotado con
+fines de lucro o utilidad y ganancias o beneficios e ingresos derivados de cualquier
+procedencia. Incluye la retribución recibida por servicios prestados como funcionario
+o empleado del Gobierno de Puerto Rico, de cualquier estado de los Estados Unidos de
+América, o de cualquier subdivisión política de los mismos, o de cualquier agencia o
+instrumentalidad de cualesquiera de las mencionadas entidades.
+
+(k) Persona: persona natural, jurídica, o grupos de personas o asociaciones, que interesen
+entablar con las agencias ejecutivas una relación contractual, comercial o financiera, o
+
+que han perfeccionado un contrato para la prestación de bienes o servicios con el
+Estado, así como las entidades que reciban o interesen recibir algún incentivo
+económico de las agencias ejecutivas del gobierno. Incluye también a las personas
+naturales o jurídicas que son, o vayan a ser, afectadas por alguna reglamentación
+establecida por las agencias ejecutivas del Gobierno de Puerto Rico.
+
+(l) “Persona natural”: toda persona definida como tal en cualquier ley aplicable,
+incluyendo el Código Civil de Puerto Rico, e incluye, pero no se limita, a todo
+presidente, vicepresidente, director, director ejecutivo, o a todo miembro de una Junta
+de Oficiales o Junta de Directores, o persona que desempeñe funciones equivalentes.
+
+(m) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales,
+sociedades civiles y mercantiles, sociedades especiales, cooperativas y cualquier
+entidad definida como tal en cualquier ley aplicable, asociaciones, sociedades o
+corporaciones de facto, incluyendo aquellas que constituyan para estos fines un alter
+ego de la persona jurídica, afiliadas o subsidiarias de la misma.
+
 (n) Rama Judicial: Tribunal General de Justicia y cualquier oficina o dependencia de éste.
-(o) Rama Legislativa: incluye a la Cámara de Representantes, al Senado de Puerto Rico, a la
-Oficina del Contralor de Puerto Rico, a la Oficina del Procurador del Ciudadano y cualquier oficina
-o dependencia conjunta adscrita a los cuerpos legislativos.
 
-(p) Regalo: pago o enriquecimiento sin una contraprestación equivalente, o recibiéndose una de
-menor valor. Incluye, entre otros, dinero, bienes o cualquier objeto, oportunidades económicas
-favorables, propinas, concesión, beneficio, descuentos, privilegios o atenciones especiales.
+(o) Rama Legislativa: incluye a la Cámara de Representantes, al Senado de Puerto Rico,
+a la Oficina del Contralor de Puerto Rico, a la Oficina del Procurador del Ciudadano y
+cualquier oficina o dependencia conjunta adscrita a los cuerpos legislativos.
+
+(p) Regalo: pago o enriquecimiento sin una contraprestación equivalente, o recibiéndose
+una de menor valor. Incluye, entre otros, dinero, bienes o cualquier objeto,
+oportunidades económicas favorables, propinas, concesión, beneficio, descuentos,
+privilegios o atenciones especiales.
+
 (q) Servidor público: comprende a los funcionarios y a los empleados públicos.
+
 (r) Unidad familiar: incluye al cónyuge del servidor o ex servidor público, a los hijos
-dependientes de éste, los familiares que no siendo dependientes ni residiendo con el servidor o ex
-servidor público estén dentro del cuarto grado de consanguinidad o segundo de afinidad, o aquellas
-personas que comparten con el servidor o ex servidor público su residencia legal, o cuyos asuntos
-financieros están bajo el control de jure o de facto del servidor o ex servidor público.
+dependientes de éste, los familiares que no siendo dependientes ni residiendo con el
+servidor o ex servidor público estén dentro del cuarto grado de consanguinidad o
+segundo de afinidad, o aquellas personas que comparten con el servidor o ex servidor
+público su residencia legal, o cuyos asuntos financieros están bajo el control de jure o
+de facto del servidor o ex servidor público.
 
 Artículo 3.2. — Obligaciones y Responsabilidades Éticas. (3 L.P.R.A. § 1883a)
 
 (a) Toda persona ofrecerá un trato profesional y respetuoso para con los funcionarios o empleados
 públicos de las agencias ejecutivas y exigirá lo mismo de estos en todo momento.
+
 (b) Toda persona que en su vínculo con las agencias ejecutivas del Gobierno de Puerto Rico
-participe de licitaciones en subastas, le presente cotizaciones, interese perfeccionar contratos con
-ellas o procure recibir la concesión de cualquier incentivo económico, tendrá la obligación de
-divulgar toda la información necesaria para que las agencias ejecutivas puedan evaluar
+participe de licitaciones en subastas, le presente cotizaciones, interese perfeccionar contratos
+con ellas o procure recibir la concesión de cualquier incentivo económico, tendrá la obligación
+
+de divulgar toda la información necesaria para que las agencias ejecutivas puedan evaluar
 detalladamente las transacciones o solicitudes ante sí y efectuar determinaciones correctas e
 informadas.
 (c) Toda persona deberá observar las máximas y los principios de excelencia y honestidad que
-cobijan a su profesión, además de las normas o cánones éticos de la Asociación o Colegio al cual
-pertenece y que reglamenta su oficio o profesión, tanto en la relación con sus competidores como
-con el Gobierno de Puerto Rico y sus empleados o funcionarios. En el caso de personas que no
-pertenezcan a un Colegio o Asociación, o en el caso de asociaciones y colegios que no posean un
-canon de ética para sus miembros, deberán observar los principios generales de conducta ética que
-se consideran razonables en su profesión u oficio.
+cobijan a su profesión, además de las normas o cánones éticos de la Asociación o Colegio al
+cual pertenece y que reglamenta su oficio o profesión, tanto en la relación con sus competidores
+como con el Gobierno de Puerto Rico y sus empleados o funcionarios. En el caso de personas
+que no pertenezcan a un Colegio o Asociación, o en el caso de asociaciones y colegios que no
+posean un canon de ética para sus miembros, deberán observar los principios generales de
+conducta ética que se consideran razonables en su profesión u oficio.
 (d) Toda persona que interese hacer negocios con el Gobierno de Puerto Rico cotizará a base de
 precios justos por sus servicios, considerando la experiencia, la preparación académica y los
-conocimientos técnicos. En los acuerdos de suministros de bienes, se deberá considerar la calidad
-de los bienes.
+conocimientos técnicos. En los acuerdos de suministros de bienes, se deberá considerar la
+calidad de los bienes.
 (e) Toda persona que interese hacer negocios con el Gobierno se comprometerá a realizar sus
 trabajos dentro del término pautado, a garantizar la calidad de sus servicios y los bienes que
 suministra, y a cobrar por sus servicios mediante la presentación de una factura en la que se
-certifique su corrección, que los servicios fueron prestados en su totalidad o los bienes entregados
-dentro del tiempo límite establecido, y que no se ha recibido compensación por los mismos. A esos
-efectos, toda factura para el cobro de bienes o servicios que se presente ante las agencias ejecutivas
-deberá contener la siguiente certificación:
+certifique su corrección, que los servicios fueron prestados en su totalidad o los bienes
+entregados dentro del tiempo límite establecido, y que no se ha recibido compensación por los
+mismos. A esos efectos, toda factura para el cobro de bienes o servicios que se presente ante
+las agencias ejecutivas deberá contener la siguiente certificación:
 
 "Bajo pena de nulidad absoluta certifico que ningún servidor público de la entidad
 gubernamental es parte o tiene algún interés en las ganancias o beneficios productos del
@@ -277,72 +298,73 @@ contrato objeto de esta factura y de ser parte o tener interés en las ganancias
 productos del contrato ha mediado una dispensa previa. La única consideración para
 suministrar los bienes o servicios objeto del contrato ha sido el pago acordado con el
 representante autorizado de la entidad gubernamental. El importe de esta factura es justo y
-
 correcto. Los trabajos han sido realizados, los productos han sido entregados y los servicios
-han sido prestados, y no se ha recibido pago por ellos.”
+han sido prestados, y no se ha recibido pago por ellos.
 
 Disponiéndose que los contratistas y proveedores de bienes y servicios del Fondo para
-Servicios contra Enfermedades Catastróficas Remediables, adscrito al Departamento de Salud, así
-como los contratistas y proveedores de bienes y servicios dirigidos a investigaciones académicas
-y proyectos subvencionados de la Universidad de Puerto Rico, estarán exentos de cumplir con la
-certificación que dispone este inciso. Esta exención de la certificación dispuesta para los
-contratistas y proveedores de bienes y servicios dirigidos a investigaciones académicas y proyectos
-subvencionados de la Universidad de Puerto Rico no será aplicable en las facturas para pagos de
-servicios o entrega de bienes que se hayan realizado de manera parcial o total, especificando el
-contratista el bien entregado o servicio rendido.
+Servicios contra Enfermedades Catastróficas Remediables, adscrito al Departamento de Salud,
+así como los contratistas y proveedores de bienes y servicios dirigidos a investigaciones
+académicas y proyectos subvencionados de la Universidad de Puerto Rico, estarán exentos de
+cumplir con la certificación que dispone este inciso. Esta exención de la certificación dispuesta
+para los contratistas y proveedores de bienes y servicios dirigidos a investigaciones académicas
+y proyectos subvencionados de la Universidad de Puerto Rico no será aplicable en las facturas
+para pagos de servicios o entrega de bienes que se hayan realizado de manera parcial o total,
+especificando el contratista el bien entregado o servicio rendido.
 (f) Ninguna persona ofrecerá o entregará a servidor público o ex servidor público de las agencias
 ejecutivas, o miembros de la unidad familiar de estos, con la que interese establecer, o haya
 establecido, una relación contractual, comercial o financiera, directa o indirectamente, algún
-regalo, bienes de valor monetario, contribuciones, gratificaciones, favores, servicios, donativos,
-préstamos, o participación en alguna entidad mercantil o negocio jurídico. En los casos que se
-refieren a ex servidor público la anterior prohibición se extenderá por un (1) año a partir del cese
-de sus funciones en la agencia ejecutiva. Esta obligación se extiende a la etapa previa y posterior
-a la perfección del contrato, negocio o transacción, así como a la duración del mismo.
+regalo, bienes de valor monetario, contribuciones, gratificaciones, favores, servicios,
+donativos, préstamos, o participación en alguna entidad mercantil o negocio jurídico. En los
+
+casos que se refieren a ex servidor público la anterior prohibición se extenderá por un (1) año
+a partir del cese de sus funciones en la agencia ejecutiva. Esta obligación se extiende a la etapa
+previa y posterior a la perfección del contrato, negocio o transacción, así como a la duración
+del mismo.
 (g) Toda persona colaborará con cualquier investigación que inicie el gobierno sobre transacciones
-de negocios, otorgación de contratos o concesión de incentivos gubernamentales del cual fue parte
-o se benefició directa o indirectamente.
+de negocios, otorgación de contratos o concesión de incentivos gubernamentales del cual fue
+parte o se benefició directa o indirectamente.
 (h) Ninguna persona intervendrá en asuntos que puedan desembocar en un conflicto de intereses
 o que tengan apariencia de serlo.
 (i) Toda persona está obligada a denunciar aquellos actos que estén en violación de este Código,
-que constituyan actos de corrupción, o se configuren en delitos constitutivos de fraude, soborno,
-malversación o apropiación ilegal de fondos, y de los que tenga propio y personal conocimiento,
-que atañen a un contrato, negocio, o transacción entre el gobierno y un contratista, proveedor de
-bienes y servicios o participantes de incentivos económicos. Cada agencia establecerá mediante
-reglamento el procedimiento para recibir y atender cualquier denuncia al amparo de este inciso y
-para asegurar que los denunciantes estarán protegidos de conformidad con el Título IV de esta
-Ley.
+que constituyan actos de corrupción, o se configuren en delitos constitutivos de fraude,
+soborno, malversación o apropiación ilegal de fondos, y de los que tenga propio y personal
+conocimiento, que atañen a un contrato, negocio, o transacción entre el gobierno y un
+contratista, proveedor de bienes y servicios o participantes de incentivos económicos. Cada
+agencia establecerá mediante reglamento el procedimiento para recibir y atender cualquier
+denuncia al amparo de este inciso y para asegurar que los denunciantes estarán protegidos de
+conformidad con el Título IV de esta Ley.
 (j) Ninguna persona podrá entablar gestiones con los Secretarios, Jefes de Agencias, Ejecutivos
 Municipales, o Directores Ejecutivos de Corporaciones Públicas, conducentes a la concesión
-indebida de ventajas, privilegios o favores para el beneficio de estos, o de cualquier otra persona,
-representados por estos. Tampoco se podrán requerir los servicios de terceras personas para los
-fines antes referidos.
+indebida de ventajas, privilegios o favores para el beneficio de estos, o de cualquier otra
+persona, representados por estos. Tampoco se podrán requerir los servicios de terceras
+personas para los fines antes referidos.
 (k) Ninguna persona utilizará la información confidencial, adquirida en el curso o como
-consecuencia de alguna gestión que le haya sido encomendada mediante contrato por el Gobierno
-de Puerto Rico, para fines ajenos a la encomienda contratada, ni para obtener, directa o
-indirectamente, ventaja o beneficio económico para él, para un miembro de su unidad familiar o
-para cualquier otra persona, negocio o entidad.
+consecuencia de alguna gestión que le haya sido encomendada mediante contrato por el
+Gobierno de Puerto Rico, para fines ajenos a la encomienda contratada, ni para obtener, directa
+o indirectamente, ventaja o beneficio económico para él, para un miembro de su unidad
+familiar o para cualquier otra persona, negocio o entidad.
 (l) Ninguna persona solicitará u obtendrá de un servidor o ex servidor público, información
-confidencial, con el propósito de obtener, directa o indirectamente, ventaja o beneficio económico
-
-para él o para cualquier otra persona natural o jurídica; ni para fines ajenos a la encomienda
-contratada.
+confidencial, con el propósito de obtener, directa o indirectamente, ventaja o beneficio
+económico para él o para cualquier otra persona natural o jurídica; ni para fines ajenos a la
+encomienda contratada.
 (m)Ninguna persona aceptará o mantendrá relaciones contractuales o de negocio con un servidor
-público, o miembro de su unidad familiar, que tenga el efecto de menoscabar la independencia de
-criterio del funcionario o servidor público en el desempeño de sus funciones oficiales. Se le prohíbe
-a toda persona aceptar o mantener relaciones contractuales o de negocio con un ex servidor público
-durante un (1) año a partir del momento en que haya dejado de ocupar su cargo, si en el desempeño
-de sus funciones gubernamentales, dicho ex servidor público participó directamente en
-transacciones entre las agencias ejecutivas y la persona.
+público, o miembro de su unidad familiar, que tenga el efecto de menoscabar la independencia
+de criterio del funcionario o servidor público en el desempeño de sus funciones oficiales. Se le
+prohíbe a toda persona aceptar o mantener relaciones contractuales o de negocio con un ex
+servidor público durante un (1) año a partir del momento en que haya dejado de ocupar su
+cargo, si en el desempeño de sus funciones gubernamentales, dicho ex servidor público
+participó directamente en transacciones entre las agencias ejecutivas y la persona.
 (n) Ninguna persona podrá contratar con las agencias ejecutivas si existe algún conflicto de
-intereses. Toda persona deberá certificar que no representa intereses particulares en casos o asuntos
-que impliquen conflicto de intereses, o de política pública, entre la agencia ejecutiva y los intereses
-particulares que represente.
+intereses. Toda persona deberá certificar que no representa intereses particulares en casos o
+asuntos que impliquen conflicto de intereses, o de política pública, entre la agencia ejecutiva
+y los intereses particulares que represente.
 (o) Ninguna persona podrá solicitar, directa o indirectamente, que un funcionario, servidor o
 empleado público represente sus intereses privados, realice esfuerzos o ejerza influencia para
-obtener un contrato, el pago de una reclamación, un permiso, licencia o autorización, o en cualquier
-otro asunto, transacción o propuesta en la cual dicha persona o su unidad familiar tenga intereses
-privados, aun cuando se trate de actuaciones oficiales del funcionario, servidor o empleado público
-dentro del ámbito de su autoridad oficial.
+
+obtener un contrato, el pago de una reclamación, un permiso, licencia o autorización, o en
+cualquier otro asunto, transacción o propuesta en la cual dicha persona o su unidad familiar
+tenga intereses privados, aun cuando se trate de actuaciones oficiales del funcionario, servidor
+o empleado público dentro del ámbito de su autoridad oficial.
 (p) Ninguna persona inducirá a un servidor o ex servidor público, a incumplir las disposiciones de
 esta Ley.
 
@@ -386,6 +408,7 @@ Todo contrato vigente será rescindido de manera inmediata de advenir durante su
 convicción, por cualquiera de los delitos establecidos en las disposiciones mencionadas en el
 párrafo anterior. Todo contrato deberá incluir una cláusula de rescisión en caso de que la persona
 que contrate con las agencias ejecutivas resultare convicta, en cualquier jurisdicción local o
+
 federal, por alguno de los delitos que le inhabilitan para contratar según lo dispuesto en este
 Artículo.
 
@@ -405,7 +428,12 @@ obligación, las agencias ejecutivas del Gobierno de Puerto Rico poseen la facul
 investigaciones para determinar si algún contratista, suplidor o solicitante de incentivos
 económicos ha actuado en violación al presente Código de Ética. Dicha facultad investigativa será
 ejercida por cualquier funcionario designado por la agencia a tales fines, según se establezca en la
-reglamentación que cada agencia apruebe para implementar las disposiciones de esta Ley.
+reglamentación que cada agencia apruebe para implementar las disposiciones de esta Ley. Esta
+facultad investigativa no podrá ser interpretada como un menoscabo de las facultades colectivas
+que se le otorgan o pudieran otorgar a dichas agencias o funcionarios, si estos son o fueran parte
+del "Grupo para la Prevención y Erradicación de la Corrupción", y cualquier otra disposición de
+la Ley 2-2018, según enmendada, las cuales deberán interpretarse en armonía con la política
+pública anticorrupción del Gobierno de Puerto Rico.
 
 Artículo 3.6. — Publicidad. (3 L.P.R.A. § 1883e)
 
@@ -427,6 +455,7 @@ este Código.
 Toda persona que viole intencionalmente las prohibiciones y disposiciones establecidas en los
 incisos (f), (j) (k) (l) (o), y (p) del Artículo 3.2 será culpable de delito grave con pena de reclusión
 por un tiempo fijo de tres (3) años y multa de cinco mil (5,000) dólares. Además, el Tribunal podrá
+
 imponer las penas de restitución, prestación de servicios comunitarios, de suspensión o de
 revocación de licencia, permiso o autorización.
 
@@ -455,56 +484,65 @@ Artículo 4.1. — Definiciones. (3 L.P.R.A. § 1884)
 
 Para fines de este Título, los siguientes términos tendrán el significado que a continuación se
 expresa, a menos que del contexto surja claramente otro significado:
-(a) “Funcionario público”: aquella persona que está investida de parte de la soberanía del Estado,
-por lo que interviene en la formulación e implantación de política pública, y ocupa un cargo, o está
-empleada, en el Gobierno de Puerto Rico.
-(b) “Empleado público”: aquella persona que ocupa un cargo o está empleada en las agencias
-ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama Judicial y no está
-investida con parte de la soberanía del Estado, comprende a los empleados públicos regulares e
 
-irregulares, los que prestan servicios por contrato que equivalen a un puesto o cargo regular, los
-de nombramiento transitorio y los que se encuentran en período probatorio.
-(c) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico y sus
-organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporaciones públicas,
-instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
-conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
-las dependencias y las oficinas adscritas a ésta.
-(d) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
-entidad jurídica o agente de éstos.
+(a) “Funcionario público”: aquella persona que está investida de parte de la soberanía del
+Estado, por lo que interviene en la formulación e implantación de política pública, y
+ocupa un cargo, o está empleada, en el Gobierno de Puerto Rico.
+
+(b) “Empleado público”: aquella persona que ocupa un cargo o está empleada en las
+agencias ejecutivas del Gobierno de Puerto Rico, en la Rama Legislativa o en la Rama
+Judicial y no está investida con parte de la soberanía del Estado, comprende a los
+empleados públicos regulares e irregulares, los que prestan servicios por contrato que
+equivalen a un puesto o cargo regular, los de nombramiento transitorio y los que se
+encuentran en período probatorio.
+
+(c) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico
+y sus organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las
+corporaciones públicas, instrumentalidades y los municipios; la Rama Legislativa y
+cualquier oficina o dependencia conjunta de ambos cuerpos legislativos; el Contralor
+
+de Puerto Rico; y la Rama Judicial, así como las dependencias y las oficinas adscritas
+a ésta.
+
+(d) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier
+otra entidad jurídica o agente de éstos.
 
 Artículo 4.2. — Prohibición de represalias contra personas que denuncien actos de
 corrupción. (3 L.P.R.A. § 1884a)
 
 (a) Ninguna persona podrá hostigar, discriminar, despedir, amenazar o suspender algún beneficio,
-derecho o protección a otra persona por el hecho de que ésta provea información, coopere o funja
-como testigo en cualquier investigación que conduzca a alguna denuncia, acusación, convicción,
-acción civil o administrativa, por conducta relacionada con el uso ilegal de propiedad o fondos
-públicos.
+derecho o protección a otra persona por el hecho de que ésta provea información, coopere o
+funja como testigo en cualquier investigación que conduzca a alguna denuncia, acusación,
+convicción, acción civil o administrativa, por conducta relacionada con el uso ilegal de
+propiedad o fondos públicos.
+
 (b) Ninguna persona podrá despedir, amenazar, discriminar, o en forma alguna tomar represalias
-contra otra persona con relación a los términos, condiciones, compensación, ubicación, beneficios,
-protecciones o privilegios del empleo porque éste ofrezca o intente ofrecer verbalmente o por
-escrito cualquier testimonio, expresión o información sobre alegados actos impropios o ilegales en
-el uso de propiedad y fondos públicos o actos constitutivos de corrupción ante cualquier
-funcionario o empleado con funciones investigativas o ante un foro legislativo, administrativo o
-judicial, estatal o federal, cuando dichas declaraciones no sean difamatorias, infundadas o frívolas
-ni constituyan información privilegiada bajo las Reglas de Evidencia o alguna ley.
+contra otra persona con relación a los términos, condiciones, compensación, ubicación,
+beneficios, protecciones o privilegios del empleo porque éste ofrezca o intente ofrecer
+verbalmente o por escrito cualquier testimonio, expresión o información sobre alegados actos
+impropios o ilegales en el uso de propiedad y fondos públicos o actos constitutivos de
+corrupción ante cualquier funcionario o empleado con funciones investigativas o ante un foro
+legislativo, administrativo o judicial, estatal o federal, cuando dichas declaraciones no sean
+difamatorias, infundadas o frívolas ni constituyan información privilegiada bajo las Reglas de
+Evidencia o alguna ley.
+
 (c) Ningún funcionario o empleado público que tenga autoridad para influir, recomendar o aprobar
 cualquier acción, podrá tomar decisiones adversas o discriminatorias con respecto a cualquier
 empleado o funcionario público por:
-
 1. Ofrecer o intentar ofrecer cualquier información o declaración verbal o escrita en contra
 de un funcionario o empleado ante cualquier otro funcionario o empleado público con
-funciones investigativas, o cualquier foro administrativo, legislativo o judicial, estatal o
-federal, que el funcionario o empleado público que ofrece la información o el testimonio
-razonablemente pueda creer que es evidencia de violación a una ley, regla o reglamento, mal
-uso de fondos públicos, uso ilegal de propiedad pública, pérdida de fondos, abuso de autoridad,
-o violaciones a las leyes y reglamentos que rigen la conducta ética en el servicio público,
-aunque de dicha conducta no se constituya un delito de corrupción propiamente.
+funciones investigativas, o cualquier foro administrativo, legislativo o judicial, estatal
+o federal, que el funcionario o empleado público que ofrece la información o el
+testimonio razonablemente pueda creer que es evidencia de violación a una ley, regla
+o reglamento, mal uso de fondos públicos, uso ilegal de propiedad pública, pérdida de
+fondos, abuso de autoridad, o violaciones a las leyes y reglamentos que rigen la
+conducta ética en el servicio público, aunque de dicha conducta no se constituya un
+delito de corrupción propiamente.
 2. Ejercer el derecho de denunciar, querellarse, demandar o apelar, garantizado por
 cualquier ley, regla o reglamento vigente en nuestro ordenamiento jurídico.
 3. Ejercer el derecho de solicitar y recibir asesoramiento y/o representación legal gratuita
-por parte del Departamento del Trabajo y Recursos Humanos, según lo dispuesto en el Artículo
-4.7 de este Código.
+por parte del Departamento del Trabajo y Recursos Humanos, según lo dispuesto en el
+Artículo 4.7 de este Código.
 4. Rehusar obedecer una orden para realizar una acción u omisión que conllevaría la
 violación de una ley o reglamento.
 
@@ -529,14 +567,15 @@ Artículo 4.4. — Penalidades. (3 L.P.R.A. § 1884c)
 
 (a) Toda persona que viole cualquiera de las disposiciones del Artículo 4.2 de este Código,
 incurrirá en delito grave y convicta que fuere será sancionada con pena de multa de cinco mil
-(5,000) dólares o pena de reclusión por un término fijo de tres (3) años, o ambas penas a discreción
-del tribunal. Este delito no prescribirá.
+(5,000) dólares o pena de reclusión por un término fijo de tres (3) años, o ambas penas a
+discreción del tribunal. Este delito no prescribirá.
+
 (b) Toda persona que suministrare información verbalmente o por escrito, u ofreciere cualquier
-testimonio sobre actos impropios o ilegales que por su naturaleza constituyen actos de corrupción,
-a sabiendas de que los hechos son falsos, o cuando dichas declaraciones sean de carácter
-difamatorio, infundadas o frívolas, incurrirá en delito menos grave y convicta que fuere será
-sancionada con pena de reclusión por un término fijo de seis (6) meses, pena de multa de mil
-(1,000) dólares o ambas penas a discreción del tribunal.
+testimonio sobre actos impropios o ilegales que por su naturaleza constituyen actos de
+corrupción, a sabiendas de que los hechos son falsos, o cuando dichas declaraciones sean de
+carácter difamatorio, infundadas o frívolas, incurrirá en delito menos grave y convicta que
+fuere será sancionada con pena de reclusión por un término fijo de seis (6) meses, pena de
+multa de mil (1,000) dólares o ambas penas a discreción del tribunal.
 
 Artículo 4.5. — Acciones de Naturaleza Civil. (3 L.P.R.A. § 1884d)
 
@@ -556,8 +595,8 @@ remedios administrativos antes de incoar la acción civil.
 
 La parte demandante en la causa de acción aquí dispuesta podrá probar la violación de sus
 derechos mediante evidencia directa o circunstancial. Por otro lado, la persona podrá establecer un
-caso prima facie de violación a las disposiciones del Artículo 4.2 de este Código, probando que
 
+caso prima facie de violación a las disposiciones del Artículo 4.2 de este Código, probando que
 coopera o cooperó con alguna investigación sobre corrupción gubernamental que afecta o afectó a
 alguna persona con quien la parte demandada tuviese algún vínculo o relación, sea directa o
 indirecta, y que subsiguientemente a dicha cooperación fue despedido, hostigado, discriminado,
@@ -577,8 +616,9 @@ Título, la convicción penal o la determinación de responsabilidad civil por u
 jurisdicción y competencia constituirá causa suficiente para la formulación de cargos conforme a
 las normas y reglamentos que rigen los procedimientos administrativos aplicables.
 
-Artículo 4.7. — Representación Legal a Funcionarios y Empleados Públicos. (3 L.P.R.A. §
-1884e-1) [Nota: La Ley 144-2019 añadió este nuevo Artículo y renumeró el subsiguiente]
+Artículo 4.7. — Representación Legal a Funcionarios y Empleados Públicos. [Nota: La Ley 144-
+
+2019 añadió este nuevo Artículo y renumeró el subsiguiente]
 
 Cualquier funcionario o empleado público que alegue una violación a las disposiciones del
 Artículo 4.2 de este Código tendrá derecho a recibir y podrá solicitar al Departamento del Trabajo
@@ -602,21 +642,29 @@ Artículo 5.1. — Definiciones. (3 L.P.R.A. § 1885)
 
 Para fines de este Título, los siguientes términos tendrán el significado que a continuación se
 expresa, a menos que del contexto surja claramente otro significado:
-(a) “Foro competente”: todo tribunal con autoridad de ley en el Estado Libre Asociado de Puerto
-Rico, a nivel federal, estatal o cualquier otra jurisdicción de los Estados Unidos de América.
-(b) “Persona natural”: toda persona definida como tal en cualquier ley aplicable, incluyendo el
-Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vice-presidente,
-director, director ejecutivo, o a todo miembro de una Junta de Oficiales o Junta de Directores, o
-persona que desempeñe funciones equivalentes.
-(c) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
-civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
-cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
-que constituyan para estos fines un alter ego de la persona jurídica, sus afiliadas o subsidiarias.
+
+(a) “Foro competente”: todo tribunal con autoridad de ley en el Estado Libre Asociado
+de Puerto Rico, a nivel federal, estatal o cualquier otra jurisdicción de los Estados
+Unidos de América.
+
+(b) “Persona natural”: toda persona definida como tal en cualquier ley aplicable,
+incluyendo el Código Civil de Puerto Rico, e incluye, pero no se limita, a todo
+presidente, vice-presidente, director, director ejecutivo, o a todo miembro de una Junta
+de Oficiales o Junta de Directores, o persona que desempeñe funciones equivalentes.
+
+(c) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales,
+sociedades civiles y mercantiles, sociedades especiales, cooperativas y cualquier
+entidad definida como tal en cualquier ley aplicable, asociaciones, sociedades o
+corporaciones de facto, incluyendo aquellas que constituyan para estos fines un alter
+ego de la persona jurídica, sus afiliadas o subsidiarias.
+
 (d) “Daño económico”: se refiere a la cuantificación, en su equivalente dinerario, del daño
-producido por el demandado mediante la acción u omisión negligente, culposa o ilícita de que trata
-esta Ley, mientras se propicia la consumación del objetivo ilegítimo.
-(e) “La acción u omisión negligente”: significa la desviación del estándar de cuidado que una
-persona prudente y razonable ejerciera si se encontrara en la situación del demandado.
+producido por el demandado mediante la acción u omisión negligente, culposa o ilícita
+de que trata esta Ley, mientras se propicia la consumación del objetivo ilegítimo.
+
+(e) “La acción u omisión negligente”: significa la desviación del estándar de cuidado que
+una persona prudente y razonable ejerciera si se encontrara en la situación del
+demandado.
 
 Artículo 5.2. — Reclamación del Estado. (3 L.P.R.A. § 1885a)
 
@@ -631,6 +679,7 @@ Artículo 5.3. — Remedios Provisionales. (3 L.P.R.A. § 1885b)
 En cualquier momento posterior a la presentación de la demanda para la reclamación que se
 autoriza en este Artículo, el Estado podrá solicitar al tribunal cualquier orden provisional que sea
 necesaria para asegurar la efectividad de la sentencia. El tribunal podrá conceder cualesquiera de
+
 los remedios provisionales dispuestos en las Reglas de Procedimiento Civil incluyendo sin que se
 entienda como una limitación el embargo, el embargo de fondos en posesión de tercero y la
 prohibición de enajenar.
@@ -680,6 +729,7 @@ Artículo 5.5. — Término prescriptivo. (3 L.P.R.A. § 1885e)
 
 El remedio establecido en el Artículo 5.2 de esta Ley podrá reclamarse por el Gobierno de
 Puerto Rico dentro del término prescriptivo de quince (15) años contados a partir del archivo en
+
 autos de copia de la notificación de la sentencia de convicción o de la resolución de alegación de
 culpabilidad a que se refiere el Artículo 5.3 de esta Ley.
 
@@ -695,27 +745,35 @@ Artículo 6.1. — Definiciones. (3 L.P.R.A. § 1886)
 
 Para fines de este Título, los siguientes términos tendrán el significado que a continuación se
 expresa, a menos que del contexto surja claramente otro significado:
-(a) “Ejercicio de una función pública”: acción que se lleva a cabo por un empleado o funcionario
-público y que se realiza en virtud de los poderes, funciones, deberes y obligaciones del puesto o
-cargo que ostenta dentro del Gobierno de Puerto Rico o aprovechándose de dichos poderes,
-funciones, cargos o puestos.
-(b) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico y sus
-organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las corporaciones públicas,
-instrumentalidades y los municipios; la Rama Legislativa y cualquier oficina o dependencia
-conjunta de ambos cuerpos legislativos; el Contralor de Puerto Rico; y la Rama Judicial, así como
-las dependencias y las oficinas adscritas a ésta.
-(c) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier otra
-entidad jurídica o agente de éstos.
-(d) “Persona natural”: toda persona definida como tal en cualquier ley aplicable, incluyendo el
-Código Civil de Puerto Rico, e incluye, pero no se limita, a todo presidente, vicepresidente,
-director, director ejecutivo, o a todo miembro de una junta de oficiales o junta de directores, o
-persona que desempeñe funciones equivalentes.
-(e) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales, sociedades
-civiles y mercantiles, sociedades especiales, cooperativas y cualquier entidad definida como tal en
-cualquier ley aplicable, asociaciones, sociedades o corporaciones de facto, incluyendo aquellas
-que constituyan para estos fines un alter ego de la persona jurídica o subsidiarias de la misma.
-(f) “Registro”: el “Registro de Personas Convictas por Corrupción” creado mediante el Artículo
-6.2 de este Código.
+
+(a) “Ejercicio de una función pública”: acción que se lleva a cabo por un empleado o
+funcionario público y que se realiza en virtud de los poderes, funciones, deberes y
+obligaciones del puesto o cargo que ostenta dentro del Gobierno de Puerto Rico o
+aprovechándose de dichos poderes, funciones, cargos o puestos.
+
+(b) “Gobierno de Puerto Rico”: el Gobierno del Estado Libre Asociado de Puerto Rico
+y sus organismos, agencias y entidades de la Rama Ejecutiva, incluyendo las
+corporaciones públicas, instrumentalidades y los municipios; la Rama Legislativa y
+cualquier oficina o dependencia conjunta de ambos cuerpos legislativos; el Contralor
+de Puerto Rico; y la Rama Judicial, así como las dependencias y las oficinas adscritas
+a ésta.
+
+(c) “Persona”: cualquier individuo, sociedad, corporación, asociación, así como cualquier
+otra entidad jurídica o agente de éstos.
+
+(d) “Persona natural”: toda persona definida como tal en cualquier ley aplicable,
+incluyendo el Código Civil de Puerto Rico, e incluye, pero no se limita, a todo
+presidente, vicepresidente, director, director ejecutivo, o a todo miembro de una junta
+de oficiales o junta de directores, o persona que desempeñe funciones equivalentes.
+
+(e) “Persona jurídica”: incluye las corporaciones, corporaciones profesionales,
+sociedades civiles y mercantiles, sociedades especiales, cooperativas y cualquier
+entidad definida como tal en cualquier ley aplicable, asociaciones, sociedades o
+corporaciones de facto, incluyendo aquellas que constituyan para estos fines un alter
+ego de la persona jurídica o subsidiarias de la misma.
+
+(f) “Registro”: el “Registro de Personas Convictas por Corrupción” creado mediante el
+Artículo 6.2 de este Código.
 
 Artículo 6.2. — Creación del Registro (3 L.P.R.A. § 1886a)
 
@@ -723,14 +781,17 @@ El Departamento de Justicia establecerá un registro denominado “Registro de P
 Convictas por Corrupción”. Estará incluido en el Registro toda persona que resulte convicta de
 cometer cualquiera de los siguientes delitos:
 a) Los delitos establecidos en el Capítulo IV de la Ley 1-2012, según enmendada, o delitos
+
 análogos en leyes previas o posteriores;
 b) los delitos dispuestos en los Artículos 3.7 y 4.4 de este Código;
 c) los Artículos 250 al 266 de la Ley 146-2012, según enmendada, conocida como “Código Penal
+
 de Puerto Rico” o delitos análogos en leyes previas o posteriores; y
 d) cualquiera de los delitos enumerados en la Sección 6.8 de la Ley 8-2017, según enmendada,
-conocida como “Ley para la Administración y Transformación de los Recursos Humanos en el
-Gobierno de Puerto Rico”, cuando el delito se haya cometido en el ejercicio de una función pública
-o cuando hayan estado envueltos fondos o bienes públicos.
+
+conocida como “Ley para la Administración y Transformación de los Recursos Humanos en
+el Gobierno de Puerto Rico”, cuando el delito se haya cometido en el ejercicio de una función
+pública o cuando hayan estado envueltos fondos o bienes públicos.
 
 Artículo 6.3. — Alcance del Registro. (3 L.P.R.A. § 1886b)
 
@@ -779,7 +840,6 @@ hasta tanto sean habilitadas de conformidad a dicha Sección.
 Una vez el Director de la Oficina de Administración y Transformación de los Recursos
 Humanos del Gobierno de Puerto Rico corrobore que la persona convicta ha sido habilitada y así
 se le acredite al Secretario del Departamento de Justicia, éste último tendrá la obligación de
-
 eliminar del Registro de Personas Convictas por Corrupción toda la información concerniente a la
 convicción particular.
 
@@ -817,31 +877,53 @@ Este Grupo estará compuesto por los siguientes miembros:
 (d) El(la) Secretario(a) del Departamento de Justicia del Gobierno de Puerto Rico;
 (e) El(la) Secretario(a) del Departamento de Hacienda del Gobierno de Puerto Rico;
 (f) El(la) Inspector(a) General del Gobierno de Puerto Rico;
-(g) El (la) Comisionado(a) del Negociado de la Policía de Puerto Rico; y
-(h) Cualquier otro miembro que sea invitado por el (la) presidente(a).
+(g) El (la) Superintendente de la Policía de Puerto Rico;
+(h) El(la) Comisionado(a) del Negociado de Investigaciones Especiales; y
+(i) Cualquier otro miembro que sea invitado por el (la) presidente(a).
 El Grupo invitará a participar de sus reuniones al fiscal a cargo de la oficina de Puerto Rico
 del Departamento de Justicia Federal y al agente especial a cargo de la oficina de Puerto Rico del
 Negociado Federal de Investigaciones (FBI por sus siglas en inglés).
 El Grupo acordará las normas para su funcionamiento interno incluyendo la frecuencia de sus
-reuniones.
+reuniones, y cualquier norma procesal requerida para poder coordinar adecuadamente las mejores
+formas de fiscalización, establecer procesos de comunicación interagencial efectiva que garanticen
+la confidencialidad de los procesos, evitar duplicidad de esfuerzos y asegurar la implementación
+adecuada de la política pública anticorrupción del Gobierno de Puerto Rico.
 
 Artículo 7.2. — Funciones del Grupo. (3 L.P.R.A. § 1887a)
 
 El “Grupo para la Prevención y Erradicación de la Corrupción” tendrá las siguientes funciones:
-(a) Asegurar una adecuada comunicación y cooperación interagencial en todos los esfuerzos
-anticorrupción
+(a) Asegurar una adecuada coordinación, comunicación y cooperación interagencial en todos los
+
+esfuerzos anticorrupción;
 (b) colaborar con la Oficina de Ética Gubernamental en todo esfuerzo dirigido a prevenir y
+
 erradicar la corrupción;
 (c) mejorar la habilidad del gobierno para recibir información sobre posibles actos de corrupción;
+
 y
-(d) fortalecer los procesos para evitar la impunidad.
+(d) fortalecer los procesos criminales y administrativos, incluyendo la paralización de los términos
+
+investigativos en los procesos de naturaleza administrativa, para evitar tanto la duplicidad de
+esfuerzos gubernamentales, como la impunidad a personas que cometen actos de corrupción.
+(e) Diseñar y recomendar políticas públicas para combatir la corrupción con un enfoque en la
+prevención y la administración de áreas de riesgos;
+(f) Evaluar periódicamente los instrumentos jurídicos y las medidas administrativas pertinentes
+con el fin de determinar si son adecuados para combatir la corrupción;
+
+(g) Evaluar y analizar los patrones y áreas de riesgos identificados en denuncias, auditorías,
+investigaciones y/o intervenciones trabajadas por las diferentes agencias que componen el
+Grupо.
 
 Artículo 7.3. — Cooperación Interagencial. (3 L.P.R.A. § 1887b)
 
-Se instruye a los funcionarios públicos que componen el Grupo a facilitar la más amplia
-cooperación interagencial para adelantar la política pública delineada en este Código. No obstante,
-nada de lo aquí dispuesto debe interpretarse como que autoriza la divulgación de información
-confidencial que pueda interferir con procesos en curso o afectar investigaciones pendientes.
+Se instruye a los funcionarios públicos que componen el "Grupo para la Prevención y
+Erradicación de la Corrupción" fomentar y lograr la más amplia cooperación interagencial para
+adelantar la política pública delineada en este Código. No obstante, nada de lo aquí dispuesto debe
+interpretarse como que autoriza la divulgación de información confidencial que pueda interferir
+con procesos en curso o afectar investigaciones pendientes o futuras. Todo lo anterior, se ejecutará
+de una manera eficiente para que, por un lado, se evite la duplicidad de esfuerzos, mientras también
+se permiten y fomentan procesos criminales y administrativos que permitan erradicar la corrupción
+en Puerto Rico.
 
 TÍTULO VIII — RELACIÓN CON OTRAS LEYES
 
@@ -857,108 +939,16 @@ Penal de Puerto Rico”.
 
 TÍTULO IX — DISPOSICIONES ENMENDATORIAS
 
-Artículo 9.1. — Se enmienda el inciso (b) y se añade un nuevo inciso (g) al Artículo 2 de la Ley
-Núm. 259 de 3 de abril de 1946, según enmendada, conocida como “Ley de Sentencia Suspendida
-y Libertad a Prueba”, para que lea como sigue:
+Artículo 9.1. — Omitido. [Se enmienda el inciso (b) y se añade un nuevo inciso (g) al Artículo 2
+de la Ley Núm. 259 de 3 de abril de 1946, según enmendada, conocida como “Ley de Sentencia
+Suspendida y Libertad a Prueba”]
 
-“Artículo 2. — Sentencia suspendida y libertad a prueba; exclusiones
+Artículo 9.2. — Omitido. [Se enmienda el inciso (e) del Artículo 24 del Plan de Reorganización
+3-2011, según enmendado, conocido como “Plan de Reorganización de la Administración de
+Servicios Generales de 2011”]
 
-El Tribunal de Primera Instancia podrá suspender los efectos de la sentencia de
-reclusión en todo caso de delito grave y todo caso de delito menos grave que surja de los
-mismos hechos o de la misma transacción, que no fuere:
-
-(a) ...
-(b) Uno de los siguientes delitos graves: actos lascivos cuando la víctima sea menor de catorce
-(14) años, secuestro, escalamiento, robo, estrago, homicidio negligente, soborno, oferta de
-soborno, intervención indebida en las operaciones gubernamentales, apropiación ilegal de
-propiedad o fondos públicos, enriquecimiento injustificado, enriquecimiento ilícito, influencia
-indebida y malversación de fondos públicos según los mismos están tipificados en la Ley 146-
-2012, según enmendada, conocida como “Código Penal de Puerto Rico” o en cualquier Ley
-que le sustituya, o cualquier otro delito grave contra la función pública o los fondos públicos.
-(c) ...
-...
-(g) ...
-(h) Uno de los siguientes delitos graves cuando se cometa en conexión con un delito de los
-mencionados en el inciso (b) de este Artículo: impedimento o persuasión de incomparecencia
-de testigos; perjurio; fraude o engaño sobre testigos; amenaza o intimidación a testigos;
-conspiración, amenazas o atentados contra funcionarios del sistema de justicia o sus familiares;
-destrucción de pruebas; preparación de escritos falsos; presentación de escritos falsos.
-
-Podrá así mismo suspender los efectos de la sentencia que hubiere dictado en todo caso
-de delito menos grave que surja de los mismos hechos o de la misma transacción que hubiere
-dado lugar, además, a sentencia por delito grave que no fuere de los excluidos de los beneficios
-de esta Ley, incluyendo el caso en que la persona haya sido declarada no culpable en dicho
-delito grave o rebajado dicho delito grave a delito menos grave y así convicta, y ordenará que
-la persona sentenciada quede en libertad a prueba siempre que al tiempo de imponer dicha
-sentencia concurran todos los requisitos que a continuación se enumeran:
-
-(1) ...
-
-...”.
-
-Artículo 9.2. — Se enmienda el inciso (e) del Artículo 24 del Plan de Reorganización 3-2011,
-según enmendado, conocido como “Plan de Reorganización de la Administración de Servicios
-Generales de 2011”, para que lea como sigue:
-
-“Artículo 24. — Compras mediante subasta pública.
-
-Será necesario utilizar el mecanismo de subasta pública cuando el monto de la compra
-exceda de ciento noventa y cinco mil (195,000) dólares. Disponiéndose que cada dos (2) años,
-el tope máximo para ir a subasta pública será revisado por el Administrador mediante
-reglamentación aprobada conforme a la Ley Núm. 170 de 12 de agosto de 1988, según
-enmendada, conocida como “Ley de Procedimiento Administrativo Uniforme”, y será ajustado
-al índice de precio al consumidor redondeado al millar de dólares superior más cercano.
-
-Los procedimientos de compras de bienes y servicios no profesionales mediante
-subasta pública podrán incluir, de así determinarse necesario y cumpliendo con los requisitos
-establecidos por el Administrador mediante reglamento, las solicitudes de cualificaciones
-(Request for Qualifications o RFQ), solicitudes de información (Requests for Information o
-RFI) y solicitudes de propuestas (Requests for Proposals o RFP).
-
-El Administrador determinará, en cumplimiento con las disposiciones de este Plan y
-del reglamento de subastas que adopte al amparo del mismo, cuándo procede la utilización del
-mecanismo de subasta para efectuar compras de bienes y servicios no profesionales y
-establecerá el procedimiento a seguirse para la misma incorporando al mayor grado posible los
-avances tecnológicos. El Reglamento de Subastas, deberá incluir, entre otras cosas:
-
-a) ...
-...
-e) todo licitador, que comparezca a la Agencia a participar de alguna subasta, o para
-proveer servicios de conformidad con la intención de la presente legislación, deberá
-someter cada seis (6) meses ante el Administrador una declaración jurada haciendo
-constar, que no ha cometido ninguno de los siguientes delitos:
-
-(1) apropiación ilegal agravada, en todas sus modalidades;
-(2) extorsión;
-(3) fraude en las construcciones;
-(4) fraude en la ejecución de obras de construcción;
-(5) fraude en la entrega de cosas;
-(6) intervención indebida en los procesos de contratación de subastas o en las
-operaciones del Gobierno;
-(7) soborno, en todas sus modalidades;
-(8) soborno agravado;
-(9) oferta de soborno;
-(10) influencia indebida;
-(11) delitos contra fondos públicos;
-(12) preparación de escritos falsos;
-(13) presentación de escritos falsos;
-(14) falsificación de documentos;
-(15) posesión y traspaso de documentos falsificados.
-(f) ...
-...”.
-
-Artículo 9.3. — Se enmienda el Artículo 5 de la Ley 74-2017, conocida como “Ley de
-Capacitación del Personal de Supervisión en el Servicio Público” para que lea como sigue:
-
-“Artículo 5. — Se autoriza a la Oficina de Administración y Transformación de los Recursos
-Humanos del Gobierno de Puerto Rico (OATRH) y la Universidad de Puerto Rico, adoptar
-aquella reglamentación que estimen pertinente, así como a realizar los acuerdos interagenciales
-correspondientes para el cumplimiento efectivo de esta Ley.
-
-Además, la Oficina de Administración y Transformación de los Recursos Humanos del
-Gobierno de Puerto Rico (OATRH) podrá imponer a las Agencias, Municipios o Entidades
-Gubernamentales multas y sanciones de hasta mil (1,000) dólares por ocurrencia según dicha
-Oficina establezca mediante reglamentación.”
+Artículo 9.3. — Omitido. [Se enmienda el Artículo 5 de la Ley 74-2017, conocida como “Ley de
+Capacitación del Personal de Supervisión en el Servicio Público”]
 
 TÍTULO X — DISPOSICIONES FINALES
 
@@ -1021,19 +1011,20 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
-
-web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
+
+Ir a: https://ogp.pr.gov/ ⇒ Biblioteca Virtual ⇒ Leyes de Referencia—CORRUPCIÓN.
