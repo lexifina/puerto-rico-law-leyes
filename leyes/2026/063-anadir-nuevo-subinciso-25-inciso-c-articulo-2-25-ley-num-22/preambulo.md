@@ -1,0 +1,17 @@
+# Título y exposición de motivos
+
+Ley Núm. 63 de 27 de abril de 2026
+
+Para añadir un nuevo subinciso (25) al inciso (c) del Artículo 2.25 de la Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, con el propósito de disponer que, a los pacientes de lupus, bajo todas sus modalidades, incluyendo eritematoso sistemático, lupus eritematoso cutáneo o discoide, puedan solicitar el rótulo removible, como permiso autorizando a estacionar en áreas para personas con impedimentos; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+El lupus eritematoso cutáneo es una enfermedad de causa desconocida, que se caracteriza por la existencia de fenómenos de autoinmunidad, con formación de numerosos anticuerpos que están dirigidos contra antígenos del propio organismo. Si existen manifestaciones generales que afectan a diferentes órganos del cuerpo, se llama lupus eritematoso sistémico, pero cuando afecta únicamente a la piel, se le denomina lupus eritematoso cutáneo o discoide. Las lesiones se manifiestan en la cara y en zonas expuestas a la luz, en forma de placas enrojecidas (eritematosas) con descamación y atrofia de la piel, se agrava claramente con la irradiación solar. No es infrecuente la afectación del cuero cabelludo, donde puede producirse pérdida de pelo de carácter permanente y no recuperable que se designa técnicamente como alopecia cicatricial. Alrededor del 5% de los pacientes acaban por presentar manifestaciones en otros órganos, en cuyo caso el diagnóstico pasa a lupus eritematoso sistémico, que es una entidad de mayor gravedad.
+
+De conformidad con lo dispuesto en la Ley 28-2018, conocida como “Ley de Licencia Especial para Empleados con Enfermedades Graves de Carácter Catastrófico”, y acorde con la Cubierta Especial de la Administración de Seguros de Salud de Puerto Rico, el Lupus es considerado una enfermedad grave de carácter catastrófico. En su mayoría, las personas impactadas por el Lupus y todas sus modalidades son mujeres.
+
+En algunas personas, la enfermedad de lupus que se conoce como “la gran imitadora de las enfermedades”, cuyo día se conmemora el 10 de mayo de cada año a nivel global. El lupus causa inflamación en todo el cuerpo. Esto puede provocar problemas en sus órganos, incluyendo: Daño renal (nefritis lúpica); Problemas cardíacos, incluida inflamación del corazón (miocarditis), válvulas cardíacas o revestimiento del músculo cardíaco (pericarditis); Inflamación de los vasos sanguíneos (vasculitis); Coágulos de sangre; Inflamación del tejido que rodea los pulmones (pleuresía). Esto puede hacer que sea doloroso respirar. Algunas personas con lupus pueden tener más probabilidades de desarrollar otras afecciones, como enfermedad de las arterias coronarias y ateroesclerosis.[1]
+
+La condición de lupus y sus impactos son de carácter permanente, puesto que no tienen cura y los rayos ultravioletas son un factor que afecta a estos pacientes. Por lo anterior, esta Asamblea Legislativa estima necesario enmendar el Artículo 2.25 de la Ley 22-2000, según enmendada, conocida como “Ley de Vehículos y Tránsito de Puerto Rico”, con el propósito de disponer que, a los pacientes de lupus eritematoso sistemático, lupus eritematoso cutáneo o discoide, puedan solicitar el rótulo removible como permiso autorizando a estacionar en áreas para personas con impedimentos, mientras las condiciones médicas que poseen no les impidan conducir.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
