@@ -202,7 +202,8 @@ Ley Núm. 162 de 15 de Diciembre de 2025
 Ley Núm. 170 de 19 de Diciembre de 2025
 Ley Núm. 182 de 19 de Diciembre de 2025
 Ley Núm. 29 de 6 de Marzo de 2026
-Ley Núm. 33 de 6 de Marzo de 2026)
+Ley Núm. 33 de 6 de Marzo de 2026
+Ley Núm. 63 de 27 de Abril de 2026)
 
 Para adoptar la “Ley de Vehículos y Tránsito de Puerto Rico”; y derogar la Ley Número 141
 de 20 de julio de 1960, según enmendada, conocida como “Ley de Vehículos y Tránsito de
@@ -231,8 +232,8 @@ Legislativa aprueba la presente "Ley de Vehículos y Tránsito de Puerto Rico" y
 Ley Núm. 141, supra. Con este nuevo estatuto, se establece una reglamentación ordenada y
 eficiente en materia de vehículos y tránsito, respondiendo así a las necesidades del pueblo,
 simplificando sus gestiones gubernamentales en esta importante área y minimizando la necesidad
-de intervención de la autoridad pública en la mayoría de las áreas, pero fortaleciendo las sanciones
 
+de intervención de la autoridad pública en la mayoría de las áreas, pero fortaleciendo las sanciones
 en cuanto a aquellas violaciones de ley que presentan grave riesgo a la seguridad pública. De esta
 forma se facilita la vida diaria en este aspecto fundamental y se fortalece la seguridad pública, al
 tiempo que se mejora la calidad de vida.
@@ -2147,7 +2148,7 @@ rentas internas de veintidós (22) dólares.
 Artículo 2.25. — Expedición de permisos autorizando estacionar en áreas designadas para
 personas con impedimentos. (9 L.P.R.A § 5026) [Nota: La Sec. 1 de la Ley 24-2017 derogó el anterior Capítulo
 
-II y lo sustituyó por uno nuevo. Enmendado por la Ley 126-2018, la Ley 28-2022, y la Ley 114-2023.]
+II y lo sustituyó por uno nuevo. Enmendado por: Ley 126-2018, Ley 28-2022, Ley 114-2023, y la Ley 63-2026]
 
 El Secretario expedirá permisos para estacionar en áreas designadas para personas con
 impedimentos en forma de rótulos removibles, a toda persona cuyo impedimento permanente o de
@@ -2234,6 +2235,8 @@ médico especialista.
 aquellas condiciones o discapacidades certificadas que dificulten la movilidad
 de un paciente de cualquier tipo de cáncer, a causa de sus tratamientos o
 terapias.
+(25) Lupus, bajo todas sus modalidades, incluyendo eritematoso sistemático, lupus
+eritematoso cutáneo o discoide.
 (d) Aquellas instituciones públicas o privadas, con o sin fines pecuniarios, que se dediquen
 al cuido o transportación de personas con impedimentos físicos, utilizarán el rótulo
 removible de la persona que estén cuidando o transportando, mientras estén realizando
@@ -2268,9 +2271,9 @@ rótulo removible, incluyendo su contenido, tamaño, colores, expedición, renov
 cancelación.
 (j) El permiso de estacionamiento en forma de rótulo removible aquí dispuesto será
 expedido por un término de diez (10) años, renovable por periodos sucesivos de diez
+
 (10) años, de manera escalonada, de acuerdo con la fecha de nacimiento de la persona
 autorizada.
-
 (k) A solicitud de la persona con impedimentos, una vez expedido el rótulo removible, el
 Secretario podrá hacer constar en su licencia o identificación que se trata de una persona
 con impedimentos. La licencia o tarjeta de identificación con dicha constancia
@@ -2318,9 +2321,9 @@ sujeto a la reglamentación que el Secretario realice para estos efectos. En adi
 faculta al Secretario a imponer mediante reglamentación los requisitos para la
 expedición de un duplicado del rótulo removible. La expedición de un duplicado por
 razón de robo o apropiación ilegal será libre de costo, por lo cual deberán presentar
+
 copia oficial de la querella formulada ante la Policía de Puerto Rico por tal incidente
 delictivo.
-
 (f) El Secretario determinará el periodo de tiempo por el cual habrá de expedirse dicho
 permiso tomando como base el término de tiempo que el médico especialista certifique
 que pueda durar la condición temporera pero dicho permiso de estacionamiento de
@@ -2328,7 +2331,6 @@ carácter temporero nunca será expedido por un término mayor de seis (6) meses
 permiso podrá ser renovado con sujeción a lo dispuesto en este Artículo y previo pago
 del costo de tramitación del mismo, por un término adicional que no podrá sobrepasar
 los seis (6) meses adicionales.
-
 (g) El Secretario dispondrá mediante reglamento todo lo concerniente al diseño,
 tramitación, procesamiento y certificación del permiso, tamaño, colores, ubicación,
 expedición, uso, renovación y cancelación de este rótulo removible.
@@ -7537,51 +7539,51 @@ deberá alertar de su proximidad con un breve toque de su bocina.
 (6) Todo conductor de vehículo tomará todas las precauciones necesarias antes de abrir las
 puertas de su vehículo para no causar accidentes a los ciclistas.
 
-Toda persona que viole cualquiera de las disposiciones del inciso (B) de este Artículo incurrirá
-en falta administrativa y será sancionada con multa de cien (100) dólares.
+Toda persona que viole cualquiera de las disposiciones del inciso (B) de este Artículo
+incurrirá en falta administrativa y será sancionada con multa de cien (100) dólares.
 
-Toda persona que viole el inciso (C) de este Artículo será culpable de delito menos grave y
-convicto que fuere, será sancionado con pena de reclusión por un término no mayor de seis (6)
-meses, pena de multa no menor de quinientos (500) dólares ni mayor de cinco mil (5,000) dólares,
-o ambas penas a discreción del tribunal.
+Toda persona que viole el inciso (C) de este Artículo será culpable de delito menos
+grave y convicto que fuere, será sancionado con pena de reclusión por un término no mayor de
+seis (6) meses, pena de multa no menor de quinientos (500) dólares ni mayor de cinco mil
+(5,000) dólares, o ambas penas a discreción del tribunal.
 
-La violación de este Artículo que resultare en grave daño corporal o muerte al ciclista, será
-considerada delito grave con una pena de reclusión de ocho (8) años y cinco mil (5,000) dólares
-de multa sin perjuicio de que la persona pueda ser acusada también al amparo de lo dispuesto en
-el Capítulo VII, si aplica, o bajo las disposiciones aplicables del Código Penal.
+La violación de este Artículo que resultare en grave daño corporal o muerte al ciclista,
+será considerada delito grave con una pena de reclusión de ocho (8) años y cinco mil (5,000)
+dólares de multa sin perjuicio de que la persona pueda ser acusada también al amparo de lo
+dispuesto en el Capítulo VII, si aplica, o bajo las disposiciones aplicables del Código Penal.
 (D) Campaña Educativa.
 
-La Comisión para la Seguridad en el Tránsito, el Departamento de Transportación y Obras
-Públicas, la Policía y la Autoridad de Carreteras y Transportación llevarán a cabo una campaña
-educativa a través de los medios de información convencionales, tales como prensa digital y
-escrita, radio, televisión; así como redes sociales, páginas de transmisión de videos en diferido o
-en tiempo real, aplicaciones de videotelefonía (“Peer-to-Peer software platforms”), servicios de
-teleconferencia (“Chat services”) y aplicaciones para teléfonos y dispositivos electrónicos
-inteligentes para orientar al público sobre las disposiciones de este Capítulo.
+La Comisión para la Seguridad en el Tránsito, el Departamento de Transportación y
+Obras Públicas, la Policía y la Autoridad de Carreteras y Transportación llevarán a cabo una
+campaña educativa a través de los medios de información convencionales, tales como prensa
+digital y escrita, radio, televisión; así como redes sociales, páginas de transmisión de videos en
+diferido o en tiempo real, aplicaciones de videotelefonía (“Peer-to-Peer software platforms”),
+servicios de teleconferencia (“Chat services”) y aplicaciones para teléfonos y dispositivos
+electrónicos inteligentes para orientar al público sobre las disposiciones de este Capítulo.
 
-Dicha campaña educativa deberá incluir, entre otros, el que se cree un enlace particular en las
-páginas cibernéticas, enlaces y cuentas en las distintas redes sociales, enlaces a páginas de
-transmisión de videos en diferido o en tiempo real, enlaces a aplicaciones de videotelefonía
+Dicha campaña educativa deberá incluir, entre otros, el que se cree un enlace particular
+en las páginas cibernéticas, enlaces y cuentas en las distintas redes sociales, enlaces a páginas
+de transmisión de videos en diferido o en tiempo real, enlaces a aplicaciones de videotelefonía
 (“Peer-to-Peer software platforms”), servicios de teleconferencia (“Chat services”) y
-aplicaciones de dispositivos electrónicos inteligentes del Departamento de Transportación y Obras
-Públicas, la Comisión para la Seguridad en el Tránsito, la Autoridad de Carreteras y
-Transportación y la Policía de Puerto Rico sobre la Carta de Derechos y Obligaciones del Ciclista
-y del Conductor para que la ciudadanía esté informada y se puedan prevenir accidentes
-lamentables. En el caso de las páginas cibernéticas el enlace será uno interactivo mediante el cual
-la ciudadanía de forma visual y auditiva podrá aprender cómo actuar correctamente al conducir un
-vehículo de motor por la zona de rodaje mientras comparte la misma con un ciclista. Así también
-deberá incluir consejos para los ciclistas y conductores de cómo compartir nuestras vías públicas
-de forma segura. Las redes sociales deberán incluir los enlaces a las páginas cibernéticas, a
-recursos interactivos, las páginas de transmisión de videos en diferido o en tiempo real,
-aplicaciones de videotelefonía (“Peer-to-Peer software platforms”), servicios de teleconferencia
-(“Chat services”), las aplicaciones, leyes, reglamentos y toda otra información que ayude a
-adelantar los propósitos de este Artículo.
+aplicaciones de dispositivos electrónicos inteligentes del Departamento de Transportación y
+Obras Públicas, la Comisión para la Seguridad en el Tránsito, la Autoridad de Carreteras y
+Transportación y la Policía de Puerto Rico sobre la Carta de Derechos y Obligaciones del
+Ciclista y del Conductor para que la ciudadanía esté informada y se puedan prevenir accidentes
+lamentables. En el caso de las páginas cibernéticas el enlace será uno interactivo mediante el
+cual la ciudadanía de forma visual y auditiva podrá aprender cómo actuar correctamente al
+conducir un vehículo de motor por la zona de rodaje mientras comparte la misma con un
+ciclista. Así también deberá incluir consejos para los ciclistas y conductores de cómo compartir
+nuestras vías públicas de forma segura. Las redes sociales deberán incluir los enlaces a las
+páginas cibernéticas, a recursos interactivos, las páginas de transmisión de videos en diferido
+o en tiempo real, aplicaciones de videotelefonía (“Peer-to-Peer software platforms”),
+servicios de teleconferencia (“Chat services”), las aplicaciones, leyes, reglamentos y toda otra
+información que ayude a adelantar los propósitos de este Artículo.
 
-Además, el Departamento ofrecerá un taller a los aspirantes a obtener licencias de conducir,
-así como a todas las personas u organizaciones que así lo soliciten, en los cuales se ofrezcan
-detalles y estadísticas relacionadas a la Carta de Derechos y Obligaciones del Ciclista y del
-Conductor. Asimismo, publicará de forma electrónica y en folletos copias de dicha carta de
-derechos y obligaciones.
+Además, el Departamento ofrecerá un taller a los aspirantes a obtener licencias de
+conducir, así como a todas las personas u organizaciones que así lo soliciten, en los cuales se
+ofrezcan detalles y estadísticas relacionadas a la Carta de Derechos y Obligaciones del Ciclista
+y del Conductor. Asimismo, publicará de forma electrónica y en folletos copias de dicha carta
+de derechos y obligaciones.
 
 Artículo 11.05. — Responsabilidad del padre, madre o tutor. (9 L.P.R.A. § 5323)
 
