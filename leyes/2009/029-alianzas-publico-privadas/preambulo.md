@@ -17,7 +17,10 @@ Ley Núm. 1 de 11 de enero de 2017
 Ley Núm. 95 de 8 de agosto de 2017
 
 Ley Núm. 223 de 29 de septiembre de 2018
-Ley Núm. 3 de 24 de mayo de 2021)
+Ley Núm. 3 de 24 de mayo de 2021
+
+Ley Núm. 181 de 19 de diciembre de 2025
+Ley Núm. 66 de 28 de abril de 2026)
 
 Para establecer la política pública del Gobierno de Puerto Rico referente a las Alianzas Público
 Privadas; autorizar a todos los departamentos, agencias, corporaciones públicas e
@@ -45,9 +48,9 @@ confidencialidad de cierta información privilegiada o protegida que se produzca
 como parte de los procesos del establecimiento de Alianzas Público Privadas; disponer
 para la aceptación y uso de fondos federales y fondos locales para promover los propósitos
 de esta Ley; autorizar la concesión de ciertas exenciones y beneficios contributivos a los
+
 participantes de una Alianza Público Privada; establecer el acuerdo del Estado Libre
 Asociado de Puerto Rico, de no restringir poderes o derechos otorgados a la Autoridad y a
-
 las entidades gubernamentales participantes bajo esta Ley hasta que las obligaciones bajo
 los contratos de Alianzas Público Privadas sean cumplidas; autorizar al Banco
 Gubernamental de Fomento para Puerto Rico a otorgar garantías u otros mecanismos para
@@ -90,9 +93,9 @@ Energía Eléctrica, la Autoridad de Acueductos y Alcantarillados, la Autoridad 
 Transportación, la Autoridad de Puertos y la Autoridad de Edificios Públicos, también atraviesan
 por situaciones fiscales precarias. Actualmente, cada una de las ocho principales corporaciones
 públicas de Puerto Rico enfrenta un déficit operacional que fluctúa entre $20 millones a $180
+
 millones cada una. Estos déficits operacionales son el resultado de débiles controles de gastos,
 exceso de empleados, y la utilización inefectiva de sus recursos. Los problemas fiscales del
-
 Gobierno Central también han contribuido a los problemas de flujo de caja de las corporaciones
 públicas, ya que el Fondo General no está en posición de pagar por los servicios que estas
 corporaciones públicas le ofrecen. Dado que el Gobierno Central es el cliente más grande de
@@ -140,6 +143,7 @@ Uno de los principales renglones afectados por esta crisis es la reducción en l
 el desarrollo de la infraestructura. En los últimos años, ni el Gobierno de Puerto Rico, ni las
 corporaciones públicas han logrado los recursos necesarios para financiar el desarrollo de nueva
 infraestructura y brindar el mantenimiento adecuado a la infraestructura existente. Es esencial para
+
 nuestro desarrollo social y económico, y para poder competir a nivel mundial, desarrollar y
 mantener un sistema eficiente de infraestructura.
 
@@ -189,6 +193,7 @@ mejoras en la calidad del servicio prestado, creación de ingresos adicionales y
 administración pública. También, proveen un mecanismo para maximizar el beneficio de la
 inversión, obteniendo el mejor resultado posible por el menor costo para el Gobierno. Por ejemplo,
 jurisdicciones como España, el Reino Unido, Australia, Irlanda y los Países Bajos han empleado
+
 exitosamente las Alianzas Público Privadas para el desarrollo de todo tipo de proyecto, incluyendo
 aquéllos de transportación, suministro de agua, salud y educación.
 
