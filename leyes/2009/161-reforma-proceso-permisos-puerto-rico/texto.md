@@ -24,7 +24,10 @@ Ley Núm. 118 de 29 de julio de 2024
 Ley Núm. 119 de 29 de julio de 2024
 Ley Núm. 122 de 1 de agosto de 2024
 Ley Núm. 124 de 2 de agosto de 2024
-Ley Núm. 131 de 7 de agosto de 2024)
+Ley Núm. 131 de 7 de agosto de 2024
+Ley Núm. 106 de 8 de agosto de 2025
+Ley Núm. 111 de 10 de agosto de 2025
+Ley Núm. 82 de 12 de mayo de 2026)
 
 Para crear la “Ley para la Reforma del Proceso de Permisos de Puerto Rico” a los fines de
 establecer el marco legal y administrativo que regirá la solicitud, evaluación, concesión y
@@ -39,10 +42,10 @@ organización; disponer en torno a la revisión administrativa y judicial de las
 tomadas conforme a esta Ley; establecer un proceso de transición; enmendar el Artículo 5
 y 6 de la Ley Núm. 374 de 14 de mayo de 1949, según enmendada; derogar el Artículo 4
 de la Ley Núm. 135 de 15 de junio de 1967, según enmendada; enmendar el Artículo 8 de
+
 la Ley Núm. 84 de 13 de julio de 1988, según enmendada; enmendar los Artículos 6 y 7 de
 la Ley Núm. 10 de 7 de agosto de 1987, según enmendada, conocida como “Ley de
 Protección, Conservación y Estudio de los Sitios y Recursos Arqueológicos Subacuáticos”;
-
 enmendar las secciones 2 y 3 de la Ley Núm. 112 de 20 de julio de 1988, según enmendada,
 conocida como “Ley de Protección del Patrimonio Arqueológico Terrestre de Puerto
 Rico”; enmendar los incisos (c) y (d) del Artículo 10 de la Ley Núm. 8 de 8 de enero de
@@ -90,7 +93,6 @@ El proceso de permisos ¬para el desarrollo de obras de construcción en Puerto 
 encuentra en un estado crítico que atenta negativamente contra diversos frentes socioeconómicos,
 culturales y empresariales. La realidad ineludible nos indica que el proceso en la evaluación para
 el otorgamiento de permisos es una de las áreas más problemáticas y deficientes que realiza el
-
 Gobierno. Por consiguiente, el mismo afecta gravemente nuestro desarrollo en general. Por ello,
 resulta indispensable que atendamos con prioridad esta situación negativa y diseñemos nuevas
 alternativas para atender la misma.
@@ -112,7 +114,6 @@ ambos estudios globales claramente indican que nuestro proceso de permisos y reg
 sólo es ineficiente, sino que, peor aún, va en rápido retroceso. La data incontrovertible demuestra
 que Puerto Rico se aproxima rápidamente a ser la jurisdicción más problemática del mundo en
 cuanto a trabas de burocracia gubernamental y trámites de permisos.
-
 Más preocupante aún es el hecho de que ambos estudios han concluido que la competitividad
 global de Puerto Rico va en rápido descenso.
 
@@ -581,647 +582,422 @@ Constitución de Puerto Rico.
 Artículo 1.5. — Definiciones. (23 L.P.R.A. § 9011)
 
 Para los propósitos de esta Ley, los siguientes términos tendrán el significado que se dispone
-
 a continuación, salvo que del propio texto de la misma se desprenda lo contrario:
 
 1) “Administrador” — Administrador de la Administración de Reglamentos y Permisos;
 
 2) “Agencia proponente” — para propósitos de esta Ley y del requerido en el Artículo
-
-4(B)(3) de la Ley Núm. 416 de 22 de septiembre de 2004, según enmendada, conocida como
-
-“Ley sobre Política Pública Ambiental”, será la Oficina de Gerencia de Permisos o cualquier
-
-otra agencia, entidad, instrumentalidad, departamento o Municipio;
+4(B)(3) de la Ley Núm. 416 de 22 de septiembre de 2004, según enmendada, conocida
+como “Ley sobre Política Pública Ambiental”, será la Oficina de Gerencia de Permisos
+o cualquier otra agencia, entidad, instrumentalidad, departamento o Municipio;
 
 3) “Agrimensor Licenciado” — persona natural debidamente autorizada a ejercer la
-
-profesión de la agrimensura en el Estado Libre Asociado de Puerto Rico, a tenor con lo
-
-dispuesto en la Ley Núm. 173 de 12 de agosto de 1988, según enmendada;
+profesión de la agrimensura en el Estado Libre Asociado de Puerto Rico, a tenor con
+lo dispuesto en la Ley Núm. 173 de 12 de agosto de 1988, según enmendada;
 
 4) “Agrónomo Licenciado” — significa toda persona a quien se le haya concedido
-
-licencia para ejercer la práctica de la agronomía en Puerto Rico, a tenor con lo dispuesto en la
-
-Ley Núm. 20 de 9 de abril de 1941, según enmendada.
+licencia para ejercer la práctica de la agronomía en Puerto Rico, a tenor con lo dispuesto
+en la Ley Núm. 20 de 9 de abril de 1941, según enmendada.
 
 5) “Aportación por concepto de exacción por impacto” — cargo impuesto sobre un
-
-nuevo desarrollo o actividad para mitigar el efecto o impacto del mismo sobre la capacidad de
-
-la infraestructura existente, como condición para la expedición de una recomendación, una
-
-determinación final, permiso o autorización de construcción;
+nuevo desarrollo o actividad para mitigar el efecto o impacto del mismo sobre la
+capacidad de la infraestructura existente, como condición para la expedición de una
+recomendación, una determinación final, permiso o autorización de construcción;
 
 6) “Áreas calificadas” — terrenos comprendidos dentro de los límites de calificación
-
-(antes zonificación) establecidos en los Mapas de Calificación adoptados por la Junta de
-
-Planificación conforme a sus facultades legales;
+(antes zonificación) establecidos en los Mapas de Calificación adoptados por la Junta
+de Planificación conforme a sus facultades legales;
 
 7) “Arquitecto Licenciado” — persona natural debidamente autorizada a ejercer la
-
 profesión de la arquitectura en el Estado Libre Asociado de Puerto Rico, a tenor con lo
-
 dispuesto en la Ley Núm. 173 de 12 de agosto de 1988, según enmendada;
 
 8) “Asamblea Legislativa” — el Senado de Puerto Rico y la Cámara de Representantes
-
 de Puerto Rico;
 
 9) “Cámara de Representantes” — Cámara de Representantes del Estado Libre
-
 Asociado de Puerto Rico;
 
 10) “Certificación de planos o documentos” — declaración del Agrimensor, Arquitecto
-
-o Ingeniero, todos licenciados, que diseñó el plano para la construcción de una obra, utilizando
-
-el formulario establecido para tales propósitos, certificando que los planos y demás
-
-documentos requeridos están en conformidad con las leyes, reglamentos y especificaciones
-
-establecidas, conforme disponen la Ley Núm. 135 de 15 de junio de 1967, según enmendada,
-
-la Ley Núm. 7 de 19 de julio de 1985, según enmendada, y esta Ley;
+o Ingeniero, todos licenciados, que diseñó el plano para la construcción de una obra,
+utilizando el formulario establecido para tales propósitos, certificando que los planos y
+demás documentos requeridos están en conformidad con las leyes, reglamentos y
+especificaciones establecidas, conforme disponen la Ley Núm. 135 de 15 de junio de
+1967, según enmendada, la Ley Núm. 7 de 19 de julio de 1985, según enmendada, y
+esta Ley;
 
 11) “Certificación para la prevención de incendios” — certificación expedida, como
-
-parte del proceso para la evaluación en el otorgamiento de un permiso de uso, por la Unidad
-
-de Salud y Seguridad de la Oficina de Gerencia o un Inspector Autorizado, al dueño, operador,
-
-o administrador de un establecimiento público para autorizarlo a operar el mismo, y en la cual
-
-se evalúa el cumplimiento del establecimiento con los requisitos, reglamentos y leyes
-
-aplicables relacionados a la prevención de incendios;
+parte del proceso para la evaluación en el otorgamiento de un permiso de uso, por la
+Unidad de Salud y Seguridad de la Oficina de Gerencia o un Inspector Autorizado, al
+dueño, operador, o administrador de un establecimiento público para autorizarlo a
+operar el mismo, y en la cual se evalúa el cumplimiento del establecimiento con los
+requisitos, reglamentos y leyes aplicables relacionados a la prevención de incendios;
 
 12) “Certificación de Exclusión Categórica” — para propósitos de esta Ley, declaración
-
-escrita que somete el solicitante de una determinación final o permiso ante la Oficina de
-
-Gerencia de Permisos o ante un Profesional Autorizado, en donde certifica que la acción
-
-propuesta es una que, en el curso normal de su ejecución, no tendrá un impacto ambiental y/o
-
-que la misma ha sido expresamente excluida del proceso de planificación ambiental mediante
-
-una Ley o Reglamento.
+escrita que somete el solicitante de una determinación final o permiso ante la Oficina
+de Gerencia de Permisos o ante un Profesional Autorizado, en donde certifica que la
+acción propuesta es una que, en el curso normal de su ejecución, no tendrá un impacto
+ambiental y/o que la misma ha sido expresamente excluida del proceso de planificación
+ambiental mediante una Ley o Reglamento.
 
 13) “Certificación de salud ambiental” — certificación expedida, como parte del proceso
-
-para la evaluación en el otorgamiento de un permiso de uso, por la Unidad de Salud y Seguridad
-
-de la Oficina de Gerencia o un Inspector Autorizado, al dueño, operador, o administrador de
-
-un establecimiento público para autorizarlo a operar el mismo y en la cual se evalúa el
-
-cumplimiento del establecimiento con los requisitos, reglamentos y leyes aplicables
-
-relacionados a la salud ambiental;
+para la evaluación en el otorgamiento de un permiso de uso, por la Unidad de Salud y
+Seguridad de la Oficina de Gerencia o un Inspector Autorizado, al dueño, operador, o
+administrador de un establecimiento público para autorizarlo a operar el mismo y en la
+cual se evalúa el cumplimiento del establecimiento con los requisitos, reglamentos y
+leyes aplicables relacionados a la salud ambiental;
 
 14) “Consulta de ubicación” — Es el procedimiento ante la Oficina de Gerencia de
-
-Permisos o los Municipios Autónomos con Jerarquía de la I a la V, a los cuales se le haya
-
-delegado dicha facultad por medio del Convenio de Transferencia, para que evalúen, pasen
-
-juicio y tomen la determinación que estimen pertinente sobre propuestos usos de terrenos que
-
-no son permitidos ministerialmente y que no pueden considerarse mediante otro mecanismo.
-
-En áreas no calificadas incluye propuestos usos de terrenos que por su naturaleza y
-
-complejidad requieran un grado mayor de análisis.
+Permisos o los Municipios Autónomos con Jerarquía de la I a la V, a los cuales se le
+haya delegado dicha facultad por medio del Convenio de Transferencia, para que
+evalúen, pasen juicio y tomen la determinación que estimen pertinente sobre propuestos
+usos de terrenos que no son permitidos ministerialmente y que no pueden considerarse
+mediante otro mecanismo. En áreas no calificadas incluye propuestos usos de terrenos
+que por su naturaleza y complejidad requieran un grado mayor de análisis.
 
 15) “Contratista” — persona natural o jurídica, licenciada o registrada en el Registro de
-
 Contratistas del Departamento de Asuntos del Consumidor en conformidad con las
-
-disposiciones de la Ley Núm. 146 de 10 de agosto de 1995, según enmendada, que ejecuta
-
-obras de construcción;
+disposiciones de la Ley Núm. 146 de 10 de agosto de 1995, según enmendada, que
+ejecuta obras de construcción;
 
 16) “Constructor” — aplica a toda persona natural o jurídica, con la debida licencia de
-
-urbanizador, según emitida por el Departamento de Asuntos del Consumidor, que se dedique
-
-al negocio de la construcción, en calidad de empresario o principal responsable de la
-
-promoción, diseño, venta, construcción de obras de urbanización, o viviendas bien del tipo
-
-individual o multipisos;
+urbanizador, según emitida por el Departamento de Asuntos del Consumidor, que se
+dedique al negocio de la construcción, en calidad de empresario o principal responsable
+de la promoción, diseño, venta, construcción de obras de urbanización, o viviendas bien
+del tipo individual o multipisos;
 
 17) “Convenio de delegación” — acuerdo mediante el cual el Gobierno Central transfiere
-
-total o parcialmente a un Municipio competencias, facultades y responsabilidades específicas
-
-bajo las disposiciones de la Ley Núm. 81 del 30 de agosto de 1991, según enmendada, [Nota:
-
-Derogada y sustituida por la Ley 107-2020, “Código Municipal de Puerto Rico”] delimitando su alcance y
-
-su ámbito de jurisdicción;
+total o parcialmente a un Municipio competencias, facultades y responsabilidades
+específicas bajo las disposiciones de la Ley Núm. 81 del 30 de agosto de 1991, según
+enmendada, [Nota: Derogada y sustituida por la Ley 107-2020, “Código Municipal de Puerto Rico”]
+delimitando su alcance y su ámbito de jurisdicción;
 
 18) “Costo estimado de la obra” — el valor total de la obra de construcción o de cada una
-
-de las partes del conjunto de la obra. Incluye todas las partidas necesarias a la obra para su uso
-
-particular; mano de obra, materiales y equipos, sean provistas por el dueño o mediante contrato.
-
-No serán parte de los costos de la obra aquellos que sean indirectos, tales como seguros,
-
-fianzas, arbitrios e impuestos, o según determinado por reglamento;
+de las partes del conjunto de la obra. Incluye todas las partidas necesarias a la obra para
+su uso particular; mano de obra, materiales y equipos, sean provistas por el dueño o
+mediante contrato. No serán parte de los costos de la obra aquellos que sean indirectos,
+tales como seguros, fianzas, arbitrios e impuestos, o según determinado por
+reglamento;
 
 19) “Declaración de Impacto Ambiental (DIA)” — documento ambiental presentado
-
-ante la Oficina de Gerencia de Permisos, quien referirá dicho documento a la División de
-
-Cumplimiento Ambiental de la Oficina de Gerencia para cumplir con los requisitos del
-
-Artículo 4(B)(3) de la Ley Núm. 416 de 22 de septiembre de 2004, según enmendada, cuando
-
-se ha determinado que la acción propuesta conllevará un impacto significativo sobre el
-
-ambiente, según definido en el reglamento a ser promulgado a tenor con las disposiciones del
-
-Artículo 8.5 de esta Ley;
+ante la Oficina de Gerencia de Permisos, quien referirá dicho documento a la División
+de Cumplimiento Ambiental de la Oficina de Gerencia para cumplir con los requisitos
+del Artículo 4(B)(3) de la Ley Núm. 416 de 22 de septiembre de 2004, según
+enmendada, cuando se ha determinado que la acción propuesta conllevará un impacto
+significativo sobre el ambiente, según definido en el reglamento a ser promulgado a
+tenor con las disposiciones del Artículo 8.5 de esta Ley;
 
 20) “Determinación de No Impacto Ambiental” — determinación de la Agencia
-
-Proponente, basada y sostenida por la información contenida en una Evaluación Ambiental
-
-(EA), en el sentido de que una acción propuesta no conllevará impacto ambiental significativo;
+Proponente, basada y sostenida por la información contenida en una Evaluación
+Ambiental (EA), en el sentido de que una acción propuesta no conllevará impacto
+ambiental significativo;
 
 21) “Determinaciones finales” — Actuación, resolución, informe o documento que
-
-contiene un acuerdo o decisión emitida por la Junta de Planificación, el Director Ejecutivo, el
-
-Juez Administrativo, los Municipios Autónomos con Jerarquía de la I a la V o un Profesional
-
-Autorizado, o una Entidad Gubernamental Concernida, adjudicando de manera definitiva
-
-algún asunto ante su consideración o cualquier otra determinación similar o análoga que se
-
-establezca en el Reglamento Conjunto. La determinación se convertirá en final y firme una vez
-
-hayan transcurrido los términos correspondientes para revisión. En el caso de las consultas de
-
-ubicación, una determinación final no constituye la otorgación de un permiso.
+contiene un acuerdo o decisión emitida por la Junta de Planificación, el Director
+Ejecutivo, el Juez Administrativo, los Municipios Autónomos con Jerarquía de la I a la
+V o un Profesional Autorizado, o una Entidad Gubernamental Concernida, adjudicando
+de manera definitiva algún asunto ante su consideración o cualquier otra determinación
+similar o análoga que se establezca en el Reglamento Conjunto. La determinación se
+convertirá en final y firme una vez hayan transcurrido los términos correspondientes
+para revisión. En el caso de las consultas de ubicación, una determinación final no
+constituye la otorgación de un permiso.
 
 22) “Determinación de Cumplimiento Ambiental” — Para propósitos de esta Ley, es
-
-toda determinación que realiza el Director Ejecutivo de la Oficina de Gerencia de Permisos o
-
-la Junta Adjudicativa, como parte de una determinación final, en donde certifica que la agencia
-
-proponente ha cumplido con los requisitos sustantivos y procesales del Artículo 4(B)(3) de la
-
-Ley 416-2004, según enmendada, conocida como la “Ley sobre Política Pública Ambiental”,
-
-y con los reglamentos aplicables.
+toda determinación que realiza el Director Ejecutivo de la Oficina de Gerencia de
+Permisos o la Junta Adjudicativa, como parte de una determinación final, en donde
+certifica que la agencia proponente ha cumplido con los requisitos sustantivos y
+procesales del Artículo 4(B)(3) de la Ley 416-2004, según enmendada, conocida como
+la “Ley sobre Política Pública Ambiental”, y con los reglamentos aplicables.
 
 23) “Determinación de Cumplimiento Ambiental por Exclusión Categórica” — Para
-
-propósitos de esta Ley, determinación que realiza el Profesional Autorizado, o el Director de
-
-la Oficina de Gerencia de Permisos, como parte de una determinación final, en donde certifica
-
-que la acción, actividad o proyecto propuesto no requiere acción ulterior de planificación
-
-ambiental por estar clasificado como una Exclusión Categórica. Se considerarán Exclusiones
-
-Categóricas todas aquellas acciones que así determine la Junta de Calidad Ambiental mediante
-
-reglamento, orden o resolución promulgada a esos efectos. Como parte de la solicitud de
-
-Determinación de Cumplimiento Ambiental bajo Exclusión Categórica, el solicitante del
-
-permiso certifica por escrito, bajo juramento, y sujeto a las penalidades impuestas por esta Ley
-
-y cualesquiera otras leyes estatales o federales, que la información contenida en la solicitud es
-
-veraz, correcta y completa y que la acción propuesta cualifica como una Exclusión Categórica.
+propósitos de esta Ley, determinación que realiza el Profesional Autorizado, o el
+Director de la Oficina de Gerencia de Permisos, como parte de una determinación final,
+en donde certifica que la acción, actividad o proyecto propuesto no requiere acción
+ulterior de planificación ambiental por estar clasificado como una Exclusión
+Categórica. Se considerarán Exclusiones Categóricas todas aquellas acciones que así
+determine la Junta de Calidad Ambiental mediante reglamento, orden o resolución
+promulgada a esos efectos. Como parte de la solicitud de Determinación de
+Cumplimiento Ambiental bajo Exclusión Categórica, el solicitante del permiso
+certifica por escrito, bajo juramento, y sujeto a las penalidades impuestas por esta Ley
+y cualesquiera otras leyes estatales o federales, que la información contenida en la
+solicitud es veraz, correcta y completa y que la acción propuesta cualifica como una
+Exclusión Categórica.
 
 24) “Director” — el Director de la División de Evaluación de Cumplimiento Ambiental.
 
 25) “Director Ejecutivo” — el Secretario Auxiliar de la Oficina de Gerencia de Permisos
-
-del Departamento de Desarrollo Económico y Comercio. Toda referencia al Director Ejecutivo
-
-bajo esta Ley, se entenderá que se refiere al Secretario Auxiliar de la Oficina de Gerencia de
-
-Permisos;
+del Departamento de Desarrollo Económico y Comercio. Toda referencia al Director
+Ejecutivo bajo esta Ley, se entenderá que se refiere al Secretario Auxiliar de la Oficina
+de Gerencia de Permisos;
 
 26) “Discrecional” — Describe una determinación que conlleva juicio subjetivo por parte
+de la Junta Adjudicativa, del Secretario Auxiliar o un Municipio Autónomo con
+Jerarquía de la I a la V sobre la forma en que se conduce o propone una actividad o
+acción. Éstos utilizan su conocimiento especializado, discreción y juicio para llegar a
+su determinación, ya que esta determinación considera otros asuntos además del uso de
 
-de la Junta Adjudicativa, del Secretario Auxiliar o un Municipio Autónomo con Jerarquía de
-
-la I a la V sobre la forma en que se conduce o propone una actividad o acción. Éstos utilizan
-
-su conocimiento especializado, discreción y juicio para llegar a su determinación, ya que esta
-
-determinación considera otros asuntos además del uso de estándares fijos o medidas objetivas.
-
-El Secretario Auxiliar o el Municipio Autónomo con Jerarquía de la I a la V, puede utilizar
-
-juicios subjetivos discrecionales al decidir si una actividad debe ser realizada o cómo debe
-
-realizarse.
+estándares fijos o medidas objetivas. El Secretario Auxiliar o el Municipio Autónomo
+con Jerarquía de la I a la V, puede utilizar juicios subjetivos discrecionales al decidir si
+una actividad debe ser realizada o cómo debe realizarse.
 
 27) “Distrito de calificación” — cada una de las demarcaciones espaciales en las cuales
-
 se subdivide un territorio para distribuir y ordenar los usos o edificaciones permitidas;
 
 28) “Documento” — material gráfico o escrito, impreso o digital, relacionado con
-
-cualquier asunto inherente a los procedimientos autorizados en esta Ley cuya divulgación no
-
-haya sido restringida mediante legislación;
+cualquier asunto inherente a los procedimientos autorizados en esta Ley cuya
+divulgación no haya sido restringida mediante legislación;
 
 29) “Documento ambiental” — documento de planificación detallado sobre cualquier
-
 acción propuesta que deberá incluir un análisis, evaluación y discusión de los posibles
-
-impactos ambientales asociados a dicha acción. Para efectos de esta Ley, el término aplica
-
-solamente a una Evaluación Ambiental (EA), una Declaración de Impacto Ambiental (DIA) o
-
-en cualquiera de sus modalidades o etapas;
+impactos ambientales asociados a dicha acción. Para efectos de esta Ley, el término
+aplica solamente a una Evaluación Ambiental (EA), una Declaración de Impacto
+Ambiental (DIA) o en cualquiera de sus modalidades o etapas;
 
 30) “Dueño” u “Operador” — persona natural o jurídica que sea titular o poseedor de un
-
-derecho real o arrendamiento autorizado, o un representante autorizado de los anteriores, de
-
-un terreno o estructura;
+derecho real o arrendamiento autorizado, o un representante autorizado de los
+anteriores, de un terreno o estructura;
 
 30A) “Empresas Startup” o Empresas Incubadoras” - Empresas emergentes que pueden
-
-comenzar sus operaciones en espacios residenciales sin que se menoscabe el uso principal
-
-residencial de la propiedad. Entiéndase que sus invenciones o servicios son mercadeados y
-
-orientados a sus clientes de una manera muy efectiva y pueden tener un gran potencial de
-
-crecimiento sin cambiar el contexto de la vecindad ni de la estructura.
+comenzar sus operaciones en espacios residenciales sin que se menoscabe el uso
+principal residencial de la propiedad. Entiéndase que sus invenciones o servicios son
+mercadeados y orientados a sus clientes de una manera muy efectiva y pueden tener un
+gran potencial de crecimiento sin cambiar el contexto de la vecindad ni de la estructura.
 
 31) “Entidades Gubernamentales Concernidas” — refiere colectivamente a la Junta de
+Planificación; la Junta de Calidad Ambiental; la Comisión de Servicio Público; la
+Autoridad de Energía Eléctrica; la Autoridad de Carreteras y Transportación; el
+Departamento de Recursos Naturales y Ambientales; la Autoridad de Acueductos y
+Alcantarillados; la Administración de Servicios Generales; la Junta Reglamentadora de
+Telecomunicaciones; el Departamento de Transportación y Obras Públicas; la
+Compañía de Comercio y Exportación; la Compañía de Fomento Industrial; la
+Compañía de Turismo; el Instituto de Cultura Puertorriqueña; el Departamento de
+Agricultura; el Departamento de Salud; el Departamento de Hacienda; el Departamento
+de Asuntos del Consumidor; el Departamento de la Familia; el Cuerpo de Bomberos;
+la Policía de Puerto Rico; el Departamento de la Vivienda; el Departamento de
+Recreación y Deportes; la Autoridad de Desperdicios Sólidos; el Departamento de
+Educación; la Autoridad de los Puertos; la Administración del Deporte de la Industria
+Hípica; Oficina Estatal de Conservación Histórica; y la Oficina Estatal de Política
+Pública Energética, y cualquier otra agencia o instrumentalidad que el Gobernador
+determine mediante Orden Ejecutiva y que tenga injerencia sobre el proceso de
+evaluación de solicitudes para el desarrollo y uso de terrenos, consultas, permisos,
 
-Planificación; la Junta de Calidad Ambiental; la Comisión de Servicio Público; la Autoridad
-
-de Energía Eléctrica; la Autoridad de Carreteras y Transportación; el Departamento de
-
-Recursos Naturales y Ambientales; la Autoridad de Acueductos y Alcantarillados; la
-
-Administración de Servicios Generales; la Junta Reglamentadora de Telecomunicaciones; el
-
-Departamento de Transportación y Obras Públicas; la Compañía de Comercio y Exportación;
-
-la Compañía de Fomento Industrial; la Compañía de Turismo; el Instituto de Cultura
-
-Puertorriqueña; el Departamento de Agricultura; el Departamento de Salud; el Departamento
-
-de Hacienda; el Departamento de Asuntos del Consumidor; el Departamento de la Familia; el
-
-Cuerpo de Bomberos; la Policía de Puerto Rico; el Departamento de la Vivienda; el
-
-Departamento de Recreación y Deportes; la Autoridad de Desperdicios Sólidos; el
-
-Departamento de Educación; la Autoridad de los Puertos; la Administración del Deporte de la
-
-Industria Hípica; Oficina Estatal de Conservación Histórica; y la Oficina Estatal de Política
-
-Pública Energética, y cualquier otra agencia o instrumentalidad que el Gobernador determine
-
-mediante Orden Ejecutiva y que tenga injerencia sobre el proceso de evaluación de solicitudes
-
-para el desarrollo y uso de terrenos, consultas, permisos, licencias, certificaciones,
-
-autorizaciones o cualquier trámite para la operación de negocios en Puerto Rico o que incida
-
-de forma directa o indirecta en dicha operación.
+licencias, certificaciones, autorizaciones o cualquier trámite para la operación de
+negocios en Puerto Rico o que incida de forma directa o indirecta en dicha operación.
 
 32) “Error u Omisión” — acción por inadvertencia, omisión o error mecanográfico, que
-
-no puede considerarse que van a la sustancia del documento. Si el error u omisión a corregir
-
-está claramente sostenido por el expediente, el error u omisión es subsanable, por ser uno de
-
-forma.
+no puede considerarse que van a la sustancia del documento. Si el error u omisión a
+corregir está claramente sostenido por el expediente, el error u omisión es subsanable,
+por ser uno de forma.
 
 33) “Establecimiento público” — cualquier establecimiento comercial o industrial que
-
-maneje o produzca alimentos y/o bebidas, tales como : restaurantes, colmados, cafés, tiendas
-
-de cualquier índole que maneje o produzca alimentos, puestos de alimentos, depósito o centros
-
-de pasteurización de leche, y otros establecimientos análogos, según definidos en leyes,
-
-reglamentación estatal o federal aplicables, y cualquier empresa, oficina, institución, sindicato,
-
-corporación, taller, comercio, local, macelo, club cívico o religioso, públicos o privados, que
-
-ofrezcan bienes o servicios a personas, con o sin fines de lucro;
+maneje o produzca alimentos y/o bebidas, tales como : restaurantes, colmados, cafés,
+tiendas de cualquier índole que maneje o produzca alimentos, puestos de alimentos,
+depósito o centros de pasteurización de leche, y otros establecimientos análogos, según
+definidos en leyes, reglamentación estatal o federal aplicables, y cualquier empresa,
+oficina, institución, sindicato, corporación, taller, comercio, local, macelo, club cívico
+o religioso, públicos o privados, que ofrezcan bienes o servicios a personas, con o sin
+fines de lucro;
 
 34) “Estructura” — aquello que se erige, construye, fija o sitúa por la intervención del ser
-
-humano en, sobre o bajo el terreno o agua e incluye sin limitarse a, edificios, torres, chimeneas,
-
-líneas de transmisión aérea y tubería soterrada, tanques de almacenaje de gas o líquido que
-
-están principalmente sobre el terreno, así como también las casas pre-fabricadas. El término
-
-estructura será interpretado como si fuera seguido de la frase "o parte de las mismas";
+humano en, sobre o bajo el terreno o agua e incluye sin limitarse a, edificios, torres,
+chimeneas, líneas de transmisión aérea y tubería soterrada, tanques de almacenaje de
+gas o líquido que están principalmente sobre el terreno, así como también las casas pre-
+fabricadas. El término estructura será interpretado como si fuera seguido de la frase "o
+parte de las mismas";
 
 35) “Evaluación ambiental” — documento ambiental utilizado por la Agencia
-
-Proponente para determinar si la acción propuesta tendrá o no un posible impacto ambiental
-
-significativo cuando dicha Agencia no haya decidido presentar una DIA de antemano;
+Proponente para determinar si la acción propuesta tendrá o no un posible impacto
+ambiental significativo cuando dicha Agencia no haya decidido presentar una DIA de
+antemano;
 
 36) “Excepción” — autorización para utilizar una propiedad para un uso que la
-
-reglamentación admite y tolera en una zona o distrito, siempre que se cumpla con los requisitos
-
-o condiciones establecidas en el reglamento aplicable para la autorización del uso de que se
-
-trate;
+reglamentación admite y tolera en una zona o distrito, siempre que se cumpla con los
+requisitos o condiciones establecidas en el reglamento aplicable para la autorización
+del uso de que se trate;
 
 37) “Exclusiones categóricas” — acciones predecibles o rutinarias que en el curso normal
-
-de su ejecución no tendrán un impacto ambiental significativo. Se considerará exclusión
-
-categórica, además, las acciones que así determine la Junta de Calidad Ambiental mediante
-
-reglamento o resolución a esos efectos;
+de su ejecución no tendrán un impacto ambiental significativo. Se considerará
+exclusión categórica, además, las acciones que así determine la Junta de Calidad
+Ambiental mediante reglamento o resolución a esos efectos;
 
 38) “Expedientes Digitales” o “Archivos Digitales” — Todos los documentos y
+materiales relacionados con un asunto específico que esté o haya estado ante la
+consideración de la Oficina de Gerencia de Permisos, un Profesional Autorizado, un
+Inspector Autorizado, Entidades Gubernamentales Concernidas o un Municipio
+Autónomo, según aplique, que no hayan sido declarados como materia exenta de
 
-materiales relacionados con un asunto específico que esté o haya estado ante la consideración
-
-de la Oficina de Gerencia de Permisos, un Profesional Autorizado, un Inspector Autorizado,
-
-Entidades Gubernamentales Concernidas o un Municipio Autónomo, según aplique, que no
-
-hayan sido declarados como materia exenta de divulgación por una ley. Los expedientes o
-
-archivos digitales estarán disponibles a través del Sistema Unificado de Información.
+divulgación por una ley. Los expedientes o archivos digitales estarán disponibles a
+través del Sistema Unificado de Información.
 
 39) “Geólogo Licenciado” — persona natural con la correspondiente preparación
-
-académica en la profesión de la Geología, autorizada a ejercer dicha profesión en el Estado
-
-Libre Asociado de Puerto Rico bajo la Ley Núm. 163 del 26 de agosto de 1996, según
-
-enmendada, y que posee una licencia expedida por la Junta Examinadora de Geólogos de
-
-Puerto Rico y figure inscrito en el Registro Profesional de la misma;
+académica en la profesión de la Geología, autorizada a ejercer dicha profesión en el
+Estado Libre Asociado de Puerto Rico bajo la Ley Núm. 163 del 26 de agosto de 1996,
+según enmendada, y que posee una licencia expedida por la Junta Examinadora de
+Geólogos de Puerto Rico y figure inscrito en el Registro Profesional de la misma;
 
 40) “Gerentes” o “Gerente” — significa los Gerentes de Permisos;
 
 41) “Infraestructura” — conjunto de obras y servicios que se consideran fundamentales
-
-y necesarios para el establecimiento y funcionamiento de una actividad tales como sistemas de
-
-comunicación, acueducto, alcantarillado, electricidad, instalaciones telefónicas e instalaciones
-
-de salud, educación y recreación. Incluye, además, elementos tales como cobertizos para
-
-transportación pública y otros elementos de mobiliario urbano;
+y necesarios para el establecimiento y funcionamiento de una actividad tales como
+sistemas de comunicación, acueducto, alcantarillado, electricidad, instalaciones
+telefónicas e instalaciones de salud, educación y recreación. Incluye, además,
+elementos tales como cobertizos para transportación pública y otros elementos de
+mobiliario urbano;
 
 42) “Ingeniero Licenciado” — persona natural debidamente autorizada a ejercer la
-
-profesión de la ingeniería en el Estado Libre Asociado de Puerto Rico, a tenor con lo dispuesto
-
-en la Ley Núm. 173 de 12 de agosto de 1988, según enmendada;
+profesión de la ingeniería en el Estado Libre Asociado de Puerto Rico, a tenor con lo
+dispuesto en la Ley Núm. 173 de 12 de agosto de 1988, según enmendada;
 
 43) “Inspector Autorizado” — Persona natural que haya sido debidamente certificada y
-
-autorizada por la Oficina de Gerencia de Permisos para entender en la inspección y expedición
-
-de las correspondientes certificaciones, o documentos requeridos para la construcción de obras,
-
-desarrollo de terrenos, permisos de uso y operación de negocios en Puerto Rico.
+autorizada por la Oficina de Gerencia de Permisos para entender en la inspección y
+expedición de las correspondientes certificaciones, o documentos requeridos para la
+construcción de obras, desarrollo de terrenos, permisos de uso y operación de negocios
+en Puerto Rico.
 
 44) “Interventor” — Según definida por la Ley Núm. 170 de 12 de agosto de 1988, según
-
-enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del Estado
-
-Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
+enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del
+Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
 
 45) “Junta de Planificación” — la Junta de Planificación de Puerto Rico;
 
 46) “Ley de Procedimiento Administrativo Uniforme” — La Ley Núm. 170 de 12 de
+agosto de 1988, según enmendada, conocida como la “Ley de Procedimiento
+Administrativo Uniforme del Estado Libre Asociado de Puerto Rico” [Nota: Derogada y
+sustituida por la Ley 38-2017].
 
-agosto de 1988, según enmendada, conocida como la “Ley de Procedimiento Administrativo
+47) “Lotificación” — La división de una finca en dos (2) o más partes para la venta, traspaso,
+cesión, arrendamiento, donación, usufructo, uso, censo, fideicomiso, división de
+herencia o comunidad, o para cualquier otra transacción; así como para la construcción
+de uno (1) o más edificios; la constitución de una comunidad de bienes sobre un solar,
+predio o parcela de terreno, donde se le asignen lotes específicos a los comuneros; así
 
-Uniforme del Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida Ley 38-2017].
-
-47) “Lotificación” — La división de una finca en dos (2) o más partes para la venta,
-
-traspaso, cesión, arrendamiento, donación, usufructo, uso, censo, fideicomiso, división de
-
-herencia o comunidad, o para cualquier otra transacción; así como para la construcción de uno
-
-(1) o más edificios; la constitución de una comunidad de bienes sobre un solar, predio o parcela
-
-de terreno, donde se le asignen lotes específicos a los comuneros; así como para la construcción
-
-de uno (1) o más edificios; e incluye también urbanización, según se define en la
-
-reglamentación aplicable y, además, una mera segregación;
+como para la construcción de uno (1) o más edificios; e incluye también urbanización,
+según se define en la reglamentación aplicable y, además, una mera segregación;
 
 48) “Ministerial” — describe una determinación que no conlleva juicio subjetivo por parte
-
-de un funcionario público o Profesional Autorizado sobre la forma en que se conduce o
-
-propone una actividad o acción. El funcionario o Profesional Autorizado meramente aplica los
-
-requisitos específicos de las leyes o reglamentos a los hechos presentados, pero no utiliza
-
-ninguna discreción especial o juicio para llegar a su determinación, ya que esta determinación
-
-involucra únicamente el uso de estándares fijos o medidas objetivas. El funcionario no puede
-
-utilizar juicios subjetivos, discrecionales o personales al decidir si una actividad debe ser
-
-realizada o cómo debe ser realizada. Por ejemplo, un permiso de construcción sería de carácter
-
-ministerial si el funcionario sólo tuviera que determinar si el uso es permitido en la propiedad
-
-bajo los distritos de calificación aplicables, si cumple con los requisitos de edificabilidad
-
-aplicables (e.g., Código de Construcción) y si el solicitante ha pagado cualquier cargo aplicable
-
-y presentado los documentos requeridos; el Reglamento Conjunto de Permisos contendrá una
-
-lista en la que se incluyan todos los permisos que se consideran ministeriales;
+de un funcionario público o Profesional Autorizado sobre la forma en que se conduce
+o propone una actividad o acción. El funcionario o Profesional Autorizado meramente
+aplica los requisitos específicos de las leyes o reglamentos a los hechos presentados,
+pero no utiliza ninguna discreción especial o juicio para llegar a su determinación, ya
+que esta determinación involucra únicamente el uso de estándares fijos o medidas
+objetivas. El funcionario no puede utilizar juicios subjetivos, discrecionales o
+personales al decidir si una actividad debe ser realizada o cómo debe ser realizada. Por
+ejemplo, un permiso de construcción sería de carácter ministerial si el funcionario sólo
+tuviera que determinar si el uso es permitido en la propiedad bajo los distritos de
+calificación aplicables, si cumple con los requisitos de edificabilidad aplicables (e.g.,
+Código de Construcción) y si el solicitante ha pagado cualquier cargo aplicable y
+presentado los documentos requeridos; el Reglamento Conjunto de Permisos contendrá
+una lista en la que se incluyan todos los permisos que se consideran ministeriales;
 
 49) “Municipio” — demarcación geográfica con todos sus barrios, que tiene nombre
+particular y está regida por un gobierno local, compuesto de un Poder Legislativo y un
+Poder Ejecutivo;
 
-particular y está regida por un gobierno local, compuesto de un Poder Legislativo y un Poder
-
-Ejecutivo;
-
-50 “Municipio Autónomo” — aquél que cuenta con un Plan de Ordenación Territorial
-
+50) “Municipio Autónomo” — aquél que cuenta con un Plan de Ordenación Territorial
 vigente;
 
 51) “Municipio Autónomo con Jerarquía de la I a la V” — Municipio al cual la Junta
-
 de Planificación le haya transferido de manera parcial o total, mediante un convenio de
-
 delegación, determinadas competencias y jerarquías sobre la ordenación territorial;
 
 52) “Negligencia crasa” — aquella acción o inacción indisculpable de tal naturaleza que
-
-demuestre un absoluto menosprecio por la seguridad de los seres humanos bajo circunstancias
-
-que probablemente produzcan daños a éstos;
+demuestre un absoluto menosprecio por la seguridad de los seres humanos bajo
+circunstancias que probablemente produzcan daños a éstos;
 
 53) “Obras de bajo costo” — se considerarán obras de bajo costo aquéllas cuyo valor sea
-
-igual o menor al cincuenta por ciento (50%) del precio establecido para las viviendas de interés
-
-social al amparo de las disposiciones de la Ley Núm. 47 de 26 de junio de 1987, según
-
-enmendada;
+igual o menor al cincuenta por ciento (50%) del precio establecido para las viviendas
+de interés social al amparo de las disposiciones de la Ley Núm. 47 de 26 de junio de
+1987, según enmendada;
 
 53A) “Oficial Auditor de Permisos” — Funcionario de la Junta de Planificación que dirige
-
-la División de Auditoría y Permisos. El mismo es nombrado por el Presidente de la Junta de
-
-Planificación.
+la División de Auditoría y Permisos. El mismo es nombrado por el Presidente de la
+Junta de Planificación.
 
 54) “Oficial de Permiso” — funcionarios designados por las Entidades Gubernamentales
-
-Concernidas, según especificado en el Artículo 4.1 de esta Ley como ente facilitador en los
-
-procesos de recomendaciones;
+Concernidas, según especificado en el Artículo 4.1 de esta Ley como ente facilitador
+en los procesos de recomendaciones;
 
 55) “Oficina de Gerencia” — la Oficina de Gerencia de Permisos;
 
 56) “Parte” — Según definida por la Ley Núm. 170 de 12 de agosto de 1988, según
-
-enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del Estado
-
-Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
+enmendada, conocida como la “Ley de Procedimiento Administrativo Uniforme del
+Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 38-2017].
 
 57) “Permiso” — Aprobación escrita autorizando el comienzo de una acción, actividad o
-
-proyecto, expedida por la Oficina de Gerencia de Permisos, por un Municipio Autónomo con
-
-Jerarquía de la I a la V, o por un Profesional Autorizado, conforme a las disposiciones de esta
-
-Ley y para la cual no se incluyen licencias, certificados de inspección, ni certificaciones;
+proyecto, expedida por la Oficina de Gerencia de Permisos, por un Municipio
+Autónomo con Jerarquía de la I a la V, o por un Profesional Autorizado, conforme a
+las disposiciones de esta Ley y para la cual no se incluyen licencias, certificados de
+inspección, ni certificaciones;
 
 57A) “Permiso de Construcción” — Trámite consolidado que incluye una o más de las
-
-siguientes actividades: construcción, reconstrucción, remodelación, demolición u obras de
-
-urbanización.
+siguientes actividades: construcción, reconstrucción, remodelación, demolición u obras
+de urbanización.
 
 58) “Permisos Relacionados a Desarrollo y Uso de Terrenos” — aquellos permisos
-
-requeridos para realizar mejoras a terrenos u obras o para el uso de una pertenencia, estructura,
-
-rótulo, anuncio o edificio, los cuales no incluye aquellos permisos que son requeridos para la
-
-operación de un establecimiento;
+requeridos para realizar mejoras a terrenos u obras o para el uso de una pertenencia,
+estructura, rótulo, anuncio o edificio, los cuales no incluye aquellos permisos que son
+requeridos para la operación de un establecimiento;
 
 59) “Permiso Verde” — aquellos permisos cuyos edificios o diseños cumplen con la pre-
-
-cualificación de los parámetros necesarios para obtener una certificación que cumpla con las
-
-guías de diseño de permiso verde que se establecerán en el Reglamento Conjunto;
+cualificación de los parámetros necesarios para obtener una certificación que cumpla
+con las guías de diseño de permiso verde que se establecerán en el Reglamento
+Conjunto;
 
 59A) “Permiso Único” — Permiso para el inicio o continuación de la operación de un
-
-negocio, construcción y/o actividad incidental al mismo en el que se consolida permisos,
-
-licencias, autorizaciones o certificaciones, el cual será expedido por la Oficina de Gerencia de
-
-Permisos, o los Municipios Autónomos con Jerarquía de la I a la V, conforme a lo dispuesto
-
-en el Capítulo VIII de esta Ley.
+negocio, construcción y/o actividad incidental al mismo en el que se consolida
+permisos, licencias, autorizaciones o certificaciones, el cual será expedido por la
+Oficina de Gerencia de Permisos, o los Municipios Autónomos con Jerarquía de la I a
+la V, conforme a lo dispuesto en el Capítulo VIII de esta Ley.
 
 60) “Persona” — toda persona natural o jurídica, pública o privada y cualquier agrupación
-
 de aquéllas;
 
 61) “Pertenencia” — solar, estructura, edificio o combinación de éstos;
 
 62) “Planificador Licenciado” — planificador que ha cumplido con los requisitos
-
-exigidos por ley para el ejercicio de tal profesión y que posee una licencia expedida por la
-
-Junta Examinadora de Planificadores de Puerto Rico que le autorice a ejercer como tal y figure
-
-inscrito en el registro de ésta;
+exigidos por ley para el ejercicio de tal profesión y que posee una licencia expedida por
+la Junta Examinadora de Planificadores de Puerto Rico que le autorice a ejercer como
+tal y figure inscrito en el registro de ésta;
 
 62A) “Pre-Autorización” — Trámite ante la Oficina de Gerencia de Permisos, Entidades
-
-Gubernamentales Concernidas o Municipio Autónomo con Jerarquía de la I a la V aplicable a
-
-trámites ministeriales o cuando se cuente con una consulta aprobada donde se evalúan los
-
-planos preliminares, puntos de conexión, recomendaciones y no representa autorización para
-
-comenzar construcción o demolición alguna. Este trámite no es ni será obligatorio para obtener
-
-un permiso de construcción o permiso de urbanización, pero podrá ser utilizado para cualquier
-
-propósito legal.
+Gubernamentales Concernidas o Municipio Autónomo con Jerarquía de la I a la V
+aplicable a trámites ministeriales o cuando se cuente con una consulta aprobada donde
+se evalúan los planos preliminares, puntos de conexión, recomendaciones y no
+representa autorización para comenzar construcción o demolición alguna. Este trámite
+no es ni será obligatorio para obtener un permiso de construcción o permiso de
+urbanización, pero podrá ser utilizado para cualquier propósito legal.
 
 63) “Pre-Consulta” — Orientación que de solicitarse, será dada por la Oficina de Gerencia
-
-de Permisos, una Entidad Gubernamental Concernida o Municipio Autónomo con Jerarquía I
-
-a la V previo a la radicación de una solicitud para un proyecto propuesto. En la pre-consulta se
-
-identificarán las disposiciones legales y reglamentarias aplicables a tal acción, actividad o
-
-proyecto propuesto, así como la información que conforme a ésta deberá, en su día, presentar
-
-el solicitante.
+de Permisos, una Entidad Gubernamental Concernida o Municipio Autónomo con
+Jerarquía I a la V previo a la radicación de una solicitud para un proyecto propuesto.
+En la pre-consulta se identificarán las disposiciones legales y reglamentarias aplicables
+a tal acción, actividad o proyecto propuesto, así como la información que conforme a
+ésta deberá, en su día, presentar el solicitante.
 
 64) “Proceso de Planificación Ambiental” — proceso mediante el cual una entidad
-
 gubernamental o municipal obtiene, evalúa y analiza toda la información necesaria para
-
 asegurar que se tomen en cuenta los impactos ambientales a corto y largo plazo, de sus
-
-decisiones. Esta herramienta de planificación sirve como marco de referencia para la toma de
-
-decisiones informadas y para garantizar el cumplimiento con la Política Pública Ambiental de
-
-Puerto Rico. El proceso de planificación ambiental es un procedimiento informal, sui generis,
-
-excluido de la aplicabilidad de la Ley de Procedimiento Administrativo Uniforme;
+decisiones. Esta herramienta de planificación sirve como marco de referencia para la
+toma de decisiones informadas y para garantizar el cumplimiento con la Política
+Pública Ambiental de Puerto Rico. El proceso de planificación ambiental es un
+procedimiento informal, sui generis, excluido de la aplicabilidad de la Ley de
+Procedimiento Administrativo Uniforme;
 
 65) “Profesionales Autorizados” — Podrán ser agrimensores, agrónomos, arquitectos,
-
-ingenieros, geólogos y planificadores todos licenciados que obtengan la autorización, así como
-
-cualquier profesional licenciado en áreas relacionadas a la construcción y que cumplen con los
-
-requisitos que establezca el Director Ejecutivo.
+ingenieros, geólogos y planificadores todos licenciados que obtengan la autorización,
+así como cualquier profesional licenciado en áreas relacionadas a la construcción y que
+cumplen con los requisitos que establezca el Director Ejecutivo.
 
 66) “PYMES” — Pequeñas y medianas empresas de 50 empleados o menos;
 
 67) “Propietario” — cualquier persona, natural o jurídica que sea dueño de un interés legal
-
 o un uso productivo sobre propiedad inmueble;
 
 68) “Polígono” — unidad urbanística constituida por una superficie de terreno, delimitada
-
-para fines de valoración catastral, ordenación urbana, planificación industrial, comercial,
-
-residencial;
+para fines de valoración catastral, ordenación urbana, planificación industrial,
+comercial, residencial;
 
 69) “Querella” — reclamación alegando violación de ley o reglamento ante el foro con
-
 jurisdicción;
 
 70) “Querellado” — persona contra la cual se dirige una querella;
@@ -1229,204 +1005,137 @@ jurisdicción;
 71) “Querellante” — persona que insta una querella;
 
 72) “Recomendación” — Comunicación escrita no vinculante de una Entidad
-
 Gubernamental Concernida, Municipio, Gerente de Permisos, Director de División de
-
-Evaluación de Cumplimiento Ambiental y Oficial de Permisos, según aplique, sobre una
-
-acción propuesta indicando exclusivamente la conformidad o no de dicha acción con las leyes
-
-y reglamentos aplicables bajo su jurisdicción y que no constituirá una autorización para la
-
-construcción de la obra.
+Evaluación de Cumplimiento Ambiental y Oficial de Permisos, según aplique, sobre
+una acción propuesta indicando exclusivamente la conformidad o no de dicha acción
+con las leyes y reglamentos aplicables bajo su jurisdicción y que no constituirá una
+autorización para la construcción de la obra.
 
 73) “Región” — cada una de las partes geográficas en que se divide el territorio de Puerto
-
 Rico y se decide establecer una Oficina de Gerencia de Permisos;
 
 74) “Registro de Determinaciones Finales y Recomendaciones” — registro público, que
-
-podrá ser electrónico, que incluirá las determinaciones finales y recomendaciones expedidos
-
-por el Secretario Auxiliar y por los Profesionales Autorizados, según aplique;
+podrá ser electrónico, que incluirá las determinaciones finales y recomendaciones
+expedidos por el Secretario Auxiliar y por los Profesionales Autorizados, según
+aplique;
 
 75) “Registro de Profesionales e Inspectores Autorizados” — Registro electrónico
-
 público que incluirá una lista de todos los Profesionales Autorizados e Inspectores
-
-Autorizados, así como información sobre cualquier acción disciplinaria que la Oficina de
-
-Gerencia de Permisos haya tomado con relación a éstos.
+Autorizados, así como información sobre cualquier acción disciplinaria que la Oficina
+de Gerencia de Permisos haya tomado con relación a éstos.
 
 76) “Reglamento Conjunto de Permisos” — Reglamento Conjunto para la Evaluación y
-
 Expedición de Permisos Relacionados al Desarrollo y Uso de Terrenos.
 
 77) “Reglamento de Ordenación” — serán las disposiciones que indiquen las normas
-
-sobre el uso de suelo aplicables a un Plan de Ordenación, e incluirán normas sobre el uso e
-
-intensidad, y sobre las características de las estructuras y el espacio público, normas sobre las
-
-lotificaciones y sobre otras determinaciones de ordenación territorial relacionados con
-
-procesos, mecanismos, aprovechamientos y otros factores relacionados en un Municipio
-
-Autónomo;
+sobre el uso de suelo aplicables a un Plan de Ordenación, e incluirán normas sobre el
+uso e intensidad, y sobre las características de las estructuras y el espacio público,
+normas sobre las lotificaciones y sobre otras determinaciones de ordenación territorial
+relacionados con procesos, mecanismos, aprovechamientos y otros factores
+relacionados en un Municipio Autónomo;
 
 78) “Reglamentos de Planificación” — reglamentos aprobados y firmados por el
-
-Gobernador, promulgados y adoptados por la Junta de Planificación de Puerto Rico, conforme
-
-a la autoridad que le confiere su Ley Orgánica y/o la Ley de Procedimiento Administrativo
-
-Uniforme, según enmendadas [Nota: Derogada y sustituida por la Ley 38-2017], o la que le confiera
-
-cualquier otra ley;
+Gobernador, promulgados y adoptados por la Junta de Planificación de Puerto Rico,
+conforme a la autoridad que le confiere su Ley Orgánica y/o la Ley de Procedimiento
+Administrativo Uniforme, según enmendadas, o la que le confiera cualquier otra ley;
 
 79) “Reglamento General” — Reglamento General para el Trámite de los Permisos
-
-Generales adoptado por la Junta de Calidad Ambiental, Reglamento número 7308, vigente a
-
-partir de 30 de marzo de 2007 y cualquier enmienda posterior o reglamento que lo sustituya;
+Generales adoptado por la Junta de Calidad Ambiental, Reglamento número 7308,
+vigente a partir de 30 de marzo de 2007 y cualquier enmienda posterior o reglamento
+que lo sustituya;
 
 80) “Representante de Servicios” — Serán funcionarios de la Oficina de Gerencia de
+Permisos, designados por el Secretario Auxiliar para verificar el cumplimiento de los
 
-Permisos, designados por el Secretario Auxiliar para verificar el cumplimiento de los Gerentes
-
-de Permisos con los términos establecidos en el Reglamento Conjunto de Permisos para el
-
-trámite de la evaluación, aprobación o denegación de determinaciones finales y permisos en la
-
-Oficina de Gerencia;
+Gerentes de Permisos con los términos establecidos en el Reglamento Conjunto de
+Permisos para el trámite de la evaluación, aprobación o denegación de determinaciones
+finales y permisos en la Oficina de Gerencia;
 
 81) “Senado” — Senado del Estado Libre Asociado de Puerto Rico;
 
 82) “Servicios básicos” — servicio de gas, energía eléctrica o conexión de acueducto o
-
 alcantarillado, u otros servicios análogos;
 
 83) “Solar” o “Finca” — predio de terreno inscrito o inscribible en el Registro de la
-
 Propiedad de Puerto Rico como una finca independiente o cuya lotificación haya sido
-
-aprobada, de conformidad con las leyes y reglamentos aplicables por la entidad gubernamental
-
-con facultad en ley para ello o aquéllas previamente existentes aunque no estuvieran inscritas
-
-previo a la vigencia del Reglamento de Lotificación de 4 de septiembre de 1944;
+aprobada, de conformidad con las leyes y reglamentos aplicables por la entidad
+gubernamental con facultad en ley para ello o aquéllas previamente existentes aunque
+no estuvieran inscritas previo a la vigencia del Reglamento de Lotificación de 4 de
+septiembre de 1944;
 
 84) “Solicitante” o “peticionario” — cualquier persona natural o jurídica, propietaria o
-
-dueña de un terreno o estructura o con un derecho real o arrendamiento, o su representante
-
-autorizado, que inicie un procedimiento de adjudicación sobre el mismo;
+dueña de un terreno o estructura o con un derecho real o arrendamiento, o su
+representante autorizado, que inicie un procedimiento de adjudicación sobre el mismo;
 
 85) “Supraregional” — proyecto que abarque más de una región o que tenga impacto a
-
 nivel Isla;
 
 86) “Tribunal de Apelaciones” — Tribunal de Apelaciones del Estado Libre Asociado de
-
 Puerto Rico;
 
 87) “Tribunal Supremo” — Tribunal Supremo del Estado Libre Asociado de Puerto Rico;
 
 88) “Urbanización” — toda segregación, división o subdivisión de un predio de terreno
-
-que, por las obras a realizarse para la formación de solares, no está comprendida en el término
-
-"Urbanización vía excepción", e incluirá, además, el desarrollo de cualquier predio de terreno
-
-para la construcción de cualquier edificio o edificios de tres (3) o más viviendas; el desarrollo
-
-de instalaciones de usos comerciales, industriales, institucionales o recreativos que excedan
-
-dos mil (2,000) metros cuadrados de construcción o el desarrollo de instalaciones en terrenos
-
-que excedan cuatro mil (4,000) metros cuadrados;
+que, por las obras a realizarse para la formación de solares, no está comprendida en el
+término "Urbanización vía excepción", e incluirá, además, el desarrollo de cualquier
+predio de terreno para la construcción de cualquier edificio o edificios de tres (3) o más
+viviendas; el desarrollo de instalaciones de usos comerciales, industriales,
+institucionales o recreativos que excedan dos mil (2,000) metros cuadrados de
+construcción o el desarrollo de instalaciones en terrenos que excedan cuatro mil (4,000)
+metros cuadrados;
 
 89) “Urbanización vía excepción” — aquella segregación en la cual ya estén construidas
+todas las obras de urbanización, o que éstas resulten ser muy sencillas, y que la misma
+no exceda de tres (3) solares o fincas, tomándose en consideración para el cómputo de
+los tres (3) solares o fincas la subdivisión de los predios originalmente formados y el
+remanente de la finca matriz o predio original, según la Ley Núm. 116 de 29 de junio
+de 1964, [Nota: Enmendaba la derogada Ley 213-1942 “Ley de Planificación y Presupuesto”] según
+surja de la certificación registral correspondiente. Cualquier segregación subsiguiente
 
-todas las obras de urbanización, o que éstas resulten ser muy sencillas, y que la misma no
-
-exceda de tres (3) solares o fincas, tomándose en consideración para el cómputo de los tres (3)
-
-solares o fincas la subdivisión de los predios originalmente formados y el remanente de la finca
-
-matriz o predio original, según la Ley Núm. 116 de 29 de junio de 1964, [Nota: Enmienda la Ley
-
-213-1942 “Ley de Planificación y Presupuesto”] según surja de la certificación registral
-
-correspondiente. Cualquier segregación subsiguiente del remanente del predio original tendrá
-
-que cumplir con los requisitos aplicables a la urbanización de terrenos;
+del remanente del predio original tendrá que cumplir con los requisitos aplicables a la
+urbanización de terrenos;
 
 90) “Uso” — el propósito para el cual una pertenencia fue diseñada, es ocupada, usada o
-
 se pretende usar u ocupar;
 
 91) “Valor de la obra” — costo total de la ejecución de cada parte del conjunto de la obra
-
-en que incurre el dueño de la obra. Incluye los costos directos de todos los contratos y las
-
-partidas de construcción necesarias para conferirle a la obra su uso particular, ya sean
-
-compradas o suministradas por el dueño de la obra, tomando como criterio el valor real en el
-
-mercado de cada partida. Se excluyen los honorarios y otros costos por concepto de servicios
-
-profesionales, el costo por adquisición de terrenos y servidumbres de paso, y los gastos
-
-administrativos y financiamiento;
+en que incurre el dueño de la obra. Incluye los costos directos de todos los contratos y
+las partidas de construcción necesarias para conferirle a la obra su uso particular, ya
+sean compradas o suministradas por el dueño de la obra, tomando como criterio el valor
+real en el mercado de cada partida. Se excluyen los honorarios y otros costos por
+concepto de servicios profesionales, el costo por adquisición de terrenos y
+servidumbres de paso, y los gastos administrativos y financiamiento;
 
 92) “Vista Pública” — actividad en la cual se permitirá la participación a cualquier
-
 persona interesada y que solicite expresarse sobre el asunto en consideración;
 
 93) “Variación” — autorización para lotificar o desarrollar una propiedad utilizando
-
-parámetros diferentes a los dispuestos en la reglamentación vigente y que sólo se concede para
-
-evitar perjuicios a una propiedad que, debido a circunstancias extraordinarias, la aplicación
-
-estricta de la reglamentación equivaldría a una confiscación de la propiedad;
+parámetros diferentes a los dispuestos en la reglamentación vigente y que sólo se
+concede para evitar perjuicios a una propiedad que, debido a circunstancias
+extraordinarias, la aplicación estricta de la reglamentación equivaldría a una
+confiscación de la propiedad;
 
 94) “Variación en construcción” — Autorización concedida por el Secretario Auxiliar
-
-para la construcción de una estructura o parte de ésta, que no satisfaga los reglamentos, Planes
-
-de Ordenación y códigos establecidos, en cuanto a parámetros de construcción y densidad
-
-poblacional, pero que, debido a la condición del solar, la ubicación especial o el uso particular,
-
-confronte una dificultad práctica que amerite por excepción una consideración especial,
-
-siempre que no exista perjuicio a las propiedades vecinas. Se podrá conceder una variación en
-
-los parámetros de construcción, que nunca podrá conllevar un cambio en densidad e intensidad,
-
-tampoco se considerará una recalificación. La misma es permisible siempre y cuando el uso
-
-propuesto sea compatible con el contemplado en el tipo de distrito donde ubica y cumpla con
-
-los requisitos aplicables a este tipo de variación.
+para la construcción de una estructura o parte de ésta, que no satisfaga los reglamentos,
+Planes de Ordenación y códigos establecidos, en cuanto a parámetros de construcción
+y densidad poblacional, pero que, debido a la condición del solar, la ubicación especial
+o el uso particular, confronte una dificultad práctica que amerite por excepción una
+consideración especial, siempre que no exista perjuicio a las propiedades vecinas. Se
+podrá conceder una variación en los parámetros de construcción, que nunca podrá
+conllevar un cambio en densidad e intensidad, tampoco se considerará una
+recalificación. La misma es permisible siempre y cuando el uso propuesto sea
+compatible con el contemplado en el tipo de distrito donde ubica y cumpla con los
+requisitos aplicables a este tipo de variación.
 
 95) “Variación en uso” — Toda autorización para utilizar una propiedad para un uso que
-
 no satisfaga las restricciones impuestas a una zona o distrito y que sólo se concede por
-
 excepción para evitar perjuicios a una propiedad donde, debido a circunstancias
-
-extraordinarias, la aplicación estricta de la reglamentación equivaldría a una confiscación de
-
-dicha propiedad. Esta variación se concede por la necesidad reconocida o apremiante de algún
-
-uso por la comunidad donde ubica la propiedad, debido a las circunstancias particulares de
-
-dicha comunidad que no puede ser satisfecha si no se concede tal variación o que se concede
-
-para satisfacer una necesidad pública de carácter inaplazable.
+extraordinarias, la aplicación estricta de la reglamentación equivaldría a una
+confiscación de dicha propiedad. Esta variación se concede por la necesidad reconocida
+o apremiante de algún uso por la comunidad donde ubica la propiedad, debido a las
+circunstancias particulares de dicha comunidad que no puede ser satisfecha si no se
+concede tal variación o que se concede para satisfacer una necesidad pública de carácter
+inaplazable.
 
 Artículo 1.6. — Términos utilizados. (23 L.P.R.A. § 9011a)
 
@@ -1510,7 +1219,6 @@ Comité de Revisión de Códigos de Construcción, el cual será dirigido por el
 de la Oficina de Gerencia de Permisos, y tendrá representación, como mínimo, de las siguientes
 agencias: Autoridad de Energía Eléctrica, Autoridad de Acueductos y Alcantarillados, Junta
 de Planificación, Junta Reglamentadora de Telecomunicaciones, Departamento de
-
 Transportación y Obras Públicas, Instituto de Cultura Puertorriqueña, Comisión de Servicio
 Público, Oficina Estatal de Política Pública Energética, Cuerpo de Bomberos y la Junta de
 Calidad Ambiental. El Comité también contará con la participación del Colegio de Ingenieros
@@ -1519,6 +1227,7 @@ Rico, Asociación de Contratistas Generales, la Asociación de Constructores de 
 cualquier otra agencia, organización o entidad profesional que el Director Ejecutivo de la
 Oficina de Gerencia de Permisos entienda pertinente para los trabajos de revisión. Los
 presidentes de la Cámara de Representantes y del Senado de Puerto Rico, así como los
+
 directores ejecutivos de la Asociación y de la Federación de Alcaldes, tendrán la facultad de
 nombrar a una persona, cada uno, para que forme parte de este comité. La revisión periódica
 aquí establecida deberá contener un análisis de impacto al medio ambiente, así como los costos
@@ -1556,7 +1265,6 @@ Rico y con instituciones particulares;
 (r) Aceptar y recibir cualesquiera donaciones o fondos por concepto de asignaciones, anticipos o
 cualquier otro tipo de ayuda o beneficio cuando éstos provengan de organismos
 gubernamentales o instituciones sin fines de lucro, sujeto a las disposiciones de la Ley Núm.
-
 12 de 24 de julio de 1985, según enmendada, conocida como “Ley de Ética Gubernamental
 del Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley 1-2012], su
 reglamentación y otras leyes aplicables, según las circunstancias individuales;
@@ -1565,6 +1273,7 @@ para que se provean facilidades u otras obras, para el desarrollo y uso más ade
 terrenos y autorizar el traspaso de las mismas al organismo gubernamental del Gobierno de
 Puerto Rico concernido con dichas facilidades u obras, sujeto a las disposiciones de la Ley
 Núm. 12 de 24 de julio de 1985, según enmendada, conocida como “Ley de Ética
+
 Gubernamental del Estado Libre Asociado de Puerto Rico” [Nota: Derogada y sustituida por la Ley
 1-2012], su reglamentación y otras leyes aplicables, según las circunstancias individuales;
 (t) En cualquier momento podrá corregir motu proprio o a petición de parte interesada, aquellos
@@ -1600,39 +1309,34 @@ rústicos especialmente protegidos y en aquellos casos en los cuales se establez
 Reglamento Conjunto de Permisos otra cosa.
 (cc) Evaluar y adjudicar variaciones en lotificación, construcción y uso que le hayan sido
 delegados por la Junta Adjudicativa;
-
 (dd) Comparecer como parte indispensable, en calidad de Representante del Interés Público, en
 todo procedimiento judicial o administrativo en que se impugne una determinación final de un
 Profesional Autorizado;
-
 (ee) Solicitar la revocación de una determinación final o la paralización de una obra de
 construcción o uso ante el Tribunal de Primera Instancia cuando, luego de la investigación
 administrativa correspondiente, advenga en conocimiento de que la determinación final fue
 obtenida en violación a las leyes o los reglamentos aplicables, o cuando la determinación final
 fue obtenida legalmente, pero existe evidencia de un incumplimiento a las leyes y los
+
 reglamentos durante su ejecución u operación, siempre que el Secretario Auxiliar de la Oficina
 de Gerencia de Permisos siga los procedimientos establecidos en el Capítulo XIV de esta Ley.
+
 En aquellos casos en que exista riesgo de peligro grave, inminente e inmediato a la
 salud o la seguridad de las personas o daño al medioambiente, y que tal riesgo no pueda evitarse
 sin tomar acción inmediata, las Entidades Gubernamentales Concernidas o la Oficina de
 Gerencia de Permisos, según aplique, podrán utilizar el mecanismo de orden de paralización
 temporera establecido en el Artículo 14.3 de esta Ley;
-
 (ff) Ordenar la corrección de errores subsanables, según éstos se definan por reglamento, en
 determinaciones finales, permisos o certificados expedidos por la Oficina de Gerencia de
 Permisos, por un Profesional Autorizado o por un Inspector Autorizado;
-
 (gg) Constatar el cumplimiento de los Gerentes de Permisos y de los Representantes de Servicios
 con los términos establecidos en esta Ley y con aquellos reglamentos aplicables en el proceso
 de evaluar, aprobar o denegar una determinación final;
-
 (hh) Presidir la Junta Adjudicativa;
 (ii) Emitir órdenes de mostrar causa, de hacer o no hacer;
 (jj) Llegar a acuerdos con las Entidades Gubernamentales Concernidas para el adiestramiento y la
-
 capacitación de los Profesionales Autorizados e Inspectores Autorizados;
 (kk) Preparar guías de capacitación para los Profesionales Autorizados e Inspectores Autorizados,
-
 incorporando las guías de diseño verde y los permisos para PYMES. Estas guías serán
 adoptadas en el Reglamento Conjunto;
 (ll) Radicar querellas motu proprio, ante el foro competente, cuando de investigaciones
@@ -1652,7 +1356,6 @@ las disposiciones de esta Ley y las de la Junta de Planificación sobre subdivis
 lotificación de terrenos y cualesquiera otras, en la medida en que puedan ser aplicados y
 además, por las siguientes normas: (a) Conveniencia de evitar subdivisiones en áreas que no
 estén listas para tales desarrollos debido a: la falta de instalaciones, tales como calles o
-
 carreteras con capacidad adecuada, agua, luz y alcantarillados; la distancia de otras áreas
 construidas para evitar desarrollos aislados y estimular, por el contrario, desarrollos
 compactos; la importancia agrícola o de excepcional belleza de los terrenos; la susceptibilidad
@@ -1661,6 +1364,7 @@ Cuando cualquier sector, dentro de cuyos límites se hubiere solicitado autoriza
 proyecto de lotificación, o un permiso de construcción o uso, presentare características tan
 especiales que hicieren impracticables la aplicación de las disposiciones reglamentarias que
 rijan para esa zona, e indeseable la aprobación del proyecto, debido a factores tales como salud,
+
 seguridad, orden, defensa, economía, concentración de población, ausencia de facilidades o
 mejoras públicas, uso más adecuado de las tierras, o condiciones ambientales, estéticas o de
 belleza excepcional, la Oficina de Gerencia de Permisos podrá, en la protección del bienestar
@@ -1699,7 +1403,6 @@ las disposiciones de esta Ley y las de la Junta de Planificación sobre subdivis
 lotificación de terrenos y cualesquiera otras, en la medida en que puedan ser aplicados, y,
 además, por las siguientes normas: (a) Conveniencia de evitar subdivisiones en áreas que no
 estén listas para tales desarrollos debido a: la falta de instalaciones, tales como calles o
-
 carreteras con capacidad adecuada, agua, luz y alcantarillados; la distancia de otras áreas
 construidas para evitar desarrollos aislados y estimular, por el contrario, desarrollos
 compactos; la importancia agrícola o de excepcional belleza de los terrenos; la susceptibilidad
@@ -1708,6 +1411,7 @@ Cuando cualquier sector, dentro de cuyos límites se hubiere solicitado autoriza
 proyecto de lotificación, o un permiso de construcción o uso, presentare características tan
 especiales que hicieren impracticables la aplicación de las disposiciones reglamentarias que
 rijan para esa zona, e indeseable la aprobación del proyecto, debido a factores tales como salud,
+
 seguridad, orden, defensa, economía, concentración de población, ausencia de facilidades o
 mejoras públicas, uso más adecuado de las tierras, o condiciones ambientales, estéticas o de
 belleza excepcional, la Oficina de Gerencia de Permisos podrá, en la protección del bienestar
@@ -1840,7 +1544,6 @@ siguientes divisiones, unidades o componentes operacionales:
 (e) División de Acreditación de Profesionales Autorizados, Inspectores Autorizados y
 
 Profesionales Licenciados;
-
 (f) Permisos de Uso;
 (g) Edificación y Conservación de Energía;
 (h) Consultas y Variaciones;
@@ -1850,6 +1553,7 @@ Profesionales Licenciados;
 
 Desarrollo Económico estime necesaria para el desempeño de las obligaciones que le
 impone esta Ley. De igual modo, en ánimo de aunar, ahorrar y evitar la duplicidad de
+
 recursos, el Secretario podrá consolidar en todo o en parte las unidades o componentes
 operacionales antes descritos con otros componentes, oficinas o unidades de las
 Entidades Gubernamentales Concernidas.
@@ -1928,7 +1632,6 @@ conocimiento de su agencia ;
 todo documento requerido para la tramitación de su solicitud de manera electrónica a través
 del portal único de tramitación digital. Como regla general, el negocio o proponente no tendrá
 que someter en el proceso documentos adicionales que hubieran sido presentados previamente
-
 al gobierno, o que hubiesen sido emitidos por cualquier agencia de gobierno. Documentos tales
 como Certificados de Antecedentes Penales; No Deuda de ASUME; Radicación de Planillas
 por pasados cinco (5) años; No Deuda con el Departamento de Hacienda; Radicación de
@@ -1939,6 +1642,7 @@ del Sistema Unificado de Información se limitarán a: Fotos del Local, Plano o 
 Negocio; Memorial Explicativo; Dimensiones; Copia de Identificación Válida de la Persona
 Autorizada; Evidencia de Seguro Social Patronal ; Certificado de Registro de Comerciante; y
 la Exclusión Categórica. En el caso de una actividad o negocio existente, los documentos que
+
 proveerá el proponente a través del Sistema Unificado de Información se limitarán a: Memorial
 Explicativo; Copia de Identificación Válida de la Persona Autorizada; Evidencia de Seguro
 Social Patronal; Certificado de Registro de Comerciante; Copias de Patentes Municipales;
@@ -1972,7 +1676,6 @@ disponibles del Tesoro Estatal. El Sistema Unificado de Información establecer�
 los acuerdos y condiciones de uso para su utilización, ya sea por parte de las agencias concernidas,
 instrumentalidades gubernamentales o municipios. El Sistema Unificado de Información
 garantizará la migración de datos del proponente, solicitante o negocio, expedidas por otras
-
 agencias, las cuales se incluirán dentro del Permiso Único. El Contralor de Puerto Rico aceptará
 dichos acuerdos y condiciones de uso como la relación contractual que regirá entre las partes.
 
@@ -1984,6 +1687,7 @@ la cual tendrá como objetivo orientar a los sectores comerciales, empresariales
 y a la ciudadanía en general sobre el proceso de permisos, sus derechos y responsabilidades,
 trámites correspondientes sobre la radicación o renovación de permisos, así como todo lo
 relacionado con la solicitud, expedición y renovación de licencias, certificaciones o autorizaciones
+
 bajo la jurisdicción de los Profesionales Autorizados, Inspectores Autorizados, Municipios
 Autónomos con Jerarquía de la I a la III, y bajo la propia jurisdicción de la Oficina de Gerencia de
 Permisos.
@@ -2072,7 +1776,6 @@ Planificación; y
 (i) reglamentos para revisar aquellas determinaciones finales de la Oficina de Gerencia de
 Permisos, los Municipios Autónomos con Jerarquía de la I a la V y los Profesionales
 Autorizados, siempre que estén en cumplimiento con la Ley de Procedimiento
-
 Administrativo Uniforme del Estado Libre Asociado de Puerto Rico [Nota: Derogada y
 sustituida por la Ley 38-2017], la “Ley de Municipios Autónomos” , Ley Núm. 81 de 30 de
 agosto de 1991, según enmendada [Nota: Derogada y sustituida por la Ley 107-2020, “Código
@@ -2080,7 +1783,7 @@ Municipal de Puerto Rico”], y con las disposiciones contenidas en la “Ley Or
 de Planificación”, Ley 75 de 25 de junio de 1975, según enmendada, y con la previa
 aprobación de la Junta de Planificación, según aplique.
 
-Artículo 2.8A. — Derogado. (23 L.P.R.A. § 9012g-1) [Nota: Añadido por el Art. 9 de la Ley 151-2013 y
+[Artículo 2.8A. — Derogado. (23 L.P.R.A. § 9012g-1) [Nota: Añadido por el Art. 9 de la Ley 151-2013 y
 
 derogado por el Art. 10 de la Ley 19-2017]
 
@@ -2131,6 +1834,7 @@ Reglamento Conjunto. La corporación pública, organismo gubernamental o ente pr
 a ofrecer servicios básicos reconectará el servicio interrumpido después que la parte demuestre
 ante la Oficina de Gerencia de Permisos, y así ésta lo certifique mediante comunicación escrita,
 que ha cesado el uso no autorizado, ha revertido el uso para el cual se otorgó el permiso o ha
+
 legalizado el uso de la propiedad, edificio o estructura. La Oficina de Gerencia de Permisos dará
 prioridad absoluta a la evaluación y al procesamiento de las solicitudes dirigidas a obtener la
 certificación necesaria para el restablecimiento de los servicios básicos antes señalados, la cual se
@@ -2163,7 +1867,6 @@ Autónomos con Jerarquía de la I a la V, según corresponda. Ninguna obra públ
 directa o indirectamente inversión o contratación privada estará exenta, por lo cual pagará según
 se disponga en el Reglamento Conjunto. Además, se cancelarán las correspondientes estampillas
 profesionales, según lo dispuesto en la Ley Núm. 319 de 15 de mayo de 1938, según enmendada,
-
 la Ley Núm. 96 de 6 de julio de 1978, según enmendada, la Ley 249-2003, según enmendada, y
 por esta Ley, en consideración al valor de la obra, con excepción de aquéllas correspondientes a
 cualquier obra pública realizada por y para cualquier instrumentalidad del Gobierno de Puerto
@@ -2176,6 +1879,7 @@ estampillas adheridas y canceladas, o en forma digital. Entendiéndose que no se
 empleados públicos a los efectos de esta exención aquellos agrimensores, arquitectos, ingenieros
 o Profesionales Autorizados que en la confección de documentos de obras públicas, según las
 facultades otorgadas por sus respectivos colegios y licencias, actúen como profesionales
+
 particulares, asesores o consultores que se dediquen a la práctica independiente, cuya
 compensación sea pagada a base de honorarios.
 
@@ -2300,7 +2004,6 @@ Concernidas que a la fecha en que entre en vigor esta Ley estuviere ocupando pue
 con funciones permanentes del Servicio de Carrera y cuyos puestos sean necesarios, a cada agencia
 para ejercer las funciones y facultades otorgadas mediante esta Ley. Los empleados de confianza
 que a dicha fecha tuvieren derecho a reinstalación, a tenor con lo dispuesto en la Ley 8-2017 serán
-
 transferidos con status de confianza y permanecerán en sus puestos con ese estatus hasta que la
 Autoridad Nominadora determine reinstalarlos al estatus de carrera.
 
@@ -2313,6 +2016,7 @@ oficina.
 
 La Oficina de Gerencia de Permisos será Patrono Sucesor conforme a la jurisprudencia
 establecida en nuestro ordenamiento jurídico y el personal conservará los mismos derechos y
+
 beneficios que tenía, así como los derechos y obligaciones respecto a cualquier sistema de pensión,
 retiro o fondos de ahorros y préstamos. El Personal transferido de las Entidades Gubernamentales
 Concernidas que sean parte de una unidad apropiada de negociación colectiva bajo las
@@ -2436,35 +2140,29 @@ descargo de sus funciones;
 (g) Circunscribir sus recomendaciones, al área de competencia de su respectiva unidad o división,
 según establecidas en el Artículo 3.1 de esta Ley y de conformidad con las disposiciones de
 esta Ley o cualquier ley aplicable relevante a las funciones de cada división o unidad;
-
 (h) Establecer en coordinación con el Secretario Auxiliar una cadena de mando que pueda
 utilizarse para sustituirlo en caso de ausencias cortas, sin limitar las disposiciones del Artículo
 3.2;
-
 (i) Remitir sus recomendaciones al Secretario Auxiliar para que este último proceda con el trámite
 correspondiente;
-
 (j) Emitir recomendaciones a solicitud de los Municipios Autónomos que tengan convenios de
 delegación de facultades con Jerarquía de la I a la V, según la Ley Núm. 81 de 30 de agosto de
 1991, según enmendada, conocida como la “Ley de Municipios Autónomos de Puerto Rico”;
-
 (k) Cumplir y aplicar las leyes, reglamentos, y la política pública, conforme a las materias
 especializadas de la unidad o división de la Oficina de Gerencia de Permisos que esté bajo su
 cargo o supervisión.
-
 (l) en el caso de los Gerentes de Salud, Seguridad y Edificabilidad podrán otorgar certificaciones
 de salud ambiental y prevención de incendio y determinaciones finales y permisos para
+
 PYMES. También recibirán certificaciones de cumplimiento de los arquitectos o ingenieros
 licenciados al amparo de la Ley Núm. 135 de 15 de junio de 1967, según enmendada. Tales
 determinaciones serán consideradas una determinación final de la Oficina de Gerencia de
 Permisos.
 Los Gerentes de Permisos y el Director de la División de Evaluación de Cumplimiento
-
 Ambiental remitirán al Secretario Auxiliar o al Director Regional, o a ambos, según corresponda,
 sus recomendaciones mediante comunicación escrita. El Secretario Auxiliar evaluará los asuntos
 ministeriales o discrecionales, y firmará y expedirá la correspondiente notificación de la
 determinación final.
-
 La parte adversamente afectada por una determinación final podrá solicitar revisión sujeto a lo
 establecido en el reglamento que la Oficina de Gerencia de Permisos adopte para tales fines.
 Cuando una determinación final de un Gerente de Permisos sea cuestionada, el Secretario Auxiliar
@@ -2476,165 +2174,161 @@ Federales, Proyectos Críticos, Proyectos Estratégicos y Proyectos de Emergenci
 Añadido por la Ley 118-2024]
 
 a) Política Pública. —
+Se establece como la Política Pública y el objetivo primordial de esta Ley, establecer
 
-Se establece como la Política Pública y el objetivo primordial de esta Ley, establecer los
-procesos para tramitar con prontitud todo aquel proyecto de infraestructura, incluyendo las
+los procesos para tramitar con prontitud todo aquel proyecto de infraestructura, incluyendo las
 escuelas y viviendas, que esté subvencionado con fondos federales, así como los proyectos
-designados como críticos conforme a lo dispuesto por la Puerto Rico Oversight Management and.
-Economic Stability Act (PROMESA), proyectos designados como estratégicos según lo
+designados como críticos conforme a lo dispuesto por la Puerto Rico Oversight Management
+and. Economic Stability Act (PROMESA), proyectos designados como estratégicos según lo
 establecido en el Artículo 84 de la Ley 19-2017, según enmendada, o de emergencia, según
 establecido por la Ley 76-2000, según enmendada, a fin de promover el desarrollo económico,
 atender emergencias, maximizar la efectividad de los fondos federales asignados y mejorar la
 calidad de vida de nuestra ciudadanía.
 
-Por tal motivo, independientemente de lo dispuesto en cualquier otra ley, para la obtención de
-recomendaciones, determinaciones de cumplimiento ambiental, consultas y permisos, tales
-proyectos serán presentados directamente ante la Oficina de Gerencia de Permisos a través del
+Por tal motivo, independientemente de lo dispuesto en cualquier otra ley, para la
+obtención de recomendaciones, determinaciones de cumplimiento ambiental, consultas y
+permisos, tales proyectos serán presentados directamente ante la Oficina de Gerencia de
+Permisos a través del Sistema Unificado de Información. Además, indistintamente de cualquier
+convenio de transferencia de jerarquías que exista con el municipio donde vaya a desarrollarse
+el referido proyecto, la evaluación y adjudicación del mismo se hará exclusivamente por la
+Oficina de Gerencia de Permisos, luego de haber culminado el proceso de recomendaciones
+según los parámetros aquí establecidos. El proponente solicitará al municipio donde ubique el
+proyecto recomendaciones sobre la acción propuesta, las cuales tendrán que ser emitidas dentro
+de los términos aquí establecidos.
 
-Sistema Unificado de Información. Además, indistintamente de cualquier convenio de
-transferencia de jerarquías que exista con el municipio donde vaya a desarrollarse el referido
-proyecto, la evaluación y adjudicación del mismo se hará exclusivamente por la Oficina de
-Gerencia de Permisos, luego de haber culminado el proceso de recomendaciones según los
-parámetros aquí establecidos. El proponente solicitará al municipio donde ubique el proyecto
-recomendaciones sobre la acción propuesta, las cuales tendrán que ser emitidas dentro de los
-términos aquí establecidos.
+Los proyectos que se vayan a llevar a cabo bajo las disposiciones de este Artículo
+tendrán prioridad en la programación de todas las agendas gubernamentales, corporaciones
+públicas y municipios.
 
-Los proyectos que se vayan a llevar a cabo bajo las disposiciones de este Artículo tendrán
-prioridad en la programación de todas las agendas gubernamentales, corporaciones públicas y
-municipios.
+De conformidad con el Artículo 1.2 de esta Ley, nada de lo dispuesto en este Articulo
+podrá interpretarse como que enmienda, deroga o modifica la política pública del Gobierno de
+Puerto Rico sobre la Isla Municipio de Culebra, de conformidad con las disposiciones de la
+Ley Núm.. 66 de 22 de junio de 1975, según enmendada. Ninguna de las entidades
 
-De conformidad con el Artículo 1.2 de esta Ley, nada de lo dispuesto en este Articulo podrá
-interpretarse como que enmienda, deroga o modifica la política pública del Gobierno de Puerto
-Rico sobre la Isla Municipio de Culebra, de conformidad con las disposiciones de la Ley Núm..
-66 de 22 de junio de 1975, según enmendada. Ninguna de las entidades gubernamentales podrá
-emitir permiso, endoso o documento alguno bajo las disposiciones de este Artículo en violación a
-las disposiciones de la Ley Núm.. 66 de 22 de junio de 1975, según enmendada.
-
+gubernamentales podrá emitir permiso, endoso o documento alguno bajo las disposiciones de
+este Artículo en violación a las disposiciones de la Ley Núm.. 66 de 22 de junio de 1975, según
+enmendada.
 b) Gerente de Permisos Especializado. —
 
 Sujeto a la asignación de fondos par parte de la Oficina de Gerencia y Presupuesto a la
-Autoridad de Asesoría Financiera y Agenda Fiscal de Puerto Rico, el Secretario Auxiliar designará
-un Gerente de Permisos Especializado para organizar, coordinar y tramitar la evaluación de los
-proyectos presentados conforme a lo dispuesto en este Artículo y coordinar con los Oficiales de
-Permisos de las Entidades Gubernamentales Concernidas todo lo relacionado al fiel desempeño de
-las gestiones y objetivos aquí dispuestos. Mientras esté vacante esta posición, el Secretario
-Auxiliar podrá designar administrativamente de forma temporera a uno o varios funcionarios para
-realizar estas funciones.
-
+Autoridad de Asesoría Financiera y Agenda Fiscal de Puerto Rico, el Secretario Auxiliar
+designará un Gerente de Permisos Especializado para organizar, coordinar y tramitar la
+evaluación de los proyectos presentados conforme a lo dispuesto en este Artículo y coordinar
+con los Oficiales de Permisos de las Entidades Gubernamentales Concernidas todo lo
+relacionado al fiel desempeño de las gestiones y objetivos aquí dispuestos. Mientras esté
+vacante esta posición, el Secretario Auxiliar podrá designar administrativamente de forma
+temporera a uno o varios funcionarios para realizar estas funciones.
 c) Proceso especial para la evaluación y adjudicación de solicitudes. —
 
-Los términos y requisitos para solicitar, notificar, emitir recomendaciones, determinaciones de
-cumplimiento ambiental y determinaciones finales relacionadas a los proyectos descritos en el
-inciso (a) de este Artículo, así como el proceso de revisión de los mismos, serán los dispuestos en
-este Articulo, con exclusión de cualesquiera otros contenidos en esta Ley, la Ley Núm. 75 de 24
-de junio de 1975, mejor conocida como "Ley Orgánica de la Junta de Planificación de Puerto
-Rico", la Ley 107-2020, mejor conocida como el "Código Municipal de Puerto Rico", la Ley 76-
-2000, según enmendada, la Ley 416-2004, mejor conocida como "Ley sobre Política Publica
-Ambiental , y la Ley 38-2017, mejor conocida como la "Ley de Procedimiento Administrativo
-Uniforme del Gobierno de Puerto Rico" y cualquier otra ley o reglamento aplicable, cuando
-conflijan con lo aquí dispuesto. En el caso de proyectos considerados bajo el Título V de
-PROMESA, el foro dispuesto en dicha ley para la evaluación de proyectos críticos podrá establecer
-procesos, requisitos y términos alternos de entenderlo necesario para dar cumplimiento al Plan
-Fiscal.
+Los términos y requisitos para solicitar, notificar, emitir recomendaciones,
+determinaciones de cumplimiento ambiental y determinaciones finales relacionadas a los
+proyectos descritos en el inciso (a) de este Artículo, así como el proceso de revisión de los
+mismos, serán los dispuestos en este Articulo, con exclusión de cualesquiera otros contenidos
+en esta Ley, la Ley Núm. 75 de 24 de junio de 1975, mejor conocida como "Ley Orgánica de
+la Junta de Planificación de Puerto Rico", la Ley 107-2020, mejor conocida como el "Código
+Municipal de Puerto Rico", la Ley 76-2000, según enmendada, la Ley 416-2004, mejor
+conocida como "Ley sobre Política Publica Ambiental , y la Ley 38-2017, mejor conocida
+como la "Ley de Procedimiento Administrativo Uniforme del Gobierno de Puerto Rico" y
+cualquier otra ley o reglamento aplicable, cuando conflijan con lo aquí dispuesto. En el caso
+de proyectos considerados bajo el Título V de PROMESA, el foro dispuesto en dicha ley para
+la evaluación de proyectos críticos podrá establecer procesos, requisitos y términos alternos de
+entenderlo necesario para dar cumplimiento al Plan Fiscal.
 
 Las entidades gubernamentales concernidas o municipios a los cuales se les solicite
-recomendaciones para cualquier tipo de trámite, tendrán el término improrrogable de veinte (20)
-días naturales desde la petición de recomendaciones para emitirlas, excepto cuando la solicitud de
-recomendaciones este dirigida al Departamento de Recursos Naturales y Ambientales en relación
-con el cumplimiento con las disposiciones del Artículo 4(b)(3) de la Ley 416-2004, en cuyo caso
-este término podrá ser prorrogado por la Oficina de Gerencia de Permisos por diez (10) días
-naturales cuando sea estrictamente necesaria la presentación de información adicional o por otras
-razones meritorias detalladas en la petición de prórroga. De no recibirse contestación de la entidad
-o municipio, transcurridos dichos términos se entenderá que no tiene recomendaciones y se
-procederá a la adjudicación de la solicitud.
+recomendaciones para cualquier tipo de trámite, tendrán el término improrrogable de veinte
+(20) días naturales desde la petición de recomendaciones para emitirlas, excepto cuando la
+solicitud de recomendaciones este dirigida al Departamento de Recursos Naturales y
+Ambientales en relación con el cumplimiento con las disposiciones del Artículo 4(b)(3) de la
+Ley 416-2004, en cuyo caso este término podrá ser prorrogado por la Oficina de Gerencia de
+Permisos por diez (10) días naturales cuando sea estrictamente necesaria la presentación de
+información adicional o por otras razones meritorias detalladas en la petición de prórroga. De
+no recibirse contestación de la entidad o municipio, transcurridos dichos términos se entenderá
+que no tiene recomendaciones y se procederá a la adjudicación de la solicitud.
 
-Para la determinación de cumplimiento con el Artículo 4 (b)(3) de la citada Ley 416-2004, se
-dispone que todo proyecto que sea evaluado y aprobado según el procedimiento establecido en
-PROMESA para proyectos críticos y según los requerimientos procesales y sustantivos que
-establezca el Subcomité Ambiental Interagencial, podrá ser presentado ante la OGPe como una
-exclusión categórica, sin ningún requerimiento adicional. Con relación a los proyectos de
-infraestructura que no sean categorizados como proyectos críticos, incluyendo las escuelas y
-viviendas subvencionados con fondos federales, proyectos de emergencia o estratégicos, una vez
-completado el término establecido en este Artículo para el recibo de las recomendaciones y el
-Proponente haber atendido dichas recomendaciones y presentado el documento ambiental, la
-determinación de cumplimiento ambiental se hará a través de la División de Evaluación y
-Cumplimiento Ambiental, según establecido en esta ley, en un término de diez (10) días naturales.
-En el Reglamento Conjunto se establecerán los requisitos aplicables a los documentos ambientales
-para estos proyectos.
+Para la determinación de cumplimiento con el Artículo 4 (b)(3) de la citada Ley 416-
+2004, se dispone que todo proyecto que sea evaluado y aprobado según el procedimiento
+establecido en PROMESA para proyectos críticos y según los requerimientos procesales y
+sustantivos que establezca el Subcomité Ambiental Interagencial, podrá ser presentado ante la
+OGPe como una exclusión categórica, sin ningún requerimiento adicional. Con relación a los
+proyectos de infraestructura que no sean categorizados como proyectos críticos, incluyendo
+las escuelas y viviendas subvencionados con fondos federales, proyectos de emergencia o
+estratégicos, una vez completado el término establecido en este Artículo para el recibo de las
 
-En casos discrecionales, la consulta presentada deberá evaluarse concurrentemente con el
-trámite ambiental. Una vez culminado el proceso de recomendaciones y habiéndose cumplido con
-el Artículo 4 (b)(3) de la Ley Núm. 416-2004, la Oficina de Gerencia y Permisos contará con un
-término no mayor de diez (10) días naturales para emitir su determinación final.
+recomendaciones y el Proponente haber atendido dichas recomendaciones y presentado el
+documento ambiental, la determinación de cumplimiento ambiental se hará a través de la
+División de Evaluación y Cumplimiento Ambiental, según establecido en esta ley, en un
+término de diez (10) días naturales. En el Reglamento Conjunto se establecerán los requisitos
+aplicables a los documentos ambientales para estos proyectos.
 
-En casos ministeriales presentados al amparo de la disposición de la Ley de Certificación de
-Planos o Proyectos, en los cuales el arquitecto o ingeniero licenciado certifique expresamente que
-el expediente administrativo del proyecto contiene todas las recomendaciones y documentos
-requeridos y cumple con todas las disposiciones estatutarias y reglamentarias aplicables, entre
-ellas, pero sin limitarse a la presente Ley, el Reglamento Conjunto de Permisos vigente, la Ley
-Núm. 416-2004, según enmendada, los Códigos de Construcci6n vigentes, el Plan de Uso de
-Terrenos, entre otros, la Oficina de Gerencia de Permisos expedirá la correspondiente
-determinación final dentro del término de un (1) día laborable. Las determinaciones finales
-expedidas bajo este procedimiento estarán igualmente sujetas a los procesos de auditoría y
-fiscalización dispuestos en esta ley.
+En casos discrecionales, la consulta presentada deberá evaluarse concurrentemente con
+el trámite ambiental. Una vez culminado el proceso de recomendaciones y habiéndose
+cumplido con el Artículo 4 (b)(3) de la Ley Núm. 416-2004, la Oficina de Gerencia y Permisos
+contará con un término no mayor de diez (10) días naturales para emitir su determinación final.
 
+En casos ministeriales presentados al amparo de la disposición de la Ley de
+Certificación de Planos o Proyectos, en los cuales el arquitecto o ingeniero licenciado
+certifique expresamente que el expediente administrativo del proyecto contiene todas las
+recomendaciones y documentos requeridos y cumple con todas las disposiciones estatutarias y
+reglamentarias aplicables, entre ellas, pero sin limitarse a la presente Ley, el Reglamento
+Conjunto de Permisos vigente, la Ley Núm. 416-2004, según enmendada, los Códigos de
+Construcci6n vigentes, el Plan de Uso de Terrenos, entre otros, la Oficina de Gerencia de
+Permisos expedirá la correspondiente determinación final dentro del término de un (1) día
+laborable. Las determinaciones finales expedidas bajo este procedimiento estarán igualmente
+sujetas a los procesos de auditoría y fiscalización dispuestos en esta ley.
 d) Notificación. —
 
-La notificación sobre la presentación de solicitudes de permisos de construcción y consultas al
-amparo de las disposiciones de este Articulo se realizara mediante la instalación de un rotulo de
-presentación, en cumplimiento con lo dispuesto en esta ley y en el Reglamento Conjunto de
-Permisos vigente sobre la ubicación, contenido y tamaño de estos.
-
+La notificación sobre la presentación de solicitudes de permisos de construcción y
+consultas al amparo de las disposiciones de este Articulo se realizara mediante la instalación
+de un rotulo de presentación, en cumplimiento con lo dispuesto en esta ley y en el Reglamento
+Conjunto de Permisos vigente sobre la ubicación, contenido y tamaño de estos.
 e) Procedimientos Alternos. —
 
-Se faculta a la Oficina de Gerencia de Permisos y a las entidades
-gubernamentales concernidas a establecer procedimientos alternos para expeditar la
-expedición de recomendaciones y determinaciones finales, según aplique para cumplir
-con los requisitos, propósitos y términos establecidos en este Artículo.
-
+Se faculta a la Oficina de Gerencia de Permisos y a las entidades gubernamentales
+concernidas a establecer procedimientos alternos para expeditar la expedición de
+recomendaciones y determinaciones finales, según aplique para cumplir con los requisitos,
+propósitos y términos establecidos en este Artículo.
 f) Solicitud de revisión y orden de paralización. —
 
-Una parte adversamente afectada por cualquier determinación final emitida por la Oficina de
-Gerencia de Permisos bajo las disposiciones de este Artículo tendrá como único remedio presentar
-una solicitud de revisión de decisión administrativa ante el Tribunal de Apelaciones, dentro del
-término jurisdiccional de veinte (20) días naturales, contados a partir de la notificación de la
-determinación final. La parte recurrente notificará la presentación de la solicitud de revisión a la
-Oficina de Gerencia de Permisos y a todas las partes reconocidas dentro del término establecido.
-El cumplimiento con dicha notificación será de carácter jurisdiccional.
+Una parte adversamente afectada por cualquier determinación final emitida por la
+Oficina de Gerencia de Permisos bajo las disposiciones de este Artículo tendrá como único
+remedio presentar una solicitud de revisión de decisión administrativa ante el Tribunal de
+Apelaciones, dentro del término jurisdiccional de veinte (20) días naturales, contados a partir
+de la notificación de la determinación final. La parte recurrente notificará la presentación de la
+solicitud de revisión a la Oficina de Gerencia de Permisos y a todas las partes reconocidas
+dentro del término establecido. El cumplimiento con dicha notificación será de carácter
+jurisdiccional.
 
-Si el Tribunal de Apelaciones así lo solicita, la Oficina de Gerencia de Permisos elevará al
-Tribunal de Apelaciones los autos del caso, dentro de los diez (10) días naturales siguientes a la
-orden del Tribunal. El Tribunal de Apelaciones atenderá la revisión según se dispone en los incisos
-(b) y (c) del Artículo 13.1 de esta Ley.
+Si el Tribunal de Apelaciones así lo solicita, la Oficina de Gerencia de Permisos elevará
+al Tribunal de Apelaciones los autos del caso, dentro de los diez (10) días naturales siguientes
+a la orden del Tribunal. El Tribunal de Apelaciones atenderá la revisión según se dispone en
+los incisos (b) y (c) del Artículo 13.1 de esta Ley.
 
 La presentación de una solicitud de revisión de decisión administrativa no Paralizará la
-autorización o la realización de una obra autorizada bajo este Artículo, a menos que el tribunal lo
-ordene expresamente para prevenir un daño irreparable, luego de considerar una moción en auxilio
-de jurisdicción a tales efectos. Para que el tribunal emita dicha orden, la parte recurrente deberá
-probar que la misma es indispensable para proteger la jurisdicción del tribunal; que tiene una gran
-probabilidad de prevalecer en los méritos; que la orden de paralización no causará daño sustancial
-a las demás partes; que no perjudicará el interés público; que no existe una alternativa razonable
-para evitar los alegados danos; y que el daño no se podrá compensar mediante la concesión de un
-remedio monetario o cualquier otro remedio adecuado en derecho, todo ello de conformidad con
-lo dispuesto en el Código de Enjuiciamiento Civil de 1933.
+autorización o la realización de una obra autorizada bajo este Artículo, a menos que el tribunal
 
-Cualquier orden del tribunal solo podrá afectar aquel componente o componentes del proyecto
-que sea objeto de controversia en el caso y en donde este envuelto un daño sustancial.
+lo ordene expresamente para prevenir un daño irreparable, luego de considerar una moción en
+auxilio de jurisdicción a tales efectos. Para que el tribunal emita dicha orden, la parte recurrente
+deberá probar que la misma es indispensable para proteger la jurisdicción del tribunal; que
+tiene una gran probabilidad de prevalecer en los méritos; que la orden de paralización no
+causará daño sustancial a las demás partes; que no perjudicará el interés público; que no existe
+una alternativa razonable para evitar los alegados danos; y que el daño no se podrá compensar
+mediante la concesión de un remedio monetario o cualquier otro remedio adecuado en derecho,
+todo ello de conformidad con lo dispuesto en el Código de Enjuiciamiento Civil de 1933.
 
+Cualquier orden del tribunal solo podrá afectar aquel componente o componentes del
+proyecto que sea objeto de controversia en el caso y en donde este envuelto un daño sustancial.
 (g) Pago de Derechos. —
 
-Aquellos proyectos de infraestructura pública estarán exentos del pago de cualquier sello,
-comprobante o arancel que se requiera para el otorgamiento de permisos, endosos, consultas y/o
-certificaciones. Este inciso no será aplicable a los derechos, arbitrios, patentes o cualquier otro
-ingreso que cobren los municipios.
-
+Aquellos proyectos de infraestructura pública estarán exentos del pago de cualquier
+sello, comprobante o arancel que se requiera para el otorgamiento de permisos, endosos,
+consultas y/o certificaciones. Este inciso no será aplicable a los derechos, arbitrios, patentes o
+cualquier otro ingreso que cobren los municipios.
 h) Agilidad en los Procesos. —
 
-Mediante el Reglamento Conjunto de Permisos se podrán establecer mecanismos para atender
-los proyectos contenidos en este Articulo o de otra índole que debido a la ocurrencia de
-
-emergencias o catástrofes naturales requieran otros procesos más agiles de los aquí establecidos o
-dispensar de estos, según sea necesario.
+Mediante el Reglamento Conjunto de Permisos se podrán establecer mecanismos para
+atender los proyectos contenidos en este Articulo o de otra índole que debido a la ocurrencia
+de emergencias o catástrofes naturales requieran otros procesos más agiles de los aquí
+establecidos o dispensar de estos, según sea necesario.
 
 CAPITULO IV. — OFICIALES DE PERMISOS
 
@@ -2704,6 +2398,7 @@ mediante el sistema de información electrónico de dicha Oficina;
 (b) Velar por el cumplimiento de las métricas establecidas en conjunto con los Gerentes de
 
 Permisos para atender cualquier desviación de las mismas, en la evaluación de las
+
 recomendaciones, determinaciones finales y permisos. Determinará la causa de dicha
 desviación y proveerá al Secretario Auxiliar las recomendaciones que estime necesarias;
 (c) Notificarán al Secretario Auxiliar cualquier incumplimiento dentro de la Oficina de Gerencia
@@ -2725,7 +2420,6 @@ Artículo 5.3. — Informes. (23 L.P.R.A. § 9015b)
 
 Los Representantes de Servicios trabajarán en estrecha coordinación con el Secretario Auxiliar
 de manera que puedan lograr el más eficiente y ágil funcionamiento de la Oficina de Gerencia de
-
 Permisos. Con el propósito de alcanzar dicho fin, los Representantes de Servicios prepararán y
 someterán al Secretario Auxiliar informes mensuales sobre estatus del trámite de
 recomendaciones, determinaciones finales, certificaciones y permisos pendientes ante la Oficina
@@ -2780,6 +2474,7 @@ de aquéllos conferidos por esta Ley, o por cualquier otra ley:
 
 a) evaluar y adjudicar solicitudes de carácter discrecional;
 b) evaluar y adjudicar asuntos en áreas no calificadas. En estos casos las determinaciones
+
 no establecerán una política general o definirán política pública, quedando esta
 responsabilidad en jurisdicción exclusiva de la Junta de Planificación;
 c) celebrar vistas;
@@ -2790,16 +2485,19 @@ e) descargar cualquier otra función que se le delegue mediante esta Ley.
 La Junta Adjudicativa sólo podrá delegar las siguientes funciones:
 
 a) la evaluación y adjudicación de toda consulta de ubicación y de enmienda a consulta
-de ubicación en aquellos casos en los que la solicitud no conlleve un cambio de calificación
-indirecto;
+de ubicación en aquellos casos en los que la solicitud no conlleve un cambio de
+calificación indirecto;
+
 b) la evaluación y adjudicación de toda variación en uso que no conlleve el expendio de
-bebidas alcohólicas; que no generen polvo, ruido, emisiones atmosféricas, que no manejen,
-usen o vendan explosivos o venta de armas o que estén ubicados en suelos rústicos
-especialmente protegidos;
+bebidas alcohólicas; que no generen polvo, ruido, emisiones atmosféricas, que no
+manejen, usen o vendan explosivos o venta de armas o que estén ubicados en suelos
+rústicos especialmente protegidos;
+
 c) la evaluación y adjudicación de todas las variaciones en lotificaciones que no conlleven
-más de un cincuenta por ciento (50%) de variación en la cabida permitida, estableciéndose
-que nunca se podrá delegar las variaciones en lotificaciones en terrenos clasificados como
-suelo rústico especialmente protegido.
+más de un cincuenta por ciento (50%) de variación en la cabida permitida,
+estableciéndose que nunca se podrá delegar las variaciones en lotificaciones en terrenos
+clasificados como suelo rústico especialmente protegido.
+
 La Junta Adjudicativa y el Director Ejecutivo descargarán sus funciones en cumplimiento con
 el Plan de Usos de Terrenos, Planes de Ordenación Territoriales aplicables, los Reglamentos de
 Planificación, el Reglamento Conjunto y cualquier legislación y reglamentación aplicable. El
@@ -2974,6 +2672,7 @@ entregarán los expedientes de permisos otorgados por éste a la Oficina de Gere
 en conformidad con el Reglamento Conjunto, así como los planos aprobados con las
 correspondientes estampillas adheridas y canceladas, o en forma digital, según requerido por ley.
 Los Profesionales Autorizados podrán realizar el pago de estampillas adheridas y canceladas, o en
+
 forma digital, asociados a documentos, certificaciones u otros trabajos que fueren para obras de
 construcción, siempre y cuando, la acción esté autorizada por sus respectivos colegios, juntas y
 licencias. Estas facultades serán reconocidas en el Reglamento Conjunto de Permisos.
@@ -3037,7 +2736,6 @@ certificados de salud ambiental, de prevención de incendios o de cualquier otra
 Cualquier certificación de salud ambiental o prevención de incendios, expedida bajo tales
 circunstancias, será nula ab initio. La conducta profesional, la responsabilidad y los cargos por
 servicios serán establecidos en el Reglamento Conjunto. Los Inspectores Autorizados deberán
-
 mantener copia de todas las certificaciones y los documentos relacionados, expedidos por ellos,
 por el periodo que el Secretario Auxiliar determine mediante reglamento.
 
@@ -3080,7 +2778,6 @@ reglamentarias aplicables, deberá obtener para poder comenzar la operación, y 
 construcción del proyecto. En la evaluación de la pre-consulta participarán representantes de los
 Gerentes de Permisos o el Director de la División de Evaluación de Cumplimiento Ambiental,
 según aplique a discreción del Secretario Auxiliar o del Director Regional. Como parte de la pre-
-
 consulta, el solicitante indicará de manera escrita y detallada, como mínimo, la ubicación
 propuesta y la naturaleza de la actividad.
 
@@ -3114,6 +2811,7 @@ de solicitudes a través del Sistema Unificado de Información.
 El expediente administrativo digital creado al momento de la radicación de cualquier solicitud,
 contendrá todos los documentos presentados o producidos por cualquier parte con interés legítimo
 en el procedimiento, incluyendo la parte proponente, la agencia con jurisdicción para adjudicar la
+
 solicitud, las entidades gubernamentales concernidas, los participantes o partes interventoras
 debidamente reconocidas, entre otras. Las solicitudes de intervención y todos los documentos
 relacionados a éstas, formarán parte del expediente administrativo digital de la solicitud presentada
@@ -3130,19 +2828,18 @@ haya expresado en relación a la solicitud presentada.
 Se crea el Permiso Verde para todo aquel edificio o diseño que evidencie que cumple con la
 pre-cualificación de los parámetros necesarios para obtener una certificación de diseño verde. El
 Reglamento Conjunto establecerá el procedimiento para la evaluación y otorgación expedita de un
-
 Permiso Verde. Para poder otorgar el mismo, se requiere presentar la solicitud ante la Oficina de
 Gerencia de Permisos, el Profesional Autorizado o Municipio Autónomo con Jerarquía de la I a la
 V, según dispuesto en los Artículos 1.3, 2.5 y 7.3 de esta Ley.
 
 Artículo 8.4. — Evaluación de las solicitudes de recomendaciones, consultas y permisos (23
-L.P.R.A. § 9018c) [Nota: Enmendado en su totalidad por la Ley 131-2024]
+L.P.R.A. § 9018c) [Nota: Enmendado en su totalidad por la Ley 131-2024. Enmendado por la Ley 111-2025]
 
 (a) Recomendaciones
 
-Previo a la presentación de toda solicitud de consulta o permiso, deberán solicitarse y
-obtenerse las recomendaciones, según se establezca en el Reglamento Conjunto de Permisos
-de conformidad con lo dispuesto en esta ley. En dicho reglamento se fijará el término para la
+Previo a la presentación de toda solicitud de consulta o permiso, deberán solicitarse y obtenerse
+las recomendaciones, según se establezca en el Reglamento Conjunto de Permisos de
+conformidad con lo dispuesto en esta Ley. En dicho reglamento se fijará el término para la
 expedición de las recomendaciones, el cual no será mayor de quince (15) días naturales para
 proyectos ministeriales, ni de treinta (30) días naturales para proyectos discrecionales, excepto
 en los casos donde se propongan proyectos a ser ubicados en áreas ecológicamente sensitivas,
@@ -3151,16 +2848,22 @@ naturales será de cuarenta y cinco (45) días naturales, permitiéndose una ext
 término de quince (15) días naturales adicionales, según las condiciones que se establezcan en
 el Reglamento Conjunto de Permisos. La solicitud de recomendación que sea presentada ante
 cualquier agencia o municipio equivaldrá a cualquier notificación que por ley o reglamento se
-requiera a los mismos. Si un municipio no emitiere sus recomendaciones dentro de los términos
-aquí establecidos, se entenderá que no tiene recomendaciones ni objeciones al proyecto
-propuesto.
+requiera a los mismos. Si un municipio, agencia o entidad gubernamental no emitiere sus
+recomendaciones dentro de los términos aquí establecidos, se entenderá que no tiene
+recomendaciones ni objeciones al proyecto propuesto. Estas recomendaciones no serán
+vinculantes, y la determinación de conceder o denegar un permiso será de conformidad con la
+totalidad del expediente administrativo. No obstante, en casos de naturaleza de mayor
+complejidad, la Oficina de Gerencia de Permisos podrá, en el ejercicio de su discreción,
+conceder un término adicional de treinta (30) días a aquellos municipios, agencias o entidades
+gubernamentales que así lo soliciten afirmativamente.
 
 En el Reglamento Conjunto de Permisos se definirán las recomendaciones que serán
 requeridas para las distintas solicitudes de consultas, permisos o autorizaciones, estableciendo
+
 categorías basadas en los tipos de proyectos, suelos donde ubiquen y otras consideraciones
 relacionadas, de manera que se cuente con un expediente administrativo completo y claro. Se
 definirá, además, cuáles recomendaciones podrán ser emitidas por las distintas entidades,
-agencias o profesionales, conforme a las facultades delegadas en esta ley.
+agencias o profesionales, conforme a las facultades delegadas en esta Ley.
 
 La Junta de Planificación establecerá un registro de profesionales cualificados para
 evaluar solicitudes y emitir recomendaciones sobre el cumplimiento de proyectos con las leyes
@@ -3227,7 +2930,6 @@ subsanación a tales efectos que identificará de manera específica las deficie
 solicitud, los fundamentos reglamentarios o estatutarios en los cuales se basa el requerimiento
 e indicará de manera general la forma y requisitos para completar dicha solicitud y el término
 para hacerlo. Se advertirá, además, sobre el derecho a solicitar revisión del requerimiento
-
 realizado. Una vez emitido un requerimiento de subsanación, el solicitante podrá, dentro del
 término establecido para cumplir con dicho requerimiento: a) impugnarlo ante la División de
 Revisiones Administrativas, mediante una Solicitud de Revisión Administrativa expedita; b)
@@ -3255,6 +2957,7 @@ Unificado de Información.
 
 Será responsabilidad del inspector del proyecto asegurarse de que dichos pagos se
 realicen según se requiere en este Artículo y así certificarlo en el primer informe de inspección
+
 que presente a través del Sistema Unificado de Información en relación con el proyecto. El
 incumplimiento con estos pagos estará sujeto a recargos, multas y penalidades, que tendrán
 que ser satisfechas en su totalidad antes de la expedición del permiso único.
@@ -3327,7 +3030,6 @@ centros de servicios a personas sin hogar, y para propósitos de la aplicación 
 Council (ICC), el International Fire Code (IFC) y del Puerto Rico Building Code, así como otros
 adoptados o establecidos en la Isla, aplicables a los hogares, establecimientos o centros de servicios
 de cuidado asistencial, ya sea institucionalizado o de cuido diurno, para menores, adultos, personas
-
 de edad avanzada o adultos con discapacidad intelectual o física que sean licenciadas por el
 Departamento de la Familia, por la Administración de Servicios de Salud Mental y Contra la
 Adicción o por el Departamento de Salud y aquellas licenciadas por la Oficina de Gerencia de
@@ -3356,6 +3058,7 @@ de uso que no haya expirado, y que sean licenciadas par el Departamento de la Fa
 Administración de Servicios de Salud Mental y Contra la Adicción o por el Departamento de Salud
 o con permiso de uso para centros de servicio a personas sin hogar o albergues para víctimas de
 violencia domestica que se encuentren operando, y que cuenten con una capacidad de cincuenta
+
 (50) personas o más, tendrán que instalar un sistema de rociadores automáticos contra incendios
 que sea compatible con su estructura. Aquellas ubicadas en estructuras residenciales estarán bajo
 la clasificación Residencial (R) y deberán cumplir con la instalación de rociadores bajo esta
@@ -3376,7 +3079,6 @@ Ley no tiene la intención de hacer una reclasificación en términos de uso ni 
 permisos. De haber un desfase entre los requerimientos y la clasificación establecida en esta ley y
 aquella promulgada en los códigos internacionales o reglamentación promulgada por las
 dependencias con competencia, prevalecerán las clasificaciones y requerimientos establecidos en
-
 esta Ley. Aquellas instituciones que no cumplan con las disposiciones de esta ley dentro del
 término aquí establecido, no se le podrá expedir los permisos correspondientes, como tampoco se
 le podrá expedir los permisos asociados a su operación, y se le podrá imponer multas de hasta mil
@@ -3406,6 +3108,7 @@ Artículo 8.5. — Evaluación de Cumplimiento Ambiental. (23 L.P.R.A. § 9018d)
 
 El proceso de planificación ambiental es un procedimiento informal sui generis excluido de la
 aplicabilidad de la Ley de Procedimiento Administrativo Uniforme. El Secretario Auxiliar de la
+
 Oficina de Gerencia de Permisos, realizará la determinación de cumplimiento ambiental requerida
 bajo las disposiciones del Artículo 4(B)(3) de la Ley 416-2004, supra, y el reglamento que a los
 fines de este Artículo y de esta Ley, apruebe la Junta de Calidad Ambiental en cuanto a: las
@@ -3428,7 +3131,6 @@ será el siguiente: cuando el documento ambiental sometido sea una Evaluación A
 División de Evaluación de Cumplimiento Ambiental evaluará el documento ambiental y remitirá
 sus recomendaciones al Director Ejecutivo; siendo éste quien determine el cumplimiento
 ambiental, la cual será considerada un componente de la determinación final sobre la acción
-
 propuesta. En caso de que el documento ambiental sometido sea una Declaración de Impacto
 Ambiental (DIA), la División de Evaluación de Cumplimiento Ambiental evaluará la DIA y
 remitirá sus recomendaciones a la Junta Adjudicativa para que ésta emita la determinación sobre
@@ -3480,7 +3182,6 @@ que promulgue.
 En aquellos casos en que la acción propuesta contemple proyectos cuya operación es regulada
 por la Junta de Calidad Ambiental, la Oficina de Gerencia de Permisos requerirá a la Junta de
 Calidad Ambiental recomendación sobre el documento ambiental presentado para dicho proyecto.
-
 Dichas recomendaciones deberán ser sometidas dentro del término de treinta (30) días contados a
 partir de la fecha de notificación de la solicitud de las recomendaciones, transcurrido dicho
 término, la Oficina de Gerencia de Permisos entenderá que la Junta de Calidad Ambiental no tiene
@@ -3507,6 +3208,7 @@ vigentes que utilizó para realizar las mismas. Dicha evaluación no requerirá 
 hechos ni conclusiones de derecho. La determinación final advertirá del derecho a solicitar la
 revisión de la misma con expresión de los términos correspondientes para solicitar dicha revisión.
 Cumplido este requisito, comenzarán a correr dichos términos. En el caso de las determinaciones
+
 finales relacionada al proceso de recalificación de terrenos, la misma contendrá: (a) una
 advertencia clara del derecho a solicitar revisión judicial y el término disponible para ello; y (b) la
 advertencia clara de la fecha de vigencia de las recalificaciones.
@@ -3526,7 +3228,6 @@ Artículo 8.8A. — Notificación de determinaciones discrecionales. (23 L.P.R.A
 
 Una vez el Secretario Auxiliar o el Municipio Autónomo con Jerarquía de la I a la V conceda
 o deniegue una solicitud discrecional, procederá a notificar su determinación de conformidad con
-
 el procedimiento dispuesto para ello en el Reglamento Conjunto. La concesión o denegación de
 una solicitud discrecional se considerará como una determinación final de la Oficina de Gerencia
 de Permisos. Dicha Oficina notificará a la Junta de Planificación las determinaciones finales
@@ -3573,7 +3274,6 @@ Asimismo, se dispone que todo trámite de naturaleza ministerial que no sea eval
 Ley Núm. 135 de 15 de junio de 1967, según enmendada, será evaluado y adjudicado en un término
 no mayor de treinta (30) días contados desde la validación la solicitud. En el caso de las solicitudes
 certificadas bajo la Ley Núm. 135 de 15 de junio de 1967, según enmendada, estas serán
-
 certificadas en un término no mayor de dos (2) días laborables, contados a partir del momento en
 que se validó la solicitud. Los términos que se establezcan en el Reglamento Conjunto de Permisos
 o que establezca el Secretario Auxiliar mediante orden administrativa, nunca podrán ser mayores
@@ -3600,6 +3300,7 @@ I a la III requieran la subsanación de la solicitud, se concederá un término 
 cumpla con lo requerido. El período de tiempo que demore el solicitante para contestar el
 requerimiento de subsanación no será incluido en el cálculo del término con el cual cuenta la
 agencia para adjudicar la solicitud. Si la Oficina de Gerencia de Permisos o el Municipio
+
 Autónomo con Jerarquía de la I a la III hiciera por segunda ocasión el mismo requerimiento de
 subsanación, el solicitante podrá recurrir a la División de Revisiones Administrativas mediante
 solicitud de revisión administrativa expedita para que dicho foro resuelva si el requerimiento
@@ -3695,6 +3396,7 @@ Municipios Autónomos con Jerarquía de la I a la V a que puedan ordenar el cier
 aquellos eventos donde se trate de violadores en contumacia o rebeldía a Órdenes finales expedidas
 por la Oficina de Gerencia de Permisos y los Municipios Autónomos con Jerarquía I a la V, se
 podrá suspender el servicio eléctrico y/o agua corriente, además podrá imponer una multa no
+
 mayor de mil quinientos dólares ($1,500.00), y en aquellos casos cuando la persona o entidad
 continúe operando sin el correspondiente permiso, se le podrá imponer una multa adicional de cien
 dólares ($100.00) diarios.
@@ -3708,13 +3410,15 @@ el haberse acogido a un plan de pago.
 Artículo 8.16. — Permiso de Uso Automático. (23 L.P.R.A. § 9018o) [Nota: Añadido por el Art. 6
 
 de la Ley 62-2014. Enmendado por el Art. 5 de la Ley 248-2015, El Art. 37 de la Ley 19-2017 lo derogó y lo sustituyó
-por uno nuevo]
+por uno nuevo. Enmendado por la Ley 106-2025]
 
-Se podrá emitir un permiso de uso de forma automática cuando un Ingeniero o Arquitecto
+Se podrá emitir un permiso de uso de forma automática cuando el solicitante sea una PYMES,
+según dicho término se define en esta Ley, y certifica bajo juramento que cumple con todos los
+requisitos legales y reglamentarios para obtener el permiso de uso solicitado y que la actividad
+comercial que realizará no tiene impacto ambiental; o cuando un Ingeniero o Arquitecto
 Licenciado al amparo de la Ley Núm. 135 de 15 de junio de 1967, según enmendada, conocida
 como “Ley de Certificación de Planos o Proyectos”, certifique lo siguiente: 1) que el uso solicitado
 es permitido en la calificación que ostenta el predio; 2) que cumple con los parámetros del distrito
-
 de calificación; 3) que cumple con los requerimientos de prevención de incendios y salud
 ambiental y 4) cualquier otro requisito que se disponga mediante Reglamento.
 
@@ -3737,6 +3441,7 @@ lo permita la ley y la reglamentación aplicable. Todo plano final de lotificaci
 descripción de los solares formados por la lotificación y la del solar remanente según la escritura.
 Todo plano de lotificación, aprobado al amparo de las disposiciones de esta Ley y cualquier
 reglamento aplicable, será inscrito en el Registro de Planos de Lotificación del Registro de la
+
 Propiedad en el distrito o distritos donde radiquen los terrenos, de conformidad con los
 reglamentos que el Secretario de Justicia haya aprobado a tales efectos.
 
@@ -3782,6 +3487,7 @@ según corresponda, podrán denegar tal solicitud mientras existan las condicion
 proyecto aunque el proyecto en cuestión esté comprendido dentro de los permitidos para el área
 por los Reglamentos de Planificación en vigor. En el ejercicio de esta facultad, el Secretario
 Auxiliar y los Municipios Autónomos con Jerarquía de la I a la V, según corresponda, tomarán las
+
 medidas necesarias para que la misma no se utilice con el propósito o resultado de impedir la
 expedición del permiso pertinente o para incumplir las disposiciones reglamentarias vigentes, en
 casos en que no medien circunstancias verdaderamente especiales.
@@ -3826,6 +3532,7 @@ corresponda, lo transferirá a un permiso único de manera automática, una vez 
 correspondiente solicitud de transferencia de permiso de uso, a nombre del nuevo dueño o sucesor,
 siempre y cuando el uso autorizado de la propiedad o establecimiento continúe siendo de la misma
 naturaleza, según se establezca en el Reglamento Conjunto de Permisos. Se incluirá en el permiso
+
 único el certificado de salud ambiental, la licencia sanitaria, otras licencias aplicables y el
 certificado de inspección para la prevención de incendios. La Oficina de Gerencia de Permisos, el
 Profesional Autorizado o Municipios Autónomos con Jerarquía de la I a la V, según corresponda,
@@ -3848,7 +3555,6 @@ en el formato distintivo establecido mediante reglamento por la Oficina de Geren
 La Oficina de Gerencia de Permisos o Municipios Autónomos con Jerarquía de la I a la V, según
 corresponda, podrá expedir permisos de uso de carácter temporero para realizar una actividad de
 corta duración, las cuales se establecerán por reglamento. La vigencia del permiso de uso
-
 temporero no podrá exceder de seis (6) meses no prorrogables y su concesión no constituirá la
 aprobación de una variación en uso. El concepto “permisos provisionales” es uno no permitido ni
 contemplado por esta Ley y es contrario a los conceptos y propósitos de planificación, por lo que
@@ -3872,6 +3578,7 @@ Artículo 9.8 — Notificación a colindantes. (23 L.P.R.A. § 9019g)
 
 Salvo por los permisos ministeriales, el solicitante notificará sobre la presentación de una
 solicitud de permiso a los colindantes inmediatos de la propiedad donde se propone la acción y el
+
 término dentro del cual el solicitante presentará evidencia a la Oficina de Gerencia de Permisos o
 Municipios Autónomos con Jerarquía de la I a la V, según corresponda, de haber realizado dicha
 notificación, el cual se establecerá mediante reglamento. Dicha notificación se hará mediante
@@ -3921,6 +3628,7 @@ cumplir con el debido proceso de ley.
 Además, se dispone que bajo ninguna circunstancia, una determinación final será suspendida,
 sin mediar una autorización o mandato judicial de un Tribunal competente o el foro
 correspondiente, en estricto cumplimiento con el debido proceso de ley. Las disposiciones de este
+
 Artículo no crearán un precedente reclamable por terceros ajenos a la propiedad objeto del
 permiso. Entendiéndose que, sujeto a lo dispuesto en esta Ley, una determinación final se
 considerará final y firme, o un permiso, y no podrá ser impugnado una vez el solicitante haya
@@ -3942,7 +3650,7 @@ después de que el foro administrativo o judicial competente así lo determine y
 procedimiento judicial establecido en el Capítulo XIV de esta Ley, además de cumplir con el
 debido proceso de ley.
 
-Artículo 9.11. — Obras exentas. (23 L.P.R.A. § 9019j)
+Artículo 9.11. — Obras exentas. (23 L.P.R.A. § 9019j) [Nota: Enmendado por la Ley106-2025]
 
 El Reglamento Conjunto establecerá, aquellas reparaciones y construcciones que se
 considerarán obras exentas y que podrán efectuarse sin la necesidad de solicitar un permiso de
@@ -3950,7 +3658,18 @@ construcción. No obstante, se requerirá un permiso de construcción cuando se 
 realizadas en Sitios y Zonas Antiguas e Históricas así declaradas por la Junta de Planificación, el
 Instituto de Cultura Puertorriqueña y la Asamblea Legislativa o en otras áreas especiales donde así
 se establezca mediante reglamento o resolución. Todo ello, sin menoscabo de la facultad que tienen
-los Municipios Autónomos con jerarquía de la I a la V.
+los Municipios Autónomos con jerarquía de la I a la III.
+
+Toda obra que se vaya a llevar a cabo por cualquier agencia, corporación pública,
+instrumentalidad o municipios del Gobierno de Puerto Rico para reparar o reconstruir
+infraestructura afectada por eventos atmosféricos para reestablecerla al estado en que se
+encontraba previo a la ocurrencia de estos eventos, se considerará “Obra Exenta” para fines de este
+Artículo. El Reglamento Conjunto dispondrá el alcance de las obras sujetas a esta disposición.
+Disponiéndose, que aquellas modificaciones que vayan a realizarse para corregir cualquier defecto
+en diseño o para mejorar la resiliencia de la infraestructura ante eventos atmosféricos o para
+cumplir con requerimientos de agencias del gobierno federal no serán consideradas alteraciones
+que impidan que dicha obra se considere “Obra Exenta” para fines de este Artículo y del
+Reglamento Conjunto.
 
 Artículo 9.12. — Permisos y suministro de servicios básicos. (23 L.P.R.A. § 9019k)
 
@@ -3986,7 +3705,7 @@ de Permisos o Municipio Autónomo con Jerarquía de la I a la V notificará a la
 públicas, organismos gubernamentales o entidades privadas o estatales y éstas suspenderán las
 utilidades para los servicios básicos como electricidad, agua u otros.
 
-CAPITULO X. — Derogado.[Ley 151-2013]
+[CAPITULO X. — Derogado.Ley 151-2013]
 
 CAPITULO XI. — DIVISIÓN DE REVISIONES ADMINISTRATIVAS
 
@@ -4183,7 +3902,7 @@ consideración, dentro del término de cinco (5) días laborables contados desde
 la solicitud de revisión. La División de Revisiones Administrativas adjudicará el caso dentro de
 los veinte (20) días naturales próximos a la presentación de la solicitud de revisión.
 
-CAPITULO XII — Derogado. [Ley 151-2013]
+[CAPITULO XII — Derogado. [Ley 151-2013]
 
 CAPITULO XIII — PROCEDIMIENTO ANTE EL TRIBUNAL SUPREMO
 
@@ -4273,22 +3992,34 @@ CAPITULO XIV — DISPOSICIONES ANTE EL TRIBUNAL DE PRIMERA INSTANCIA
 Artículo 14.1. — Recursos Extraordinarios para Solicitar Revocación de Permisos,
 Paralización de Obras o Usos No Autorizados, Demolición de Obras. (23 L.P.R.A. § 9024)
 
-La Junta de Planificación, un Municipio Autónomo con Jerarquía de la I a la III, una Entidad
-Gubernamental Concernida que haya determinado que sus leyes y reglamentos han sido violados,
-o cualquier persona privada, natural o jurídica, que tenga un interés propietario o personal que
-podría verse adversamente afectado, podrá presentar una acción de injunction, mandamus,
-sentencia declaratoria, o cualquier otra acción adecuada para solicitar: 1) la revocación de una
-determinación final otorgada, cuya solicitud se haya hecho utilizando información incorrecta o
-falsa; 2) la paralización de una obra iniciada sin contar con las autorizaciones y permisos
-correspondientes, o incumpliendo con las disposiciones y condiciones del permiso otorgado; 3) la
-paralización de un uso no autorizado O de una construcción autorizada mediante permiso, para la
-cual no se hayan realizado los pagos correspondientes a aranceles, pólizas, arbitrios y sellos; 4) la
-demolición de obras construidas, que al momento de la presentación del recurso y al momento de
-adjudicar el mismo no cuenten con permiso de construcción, ya sea porque nunca se obtuvo o
-porque el mismo ha sido revocado.
+La Junta de Planificación, un Municipio Autónomo con Jerarquía de la I a la III, o una Entidad
+Gubernamental Concernida que haya determinado que sus leyes y reglamentos han sido violados
+podrá presentar una acción de injunction, mandamus, sentencia declaratoria, o cualquier otra
+acción adecuada para solicitar: 1) la revocación de una determinación final otorgada, cuya solicitud
+se haya hecho utilizando información incorrecta o falsa con la intención de inducir a error al ente
+que emite el permiso, y que en cualquiera de los casos, ya sea por la información incorrecta o falsa,
+de haberse considerado todos los factores reales, no lo hubiera aprobado; 2) la paralización de una
+obra iniciada sin contar con las autorizaciones y permisos correspondientes, o incumpliendo con
+las disposiciones y condiciones del permiso otorgado; 3) la paralización de un uso no autorizado
+o de una construcción autorizada mediante permiso, para la cual no se hayan realizado los pagos
+correspondientes a aranceles, pólizas, arbitrios y sellos; 4) la demolición de obras construidas, que
+al momento de la presentación del recurso y al momento de adjudicar el mismo no cuenten con
+permiso de construcción, ya sea porque nunca se obtuvo o porque el mismo ha sido revocado.
+Cualquier persona privada, natural o jurídica, podrá presentar una acción de injunction, mandamus,
+sentencia declaratoria, o cualquier otra acción adecuada para solicitar los remedios aquí dispuestos,
+siempre que alegue de manera específica que posee un interés propietario o personal sujeto a un
+daño inminente, que dicho daño puede vincularse razonablemente a la conducta de la parte
+promovida y que el daño sufrido en el interés propietario o personal es susceptible de reparación
+mediante el remedio solicitado.
+
+No será de aplicabilidad este artículo en aquellos casos en los que se traten de errores u
+omisiones procesales que sean subsanables y no representen un daño inminente, vinculante al
+interés propietario o personal del promovente. En estos casos se seguirán los procesos de
+fiscalización de permisos que se establecen en esta ley, así como en otras leyes y reglamentos
+aplicables.
 
 En los casos en los que se solicite la revocación de una determinación final, será parte
-indispensable de en el pleito la entidad o profesional autorizado que haya emitido la determinación
+indispensable en el pleito la entidad o profesional autorizado que haya emitido la determinación
 final y el dueño del proyecto. Además, en los casos en los que se solicite la revocación de un
 permiso otorgado por haberse utilizado información incorrecta o falsa y que dicho permiso se haya
 expedido bajo las disposiciones de la Ley Núm. 135 de 15 de junio de 1967, según enmendada,
@@ -4342,6 +4073,7 @@ suma igual a los honorarios que las otras partes asumieron para oponerse a la pe
 el caso que el Tribunal entienda que no es aplicable la presente imposición de honorarios de
 abogados, tendrá que así explicarlo en su dictamen con los fundamentos para ello. Las revisiones
 de los dictámenes bajo este Artículo ante el Tribunal de Apelaciones se remitirán a los paneles
+
 especializados creados mediante esta Ley y dicho foro tendrá 60 días para resolver el recurso de
 revisión desde la presentación del mismo.
 
@@ -4354,7 +4086,6 @@ las personas o el medioambiente, y que no pueda evitarse de otro modo sin tomar 
 las Entidades Gubernamentales Concernidas y la Oficina de Gerencia de Permisos podrán emitir
 órdenes temporeras de cese y desista en el momento que estimen necesario, sin intervención o
 autorización judicial previa, ni del Director Ejecutivo en el caso de las Entidades Gubernamentales
-
 Concernidas, siguiendo los criterios a establecerse, mediante reglamento. La orden deberá estar
 sujeta a lo siguiente: la orden temporera de cese y desista administrativa emitida bajo tales
 circunstancias perderá vigor, eficacia y valor, y no será ejecutable, luego de transcurridos diez (10)
@@ -4389,9 +4120,9 @@ Reglamento Conjunto.
 b) El Oficial Auditor de Permisos será nombrado por el Presidente de la Junta de
 Planificación. Éste deberá ser ingeniero o arquitecto licenciado y contar con al menos
 cinco (5) años de experiencia profesional en la auditoría de procedimientos,
+
 fiscalización o en la evaluación o tramitación de solicitudes para el desarrollo y uso de
 terrenos.
-
 c) Estará sujeto al cumplimiento con las disposiciones de la Ley 1-2012, según
 enmendada, conocida como la “Ley de Ética Gubernamental de Puerto Rico de 2011”.
 No podrá entender en asuntos en los cuales, directa o indirectamente, tenga algún
@@ -4435,6 +4166,7 @@ reglamentos que se adopten al amparo de la misma. A esos efectos, mediante el Re
 Conjunto se establecerán los requisitos y parámetros para la imposición;
 i) delegar a sus subalternos, conforme a lo establecido en las leyes y reglamentos aplicables,
 cualquier función o facultad que le haya sido conferida en esta Ley;
+
 j) investigar y resolver las querellas contra Profesionales Autorizados, Inspectores Autorizados
 o Profesionales Licenciados, cuando éstos actúen en contravención con las facultades y
 privilegios concedidos en cualquiera de las leyes aplicables o reglamentos. A esos efectos, se
@@ -4493,7 +4225,6 @@ alegados en toda querella dentro del término de treinta (30) días naturales, c
 presentación de la misma a través del Sistema Unificado de Información y notificará al querellante,
 dentro de dicho término, sobre las gestiones realizadas. Dentro del término de sesenta (60) días
 naturales desde su presentación la Junta de Planificación, los Municipios Autónomos con Jerarquía
-
 de la I a la V o la Entidad Gubernamental Concernida, emitirá sus hallazgos o recomendaciones
 sobre la querella y procederá, de entenderlo necesario, conforme a lo dispuesto en esta Ley.
 
@@ -4584,6 +4315,7 @@ construcción o uso autorizado, conforme a lo dispuesto en esta Ley.
 f) La parte adversamente afectada por una multa expedida por la Junta de Planificación, el Oficial
 Auditor de Permisos, la Entidad Gubernamental Concernida o por los Municipios Autónomos
 con Jerarquía de la I a la V, podrá solicitar reconsideración o revisión según dispuesto en la
+
 Ley Núm. 170 de 12 de agosto de 1988, según enmendada, conocida como “Ley de
 Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
@@ -4632,10 +4364,10 @@ Puerto Rico, el Colegio de Agrónomos de Puerto Rico, el Colegio de Arquitectos 
 Paisajistas de Puerto Rico, o cualquier institución colegiada o Junta Examinadora que regule a
 algún Profesional Autorizado, le informarán en un término de veinticuatro (24) horas a la Junta de
 Planificación sobre la radicación de cualquier querella, el inicio y el resultado de cualquier
+
 procedimiento disciplinario contra los profesionales cuya conducta regulan. Los colegios o juntas
 de los Profesionales Autorizados, así como cualquier otra institución que regule a algún
 Profesional Autorizado, deberán tomar acción motu proprio de advenir en conocimiento de
-
 cualquier violación a esta Ley cometida por uno de sus colegiados, sin necesidad de haber sido
 notificados por la Junta de Planificación o de cualquier agencia del Gobierno de Puerto Rico.
 
@@ -4686,7 +4418,6 @@ Artículo 15.1. — Reglamento Conjunto. (23 L.P.R.A. § 9025)
 En cumplimiento con las disposiciones de esta Ley, la Junta de Planificación, con la
 colaboración de la Oficina de Gerencia de Permisos y las Entidades Gubernamentales
 Concernidas, según aplique, prepararán y adoptarán, con sujeción a las disposiciones de esta Ley,
-
 la Ley 81-1991, según enmendada, conocida como la “Ley de Municipios Autónomos” [Nota:
 derogada y sustituida por la Ley 107-2020, “Código Municipal de Puerto Rico”] las disposiciones contenidas en la
 Ley Núm. 75 de 25 de junio de 1975, según enmendada, conocida como la “Ley Orgánica de la
@@ -4724,6 +4455,7 @@ Planificación.
 Si la Junta de Planificación no está de acuerdo con alguna disposición que se determina incluir
 en el Reglamento Conjunto, sea al momento de su adopción, conforme al primer párrafo de este
 Artículo, o en el proceso de enmiendas, conforme al segundo párrafo de este Artículo, ésta emitirá
+
 una resolución en la que detallará su objeción y la devolverá, según aplique a la Oficina de
 Gerencia de Permisos o a las Entidades Gubernamentales Concernidas, afectadas por las mismas
 para que éstas enmienden el texto propuesto. Si las Entidades Gubernamentales Concernidas, la
@@ -4759,7 +4491,7 @@ En la solicitud del permiso verde se incorporará el plano que certifique y evid
 diseño cumple con la pre-cualificación de diseño verde establecida en las guías del Reglamento
 Conjunto.
 
-Artículo 16.2. — Derogado. [Ley 19-2017, Art. 63] (23 L.P.R.A. § 9026a)
+[Artículo 16.2. — Derogado. Ley 19-2017, Art. 63] (23 L.P.R.A. § 9026a)
 
 CAPITULO XVII — PENALIDADES
 
@@ -4777,10 +4509,10 @@ usos autorizados en virtud de esta Ley;
 
 (b) Toda persona que infrinja una orden o resolución de cierre emitida por la Oficina de Gerencia
 de Permisos será culpable de delito grave de cuarto grado y, convicta que fuere, será
-
 sancionada con pena de reclusión que no excederá de ciento ochenta (180) días o multa que no
 excederá de diez mil (10,000) dólares por cada día en que se mantenga la infracción a esta Ley
 o reglamentos; o ambas penas a discreción del Tribunal;
+
 (c) Toda persona que durante el proceso de solicitud de un permiso, intencionalmente o por
 negligencia crasa con el fin de conseguir que se le expida una determinación final, emita una
 recomendación o aprobación a la obra: (a) ofrezca información o hechos falsos; (b) o el diseño
@@ -4798,6 +4530,7 @@ propósitos de esta Ley. El Tribunal impondrá también la pena de suspensión o
 licencia en caso de reincidencia sin que se entienda como una limitación a la acción que tomará
 el Colegio al cual pertenezca el profesional sancionado, independientemente del resultado o
 decisión de dicho Tribunal;
+
 (d) Toda persona que sin la debida autorización de la Oficina de Gerencia o por negligencia crasa
 altere la construcción de una obra de tal forma que varíe de los planos o documentos, o el
 proyecto según aprobado, conforme a las disposiciones de esta Ley incurrirá en delito grave
@@ -4805,6 +4538,7 @@ de cuarto grado, y convicta que fuere, será sancionada con pena de reclusión q
 seis (6) meses y un (1) día ni mayor de tres (3) años y/o multa que no excederá de veinte mil
 (20,000) dólares por cada infracción, por cada día en que la violación se mantuvo; o, ambas
 penas a discreción del Tribunal;
+
 Las disposiciones de este Artículo no limitan lo dispuesto por las leyes que regulan las
 profesiones, sus certificaciones o las licencias de los Profesionales Autorizados e Inspectores
 Autorizados, así como las de cualquier otro oficio, para acción disciplinaria por violaciones a las
@@ -4863,7 +4597,6 @@ Artículo 18.4. — Recopilación de información y creación de bases de datos.
 A petición del Director Ejecutivo de la Oficina de Gerencia de Permisos, y en coordinación
 con la Junta de Planificación las Entidades Gubernamentales Concernidas obtendrán, compilarán
 y proveerán a la Oficina de Gerencia de Permisos, toda aquella información o documentación en
-
 papel, digital, o de cualquier otro tipo que sea necesaria para el cumplimiento de las facultades y
 los deberes que bajo esta Ley se le asignan a dicha Oficina.
 
@@ -4933,6 +4666,7 @@ que en virtud de lo establecido en los Capítulos XIII y XIV, hayan adquirido de
 Gerencia de Permisos y la Junta de Planificación, las competencias para la evaluación, concesión
 o denegación de los permisos, le aplicarán todos los Artículos de esta Ley. En aquellos casos donde
 los Municipios que a la fecha de aprobación de esta Ley se encuentren negociando alguna
+
 delegación de competencia, en el proceso de adopción o revisión de planes de ordenación territorial
 o que tengan previsto entrar en un proceso de delegación de facultades, vendrán obligados a
 cumplir con todo lo dispuesto en esta Ley. Por otra parte, todos los Municipios que cuenten con
@@ -4964,29 +4698,30 @@ según enmendada]
 Artículo 19.5. — Se enmiendan los Artículos 6 y 7 de la Ley Núm. 10 de 7 de agosto de 1987,
 según enmendada, conocida como “Ley de Protección, Conservación y Estudio de los Sitios y
 Recursos Arqueológicos Subacuáticos”, expresándose que toda facultad, deber u obligación
-referentes a la evaluación para la otorgación o denegación de determinaciones finales o permisos
-que dicha Ley le imponga al Consejo para la Conservación y Estudio de los Sitios y Recursos
-Arqueológicos Subacuáticos que no esté en conflicto con las obligaciones, deberes y facultades
-otorgadas mediante la presente Ley a la Oficina de Gerencia, queda transferida al Instituto de
-Cultura Puertorriqueña, a fin de fortalecer la jurisdicción primaria de dicho Consejo. Los deberes
-y facultades relacionadas con la otorgación de permisos de construcción, quedan transferidos a la
-Oficina de Gerencia de Permisos. Aquellos casos que requieran investigación de campo o
-mitigación, por ser éstos de mayor complejidad e importancia para la preservación del Patrimonio
-Arqueológico de Puerto Rico, tendrán que ser establecidos y coordinados a través del Oficial de
-Permisos del Instituto de Cultura Puertorriqueña.
+referentes a la evaluación para la otorgación o denegación de determinaciones finales o
+permisos que dicha Ley le imponga al Consejo para la Conservación y Estudio de los Sitios y
+Recursos Arqueológicos Subacuáticos que no esté en conflicto con las obligaciones, deberes y
+facultades otorgadas mediante la presente Ley a la Oficina de Gerencia, queda transferida al
+Instituto de Cultura Puertorriqueña, a fin de fortalecer la jurisdicción primaria de dicho
+Consejo. Los deberes y facultades relacionadas con la otorgación de permisos de construcción,
+quedan transferidos a la Oficina de Gerencia de Permisos. Aquellos casos que requieran
+investigación de campo o mitigación, por ser éstos de mayor complejidad e importancia para
+la preservación del Patrimonio Arqueológico de Puerto Rico, tendrán que ser establecidos y
+coordinados a través del Oficial de Permisos del Instituto de Cultura Puertorriqueña.
 
 Artículo 19.6. — Se enmiendan las Secciones 2 y 3 de la Ley Núm. 112 de 20 de julio de 1988,
-según enmendada, conocida como “Ley de Protección del Patrimonio Arqueológico Terrestre de
-Puerto Rico”, a los fines de que toda facultad, deber u obligación referentes a la evaluación para
-la otorgación o denegación de determinaciones finales o permisos que dicha Ley le imponga al
-Consejo para la Protección del Patrimonio Arqueológico Terrestre de Puerto Rico que no esté en
-conflicto con las obligaciones, deberes y facultades otorgadas mediante la presente Ley a la Oficina
-de Gerencia, queda transferida al Instituto de Cultura Puertorriqueña, a fin de fortalecer la
-jurisdicción primaria de dicho Consejo. Los deberes y facultades relacionadas con la otorgación
-de permisos de construcción, quedan transferidos a la Oficina de Gerencia de Permisos. Aquellos
-casos que requieran investigación de campo o mitigación, por ser éstos de mayor complejidad e
-importancia para la preservación del Patrimonio Arqueológico de Puerto Rico, tendrán que ser
-establecidos y coordinados a través del Oficial de Permisos del Instituto de Cultura Puertorriqueña.
+según enmendada, conocida como “Ley de Protección del Patrimonio Arqueológico Terrestre
+de Puerto Rico”, a los fines de que toda facultad, deber u obligación referentes a la evaluación
+para la otorgación o denegación de determinaciones finales o permisos que dicha Ley le
+imponga al Consejo para la Protección del Patrimonio Arqueológico Terrestre de Puerto Rico
+que no esté en conflicto con las obligaciones, deberes y facultades otorgadas mediante la
+presente Ley a la Oficina de Gerencia, queda transferida al Instituto de Cultura Puertorriqueña,
+a fin de fortalecer la jurisdicción primaria de dicho Consejo. Los deberes y facultades
+relacionadas con la otorgación de permisos de construcción, quedan transferidos a la Oficina
+de Gerencia de Permisos. Aquellos casos que requieran investigación de campo o mitigación,
+por ser éstos de mayor complejidad e importancia para la preservación del Patrimonio
+Arqueológico de Puerto Rico, tendrán que ser establecidos y coordinados a través del Oficial
+de Permisos del Instituto de Cultura Puertorriqueña.
 
 Artículo 19.7. — Omitido. [Se enmiendan los incisos (c) y (d) del Artículo 10 de la Ley Núm. 8
 de 8 de enero de 2004, según enmendada, conocida como “Ley Orgánica del Departamento de
@@ -4998,8 +4733,8 @@ Artículo 19.9. — Omitido. [Se enmienda el Artículo 4 de la Ley Núm. 416 de 
 de 2004, según enmendada, “Ley sobre Política Pública Ambiental”]
 
 Artículo 19.10. — Derogación. — Se deroga la Ley Núm. 76 de 24 de junio de 1975, según
-enmendada, conocida como “Ley Orgánica de la Administración de Reglamentos y Permisos”, al
-año de entrar en vigor esta Ley.
+enmendada, conocida como “Ley Orgánica de la Administración de Reglamentos y Permisos”,
+al año de entrar en vigor esta Ley.
 
 Artículo 19.11. — Cláusula de salvedad. (23 L.P.R.A. § 9011 nota)
 
@@ -5010,12 +4745,17 @@ sus efectos limitados al Artículo, apartado, párrafo, inciso, Capítulo, cláu
 Ley que fuere así declarada inválida o inconstitucional.
 
 Artículo 19.12. — Interpretación en caso de otras leyes y reglamentos conflictivos. (23
-L.P.R.A. § 9011 nota)
+L.P.R.A. § 9011 nota) [Nota: Enmendado por la Ley 111-2025]
 
-Las disposiciones de cualquier otra ley o reglamento, que regule directa o indirectamente la
+Las disposiciones de esta Ley tendrán supremacía sobre toda ley, norma o procedimiento que
+entre en conflicto con esta. A tales efectos, ninguna otra ley, norma o procedimiento vigente podrá
+menoscabar, limitar o interferir con la política pública establecida en esta ley.
+
+Las disposiciones de cualquier otra Ley o reglamento, que regule directa o indirectamente la
 evaluación, concesión o denegación de permisos, recomendaciones o actividades relacionadas
 directa o indirectamente al desarrollo y uso de terrenos en Puerto Rico, cobros por cargos de
-servicios, derechos mediante aranceles y estampillas para planos de construcción, aplicarán sólo
+
+servicios, derechos mediante aranceles y estampillas para planos de construcción, aplicarán solo
 de forma supletoria a esta Ley, en la medida en que sus disposiciones no estén en conflicto con las
 disposiciones o fines de esta Ley. Toda ley o reglamento en que aparezca o se haga referencia a la
 Administración de Reglamentos y Permisos o a su Administrador o a la Junta de Apelaciones sobre
@@ -5031,7 +4771,6 @@ inmediatamente a partir de su aprobación. Dentro de treinta (30) días a partir
 esta Ley, el Gobernador nombrará, conforme a las disposiciones del Artículo 2.2 de esta Ley, a las
 personas que fungirán como el Secretario Auxiliar de la Oficina de Gerencia de Permisos y el
 Inspector General de Permisos, a los fines de que participen en la preparación y adopción de los
-
 reglamentos requeridos por esta Ley y el establecimiento de la Oficina de Gerencia de Permisos y
 la Oficina del Inspector General de Permisos.
 
@@ -5045,41 +4784,41 @@ TABLA DE CONTENIDO
 
 CAPITULO I. — Disposiciones Preliminares …………………………………………… 12
 
-CAPITULO II. — La Oficina de Gerencia de Permisos………………………………….. 23
+CAPITULO II. — La Oficina de Gerencia de Permisos………………………………….. 27
 
 CAPITULO III. — Gerentes de Permisos y Director de Evaluación de Cumplimiento
-Ambiental……………………………………………………………… 43
+Ambiental……………………………………………………………… 46
 
-CAPITULO IV. — Oficiales de Permisos…………………………………………………. 49
+CAPITULO IV. — Oficiales de Permisos…………………………………………………. 51
 
-CAPITULO V. — Representantes de Servicios ………………………………………….. 50
+CAPITULO V. — Representantes de Servicios ………………………………………….. 52
 
-CAPITULO VI. — La Junta Adjudicativa de la Oficina de Gerencia de Permisos ………. 51
+CAPITULO VI. — La Junta Adjudicativa de la Oficina de Gerencia de Permisos ………. 53
 
-CAPITULO VII. — Profesional Autorizado e Inspector Autorizado ……………………… 53
+CAPITULO VII. — Profesional Autorizado e Inspector Autorizado ……………………… 55
 
 CAPITULO VIII. — Evaluación, Concesión o Denegación de Determinaciones Finales
-o Permisos …………………………………………………………… 58
+o Permisos …………………………………………………………… 60
 
 CAPITULO IX. — Disposiciones Generales Aplicables y Necesarias para la Expedición
-de una Determinación Final o Permisos ……………………………… 72
+de una Determinación Final o Permisos ……………………………… 74
 
-CAPITULO XI. — División de Revisiones Administrativas……………………………… 78
+CAPITULO XI. — División de Revisiones Administrativas……………………………… 81
 
-CAPITULO XIII. — Procedimiento ante el Tribunal Supremo …………………………… 82
+CAPITULO XIII. — Procedimiento ante el Tribunal Supremo …………………………… 85
 
-CAPITULO XIV. — Disposiciones ante el Tribunal de Primera Instancia ………………. 84
+CAPITULO XIV. — Disposiciones ante el Tribunal de Primera Instancia ………………. 87
 
 CAPITULO XV. — Reglamento Conjunto para la Evaluación y Expedición de Permisos
-Relacionados al Desarrollo, Uso de Terrenos y Operación de Negocios 92
+Relacionados al Desarrollo, Uso de Terrenos y Operación de Negocios 96
 
-CAPITULO XVI. — Certificación de Planos y Documentos ………………………………. 94
+CAPITULO XVI. — Certificación de Planos y Documentos ………………………………. 97
 
-CAPITULO XVII. — Penalidades……………………………………………………………. 94
+CAPITULO XVII. — Penalidades……………………………………………………………. 98
 
-CAPITULO XVIII. — Disposiciones Generales y Transitorias…………………………….. 96
+CAPITULO XVIII. — Disposiciones Generales y Transitorias…………………………….. 99
 
-CAPITULO XIX. — Enmiendas, Derogaciones; Fecha de Vigencia……………………… 99
+CAPITULO XIX. — Enmiendas, Derogaciones; Fecha de Vigencia……………………… 102
 
 Nota: Esta Tabla de contenido no forma parte de la “Ley para la Reforma del Proceso de Permisos de
 Puerto Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
@@ -5089,21 +4828,20 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
 
-conocimiento son corregidos de inmediato (mail: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+las Leyes Originales, Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del
+Departamento de Estado del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
-
-web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
 
-Rev. 19 de agosto de 2024 www.ogp.pr.gov [Volver a la página principal]
+Rev. 14 de mayo de 2026 www.ogp.pr.gov [Volver a la página principal]
