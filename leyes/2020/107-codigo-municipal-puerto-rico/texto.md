@@ -45,7 +45,8 @@ Ley Núm. 90 de 1 de agosto de 2025
 por el Departamento de Estado de Puerto Rico.
 
 Ley Núm. 164 de 17 de diciembre de 2025
-Ley Núm. 32 de 6 de marzo de 2026)
+Ley Núm. 32 de 6 de marzo de 2026
+Ley Núm. 82 de 12 de mayo de 2026)
 
 Para crear el Código Municipal de Puerto Rico a los fines de integrar, organizar y actualizar
 las leyes que disponen sobre la organización, administración y funcionamiento de los
@@ -84,8 +85,8 @@ sus límites territoriales y determinar lo relativo a su régimen y función; y 
 además, a desarrollar programas de bienestar general y a crear aquellos organismos que fueren
 necesarios a tal fin”. Es evidente que, desde el inicio del establecimiento de la estructura
 gubernamental en Puerto Rico, se reconoció la importancia y la necesidad de la división de la
-extensión territorial de la Isla en municipios. El récord de la Asamblea Constituyente recoge dicha
 
+extensión territorial de la Isla en municipios. El récord de la Asamblea Constituyente recoge dicha
 discusión, reconoce la necesidad e importancia de los municipios, y que facultarlos de autonomía
 redunda en beneficios a la ciudadanía, a la vez que fomenta el desarrollo económico, educativo y
 social municipal.
@@ -134,8 +135,8 @@ proyecto especial denominado Cumbre Municipal. Estas Cumbres se constituyeron co
 propósito de crear un foro de discusión en los cuales se atendieran las necesidades de los gobiernos
 municipales, estableciendo un mecanismo de comunicación amplio y directo para presentar sus
 propuestas, planes y proyectos. Mediante estos grupos de trabajo, libre de barreras partidistas, se
-encauzó un método efectivo, que redundó en innumerables propuestas legislativas. Alcaldes y
 
+encauzó un método efectivo, que redundó en innumerables propuestas legislativas. Alcaldes y
 Alcaldesas, miembros de la Federación y la Asociación de Alcaldes, miembros de la Rama
 Ejecutiva, legisladores y asesores, unieron esfuerzos, integrándose a esta iniciativa y formando
 parte de los diversos grupos de trabajo, organizados en temas como: Centro de Recaudación de
@@ -183,8 +184,8 @@ Obras Públicas”; “Salud y Seguridad Pública”; “Recreación y Deportes�
 IV recoge los “Procesos Municipales y Gestión Comunitaria”, que nos dirige a los procedimientos
 municipales específicamente vinculantes al desarrollo de las comunidades y la participación
 ciudadana. En el Libro V se establece el tema de “Desarrollo Económico” que incluye las normas,
-reglas y leyes concernientes a la capacidad de los gobiernos municipales para auspiciar, promover
 
+reglas y leyes concernientes a la capacidad de los gobiernos municipales para auspiciar, promover
 y mercadear el establecimiento de negocios e industrias, y fomentar el desarrollo turístico, con el
 propósito de crear nuevos empleos y mejorar la salud fiscal en general. El tema de “Planificación
 y Ordenamiento Territorial” se agrupa en el Libro VI que incluye todo lo concerniente al uso
@@ -1533,6 +1534,7 @@ sus funciones.
 
 (f) No haber sido declarado mentalmente incapacitado por un tribunal competente.
 (g) Tener dieciocho (18) años de edad o más.
+
 Artículo 1.022 — Elección de la Legislatura Municipal (21 L.P.R.A. § 7043)
 
 Los miembros de las Legislaturas Municipales serán electos por el voto directo de los electores
@@ -1576,7 +1578,6 @@ disposiciones contenidas en este Artículo.
 
 Si por cualquier circunstancia cualquiera de los miembros restantes de cada una de las
 Legislaturas Municipales a que hace referencia este Artículo no calificare para ser declarado electo
-
 por la Comisión Estatal de Elecciones, se designará en su lugar otra persona a propuesta del partido
 que eligió al Legislador Municipal que no calificó para el cargo.
 
@@ -1622,9 +1623,9 @@ interés que pueda producirle un beneficio personal, bien directamente o a trav�
 persona. Esta prohibición no se entenderá como que limita la participación de los Legisladores
 Municipales en aquellos asuntos en que el beneficio que pueda recibir esté comprendido en la
 comunidad en general o una parte de ella.
+
 (f) No podrá asumir la representación profesional de una persona ante los tribunales de justicia en
 una acción por violación a cualquier ordenanza municipal, ni prestar servicios de
-
 representación legal en ninguna acción administrativa o judicial incoada contra el municipio
 de cuya Legislatura sea miembro o en cualquier acción en que el municipio sea parte. Esta
 prohibición no aplicará cuando el municipio se convierta en parte después de iniciada la acción
@@ -1632,6 +1633,7 @@ y tal intervención de parte no se deba a la acción o solicitud del Legislador.
 prestar servicios profesionales a persona alguna ante una unidad administrativa o dependencia
 del municipio de cuya Legislatura Municipal sea miembro.
 Los Legisladores Municipales estarán sujetos al cumplimiento de las normas de conducta
+
 establecidas por la Ley 1- 2012, según enmendada, conocida como "Ley Orgánica de la Oficina
 de Ética Gubernamental de Puerto Rico", y a los reglamentos adoptados en virtud de las mismas.
 
@@ -1670,9 +1672,9 @@ Artículo 1.025 — Renuncia de Legislador Municipal (21 L.P.R.A. § 7046)
 Cualquier miembro de Legislatura Municipal podrá renunciar a su cargo mediante
 comunicación escrita dirigida a la Legislatura Municipal por conducto del Secretario de la misma.
 Este acusará recibo de la comunicación y la notificará inmediatamente al Presidente de la
+
 Legislatura Municipal. El Secretario deberá presentar la renuncia del Legislador al Pleno en la
 primera sesión ordinaria o extraordinaria que se celebre inmediatamente después de recibida. El
-
 cargo del Legislador Municipal quedará congelado a la fecha de la referida sesión. El Secretario
 notificará la vacante dentro de los cinco (5) días siguientes a la terminación de la sesión en que sea
 efectiva la misma, por correo certificado con acuse de recibo, al organismo directivo del partido
@@ -13344,10 +13346,49 @@ Dentro del suelo rústico el Plan Territorial establecerá dos (2) categorías:
 en un Plan Territorial debido, entre otros, a que el suelo urbano o urbanizable
 clasificado por el Plan es suficiente para acomodar el desarrollo urbano esperado.
 (2) Suelo rústico especialmente protegido. — Es aquel no contemplado para uso
-urbano o urbanizable en un Plan Territorial, y que por su especial ubicación,
+urbano o urbanizable en un Plan Territorial, y que, por su especial ubicación,
 topografía, valor estético, arqueológico o ecológico, recursos naturales únicos u
-otros atributos, se identifica como un terreno que nunca deberá utilizarse como
-suelo urbano.
+otros atributos, se identifica como un terreno que no deberá utilizarse como suelo
+urbano a menos que la Junta de Planificación de Puerto Rico determine que cumple
+con al menos uno de los siguientes requisitos:
+i. Se trate de proyectos designados por el Gobierno de Puerto Rico o por
+
+el municipio o como estratégicos, prioritarios, o de infraestructura
+crítica; y/o que cumplan con los criterios de designación de proyectos
+críticos bajo la Sección 503 de la “Ley de Supervisión, Administración,
+y Estabilidad Económica de Puerto Rico” (PROMESA, por sus siglas
+en inglés), y/o de proyectos declarados como estratégicos, según la Ley
+19-2017, según enmendada, conocida como “Ley para Simplificar y
+Transformar el Proceso de Permisos de 2017”, pues esa designación por
+parte del Estado de por sí demuestra que su incorporación al desarrollo
+urbano responde a necesidades estratégicas que promueven el desarrollo
+económico o el bien común;
+ii. Se justifique mediante estudios técnicos y ambientales que demuestren
+que dicho desarrollo en compatible con la conservación del entorno;
+iii. Que el proyecto en cuestión identifique, incorpore o mitigue en su plan
+de desarrollo la protección y conservación de aquellas características
+especiales por las cuales dicho terreno ha sido identificado como suelo
+rústico especialmente protegido; o
+iv. Que el plan de desarrollo aprobado para el proyecto en cuestión incluya
+un sistema de generación de energía eléctrica sujeto a las disposiciones
+del Reglamento Núm. 9028 de 2018 del Negociado de Energía de Puerto
+Rico, conocido como “Reglamento para el Desarrollo de Microrredes”
+o cualquier reglamento sucesor.
+(d) El plan Territorial no establecerá ninguna clasificación de uso de terrenos que impida todo uso
+de la propiedad sin previa notificación y compensación al titular o titulares de dicha propiedad.
+
+(e) Toda solicitud de paralización siempre requerirá el pago de fianza, cuya cantidad nunca será
+menor del diez (10) por ciento del valor del proyecto propuesto, según surja de cualquier
+autorización del desarrollo emitida por la agencia competente. El requisito mandatorio de
+fianza aquí dispuesto, y el monto mínimo establecido por la misma, será de aplicación a todo
+procedimiento judicial o administrativo y regirá con carácter de especialidad sobre cualquier
+otra disposición relacionada a procedimientos o solicitudes de remedios provisionales,
+recursos extraordinarios, tales como entredichos provisionales, injunction preliminar y/o
+permanente, órdenes de cese y desista, o cualesquiera otros, que tengan como finalidad la
+obtención de una orden de paralización de una construcción o proyecto autorizado por la
+agencia competente.
+
+[Enmiendas: Ley 82-2026]
 
 Artículo 6.008 — El Memorial, el Programa y la Reglamentación del Plan Territorial (21
 L.P.R.A. § 7858)
@@ -13377,14 +13418,15 @@ ambiental actual;
 (v) la identificación de los reglamentos, si alguno, de la Junta de
 Planificación o de la OGPe que se entienden necesarios revisar para
 ajustarlos a los requerimientos del Plan. De proponer sustituir o
-
 enmendar alguna reglamentación, se discutirán los fundamentos para la
 acción propuesta.
+
 (4) Documento de las políticas del Plan que establezca metas y objetivos, y las
 recomendaciones de desarrollo social, económico y físico del municipio. Este
 documento es fundamental al Plan y establecerá e incluirá las determinaciones de
 política para el Programa y la Reglamentación. Las metas y objetivos relacionadas al
 uso del suelo se especificarán para cada clasificación del suelo. Este documento se
+
 acompañará de los planos necesarios para ilustrar gráficamente el desarrollo físico-
 espacial propuesto por el Plan.
 (b) El Programa contendrá los siguientes documentos:
@@ -13392,27 +13434,38 @@ espacial propuesto por el Plan.
 y financiera, y el itinerario de proyectos de desarrollo económico, social y físico para
 el territorio municipal. Esta identificación de proyectos vendrá acompañada de al
 menos los siguientes planos conceptuales o esquemáticos:
+
 (i) Localización y capacidad propuesta de la infraestructura, excluyendo el
 sistema vial.
+
 (ii) Localización y capacidad propuesta del sistema vial.
 (iii) Localización y capacidad de nuevas dotaciones generales, adicionales a
+
 la infraestructura.
 (2) Programa de viviendas de interés social que incluya los proyectos y programas para
+
 atender estas necesidades.
 (3) Programa para apoyar la conservación, protección y utilización del suelo rústico, libre
+
 del proceso urbanizador.
 (4) Programa de Ensanche para el suelo urbanizable programado. Este Programa de
+
 Ensanche será requisito para la elaboración del Plan de Ensanche y para convertir el
 suelo urbanizable no programado en suelo urbanizable programado. El Programa de
 Ensanche incluirá los siguientes documentos:
+
 (i) Enunciación de metas y objetivos sociales, económicos y físicos para el
 nuevo ensanche.
+
 (ii) Análisis de las necesidades del ensanche.
 (iii) Señalamientos de uso, niveles de intensidad y características de las
+
 estructuras y del espacio público para la ordenación del territorio.
 (iv) Determinación de necesidades y usos dotacionales principales, con
+
 énfasis en la infraestructura.
 (5) Programa de Proyectos de Inversión. El municipio y las correspondientes agencias del
+
 Gobierno estatal, incluyendo las corporaciones públicas, estarán sujetas en primera
 instancia a los planes y programación de inversión del gobierno central, acordarán los
 proyectos, la fecha en que deben comenzarse y el costo de los mismos para la
@@ -13422,7 +13475,6 @@ entre el Estado, las agencias, las corporaciones públicas y el municipio, para 
 realización de dichos proyectos en las fechas programadas, disponiéndose, sin
 embargo, que la realización de dichos proyectos quedará sujeta en última instancia a
 los presupuestos anuales aprobados por la Legislatura de Puerto Rico.
-
 (c) La Reglamentación contendrá los siguientes documentos:
 (1) Plano de Clasificación de Suelo, dividiendo el territorio municipal en suelo urbano,
 suelo urbanizable (programado y no programado), y suelo rústico (común y
@@ -13430,12 +13482,12 @@ especialmente protegido).
 (2) Reglamentos y Planos de Ordenación, y otras determinaciones de ordenación
 territorial, con señalamientos de uso, niveles de intensidad y características de las
 estructuras y el espacio público. La reglamentación se hará específica para el suelo
+
 urbano, urbanizable y rústico, y podrán incorporar normas vigentes de la Junta de
 Planificación o de la Oficina de Gerencia de Permisos (OGPe). Las disposiciones
 sustantivas y procesales de las nuevas competencias para viabilizar la ordenación
 territorial que se utilicen en los Planes de Ordenación formarán parte de los
 Reglamentos y Planos de Ordenación.
-
 (d) El Plan Territorial, en su proceso de elaboración, requerirá la preparación de un Avance que
 servirá de instrumento de divulgación de las ideas del Plan, así como un medio para promover
 la participación ciudadana y de las agencias públicas concernidas. El Avance contendrá los
@@ -13450,11 +13502,13 @@ urbanizable y rústico.
 (3) Clasificación preliminar del territorio municipal en suelo urbano, suelo urbanizable
 (programado y no programado), y suelo rústico (común y especialmente protegido), así
 como las propuestas generales del manejo de estos suelos, incluyendo:
+
 (i) Propuesta general sobre el manejo del crecimiento urbano, la cual
 incluirá los planos con la localización existente; la propuesta de las
 dotaciones generales e infraestructura; y una propuesta general sobre el
 uso e intensidad de los suelos, y sobre las características de las
 estructuras y del espacio público.
+
 (ii) Propuesta general sobre el manejo del suelo rústico. Incluirá una
 discusión sobre las características de los tipos de suelos y los usos
 posibles y recomendados.
@@ -13467,12 +13521,14 @@ El Plan de Ensanche se fundamentará en el Programa de Ensanche. Tendrá por obj
 establecer directrices urbanas específicas y un planeamiento detallado del desarrollo para el suelo
 urbanizable programado y se realizará a base de las determinaciones del Plan Territorial. El Plan
 de Ensanche contendrá los siguientes documentos:
-
 (a) Planos y reglamentación. —el cual incluirá:
+
 (1) Plano de Ensanche que establecerá, al menos, el sistema vial, el espacio público y el
 área a desarrollarse o parcelarse.
+
 (2) Plano conceptual de la infraestructura, incluyendo las líneas y elementos principales de
 infraestructura y su capacidad.
+
 (3) Reglamentos y Planos de Ordenación para disponer el uso del suelo en el Plano de
 Ensanche. Las disposiciones sustantivas y procesales de las nuevas competencias para
 viabilizar la ordenación territorial que se utilicen en los Planes de Ordenación formarán
@@ -13518,7 +13574,6 @@ Además de los Planes de Área para los centros urbanos, podrán desarrollarse v
 tipos de Planes de Área para el municipio, entre los cuales podrán encontrarse, los siguientes:
 
 (a) Plan de Área para áreas urbanas de valor arquitectónico especial.
-
 (b) Plan de Área para la protección de áreas naturales, así como las áreas de valor agrícola.
 (c) Plan de Área de reforma interior en áreas urbanas.
 (d) Plan de Área para urbanizar extensos terrenos baldíos en el suelo urbano.
@@ -13529,8 +13584,10 @@ naturales, tales como áreas inundables o susceptibles a deslizamientos.
 Los reglamentos de los Planes de Área para los centros urbanos aprobados bajo este Artículo
 no les aplicarán las disposiciones del Reglamento Conjunto, “Reglamento de Sitios y Zonas
 Históricas”, y serán preparados por las correspondientes oficinas municipales. Disponiéndose
+
 además, que dichos Planes de Área contendrán todas aquellas disposiciones reglamentarias
 necesarias para la ordenada planificación urbana necesaria de aplicabilidad a los centros urbanos.
+
 No podrá elaborarse un Plan de Área para convertir suelo rústico en suelo urbano o urbanizable.
 Esta acción requerirá de la revisión del Plan Territorial.
 
@@ -13568,7 +13625,6 @@ municipio podrá continuar los procedimientos.
 
 Dos (2) o más municipios podrán acordar la elaboración de Planes de Ordenación en conjunto
 mediante convenio al efecto, previa autorización de sus correspondientes Legislaturas Municipales
-
 y el endoso de la Junta de Planificación. Dicha Junta velará porque el territorio que cubra tal Plan
 sea razonablemente contiguo, que los municipios tengan características similares, que se cumplan
 con los objetivos y requisitos dispuestos en este Capítulo y que no se afecten adversamente otros
@@ -13618,7 +13674,6 @@ El municipio notificará a la Junta de Planificación de todas las vistas públi
 enviará copia de los documentos a presentarse en estas. La Junta de Planificación ofrecerá
 comentarios al municipio sobre los documentos recibidos en un término no mayor de sesenta
 (60) días, posterior al recibo de estos.
-
 Para entrar en vigor, los Planes de Ordenación requerirán su aprobación por la
 Legislatura Municipal, su adopción por la Junta de Planificación y su aprobación por el
 Gobernador. En el caso de Planes de Ordenación que incluyan más de un municipio, estos
@@ -13672,7 +13727,6 @@ requerirá la celebración de al menos una (1) vista pública en el municipio co
 y en el caso de planes adoptados en conjunto por más de un municipio en cada uno de ellos,
 así como la aprobación de la Legislatura o Legislaturas Municipales mediante ordenanza y
 una notificación de la revisión aprobada a la Junta de Planificación. Dicha revisión será
-
 efectiva sesenta (60) días, después de la notificación a la Junta de Planificación, según
 conste en el correspondiente acuse de recibo. Durante ese período la Junta podrá determinar
 que la revisión parcial está en contra de las políticas del Plan o que tiene revisión parcial.
@@ -13722,7 +13776,6 @@ La moratoria a decretarse por la Junta de Planificación deberá cumplir con lo 
 
 aprobada por la Legislatura Municipal mediante ordenanza y estar acompañada por un
 informe detallado y abarcador de todos los fundamentos que justifiquen la misma. De
-
 haber más de un municipio elaborando o revisando un Plan de Ordenación en conjunto
 se requerirá la aprobación de las distintas Legislaturas Municipales de los municipios
 envueltos. Dicha solicitud e informe estarán disponibles en la Casa Alcaldía, del
@@ -13730,6 +13783,7 @@ municipio o municipios solicitantes, y en la oficina central de la Junta de Plan
 para examen público.
 (2) La Junta de Planificación evaluará la solicitud y podrá solicitar información o estudios
 adicionales sobre aquellos asuntos que estime pertinentes, así como celebrar vistas
+
 públicas para recibir información sobre la misma. Luego de evaluar la solicitud y toda
 la información recopilada, las políticas públicas, la legislación y los reglamentos
 aplicables, la Junta podrá emitir una resolución ordenando la moratoria según solicitada
@@ -13775,6 +13829,7 @@ El municipio, durante la elaboración de un Plan Territorial y previo a la celeb
 pública para considerar el documento completo del Plan Territorial, creará una Junta de
 Comunidad a tenor con lo dispuesto en este Artículo. La Junta estará compuesta por una cantidad
 no menor de siete (7) miembros ni mayor de nueve (9) miembros. Ninguno de estos podrá ser un
+
 funcionario que ocupe un cargo público electivo, ser una persona que presente proyectos de
 desarrollo al municipio o que tenga interés económico directo o indirecto en tales proyectos.
 Tampoco podrán ser miembros de la Junta de Comunidad aquellas personas que estén contratadas
@@ -13865,7 +13920,6 @@ Proyectos de Inversión certificados por las agencias públicas.
 Los Planes de Ordenación y todos los reglamentos y acciones que efectúen los municipios a
 tenor con las facultades que se les confieren en este Capítulo cumplirán con las disposiciones de
 la Ley 416-2004, según enmendada, conocida como "Ley sobre Política Pública Ambiental", y con
-
 los reglamentos aprobados por la Junta de Calidad Ambiental para la implementación de dicha
 Ley.
 
@@ -13918,10 +13972,10 @@ querellas y violaciones relacionadas a dicha facultad.
 Las transferencias se otorgarán por jerarquías, por etapas secuenciales o
 simultáneamente, y una vez transferida una jerarquía se transfiere el proceso completo de
 evaluación de dicha jerarquía, excepto por aquellas facultades reservadas por las agencias
-
 públicas o por un convenio. Una vez transferida la jerarquía, también se transferirán los
 trámites incidentales correspondientes, tales como consultas de conformidad, autorizaciones
 para demoliciones, traslados de estructuras, movimientos de tierra, sometimiento al Régimen
+
 de Propiedad Horizontal, y rectificaciones de cabida, entre otros. Una vez un municipio otorga
 una autorización o permiso de construcción en una jerarquía, también otorgará el permiso de
 uso para dicha construcción. De la misma forma, si la agencia pública es la que otorga una
@@ -13929,8 +13983,8 @@ autorización o permiso de construcción, será esta agencia la que otorgue el p
 excepto cuando se establezca de forma diferente en un convenio. De conformidad con lo
 anteriormente expresado, el municipio podrá solicitar las siguientes facultades sobre la
 ordenación territorial:
-(1) Municipios con Jerarquía I
 
+(1) Municipios con Jerarquía I
 (i) Permiso de uso para estructuras o solares existentes, conforme a la
 reglamentación vigente y que no requieran excepciones o variaciones en
 construcción. No incluye permisos que requieran variación en uso o intensidad,
@@ -13944,7 +13998,6 @@ otorgará por la entidad responsable de evaluar el anteproyecto o proyecto de
 construcción o segregación, evitando que dos (2) entidades distintas, una del
 Gobierno estatal y otra municipal, puedan analizar el mismo proyecto en
 distintas etapas de su evaluación y permiso.
-
 (ii) Autorizaciones de Consulta de Construcción, Permisos de Construcción
 (convencionales o por Ley de Certificaciones) y Permisos de Uso, en suelo
 urbano o urbanizable. Consideración de proyectos cuya área de construcción
@@ -13954,7 +14007,6 @@ Consideración, además, de obras de urbanización incidentales e inherentes a l
 construcción que se autoriza. Estos proyectos, para poder ser considerados por
 los municipios, estarán localizados en solares con cabida menor de mil
 quinientos (1,500) metros cuadrados.
-
 (iii) Autorización para segregar hasta diez (10) solares, incluyendo el remanente
 siempre que estén, conforme a los Planes de Ordenación.
 
@@ -13967,18 +14019,21 @@ sea menor de cinco mil (5,000) metros cuadrados, cuya altura no exceda cuatro
 (4) plantas, y que esté conforme a la reglamentación vigente sobre uso e
 intensidad. Consideración, además, de obras de urbanización incidentales e
 inherentes a la construcción que se autoriza. Estos proyectos, para poder ser
-
 considerados por los municipios, estarán localizados en solares con cabida
 menor de cuatro mil (4,000) metros cuadrados.
+
 (ii) Autorizaciones de Desarrollo Preliminares, Permisos de Construcción de Obras
 de Urbanización, y Autorización de Planos de Inscripción. Consideración de
 proyectos de urbanización de hasta cincuenta (50) solares, conforme a la
 reglamentación vigente.
+
 (iii) Enmiendas a los Planos de Ordenación. Consideración de solares con cabida no
 mayor de dos mil (2,000) metros cuadrados.
+
 (iv) Variaciones de uso y variaciones de intensidad en construcción, uso y densidad
 en solares urbanos o urbanizables de hasta un máximo de cuatro mil (4,000)
 metros cuadrados.
+
 (3) Municipio Jerarquía III
 (i) Transferencia de otras facultades de la Oficina de Gerencia de Permisos y de la
 Junta de Planificación, incluyendo las variaciones de uso y variaciones de
@@ -13989,21 +14044,27 @@ cuadrados y todos los permisos para la instalación, ubicación y exhibición de
 rótulos y anuncios, exceptuando los relacionados a vías que pertenecen o
 reciben fondos del National Highway System, las antenas de comunicación, los
 reservados en el convenio, y los que se mencionan más adelante.
-En el ejercicio de estas facultades el municipio se asegurará al previo a emitir una
-autorización o permiso, que está disponible la infraestructura necesaria para servir el proyecto
-o que se ha identificado la forma efectiva y viable de mitigar los efectos del proyecto en la
-infraestructura. Un municipio no podrá otorgar un permiso de uso si no hay la infraestructura
-disponible.
-La Junta de Planificación y la Oficina de Gerencia de Permisos, no obstante, las
-transferencias realizadas, se reservarán la facultad de considerar lo siguiente:
+
+En el ejercicio de estas facultades el municipio se asegurará al previo a emitir una autorización
+o permiso, que está disponible la infraestructura necesaria para servir el proyecto o que se ha
+identificado la forma efectiva y viable de mitigar los efectos del proyecto en la infraestructura. Un
+municipio no podrá otorgar un permiso de uso si no hay la infraestructura disponible.
+
+La Junta de Planificación y la Oficina de Gerencia de Permisos, no obstante, las transferencias
+realizadas, se reservarán la facultad de considerar lo siguiente:
+
 (a) Proyectos privados de carácter o impacto regional, no incluidos en un Plan de
 Ordenación y que sean importantes para la salud, seguridad y bienestar de la región.
+
 (b) Proyectos de las agencias públicas no incluidos en el Plan de Ordenación.
 (c) Proyectos municipales de impacto regional que no estén incluidos en el Plan de
+
 Ordenación.
 (d) Autorización de sistemas industrializados, excepto aquellos delegados por este Código
+
 a los municipios.
 Ningún municipio que tenga la facultad para evaluar y expedir permisos para el
+
 tipo de obra o proyecto, cuya facultad de consideración se retiene por las agencias
 públicas, podrá negarse a aprobar la obra o proyecto, de estar dicha obra o proyecto en
 conformidad con lo dispuesto por las agencias públicas, ni podrá modificar las
@@ -14066,9 +14127,10 @@ para la eficaz ejecución de estos procesos.
 actividades incidentales a las mismas.
 
 (c) Supervisar el desarrollo y cumplimiento de los Planes de Ordenación.
-(d) Recopilar y actualizar información, así como mantener expediente, relacionados con la
 
+(d) Recopilar y actualizar información, así como mantener expediente, relacionados con la
 ordenación territorial del municipio.
+
 La Oficina de Ordenación Territorial será dirigida por un Director nombrado por el Alcalde y
 confirmado por la Legislatura Municipal. Dicho Director será un planificador licenciado conforme
 a la Ley 160-1996, según enmendada, conocida como “Ley para Reglamentar la Profesión de
@@ -14076,6 +14138,7 @@ Planificador en Puerto Rico” o que posea un grado de maestría en planificaci�
 de experiencia en el campo de la planificación. El municipio revisará su organigrama
 administrativo para ubicar estas oficinas y coordinar su funcionamiento con otras oficinas de
 planificación, existentes o de futura creación.
+
 El alcalde podrá enviar a la Legislatura Municipal un nombramiento como empleado regular,
 o bajo un contrato por servicios profesionales, para cubrir dicho puesto. En ambos casos, el
 Director no podrá intervenir en ninguna evaluación, cuyo proyecto, endoso o cualquier instancia
@@ -14085,6 +14148,7 @@ hasta el tercer grado de consanguineidad o segundo de afinidad. En los casos baj
 profesionales, se pueden establecer a través de una corporación, siempre y cuando la persona que
 brinde el servicio directo al Municipio tenga todas las credenciales y sea la que firme los
 documentos pertinentes.
+
 El municipio, previo a recibir la transferencia de facultades de la Junta de Planificación o de
 la Oficina de Gerencia de Permisos, creará una Oficina de Permisos, cuyas funciones, entre otras,
 serán las siguientes:
@@ -14114,10 +14178,10 @@ Legislatura Municipal. El Alcalde podrá enviar a la Legislatura Municipal un no
 empleado regular, o bajo un contrato por servicios profesionales, para cubrir dicho puesto. En
 ambos casos, El Oficial de Permisos no podrá intervenir en ninguna evaluación, proyecto, endoso,
 permiso, certificación o cualquier instancia que concierna y esté bajo la evaluación de la Oficina
-
 de Permisos el cual represente un conflicto de intereses, ya sea porque posea intereses económicos
 o personales, o los posea algún miembro de su familia hasta el tercer grado de consanguineidad o
 segundo de afinidad. En los casos bajo servicios profesionales, se pueden establecer a través de
+
 una corporación, siempre y cuando la persona que brinde el servicio directo al municipio tenga
 todas las credenciales y sea la que firme los documentos pertinentes. El Oficial de Permisos, previo
 a tomar una decisión discrecional sobre una facultad que le haya sido transferida, requerirá la
@@ -14161,7 +14225,6 @@ entre los presidentes de las Legislaturas Municipales de los municipios en conso
 considerarán como una sesión ordinaria, ni una extraordinaria. Será convocada bajo la firma de los
 presidentes de las Legislaturas Municipales concernidas, para la fecha, hora y lugar que estos
 acuerden y sus demás procedimientos y trámites se regirán por las disposiciones que aplican a las
-
 sesiones ordinarias de las Legislaturas Municipales y se considerarán como tal a los efectos del
 pago de dietas a los Legisladores Municipales.
 
@@ -14208,7 +14271,6 @@ La Junta de Planificación en aquellos proyectos, que determine que tienen un im
 no contemplado en el Plan, podrá requerir que se eleve el expediente para la consideración por la
 Junta de Planificación en pleno. Dicho requerimiento será mediante resolución en la que la Junta
 exprese los fundamentos que justifican su determinación. Una vez tomada una decisión por el
-
 municipio sobre cualquier autorización o permiso cuya consideración se haya transferido al
 municipio, la Junta de Planificación podrá recurrir a los foros judiciales o administrativos
 pertinentes para solicitar cualquier remedio en derecho que sea necesario para el fiel cumplimiento
@@ -14258,7 +14320,6 @@ enmienda a los Planos de Ordenación que sea presentada ante la Junta de Planifi
 de Gerencia de Permisos deberá notificarse, mediante copia del documento de que se trate, al
 municipio que corresponda para que este tenga la oportunidad de evaluarlo y presentar su posición
 al respecto. Dichas agencias deberán notificar al municipio dentro del plazo de diez (10) días de
-
 radicarse la solicitud. El municipio someterá sus comentarios, mediante carta certificada, a la Junta
 de Planificación o a la Oficina de Gerencia de Permisos, según corresponda, en un plazo que no
 excederá de quince (15) días, contados a partir de la fecha que tenga conocimiento de la radicación
@@ -14308,10 +14369,10 @@ las siguientes:
 (a) Dedicación de terrenos para usos dotacionales.
 (b) Exacción por impacto.
 (c) Transferencia de derechos de desarrollo.
-
 (d) Eslabonamientos.
 (e) Requerimiento de instalaciones dotacionales.
 (f) Reparcelación.
+
 Estas competencias se otorgan para propiciar la eficaz y efectiva implementación de los Planes
 de Ordenación o los Planes de Usos del Terreno y garantizar que los beneficios públicos que de
 ellos se deriven para la salud, la seguridad y el bienestar general de la ciudadanía, se distribuyan
@@ -14322,9 +14383,11 @@ provechosa para el beneficio público. El propósito de estas competencias es, a
 diversos mecanismos que puedan atender situaciones particulares o sectoriales y ofrecer remedios
 y opciones razonables a los ciudadanos para distribuir los costos o cargas de la obra requerida para
 el beneficio de la ciudadanía.
+
 En caso de que haya un Plan de Ordenación o un Plan de Usos del Terreno que aplique a más
 de un municipio, las competencias podrán ejercerse a través de los distintos límites municipales
 que se incluyan en dicho Plan.
+
 Las apelaciones o las solicitudes de revisión judicial sobre los requerimientos o la
 administración de las distintas competencias, una vez finalizado el proceso de solicitud de revisión
 en la agencia o instrumentalidad pública concernida, se hará directamente al Tribunal de Primera
@@ -14355,7 +14418,6 @@ establecidos en estos planes. El cómputo de la cantidad del suelo utilizable pa
 dedicará a usos dotacionales, excluirá los terrenos necesarios para sistemas de infraestructura
 identificados en el Plan, incluyendo el sistema vial, así como áreas que el Plan excluya de
 desarrollo por razones económicas o de riesgo.
-
 La Junta de Planificación establecerá los procedimientos para determinar en qué casos se
 permitirá o exigirá la sustitución del terreno requerido por una aportación en dinero en efectivo, y
 los elementos sustantivos y procesales de este trámite.
@@ -14402,11 +14464,11 @@ Artículo 6.027 — Transferencias de Derechos de Desarrollo (21 L.P.R.A. § 787
 
 Se faculta al municipio a disponer, administrar o requerir el mecanismo de Transferencias de
 Derechos de Desarrollo cuando este haya sido determinado en un Plan de Ordenación. Se faculta,
-
 además, a la Junta de Planificación, a la Oficina de Gerencia de Permisos y a la Administración de
 Terrenos de Puerto Rico, cada cual según su ámbito jurisdiccional, a disponer, administrar o
 requerir el mecanismo de Transferencias de Derechos de Desarrollo para cumplir con lo dispuesto
 en un Plan de Ordenación o en un Plan de Usos del Terreno, según este mecanismo haya sido
+
 dispuesto en dichos planes. Este mecanismo se utilizará conforme al reglamento que a estos efectos
 adopte la Junta de Planificación.
 
@@ -14461,6 +14523,7 @@ Departamento de la Vivienda, cada cual según corresponda de acuerdo a su ámbit
 a disponer, administrar o requerir a un proyectista, conforme al reglamento que a estos efectos
 adopte la Junta de Planificación y a lo establecido en un el Plan de Ordenación o el Plan de Usos
 del Terreno, que un proyecto esté acompañado por una inversión o aportación en dinero dirigido
+
 hacia la provisión de viviendas de interés social. Dicha inversión o aportación no excederá del
 cinco por ciento (5%) del costo de construcción del proyecto. Se entenderá que el término inversión
 o aportación dirigido hacia la provisión de viviendas de interés social, podrá incluir tanto la cesión
@@ -14508,6 +14571,7 @@ El municipio y la Junta de Planificación podrán autorizar o requerir la reparc
 en un área dentro de su jurisdicción, a tenor con lo dispuesto en el reglamento que a estos efectos
 adopte la Junta de Planificación y sujeto a un Plan de Ordenación o un Plan de Usos del Terreno.
 La Administración de Terrenos será la agencia pública que coopere con la Junta de Planificación,
+
 hasta donde sus recursos se lo permitan, en la fase operacional de implementación de las
 reparcelaciones que requiera dicha Junta.
 
@@ -14561,28 +14625,25 @@ comprobante de rentas internas de dos (2) dólares. La inscripción de la escrit
 en el Departamento de Asuntos del Consumidor cancelará derechos por la suma de diez (10)
 dólares que ingresarán al fondo creado por el Artículo 52 de la Ley Núm. 104 de 25 de junio
 de 1958, según enmendada, conocida como “Ley de Condominios”. Los aranceles y derechos
+
 dispuestos en este inciso serán los únicos impuestos a los documentos y transacciones aquí
 mencionadas.
-
 (f) Otorgamiento de permisos. — El inicio del proceso de reparcelación, según se disponga por
 reglamento, constituirá un impedimento al otorgamiento de permisos de lotificación,
 construcción o uso que sean incompatibles con el Plan de Ordenación o el Plan de Usos del
 Terreno.
-
 (g) Venta de terreno para viabilizar la reparcelación o el desarrollo. — Los titulares de las fincas
 objeto de la reparcelación podrán acordar, vender o de cualquier forma enajenar un terreno
 común, resultante de la operación de segregación de la finca previamente agrupada, a
 demarcarse en el plano de reparcelación, cuya venta o enajenación genere fondos para financiar
 la infraestructura, la propia reparcelación o los bienes de uso dotacional necesarios para
 desarrollar el área.
-
 (h) Costos del Municipio y de la Administración de Terrenos. — El costo en que incurra un
 municipio y la Administración de Terrenos por la gestión del proyecto de reparcelación, será
 sufragado proporcionalmente por los comuneros de las fincas resultantes del proceso de
 reparcelación. La Junta de Planificación establecerá en el reglamento que a estos efectos
 adopte, los criterios para eximir del pago de los gastos a aquellos titulares afectados por la
 reparcelación que sean de escasos recursos económicos.
-
 (i) Derecho supletorio — Las disposiciones de la Ley Núm. 104 de 25 de junio de 1958, según
 enmendada, conocida como “Ley de Condominios” y sus reglamentos, serán supletorias a las
 de este Artículo, aun en los casos que los comuneros no constituyan un régimen de propiedad
@@ -14602,7 +14663,6 @@ Planes de Ensanche (21 L.P.R.A. § 7882)
 Cuando la Junta de Planificación tenga disponibilidad de fondos para apoyar a los municipios
 en la elaboración de Planes Territoriales, Planes de Área y Planes de Ensanche, se podrán acceder
 mediante la presentación de una propuesta por parte del municipio a la Junta de Planificación. La
-
 Junta de Planificación regulará mediante reglamento los procedimientos para la solicitud y
 adjudicación de fondos.
 
@@ -14653,11 +14713,11 @@ mejoras permanentes sufragadas total o parcialmente con fondos que provengan de 
 estatales o de cualquier otra fuente, todo jefe de agencia pública que se proponga realizar una obra
 pública, desde la fase de su planificación inicial y antes de someterla a subasta o a cualquier otro
 trámite o procedimiento para contratar su desarrollo o realización, deberá notificarlo por escrito al
-
 municipio en cuyos límites territoriales se hará la obra. El municipio tendrá un término no mayor
 de treinta (30) días laborables, después del recibo de tal notificación, para presentar una oferta a la
 agencia pública de que se trate para ejecutar la obra por su propia administración. Después de
 transcurrido este término, se entenderá que el municipio no ha mostrado interés de realizar la obra
+
 y la agencia se reserva el derecho de realizar la misma. Después de transcurrido este término, se
 entenderá que el municipio no ha mostrado interés de realizar la obra y la agencia se reserva el
 derecho de realizar la misma. Cuando los fondos provengan de asignaciones legislativas, no será
@@ -14701,11 +14761,11 @@ públicas serán aprobados por el jefe ejecutivo o en quien este delegue, con su
 las disposiciones de ley que le sean de aplicación.
 (b) Determinar el costo de la actividad objeto del contrato, la procedencia de los fondos
 para sufragarla, que podrá ser total o parcialmente con fondos municipales, estatales o
-
 federales y la forma, plazos o términos para transferir los fondos a la agencia o
 municipio, según corresponda.
 (c) Especificar los recursos humanos necesarios para llevar a cabo la ejecución o
 realización de la actividad. Tanto el municipio como las agencias podrán destacar o
+
 trasladar temporal o permanentemente el personal necesario para cumplir con lo
 convenido, sujeto a las disposiciones legales sobre administración de recursos humanos
 que le sean aplicables, y sin menoscabo de los derechos adquiridos de estos al momento
@@ -14749,15 +14809,17 @@ adecuado cumplimiento o ejecución de la competencia a delegarse.
 (d) La competencia delegada sea para implementarse o ejecutarse solo dentro de los límites
 territoriales del municipio. No obstante, si los estatutos de la competencia establecen
 multas administrativas, el municipio podrá aplicar la competencia delegada por actos
-
 realizados fuera del municipio cuando el resultado o efecto del acto u omisión
 prohibido se produzca dentro de límites territoriales del mismo.
+
 (e) El municipio implemente y fiscalice la reglamentación de que se trate con sujeción a
 las normas y guías generales adoptadas por la agencia del Gobierno estatal.
+
 (f) Se evite la fragmentación de las normas, procedimientos, trámites y reglamentos y se
 provea para la aplicación o ejecución uniforme de las competencias, irrespectivamente
 del municipio al cual se le deleguen o de la parte de esta que se mantenga en la agencia
 del Gobierno estatal.
+
 (g) Se mantenga la uniformidad de las multas administrativas y penalidades que fijen los
 estatutos de la competencia. Cuando las multas administrativas sean mayores a las que
 pueden imponer los municipios de acuerdo a este Capítulo, la formalización de un
@@ -16325,6 +16387,7 @@ catastro, la clasificación y tasación de la propiedad inmueble, deberá tasar:
 (a) propiedades que no hayan sido anteriormente tasadas;
 (b) construcciones nuevas;
 (c) mejoras, ampliaciones o reconstrucciones sustanciales no tasadas, realizadas a una
+
 propiedad inmueble que haya sido tasada anteriormente;
 (d) segregaciones y lotificaciones.
 Entendiéndose que en el caso de bienes inmuebles sujetos a regímenes de derechos de
@@ -17443,10 +17506,13 @@ siguientes circunstancias:
 
 (1) Se trate de la única propiedad inmueble y vivienda permanente del
 contribuyente, y
+
 (2) el contribuyente no cuente con bienes o ingresos suficientes para el pago total
 de la deuda contributiva ni le sea posible acogerse a un plan de pago.
+
 Esta disposición no aplicará a los herederos ni al contribuyente una vez cese la
 enfermedad o condición bajo la cual se pospuso la venta de la propiedad de que se trate.
+
 El término establecido para la cancelación de anotaciones de embargo por razón de
 contribuciones en el Artículo 208 de la Ley 210-2015, según enmendada, quedará
 
@@ -17497,6 +17563,7 @@ siguientes circunstancias:
 
 (1) Se trate de la única propiedad inmueble y vivienda permanente del
 contribuyente, y
+
 (2) el contribuyente no cuente con bienes o ingresos suficientes para el pago total
 de la deuda contributiva ni le sea posible acogerse a un plan de pago.
 
@@ -18191,23 +18258,27 @@ venda, traspase, done o en otra forma enajene dicha propiedad en Puerto Rico.
 
 (1) La investigación o búsqueda de minerales o petróleo por personas, naturales o jurídicas,
 que realicen tales estudios con la aprobación de la Comisión de Minería de Puerto Rico.
-Esta exención estará en vigor independientemente de que dicha maquinaria y equipo no
-esté siendo utilizado por alguna razón.
+Esta exención estará en vigor independientemente de que dicha maquinaria y equipo
+no esté siendo utilizado por alguna razón.
+
 (2) La conversión de carbón a fuente de energía. Esta exención se reconocerá durante los
-cinco (5) años inmediatos posteriores a la adquisición o instalación del equipo. El equipo
-adquirido con anterioridad a la fecha de la aprobación de este Código se regirá por las
-disposiciones de ley aplicables y en vigor hasta la fecha de aprobación de este Código.
+cinco (5) años inmediatos posteriores a la adquisición o instalación del equipo. El
+equipo adquirido con anterioridad a la fecha de la aprobación de este Código se regirá
+por las disposiciones de ley aplicables y en vigor hasta la fecha de aprobación de este
+Código.
+
 (3) El control, reducción o prevención de la contaminación ambiental que pertenezca a una
 planta de producción de cemento, que venga acompañado de una Certificación de
 Cumplimiento emitida por la Junta de Calidad Ambiental a estos efectos.
+
 (r) Las licencias o franquicias de trasmisión otorgadas por la Comisión Federal de
 Comunicaciones (FCC) a las estaciones de radio y televisión que operen en Puerto Rico.
+
 (s) Todo material, equipo o accesorio que utilice energía del sol para su funcionamiento, así como
 los equipos de captación, acumulación, generación, distribución y aplicación de energías
 renovables que sean introducidos a, o manufacturados en Puerto Rico, según estos equipos
 están definidos en la Ley 60-2019, según enmendada, conocida como “Código de Incentivos
 de Puerto Rico”.
-
 De igual manera, los equipos solares eléctricos utilizados para producir energía
 eléctrica, incluyendo sus accesorios y piezas, siempre que sean necesarios para que estos
 puedan cumplir con tal propósito. Para cualificar para esta exención, el distribuidor o fabricante
@@ -18216,25 +18287,24 @@ Política Pública Energética del Departamento de Desarrollo Económico y Comer
 Rico declarando que el equipo solar eléctrico o los accesorios y piezas para tales equipos,
 cumplen con las normas y especificaciones establecidos por dicha dependencia, y que el equipo
 solar eléctrico está garantizado por cinco (5) años o más.
+
 (t) La propiedad mueble e inmueble que pertenezca a una entidad bancaria internacional a la cual
 se le haya expedido una licencia bajo la “Ley Reguladora del Centro Bancario Internacional”.
+
 (u) Propiedades existentes que hayan estado y estén operando bajo el Programa de Rural
 Development antes de la aprobación de esta Ley, se construyan o estén en construcción a la
 vigencia de este Código, y estén o sean dedicadas al mercado de alquiler de vivienda, de
 conformidad a las siguientes normas:
-
 (1) La exención contributiva no excederá de quince mil (15,000) dólares (ciento cincuenta
 mil (150,000) dólares para los años económicos 2009-10, 2010-11 y 2011-12) de
 valorización por unidad de vivienda, conforme a los criterios para la clasificación y
 tasación de la propiedad para fines contributivos según definido en este Código.
-
 (2) el arrendatario no podrá poseer directa o indirectamente propiedad para fines
 residenciales;
-
 (3) la exención será concedida de manera ininterrumpida desde el año en que la propiedad
 comience a dedicarse al mercado de alquiler de vivienda y mientras la propiedad se
-mantenga en el mercado de alquiler de vivienda bajo el Plan II de las Secciones 515 o
 
+mantenga en el mercado de alquiler de vivienda bajo el Plan II de las Secciones 515 o
 521 de USDA Rural Development, o las secciones sucesoras y opere a base de
 ganancias limitadas y (4) el Secretario de la Vivienda del Gobierno de Puerto Rico
 emita una Certificación de Cumplimiento sobre el interés social de la vivienda bajo el
@@ -18278,8 +18348,8 @@ entidades no podrán establecer más de cuatro (4) almacenes de distribución en
 disponiéndose, que el inventario se refiere al de mercaderías para la reventa de sus asociados.
 (aa) La propiedad mueble e inmueble que esté dentro de las plantas manufactureras dedicadas al
 procesamiento del atún cuando estas tengan doscientos (200) o más empleados en sus
-operaciones. A los fines de este inciso, se entenderá como planta manufacturera uno o más
 
+operaciones. A los fines de este inciso, se entenderá como planta manufacturera uno o más
 edificios o estructuras con el equipo o maquinaria apropiada instalada en dicho lugar, para ser
 utilizada conjuntamente en operaciones industriales de producción de artículos de comercio,
 productos o grupo de productos relacionados.
@@ -18326,8 +18396,8 @@ públicas y/o municipios encargados la referida Certificación de Cumplimiento, 
 vez aparezca en el referido Portal. La presentación de la Certificación de Cumplimiento vigente
 por parte de la persona interesada será requisito indispensable para que el CRIM o cualquier
 otro funcionario que se relacione con cualquiera de los beneficios otorgados por virtud de este
-Artículo otorgue el beneficio o incentivo dispuesto en este Capítulo. La fiscalización de la
 
+Artículo otorgue el beneficio o incentivo dispuesto en este Capítulo. La fiscalización de la
 elegibilidad y el cumplimiento de los requisitos para conceder los beneficios aquí dispuestos
 recaerá, en primera instancia, en la agencia o dependencia encargada de emitir la Certificación
 de Cumplimiento. Sin embargo, si el Director Ejecutivo del CRIM entendiese que requiere
@@ -18372,8 +18442,8 @@ contribución sobre la propiedad, todo edificio que estuviere en construcción e
 se empezare a construir después de la misma. También estará cubierto por esta exención todo el
 equipo, materiales y maquinaria que se adquiera para instalarse o utilizarse y se instale o se utilice
 en un edificio o parte en el solar y parte en tal edificio, o exclusivamente en un solar, pero esta
-exención expirará tan pronto se termine tal instalación o utilización y tales equipos, materiales y
 
+exención expirará tan pronto se termine tal instalación o utilización y tales equipos, materiales y
 maquinaria pasen a formar parte de la obra; pero en ningún caso esta exención estará en vigor por
 más de tres (3) años, a contar desde la fecha en que tal maquinaria, materiales o equipo esté
 disponible en Puerto Rico para su instalación o utilización en una construcción en progreso.
@@ -18418,7 +18488,6 @@ Artículo 7.097 — Información Adicional (21 L.P.R.A. § 8054)
 
 El CRIM queda, además, facultado para exigir de cualquier solicitante, como condición previa
 al reconocimiento de la exención, cualquier información adicional que a su juicio fuera necesaria.
-
 Si el solicitante no suministrare, dentro del término de treinta (30) días, o dentro del término
 adicional que le concediere el CRIM para ello, la información solicitada, el CRIM podrá denegar
 el reconocimiento de la exención.
@@ -18506,8 +18575,8 @@ exención contributiva dentro de los sesenta (60) días siguientes a la fecha en
 Planificación le notifique, según se dispone en este Artículo, que su propiedad ha quedado afectada
 por un proyecto de viviendas, de eliminación de arrabales o de renovación urbana, o dentro de los
 treinta (30) días siguientes a la fecha de la notificación de la imposición contributiva sobre la
-propiedad afectada, cuál de las dos (2) situaciones ocurra primero. En los casos en que el
 
+propiedad afectada, cuál de las dos (2) situaciones ocurra primero. En los casos en que el
 contribuyente radicare su solicitud fuera de los términos arriba indicados el CRIM le concederá
 tales beneficios prospectivamente, comenzando con el año de imposición corriente si radica la
 solicitud antes del primero (1°) de julio o comenzando con el año siguiente si radica después de
@@ -18902,8 +18971,8 @@ o jurídica dedicada a industria o negocio o dedicada a la producción de ingres
 Rico, que venga obligada, conforme a la Sección 1061.15 de la Ley 1-2011, según enmendada,
 conocida como “Código de Rentas Internas de Puerto Rico de 2011” a someter, o que
 voluntariamente presente ante el Secretario de Hacienda, estados financieros auditados por un
-contador público autorizado con licencia expedida por el Gobierno de Puerto Rico, deberá
 
+contador público autorizado con licencia expedida por el Gobierno de Puerto Rico, deberá
 someter la planilla de contribución sobre la propiedad mueble junto con estados financieros
 auditados. Además, para años contributivos comenzados antes del 1 de enero de 2023, la
 planilla de contribución sobre la propiedad mueble será́ acompañada de:
@@ -18951,12 +19020,11 @@ a cabo su función fiscalizadora.
 Las disposiciones de este apartado (c) relacionado a la obligación de someter
 
 información suplementaria aplicará únicamente en aquellos casos en que dicho informe
+
 suplementaria sea requerido conforme a la Sección 1061.15 de la Ley 1-2011, según
 enmendada, conocida como “Código de Rentas Internas de Puerto Rico de 2011.”
-
 (d) El CRIM señalará anualmente, como parte de las instrucciones de la planilla a rendirse, el total
 de los por cientos de contribución estatal o municipal sobre propiedad mueble correspondiente.
-
 (e) Dejar de rendir de manera electrónica — Cualquier contribuyente a quien le es requerido
 someter la declaración de contribución sobre la propiedad mueble de manera electrónica,
 conforme al procedimiento que establezca el CRIM, y no rinda la misma de ese modo, se
@@ -19003,26 +19071,29 @@ contribución sobre ingresos.
 (c) Prórroga adicional — La Junta de Gobierno del CRIM podrá, bajo aquellas reglas y
 reglamentos que prescriba, conceder además de la prórroga automática, en el caso de
 contribuyentes que no sean corporaciones, una prórroga razonable para rendir las planillas.
-
 Esta prórroga adicional no excederá de sesenta (60) días, excepto en el caso de individuos que
 estuviesen fuera de Puerto Rico, en cuyo caso la prórroga adicional no excederá de ciento
 cincuenta (150) días.
+
 (d) Pagos en exceso — Se autoriza al CRIM para que en aquellos casos en que el contribuyente
 hiciera un pago en exceso de la contribución impuesta por este Código, acredite el monto de
 dicho pago en exceso contra la contribución sobre la propiedad inmueble pendiente de pago.
 Si el contribuyente no adeudara contribución alguna, sobre la propiedad inmueble el CRIM
 podrá reintegrar el remanente o acreditarlo contra la contribución pagadera en el próximo año,
 a opción del contribuyente.
+
 (e) Planilla de oficio — Si cualquier persona que viniera obligada a rendir una planilla de
 contribución sobre la propiedad mueble dejare de rendir la misma en la fecha prescrita por este
 Capítulo, el CRIM preparará la planilla a base de la información que mediante investigación
 pueda obtener. Cualquier planilla así hecha y suscrita por el CRIM o cualquier funcionario o
 empleado en quien éste delegue, será correcta prima facie y suficiente para todos los efectos
 legales.
+
 (f) Obligación de pagar la contribución estimada — Todo contribuyente sujeto al pago de
 contribución sobre la propiedad mueble deberá, en la fecha dispuesta en el inciso (h) de este
 Artículo, pagar una contribución estimada para el año contributivo. El pago se realizará por
 medios electrónicos, conforme al procedimiento que establezca el CRIM.
+
 (g) Cómputo de la contribución estimada e información requerida — El cómputo de la
 contribución estimada establecida bajo el inciso (f) de este Artículo se hará utilizando un
 cálculo aproximado de la propiedad mueble tributable que pueda razonablemente estimarse
@@ -19031,8 +19102,8 @@ correspondiente al año contributivo anterior. Al momento de realizar los pagos 
 estimada, el contribuyente deberá incluir con dicho pago aquella otra información, a los fines
 de hacer cumplir las disposiciones de esta parte, que se establezca por reglamento o cualquier
 determinación de carácter público que se emita a estos efectos.
-(h) Fecha de vencimiento de los pagos de la contribución estimada.
 
+(h) Fecha de vencimiento de los pagos de la contribución estimada.
 (1) Regla general — La fecha de vencimiento del primer pago de la contribución estimada
 requerida bajo el inciso (f) de este Artículo será el decimoquinto día del mes de agosto,
 excepto lo dispuesto en la cláusula (2) de este inciso. En este caso, la contribución
@@ -19043,29 +19114,32 @@ decimoquinto día del mes de mayo. Cuando la fecha de vencimiento para realizar
 cualquiera de los cuatro (4) plazos de la contribución estimada sobre la propiedad
 mueble sea sábado, domingo o día feriado, la fecha de vencimiento será el día hábil
 inmediatamente siguiente.
-
 (2) Excepciones — Si los requisitos del inciso (f) de este Artículo son satisfechos por
 primera vez:
+
 (i) Después del último día del mes julio y antes del primer día del mes de
 noviembre, la fecha de vencimiento del primer pago será realizado en o antes
 del decimoquinto día del mes de noviembre. En este caso, la contribución
 estimada será pagada en tres (3) plazos iguales. El segundo plazo será pagado
-
 en o antes del decimoquinto día del mes de febrero y el tercer plazo será pagado
 en o antes del decimoquinto día del mes de mayo; o
+
 (ii) Después del último día del mes de octubre y antes del primer día del mes de
 febrero, la fecha de vencimiento del primer pago será en o antes del
 decimoquinto día del mes de febrero. En este caso, la contribución estimada
 será pagada en dos (2) plazos iguales. El segundo plazo será pagado en o antes
 del decimoquinto día del mes de mayo; o
+
 (iii) Después del último día del mes de enero y antes del decimoquinto día del mes
 de mayo, la fecha de vencimiento del primer y único pago será el decimoquinto
 día del mes de mayo.
+
 (3) Cambios en el cómputo de la contribución estimada — Si surge cualquier cambio en
 el cómputo de la contribución estimada, los plazos restantes, si algunos, serán
 proporcionalmente aumentados o disminuidos, según sea el caso, para reflejar el
 aumento o disminución, en la contribución estimada por razón de tal cambio en el
 estimado.
+
 (i) Omisión por corporaciones de pagar la contribución estimada — En caso de que se dejare de
 pagar un plazo de la contribución estimada dentro del término prescrito o se realizare un pago
 incompleto de un plazo de la contribución estimada, se adicionará a la contribución el diez por
@@ -19093,11 +19167,11 @@ notificación electrónica, solicitar del CRIM, por escrito, reconsideración de
 y vista administrativa sobre la misma. Si el contribuyente no solicitare reconsideración en la
 forma y dentro del término aquí dispuesto, o si habiéndola solicitado se confirmare en todo o
 en parte la deficiencia notificada, el CRIM notificará, cualquiera que sea el caso, su
+
 determinación final al contribuyente por correo certificado o a la dirección electrónica que
 consta en el expediente del contribuyente, con expresión del monto de la fianza que deberá
 prestar el contribuyente a favor, ante y sujeta a la aprobación del CRIM, si deseare recurrir
 ante el Tribunal de Primera Instancia contra dicha determinación de deficiencia. La fianza no
-
 deberá exceder del monto de la deficiencia notificada más intereses sobre la misma
 computados por el periodo de un (1) año adicional al diez por ciento (10%) anual. El CRIM
 tendrá un término de seis (6) meses para resolver y notificar su determinación final y de no
@@ -19139,6 +19213,7 @@ del término concedido por este Capítulo al contribuyente para recurrir ante el
 dicha determinación final, y si hubiere recurrido ante el Tribunal de Primera Instancia contra
 dicha determinación final, y si se hubiere recurrido ante el Tribunal de Primera Instancia, hasta
 que la sentencia del tribunal sea firme.
+
 (g) El contribuyente tendrá en cualquier momento el derecho, mediante notificación por escrito
 archivada con el CRIM, de renunciar a las restricciones sobre la tasación y cobro de la totalidad
 o de cualquier parte de la deficiencia, provista en este artículo.
@@ -19185,11 +19260,11 @@ de la misma, y que la apelación envuelve una cuestión sustancial, ordenará en
 total, según sea el caso, (1) que la apelación siga su curso bajo la fianza prestada para acudir
 al Tribunal de Primera Instancia si ésta fuere suficiente para responder de la deficiencia que en
 definitiva se determine y de sus intereses; o (2) que el contribuyente preste una nueva fianza,
+
 a satisfacción del Tribunal, en cantidad suficiente para responder de la deficiencia y de sus
 intereses por un período razonable; o (3) que el contribuyente pague parte de la deficiencia y
 la parte no pagada se afiance en cualquiera de las formas anteriormente previstas en las
 cláusulas (1) y (2).
-
 (d) Si el Tribunal de Apelaciones determinare que el contribuyente puede pagar la deficiencia, o
 parte de la misma, o que debe prestar una fianza, el contribuyente deberá proceder al pago de
 la deficiencia, o de la parte determinada, o a prestar la fianza, dentro del término de treinta (30)
@@ -19230,10 +19305,10 @@ Si el contribuyente fuere notificado que debido a un error matemático que apare
 la planilla adeudara una contribución en exceso de aquella declarada en la planilla, y que se ha
 hecho o se hará una tasación de la contribución a base de lo que debió haber sido el monto correcto
 de la contribución a no ser por el error matemático, tal notificación no será considerada, para los
+
 fines de este Capítulo como una notificación de deficiencia, y el contribuyente no tendrá derecho
 a radicar recurso ante el Tribunal de Primera Instancia contra dicha notificación, ni dicha tasación
 o el cobro estarán prohibidos por las disposiciones antes mencionadas. No obstante, el
-
 contribuyente podrá solicitar la revisión de dicho error matemático a través del proceso de revisión
 del CRIM establecido mediante reglamento.
 
@@ -19277,10 +19352,10 @@ comparecer ante el Tribunal de Primera Instancia de Puerto Rico en solicitud de 
 tribunal ordene el cumplimiento de tal citación o requerimiento. El Tribunal de Primera
 Instancia de Puerto Rico tendrá jurisdicción exclusiva para dictar órdenes exigiendo el
 cumplimiento de cualquier citación o requerimiento expedido por el CRIM o sus agentes de
+
 acuerdo con la Ley y para exigir la presentación de cualquier evidencia, documental o de otra
 índole que el CRIM o sus agentes hayan requerido previamente. El incumplimiento de tales
 órdenes será constitutivo de desacato al Tribunal.
-
 (b) Ninguna persona natural o jurídica podrá negarse a cumplir una citación o requerimiento del
 CRIM o sus agentes, o una orden judicial expedida de acuerdo con las disposiciones de este
 Código, alegando que el testimonio o la evidencia requerida habría de incriminarle o dar lugar
@@ -19289,7 +19364,6 @@ penalidad con motivo de o por ninguna transacción, asunto o hecho acerca de los
 obligue a declarar o producir evidencia después de haber reclamado su privilegio de no
 incriminarse a sí mismo, salvo que quien así declare no estará exento de procesamiento y
 castigo por perjurio cometido al prestar tal declaración.
-
 (c) Tendrá competencia en los procedimientos dispuestos por este Artículo la sala del Tribunal de
 Primera Instancia de Puerto Rico en cuya demarcación territorial residiere la persona citada o
 requerida.
@@ -19322,6 +19396,7 @@ ser elaborada o ensamblada o en alguna otra forma trabajada, si se demuestra que
 enviada, una vez elaborada o ensamblada o en alguna otra forma trabajada, fuera de Puerto Rico.
 El Centro de Recaudación de Ingresos Municipales queda autorizado para devolver de
 conformidad con las leyes en vigor sobre la materia, pero sin discreción, las contribuciones
+
 cobradas sobre la mercancía a que este Artículo se refiere, tan pronto se le demuestre que la misma
 ha sido enviada fuera de Puerto Rico, según lo que anteriormente se dispone.
 
@@ -19365,11 +19440,11 @@ municipio en que estuvieren situados los referidos bancos, en la forma que se di
 adelante y los bienes muebles consistentes en aparatos telefónicos, equipo telefónico especial,
 herramientas e instrumentos, equipo de reparación de automóviles, y cualesquiera otros bienes
 muebles que, aunque están localizados en Puerto Rico, no se puede identificar el municipio donde
+
 están localizados, y que sean propiedad de una persona que opere o provea cualquier servicio de
 telecomunicación en Puerto Rico, serán tasados con cargo a sus dueños y el valor de tasación será
 distribuido entre los municipios de acuerdo a la forma que se dispone más adelante. Dicha regla
 de distribución no será aplicable a los bienes muebles que sean propiedad de una persona que opere
-
 o provea solamente servicios telefónicos de larga distancia intraestatal e interestatal en Puerto
 Rico.
 
@@ -19414,11 +19489,11 @@ municipios.
 
 La valoración al primero (1°) de enero de los aparatos telefónicos, las herramientas e
 instrumentos, el equipo de reparación de automóviles y cualesquiera otros bienes muebles
+
 relacionados con el servicio de telecomunicación personal de radiolocalizadores o bípers que,
 aunque estén localizados en Puerto Rico, no se pueda identificar el municipio donde están
 localizadas, y que sean propiedad de una persona que opere o provea cualquier servicio de
 telecomunicación personal de radiolocalizadores o bípers en Puerto Rico, se distribuirán entre los
-
 municipios en la misma proporción que, a dicha fecha, (a) la suma del número de frecuencias de
 telecomunicación personal de radiolocalizadores o bípers que dicha persona tiene instaladas en
 cada municipio guarda a, (b) la suma del número de frecuencias de telecomunicación personal de
@@ -19459,11 +19534,11 @@ la tasación de la propiedad de instituciones, corporaciones y compañías, inco
 a las leyes de Puerto Rico. A los fines de determinar el valor real y efectivo, a la razón del capital
 de tales corporaciones, solo se tendrá en cuenta y valorizará aquella parte del capital que tengan
 ellas empleada en la transacción de negocios en Puerto Rico; pero la cantidad de dicho capital no
+
 será, en ningún caso, menor que el valor de la propiedad inmueble y mueble ubicada en Puerto
 Rico perteneciente a tal corporación o compañía, incluyendo en la propiedad mueble todas las
 franquicias o concesiones otorgadas a dicha corporación o compañía con arreglo a las leyes de
 Puerto Rico. Todas las obligaciones impuestas a las instituciones, corporaciones o compañías,
-
 incorporadas con arreglo a las leyes de Puerto Rico, o señaladas a sus oficiales, respecto a llenar y
 devolver planillas, bajo declaración jurada o en otra forma, deberán igualmente comprender a las
 corporaciones, que no hayan sido incorporadas en Puerto Rico, y a sus oficiales.
@@ -19507,10 +19582,10 @@ Capítulo ha de ser comprometido por la demora o hallare que el contribuyente in
 sus propiedades fuera de la jurisdicción de Puerto Rico, u ocultar sus propiedades en Puerto
 Rico, o realizar cualquier acto tendiente a perjudicar o anular total o parcialmente el cobro de
 las contribuciones correspondientes a cualquier año, procederá a tasar inmediatamente las
+
 contribuciones o deficiencias y a notificar y requerir el cobro de las mismas, junto con todos
 los intereses, penalidades, cantidades adicionales y adiciones a la contribución provistos por
 este Código, no obstante a lo dispuesto en este Capítulo.
-
 (b) Fianza para suspender el cobro — Cuando una contribución o deficiencia fuere tasada de
 acuerdo con el inciso (a) de este Artículo, el contribuyente podrá, dentro de los diez (10) días
 después de la notificación y requerimiento del CRIM, para el pago de la misma, obtener la
@@ -19524,13 +19599,11 @@ sobre la deficiencia si el contribuyente no recurriere contra dicha determinaci�
 Tribunal de Primera Instancia, o, si habiendo recurrido, dicho Tribunal dictare sentencia
 declarándose sin facultad para conocer del asunto, una vez que la sentencia sea firme, o (ii) por
 sentencia firme del Tribunal de Primera Instancia en los méritos.
-
 (c) Fianza para litigar una deficiencia regular — Cuando se recurra al Tribunal de Primera
 Instancia contra la determinación final del CRIM sobre una deficiencia tasada de acuerdo al
 inciso (a) de este Artículo, el contribuyente no tendrá que prestar otra fianza adicional, si la
 fianza prestada bajo el inciso (b) de este Artículo garantiza a juicio del CRIM o a juicio del
 Tribunal, hasta su completo pago la contribución que se litigue.
-
 (d) Deficiencia determinada por el Tribunal de Primera Instancia — Si se hubiere recurrido ante
 el Tribunal de Primera Instancia contra la determinación final del CRIM, sobre una deficiencia
 tasada bajo el inciso (a) de este Artículo, entonces, tan pronto el monto que debió tasarse sea
@@ -19540,12 +19613,10 @@ del CRIM, y cualquier remanente de la tasación será cancelado. Si el monto ya 
 excediere la cantidad determinada como la que debió tasarse, tal exceso será acreditado o
 reintegrado al contribuyente, según se provee en este Código, sin que se tenga que radicar
 reclamación por dicho exceso.
-
 (e) En caso de apelación — Las disposiciones aplicables a la apelación luego de la decisión del
 Tribunal de Primera Instancia sobre una deficiencia regular, regirán en caso de apelación por
 el contribuyente de la sentencia del Tribunal de Primera Instancia sobre los méritos de una
 deficiencia que hubiere sido tasada en peligro bajo el inciso (a) de este Artículo.
-
 (f) En ausencia de recurso — Si el contribuyente no presentare demanda ante el Tribunal de
 Primera Instancia contra la determinación final del CRIM sobre una deficiencia tasada bajo el
 inciso (a) de este Artículo, cualquier monto no pagado cuyo cobro hubiera quedado suspendido
@@ -19553,7 +19624,6 @@ por la fianza deberá pagarse mediante notificación y requerimiento del CRIM ju
 intereses al diez por ciento (10%) anual computados desde la fecha de la tasación hecha bajo
 el inciso (a) de este artículo hasta la fecha de la notificación y requerimiento que se haga bajo
 este inciso.
-
 (g) Reclamación de reducción — no se presentará reclamación de reducción con respecto a
 tasación alguna relacionada con las contribuciones impuestas por ley.
 
@@ -21009,7 +21079,7 @@ y el uso detallado de los fondos consignados en este apartado dentro de los trei
 días luego de finalizado el Año Fiscal. El informe deberá ser remitido a la Oficina del
 
 Gobernador, a la Secretaría del Senado de Puerto Rico y a la Secretaría de la Cámara
-de Representantes de Puerto Rico. [Nota: Véase copias del Informe:2020; 2021; 2022; 2023 y 2024]
+de Representantes de Puerto Rico. [Nota: Véase Informes 2020; 2021; 2022; 2023; 2024; y 2025]
 (j) El negocio que interese realizar ventas ocasionales, deberá adquirir una patente provisional en
 el municipio que se trate. Dentro de las veinticuatro (24) horas de finalizada la actividad
 comercial, se informará al municipio sobre el volumen de negocios, a los fines de computar el
@@ -21019,7 +21089,7 @@ que será evidencia para la deducción a la que se refiere el inciso (h). Todo n
 volumen de ventas ocasionales sea menor de siete mil (7,000) dólares, habrá cumplido su
 obligación con el pago de la patente provisional.
 
-[Enmiendas:Ley 90-2025]
+[Enmiendas: Ley 90-2025]
 
 Artículo 7.201— Industrias y Negocios Sujetos a Patentes (21 L.P.R.A. § 8163)
 
