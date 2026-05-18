@@ -31,7 +31,8 @@ Ley Núm. 77 de 10 de Mayo de 2024
 Ley Núm. 86 de 28 de Mayo de 2024
 Ley Núm. 101 de 15 de Julio de 2024
 Ley Núm. 109 de 23 de Julio de 2024
-Ley Núm. 21 de 2 de Junio de 2025)
+Ley Núm. 21 de 2 de Junio de 2025
+Ley Núm. 87 de 18 de Mayo de 2026)
 
 Para establecer la “Ley de la Judicatura del Estado Libre Asociado de Puerto Rico de 2003”;
 derogar el Plan de Reorganización de la Rama Judicial Núm. 1 de 28 de julio de 1994,
@@ -200,7 +201,7 @@ de Administración estarán sujetas a las leyes relativas a suministros, persona
 asignación de fondos y a otras leyes aplicables en general al gobierno del Estado Libre Asociado
 de Puerto Rico, todo ello enmarcado en el principio de la autonomía judicial.
 
-Artículo 2.003. — Cánones de Etica Judicial (4 L.P.R.A. § 24d)
+Artículo 2.003. — Cánones de Ética Judicial (4 L.P.R.A. § 24d)
 
 El Tribunal Supremo adoptará e implantará cánones de ética judicial que regirán la
 conducta de los miembros de la Judicatura de Puerto Rico, los que deberán reflejar las expectativas
@@ -773,6 +774,12 @@ mobiliaria o de cualquier otro gravamen sobre propiedad mueble cuya cuantía no
 exceda de cinco mil (5,000) dólares, y reclamaciones bajo la Regla 60 de
 Procedimiento Civil, según enmendada.
 
+(9) En toda petición de orden de protección presentada conforme a la Ley Núm. 121-
+2019, según enmendada, conocida como “Carta de Derechos y la Política Pública
+del Gobierno a favor de los Adultos Mayores”. Esto incluye la tutela temporal
+emitida conforme a la Ley Núm. 55-2020, según enmendada, conocida como
+“Código Civil de Puerto Rico de 2020”.
+
 (b) En lo criminal:
 (1) En la determinación de causa probable y expedición de órdenes para el arresto o
 citación y registro y allanamiento.
@@ -793,7 +800,7 @@ a procedimientos ante el magistrado.
 (7) En los procedimientos para recibir alegaciones de culpabilidad e imponer sentencia
 en infracciones a ordenanzas municipales.
 
-(c) Arbitros o mediadores:
+(c) Árbitros o mediadores:
 Los Jueces Municipales podrán participar como árbitros o mediadores en la solución de
 conflictos, cuando sean así certificados de conformidad con la reglamentación aprobada
 por el Tribunal Supremo.
@@ -803,7 +810,6 @@ Artículo 5.005. — Sedes y Salas; Sesiones; Jurados. (4 L.P.R.A. § 25e)
 El Tribunal de Primera Instancia tendrá sedes y salas y celebrará sesiones en las siguientes
 Regionales Judiciales: San Juan, Bayamón, Arecibo, Aguadilla, Mayagüez, Ponce, Guayama,
 Humacao, Caguas, Aibonito, Utuado, Carolina y Fajardo. A solicitud del Tribunal Supremo,
-
 fundamentada en los propósitos de proveer mayor acceso a la ciudadanía y contar con un sistema
 judicial efectivo y rápido, la Asamblea Legislativa podrá variar el establecimiento de estas sedes.
 
@@ -851,12 +857,12 @@ con adiestramiento especializado en el área criminal.
 
 El Tribunal Supremo, de conformidad con las reglas de administración que adopte a esos fines,
 designará una (1) Sala Especializada en Asuntos Contributivos y Delitos Económicos en el
+
 Tribunal Superior de San Juan. Esta Sala atenderá las controversias contributivas en casos civiles
 que surjan de cualquier ley que imponga cualquier tipo de contribución o tributo a favor del
 Gobierno de Puerto Rico, cualquiera de sus instrumentalidades o subdivisiones; cualquier ley
 especial que conceda créditos contributivos, así como cualquier ley especial que conceda exención
 contributiva cobijadas por algún decreto, resolución o concesión de exención contributiva. Además
-
 atenderá los casos de delitos económicos que surjan de: (i) violaciones al “Código de Rentas
 Internas de Puerto Rico de 2011,” según enmendado, así como a otras leyes especiales en asuntos
 de materia compleja tales como, pero sin limitarse a, la Ley Núm. 55 de 12 de mayo de 1933,
@@ -907,7 +913,6 @@ transcripción (4 L.P.R.A. § 25f)
 
 Se autoriza el uso de grabadoras electrónicas en todo procedimiento de la competencia del
 Tribunal de Primera Instancia de Puerto Rico. Asimismo se autoriza la transcripción de dichas
-
 grabaciones mediante el uso de funcionarios del propio tribunal a los fines de revisar
 procedimientos de ese tribunal para cualquier recurso ante el Tribunal Supremo o el Tribunal de
 Apelaciones de Puerto Rico y para cualquier otro uso de conformidad con la ley.
@@ -1029,17 +1034,17 @@ Los jueces y las juezas devengarán:
 (1) El sueldo anual del Juez Presidente o Jueza Presidente del Tribunal Supremo será de ciento
 
 sesenta y cuatro mil doscientos setenta y cinco dólares ($164,265) [Sic].
+
 (2) El sueldo anual de los Jueces Asociados o Juezas Asociadas será de ciento cincuenta y tres
-
 mil quinientos diecinueve dólares ($153,519).
+
 (3) El sueldo anual de los Jueces y Juezas del Tribunal de Apelaciones será de ciento treinta y
-
 nueve mil quinientos sesenta y tres dólares ($139,563).
+
 (4) El sueldo anual de los Jueces y las Juezas Superiores del Tribunal de Primera Instancia
-
 ciento veinte y seis mil ochocientos setenta y cinco dólares ($126,875).
-(5) El sueldo anual de los Jueces y las Juezas Municipales del Tribunal de Primera Instancia
 
+(5) El sueldo anual de los Jueces y las Juezas Municipales del Tribunal de Primera Instancia
 será de ciento siete mil ochocientos cuarenta y cuatro dólares ($107,844).
 
 Artículo 7.002. — Monto de las Compensaciones Adicionales (4 L.P.R.A. § 25q)
