@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 102 de 3 de junio de 2026
+
+Para establecer la “Ley para Controlar la Amenaza Porcina a Nuestros Agricultores”, con el objetivo de ordenarle al Secretario del Departamento de Recursos Naturales y Ambientales que de manera excepcional autorice la caza de cerdos salvajes a todo agricultor que así se vea afectado por la presencia de éstos en sus fincas, mediante la otorgación de un permiso especial de caza no deportiva para control poblacional, según dispone el Artículo 16 (a) de la Ley Núm. 241-1999, según enmendada, mejor conocida como la “Nueva Ley de Vida Silvestre de Puerto Rico”; enmendar el Reglamento número 6765, Para Regir la Conservación y el Manejo de la Vida Silvestre, las Especies Exóticas y la Caza en el Estado Libre Asociado de Puerto Rico con el fin de añadir al cerdo salvaje en el Apéndice número 2: Animales y Plantas Invasoras (Dañinos), en aras de proteger y salvaguardar la sostenibilidad alimentaria de nuestra Isla; facultar también al Secretario consultar y recibir el apoyo del Departamento de Agricultura y/o cualquiera otra entidad gubernamental, tanto a nivel federal como estatal; coordinar con el Departamento de Agricultura todo lo referente al manejo y disposición de los cerdos una vez cazados y para otros fines.
+
+EXPOSICIÓN DE MOTIVOS
+
+Tras la devastación causada por el paso del Huracán María en el 2017, se ha ido proliferando una población de cerdos salvajes por grandes extensiones del centro de Puerto Rico. Con el pasar de los años, estos cerdos salvajes se han ido multiplicando en número y, dada su naturaleza y conducta, pasan de finca en finca en búsqueda de fuentes de alimento. Lamentablemente, esto ha ido provocando una crisis muy preocupante para múltiples agricultores que, en ocasiones, de la noche a la mañana, se enfrentan a como una manada de estos cerdos han destruido cosechas enteras. Sin lugar a duda la magnitud de esta crisis es tal, que se comienza a poner en riesgo la frágil sostenibilidad alimentaria de nuestra Isla.
+
+Por tal razón, se entiende pertinente ordenarle al Secretario del Departamento de Recursos Naturales y Ambientales que de manera excepcional autorice la caza de cerdos salvajes a todo agricultor que se vea afectado por la presencia de éstos en sus fincas, mediante la otorgación de un permiso especial según dispone el Artículo 16 (a) de la Ley Núm. 241-1999, según enmendada, mejor conocida como la “Nueva Ley de Vida Silvestre de Puerto Rico”. Para ello, el Secretario del Departamento de Recursos Naturales y Ambientales podrá consultar y recibir el apoyo del Departamento de Agricultura y a cualquiera otra entidad gubernamental, tanto a nivel federal como estatal, según resulte necesario.
+
+Ante la gravedad de este asunto, esta Asamblea Legislativa determinó actuar de manera excepcional para atajar esta crisis que podría afectar la seguridad alimentaria de nuestra ciudadanía, como también la viabilidad económica de nuestros agricultores que se enfrentan a pérdidas millonarias con la destrucción de sus cultivos.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
