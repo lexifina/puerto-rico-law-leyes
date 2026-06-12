@@ -19,8 +19,9 @@ Ley Núm. 15 de 9 de enero de 1999
 
 Ley Núm. 275 de 12 de septiembre de 2003
 Ley Núm. 48 de 1 de mayo de 2010
+Ley Núm. 198 de 5 de agosto de 2018
 
-Ley Núm. 198 de 5 de agosto de 2018)
+Ley Núm. 110 de 12 de junio de 2026)
 
 Para reglamentar el negocio de préstamos personales pequeños.
 
