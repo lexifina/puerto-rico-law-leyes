@@ -21,7 +21,8 @@ Ley Núm. 48 de 19 de febrero de 2024
 Ley Núm. 153 de 12 de agosto de 2024
 Ley Núm. 203 de 9 de septiembre de 2024
 
-Ley Núm. 59 de 15 de julio de 2025)
+Ley Núm. 59 de 15 de julio de 2025
+Ley Núm. 118 de 22 de junio de 2026)
 
 Para crear la “Ley de la Administración de Servicios Generales para la Centralización de las
 Compras del Gobierno de Puerto Rico de 2019”; para derogar el Plan de Reorganización Núm.
@@ -46,8 +47,8 @@ Encaminar a Puerto Rico hacia la ruta correcta requiere un cambio de paradigma, 
 propone esta administración a través del Plan Gerencial Anticorrupción, expuesto en el Plan para
 Puerto Rico. El Plan para Puerto Rico propone reestructurar estructuras obsoletas e ineficientes
 para lograr transparencia y eficiencia en la gestión gubernamental lo que permitirá, además,
-simplificar la estructura gubernamental y organizacional para prevenir, atacar y corregir las
 
+simplificar la estructura gubernamental y organizacional para prevenir, atacar y corregir las
 diferentes clases de corrupción, con el propósito primordial de erradicarla y en consecuencia,
 devolverle la confianza al pueblo de Puerto Rico. Para lograr esto, se requiere la evaluación
 concienzuda de los servicios que provee el Gobierno, a fin de reestructurar estructuras ineficientes
