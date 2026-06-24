@@ -14,16 +14,17 @@ Ley Núm. 16 de 10 de enero de 2024
 Ley Núm. 52 de 18 de marzo de 2024
 Ley Núm. 75 de 10 de mayo de 2024
 Ley Núm. 159 de 13 de agosto de 2024
-Ley Núm. 24 de 2 de junio de 2025)
+Ley Núm. 24 de 2 de junio de 2025
+Ley Núm. 123 de 24 de junio de 2026)
 
 Para establecer la “Ley de Armas de Puerto Rico de 2020”, a los fines de crear una nueva ley
 que se atempere a la realidad actual buscando un balance entre el derecho constitucional
 de una persona a poseer y portar armas y el derecho del estado a regularlo; reducir los
 costos asociados a poseer y portar un arma; establecer una amnistía para el recogido de
-armas ilegales; añadir delitos adicionales por el uso indebido de armas de fuego; derogar
-la Ley 404-2000, según enmendada, conocida como “Ley de Armas de Puerto Rico”;
-enmendar la Ley 241-1999, según enmendada, conocida como “Nueva Ley de Vida
-Silvestre”; y para otros fines relacionados.
+armas ilegales; añadir delitos adicionales por el uso indebido de armas de fuego;
+derogar la Ley 404-2000, según enmendada, conocida como “Ley de Armas de Puerto
+Rico”; enmendar la Ley 241-1999, según enmendada, conocida como “Nueva Ley de
+Vida Silvestre”; y para otros fines relacionados.
 
 EXPOSICIÓN DE MOTIVOS
 
@@ -42,8 +43,8 @@ como “Ley de Tiro al Blanco”, la cual regulaba la práctica del tiro al blan
 regulaban la tenencia y el uso de armas de fuego en Puerto Rico como un privilegio. Dicha
 “doctrina del privilegio”, logró mayor arraigo luego del caso de Pueblo v. Del Río, 113 D.P.R. 684
 (1982), convirtiéndose Puerto Rico en el bastión nacional, tratándose de leyes restrictivas que
-regulasen la tenencia y uso de armas de fuego. Posteriormente dichas leyes fueron derogadas y
 
+regulasen la tenencia y uso de armas de fuego. Posteriormente dichas leyes fueron derogadas y
 sustituidas por la Ley 404-2000, según enmendada, conocida como “Ley de Armas”, la cual
 representó una leve mejoría, pero, aun así, una Ley fundamentada en la “doctrina del privilegio”.
 Esto, basado en la hipótesis de que las armas legales, en manos de los ciudadanos que se han
@@ -92,13 +93,13 @@ salvaguardar y proteger los derechos de los ciudadanos americanos residentes en 
 mediante una nueva Ley de Armas que sea consistente con la Segunda Enmienda de la
 Constitución de Estados Unidos, con las decisiones del Tribunal Supremo federal, y dejar claro
 que, en Puerto Rico el portar y poseer armas de fuego es un derecho fundamental, e individual, al
+
 igual que en el resto de la Nación. Esta Ley se crea de conformidad con las leyes federales
 aplicables a este asunto.
 
 Decrétase por la Asamblea Legislativa de Puerto Rico:
 
 CAPÍTULO I
-
 DISPOSICIONES PRELIMINARES
 
 Artículo 1.01. — Título de la Ley. (25 L.P.R.A. § 461)
@@ -110,49 +111,52 @@ Artículo 1.02. — Definiciones. (25 L.P.R.A. § 461a)
 Para efectos de esta Ley, los siguientes términos tendrán el significado que a continuación se
 expresa:
 
-(a) “Agente del Orden Público” — significa aquel integrante u oficial del Gobierno de Puerto
-Rico o de Estados Unidos de América, así como cualquier subdivisión política de Puerto
-Rico o de Estados Unidos, entre cuyos deberes se encuentra el proteger a las personas y la
-propiedad, mantener el orden y la seguridad pública; y efectuar arrestos. Esto incluye, pero
-sin limitarse, a todo integrante del Negociado de la Policía de Puerto Rico, de la Policía
-Municipal, del Negociado de Investigaciones Especiales, Cuerpo de Vigilantes del
-Departamento de Recursos Naturales y Ambientales, Oficiales de Custodia y Oficiales de
-Servicios Juveniles del Departamento de Corrección y Rehabilitación, del Programa de
-Servicios con Antelación al Juicio, de la Guardia Nacional, Agente de Seguridad de la
-Autoridad de Puertos, mientras se encuentren en funciones o ejercicios oficiales, los
-Inspectores del Negociado de Transporte y Otros Servicios Públicos, los Agentes de Juegos
-de la Comisión de Juegos del Gobierno de Puerto Rico, los Agentes Especiales Fiscales y
-los Agentes e Inspectores de Rentas Internas del Departamento de Hacienda, los
-Inspectores de Salud adscritos a la División de Sustancias Controladas del Departamento
-de Salud y los Alguaciles de la Rama Judicial de Puerto Rico y de los del tribunal federal
-con jurisdicción en todo Puerto Rico.
+(a) “Agente del Orden Público” — significa aquel integrante u oficial del Gobierno de
+Puerto Rico o de Estados Unidos de América, así como cualquier subdivisión política
+de Puerto Rico o de Estados Unidos, entre cuyos deberes se encuentra el proteger a las
+personas y la propiedad, mantener el orden y la seguridad pública; y efectuar arrestos.
+Esto incluye, pero sin limitarse, a todo integrante del Negociado de la Policía de Puerto
+Rico, de la Policía Municipal, del Negociado de Investigaciones Especiales, Cuerpo de
+Vigilantes del Departamento de Recursos Naturales y Ambientales, Oficiales de
+Custodia y Oficiales de Servicios Juveniles del Departamento de Corrección y
+Rehabilitación, del Programa de Servicios con Antelación al Juicio, de la Guardia
+Nacional, Agente de Seguridad de la Autoridad de Puertos, mientras se encuentren en
+funciones o ejercicios oficiales, los Inspectores del Negociado de Transporte y Otros
+Servicios Públicos, los Agentes de Juegos de la Comisión de Juegos del Gobierno de
+Puerto Rico, los Agentes Especiales Fiscales y los Agentes e Inspectores de Rentas
+Internas del Departamento de Hacienda, los Inspectores de Salud adscritos a la División
+de Sustancias Controladas del Departamento de Salud y los Alguaciles de la Rama
+Judicial de Puerto Rico y de los del tribunal federal con jurisdicción en todo Puerto
+Rico.
 
 (b) “Ametralladora o Arma Automática” — significa aquella arma de fuego, que, sin
-importar su descripción, tamaño, o nombre por el que se conozca, cargada o descargada,
-pueda disparar repetida o automáticamente más de una bala o de forma continua un número
-de balas contenidas en un abastecedor, cinta o cualquier otro receptáculo, mediante una
-sola presión del gatillo. El término “ametralladora” incluye también el de subametralladora,
-así como cualquier otra arma de fuego provista de un dispositivo para disparar
-automáticamente la totalidad o parte de las balas o municiones contenidas en el
-abastecedor, cinta u otro receptáculo mediante una sola presión del gatillo o cualquier
-pieza, artefacto individual o combinación de las partes de un arma de fuego, destinada y
-con la intención de convertir, modificar o alterar dicha arma en una ametralladora.
+importar su descripción, tamaño, o nombre por el que se conozca, cargada o
+descargada, pueda disparar repetida o automáticamente más de una bala o de forma
+continua un número de balas contenidas en un abastecedor, cinta o cualquier otro
+receptáculo, mediante una sola presión del gatillo. El término “ametralladora” incluye
+
+también el de subametralladora, así como cualquier otra arma de fuego provista de un
+dispositivo para disparar automáticamente la totalidad o parte de las balas o municiones
+contenidas en el abastecedor, cinta u otro receptáculo mediante una sola presión del
+gatillo o cualquier pieza, artefacto individual o combinación de las partes de un arma
+de fuego, destinada y con la intención de convertir, modificar o alterar dicha arma en
+una ametralladora.
 
 (c) “Arma” — significa toda arma de fuego, arma blanca o cualquier otro tipo de arma,
 independientemente de su denominación.
 
 (d) “Arma Blanca” — significa un objeto punzante, cortante o contundente que pueda ser
-utilizado como un instrumento de agresión, capaz de infligir grave daño corporal, incluso
-la muerte. Esta definición no incluye estos tipos de artefactos, mientras sean utilizados con
-fines de trabajo, arte, oficio o deporte.
+utilizado como un instrumento de agresión, capaz de infligir grave daño corporal,
+incluso la muerte. Esta definición no incluye estos tipos de artefactos, mientras sean
+utilizados con fines de trabajo, arte, oficio o deporte.
 
-(e) “Arma de Fuego” — es cualquier arma que, sin importar el nombre, sea capaz de lanzar
-un proyectil o proyectiles por acción de una explosión. El termino arma de fuego incluye,
-pero no se limita a, pistola, revolver, escopeta, rifle, carabina, incluyendo el marco,
-armazón o el receptor donde el manufacturero coloca el número de serie de tales armas.
-Esta definición no incluye aquellos artefactos tales como, pero sin limitarse a, las pistolas
-de clavos utilizadas en la construcción, artefactos para lanzar señales de pirotecnia o líneas,
-mientras se utilicen con fines de trabajo, arte, oficio o deporte.
+(e) “Arma de Fuego” — es cualquier arma que, sin importar el nombre, sea capaz de
+lanzar un proyectil o proyectiles por acción de una explosión. El termino arma de fuego
+incluye, pero no se limita a, pistola, revolver, escopeta, rifle, carabina, incluyendo el
+marco, armazón o el receptor donde el manufacturero coloca el número de serie de tales
+armas. Esta definición no incluye aquellos artefactos tales como, pero sin limitarse a,
+las pistolas de clavos utilizadas en la construcción, artefactos para lanzar señales de
+pirotecnia o líneas, mientras se utilicen con fines de trabajo, arte, oficio o deporte.
 
 (f) “Arma Larga” — significa cualquier escopeta, rifle o arma de fuego diseñada para ser
 disparada desde el hombro.
@@ -161,175 +165,206 @@ disparada desde el hombro.
 conozca, mediante la liberación de gas o mezcla de gases comprimidos sea capaz de
 impulsar uno (1) o más proyectiles.
 
-(h)“Arma de Fuego Antigua” se define como:
-(1) cualquier arma de fuego, pistola, escopeta o fusil de mecha (“matchlock”) o de chispa
-(“flintlock”), vaina de percusión (“percussion cap”) manufacturado en o antes de
-1898; o
-(2) cualquier réplica de un arma de fuego descrita en el subinciso anterior, si dicha réplica:
-(i) no está diseñada, rediseñada o de cualquier forma modificada, para utilizar
-munición de fuego anular (“rimfire”) o munición de tipo convencional de fuego
-central (“centerfire”);
-(ii) utiliza munición de fuego anular (“rimfire”) o munición de tipo convencional
-de fuego central (“centerfire”) que ya no es manufacturada en Estados Unidos
-y que no es disponible por los canales normales y ordinarios de comercio; o
-(iii) cualquier rifle de carga por el cañón (“muzzle loading rifle”), escopeta de carga
-por el cañón (“muzzle loading shotgun”) o pistola de carga por el cañón
-(“muzzle loading pistol”) que esté diseñada para utilizarse con pólvora negra o
-un substituto de pólvora negra, y que no pueda utilizar munición de tipo fijo.
-Para los propósitos de este subinciso, el término “Arma de Fuego Antigua” no
-incluirá cualquier arma que incorpore un armazón (“frame”) o recibidor
-(“receiver”), cualquier arma que sea capaz de ser convertida en un arma de
-carga por el cañón (“muzzle loading weapon”), cualquier arma de carga por el
-cañón (“muzzle loading weapon”), o que pueda ser convertida para ser capaz
-de disparar munición de tipo fijo mediante el reemplazo del cañón (“barrel”),
-cerrojo (“bolt”), ánima (“breech lock”), o cualesquiera combinación de estas.
+(h) “Arma de Fuego Antigua” se define como:
+(1) cualquier arma de fuego, pistola, escopeta o fusil de mecha (“matchlock”) o de
+chispa (“flintlock”), vaina de percusión (“percussion cap”) manufacturado en
+o antes de 1898; o
+(2) cualquier réplica de un arma de fuego descrita en el subinciso anterior, si dicha
+réplica:
+(i) no está diseñada, rediseñada o de cualquier forma modificada, para
+utilizar munición de fuego anular (“rimfire”) o munición de tipo
+convencional de fuego central (“centerfire”);
+(ii) utiliza munición de fuego anular (“rimfire”) o munición de tipo
+convencional de fuego central (“centerfire”) que ya no es
+manufacturada en Estados Unidos y que no es disponible por los canales
+normales y ordinarios de comercio; o
+
+(iii) cualquier rifle de carga por el cañón (“muzzle loading rifle”), escopeta
+de carga por el cañón (“muzzle loading shotgun”) o pistola de carga por
+el cañón (“muzzle loading pistol”) que esté diseñada para utilizarse con
+pólvora negra o un substituto de pólvora negra, y que no pueda utilizar
+munición de tipo fijo. Para los propósitos de este subinciso, el término
+“Arma de Fuego Antigua” no incluirá cualquier arma que incorpore un
+armazón (“frame”) o recibidor (“receiver”), cualquier arma que sea
+capaz de ser convertida en un arma de carga por el cañón (“muzzle
+loading weapon”), cualquier arma de carga por el cañón (“muzzle
+loading weapon”), o que pueda ser convertida para ser capaz de disparar
+munición de tipo fijo mediante el reemplazo del cañón (“barrel”),
+cerrojo (“bolt”), ánima (“breech lock”), o cualesquiera combinación de
+estas.
 
 (i) “Armero” — Significa cualquier persona natural o jurídica que posee una licencia de
-armero por sí o por medio de sus agentes o empleados, compre o introduzca para la venta,
-cambie, permute, ofrezca en venta o exponga a la venta, o tenga a la venta en su
+armero por sí o por medio de sus agentes o empleados, compre o introduzca para la
+venta, cambie, permute, ofrezca en venta o exponga a la venta, o tenga a la venta en su
+establecimiento comercial cualquier arma de fuego o municiones, o que realice
+cualquier trabajo mecánico o cosmético para un tercero en cualquier arma de fuego o
+municiones.
 
-establecimiento comercial cualquier arma de fuego o municiones, o que realice cualquier
-trabajo mecánico o cosmético para un tercero en cualquier arma de fuego o municiones.
-(j) “Armor Piercing” — significa aquel proyectil que pueda ser usado en armas de fuego, que
-esté construido enteramente (excluyendo la presencia o trazas de otras sustancias) o de una
-combinación de aleación de tungsteno, acero, hierro, latón, bronce, berilio cúprico o uranio
-degradado; o un proyectil de cubierta completa mayor de calibre punto veintidós (.22),
-diseñado e intencionado para usarse en armas de fuego y cuya cubierta tenga un peso de
-más de veinticinco (25) por ciento de su peso total. Excluye toda munición designada no
-tóxica, requerida por legislación ambiental federal o estatal o reglamentación de caza para
-esos propósitos, proyectiles desintegrables diseñados para tiro al blanco, o cualquier
-proyectil que se determine por el Secretario del Tesoro de Estados Unidos que su uso
-primario es para propósito deportivo, o cualquier otro proyectil o núcleo de proyectil en
-cual dicho Secretario encuentre que su uso primordial es para fines industriales, incluyendo
-cargas usadas en equipos de perforación de pozos de petróleo o de gas.
+(j) “Armor Piercing” — significa aquel proyectil que pueda ser usado en armas de fuego,
+que esté construido enteramente (excluyendo la presencia o trazas de otras sustancias)
+o de una combinación de aleación de tungsteno, acero, hierro, latón, bronce, berilio
+cúprico o uranio degradado; o un proyectil de cubierta completa mayor de calibre punto
+veintidós (.22), diseñado e intencionado para usarse en armas de fuego y cuya cubierta
+tenga un peso de más de veinticinco (25) por ciento de su peso total. Excluye toda
+munición designada no tóxica, requerida por legislación ambiental federal o estatal o
+reglamentación de caza para esos propósitos, proyectiles desintegrables diseñados para
+tiro al blanco, o cualquier proyectil que se determine por el Secretario del Tesoro de
+Estados Unidos que su uso primario es para propósito deportivo, o cualquier otro
+proyectil o núcleo de proyectil en cual dicho Secretario encuentre que su uso primordial
+es para fines industriales, incluyendo cargas usadas en equipos de perforación de pozos
+de petróleo o de gas.
+
 (k) “Asociación de Tiro” — significa cualquier asociación bona fide de deportistas o
 practicantes de tiro, debidamente instituida y reconocida nacionalmente o
-internacionalmente, que posea un reglamento que regule una disciplina particular de tiro,
-y la cual celebre o participe de competencias a nivel nacional y/o internacional, en forma
-ordenada, bajo la supervisión de árbitros o jueces, y sistemas de clases basados en
-puntuación con propósito de elegir un ganador o ganadores.
+internacionalmente, que posea un reglamento que regule una disciplina particular de
+tiro, y la cual celebre o participe de competencias a nivel nacional y/o internacional, en
+forma ordenada, bajo la supervisión de árbitros o jueces, y sistemas de clases basados
+en puntuación con propósito de elegir un ganador o ganadores.
+
 (l) “Certificado de Uso y Manejo” — significa aquel documento que acredita la
 participación y cumplimiento en el Curso de Uso y Manejo de Armas de Fuego.
-(m)“Comisionado” — significa el Comisionado del Negociado de la Policía de Puerto Rico.
-(n) “Comité” — significa el Comité Interagencial para Combatir el Tráfico Ilegal de Armas,
-establecido en esta Ley.
-(o) “Escopeta” — significa un arma de fuego de cañón largo con uno (1) o más cañones con
-interiores lisos, diseñada para ser disparada desde el hombro, la cual puede disparar
+
+(m) “Comisionado” — significa el Comisionado del Negociado de la Policía de Puerto
+Rico. [Nota: Sustituido por la Policía de Puerto Rico, Ley 83-2025]
+
+(n) “Comité” — significa el Comité Interagencial para Combatir el Tráfico Ilegal de
+Armas, establecido en esta Ley.
+
+(o) “Escopeta” — significa un arma de fuego de cañón largo con uno (1) o más cañones
+con interiores lisos, diseñada para ser disparada desde el hombro, la cual puede disparar
 cartuchos de uno (1) o más proyectiles. Puede ser alimentada manualmente o por
 abastecedor o receptáculo, y se puede disparar de manera manual, automática o
 semiautomática. Esta definición incluirá las escopetas con el cañón cortado a menos de
 dieciocho (18) pulgadas.
-(p) “Federación de Tiro” — significa cualquier federación adscrita al Comité Olímpico de
-Puerto Rico que represente el deporte de tiro.
-(q) “Licencia de Armas” — significa aquella licencia concedida por la Oficina de Licencias
-de Armas que autorice a una persona a poseer y portar armas de fuego y sus municiones.
-(r) “Licencia de Armero” — significa aquella licencia concedida por la Oficina de Licencias
-de Armas que autorice a una persona natural o jurídica para que se dedique al negocio de
-armero.
-(s) “Licencia de Caza Deportiva” — significa aquel permiso concedido por el Secretario del
-Departamento de Recursos Naturales y Ambientales que autorice a una persona a practicar
-la caza deportiva en Puerto Rico.
+
+(p) “Federación de Tiro” — significa cualquier federación adscrita al Comité Olímpico
+de Puerto Rico que represente el deporte de tiro.
+
+(q) “Licencia de Armas” — significa aquella licencia concedida por la Oficina de
+Licencias de Armas que autorice a una persona a poseer y portar armas de fuego y sus
+municiones.
+
+(r) “Licencia de Armero” — significa aquella licencia concedida por la Oficina de
+Licencias de Armas que autorice a una persona natural o jurídica para que se dedique
+al negocio de armero.
+
+(s) “Licencia de Caza Deportiva” — significa aquel permiso concedido por el Secretario
+del Departamento de Recursos Naturales y Ambientales que autorice a una persona a
+practicar la caza deportiva en Puerto Rico.
+
 (t) “Licencia de Club de Tiro” — significa aquella licencia concedida por la Oficina de
-Licencias de Armas que autorice a un club u organización que estén constituidos conforme
-a lo que requiere esta Ley, para que en sus facilidades se practique tiro al blanco.
+Licencias de Armas que autorice a un club u organización que estén constituidos
+conforme a lo que requiere esta Ley, para que en sus facilidades se practique tiro al
+blanco.
 
 (u) “Licencia Especial de Armas Largas para el Transporte de Valores” — significa
-aquella licencia concedida por la Oficina de Licencias de Armas que autorice a una Agencia
-de Seguridad que se dedique al transporte de valores en vehículos blindados a comprar,
-poseer, disponer y mantener en su lugar de negocio un depósito para armas largas y sus
-correspondientes municiones.
+aquella licencia concedida por la Oficina de Licencias de Armas que autorice a una
+Agencia de Seguridad que se dedique al transporte de valores en vehículos blindados a
+comprar, poseer, disponer y mantener en su lugar de negocio un depósito para armas
+largas y sus correspondientes municiones.
 
-(v) “Licencia Especial para Menores” — significa aquella licencia concedida por la Oficina
-de Licencias de Armas que autorice a un menor de edad, por el término de vigencia de la
-licencia de armas del padre, madre, tutor o encargado, a que practiquen el deporte de tiro
-con armas de fuego, siempre que tengan al menos siete (7) años cumplidos y medie la
-autorización del padre, madre, tutor o el custodio, y que este posea a su vez una licencia de
-armas vigente.
+(v) “Licencia Especial para Menores” — significa aquella licencia concedida por la
+Oficina de Licencias de Armas que autorice a un menor de edad, por el término de
+vigencia de la licencia de armas del padre, madre, tutor o encargado, a que practiquen
+el deporte de tiro con armas de fuego, siempre que tengan al menos siete (7) años
 
-(w) “Munición” – significa cualquier bala, cartucho, proyectil, perdigón o cualquier carga, que
-se ponga o pueda ponerse en un arma para ser disparada.
+cumplidos y medie la autorización del padre, madre, tutor o el custodio, y que este
+posea a su vez una licencia de armas vigente.
+
+(w) “Munición” – significa cualquier bala, cartucho, proyectil, perdigón o cualquier carga,
+que se ponga o pueda ponerse en un arma para ser disparada.
 
 (x) “Munición de Tipo Fijo” — significa aquella munición que está completamente
 ensamblada, entiéndase con casquillo, pólvora, fulminante y proyectil.
 
 (y) “National Crime Information Center (NCIC)” — significa el sistema de información
 computadorizada de data de justicia criminal establecido por el Negociado de
-Investigaciones Federales (FBI, por sus siglas en inglés) como un servicio para las agencias
-de orden público estatal y federal.
+Investigaciones Federales (FBI, por sus siglas en inglés) como un servicio para las
+agencias de orden público estatal y federal.
 
-(z) “National Instant Criminal Background Check System (NICS)” — significa el sistema
-de información computadorizada de data administrado por el Negociado de Investigaciones
-Federales (FBI, por sus siglas en inglés), el cual todo armero debe contactar o acceder para
-requerir información sobre si una persona puede poseer un arma sin violar las disposiciones
-legales del Gun Control Act of 1968, Public Law 90-618, 18 U.S.C. § 923, según
-enmendada.
+(z) “National Instant Criminal Background Check System (NICS)” — significa el
+sistema de información computadorizada de data administrado por el Negociado de
+Investigaciones Federales (FBI, por sus siglas en inglés), el cual todo armero debe
+contactar o acceder para requerir información sobre si una persona puede poseer un
+arma sin violar las disposiciones legales del Gun Control Act of 1968, Public Law 90-
+618, 18 U.S.C. § 923, según enmendada.
 
-(aa) “Oficina de Licencias de Armas” — significa aquella unidad del Negociado de la Policía
-de Puerto Rico, encargada de todo lo relacionado a la expedición de Licencias de Armas y
-el Registro Electrónico. La Oficina de Licencias de Armas es conocida como la División
-de Registro de Armas y Expedición de Licencias dentro del organigrama del Negociado de
-la Policía de Puerto Rico.
+(aa) “Oficina de Licencias de Armas” — significa aquella unidad del Negociado de la
+Policía de Puerto Rico, encargada de todo lo relacionado a la expedición de Licencias
+de Armas y el Registro Electrónico. La Oficina de Licencias de Armas es conocida
+como la División de Registro de Armas y Expedición de Licencias dentro del
+organigrama del Negociado de la Policía de Puerto Rico.
 
-(bb) “Negociado de la Policía” — significa el Negociado de la Policía de Puerto Rico.
-(cc) “Parte de Arma de Fuego” — significa cualquier artículo que de ordinario estaría unido
+(bb) “Negociado de la Policía” — significa el Negociado de la Policía de Puerto Rico.[Nota:
 
-a un arma de fuego siendo parte necesaria para la operación de dicha arma y esencial al
-proceso de disparar un proyectil.
+Sustituido por la Policía de Puerto Rico, Ley 83-2025]
+
+(cc) “Parte de Arma de Fuego” — significa cualquier componente que se uniría
+típicamente a un arma de fuego y que es necesario para su operación esencial en el
+proceso de disparar un proyectil. Las partes esenciales, objeto de esta definición,
+constituirán la corredera, el cañón, la recámara y el mecanismo de disparo.
+
 (dd) “Pistola” — significa cualquier arma de fuego que no tenga cilindro, la cual se carga
-manualmente o por un abastecedor, no diseñado para ser disparado del hombro, capaz de
-ser disparada en forma semiautomática o un disparo a la vez, dependiendo de su clase.
+manualmente o por un abastecedor, no diseñado para ser disparado del hombro, capaz
+de ser disparada en forma semiautomática o un disparo a la vez, dependiendo de su
+clase.
+
 (ee) “Portar de Forma Ostentosa” — significa el acto de portar un arma de fuego,
 presumiendo la misma de manera desafiante.
+
 (ff) “Precarista” significa aquella persona que usa y disfruta gratuitamente de un bien
 inmueble, sin tener título para ello, por tolerancia o por inadvertencia del dueño.
+
 (gg) “Portación” — significa la posesión inmediata o la tenencia física de una o más armas
-de fuego, cargadas o descargadas, sobre la persona del portador o a su alcance inmediato.
-Por alcance inmediato se entenderá al alcance de su mano y la transportación de las mismas.
+de fuego, cargadas o descargadas, sobre la persona del portador o a su alcance
+inmediato. Por alcance inmediato se entenderá al alcance de su mano y la
+transportación de las mismas.
 
-(hh)“Registro Criminal Integrado o (RCI)” — significa el Registro Criminal Integrado del
-Departamento de Justicia de Puerto Rico, el cual es un sistema de información
-computarizado de casos criminales activos en el Tribunal, órdenes de protección y órdenes
-de arresto expedidas por determinaciones de causa para arresto y por la Junta de Libertad
-bajo Palabra.
+(hh) “Registro Criminal Integrado o (RCI)” — significa el Registro Criminal Integrado
+del Departamento de Justicia de Puerto Rico, el cual es un sistema de información
+computarizado de casos criminales activos en el Tribunal, órdenes de protección y
+órdenes de arresto expedidas por determinaciones de causa para arresto y por la Junta
+de Libertad bajo Palabra.
 
-(ii) “Registro Electrónico” — significa el registro digital para almacenar la data relacionada
-a las licencias de armas y todas las transacciones de armas de fuego y municiones por parte
-de la persona tenedora de una de estas.
+(ii) “Registro Electrónico” — significa el registro digital para almacenar la data
+relacionada a las licencias de armas y todas las transacciones de armas de fuego y
+municiones por parte de la persona tenedora de una de estas.
 
-(jj) “Revólver” — Significa cualquier arma de fuego que contenga un cilindro giratorio con
-varias cámaras que, con la acción de apretar el gatillo o montar el martillo del arma, se
-alinea con el cañón, poniendo la bala en posición de ser disparada.
+(jj) “Revólver” — Significa cualquier arma de fuego que contenga un cilindro giratorio
+con varias cámaras que, con la acción de apretar el gatillo o montar el martillo del arma,
+se alinea con el cañón, poniendo la bala en posición de ser disparada.
 
 (kk) “Rifle” — significa cualquier arma de fuego diseñada para ser disparada desde el
 hombro, que dispara uno o tres proyectiles. Puede ser alimentada manual o
-automáticamente por un abastecedor o receptáculo y se puede disparar de manera manual
-o semiautomática. El término "rifle" incluye el término "carabina".
+automáticamente por un abastecedor o receptáculo y se puede disparar de manera
+manual o semiautomática. El término "rifle" incluye el término "carabina".
 
-(ll) “Silenciador de Arma de Fuego” — es cualquier artefacto, dispositivo o mecanismo para
-silenciar, amortiguar o disminuir el sonido de un arma de fuego, incluyendo cualquier
-combinación de partes, diseñado, rediseñados o destinados para su uso en el montaje o la
-fabricación, y/o cualquier parte destinada sólo para el uso a tales propósitos.
+(ll) “Silenciador de Arma de Fuego” — es cualquier artefacto, dispositivo o mecanismo
+para silenciar, amortiguar o disminuir el sonido de un arma de fuego, incluyendo
+cualquier combinación de partes, diseñado, rediseñados o destinados para su uso en el
+montaje o la fabricación, y/o cualquier parte destinada sólo para el uso a tales
+propósitos.
 
 (mm) “Transportar” — significa la posesión, mediata o inmediata de una o más armas de
-fuego descargadas, dentro de un estuche cerrado, y el cual no esté a simple vista, con el fin
-de trasladarlas entre lugares. Dicha transportación deberá realizarse por una persona con
-licencia de armas vigente.
+fuego descargadas, dentro de un estuche cerrado, y el cual no esté a simple vista, con
+el fin de trasladarlas entre lugares. Dicha transportación deberá realizarse por una
+persona con licencia de armas vigente.
 
-(nn) Vehículo” — significa cualquier medio que sirva para transportar personas o cosas por
-tierra, mar o aire.
+(nn) “Vehículo” — significa cualquier medio que sirva para transportar personas o cosas
+por tierra, mar o aire.
 
-(oo) “Zona Escolar” — significa los predios del plantel escolar, ya sea público o privado, en
-uso, dentro o fuera de horas de clase, su área de estacionamiento y áreas verdes, así como
-todo el tramo de vía pública situado frente a una escuela, más el tramo de la vía pública a
-cada lado del frente de una escuela y con una longitud variable, debidamente identificada
-con las señales de tránsito correspondientes y a cien (100) metros perimetrales al plantel,
-la distancia que sea mayor.
+(oo) “Zona Escolar” — significa los predios del plantel escolar, ya sea público o privado,
+en uso, dentro o fuera de horas de clase, su área de estacionamiento y áreas verdes, así
+como todo el tramo de vía pública situado frente a una escuela, más el tramo de la vía
+pública a cada lado del frente de una escuela y con una longitud variable, debidamente
+identificada con las señales de tránsito correspondientes y a cien (100) metros
+perimetrales al plantel, la distancia que sea mayor.
 
 (pp) “Zona Universitaria” — significa los predios del campus universitario y/o instituto
-técnico de enseñanza superior, ya sea público o privado, su área de estacionamiento y áreas
-verdes, y aquellos edificios fuera de dicho campus pertenecientes a la institución de
-educación superior, y cualquier distancia a cien (100) metros perimetrales del campus o
-edificios universitarios fuera del campus.
+técnico de enseñanza superior, ya sea público o privado, su área de estacionamiento y
+áreas verdes, y aquellos edificios fuera de dicho campus pertenecientes a la institución
+de educación superior, y cualquier distancia a cien (100) metros perimetrales del
+campus o edificios universitarios fuera del campus.
 
 (qq) “BATFE o ATF” — significa el Negociado de Armas, Alcohol, Tabaco y Explosivos,
 por sus siglas en ingles.
@@ -366,6 +401,7 @@ mediante reglamento las demás características físicas de las licencias, así 
 utilidad que él estime conveniente para la misma. Los agentes del orden público podrán solicitar
 la información en el sistema de una persona con licencia de armas a la Oficina de Licencias de
 Armas, con el único propósito de verificar la validez de una Licencia de Armas. La información
+
 personal de identificación de una persona que haya solicitado o recibido una Licencia de Armas
 es una de carácter privado y confidencial. Dicha información solo podrá ser revelada mediante
 orden de registro y allanamiento obtenida del Tribunal de Primera Instancia, según garantizado
@@ -383,7 +419,7 @@ Artículo 2.02. — Licencia de Armas. (25 L.P.R.A. § 462a)
 con los siguientes requisitos:
 (1) Haber cumplido veintiún (21) años de edad; o haber cumplido dieciocho (18) años de
 edad y haber juramentado como integrante del Negociado de la Policía, Policía
-Municipal u Oficial de Custodia del Departamento de Corrección.
+Municipal u Oficial de Custodia del Departamento de Corrección..
 (2) Tener un expediente negativo de antecedentes penales y no encontrarse acusado y
 pendiente o en proceso de juicio por algunos de los delitos enumerados en el Artículo
 2.09 de esta Ley o sus equivalentes, tanto en Puerto Rico, como en cualquier
@@ -398,30 +434,40 @@ Estados Unidos, o por el uso indebido de su arma de fuego.
 al derrocamiento del gobierno constituido.
 (7) No estar bajo una orden del tribunal, o haber estado en cualquier momento durante los
 pasados doce meses previos a la fecha de solicitud, que le prohíba acosar, espiar,
-amenazar o acercarse a un compañero íntimo, algún familiar de este o a persona alguna.
+amenazar o acercarse a un compañero íntimo, algún familiar de este o a persona
+alguna.
 (8) Ser ciudadano o residente legal de Estados Unidos de América.
 (9) No ser persona impedida por el “Federal Gun Control Act of 1968” a recibir, transportar
 o enviar armas de fuego o municiones.
+No obstante todo lo anterior, a toda persona que haya juramentado como integrante del
+Negociado de la Policía o de la Policía Municipal, se le podrá expedir una licencia de armas,
+sin necesidad de haber cumplido los veintiún (21) años de edad, siempre y cuando tenga
+dieciocho (18) años o más y muestre documentación de ser miembro de dicho Negociado o de
+la Policía Municipal.
 
 (b) La solicitud para la expedición de una licencia de armas, deberá contener la siguiente
 información del peticionario:
+
 (1) Nombre completo incluyendo sus apellidos.
 (2) Dirección residencial y postal.
 (3) Número de teléfono residencial o celular.
 (4) En caso de tener, dirección de correo electrónico.
 (5) Fecha y lugar de nacimiento.
 (6) Datos descriptivos de las personas, entiéndase, sexo, color de ojos y pelo, peso y
+
 estatura.
 (7) Número de Seguro Social.
 (8) Número de licencia de conducir, pasaporte o cualquier otra identificación oficial
-emitida por el Gobierno, que el Comisionado disponga por reglamento.
+
+emitida por el gobierno, que el Comisionado disponga por reglamento.
 (9) En caso de ser extranjero o residente legal, deberá incluir el número de registración de
+
 extranjero o cualquier otro documento que certifique su presencia legal en Puerto Rico.
 (10) La solicitud para la expedición de una licencia de armas deberá ser cumplimentada
-bajo juramento ante notario, atestando la veracidad de su contenido y que cumple con
-todos los requisitos dispuesto en esta Ley aplicable. En el caso de los no residentes,
-deberán acompañar la solicitud por una declaración jurada ante una persona autorizada
 
+bajo juramento ante notario, atestando la veracidad de su contenido y que cumple con
+todos los requisitos dispuestos en esta Ley aplicable. En el caso de los no residentes,
+deberán acompañar la solicitud por una declaración jurada ante una persona autorizada
 dentro de su jurisdicción a tomar juramento, la cual deberá ser ratificada en Puerto Rico
 ante notario mediante el procedimiento dispuesto para ello.
 (c) La solicitud para la expedición de una licencia de armas, deberá estar acompañado por lo
@@ -445,10 +491,11 @@ seguro social que el Comisionado determine por reglamento.
 certifique su presencia legal en Puerto Rico y fecha de nacimiento o aquel que el
 Comisionado determine por reglamento.
 (6) Copia de la Licencia de Conducir, o cualquier otra identificación con foto emitida por
-el Gobierno, que el Comisionado disponga por reglamento. Si la dirección residencial
+el gobierno, que el Comisionado disponga por reglamento. Si la dirección residencial
 en la licencia o identificación es diferente a la incluida en la solicitud para la expedición
 de una licencia de armas, deberá presentar algún documento, que no deberá tener más
 de dos (2) meses de emitido, que evidencie su dirección residencial permanente o
+
 cualquier otro documento para certificar la dirección residencial del peticionario que el
 Comisionado determine por reglamento.
 (7) Dos fotografías de busto de dos (2) pulgadas por dos (2) pulgadas de tamaño, a color y
@@ -464,7 +511,6 @@ acarrear pena de cárcel por perjurio, falsificación de documentos, falsedad id
 archivo de documentos o datos falsos, posesión y traspaso de documentos falsificados,
 y que, de no cumplir con los requisitos establecidos, su solicitud sería denegada, sin
 devolución de los derechos pagados.
-
 (d) Radicación de Solicitudes de Licencia de Armas:
 (1) Toda solicitud de licencia de armas por residentes en Puerto Rico, cumplimentada
 conforme a esta Ley, junto al pago correspondiente, habrá de radicarse en las Oficinas
@@ -494,6 +540,7 @@ Integrado (RCI).
 archivos digitales en una determinación de que la persona no cumple con todos los
 requisitos establecidos en esta Ley, no le será concedida la licencia de armas, pero sin
 menoscabo a que el peticionario pueda solicitarla nuevamente en un futuro. El
+
 peticionario podrá solicitar a la Oficina de Licencias de Armas una reconsideración
 dentro de los próximos quince (15) días naturales siguientes a la denegatoria de la
 otorgación de la licencia, y la Oficina de Licencias de Armas tendrá quince (15) días
@@ -509,7 +556,6 @@ que resolver en el término de quince (15) días naturales.
 Licencia de Armas notificará al Comisionado de la denegatoria. A su vez, la Oficina
 de Licencias de Armas notificará inmediatamente al peticionario, para que este pueda
 realizar la petición de revisión o apelación correspondiente, según provisto en esta Ley.
-
 (7) Si durante el proceso de emitir la licencia, resultare que el peticionario, maliciosamente
 y con conocimiento de ello, ha provisto información falsa en su solicitud, la Oficina de
 Licencias de Armas, notificará de inmediato al Departamento de Justicia, con el
@@ -519,7 +565,6 @@ otra ley aplicable. No obstante, el peticionario podrá solicitar una revisión,
 que la información resultante de la acción por la Oficina de Licencias de Armas no es
 correcta. No se podrá requerir al solicitante información adicional a los requisitos
 establecidos en esta Ley.
-
 (8) El Comisionado tendrá la facultad, cuando tenga motivos fundados y sospecha
 razonable y de forma pasiva, sin perturbar la paz y tranquilidad del investigado o
 interrumpir la privacidad del hogar, para realizar investigaciones que estime pertinentes
@@ -537,50 +582,46 @@ quien se le otorgue una licencia de armas, será responsable del uso de las lice
 del manejo de las armas quedando libre de responsabilidad por dicho uso individual el
 Gobierno, sus departamentos, agencias y municipios, excepto cuando estos tengan
 responsabilidad vicaria por los actos de sus empleados o agentes.
-Será deber ministerial del Comisionado investigar toda querella presentada. La
-Oficina de Licencias de Armas llevará un registro del resultado de las investigaciones
-al fin de mantener estadísticas sobre las querellas y los resultados de las
-investigaciones. El Comisionado estará facultado para intervenir, investigar, revisar y
-corroborar el uso de las municiones y armas de fuego por una misma persona cuando
-la compra de dichas municiones exceda la cantidad de veinte mil (20,000) al año o la
-compra de armas exceda de diez (10).
+Será deber ministerial del Comisionado investigar toda querella presentada. La Oficina
+de Licencias de Armas llevará un registro del resultado de las investigaciones al fin de
+mantener estadísticas sobre las querellas y los resultados de las investigaciones. El
 
+Comisionado estará facultado para intervenir, investigar, revisar y corroborar el uso de las
+municiones y armas de fuego por una misma persona cuando la compra de dichas municiones
+exceda la cantidad de veinte mil (20,000) al año o la compra de armas exceda de diez (10).
 (e) Se requiere una licencia de armas vigente para que el peticionario pueda adquirir, comprar,
 transportar, vender, donar, traspasar, tener, poseer, custodiar, portar, usar y conducir armas,
 armas de fuego, municiones y cualquier accesorio pertinente permitido por esta Ley, en todo
 lugar sujeto a la jurisdicción del Gobierno del Estado Libre Asociado de Puerto Rico,
 disponiéndose que:
+
 (1) Se requiere una licencia de armas para poder portar armas y esto se hará de forma oculta
 o no ostentosa.
 (i) Solo se permite portar un arma de fuego a la vez.
-(ii) Se permite transportar más de un arma de fuego a la vez, si las demás
-armas están descargadas, dentro de un estuche cerrado que no refleje su
-contenido y que no están a simple vista.
+(ii) Se permite transportar más de un arma de fuego a la vez, si las demás armas
+están descargadas, dentro de un estuche cerrado que no refleje su contenido y
+que no están a simple vista.
+(iii) Mientras se encuentre en los predios de un club de tiro autorizado o en aquellos
+lugares donde se practique el deporte de caza, se podrá portar más de un arma
+de fuego, en conformidad con esta Ley y otras leyes aplicables.
+(iv) Los agentes del orden público podrán imponer una multa de cien (100) dólares
+a toda persona con licencia de armas por portar armas de forma ostentosa o no
+oculta. Si la persona con licencia de armas reincide en portar su arma en forma
+ostentosa, la Oficina de Licencias de Armas revocará su licencia de armas.
+Cumplido un (1) año subsiguiente a la revocación de la licencia de armas, la
+persona podrá solicitar de nuevo su licencia, con la advertencia de que, de
+reincidir en su conducta anterior, la multa será de cinco mil (5,000) dólares y se
+le revocará su licencia permanentemente.
 
-(iii) Mientras se encuentre en los predios de un club de tiro autorizado o en
-aquellos lugares donde se practique el deporte de caza, se podrá portar
-más de un arma de fuego, en conformidad con esta Ley y otras leyes
-aplicables.
-
-(iv) Los agentes del orden público podrán imponer una multa de cien (100)
-dólares a toda persona con licencia de armas por portar armas de forma
-ostentosa o no oculta. Si la persona con licencia de armas reincide en
-portar su arma en forma ostentosa, la Oficina de Licencias de Armas
-revocará su licencia de armas. Cumplido un (1) año subsiguiente a la
-revocación de la licencia de armas, la persona podrá solicitar de nuevo
-su licencia, con la advertencia de que, de reincidir en su conducta
-anterior, la multa será de cinco mil (5,000) dólares y se le revocará su
-licencia permanentemente.
-
-(2) Las personas con licencia de armas solo podrán comprar municiones de los calibres que
-puedan ser utilizados por las armas que poseen registradas a su nombre, a menos que
-alquilen armas de un calibre distinto al de las armas registradas a su nombre, en una
-armería con polígono para el uso exclusivo en dichos predios. La compra de municiones
-no estará limitada, sin embargo, cuando una persona con licencia de armas adquiera
-sobre veinte mil (20,000) municiones en un periodo de un año, el armero lo notificará
-a la Oficina de Licencia de Armas y la persona estará sujeto a revisiones de la Policía
-sobre el uso de dichas municiones. La Oficina de Licencia de Armas podrá revocar la
-licencia de armero a cualquier armero que incumpla con esta obligación.
+(2) Las personas con licencia de armas solo podrán comprar municiones de los calibres
+que puedan ser utilizados por las armas que poseen registradas a su nombre, a menos
+que alquilen armas de un calibre distinto al de las armas registradas a su nombre, en
+una armería con polígono para el uso exclusivo en dichos predios. La compra de
+municiones no estará limitada, sin embargo, cuando una persona con licencia de armas
+adquiera sobre veinte mil (20,000) municiones en un periodo de un año, el armero lo
+notificará a la Oficina de Licencia de Armas y la persona estará sujeto a revisiones de
+la Policía sobre el uso de dichas municiones. La Oficina de Licencia de Armas podrá
+revocar la licencia de armero a cualquier armero que incumpla con esta obligación.
 
 (3) El Comisionado dispondrá mediante reglamento, el procedimiento para que cualquier
 agente del orden público, según definido en esta Ley, pueda expedir boletos, los cuales
@@ -592,20 +633,18 @@ de Armas celebrará una vista administrativa en un término no mayor de cuarenta
 cinco (45) días naturales contados desde el día que se sometió la solicitud de revisión.
 La Oficina de Licencias de Armas tendrá quince (15) días naturales para emitir una
 resolución donde se sostenga, revise, modifique o elimine la multa impuesta. De no
+
 celebrarse dicha vista por responsabilidad del Gobierno dentro del término establecido,
 se dejará la multa sin efecto y administrativamente se archivará la misma. De sostenerse
 la multa, la persona con licencia de armas podrá acudir a un tribunal con jurisdicción
 para la revisión de la decisión administrativa.
-
 (4) Los agentes del orden público, según definidos en esta Ley y los guardias de seguridad
 privados con licencia de armas, uniformados y en el ejercicio de sus funciones, podrán
 portar un arma de fuego en forma expuesta y podrán portar un arma de fuego adicional
 de manera oculta y no ostentosa.
-
 (5) Las personas autorizadas que se encuentren realizando actividades legítimas de tiro al
 blanco o de caza, dentro de los predios donde se lleve a cabo esta actividad, podrán
 portar y transportar sus armas en forma expuesta.
-
 (6) Las armas de fuego o municiones solo se podrán donar, vender, traspasar, dejar bajo la
 custodia o cualquier otra forma de traspaso de control o de dominio, entre personas que
 posean licencia de armas o de armero, salvo dentro de los predios de clubes de tiro o
@@ -615,14 +654,12 @@ personas con licencia y los armeros podrán alquilar armas y vender municiones a
 personas mayores de 21 años de edad sin licencia de armas, para uso exclusivo dentro
 de dichos predios, sujeto a las limitaciones que se imponen más adelante en esta Ley u
 otras leyes locales o federales.
-
 (7) Esta licencia de armas no autoriza a una persona con licencia de armas a dedicarse al
 negocio de alquiler, compra y venta de armas de fuego, pólvora o municiones,
 limitándose la compra, donación, traspaso, cesión y venta de estas, a sus armas y
 municiones personales, exclusivamente a concesionarios con licencias de armas
 vigente o a un armero. Ninguna persona que no posea una licencia de armero podrá
 realizar rifas, ferias u otras promociones de ventas de armas y/o municiones.
-
 (8) La compra, donación, traspaso, cesión y venta de armas y municiones entre personas
 privadas con licencia, se realizará ante la Oficina de Licencias de Armas o ante una
 persona con licencia de armero, y previa verificación de los antecedentes penales del
@@ -641,20 +678,18 @@ exceda tres (3) meses o ambas penas a discreción del tribunal. En caso de una t
 convicción por el mismo delito o reincidencias subsiguientes, la persona convicta será
 sancionada con las mismas penas equivalentes a la segunda convicción y el tribunal
 ordenará, además, a la Oficina de Licencias de Armas, que le revoque inmediata e
+
 indefinidamente la licencia de armas y que incaute todas las armas de fuego y
 municiones que tuviera el convicto.
-
 (9) Las personas con licencia de armas de otras jurisdicciones, para tener los mismos
 derechos y privilegios que gozan las personas con licencia de armas de Puerto Rico,
 habrán de cumplir con los requisitos de esta Ley. A su vez, deberán informar a la
 Oficina de Licencias de Armas, en caso de que tengan la intención de introducir una o
 más armas y/o municiones a Puerto Rico. El Comisionado dispondrá mediante
 reglamento, la forma en que se realizará dicha notificación.
-
 (10) Toda persona que porte un arma en Puerto Rico cumplirá con el requisito de que las
 armas y municiones deberán ser transportadas dentro de estuches cerrados que no
 reflejen su contenido o portarla de forma oculta no ostentosa. Además, toda persona
-
 con licencia de armas que posea cinco (5) o más armas, vendrá obligada a mantener el
 ochenta por ciento (80%) de estas en un lugar seguro, y bajo llave y fijado al inmueble,
 de forma que las armas no puedan ser sustraídas fácilmente. Toda persona con licencia
@@ -668,6 +703,10 @@ seguridad aquí establecidas.
 bajo el mismo techo y que ambos poseen licencia de armas vigentes podrán utilizar las
 armas de su cónyuge o pareja por relación de afectividad análoga a la conyugal sin
 necesidad de que estén registradas a su nombre.
+(12) Se requiere una licencia de armas vigente, expedida por la Policía de Puerto Rico, para
+adquirir partes de armas de fuego que sean compatibles con las armas de fuego
+registradas a su nombre, ya sea en una armería local, directamente en el extranjero a
+través de Internet o de cualquier otro medio legal.
 (f) La Oficina de Licencias de Armas expedirá duplicados de carnés de licencia de armas, cuando
 este sea solicitado por una persona con licencia de armas previo el pago de cincuenta (50)
 dólares mediante un comprobante de Rentas Internas y la presentación de una declaración
@@ -683,6 +722,7 @@ El Comisionado establecerá por reglamento todo lo relacionado al manejo e impos
 multas por poseer, portar y/o transportar armas de fuego con Licencia de Armas vencida. Nada
 de lo antes dispuesto impedirá en forma alguna que la persona que posea una licencia de armas
 vencida pueda disponer, sea por medio de venta, cesión, donación o traspaso de sus armas y/o
+
 municiones, a una persona que posea Licencia de Armas o de armero vigente. Dicha
 transacción deberá realizarse por medio de un armero.
 (h) La persona con licencia de armas, que interese renovar la misma, podrá comenzar el proceso
@@ -691,15 +731,16 @@ vencimiento de la licencia de armas para renovar sin exponerse a multas. La no r
 la licencia de armas transcurridos los treinta (30) días antes mencionados, conllevará una multa
 administrativa de veinticinco (25) dólares por mes hasta un máximo de seis (6) meses, cantidad
 que deberá ser satisfecha como requisito a la renovación.
+
 (1) La persona con licencia de armas que interese renovar la misma, lo hará
 cumplimentando la solicitud y los requisitos dispuestos en este Artículo, excepto el
 requisito de proveer nuevamente la huella digital. Deberá acompañar dicha solicitud
 con un comprobante de Rentas Internas por la cantidad de cien (100) dólares.
+
 (2) Si pasados seis (6) meses la persona no renueva la licencia de armas, el Comisionado
 cancelará la misma, e incautará las armas y municiones. Nada de lo anterior impide que
 una persona a quien se le ha revocado su licencia de armas por su inacción solicite de
 nuevo otra licencia y se le conceda, siempre que hubiese pagado cualquier multa
-
 pendiente, en cuyo caso podrá recobrar las armas incautadas, si el Comisionado no
 hubiese dispuesto de ellas, según dispone esta Ley. La persona con licencia de armas
 que se mude fuera de la jurisdicción de Puerto Rico y que no tenga armas registradas a
@@ -708,29 +749,31 @@ término aquí establecido y que luego determine solicitar de nuevo otra licenci
 estará sujeta a las multas relacionadas a la no renovación. El Comisionado establecerá
 por reglamento todo lo relacionado al proceso de solicitar de nuevo una licencia de
 armas.
+
 (3) El número de Licencia de Armas se conservará a través de todas las actualizaciones
 que se realicen de la misma, siempre que se autorice dicha actualización de acuerdo
 con las disposiciones de esta Ley.
+
 (4) Renovada la licencia, la Oficina de Licencias de Armas emitirá, previa satisfacción de
 derechos de renovación, el nuevo carné dentro de los próximos quince (15) días
 naturales, a menos que tenga causa justificada para demorarlo.
+
 (5) Toda persona con licencia de armas deberá informar a la Oficina de Licencias de Armas
 su cambio de dirección residencial o postal dentro de treinta (30) días de realizarse el
 cambio, so pena de multa administrativa de cien (100) dólares que deberá pagarse como
 requisito a la renovación de la licencia.
-(i) [Nota: La Ley 75-2024 renumeró este inciso (i) como (k) y lo dejó en blanco]
-(j) [Nota: La Ley 75-2024 renumeró este inciso (j) como (l) y lo dejó en blanco]
-(k) En cualquier momento, una persona podrá entregar su licencia de armas a la Oficina de
-Licencias de Armas para su cancelación, y conjuntamente entregará sus armas al Negociado
-de la Policía o podrá vender, donar, traspasar o ceder a otra persona con licencia de armas
-vigente o de armero.
-(l) No será requisito poseer arma de fuego alguna para poder obtener licencia de armas.
+
+(i) En cualquier momento, una persona podrá entregar su licencia de armas a la Oficina de
+Licencias de Armas para su cancelación, y conjuntamente entregará sus armas a la Policía o
+podrá vender, donar, traspasar o ceder a otra persona con licencia de armas vigente o de armero.
+
+(j) No será requisito poseer arma de fuego alguna para poder obtener licencia de armas.
 
 Artículo 2.03. — Procedimiento de Expedición de Licencia de Armas a Ciertos Funcionarios
 del Gobierno. (25 L.P.R.A. § 462b)
 
 Los siguientes funcionarios y empleados cualifican para un proceso expedito, siempre y
-cuando no estén impedidos por esta Ley o cualquier otra ley federal o local de poseer armas de
+cuando no estén impedidos por esta Ley o cualquier otra ley federal o estatal de poseer armas de
 fuego:
 
 (a) el gobernador y los exgobernadores del Gobierno de Puerto Rico;
@@ -745,16 +788,13 @@ Judicial de Puerto Rico y federales;
 Gobierno de Puerto Rico y exfiscales del Gobierno de Puerto Rico y federales,
 exprocuradores de menores del Gobierno de Puerto Rico;
 (g) el Comisionado y los excomisionados del Negociado de la Policía;
-
 (h) los agentes de orden público activos y los exagentes del orden público, siempre que su
 retiro haya sido honorable y hayan servido en dicha capacidad por no menos de diez
 (10) años;
-
 (i) los funcionarios y empleados del Gobierno de Puerto Rico, que por razón del cargo que
 ostentan y las funciones que desempeñan vienen requeridos a portar armas de fuego; y
-
 (j) policías auxiliares estatales y policías auxiliares municipales.
-(k) integrantes del comando estatal de la Guardia Nacional de Puerto Rico “State Guard”.
+(k) integrantes del comando estatal de la Guardia Nacional de Puerto Rico “State Guard”
 A esos fines, el Comisionado establecerá por reglamento, un procedimiento expedito mediante
 el cual otorgará a los funcionarios antes mencionados, una licencia de armas en un periodo que no
 excederá de veinte (20) días. El procedimiento expedito, no podrá eximir a estos funcionarios
@@ -775,6 +815,7 @@ renovación establecido en esta Ley.
 Se faculta al Comisionado a expedir una identificación con foto, conforme a los criterios
 dispuestos en la Ley federal, conocida como “Law Enforcement Officers Safety Act del 2004”
 según enmendada, 18 USC §926 B, §926 C, a todo agente del orden público activo o retirado
+
 cualificado, y que esté autorizado a portar armas de fuego. El Comisionado dispondrá mediante
 Reglamento, la expedición de dicha identificación.
 
@@ -792,7 +833,6 @@ Artículo 2.05. — Personas Exentas del Requisito de Licencia de Armas para Usa
 
 Los agentes del orden público podrán usar las armas asignadas por el gobierno sin licencia.
 Además, los miembros de las Fuerzas Armadas de Estados Unidos y de la Guardia Nacional de
-
 Puerto Rico podrán usar sin licencia aquellas armas que le asignen dichos cuerpos mientras se
 encuentren en funciones oficiales. Todo agente del orden público que porte armas será adiestrado
 en el uso y manejo de armas por funcionarios o contratistas de las agencias que los emplean que
@@ -806,22 +846,22 @@ Artículo 2.06. —Personas Exentas del Pago por Concepto de Licencia de Armas. 
 
 De interesar solicitar una licencia de armas establecidas en esta Ley, estarán exentas del pago
 de los derechos a los que se hacen referencia en la misma:
-
 (a) las personas con impedimento físico;
-(b) los atletas de alto rendimiento que representen a Puerto Rico a nivel internacional que
+(b) los atletas de alto rendimiento que representen a Puerto Rico a nivel internacional que se
 
-se dediquen al deporte de tiro al blanco, según sea certificado por el Comité Olímpico
-tras consulta sin costo alguno con la Federación de Tiro;
-(c) los fiscales del Estado Libre Asociado de Puerto Rico y federales; procuradores de
-asuntos de familia; así como los procuradores de asuntos menores de Estado Libre
-Asociado de Puerto Rico; y
-(d) los establecidos en los incisos (h), (i) e (j) que cualifican para el proceso expedito
-establecido en el Artículo 2.03 de esta Ley.
+dediquen al deporte de tiro al blanco, según sea certificado por el Comité Olímpico tras
+consulta sin costo alguno con la Federación de Tiro;
+(c) los fiscales del Estado Libre Asociado de Puerto Rico y federales; procuradores de asuntos de
+familia; así como los procuradores de asuntos menores de Estado Libre Asociado de Puerto
+Rico; y
+(d) los establecidos en los incisos (h), (i) e (j) que cualifican para el proceso expedito establecido
+en el Artículo 2.03 de esta Ley.”
 
-Artículo 2.07. — Certificado de Uso y Manejo, Instructor. (25 L.P.R.A. § 462f)
+Artículo 2.07. — Certificado de Uso y Manejo. (25 L.P.R.A. § 462f)
 
 Será requisito para solicitar o renovar una licencia de armas, el adiestrarse sobre el uso y
 manejo de armas de fuego. Este requisito aplicará también a los procesos expeditos establecidos
+
 en el Artículo 2.14 de esta Ley sobre la otorgación de licencia de armas y autorización para portar
 armas para víctimas de violencia doméstica y acecho. El Negociado de la Policía de Puerto Rico
 certificará y cualificará a las personas que ofrecerán los cursos de uso y manejo de armas. El
@@ -871,6 +911,7 @@ Puerto Rico tendrá setenta y dos (72) horas para consignar para la custodia tod
 fuego y/o municiones de la persona con licencia de armas en el Depósito de Armas y Municiones
 del Negociado de la Policía. De resultar el acusado con una determinación de no culpabilidad, o
 no causa, según corresponda, en cualquier etapa del proceso criminal y el ministerio público ha
+
 agotado todos los remedios reconocidos en las Reglas de Procedimiento Criminal, salvo que exista
 una orden de protección en su contra por violencia de género, acecho o maltrato en cualquiera de
 sus vertientes, el juez vendrá obligado ministerialmente por esta Ley a ordenar la inmediata
@@ -887,7 +928,6 @@ armas de fuego cuya licencia haya sido revocada por orden de un Tribunal de mane
 retendrá la titularidad de las armas de fuego no utilizadas en la comisión de delito alguno, para
 vender, traspasar o ceder la titularidad de estas a otra persona con licencia de armas vigente, dentro
 de un término improrrogable de veinte (20) días a partir de la revocación de la licencia de armas,
-
 realizando el trámite correspondiente en la Oficina de Licencia de Armas, salvo que los delitos por
 los cuales ha sido convicto impliquen violencia o intimidación. De lo contrario, el Comisionado
 procederá con la confiscación de las armas de fuego y las municiones conforme a derecho.
@@ -901,12 +941,12 @@ menos grave que conlleve violencia, por conducta constitutiva de violencia domé
 tipificada en la Ley Núm. 54 de 15 de agosto de 1989, según enmendada, o conducta constitutiva
 de acecho, según tipificada en la Ley 284-1999, según enmendada, ni por conducta constitutiva de
 maltrato de menores, según tipificada en la Ley 246-2011, según enmendada, “Ley para la
-Seguridad, Bienestar y Protección de Menores” [Nota: derogada y sustituida por la Ley 57-2023]. En
-aquellos casos donde la licencia de armas sea revocada, el Comisionado procederá a ocupar las
-armas de fuego y/o municiones que posea la persona con licencia de armas. El propietario de las
-armas de fuego y/o municiones podrá disponer de sus armas de fuego, siempre y cuando no hayan
-sido usadas en la comisión de un delito, mediante venta, donación, traspaso o cesión a cualquier
-persona con licencia de armas o de armero vigente. Una persona con licencia de armas podrá
+Seguridad, Bienestar y Protección de Menores”. [Nota: derogada y sustituida por la Ley 57-2023]. En aquellos
+casos donde la licencia de armas sea revocada, el Comisionado procederá a ocupar las armas de
+fuego y/o municiones que posea la persona con licencia de armas. El propietario de las armas de
+fuego y/o municiones podrá disponer de sus armas de fuego, siempre y cuando no hayan sido
+usadas en la comisión de un delito, mediante venta, donación, traspaso o cesión a cualquier persona
+con licencia de armas o de armero vigente. Una persona con licencia de armas podrá
 voluntariamente consignar las armas de fuego y/o municiones que tenga en su posesión, una vez
 advenga en conocimiento de que existe una investigación, acusación u orden de protección contra
 su persona. Tampoco se expedirá licencia alguna a una persona declarada incapaz mental, ebrio
@@ -928,22 +968,22 @@ grave y convicta que fuere, será sancionada con pena de multa no menor de quini
 dólares ni mayor de mil (1,000) dólares, por cada arma de fuego o cada quinientas (500)
 municiones, o fracción de quinientas (500) municiones, dejadas de informar.
 
-(b) Una persona que posea una licencia de armas, podrá dar en custodia su arma de fuego y/o
-municiones a otra persona con licencia de armas vigente, en casos en que se entienda que por
-razones particulares no debe tener consigo el arma de fuego en un momento dado. El cedente
-deberá notificar a la mayor brevedad posible, pero siempre dentro de las primeras cuarenta y
-ocho (48) horas, si la cesión es por un periodo de tiempo mayor a setenta y dos (72) horas a la
+(b) Una persona que posea de armas de fuego y/o municiones, podrá dar en custodia su arma de
+fuego y/o municiones a otra persona con licencia de armas vigente, en casos en que se entienda
+que por razones particulares no debe tener consigo el arma de fuego en un momento dado. El
+cedente deberá notificar a la mayor brevedad posible, pero siempre dentro de las primeras
+cuarenta y ocho (48) horas, si la cesión es por un periodo de tiempo mayor a setenta y dos (72)
+horas a la Oficina de Licencias de Armas, de la cesión temporera de las armas de fuegos y/o
+municiones, incluyendo la fecha cuando concluye la cesión temporera. Además, el cedente
+notificará las razones por la cual cedió la custodia de las armas y/o municiones, el nombre,
+dirección y número de licencia del cesionario, el tipo de arma cedida con una descripción de
+la misma, incluyendo el número de serie y la dirección donde se encuentra el arma y/o
+municiones. Si la cesión temporera se extiende por más de treinta (30) días, las armas de fuego
+deberán ser devueltas al dueño registral, o deberán registrar el traspaso en el Registro
+Electrónico a nombre del cesionario, según establece esta Ley. De no cumplir con la obligación
+aquí dispuesta, será culpable de delito menos grave, y convicta que fuere, será sancionada con
+una multa no menor de quinientos (500) dólares ni mayor de mil (1,000) dólares.
 
-Oficina de Licencias de Armas, de la cesión temporera de las armas de fuego y/o municiones,
-incluyendo la fecha cuando concluye la cesión temporera. Además, el cedente notificará las
-razones por la cual cedió la custodia de las armas y/o municiones, el nombre, dirección y
-número de licencia del cesionario, el tipo de arma cedida con una descripción de la misma,
-incluyendo el número de serie y la dirección donde se encuentra el arma y/o municiones. Si la
-cesión temporera se extiende por más de treinta (30) días, las armas de fuego deberán ser
-devueltas al dueño registral, o deberán registrar el traspaso en el Registro Electrónico a nombre
-del cesionario, según establece esta Ley. De no cumplir con la obligación aquí dispuesta, será
-culpable de delito menos grave y, convicta que fuere, será sancionada con una multa no menor
-de quinientos (500) dólares ni mayor de mil (1,000) dólares.
 (c) Cuando falleciere una persona con Licencia de Armas y sea dueño de armas de fuego y/o
 municiones, será deber de los causahabientes, administrador, albacea, fideicomisario,
 subadministrador, agente o persona autorizada legalmente para administrar los bienes del
@@ -962,6 +1002,7 @@ herencia. Si las armas de fuego fueren adjudicadas a un heredero que sea elegibl
 una licencia de armas, y se le expidiere tal licencia, dicha arma de fuego o armas de fuego le
 serán entregadas. En caso de denegársele la mencionada licencia al heredero al que se le
 adjudicaron las armas de fuego, éste podrá proceder con la venta, donación, traspaso o cesión
+
 de estas, únicamente a una persona con licencia de armas vigente o a un armero. En los casos
 en que las armas de fuego y/o municiones no sean adjudicadas a un heredero en específico, la
 misma podrá ser vendida a una persona con licencia de armas vigente o a un armero, o en
@@ -978,7 +1019,6 @@ Departamento de Hacienda, el Secretario del Departamento de Estado, el Secretari
 Departamento de Educación, el Secretario del Departamento de Transportación y Obras Públicas,
 el Secretario del Departamento de Corrección y Rehabilitación, el Director Administrativo de la
 Oficina de Administración de Tribunales, el Director Ejecutivo de la Autoridad de los Puertos, un
-
 Representante en Puerto Rico del Negociado Federal de Alcohol, Tabaco, Armas de Fuego y
 Explosivos, un alcalde perteneciente a la Asociación de Alcaldes de Puerto Rico y un alcalde
 perteneciente a la Federación de Alcaldes de Puerto Rico, quienes serán designados como
@@ -1029,19 +1069,18 @@ con las agencias federales de ley y orden a estos fines.
 Artículo 2.13. — Motivos Fundados para Facultar a los Agentes del Orden Público a Ocupar
 Armas sin Orden Judicial. (25 L.P.R.A. § 462l)
 
-Cualquier agente del orden público ocupará la licencia, arma de fuego y/o municiones, que
-posea un ciudadano, de forma temporera cuando tuviese motivos fundados para entender que la
-persona con licencia de armas hizo o hará uso ilegal de las armas de fuego y municiones para
-causar daño a otras personas; por haber proferido amenazas de cometer un delito; por haber
-expresado su intención de suicidarse; cuando haya demostrado negligencia o descuido en el
-manejo del arma de fuego; cuando se estime que la persona con licencia de armas padece de una
-condición mental, se le considere ebrio habitual o sea adicto a sustancias controladas; o en
-cualquier otra situación de grave riesgo o peligro que justifique esta ocupación. En el caso de una
-persona que intente suicidarse, o que padezca de una condición mental, como requisito para
-solicitar la devolución de las armas de fuego ocupadas, la persona con licencia de armas deberá
-demostrar que ya no padece de dicha condición mental por un tiempo razonable a juicio de un
-profesional de la salud, mediante la presentación de una certificación de un profesional de la salud
-que acredite tratamiento recibido.
+Cualquier agente del orden público ocupará la licencia, arma de fuego y/o municiones, que posea
+un ciudadano, de forma temporera cuando tuviese motivos fundados para entender que la persona
+con licencia de armas hizo o hará uso ilegal de las armas de fuego y municiones para causar daño
+a otras personas; por haber proferido amenazas de cometer un delito; por haber expresado su
+intención de suicidarse; cuando haya demostrado negligencia o descuido en el manejo del arma de
+fuego; cuando se estime que la persona con licencia de armas padece de una condición mental, se
+le considere ebrio habitual o sea adicto a sustancias controladas; o en cualquier otra situación de
+grave riesgo o peligro que justifique esta ocupación. En el caso de una persona que intente
+suicidarse, o que padezca de una condición mental, como requisito para solicitar la devolución de
+las armas de fuego ocupadas, la persona con licencia de armas deberá demostrar que ya no padece
+de dicha condición mental por un tiempo razonable a juicio de un profesional de la salud, mediante
+la presentación de una certificación de un profesional de la salud que acredite tratamiento recibido.
 
 Un agente del orden público estará facultado a ocupar el arma de fuego, licencia y municiones,
 de forma temporera, cuando se arreste al tenedor de la misma por la comisión de un delito grave o
@@ -1060,6 +1099,7 @@ o estudio correspondiente y que el ICF determine que la misma no ha sido utiliza
 de delito alguno, el ICF vendrá obligado a entregar el o las arma(s) de fuego en un período no
 mayor de treinta (30) días naturales desde dicha determinación, contados a partir de la fecha en
 que el Ministerio Público certifique que la investigación criminal ha culminado y que no existe
+
 ningún asunto probatorio pendiente de evaluación sobre la referida arma. El agente del orden
 público que ocupó el o las arma(s) coordinará la entrega de estas al dueño, dentro del período
 establecido.
@@ -1073,7 +1113,6 @@ a quienes un Tribunal con competencia les haya expedido una orden de protección
 soliciten, una Licencia de Armas Especial. Esta licencia especial no tendrá costo alguno y tendrá
 una vigencia temporal de noventa (90) días, disponiéndose que la víctima de violencia doméstica
 o acecho a la que se le otorgue la licencia aquí dispuesta, deberá en este término solicitar la licencia
-
 de armas regular, la cual será expedida libre de costo, siempre y cuando cumpla con los demás
 requisitos de esta Ley. En caso de no someter su solicitud de licencia de armas en el tiempo
 dispuesto deberá entregar cualquier arma de su pertenencia de acuerdo a lo dispuesto en esta Ley
@@ -1105,14 +1144,12 @@ Silenciador, Fabricación, Importación, Distribución, Venta, Posesión y Trans
 L.P.R.A. § 462o)
 
 (a) No se podrá fabricar o hacer fabricar, ofrecer, vender, alquilar, prestar, poseer, usar, traspasar
-o importar un Arma de Asalto Semiautomática. No obstante, esta prohibición no será de aplicación
-a:
-
+o importar un Arma de Asalto Semiautomática. No obstante, esta prohibición no será de
+aplicación a:
 (1) la posesión, uso, transferencia, en Puerto Rico, o importación desde alguna jurisdicción
 de Estados Unidos, por personas con licencia de armas vigente, licencia de armero
 vigente, de aquellas armas de asalto legalmente existentes en cualquier jurisdicción de
 Estados Unidos, conforme a las leyes federales aplicables; o
-
 (2) la fabricación, importación, venta o entrega, por personas con licencia de armero, para
 uso de estas armas en el cumplimiento del deber por los agentes del orden público, del
 Gobierno de Puerto Rico o de Estados Unidos, o para el uso de las Fuerzas Armadas
@@ -1122,7 +1159,6 @@ del Gobierno de Estados Unidos o de Puerto Rico.
 (1) Norinco, Mitchell, y Poly Technologies Avtomat Kalashnikovs (todos los modelos de
 AK);
 (2) Action Arms Israeli Military Industries UZI y Galil;
-
 (3) Beretta Ar70 (SC-70);
 (4) Colt AR-15;
 (5) Fabrique National FN/FAL, FN/LAR, y FNC;
@@ -1130,56 +1166,56 @@ AK);
 (7) Steyr AUG;
 (8) INTRATEC TEC-9, TEC-DC9 y TEC-22;
 (9) Escopetas revolving cylinder, tales como (o similares a) la Street Sweeper y el Striker;
-
 o
 (10) cualquier tipo de arma similar a las antes enumeradas.
+
 Además, será considerada como un arma de asalto semiautomática:
 (1) Rifle semiautomático que pueda ser alimentado mediante retroalimentación por un
-
 abastecedor o receptáculo removible y que contenga más de dos (2) de las siguientes
 características:
-
 (i) culata plegadiza o telescópica;
-(ii) empuñadura de pistola (pistol grip) que sobresale manifiestamente por
-
-debajo de la acción del arma;
+(ii) empuñadura de pistola (pistol grip) que sobresale manifiestamente por debajo
+de la acción del arma;
 (iii) montura para bayoneta;
 (iv) supresor de fuego o rosca para acomodar un supresor de fuego (flash
-
 suppressor); o
 (v) lanzador de granadas, excluyendo los lanzadores de bengalas.
 (2) Una pistola semiautomática que pueda ser alimentada mediante retroalimentación por
 un abastecedor o receptáculo removible y que contenga más de dos (2) de las siguientes
 características:
-(i) un abastecedor o receptáculo de municiones que se fija a la pistola por
-fuera de la empuñadura de la pistola (pistol grip);
-(ii) un cañón con rosca en su punta delantera capaz de aceptar una extensión
-al cañón, supresor de fuego (flash suppressor), agarre para la mano al frente del
+(i) un abastecedor o receptáculo de municiones que se fija a la pistola por fuera de
+la empuñadura de la pistola (pistol grip);
+
+(ii) un cañón con rosca en su punta delantera capaz de aceptar una extensión al
+cañón, supresor de fuego (flash suppressor), agarre para la mano al frente del
 arma o un silenciador;
-(iii) una cubierta que se puede fijar cubriendo parcial o total el cañón
-permitiendo a quien dispara el arma, sujetarla con la mano que no está
-oprimiendo el gatillo y no quemarse;
+
+(iii) una cubierta que se puede fijar cubriendo parcial o total el cañón permitiendo a
+quien dispara el arma, sujetarla con la mano que no está oprimiendo el gatillo y
+no quemarse;
+
 (iv) un peso de manufactura en exceso a cincuenta (50) onzas descargada; o
 (v) una versión semiautomática de un arma automática.
 (3) Una escopeta semiautomática que contenga dos (2) o más de las siguientes
 características:
 (i) culata plegadiza o telescópica;
-(ii) empuñadura de pistola (pistol grip) que sobresale manifiestamente por
-debajo de la acción del arma;
-(iii) abastecedor o receptáculo de municiones fijo con capacidad para más
-de cinco (5) cartuchos; o
-(iv) capaz de recibir un abastecedor o receptáculo de municiones removible.
-(c) No se podrá fabricar o hacer fabricar, ofrecer, vender, alquilar, prestar, poseer, usar,
-traspasar, o importar un silenciador según definido en esta Ley.
+(ii) empuñadura de pistola (pistol grip) que sobresale manifiestamente por debajo
 
-(d) Toda persona que viole las disposiciones de este Artículo incurrirá en delito grave, y
-convicta que fuere será sancionada con pena de reclusión por un término fijo de
-veinticuatro (24) años, sin derecho a sentencia suspendida, a salir en libertad bajo palabra,
-o a disfrutar de los beneficios de algún programa de desvío, bonificaciones o alternativa a
-la reclusión reconocida en esta jurisdicción, debiendo cumplir en años naturales la totalidad
-de la pena impuesta. De mediar circunstancias agravantes, la pena fija establecida podrá
-ser aumentada hasta un máximo de treinta y seis (36) años; de mediar circunstancias
-atenuantes, podrá ser reducida hasta un mínimo de dieciocho (18) años.
+de la acción del arma;
+(iii) abastecedor o receptáculo de municiones fijo con capacidad para más de cinco
+
+(5) cartuchos; o
+(iv) capaz de recibir un abastecedor o receptáculo de municiones removible.
+(c) No se podrá fabricar o hacer fabricar, ofrecer, vender, alquilar, prestar, poseer, usar, traspasar,
+o importar un silenciador según definido en esta Ley.
+(d) Toda persona que viole las disposiciones de este Artículo incurrirá en delito grave, y convicta
+que fuere será sancionada con pena de reclusión por un término fijo de veinticuatro (24) años,
+sin derecho a sentencia suspendida, a salir en libertad bajo palabra, o a disfrutar de los
+beneficios de algún programa de desvío, bonificaciones o alternativa a la reclusión reconocida
+en esta jurisdicción, debiendo cumplir en años naturales la totalidad de la pena impuesta. De
+mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada hasta un
+máximo de treinta y seis (36) años; de mediar circunstancias atenuantes, podrá ser reducida
+hasta un mínimo de dieciocho (18) años.
 No constituirá delito la posesión o uso de estas armas en el cumplimiento del deber por los
 miembros del Negociado de la Policía, y aquellos otros agentes del orden público debidamente
 autorizados a portar armas de fuego conforme se establecen en esta Ley.
@@ -1190,13 +1226,12 @@ La licencia de armas se expedirá de forma digital por el Negociado de la Polic�
 Rico, a través de la plataforma que PRITS designe conveniente para la misma. La licencia de armas
 digital tendrá la misma validez que la expedida de forma física.
 
-La Puerto Rico Innovation & Technology Service, en conjunto con el Departamento de
+La Puerto Rico Innovation & Technology Service en conjunto con el Departamento de
 Seguridad Pública y el Negociado de la Policía de Puerto Rico estarán encargados de designar,
 crear e identificar la plataforma digital a utilizarse a los fines de que los ciudadanos tengan el
 beneficio de obtener la licencia de armas en digital.
 
 CAPÍTULO III
-
 TIRO AL BLANCO
 
 Artículo 3.01. — Facultades y Deberes del Secretario del Departamento de Recreación y
@@ -1215,7 +1250,6 @@ internacional;
 (c) organizar y celebrar anualmente campeonatos de tiro con las armas permitidas por ley;
 (d) nombrar los jueces, anotadores y oficiales de campo que actuarán en los mismos; y seleccionar
 y proveer los trofeos, medallas, o diplomas que se otorguen como premio a los vencedores; y
-
 (e) declarar anualmente un “Campeón Estatal” en cada categoría conforme a la puntuación en cada
 campeonato y publicar una nota de la puntuación obtenida por los primeros seis (6)
 concursantes en cada categoría. El título de campeón lo ostentará el ganador en cada categoría
@@ -1238,35 +1272,38 @@ luego de inspeccionado y aprobado por el Negociado de la Policía. No se podrá 
 de tiro cerrado a una distancia menor de trecientos (300) metros de la berma final o parabalas
 hasta el plantel escolar. El campo de tiro tiene que cumplir con amortiguadores de sonido, si
 está en zona escolar, residencial o comercial.
-No se podrá establecer club o campo de tiro abierto a una distancia no menor de un
-radio de una (1) milla de un plantel escolar con excepción de clubes de tiro preexistentes a la
+No se podrá establecer club o campo de tiro abierto a una distancia no menor de un radio de
+una (1) milla de un plantel escolar con excepción de clubes de tiro preexistentes a la
 promulgación de esta Ley.
-Para propósitos de esta Ley todas las armerías o club de tiro tendrán que cumplir con
-el requisito de doble puerta. Las armerías o los clubes de tiro con campo de tiro cerrado tienen
+
+Para propósitos de esta Ley todas las armerías o club de tiro tendrán que cumplir con el
+requisito de doble puerta. Las armerías o los clubes de tiro con campo de tiro cerrado tienen
 que cumplir con el requisito de la distancia de trescientos (300) metros de la berma final o
 parabalas hasta el plantel escolar.
+
 Sin embargo, las armerías que no tengan campo de tiro no tendrán que cumplir con las
 disposiciones de distancias, pero sí con la disposición de doble puerta.
+
 Todo club u organización que se dedique o quiera dedicarse a la práctica del tiro al
 blanco, suministrará en su solicitud de licencia los datos que a continuación se expresan:
+
 (1) nombre del club u organización;
 (2) localización del polígono;
 (3) descripción de las instalaciones con que cuenta al momento de la solicitud para la
+
 práctica del deporte;
 (4) una lista de los nombres de los dueños del club o todos los directores y oficiales,
+
 incluyendo de cada cual su dirección postal y residencial, edad y ocupación, así como
 una certificación de que el club cuenta con más de veinticinco (25) socios. Todos los
 dueños, directores y oficiales deberán tener una licencia de armas vigente;
 (5) cuando se trate de una corporación o una sociedad, deberá anejar el Certificado de
 Existencia y el Certificado de Cumplimiento (Good Standing) emitido por el
 Departamento de Estado;
-
 (6) certificación de Radicación de Planillas del Departamento de Hacienda (SC6088) y
 Certificación de Deuda del Departamento de Hacienda (SC6096);
-
 (7) un comprobante de Rentas Internas por la cantidad de quinientos (500) dólares, como
 pago por la cuota de solicitud;
-
 (8) un certificado de seguro que mantendrá vigente de “todo riesgo” de responsabilidad
 pública (cubierta amplia) por una cuantía no menor de quinientos mil (500,000)
 dólares, por daños o lesiones corporales (incluso muerte) y daños a la propiedad ajena
@@ -1276,13 +1313,12 @@ Comisionado de Seguros de Puerto Rico. De no haber disponibilidad de cubiertas e
 mercado autorizado, la cubierta podrá ser obtenida por un asegurador de líneas
 excedentes elegible en Puerto Rico.
 No se podrá establecer club de tiro cerrado a una distancia menor a la que dispone esta
-
 Ley. El campo de tiro tiene que cumplir con amortiguadores de sonido, si está en zona escolar,
 residencial o comercial.
 (c) En los casos de la solicitud para la renovación de la licencia para un club de tiro, el club deberá
-cumplir con todos los requisitos dispuestos en el inciso anterior, salvo el inciso (7) y en su
-lugar incluirá un comprobante de Rentas Internas por la cantidad de cien (100) dólares. La
-licencia así renovada tendrá una vigencia de dos (2) años.
+cumplir con todos los requisitos dispuestos en el inciso anterior, salvo el inciso (6) y en su
+lugar incluirá un sello de Rentas Internas por la cantidad de cien (100) dólares. La licencia así
+renovada tendrá una vigencia de dos (2) años.
 (d) El Comisionado podrá denegar la licencia original o la renovación solicitada a cualquier club
 u organización, si la solicitud no cumpliere con todos los requisitos de este Capítulo. En casos
 de incumplimiento por parte de un club de tiro con las medidas impuestas en este Capítulo en
@@ -1309,7 +1345,6 @@ comprobante de Rentas Internas por la cantidad de veinticinco (25) dólares y do
 dos (2) pulgadas por dos (2) pulgadas del menor, a color y donde sus facciones sean claramente
 reconocibles y suficientemente reciente como para mostrar al peticionario en su apariencia real al
 momento de la solicitud. La licencia especial para menores consistirá en un carné impreso con una
-
 franja azul para diferenciarla de las licencias de armas. Esta licencia especial para menores podrá
 ser renovada por períodos adicionales de cinco (5) años, previo los requisitos establecidos en el
 párrafo anterior y el pago de un derecho de diez (10) dólares en un comprobante de Rentas Internas.
@@ -1337,10 +1372,10 @@ entrada de las armas de fuego y/o municiones de los participantes a la competenc
 el correspondiente permiso por parte de la Oficina de Licencias de Armas previo a la entrada
 de las armas de fuego y municiones. Todo participante, acreditará, en documento que bajo
 reglamento habrá de crear la Oficina de Licencias de Armas, que nada le impide poseer armas
+
 conforme a nuestras leyes. La firma de dicho documento por el competidor solicitante,
 constituirá juramento y de brindar información falsa estará sujeto a perjurio y a cualquier otra
 disposición de ley aplicable. Así lo habrá de informar el mismo documento.
-
 (b) Los deportistas que entren armas de fuego a Puerto Rico, deberán además cumplir con la
 legislación federal al efecto. Las municiones podrán ser provistas por cualquier armero dentro
 de los campos de tiro, según la reglamentación estatal y federal aplicable.
@@ -1357,7 +1392,6 @@ de fuego y vender las correspondientes municiones, para el uso exclusivo en sus 
 persona mayor de veintiún (21) años, que tenga y presente una identificación oficial con foto. Bajo
 ninguna circunstancia se permite que dichas armas de fuego y municiones sean retiradas del
 polígono por una persona sin licencia de armas. El armero deberá establecer los mecanismos de
-
 seguridad para velar por el fiel cumplimiento de este Artículo. Cualquier desviación por parte del
 armero a lo aquí dispuesto, será una violación al Artículo 6.03 “Prohibición a la Venta de Armas
 de Fuego a Personas sin Licencia” y por parte de la persona sin licencia será una violación al
@@ -1403,7 +1437,6 @@ Artículo 4.01. — Licencia de Armero; Informes de Transacciones. (25 L.P.R.A. 
 licencia de armero expedida por el la Oficina de Licencias de Armas. Dichas licencias vencerán
 a partir de un (1) año desde la fecha de su expedición y estarán nuevamente sujetas a las
 formalidades y requisitos de solicitud de esta Ley. Las licencias de armeros estarán sujetas a
-
 la aprobación y certificación de la Oficina de Licencias de Armas, previa inspección, sobre las
 medidas de seguridad exigidas en la edificación donde esté ubicado el establecimiento. La
 solicitud para renovación de una licencia deberá radicarse con treinta (30) días de antelación a
@@ -1412,21 +1445,24 @@ inglés como “Federal Firearms License” (FFL) y debe ser cónsono con el “
 18 U.S.C. Chapter 44, CFR Part 478; “Arms Export Control Act” 22 U.S.C. Chapter 2778, 27
 CFR Part 479; “National Criminal Background Check System Regulations” 28 CFR Part 25;
 “Nonmailable Firearms” 18 U.S.C. Section 1715.
+
 (b) Toda transacción de armas de fuego y/o municiones realizada por un armero deberá ser inscrita
 en el Registro Electrónico. El Comisionado establecerá por reglamento, el procedimiento a
 seguir, en casos de fuerza mayor o que por razones no atribuibles al armero, este no tenga
 acceso al Registro Electrónico. Independientemente, el armero deberá actualizar la
 información a la mayor brevedad posible.
+
 (c) No se podrá establecer un local para el negocio de armero en cualquier área de zonificación
 residencial, con la excepción de armerías preexistentes a la promulgación de esta Ley.
+
 (d) Ninguna persona natural o jurídica, o entidad afiliada a las anteriores, podrá dedicarse a la
 venta y expendio de bebidas alcohólicas en el mismo lugar donde se dedique al negocio de
 armero. No se podrá establecer un negocio de armero, que a su vez tenga un club de tiro o
 polígono en el mismo lugar, si este no cumple con los requisitos establecidos en el Inciso (b)
 del Artículo 3.02 de esta Ley.
+
 (e) El local donde se pretenda establecer un negocio de armero, deberá cumplir con las siguientes
 medidas de seguridad:
-
 (1) el edificio o local utilizado para almacenar y vender armas de fuego y municiones será
 de concreto armado;
 
@@ -1453,10 +1489,8 @@ disponible para cualquier investigación que el Negociado de la Policía realice
 cuarto (1/4) de pulgada o rejas de acero de no menos de tres octavos (3/8) pulgadas de
 grueso o superior a lo anterior, lo cual evite el fácil acceso a las armas de fuego y
 municiones donde almacenará las armas de fuego y municiones;
-
 (7) tendrá extintores de incendios; y
 (8) tendrá que proveer el terminal electrónico, acceso al internet y cualquier otro equipo
-
 necesario para acceder al Registro Electrónico. El Comisionado establecerá por
 reglamento los requisitos mínimos que deberá tener el terminal electrónico.
 (f) Los armeros a quienes la Oficina de Licencias de Armas no les hubiese certificado el haber
@@ -1479,6 +1513,7 @@ el armero notificará de inmediato al Negociado de Armas, Alcohol, Tabaco y Expl
 por sus siglas en inglés) y al Comisionado por los medios y en la forma que este determine por
 reglamento. El Comisionado procederá de inmediato a investigar para determinar si existen
 motivos fundados para la formulación de cargos criminales y/o la cancelación de la licencia de
+
 armas. No obstante, todo lo anterior en este párrafo, la persona con licencia de armas que le
 fue denegada la transacción tendrá derecho a solicitar una reconsideración. Toda persona con
 licencia de armero que dejare de notificar según lo dispuesto en los párrafos (g) y (h) anteriores,
@@ -1499,12 +1534,13 @@ que proveerá la Oficina de Licencias de Armas para estos propósitos.
 
 (b) Toda persona natural que solicite una licencia de armero deberá tener una licencia de armas
 vigente. En caso de que sea una persona jurídica quien solicite una licencia de armero, todos
-
 sus directores, oficiales y dueños deberán tener una licencia de armas vigente. En ambos casos,
 será requisito adicional que sean ciudadanos de Estados Unidos.
+
 (c) Toda persona natural que solicite una licencia de armero deberá someter una Certificación de
 Radicación de Planillas del Departamento de Hacienda (SC 6088) y una Certificación de
 Deuda de Departamento de Hacienda (SC 6096);
+
 (d) Si el peticionario es una persona jurídica, la solicitud deberá estar acompañada de una
 resolución corporativa autorizando al firmante a radicar dicha solicitud. Dicha resolución
 corporativa deberá indicar el nombre de la corporación o sociedad, sitio y fecha de su
@@ -1521,6 +1557,7 @@ tan pronto el nuevo director, oficial y/o dueño solicite y reciba una licencia 
 casos, la Oficina de Licencias de Armas expedirá una licencia provisional mientras se efectúa
 el trámite de renovación. Deberá anejar como parte de su solicitud, el Certificado de Existencia
 y el Certificado de Cumplimiento (Good Standing) emitido por el Departamento de Estado.
+
 (e) La licencia de armero deberá ser expedida dentro de sesenta (60) días de radicada la solicitud
 en la Oficina de Licencias de Armas, sin perjuicio de que el Comisionado pueda continuar su
 investigación posteriormente y revocar la licencia si hubiera causa legal para ello.
@@ -1545,7 +1582,6 @@ pulimento, o para efectuar cualquier otro trabajo mecánico, sin que se le muest
 la licencia de armas o permiso provisional, ni aceptará un arma de fuego bajo condición alguna
 que tenga su número de serie mutilado. Tampoco podrá recibir para su reparación,
 modificación, limpieza, grabación, pulimiento o para efectuar cualquier tipo de trabajo
-
 mecánico, un arma propiedad del Estado. La infracción de este inciso por parte del armero
 constituirá falta administrativa, y será sancionada con multa de diez mil (10,000) dólares. En
 el caso de serie mutilada, toda infracción a este Artículo constituirá delito grave y de
@@ -1593,21 +1629,18 @@ pagarán por el almacenamiento y custodia de sus armas y municiones una mensuali
 determinará mediante reglamento. Al establecer el costo de almacenamiento y custodia, se tomarán
 en consideración los costos de operación del Depósito de Armas y Municiones y el manejo de las
 armas y municiones para efectos de recibo, clasificación, custodia y entrega de las mismas. Los
-
 costos a cargarse a los usuarios del Depósito de Armas y Municiones bajo ningún concepto
 excederán los costos reales y razonables por concepto del servicio prestado.
-
 El Comisionado o el encargado del Depósito de Armas y Municiones enviará periódicamente
 a los armeros, según se disponga por reglamento, una factura en la que se indicará el costo del
 almacenamiento y custodia de sus armas, de acuerdo a la utilización del Depósito de Armas y
 Municiones que durante dicho mes haya hecho el armero. La falta de pago por un armero será
 motivo suficiente para que el Comisionado, previa la celebración de una vista formal, pueda
 revocarle la licencia que hubiere expedido.
-
 En el Depósito de Armas y Municiones se almacenarán igualmente, mediante paga, las armas
 de aquellos ciudadanos con licencia de armas que interesen, como medida de seguridad, que sus
 armas sean guardadas temporeramente, sin menoscabo de que dichos ciudadanos puedan optar por
-guardar sus armas en negocios privados de armeros.
+guardar sus armas en negocios privados de armeros.”
 
 CAPÍTULO V
 
@@ -1640,7 +1673,6 @@ por el Departamento de Hacienda (SC 6096).
 
 El Principal Funcionario Ejecutivo de la agencia de seguridad solicitante tendrá que tener una
 licencia de armas vigente como requisito para solicitar esta licencia especial de armas largas para
-
 el transporte de valores. Este será el custodio de las armas largas que le sean autorizadas y será el
 responsable directo del fiel cumplimiento de las disposiciones de este Capítulo.
 
@@ -1688,7 +1720,6 @@ otro requisito que disponga el Comisionado mediante Reglamento.
 
 Una vez el Comisionado certifique que el local del solicitante cumple con los requisitos de
 seguridad exigidos además de los demás requisitos establecidos en este Capítulo, se le expedirá la
-
 licencia especial de armas largas para el transporte de valores solicitada. El negocio del solicitante
 operará únicamente en el local designado, estará y sujeto a inspección del Negociado de la Policía
 o del Negociado de Investigaciones Especiales, y mantendrá la licencia en un sitio visible en su
@@ -1701,6 +1732,7 @@ La licencia especial de armas largas para el transporte de valores permitirá a 
 seguridad tener bajo su control y cuidado un número específico de armas largas, tales como
 escopetas y rifles semiautomáticas, registradas a su nombre en el Registro Electrónico. La agencia
 de seguridad podrá adquirir hasta dos (2) armas largas por cada vehículo blindado que posea la
+
 agencia de seguridad que se dedique al transporte de valores, según certifique el Negociado del
 Transporte y Otros Servicios Públicos.
 
@@ -1737,7 +1769,6 @@ interna.
 El dueño de las armas largas para las cuales se expide una licencia especial de armas largas
 para el transporte de valores lo es la agencia de seguridad. La licencia especial de armas largas
 para el transporte de valores expedida por la Oficina de Licencias de Armas a la agencia de
-
 seguridad no le conferirá al guardia de seguridad derecho alguno sobre dicha arma más allá del
 derecho a portarla mientras se encuentra en las funciones de su empleo previamente establecidas.
 
@@ -1784,19 +1815,19 @@ disponer y mantener un depósito de armas de fuego y municiones son responsables
 forma vicaria por los perjuicios que se causaren con un arma de fuego de su propiedad,
 irrespectivamente de que el mismo sea causado por una persona que no estaba autorizada por la
 agencia a portar el arma, o de que la persona haya actuado intencional o negligentemente; salvo:
+(a) Que la agencia demuestre que el daño fue causado en el ejercicio legítimo de las funciones de
 
-(a) Que la agencia demuestre que el daño fue causado en el ejercicio legítimo de las funciones
-de su agente o que dicho daño fue provocado por la víctima; o
+su agente o que dicho daño fue provocado por la víctima; o
+(b) Que el arma de fuego que causare el daño haya sido robada del depósito de armas y municiones
 
-(b) Que el arma de fuego que causare el daño haya sido robada del depósito de armas y
-municiones de la agencia, y esta demostrare que había tomado todas las medidas de
-seguridad a su alcance para custodiar sus armas, notificando a la Policía de Puerto Rico del
-robo y cumplido con todas las disposiciones de esta Ley.
-
+de la agencia, y esta demostrare que había tomado todas las medidas de seguridad a su alcance
+para custodiar sus armas, notificando a la Policía de Puerto Rico del robo y cumplido con todas
+las disposiciones de esta Ley.
 Cualquier acuerdo o disposición contractual en contravención a este Artículo será nula y se
 tendrá por no puesta.
 
 CAPÍTULO VI
+
 DELITOS
 
 Artículo 6.01. — Agravamiento de las Penas. (25 L.P.R.A. § 466)
@@ -1829,7 +1860,6 @@ arma. Se necesitará una licencia de armero para, además de hacer todo lo antes
 alquilar o importar cualquier arma de fuego, municiones o aquella parte o pieza de un arma de
 fuego donde el fabricante de la misma coloca el número de serie del arma. Toda infracción a este
 Artículo constituirá delito grave y será sancionada con pena de reclusión por un término fijo de
-
 quince (15) años, sin derecho a sentencia suspendida, o a disfrutar de los beneficios de algún
 programa de desvío, bonificaciones o a cualquier alternativa a la reclusión reconocida en esta
 jurisdicción, debiendo cumplir en años naturales la totalidad de la pena impuesta. De mediar
@@ -1878,17 +1908,18 @@ Este delito no aplicará a la venta o entrega de una ametralladora o cualquier o
 que pueda ser disparada automáticamente para uso del Negociado de la Policía y otras Agencias
 de Orden Público.
 
-Artículo 6.05. — Portación, Transportación o Uso de Armas de Fuego sin Licencia. (25
-L.P.R.A. § 466d)
+Artículo 6.05. — Portación, Transportación o Uso de Armas de Fuego o Partes de Armas sin
+Licencia. (25 L.P.R.A. § 466d)
 
-Toda persona que porte, transporte o use cualquier arma de fuego, sin tener una licencia de
-armas vigente, salvo lo dispuesto para los campos de tiro o lugares donde se practica la caza,
-incurrirá en delito grave y convicto que fuere, será sancionada con pena de reclusión por un
-término fijo de diez (10) años, sin derecho a sentencia suspendida, a, o a disfrutar de los beneficios
-de algún programa de desvío, o a cualquier alternativa a la reclusión reconocida en esta
-jurisdicción. De mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada
-hasta un máximo de veinte (20) años; de mediar circunstancias atenuantes, podrá ser reducida hasta
-un mínimo de cinco (5) años.
+Toda persona que porte, transporte o use cualquier arma de fuego, o partes de un arma de
+fuego, según definido en esta Ley, sin tener una licencia de armas vigente, salvo lo dispuesto para
+los campos de tiro o lugares donde se practica la caza, incurrirá en delito grave y convicta que
+
+fuere, será sancionada con pena de reclusión por un término fijo de diez (10) años, sin derecho a
+sentencia suspendida, o a disfrutar de los beneficios de algún programa de desvío, o a cualquier
+alternativa a la reclusión reconocida en esta jurisdicción. De mediar circunstancias agravantes, la
+pena fija establecida podrá ser aumentada hasta un máximo de veinte (20) años; de mediar
+circunstancias atenuantes, podrá ser reducida hasta un mínimo de cinco (5) años.
 
 No obstante, cuando se trate de una persona que (i) esté transportando o portando un arma de
 fuego que está registrada a su nombre, (ii) tenga una licencia de armas expedida a su nombre que
@@ -1933,6 +1964,7 @@ jeringuillas con agujas o cualquier instrumento similar que se considere como un
 incurrirá en delito grave y convicta que fuere, será sancionada con pena de reclusión por un término
 fijo de tres (3) años. De mediar circunstancias agravantes, la pena fija establecida podrá ser
 aumentada hasta un máximo de seis (6) años; de mediar circunstancias atenuantes, podrá ser
+
 reducida hasta un mínimo de seis (6) meses y un (1) día. Las penas que aquí se establecen serán
 sin derecho a sentencia suspendida, o a disfrutar de los beneficios de algún programa de desvío, o
 a cualquier alternativa a la reclusión, reconocidas en esta jurisdicción.
@@ -1956,12 +1988,13 @@ comisión de cualquier delito.
 
 Artículo 6.08. — Posesión de Armas de Fuego sin Licencia. (25 L.P.R.A. § 466g)
 
-Toda persona que sin tener licencia de armas tenga o posea un arma de fuego, incurrirá en
-delito grave, y convicta que fuere será sancionada con pena de reclusión por un término fijo de
-cinco (5) años. De mediar circunstancias agravantes, la pena establecida podrá ser aumentada hasta
-un máximo de diez (10) años; de mediar circunstancias atenuantes, podrá ser reducida hasta un
-mínimo de un (1) año. Se considerará un agravante el que el arma haya sido reportada como robada
-o apropiada ilegalmente, o importada a Puerto Rico de forma ilegal.
+Toda persona que sin tener licencia de armas tenga o posea un arma de fuego o parte de arma
+de fuego, según definido en esta Ley, incurrirá en delito grave y, convicta que fuere, será
+sancionada con pena de reclusión por un término fijo de cinco (5) años. De mediar circunstancias
+agravantes, la pena establecida podrá ser aumentada hasta un máximo de diez (10) años; de mediar
+circunstancias atenuantes, podrá ser reducida hasta un mínimo de un (1) año. Se considerará un
+agravante el que el arma haya sido reportada como robada o apropiada ilegalmente, o importada a
+Puerto Rico de forma ilegal.
 
 Toda persona que cometa cualquier otro delito estatuido que implique el uso de violencia
 mientras lleva a cabo la conducta descrita en este articulado, no tendrá derecho a sentencia
@@ -1970,19 +2003,21 @@ a la reclusión reconocida en esta jurisdicción.
 
 En caso de que el poseedor del arma demuestre que:
 (a) el arma de fuego en su posesión está registrada a su nombre;
-
 (b) tiene una licencia de armas expedida a su nombre que está vencida o expirada;
 (c) no se le impute la comisión de delito grave que no implique el uso de violencia;
 (d) no se le impute la comisión de delito menos grave que implique el uso de violencia, y;
 (e) el arma de fuego en su posesión no esté alterada ni mutilada, dicha persona incurrirá
 en una falta administrativa y será sancionada con una multa fija de dos mil quinientos
 dólares ($2,500.00).
+
 Toda persona que esté en posesión de una arma de fuego sin tener licencia para ello que no
 cumpla con los requisitos (a) y (b) del párrafo anterior, pero que cumpla con los requisitos (c), (d)
 y (e), y que además pueda demostrar con preponderancia de la prueba que advino en posesión de
+
 dicha arma de fuego por vía de herencia o legado, y que el causante de quien heredó o adquirió el
 arma por vía de legado tuvo en vida una licencia de armas incurrirá en una falta administrativa que
 será sancionada con una multa fija de dos mil quinientos (2,500.00) dólares.
+
 En caso de que el poseedor del arma demuestre con prueba fehaciente que posee una licencia
 de armas, aunque vencida, y que solicitó su renovación dentro del término provisto por esta Ley,
 no será culpable de delito alguno. Si no ha solicitado su renovación dentro del término máximo
@@ -2016,7 +2051,6 @@ Artículo 6.10. — Posesión o Venta de Accesorios para Silenciar. (25 L.P.R.A.
 Toda persona que tenga en su posesión, venda, tenga para la venta, preste, ofrezca, entregue o
 disponga de cualquier instrumento, dispositivo, artefacto o accesorio que silencie o reduzca el
 ruido del disparo de cualquier arma de fuego, incurrirá en delito grave, y convicta que fuere, será
-
 sancionada con pena de reclusión por un término fijo de doce (12) años, sin derecho a sentencia
 suspendida, o a disfrutar de los beneficios de algún programa de desvío, o a cualquier alternativa
 a la reclusión reconocida en esta jurisdicción. De mediar circunstancias agravantes, la pena fija
@@ -2067,13 +2101,13 @@ Artículo 6.13. — Informes de Asistencia Médica a Personas Heridas. (25 L.P.R
 Cualquier persona, incluyendo profesionales de la salud, que practique una curación de una
 herida de bala o quemadura producida por pólvora, así como cualquier otra herida resultante del
 disparo de cualquier arma de fuego, independientemente de dónde se realiza, deberá notificar tal
-
 novedad al Negociado de la Policía. En el caso de que sea en un hospital o institución similar, la
 persona notificará al administrador o persona a cargo de la institución, para que éste notifique a
 las autoridades. De igual forma se procederá cuando se detecte la presencia de un proyectil,
 munición o cualquier parte de estos en el cuerpo de la persona atendida. La falta de notificación
 de la prestación de este servicio constituirá delito menos grave, y convicta que fuere la persona,
 será sancionada con pena de multa de hasta cinco mil (5,000) dólares. El Comisionado investigará
+
 todo informe de curaciones, procediendo a consultar con el ministerio público para la radicación
 de cargos criminales de justificarse y llevará un registro detallado del resultado de éstos a los fines
 levantar estadísticas sobre informes de curaciones.
@@ -2172,6 +2206,7 @@ de algún programa de desvío, o a cualquier alternativa a la reclusión reconoc
 jurisdicción. De mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada
 hasta un máximo de veinte (20) años; de mediar circunstancias atenuantes, podrá ser reducida hasta
 un mínimo de cinco (5) años. Si la persona se apropiare ilegalmente, de más de un arma de fuego
+
 o si la persona fuese reincidente de delito conforme a lo dispuesto en el Artículo 73 de la Ley 146-
 2012, según enmendada, conocida como “Código Penal de Puerto Rico”, la pena se duplicará.
 
@@ -2217,6 +2252,7 @@ Toda persona que conspirare para traficar de forma ilegal, en armas de fuego o m
 convicta que fuere, será sancionada con pena de reclusión por un término fijo de diez (10) años,
 sin derecho a sentencia suspendida, beneficios de programas de desvío o a cualquier alternativa a
 reclusión. De mediar circunstancias agravantes, la pena fija establecida podrá ser aumentada hasta
+
 un máximo de veinte (20) años; de mediar circunstancias atenuantes, podrá ser reducida hasta un
 mínimo de cinco (5) años.
 
@@ -2253,7 +2289,6 @@ presenten una licencia de armas vigente, de armero, o evidencia de ser un agente
 
 Toda infracción a lo dispuesto en el párrafo anterior constituirá delito grave y será sancionada
 con pena de reclusión por un término fijo de cinco (5) años. De mediar circunstancias agravantes,
-
 la pena fija establecida podrá ser aumentada hasta un máximo de diez (10) años; de mediar
 circunstancias atenuantes, podrá ser reducida hasta un mínimo de tres (3) años. Se considerará
 como circunstancia agravante al momento de fijarse la sentencia, incurrir en la venta de
@@ -2266,6 +2301,7 @@ concedidas bajo esta Ley.
 Este delito no aplicará a la venta de municiones dentro de un polígono por parte de un armero
 a una persona de dieciocho (18) años integrante del Negociado de la Policía de Puerto Rico o de
 la Policía Municipal o veintiún (21) años, dependiendo de las respectivas circunstancias, y que
+
 tenga y presente una identificación gubernamental con foto y que alquile un arma de fuego para
 su uso en el polígono, según establecido en el Artículo 3.05 de esta Ley.
 
@@ -2299,7 +2335,6 @@ pasajero. La línea aérea requerirá del pasajero y le suministrará al Negocia
 Puerto Rico el nombre del pasajero, dirección, teléfono y demás información de contacto, además
 de la cantidad, tipo, calibre y datos de registro de las armas y/o municiones que este transporte
 dentro de los límites territoriales de Puerto Rico. El Negociado de la Policía de Puerto Rico
-
 utilizará la información suministrada para corroborar que dicho transporte cumple con las leyes y
 reglamentos aplicables en Puerto Rico. Esta notificación se hará de conformidad a la
 reglamentación que el Negociado de la Policía de Puerto Rico adopte para hacer cumplir los
@@ -2313,6 +2348,7 @@ al efecto, expedida por el Comisionado.
 
 La violación de cualquier obligación aquí establecida constituirá un delito grave que será
 sancionada con pena de reclusión por un término fijo de doce (12) años y pena de multa no menor
+
 de dos mil (2,000) dólares ni mayor de diez mil (10,000) dólares. De mediar circunstancias
 agravantes, la pena fija establecida podrá ser aumentada hasta un máximo de veinticuatro (24)
 años; de mediar circunstancias atenuantes, podrá ser reducida hasta un mínimo de seis (6) años.
@@ -2351,7 +2387,6 @@ o poseedor de dicha edificación o vehículo, y por aquellas personas que ocupen
 edificio o estructura donde se encontrare tal ametralladora, arma de funcionamiento automático o
 escopeta de cañón cortado, y que tengan la posesión mediata o inmediata de la misma. Esta
 presunción no será de aplicación en los casos que se trate de un vehículo de servicio público que
-
 en ese momento estuviere transportando pasajeros mediante paga, o que se demuestre que se trata
 de una transportación incidental o de emergencia.
 
@@ -2368,7 +2403,6 @@ Las disposiciones de este Artículo no aplicarán a los agentes del orden públi
 cumplimiento de sus funciones oficiales.
 
 CAPÍTULO VII
-
 DISPOSICIONES FINALES
 
 Artículo 7.01. — Licencia de Caza. (25 L.P.R.A. § 467)
@@ -2396,23 +2430,23 @@ llegan, rótulos visibles en español e inglés que digan lo siguiente:
 
 “ADVERTENCIA SOBRE ARMAS DE FUEGO
 
-Toda persona, no autorizada a poseer armas bajo las leyes de Puerto Rico y que no
-posea un permiso válido para poseer o portar armas en un Estado, territorios, enclaves,
-posesiones o cualquier jurisdicción estadounidense, que traiga consigo o en su equipaje un
-arma de fuego, tendrá que notificarlo a la oficina de Seguridad de Puertos y a un agente del
-Negociado de la Policía a su llegada para solicitar una Licencia de Armas. El no cumplir
-con esta notificación podrá conllevar pena de reclusión. La oficina de Seguridad de Puertos
-y/o un agente del Negociado de la Policía le orientará sobre cómo proceder con su arma.”
+Toda persona, no autorizada a poseer armas bajo las leyes de Puerto Rico y que no posea un
+permiso válido para poseer o portar armas en un Estado, territorios, enclaves, posesiones o
+cualquier jurisdicción estadounidense, que traiga consigo o en su equipaje un arma de fuego, tendrá
+que notificarlo a la oficina de Seguridad de Puertos y a un agente del Negociado de la Policía a su
+llegada para solicitar una Licencia de Armas. El no cumplir con esta notificación podrá conllevar
+pena de reclusión. La oficina de Seguridad de Puertos y/o un agente del Negociado de la Policía
+le orientará sobre cómo proceder con su arma.”
 
 “FIREARMS' WARNING
 
-Every person, not authorized to have firearms under Puerto Rico laws, and who does
-not hold a valid weapons permit issued in any State, enclave, possession or territory of the
-United States of America, who brings a firearm with him/her or in his/her luggage, must
-give immediate notice to the Ports Authority Security Office and an officer of the Police
-Bureau of Puerto Rico upon arrival. Noncompliance with this notice may carry prison
-penalties. The Ports Authority Security Office and/or an Authorized Agent will inform you
-on how to proceed with your weapon.”
+Every person, not authorized to have firearms under Puerto Rico laws, and who does not hold
+a valid weapons permit issued in any State, enclave, possession or territory of the United States of
+America, who brings a firearm with him/her or in his/her luggage, must give immediate notice to
+the Ports Authority Security Office and an officer of the Police Bureau of Puerto Rico upon arrival.
+
+Noncompliance with this notice may carry prison penalties. The Ports Authority Security Office
+and/or an Authorized Agent will inform you on how to proceed with your weapon.”
 
 Artículo 7.04. — Campaña Publicitaria Educativa. (25 L.P.R.A. § 467c)
 
@@ -2456,6 +2490,7 @@ armas. Para ello, será necesario que el coleccionista obtenga Licencia de Armas
 disposiciones de esta Ley. Las Armas de Fuego Antiguas, según definido bajo esta Ley, que en
 origen careciesen de número de serie por su manufacturero, estarán exentas del requisito de
 registración, según definido en esta Ley, pero deben estar registradas en el Registro Electrónico
+
 acompañada de tres (3) fotografías distintas que detallen sus particularidades. No se requerirá
 marcar o alterar en forma alguna el Arma de Fuego Antigua. De ser utilizada el Arma de Fuego
 Antigua para cometer cualquier delito, la misma se considerará como arma de fuego no inscrita.
@@ -2479,7 +2514,6 @@ estas no podrán venderse, permutarse, donarse, cederse o destruirse si no han t
 dos (2) años desde la fecha en que fueron depositadas en el Depósito de Armas y Municiones del
 Negociado de la Policía de Puerto Rico. El dinero recibido por la venta se destinarán
 exclusivamente para la Oficina del Registro de Armas del Negociado de la Policía. Toda arma de
-
 fuego que fehacientemente se haya probado su utilización en la comisión de un delito grave será
 entregada al Comisionado para que este, o esta, destruya la misma, mediante la reglamentación
 dispuesta al efecto.
@@ -2572,7 +2606,6 @@ fuego, para que registre dicha arma en el Registro Electrónico. El Comisionado 
 reglamento todo lo relacionado al procedimiento de este requisito de registro, incluyendo la
 verificación de los antecedentes penales del dueño de manera electrónica en el archivo digital
 “National Instant Criminal Background Check System” (NICS). El incumplimiento con el
-
 registro de las armas de caza que a su vez sean armas de fuego en el Registro Electrónico puede
 conllevar la imposición de penas por las violaciones a los delitos aplicables en este Ley. El
 Secretario del Departamento de Recursos Naturales y Ambientales deberá proveer al
@@ -2580,6 +2613,7 @@ Negociado de la Policía toda la información que contenga su registro interno p
 información pueda ser corroborada y determinar el incumplimiento del requisito de registro
 aquí impuesto a los dueños de armas de caza que a su vez sean armas de fuego en el Registro
 Electrónico.
+
 (i) El Negociado de la Policía continuará utilizando el Registro Electrónico creado al amparo de
 la Ley 404, supra, ajustado a las disposiciones de esta Ley, por lo cual toda transacción inscrita,
 tanto de licencia, permiso como de armas de fuego continuará en el Registro y no será requisito
@@ -2597,6 +2631,7 @@ que de cualquier otro medio ilegal llegue a su poder y que constituya posesión 
 acusado ni procesado por infringir estatuto o ley alguna que penalice dicha posesión ilegal o
 contraria a la ley. La amnistía aquí establecida se limita estrictamente a la posesión incidental para
 la entrega de ésta. El Negociado de la Policía, en colaboración con otras entidades gubernamentales
+
 y organizaciones sin fines de lucro, establecerán los centros de acopio autorizados a recibir armas
 de fuego y municiones conforme a lo dispuesto en este Artículo. El horario de operación de los
 centros de acopio no podrá extenderse después de las 6:00 pm.
@@ -2620,7 +2655,6 @@ Artículo 7.23. — Cláusula de Separabilidad. (25 L.P.R.A. § 461 nota)
 
 Si cualquier parte, cláusula, párrafo, artículo, o sección de esta Ley fuere declarada
 inconstitucional, o nula, por un tribunal competente, la sentencia a tal efecto dictada no afectará,
-
 perjudicará ni invalidará el resto de la misma. El efecto de dicha sentencia quedará limitado a la
 cláusula, párrafo, artículo, sección o parte de la misma que así hubiere sido declarada nula o
 inconstitucional.
@@ -2661,14 +2695,20 @@ aprobación.
 Tabla de Contenido
 
 Capítulo I Disposiciones Preliminares ………………………………………. 3
-Capítulo II Licencia y Reglamentación ……………………………………….. 8
-Capítulo III Tiro al Blanco ……………………………………………………… 26
-Capítulo IV Negocio de Armero………………………………………………… 30
-Capítulo V Agencias de Seguridad que Transporten Valores …………………. 35
-Capítulo VI Delitos……………………………………………………………… 39
-Capítulo VII Disposiciones Finales ……………………………………………… 51
+Capítulo II
+Capítulo III Licencia y Reglamentación ……………………………………….. 9
+Capítulo IV
+Capítulo V Tiro al Blanco ……………………………………………………… 28
+Capítulo VI
+Capítulo VII Negocio de Armero………………………………………………… 32
 
-Nota: Esta Tabla de Contenido no forma parte de la “Ley de Armas de Puerto Rico de 2020,
+Agencias de Seguridad que Transporten Valores …………………. 37
+
+Delitos……………………………………………………………… 41
+
+Disposiciones Finales ……………………………………………… 53
+
+Nota: Esta Tabla de Contenido no forma parte de la “Ley de Armas de Puerto Rico de 2020”,
 se incluye aquí para la facilidad de los usuarios de este documento.
 
 Nota. Este documento fue compilado por personal de la Oficina de Gerencia y Presupuesto del Gobierno de
