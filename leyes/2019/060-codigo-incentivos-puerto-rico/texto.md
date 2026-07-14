@@ -33,7 +33,8 @@ Ley Núm. 65 de 17 de julio de 2025
 Ley Núm. 67 de 18 de julio de 2025
 Ley Núm. 175 de 19 de diciembre de 2025
 Ley Núm. 180 de 19 de diciembre de 2025
-Ley Núm. 38 de 19 de marzo de 2026)
+Ley Núm. 38 de 19 de marzo de 2026
+Ley Núm. 128 de 14 de julio de 2026)
 
 Para adoptar el “Código de Incentivos de Puerto Rico”; consolidar las decenas de decretos,
 incentivos, subsidios, reembolsos, o beneficios contributivos o financieros existentes;
@@ -46,8 +47,8 @@ estabilidad, certeza y credibilidad al Gobierno de Puerto Rico en todo lo relaci
 inversión privada; mejorar la competitividad económica de Puerto Rico, añadir una nueva
 Sección 5 a la Ley Núm. 135 de 9 de mayo de 1945, según enmendada, conocida como la
 “Exención Contributiva a Porteadores Públicos de Servicios de Transporte Aéreo”; enmendar
-el Artículo 8 de la Ley Núm. 7 de 4 de marzo de 1955, según enmendada, conocida como la
 
+el Artículo 8 de la Ley Núm. 7 de 4 de marzo de 1955, según enmendada, conocida como la
 “Exención Contributiva de Zonas Históricas”; derogar el Artículo 61.240 de la Ley Núm. 77
 de 19 de junio de 1957, según enmendada, conocida como “Código de Seguros de Puerto
 Rico”; enmendar el Artículo 6 de la Ley Núm. 72 de 21 de junio de 1962, según enmendada,
@@ -92,8 +93,8 @@ h) Nuevo Modelo Contributivo que reduce las tasas contributivas;
 i) Acuerdo con compañía China Yingke para desarrollar complejo turístico cultural en la
 
 isla;
-j) Expansión de la Empresa puertorriqueña LinkActiv;
 
+j) Expansión de la Empresa puertorriqueña LinkActiv;
 k) Inversión millonaria de empresa italiana COPAN en Aguadilla;
 l) Expansión de Air Master en Barceloneta;
 m) Filmación de película Primal, cuya producción generará 737 empleos directos y sobre
@@ -104,6 +105,7 @@ o) La llegada de barcos cruceros al puerto de Ponce;
 p) El barco Freedom of the Seas establece su puerto base en San Juan;
 q) Acuerdo con AirBNB para promocionar la isla;
 r) Reuniones del Gobernador con ejecutivos de Google, Linkedin, Gap, Facebook, Uber
+
 y otras multinacionales para incentivar inversión en Puerto Rico.
 s) Ley 120-2018 que promueve la transformación de la Autoridad de Energía Eléctrica;
 t) Sobre 6 Alianzas Público Privadas adelantadas para comenzar a operar pronto;
@@ -114,6 +116,7 @@ v) La construcción de District Live! En el Distrito de Convenciones;
 w) La expansión de empresas como Pan Pepín, Rock Solid, Stryker, COPAN y Sartorius;
 x) El establecimiento de Uber Eats en la isla;
 y) La aprobación del Nuevo Modelo Contributivo, que incentiva la economía local y hace
+
 justicia a los contribuyentes; y
 z) La aprobación de la “Ley de Desarrollo de Oportunidades de Desarrollo Económico de
 
@@ -544,9 +547,9 @@ esta Ley, si deposita un diez (10) por ciento de sus fondos
 provenientes de su actividad económica incentivada en
 instituciones bancarias o cooperativas con presencia en Puerto
 Rico.
-Independiente de lo dispuesto específicamente en sus secciones particulares, las
-actividades incentivadas por este Código les aplicarán los principios rectores aquí dispuestos
-y deberán ser verificados, a fin de obtener el Certificado de Cumplimiento correspondiente.
+Independiente de lo dispuesto específicamente en sus secciones particulares, las actividades
+incentivadas por este Código les aplicarán los principios rectores aquí dispuestos y deberán ser
+verificados, a fin de obtener el Certificado de Cumplimiento correspondiente.
 (c) Informe Anual de Efectividad de Incentivos. — El DDEC analizará la efectividad de los
 incentivos y otras herramientas de desarrollo económico que se hayan utilizado durante el Año
 Fiscal previo del Gobierno de Puerto Rico, y someterá copia de tal informe antes de 1 de abril
@@ -3755,7 +3758,11 @@ Salud del Gobierno de Puerto Rico. En esta modalidad del Plan de Salud del Gobie
 Médico Cualificado deberá cumplir con los requisitos de las ciento ochenta (180) horas, pero
 la labor no se tendrá que ofrecer gratuitamente y se podrá ofrecer como empleado o contratista
 independiente de la persona o entidad contratante con el Plan de Salud del Gobierno de Puerto
-Rico.
+Rico. Estos servicios también podrán ser ofrecidos como parte de un contrato con la
+Corporación del Fondo del Seguro del Estado, la Administración de Compensaciones por
+Accidentes de Automóviles, la Administración de Servicios de Salud Mental y Contra la
+Adicción y/o el Programa de Salud Correccional del Departamento de Corrección y
+Rehabilitación.
 El Secretario del DDEC podrá establecer mediante el Reglamento de Incentivos, carta
 circular o determinación administrativa, los requisitos de servicios comunitarios que se
 requieren en este Código. El Secretario del DDEC solicitará y considerará las propuestas del
@@ -3769,18 +3776,17 @@ determinar que éste resulta en beneficio de los mejores intereses económicos y
 del pueblo de Puerto Rico.
 (2) Los criterios para determinar si la concesión del Decreto resulta en beneficio para los
 mejores intereses económicos y sociales del pueblo de Puerto Rico son los siguientes:
+
 (i) Impacto económico de la concesión del Decreto.
 (ii) Las especialidades o subespecialidades que el médico solicitante posee
+
 o que se encuentra en proceso de obtener como parte de un programa de
 residencia acreditado.
-
 (iii) Si existe en Puerto Rico una escasez de médicos especialistas de ese tipo
 y la cantidad de médicos de esa especialidad o subespecialidad que se
 encuentran ofreciendo servicios en Puerto Rico.
-
 (iv) Las áreas geográficas a las que el médico presta o prestará servicios.
 (3) Se entenderá que un Decreto resulta en beneficio de los mejores intereses económicos
-
 y sociales del pueblo de Puerto Rico cuando:
 (i) El médico posea alguna especialidad, o esté completando su residencia
 para obtenerla, y el Secretario de Salud ha indicado que para dicha
@@ -3812,6 +3818,7 @@ Individuo Residente de Puerto Rico;
 (iii) cese de ejercer su profesión a Tiempo Completo en Puerto Rico;
 (iv) no cumpla con proveer las horas anuales de servicios comunitarios que
 se requieren en la Sección 2023.02(b) de este Código; o
+
 (v) no cumpla con cualquier otro requisito establecido en este Código o
 mediante el Reglamento de Incentivos, carta circular o determinación
 administrativa.
@@ -3819,7 +3826,6 @@ administrativa.
 (b) De ser revocado un Decreto por las razones antes establecidas, el individuo vendrá obligado a
 remitirle al Departamento de Hacienda una suma equivalente a todas las contribuciones no
 pagadas por concepto de ingresos sobre los Ingresos Elegibles y sobre los Dividendos Elegibles
-
 de Médicos Cualificados por los tres (3) Años Contributivos anteriores a la revocación del
 Decreto o por el término total de la duración del Decreto, el que sea menor. Dicho pago se
 remitirá no más tarde de sesenta (60) días luego de la fecha de efectividad de la revocación del
@@ -3857,13 +3863,13 @@ conocimientos, destrezas educativas e insertarse como parte de una cultura empre
 abierta al empresarismo, que le permitan el máximo desarrollo y desempeño profesional y
 social, así como asegurar su bienestar socioeconómico, y promover el desarrollo y el logro de
 sus aspiraciones como ciudadanos puertorriqueños.
+
 El Secretario del DDEC establecerá mediante el Reglamento de Incentivos los criterios
 y requisitos aplicables a las solicitudes de internado disponiéndose que los participantes serán
 estudiantes de nivel técnico, vocacional, subgraduado, graduado o post-graduado que hayan
 completado al menos un semestre académico conducente al grado correspondiente, y se
 encuentren matriculados en instituciones debidamente acreditadas. De la misma forma, el
 Secretario del DDEC establecerá mediante el Reglamento de Incentivos los criterios y
-
 requisitos aplicables a primeras experiencias de empleo y otras iniciativas que promuevan el
 empresarismo, una cultura emprendedora y la innovación, así como su alcance y
 funcionamiento.
@@ -3871,7 +3877,7 @@ funcionamiento.
 Económicos.
 
 Sección 2025.02. — Programas de "Empresarismo Master" para nuevos empresarios
-adultos mayores. — (13 L.P.R.A. § 45172) [Nota: Enmendado por la Ley 38-2026]
+adultos mayores. — (13 L.P.R.A. § 45172) [Nota: Enmendado por la Ley 175-2025]
 
 (a) Será política pública del Gobierno de Puerto Rico promover y facilitar el pleno desarrollo de
 los adultos mayores, por medio de la educación y capacitación de éstos para que puedan
@@ -3912,12 +3918,10 @@ Sección 2026.01. — Cuenta Mi Futuro. — (13 L.P.R.A. § 45181)
 
 (a) A los efectos de este subcapítulo, el término “Cuenta Mi Futuro” significará un fideicomiso
 creado u organizado por el Gobierno de Puerto Rico bajo las leyes del Gobierno de Puerto Rico
-
 para el beneficio exclusivo de estudiantes del sistema de educación pública del Gobierno de
 Puerto Rico que cumplan con los siguientes requisitos, los cuales deberán hacerse constar en
 el documento constitutivo del fideicomiso:
 (1) La cuenta será para beneficio exclusivo de estudiantes que se matriculen en el sistema
-
 de educación pública del Gobierno de Puerto Rico, comenzando desde el grado Kínder.
 La cuenta podrá estar disponible para estudiantes que cursen estudios en escuelas
 privadas en Puerto Rico, sujeto a la reglamentación a ser emitida por el Secretario del
@@ -3951,6 +3955,7 @@ común, pero manteniendo una contabilidad separada para cada cuenta.
 (7) El balance total de la Cuenta Mi Futuro será distribuido a cada beneficiario después de
 graduarse de escuela superior. Dichos fondos se podrán utilizar únicamente para
 sufragar estudios universitarios, técnicos o vocacionales, o como capital inicial para su
+
 propio negocio y se distribuirán en armonía con el reglamento que a esos efectos
 apruebe el Secretario del DDEC, en consulta con la AAFAF, conforme a lo dispuesto
 en el inciso (d) de esta Sección.
@@ -3958,7 +3963,6 @@ en el inciso (d) de esta Sección.
 establecidos en el reglamento para recibir las distribuciones de la cuenta, deje de ser
 residente de Puerto Rico previo a graduarse de escuela superior, o fallezca antes de que
 le sea distribuido la totalidad de los fondos en la cuenta, la Cuenta Mi Futuro quedará
-
 inactiva y el balance disponible se distribuirá a las personas que contribuyen, prorrata
 en función a sus correspondientes aportaciones; disponiéndose que el dinero aportado
 por el Gobierno de Puerto Rico revertirá al Fondo General para uso en el programa de
@@ -4001,15 +4005,12 @@ de esta Sección, cualquier Persona con una oficina o establecimiento bona fide 
 Puerto Rico que lleve o pueda llevar a cabo las siguientes actividades de servicios, dentro o
 fuera de Puerto Rico, que, a su vez, se consideren Servicios de Exportación o Servicios de
 Promotor:
-
 (1) investigación y desarrollo;
 (2) publicidad y relaciones públicas;
 (3) consultoría económica, ambiental, tecnológica, científica, gerencial, de mercadeo,
-
 recursos humanos, informática y auditoría;
 (4) asesoramiento sobre asuntos relacionados con cualquier industria o negocio;
 (5) Industrias Creativas según definidas por la Sección 1020.09 de este Código, incluyendo
-
 la venta de taquillas fuera de Puerto Rico o la venta de taquillas que sean compradas
 por turistas en Puerto Rico, así como los ingresos relacionados a la transmisión o la
 venta de derechos de una grabación para audiencias fuera de Puerto Rico, de
@@ -4036,10 +4037,13 @@ Rico;
 contabilidad, finanzas, contribuciones, auditoría, mercadeo, ingeniería, control de
 calidad, recursos humanos, comunicaciones, procesamiento electrónico de datos y
 otros servicios gerenciales centralizados;
+
 (15) servicios educativos y de adiestramiento;
 (16) servicios hospitalarios y de laboratorios, incluyendo servicios de Turismo Médico y
+
 facilidades de telemedicina;
 (17) banca de inversiones y otros servicios financieros que incluyen, pero no se limitan a,
+
 servicios de: (a) manejo de Activos; (b) manejo de inversiones alternativas; (c) manejo
 de actividades relacionadas con inversiones de capital privado; (d) manejo de fondos
 de cobertura o fondos de alto riesgo; (e) manejo de fondos de capital (pools of capital);
@@ -4048,7 +4052,6 @@ de activos; y (g) servicios de administración de cuentas en plica, siempre que 
 extranjeras provean tales servicios;
 (18) centros de mercadeo que se dediquen principalmente a proveer, mediante cargos por
 arrendamiento, por servicios u otro tipo de cargos, espacio y servicios tales como:
-
 servicios secretariales, de traducción y de procesamiento de información,
 comunicaciones, servicios de mercadeo, telemercadeo y otros servicios de consultoría
 a empresas fuera de Puerto Rico, incluyendo compañías de exportación y mercadeo,
@@ -4081,6 +4084,7 @@ requisito o condición para que un servicio se considere un servicio para export
 tomando en consideración la naturaleza de los servicios prestados, los beneficiarios
 directos o indirectos y cualquier otro factor que sea pertinente para lograr los objetivos
 de este capítulo.
+
 (c) Se considerará que los servicios, incluyendo los Servicios de Exportación, tienen un Nexo con
 Puerto Rico cuando éstos tengan alguna relación con Puerto Rico, incluyendo servicios
 relacionados con lo siguiente:
@@ -4093,7 +4097,6 @@ judiciales de los Tribunales de Puerto Rico;
 (3) cabildeo sobre Leyes de Puerto Rico, reglamentos y otros pronunciamientos
 administrativos. Para estos fines, cabildeo significa cualquier contacto directo o
 indirecto con oficiales electos, empleados o agentes del Gobierno de Puerto Rico, sus
-
 agencias, instrumentalidades, corporaciones públicas o municipios, con el propósito de
 intentar influir sobre cualquier acción o determinación del Gobierno de Puerto Rico,
 sus agencias, instrumentalidades, corporaciones públicas o municipios;
@@ -4101,13 +4104,16 @@ sus agencias, instrumentalidades, corporaciones públicas o municipios;
 (5) cualquier otra actividad, situación o circunstancia que tenga relación con Puerto Rico
 y que se designe en el Reglamento de Incentivos u otro pronunciamiento,
 determinación administrativa o carta circular.
+
 (d) El Secretario del DDEC podrá incluir en el Reglamento de Incentivos cualquier otro criterio,
 requisito o condición para que se considere un Servicio de Exportación, tomando en
 consideración la naturaleza de los servicios que se presten, los beneficiarios directos o
 indirectos de los servicios y cualquier otro factor que sea pertinente para lograr los objetivos
 de este Código.
+
 (e) Los Servicios de Promotor se pueden tratar como Servicios de Exportación,
 independientemente de que tales servicios tengan un Nexo con Puerto Rico.
+
 (f) Un Negocio Elegible que presta Servicios de Exportación o Servicios de Promotor podrá,
 además, dedicarse a cualquier otra actividad o industria o negocio, siempre que mantenga en
 todo momento un sistema de libros, registros, documentación, contabilidad y facturación que
@@ -4115,17 +4121,20 @@ claramente demuestre, a satisfacción del Secretario de Hacienda, los ingresos, 
 en los que se incurran en la prestación de los Servicios de Exportación o Servicios de Promotor.
 La actividad que sea producto de la prestación de servicios como empleado no califica como
 negocio elegible.
+
 (g) No obstante lo dispuesto en cualquier otra ley, los requisitos de licenciamiento relacionados
 con servicios profesionales no aplicarán a ningún Negocio Elegible, ni a sus socios,
 accionistas, empleados u oficiales, siempre y cuando los servicios que se ofrezcan no se
 provean a Personas Domésticas. El Negocio Elegible deberá cumplir con las leyes y los
 requisitos de licenciamiento aplicables en la jurisdicción a donde exporte sus servicios.
+
 (h) El Secretario del DDEC establecerá en el Reglamento de Incentivos las circunstancias y
 condiciones bajo las cuales se designará un Negocio Elegible. Para propósitos de este Capítulo,
 cualquier solicitante que reciba, o haya recibido, beneficios o incentivos contributivos bajo la
 Ley 20-2012, según enmendada, la Ley 73-2008, según enmendada, la Ley 135-1997, según
 enmendada, la Ley Núm. 8 de 24 de enero de 1987, según enmendada, cualquier otra ley de
 incentivos contributivos anterior o posterior, o cualquier otra ley especial del Gobierno de
+
 Puerto Rico, que provea beneficios o incentivos similares a los provistos en este Capítulo,
 según determine el Secretario del DDEC, en consulta con el Secretario de Hacienda, se
 considerará un Negocio Elegible.
@@ -4138,35 +4147,30 @@ Puerto Rico que se dedique o pueda dedicarse al tráfico o a la exportación de 
 companies), que devengue no menos del ochenta por ciento (80%) de su ingreso bruto:
 (1) de la venta a Personas Extranjeras, para su uso, consumo o disposición fuera de Puerto
 Rico, de productos que compre el Negocio Elegible para la reventa;
-
 (2) de comisiones derivadas de la venta de productos para su uso, consumo o disposición
 fuera de Puerto Rico; sin embargo, se dispone que ninguna parte del ingreso derivado
 de la venta o reventa de productos para su uso, consumo o disposición en Puerto Rico
 se considerará Ingreso de Comercio de Exportación;
-
 (3) de la venta de productos fabricados o cultivados por pedido, a Personas Extranjeras,
 para su uso, consumo o disposición fuera de Puerto Rico;
-
 (4) de la venta o distribución a Personas fuera de Puerto Rico de productos intangibles,
 tales como patentes, derechos de autor, contenido digital, marcas comerciales, entre
 otros;
-
 (5) del almacenamiento, la transportación y la distribución de productos y artículos que
 pertenecen a terceras personas (hubs);
-
 (6) de la distribución comercial y mercantil de productos que se manufacturen o cultiven
 en Puerto Rico para jurisdicciones fuera de Puerto Rico;
-
 (7) de operaciones de ensamblaje, embotellado y empaque de productos para exportación;
 (8) cualquier otra actividad de tráfico comercial internacional que se incluya en el
-
 Reglamento de Incentivos, tomando en consideración la naturaleza de las actividades
 que se lleven a cabo, los beneficios directos o indirectos de la actividad comercial para
 Puerto Rico, y cualquier otro factor que sea pertinente para lograr los objetivos de este
 Código por entender que tal tratamiento es en el mejor interés y para el bienestar
 económico y social de Puerto Rico.
+
 (b) Una actividad elegible se considerará que es una actividad de Comercio de Exportación
 siempre y cuando no tenga Nexo con Puerto Rico.
+
 (c) Se considerará que las actividades de Comercio de Exportación tienen un Nexo con Puerto
 Rico cuando éstas tengan alguna relación con Puerto Rico, incluyendo actividades relacionadas
 con lo siguiente:
@@ -4174,9 +4178,11 @@ con lo siguiente:
 (2) cualquier otra actividad, situación o circunstancia que el Secretario del DDEC designe
 por el Reglamento de Incentivos u otro pronunciamiento, determinación administrativa
 o carta circular que tenga relación con Puerto Rico.
+
 (d) El Secretario del DDEC establecerá en el Reglamento de Incentivos las circunstancias y
 condiciones bajo las cuales se designará que un negocio es un Negocio Elegible. Para
 propósitos de esta Sección, cualquier solicitante que reciba o haya recibido beneficios o
+
 incentivos contributivos para la exportación de bienes y servicios similares a los provistos en
 esta Sección bajo Leyes de Incentivos Anteriores o posteriores a la Ley 20-2012, según
 enmendada, la Ley 73-2008, según enmendada, la Ley 135-1997, según enmendada, la Ley 8
@@ -4203,12 +4209,12 @@ a que tales pagos se consideren totalmente de fuentes dentro de Puerto Rico, se 
 siguientes reglas:
 (i) Contribución a Personas Extranjeras No Dedicadas a Industria o Negocio en
 Puerto Rico-Imposición de la Contribución.
-Se impondrá, cobrará y pagará una contribución de doce por ciento
-(12%) para cada Año Contributivo, en lugar de la contribución impuesta por las
-Secciones 1091.01 y 1091.02 del Código de Rentas Internas de Puerto Rico,
-sobre el monto de tales pagos recibidos o implícitamente recibidos, por toda
-corporación o sociedad extranjera no dedicada a industria o negocio en Puerto
-Rico, procedente exclusivamente de fuentes dentro de Puerto Rico.
+Se impondrá, cobrará y pagará una contribución de doce por ciento (12%) para
+cada Año Contributivo, en lugar de la contribución impuesta por las Secciones
+1091.01 y 1091.02 del Código de Rentas Internas de Puerto Rico, sobre el
+monto de tales pagos recibidos o implícitamente recibidos, por toda corporación
+o sociedad extranjera no dedicada a industria o negocio en Puerto Rico,
+procedente exclusivamente de fuentes dentro de Puerto Rico.
 (ii) Retención en el Origen de la Contribución en el Caso de Personas Extranjeras
 que sean Entidades no Dedicadas a Industria o Negocio en Puerto Rico. Todo
 Negocio Exento que tenga la obligación de realizar pagos a personas no
@@ -4221,15 +4227,14 @@ ingresos, los gastos, las deducciones y las concesiones de Servicios de Promotor
 Contributivo en el cual tales partidas se reconocen en el Código de Rentas Internas. Sin
 embargo, el Secretario del DDEC, en consulta con el Secretario de Hacienda, podrá permitir,
 mediante el Reglamento de Incentivos, un método de reconocimiento de tales partidas en
+
 aquellos casos en que las condiciones que aplicarían a una Entidad que sea Afiliada, según
 dicho termino se define en la Sección 1020.01 de este Código, se cumplan después del Año
 Contributivo en el cual el ingreso sería de otro modo reconocido en el Código de Rentas
 Internas.
-
 (d) Limitación de Beneficios. — Si a la fecha de la presentación de la solicitud de Decreto,
 conforme a las disposiciones de este Código, un Negocio Exento estuviera dedicado a proveer
 Servicios de Exportación o Servicios de Promotor para los cuales se conceden los beneficios
-
 de este Capítulo o haya estado dedicado a tal actividad en cualquier momento durante el
 período de tres (3) Años Contributivos anteriores a la fecha de someter la solicitud, el cual se
 denomina “período base”, el Negocio Exento podrá disfrutar de la tasa fija de contribución
@@ -4279,7 +4284,6 @@ vencido su Decreto, se considerará realizada de su Ingreso de Servicios de Expo
 fecha de la distribución ésta no excede del balance no distribuido de las utilidades y los
 beneficios acumulados, provenientes de su Ingreso de Exportación de Servicios, a menos que
 tal Negocio, al momento de la declaración, elija distribuir el dividendo o beneficio, total o
-
 parcialmente, de otras utilidades o beneficios. La cantidad, el año de acumulación y el carácter
 de la distribución hecha de las utilidades y los beneficios provenientes del Ingreso de
 Exportación de Servicios será la designada por tal Negocio mediante notificación enviada con
@@ -4287,11 +4291,11 @@ el pago de ésta a sus accionistas, miembros o socios, y al Secretario de Hacien
 declaración informativa en la forma que establezca el Código de Rentas Internas de Puerto
 Rico.
 (1) En los casos de Entidades que a la fecha del comienzo de operaciones como Negocios
-
 Exentos tengan utilidades o beneficios acumulados, las distribuciones de dividendos o
 beneficios que se realicen a partir de tal fecha se considerarán hechas del balance no
 distribuido de tales utilidades o beneficios, pero una vez éste quede agotado por virtud
 de tales distribuciones, se aplicarán las disposiciones de este apartado.
+
 (g) Deducción y arrastre de pérdidas netas en operaciones. —
 (1) Deducción por pérdidas corrientes en las que se incurran en actividades no cubiertas
 por un Decreto. — Si un Negocio Elegible que posea un Decreto otorgado bajo este
@@ -4307,27 +4311,24 @@ de Promotor, ésta se podrá utilizar únicamente contra otros ingresos de las o
 atribuibles a tales servicios cubiertos por tal Decreto.
 (3) Deducción por arrastre de pérdidas de años anteriores. — Se concederá una deducción
 por arrastre de pérdidas incurridas en años anteriores, según se dispone a continuación:
-
 (i) El exceso sobre las pérdidas deducibles según el párrafo (2) de este
 apartado podrá ser arrastrado contra el Ingreso de Servicios de
 Exportación de años contributivos subsiguientes. Las pérdidas se
 arrastrarán en el orden en que se incurrieron.
-
 (ii) Una vez vencido el período del Decreto para propósitos de contribución
 sobre ingresos, las pérdidas netas en las que se incurran en la operación
 cubierta por el Decreto, así como cualquier exceso de la deducción
 permitida bajo el párrafo dos (2) de este apartado que esté arrastrando
 el Negocio Elegible a la fecha de vencimiento de tal período, se podrán
 deducir contra cualquier ingreso tributable en Puerto Rico, sujeto a las
+
 limitaciones que provee el Código de Rentas Internas de Puerto Rico.
 Tales pérdidas se considerarán como que se incurrieron en el último Año
 Contributivo en que el Negocio Elegible que posea un Decreto
 conforme a esta Sección disfrutó de la tasa contributiva descrita en el
 apartado (a) de esta Sección, conforme a los términos del Decreto.
-
 (iii) El monto de la pérdida neta en operaciones que se tomará en el Año
 Contributivo y que se arrastre en años posteriores se computará
-
 conforme a las disposiciones del Código de Rentas Internas de Puerto
 Rico.
 
@@ -4367,6 +4368,7 @@ el origen una contribución igual a aquella impuesta en el inciso (i) anterior.
 las disposiciones de este Código, un Negocio Elegible estuviera dedicado a la actividad
 de Comercio de Exportación, conforme al párrafo (1), apartado (a) de la Sección
 2031.02 de este Código, o haya estado dedicado a tal actividad en cualquier momento
+
 durante el período de tres (3) Años Contributivos anteriores a la fecha de someter la
 solicitud, el cual se denomina como “Período Base de Comercio de Exportación”, el
 Negocio Elegible podrá disfrutar de la tasa fija de contribución sobre ingreso que
@@ -4374,25 +4376,21 @@ dispone esta Sección, únicamente en cuanto al incremento del ingreso neto de l
 actividad que genere sobre el ingreso neto promedio del Período Base, el cual se
 denomina “Ingreso de Período Base de Comercio de Exportación” para fines de este
 apartado.
-
 (2) Para determinar el Ingreso de Período Base de Comercio de Exportación se tomará en
 cuenta el ingreso neto de cualquier Negocio Antecesor del negocio solicitante. Para
 estos propósitos “Negocio Antecesor” incluirá cualquier operación, actividad, industria
 o negocio que lleve a cabo otro negocio y que haya sido transferido, o de otro modo
 adquirido, por el negocio solicitante, y sin considerar si estaba en operaciones bajo otro
 nombre legal, o bajo otros dueños.
-
 (3) El ingreso atribuible al Ingreso de Período Base de Comercio de Exportación estará
 sujeto a las tasas de contribución sobre ingresos que dispone el Código de Rentas
 Internas de Puerto Rico, y la distribución de las utilidades y los beneficios provenientes
 de tal ingreso no calificará para el tratamiento dispuesto en el apartado (c) de esta
 Sección.
-
 (4) El Ingreso de Período Base de Comercio de Exportación será ajustado, reduciendo
 dicha cantidad por un veinticinco por ciento (25%) anualmente, hasta que sea reducido
 a cero (0) para el cuarto año contributivo de aplicación de los términos del decreto del
 negocio exento bajo este Código.
-
 (d) Distribuciones de utilidades y beneficios. —
 (1) Regla General: Los accionistas, socios o miembros de un Negocio Exento que posea
 un Decreto otorgado conforme a este Capítulo no estarán sujetos a contribución sobre
@@ -4402,10 +4400,13 @@ distribuciones subsiguientes del Ingreso de Comercio de Exportación que efectú
 cualquier corporación o Entidad que tribute como corporación o cualquier sociedad
 también estarán exentas de toda tributación.
 (2) Las distribuciones que se describen en este apartado serán excluidas también del:
+
 (i) ingreso neto sujeto a contribución básica alterna de un individuo, para
 propósitos del Código de Rentas Internas de Puerto Rico;
+
 (ii) ingreso neto alternativo mínimo de una corporación, para propósitos del
 Código de Rentas Internas de Puerto Rico; e
+
 (iii) ingreso neto ajustado, según libros de una corporación, para propósitos
 del Código de Rentas Internas de Puerto Rico.
 
@@ -4416,15 +4417,14 @@ fecha de la distribución ésta no excede del balance no distribuido de las util
 beneficios acumulados, provenientes de su Ingreso de Comercio de Exportación, a menos que
 tal Negocio Exento, al momento de la declaración, elija distribuir el dividendo o beneficio,
 total o parcialmente, de otras utilidades o beneficios. La cantidad, el año de acumulación y el
+
 carácter de la distribución hecha de las utilidades y los beneficios provenientes del Ingreso de
 Comercio de Exportación será la designada por tal Negocio Exento mediante notificación
 enviada con el pago de ésta a sus accionistas, miembros o socios, y al Secretario de Hacienda,
 mediante declaración informativa en la forma que establezca el Código de Rentas Internas de
 Puerto Rico.
-
 (f) En los casos de Entidades que a la fecha del comienzo de operaciones como Negocios Exento
 tengan utilidades o beneficios acumulados, las distribuciones de dividendos o beneficios que
-
 se realicen a partir de tal fecha se considerarán hechas del balance no distribuido de tales
 utilidades o beneficios, pero una vez éste quede agotado por virtud de tales distribuciones, se
 aplicarán las disposiciones de este apartado.
@@ -4507,6 +4507,7 @@ Sección 2034.01. — Promotor Cualificado. — (13 L.P.R.A. § 45261)
 Puerto Rico que obtiene un Decreto, y que cumpla con los siguientes requisitos:
 (1) Un Promotor Cualificado tendrá que ser dueño, accionista, miembro o empleado a
 Tiempo Completo de una Entidad que tenga un Decreto de Servicios de Promoción, y
+
 podrá llevar a cabo gestiones para establecer Negocios Nuevos en Puerto Rico
 conforme al incentivo que provee este Capítulo.
 (2) Para obtener la designación de Promotor Cualificado, el Promotor presentará ante el
@@ -4514,7 +4515,6 @@ Secretario del DDEC una petición juramentada que demuestre que cumple con los
 requisitos que se disponen en esta Sección. El Secretario del DDEC la evaluará en un
 período de treinta (30) días a partir de la radicación de la solicitud, salvo que medie
 justa causa. Si el Secretario del DDEC determina que el Promotor cumple con los
-
 criterios establecidos y ha pagado los derechos correspondientes, emitirá una
 notificación al Promotor. El Secretario del DDEC mantendrá un registro electrónico de
 Promotores Cualificados que será público y accesibles en el Portal.
@@ -4554,6 +4554,7 @@ Internas de Puerto Rico.
 un proveedor de servicios que haya comparecido ante el DDEC o alguna de sus
 agencias adscritas como representante de un solicitante de un Decreto conforme a este
 Código y que genere ingresos del Negocio Nuevo en Puerto Rico por esos u otros
+
 servicios previo a o luego de su establecimiento en Puerto Rico. No obstante, el
 Promotor Cualificado no podrá desempeñarse o haberse desempeñado como
 Profesional Certificado para el Nuevo Negocio en Puerto Rico o participar en el
@@ -4561,7 +4562,6 @@ proceso de preparación de los estados financieros, planillas de contribución s
 ingresos, o en la emisión de informes anuales del Nuevo Negocio en Puerto Rico.
 (8) El incentivo total disponible al Promotor Cualificado consta de hasta un cincuenta por
 ciento (50%) de la cuantía que ingrese al Fondo de Incentivos Económicos y se
-
 transfiera a Invest Puerto Rico Inc. por razón de la contribución sobre ingresos que se
 haya pagado al Secretario de Hacienda por el Negocio Nuevo en Puerto Rico. El
 incentivo se pagará por un máximo de diez (10) años contributivos desde la fecha en
@@ -4597,6 +4597,7 @@ Un Asegurador Internacional, Plan de Activos Segregados, o Compañía Tenedora d
 Asegurador Internacional se considerará como Negocio Elegible para acogerse a los beneficios de
 este Capítulo siempre que se trate de cualquier Entidad que esté incorporada u organizada
 conforme a las leyes de Puerto Rico, de los Estados Unidos o de un país extranjero, o una unidad
+
 de tal Entidad, autorizada para hacer negocios en Puerto Rico, si cumple con las disposiciones del
 Subcapítulo D de este Capítulo y del Capítulo 61 del Código de Seguros.
 
@@ -4639,10 +4640,10 @@ Decreto bajo este Capítulo y que cumplan con las disposiciones de la “Ley del
 Financiero Internacional”.
 (4) Las disposiciones de la Sección 1062.08 del Código de Rentas Internas de Puerto Rico,
 que imponen la obligación de retener en el origen una contribución sobre ingresos en
+
 caso de pagos realizados a Personas Extranjeras que sean individuos, no serán de
 aplicación a intereses, cargos por financiamiento, dividendos o participación en
 beneficio de sociedades que se hayan recibido de Entidades Financieras Internacionales
-
 que posean un Decreto bajo este Capítulo y que cumplan con las disposiciones de la
 “Ley del Centro Financiero Internacional”.
 (5) Las disposiciones de la Sección 1062.11 del Código de Rentas Internas de Puerto Rico,
@@ -4684,6 +4685,7 @@ Municipios Autónomos” [Nota: Derogada y sustituida por la Ley 107-2020, “C�
 (c) Contribuciones sobre la propiedad mueble e inmueble. — Las Entidades Financieras
 Internacionales estarán setenta y cinco por ciento (75%) exentas de la imposición de
 contribuciones sobre la propiedad que impone la “Ley de Contribución Municipal sobre la
+
 Propiedad” [Nota: Derogada y sustituida por el Libro VII, Cap. II de la Ley 107-2020, “Código Municipal de Puerto
 Rico”] incluyendo los bienes muebles e inmuebles, tangibles e intangibles, que les pertenezcan.
 
@@ -4734,7 +4736,6 @@ Derogada y sustituida por el Libro VII, Cap. III de la Ley 107-2020, “Código 
 (5) Las cantidades que reciba una Persona Extranjera que no esté dedicada a industria o
 negocio en Puerto Rico como beneficios o intereses de cualquier clase con arreglo a un
 contrato de seguro de vida o de una anualidad que emita un Asegurador Internacional,
-
 estarán exentas del pago de contribuciones sobre ingresos a tenor con las Secciones
 1000.01 et seq. del Código de Rentas Internas de Puerto Rico y del pago de patentes
 municipales, conforme a la “Ley de Patentes Municipales” [Nota: Derogada y sustituida por el
@@ -4782,10 +4783,10 @@ ingreso por concepto de los pagos hechos a corporaciones o sociedades extranjera
 dedicadas a industria o negocio en Puerto Rico, no serán aplicables a la cantidad de
 cualesquiera beneficios o intereses que se reciban con arreglo a un contrato de seguro
 de vida o de anualidad, ni a los intereses (incluyendo el descuento por originación,
+
 cartas de crédito y otras garantías financieras), dividendos, participaciones en las
 ganancias de sociedades, distribución en liquidación total o parcial, u otras partidas de
 ingresos similares a éstos, que se reciban de un Asegurador Internacional o de una
-
 Compañía Tenedora del Asegurador Internacional que cumpla con el Artículo 61.040
 del Código de Seguros.
 (10) El ingreso que derive una Persona Extranjera que sea un individuo, no dedicado a
@@ -4827,9 +4828,9 @@ propiedad de una Persona Extranjera que sea un individuo, y cualesquiera bonos,
 pagarés u otras obligaciones de deuda de un Asegurador Internacional o de una
 Compañía Tenedora de un Asegurador Internacional que cumpla con el Artículo 61.040
 del Código de Seguros que sean propiedad una Persona Extranjera que sea un
+
 individuo, estarán exentas de las contribuciones sobre caudales relictos y sobre
 donaciones que imponen esas Secciones.
-
 (c) Patentes Municipales y Otros Impuestos Municipales. —
 (1) Los Aseguradores Internacionales o las Compañías Tenedoras de Aseguradores
 Internacionales que cumplan con el Artículo 61.040 del Código de Seguros estarán
@@ -4876,9 +4877,9 @@ de Capital Privado serán responsables por la contribución sobre ingresos atrib
 su participación distribuible en el ingreso del Fondo de Capital Privado o del Fondo de
 Capital Privado de Puerto Rico, con excepción del Banco de Desarrollo Económico,
 que estará exento de tributación si así lo dispone su ley orgánica. En los casos de
+
 Inversionistas Acreditados que no sean Inversionistas Acreditados Residentes, el
 Fondo de Capital Privado o el Fondo de Capital Privado de Puerto Rico retendrá en su
-
 origen la contribución correspondiente y la remitirá al Departamento de Hacienda. En
 ambos casos la contribución se pagará de acuerdo con las siguientes reglas:
 
@@ -4924,9 +4925,9 @@ dispuesta por el Código de Rentas Internas de Puerto Rico. En aquellas
 instancias en que, dentro de noventa (90) días contados a partir de la
 venta, el Inversionista Acreditado reinvierta la totalidad del rédito bruto
 generado en un Fondo de Capital Privado de Puerto Rico, las ganancias
+
 de capital realizadas por los Inversionistas Acreditados de tales fondos
 no estarán sujetas a ninguna contribución sobre ingresos. Éstas se
-
 informarán por separado al Inversionista Acreditado, conforme a la
 Sección 1071.02 del Código de Rentas Internas de Puerto Rico.
 (iv) Participación distribuible en las pérdidas netas de capital. — La
@@ -4973,9 +4974,9 @@ cada clase.
 (ii) Participación distribuible en ganancias de capital. — La participación
 distribuible de los Socios Gestores o Generales del Fondo de Capital
 Privado o del Fondo de Capital Privado de Puerto Rico en las ganancias
+
 de capital que devengue de tales fondos, pagará una contribución sobre
 ingresos que se computará a base de una tasa fija de dos punto cinco por
-
 ciento (2.5%) en lugar de cualquier otra contribución impuesta por el
 Código de Rentas Internas de Puerto Rico, en el Año Contributivo en
 que ocurre la venta, incluyendo la contribución básica alterna y la
@@ -5017,10 +5018,10 @@ Rentas Internas de Puerto Rico.
 aplicables a los Inversionistas Acreditados que se describen en los
 incisos (iii) y (iv) del párrafo (2) del apartado (a) de esta Sección serán
 aplicables a los ADIR y ECP.
+
 (b) Contribuciones sobre la propiedad. —
 (1) Los Fondos de Capital Privado y los Fondos de Capital Privado de Puerto Rico estarán
 setenta y cinco por ciento (75%) exentos de la imposición de contribuciones sobre la
-
 propiedad que impone la “Ley de Contribución Municipal sobre la Propiedad”,
 incluyendo los bienes muebles e inmuebles, tangibles e intangibles, que les
 pertenezcan.
@@ -5028,6 +5029,7 @@ pertenezcan.
 exentos de la radicación de la correspondiente planilla de contribución sobre la
 propiedad mueble que dispone la Ley 83-1991, según enmendada, conocida como “Ley
 de Contribución Municipal sobre la Propiedad de 1991”.
+
 (c) Contribuciones municipales. —
 (1) Los ingresos que perciban los Fondos de Capital Privado y los Fondos de Capital
 Privado de Puerto Rico, así como las distribuciones que tales Entidades hagan a sus
@@ -5037,11 +5039,11 @@ Municipales”.
 (2) Los Fondos de Capital Privado y los Fondos de Capital Privado de Puerto Rico estarán
 exentos de la radicación de la correspondiente planilla de volumen de negocios que
 dispone la “Ley de Patentes Municipales”.
+
 (d) Deducciones especiales. —
 (1) A partir de que un Fondo de Capital Privado o un Fondo de Capital Privado de Puerto
 Rico haya cumplido con los requisitos de inversión que se proveen en este Capítulo,
 todo Inversionista Acreditado Residente que invierta en:
-
 (i) Un Fondo de Capital Privado podrá tomar una deducción hasta un
 máximo del treinta por ciento (30%) de la base ajustada de su Inversión
 de Capital Privado, según se determine tal base ajustada bajo el Código
@@ -5060,14 +5062,13 @@ deducción para tal Año Contributivo. El máximo que un Inversionista
 Acreditado Residente podrá deducir en un Año Contributivo no
 excederá del quince por ciento (15%) de su ingreso neto antes de la
 deducción.
-
 (ii) Un Fondo de Capital Privado de Puerto Rico podrá tomar una deducción
 hasta un máximo del sesenta por ciento (60%) de la base ajustada de su
 Inversión de Capital Privado, según se determine tal base bajo el Código
+
 de Rentas Internas de Puerto Rico. La deducción estará disponible para
 uso del Inversionista Acreditado Residente en el Año Contributivo en
 que el Fondo haya invertido en todo o en parte la inversión y por los
-
 quince (15) años siguientes. Si el Fondo invierte parcialmente la
 Inversión de Capital Privado, los quince (15) años respecto a tal porción
 se contarán a partir del año en que ésta se invirtió. Cuando la inversión
@@ -13344,11 +13345,11 @@ DESARROLLO DE NUEVOS EMPRESARIOS ADULTOS
 MAYORES Y PARA FOMENTAR LA COLABORACION
 INTERGENERACIONAL EN EL DESARROLLO DE NUEVAS
 EMPRESAS……………………………………………………. 82
-SUBCAPÍTULO F — CUENTA MI FUTURO…………………………………………. 83
+SUBCAPÍTULO F — CUENTA MI FUTURO…………………………………………. 84
 
-CAPÍTULO 3 — Exportación de Bienes y Servicios ……………………………………… 85
+CAPÍTULO 3 — Exportación de Bienes y Servicios ……………………………………… 86
 
-SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 85
+SUBCAPÍTULO A — ELEGIBILIDAD………………………………………………… 86
 SUBCAPÍTULO B — BENEFICIOS CONTRIBUTIVOS……………………………… 90
 SUBCAPÍTULO C — REQUISITOS PARA LA CONCESIÓN DE EXENCIÓN……… 96
 SUBCAPÍTULO D — DISPOSICIONES ESPECIALES………………………………… 96
