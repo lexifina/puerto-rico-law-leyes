@@ -1,0 +1,15 @@
+# Título y exposición de motivos
+
+Ley Núm. 135 de 15 de julio de 2026
+
+Para enmendar los Artículos 2, 3 y 4 de la Ley 21-2021, según enmendada, mejor conocida como "Ley Contra la Venganza Pornográfica de Puerto Rico", a las fines de fortalecer la política publica contra la difusión no consentida de imágenes privadas y la amenaza de divulgación de material explicito; ampliar y precisar las definiciones aplicables, incluyendo el término "tercero"; tipificar coma delito grave la amenaza de difundir, divulgar, revelar, ceder o entregar a terceros material explicito de la víctima o que la involucre, mediante cualquier tipo de comunicación, incluyendo comunicaciones electrónicas o medias de comunicación electrónica o cibernética; y para otros fines relacionados.
+
+EXPOSICION DE MOTIVOS
+
+En la era digital, el desarrollo de las comunicaciones electrónicas, las redes sociales, las aplicaciones de mensajería y otras plataformas de intercambio de información ha transformado la forma en que se crea, conserva, comparte y difunde material íntimo o explicito. Esta realidad tecnológica ha generado nuevas formas de afectación a la intimidad, la dignidad, la honra, la reputación y la vida privada de las personas, particularmente mediante la difusión no consentida de imágenes privadas y la amenaza de divulgar dicho material. La conducta no depende necesariamente de una relación de pareja, ni de un motivo de venganza. Lo jurídicamente relevante es la utilización no autorizada de material explicito de una persona para menoscabar su intimidad o ejercer presión sobre ella.[1]
+
+La Ley 21-2021, según enmendada, ya reconoce que la divulgación, difusión, revelación o cesión no autorizada de material explicito constituye una intromisión indebida en la esfera privada de la víctima. Sin embargo, el desarrollo tecnológico exige atender con mayor precisión la amenaza de divulgar dicho material, aun cuando la divulgación no llegue a consumarse. Una imagen, video, audio o cualquier otro material explicito puede ser reproducido, reenviado, almacenado o publicado mediante múltiples medios en un periodo muy corto de tiempo. Par ello, la amenaza de divulgar material intimo puede producir un efecto coercitivo real sobre la víctima y afectar su libertad decisional, seguridad emocional y expectativa razonable de privacidad.
+
+La amenaza de difundir, divulgar, revelar o ceder a terceros material explicito de una persona sin su autorización constituye una conducta autónomamente lesiva, pues utiliza la intimidad de la víctima como instrumento de presión, intimidación o coacción. El consentimiento para crear, recibir, enviar o intercambiar material intimo no implica autorización para divulgarlo ni para amenazar con divulgarlo. En consecuencia, esta Asamblea Legislativa entiende meritorio revisar la clasificación penal vigente para que la amenaza de divulgación no consentida de material explicito reciba un tratamiento proporcional a la gravedad de la conducta, sin limitar la protección estatutaria a un tipo particular de vinculo entre la víctima y la persona imputada.
+
+DECRETASE POR LA ASAMBLEA LEGISLATIV A DE PUERTO RICO:
