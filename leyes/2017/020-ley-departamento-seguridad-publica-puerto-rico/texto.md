@@ -1,5 +1,10 @@
 «english»
 
+Nota: La Ley 83-2025, “Ley de la Policía de PR” enmendó esta ley y aprobó una nueva Ley orgánica para la Policía.
+Asimismo, la Ley 135-2020, “Ley del Instituto de Ciencias Forenses de PR” enmendó esta ley y aprobó una nueva
+
+ley orgánica para el ICF. De tal forma que se separaron de la “sombrilla” del DSP.
+
 “Ley del Departamento de Seguridad Pública de Puerto Rico”
 
 Ley Núm. 20 de 10 de abril de 2017, según enmendada
@@ -42,15 +47,17 @@ Ley Núm. 86 de 8 de agosto de 2023
 Ley Núm. 126 de 10 de noviembre de 2023
 Ley Núm. 18 de 16 de enero de 2024
 Ley Núm. 64 de 2 de mayo de 2024
+
 Ley Núm. 126 de 5 de agosto de 2024
 Ley Núm. 138 de 8 de agosto de 2024
 Ley Núm. 172 de 26 de agosto de 2024
 Ley Núm. 83 de 30 de julio de 2025
 Ley Núm. 85 de 30 de julio de 2025
 Ley Núm. 123 de 31 de octubre de 2025
-
 Ley Núm. 125 de 7 de noviembre de 2025
-Ley Núm. 9 de 4 de enero de 2026)
+
+Ley Núm. 9 de 4 de enero de 2026
+Ley Núm. 139 de 15 de julio de 2026)
 
 Para establecer el Departamento de Seguridad Pública de Puerto Rico; a los fines de crear un
 nuevo sistema integrado por todos los componentes que administran la seguridad pública
@@ -83,6 +90,7 @@ ciudadanos y residentes para poder gozar del libre ejercicio de sus derechos de 
 residentes deben sentirse seguros y tener la convicción de que el Estado, a través de sus fuerzas de
 seguridad, irá contra quienes no cumplen con las normas establecidas según el estado de derecho
 en resguardo de sus derechos como víctimas. Asimismo, los ciudadanos deben tener la confianza
+
 de que, en caso de una emergencia, el Gobierno estatal estará disponible y listo para prestarle
 auxilio inmediato y adecuado para salvar su vida, su salud, su familia y su propiedad.
 
@@ -92,7 +100,6 @@ hoy se ve amenazado por diversos factores que atentan contra la tranquilidad y e
 ciudadanos a la vez que impiden que estos gocen del libre ejercicio de sus derechos dentro de su
 entorno social. La discusión del tema de seguridad en Puerto Rico se ha centrado principalmente
 en el aspecto social, económico, cultural y político. Conforme los datos estadísticos disponibles
-
 más recientes, la violencia ha ido incrementando a un nivel tal que ha sido necesario incorporar en
 la agenda gubernamental este tema como uno prioritario.
 
@@ -134,6 +141,7 @@ problema de la criminalidad requiere un esfuerzo máximo para desarrollar respue
 eficaces, que sean a la vez consistentes con los grandes avances de la democracia y el respeto a los
 derechos humanos. El tener un personal calificado y adiestrado de forma uniforme para llevar a
 cabo investigaciones criminales y acciones judiciales es vital para enfrentar y combatir la
+
 delincuencia en Puerto Rico. Estamos obligados a maximizar los recursos de seguridad y
 protección consolidando sus esfuerzos e insertándonos en la Seguridad Nacional de Estados
 Unidos. A su vez, debemos crear los medios para que los componentes de los diversos servicios
@@ -142,7 +150,6 @@ preciso profesionalizar al personal de seguridad de Puerto Rico y proveerles los
 adiestramiento necesario para realizar sus funciones de forma eficaz. Debemos contar con agentes
 del orden público con el más alto grado de educación y profesionalismo necesarios para el
 adecuado esclarecimiento de crímenes y que, a la misma vez, exhiban el respeto por los derechos
-
 civiles que todos esperamos de ellos. También debemos garantizar que la evidencia obtenida en
 sus investigaciones sea analizada con el más estricto rigor científico para que el Pueblo viva en la
 tranquilidad de que se hace justicia. Finalmente, es preciso que nuestro profesional de respuesta a
@@ -183,6 +190,7 @@ causándoles sufrimiento y grave daño corporal.
 Ante esta grave situación, tenemos el deber, el compromiso y la entereza de devolverle a esta
 sociedad abatida por el crimen, la fe y confianza que éstos merecen y esperan de este nuevo
 Gobierno. Mediante esta Ley, consolidamos en el Departamento de Seguridad Pública la mayor
+
 parte de las tareas administrativas y le permitimos a los siete (7) Negociados enfocarse en sus
 operaciones para que puedan brindar un mejor servicio a la ciudadanía.
 
@@ -192,7 +200,6 @@ MULTIDIMENSIONAL Y LA ORGANIZACION DE LOS ESTADOS AMERICANOS
 La seguridad pública es un derecho que el Estado debe garantizar a todos sus habitantes,
 ciudadanos y extranjeros (residentes y turistas) para poder gozar de una vida tranquila, en cuanto
 al ejercicio pacífico de todos sus derechos, sin tener que sufrir el avasallamiento de ellos por parte
-
 de terceros, y en caso de que esto suceda, tener la convicción que el Estado utilizará sus estructuras
 contra quienes no cumplen las normas establecidas, en resguardo de las víctimas y ofrecerá pronta
 atención a cualquiera que necesite sus servicios de emergencia.
@@ -242,7 +249,6 @@ fundamentado en la profesionalización de nuestro recurso humano y el liderazgo 
 La transformación gubernamental comprende desde una reinvención en la cultura organizacional
 hasta la visión, compromiso y actitud en los mismos líderes, para desempeñar un proceso de
 liderazgo que promueva y viabilice resultados exitosos. El líder transformacional es uno que
-
 motiva a sus empleados a explorar nuevas y mejores formas de hacer las cosas fomentando la
 proactividad, la productividad y el compromiso con la organización.
 
@@ -266,25 +272,16 @@ humano y los servicios de seguridad que se presentan a la ciudadanía.
 UNA NUEVA VISION – NUESTRA PRIMERA LINEA DE DEFENSA
 
 Es por todo lo antes descrito que la gerencia del componente de seguridad y de respuesta de
-
 emergencia de Puerto Rico en el siglo XXI requiere un enfoque integral. Para lidiar con los riesgos
-
 y amenazas de éste y futuros siglos, Puerto Rico está obligado a maximizar sus recursos de
-
 seguridad y protección; primero consolidando sus esfuerzos e insertándose en la seguridad
-
 nacional y segundo creando los medios para profesionalizar su personal de seguridad y de
-
 respuesta de emergencia para que trabaje en equipo, funcione como un todo y para que mantenga
-
 sus conocimientos y su peritaje continuamente actualizado.
 
 A los fines de que este esfuerzo se convierta en realidad y rinda a la sociedad un servicio de
-
 seguridad de la mayor excelencia, se ha considerado indispensable crear el Departamento de
-
 Seguridad Pública (DSP) como un organismo integrado por las agencias principales que forman
-
 el componente de seguridad pública en Puerto Rico.
 
 Esta iniciativa está cimentada en el firme compromiso de desarrollar una estrategia que
@@ -376,31 +373,23 @@ privadas.
 aumentar la captación de fondos federales e ingresos.
 
 4. Institucionalizar los planes integrados para atender el crimen, la seguridad pública y
-
 salvaguardar vidas y propiedades para asegurar que contemplen las fases de
-
 preparación, respuesta, recuperación y mitigación.
 
 5. Digitalizar e interconectar todos los procesos administrativos, operacionales e
-
 intergubernamentales utilizando la tecnología para una seguridad pública de avanzada.
 
 6. Planificar un DSP que trabaje con la comunicación, transparencia, motivación y
-
 transformación y que se preocupe por la moral, la integridad y el mejor bienestar de
-
 sus integrantes.
 
 7. Optimizar el uso de los recursos gubernamentales para asegurar que los esfuerzos de
-
 nuestros servidores públicos redunden en un mejor servicio directo a la ciudadanía de
-
 manera que tengamos una más rápida respuesta a las llamadas de emergencia, podamos
-
 prevenir más desastres y, cuando sea imposible prevenirlos, podamos salvar más vidas
-
 con una rápida y eficiente respuesta del equipo de seguridad que incluya el desempeño
 eficaz y coordinado de todos sus componentes.
+
 8. Garantizar que todos los residentes de Puerto Rico se sientan tranquilos de que el
 Gobierno tiene una estrategia unificada para velar por su seguridad, investigar el
 crimen, proveerle asistencia de emergencia y garantizar su bienestar en el más amplio
@@ -501,18 +490,21 @@ Rico”, según enmendada, y/o cualquier otro organismo u oficina que en el futu
 sustituya.
 
 (c) “Gobernador” — Significa el Gobernador de Puerto Rico.
+
 (d) “Departamento” o “DSP” — Significa el Departamento de Seguridad Pública que se
-
 crea mediante esta Ley.
-(e) “Junta” —Significa la Junta de Evaluación Médica creada en esta ley.
-(f) “Secretario” — Significa el Secretario del Departamento de Seguridad Pública.
-(g) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario
 
+(e) “Junta” —Significa la Junta de Evaluación Médica creada en esta ley.
+
+(f) “Secretario” — Significa el Secretario del Departamento de Seguridad Pública.
+
+(g) “Técnico de Emergencias Médicas” — Significa persona autorizada por el Secretario
 de Salud y que ha sido entrenada en las fases de la tecnología de emergencia médica
 incluyendo, pero no limitando, a comunicación, cuidado de emergencia al paciente,
 mantenimiento del equipo de trabajo, técnicas y procedimientos de sala de emergencia,
 manejo y transportación de pacientes, conocimientos sobre procedimientos usados en
 obstetricia y asistencia en las emergencias respiratorias y cardíacas.
+
 Los tiempos usados en el presente incluyen también el futuro, y el género masculino incluye
 el femenino, salvo en aquellos casos que tal interpretación resultase absurda. El número singular
 incluye el plural y el plural el singular.
@@ -521,10 +513,9 @@ Artículo 1.03. — Departamento de Seguridad Pública. (25 L.P.R.A. § 3503)
 
 Se crea el Departamento de Seguridad Pública que tendrá, sin limitarse a, las siguientes
 funciones:
-
 (a) Reorganizar, reformar, modernizar y fortalecer nuestros instrumentos de seguridad pública a
-nivel estatal para incrementar su capacidad, eficiencia y efectividad.
 
+nivel estatal para incrementar su capacidad, eficiencia y efectividad.
 (b) Integrar de manera efectiva todos los servicios que ofrece el Departamento y sus Negociados.
 (c) Operar como primera línea de defensa enfocada en prevenir el crimen, atender emergencias y
 
@@ -572,44 +563,33 @@ personal y la de su familia, aún después de haber cesado en dicha posición, m
 estar mental y moralmente capacitado.
 (e) Designará todo el personal que sea necesario para cumplir efectivamente con los propósitos de
 esta Ley.
-
 (f) Será el enlace directo entre el Gobernador y el Departamento de Seguridad Pública.
 (g) Desarrollará políticas de seguridad pública y manejo de emergencias, así como propondrá al
-
 Gobernador acciones, programas y estrategias para el desarrollo de estas políticas.
 (h) Planificará, organizará, supervisará, coordinará, administrará, dirigirá y controlará todas las
-
 actividades que se desarrollen en los Negociados que en virtud de esta Ley se crean.
 (i) Asegurará que el personal del Departamento y sus negociados sea uno altamente capacitado
-
 en asuntos de investigación, seguridad pública y protección a ciudadanos.
 (j) Manejará y supervisará los servicios gerenciales y fiscales, entre otros, de cada uno de los
-
 Negociados.
 (k) Aplicará las leyes, normas, reglamentos, memorandos de entendimiento y directrices
-
 relevantes a los servicios que prestan cada uno de los Negociados.
 (l) Administrará el presupuesto consignado a los Negociados para los servicios que éstos ofrecen
-
 y las proyecciones del mismo.
 (m)Adoptará las reglas y reglamentos que sean necesarios para ejecutar las funciones que le son
-
 delegadas y para el más alto nivel de calidad en los servicios a ser ofrecidos a la ciudadanía.
 (n) Adoptará los reglamentos internos que sean necesarios para garantizar el funcionamiento del
-
 Departamento y para integrar y ofrecer de manera efectiva todos sus servicios.
 (o) Adoptará las reglas y los reglamentos que sean necesarios para establecer los requisitos de
-
 ingreso, obligaciones, responsabilidad y conducta del personal del Departamento.
 (p) Dispondrá por reglamento interno todo lo concerniente a la contratación de los miembros de
-
 la Junta de Evaluación Médica y los procedimientos de esta.
 (q) Junto con el Gobernador de Puerto Rico, establecerá la política pública con respecto a todos
-
 los asuntos de seguridad estatal y nacional, emergencias, desastres e investigación criminal.
-(r) Implementará la política pública establecida por el Gobernador con respecto a todos los asuntos
 
+(r) Implementará la política pública establecida por el Gobernador con respecto a todos los asuntos
 de seguridad, emergencia, desastres, e investigación criminal.
+
 (s) Integrará el sistema de seguridad local al sistema de seguridad nacional de los Estados Unidos.
 (t) Desarrollará e implementará los Planes de Estado incluyendo: Plan Anti-Crimen, Plan de
 
@@ -630,7 +610,6 @@ emergencias, desastres naturales y crisis.
 en conflicto con esta Ley.
 (aa) Debido a que el Secretario conservará su condición de agente del orden público en todo
 momento y de Supervisor de los Negociados en cualquier sitio en que se encontrare dentro de
-
 la jurisdicción del Gobierno de Puerto Rico, podrá utilizar un vehículo oficial asignado. Así
 mismo, tendrá la facultad de reglamentar el uso correcto de los vehículos de motor del
 Departamento de Seguridad Pública, conforme a la función y particularidades de cada uno de
@@ -644,7 +623,7 @@ privada.
 
 Artículo 1.06. — Conformación. (25 L.P.R.A. § 3506)
 
-El Departamento de Seguridad Pública será conformado por seis (6) negociados:
+El Departamento de Seguridad Pública será conformado por cinco (5) negociados:
 (a) Negociado del Cuerpo de Bomberos, será el sucesor del Cuerpo de Bombero que fuera creado
 
 al amparo de la Ley Núm. 43 de 21 de junio de 1988, según enmendada, conocida como “Ley
@@ -653,12 +632,15 @@ del Cuerpo de Bomberos de Puerto Rico”.
 Administración para el Manejo de Emergencias y Desastres creada al amparo de la Ley 211-
 1999, según enmendada, conocida como “Ley de la Agencia Estatal para el Manejo de
 Emergencias y Administración de Desastres de Puerto Rico”.
+
 (c) Negociado del Cuerpo de Emergencias Médicas, será el sucesor del Cuerpo de Emergencias
 Médicas creado al amparo de la Ley 539-2004, según enmendada, conocida como “Ley del
 Cuerpo de Emergencias Médicas del Estado Libre Asociado de Puerto Rico”.
+
 (d) Negociado de Sistemas de Emergencias 9-1-1, será el sucesor de la Junta de Gobierno del
 Servicio 9-1-1 creada al amparo de la Ley 144-1994, según enmendada, conocida como “Ley
 de Llamadas 9-1-1”.
+
 (e) Negociado de Investigaciones Especiales, será el sucesor del Negociado de Investigaciones
 Especiales dispuesto en el Capítulo III del Plan de Reorganización Núm. 5-2011, conocido
 como “Plan Reorganización del Departamento de Justicia de 2011”.
@@ -666,9 +648,9 @@ como “Plan Reorganización del Departamento de Justicia de 2011”.
 Artículo 1.07. — Transferencia de Empleados. (25 L.P.R.A. § 3507)
 
 Todo el personal de los Negociados indicados en el Artículo 1.06, incluyendo los Jefes de
-Agencia, pasarán a formar parte del Departamento de Seguridad Pública. Las disposiciones de
-esta Ley no podrán ser utilizadas como fundamento para el despido de ningún empleado con un
-puesto regular. El personal será asignado de conformidad con los estatutos, reglamentos y normas
+Agencia, pasarán a formar parte del Departamento de Seguridad Pública. Las disposiciones de esta
+Ley no podrán ser utilizadas como fundamento para el despido de ningún empleado con un puesto
+regular. El personal será asignado de conformidad con los estatutos, reglamentos y normas
 administrativas aplicables. De igual forma, toda transacción de personal deberá cumplir con lo
 establecido en la Ley 8-2017, conocida como “Ley para la Administración y Transformación de
 los Recursos Humanos en el Gobierno de Puerto Rico”.
@@ -677,7 +659,6 @@ Los empleados transferidos conservarán todos los derechos adquiridos conforme a
 normas y reglamentos que les sean aplicables, así como los privilegios, obligaciones y estatus
 respecto a cualquier sistema existente de pensión, retiro o fondo de ahorro y préstamo establecidos
 por ley, a los cuales estuvieren acogidos antes de la aprobación de esta Ley. El personal transferido
-
 que sea parte de una unidad apropiada certificada por la Comisión Apelativa del Servicio Público
 conservará ese derecho.
 
@@ -744,8 +725,10 @@ adelantar las funciones del Departamento en beneficio de la sociedad.
 (h) Se encargará de la administración de los Programas de Profesionalización de los Negociados.
 Asimismo, se encargará de las Academias de los Negociados las cuales se integrarán y pasarán
 a ser parte del Centro de Capacitación y Desarrollo de Seguridad Pública.
+
 (i) Coordinará los adiestramientos en beneficio del personal de los distintos Negociados que por
 la presente Ley se crean.
+
 (j) Establecerá adiestramientos especializados para las distintas áreas de los cinco (5) Negociados
 con la ayuda de recursos externos e internos. Como parte de tales adiestramientos, personal
 debidamente cualificado en manejo de crisis de personas con autismo ofrecerá cursos sobre
@@ -755,16 +738,20 @@ Negociado de la Policía de Puerto Rico y de los distintos negociados del Depart
 incluya, de manera compulsoria, un seminario anual de Lenguaje de Señas, a los fines de que
 estos se adiestren y atiendan apropiadamente a las personas sordas, con pérdida auditiva o
 impedimentos del habla.
+
 (k) Brindará seminarios de mediación de conflictos, para lo cual podrán establecer acuerdos
 colaborativos con entidades públicas o privadas, con el propósito de dotar a los miembros de
 los distintos negociados con los conocimientos necesarios para orientar a la ciudadanía en
 aquellas instancias aplicables.
+
 (l) Ofrecerá cursos sobre el manejo del comportamiento suicida, a los fines de que los miembros
 de los distintos negociados puedan, en aquellas instancias aplicables, manejar y controlar con
 mayor preparación las emociones.
+
 (m)Fomentará entre sus miembros principios fundamentales de respeto a la dignidad humana y las
 libertades de una sociedad democrática, buscando que éstos se conviertan en agentes de cambio
 social para Puerto Rico.
+
 (n) Maximizará la actividad en las facilidades de las Academias y, a través de alianzas, procurará
 obtener el máximo rendimiento de los centros docentes.
 
@@ -867,12 +854,10 @@ uniformidad a través de todos los Negociados que tienen regiones.
 10. Adoptar cualquier reglamento interno necesario para la operación de este Comité.
 11. Preparar un informe de progreso detallado cada sesenta (60) días y someterlo a la Oficina del
 Gobernador y en las respectivas secretarías de la Asamblea Legislativa.
-
 12. Analizará los programas de cada agencia y recomendará al Secretario los cambios en la
 estructura de programas y cuentas, con la colaboración de la Oficina de Gerencia y
 Presupuesto, de tal forma que se garantice la permanencia de fondos federales y otros fondos
 especiales.
-
 13. Realizar un inventario de todos los bienes muebles e inmuebles de todas las agencias que
 pasarán a ser de los Negociados del Departamento.
 
@@ -919,7 +904,6 @@ el compartir de información, entre aquel personal autorizado.
 
 El Departamento de Transportación y Obras Públicas y el Departamento de Corrección y
 Rehabilitación (DCR) deberán proveerle a la Oficina de Manejo de Información de Seguridad del
-
 DSP, sin costo, el más amplio acceso a sus recursos de inteligencia, informática y bases de datos.
 Además, se faculta al DSP a llevar a cabo aquellos acuerdos interagenciales que sean necesarios a
 los fines de lograr el más amplio acceso a otras distintas bases de datos y sistemas de información
@@ -970,7 +954,6 @@ laboral o personal que le provoque solicitar los servicios de orientación pasto
 y consejería antes descritos.
 2. Proveer cuidado emocional y espiritual, además de consejería a todas las
 personas que experimentan necesidades físicas, emocionales, espirituales y
-
 otras necesidades en medio de una emergencia, incidente o evento de crisis. Los
 servicios de orientación pastoral se darán si la persona lo solicita.
 3. Intervenir para brindar consuelo y orientación espiritual antes, durante y
@@ -991,6 +974,7 @@ hará con el mayor de los respetos a la dignidad y credos de las personas a serv
 8. Los capellanes que ofrezcan sus servicios deberán contar con la aceptación
 expresa de la persona o personas que recibirán sus servicios, previo a que los
 mismos sean brindados.
+
 (b) Requisitos de los Capellanes
 Los candidatos a Capellanes deberán cumplir con los siguientes requisitos:
 1. Formación teológica o requisito de educación de una institución debidamente
@@ -1009,16 +993,15 @@ una situación de crisis, emergencia, accidente o desastre.
 8. Disposición para tomar cursos de educación continua y adiestramientos de
 manejo de “stress” e incidentes críticos, consejería, manejo de emergencias y
 cualquier tópico relacionado al servicio de capellanía.
+
 (c) Consejo Asesor del Cuerpo Interdenominacional de Capellanes de Puerto Rico.
 El Secretario del Departamento establecerá un Consejo Asesor que le asista en la
 promulgación de cualquier reglamentación que estime necesaria, para lograr la cabal
 consecución de los objetivos de esta Ley, por los cuales se crea el Cuerpo
 Interdenominacional de Capellanes de Puerto Rico, y en la definición de la política
 pública dirigida a ofrecer los servicios de Capellanía en situaciones de emergencia,
-
 desastres naturales, incidentes, eventos de catástrofe o crisis. Este Consejo Asesor,
 estará compuesto por los representantes de las siguientes entidades religiosas:
-
 1. Un representante de la Iglesia Católica;
 2. Un representante de la Fraternidad Pentecostal;
 3. Un representante de la Iglesia Episcopal;
@@ -1028,8 +1011,8 @@ estará compuesto por los representantes de las siguientes entidades religiosas:
 7. Un representante de la Comunidad Musulmana en Puerto Rico;
 8. Un representante de la Iglesia Independiente; y
 9. Un representante de cualquier otra entidad religiosa inscrita en el Departamento
-
 de Estado que interese ser parte del Cuerpo aquí creado.
+
 El Secretario deberá coordinar todos estos esfuerzos con la Oficina del Tercer Sector y Base
 de Fe de La Fortaleza, así como con las respectivas oficinas de bases de fe de los municipios,
 existentes o que en el futuro puedan crearse.
@@ -1038,6 +1021,7 @@ Artículo 1.18. — Uniformes. (25 L.P.R.A. § 3517)
 
 Cada Negociado establecerá mediante Reglamento interno la vestimenta, uniforme y/o equipo
 a ser utilizado por su personal. Queda prohibido que cualquier persona natural o jurídica, sin la
+
 previa autorización del Secretario, incurra en la confección, distribución, venta o el uso de un
 uniforme o parte de este, en cuanto a su color y combinación de prendas exteriores, o de equipo,
 incluyendo el diseño, color e insignias de los vehículos de motor, igual o similar al prescrito para
@@ -1063,7 +1047,6 @@ Artículo 1.20. — Municipios; Asistencia y Hospitalización. (25 L.P.R.A. § 3
 
 Será obligación de los municipios suministrar en sus facilidades hospitalarias sin costo alguno
 la asistencia médica y hospitalización adecuada y las medicinas que necesiten, previa prescripción
-
 facultativa y para su tratamiento, a los miembros del Negociado del Cuerpo de Bomberos, así como
 a sus cónyuges e hijos menores de edad, o hijos de veinticinco (25) años o menos, que estén
 cursando estudios post secundarios u otros dependientes incapacitados. Asimismo, todos los
@@ -1083,7 +1066,7 @@ cuestión del pago correspondiente al deducible.
 
 Artículo 1.21. — Programa Experience del Departamento de Seguridad Pública. [Nota: La Ley
 
-9-2026 añadió este nuevo Art. 1.21 y renumeró los subsiguientes]
+9-2026 añadió este nuevo Art. 1.21 y renumeró los subsiguientes. Enmendado por la Ley 139-2026]
 
 El Secretario creará el Programa Experience del Departamento de Seguridad Pública, un
 programa clasificado como programa educativo, preventivo y de reclutamiento (EPR) diseñado
@@ -1091,7 +1074,9 @@ estratégicamente para jóvenes de 15 a 18 años donde vivirán diferentes exper
 preventivas a través de los Negociados del Departamento: Negociado del Cuerpo de Bomberos de
 Puerto Rico, Negociado del Cuerpo de Emergencias Médicas de Puerto Rico, Negociado para el
 Manejo de Emergencias y Administración de Desastres, Negociado del Sistema de Emergencias
-9-1-1 y el Negociado de Investigaciones Especiales.
+9-1-1, el Negociado de Investigaciones Especiales, y la Policía de Puerto Rico, el Cuerpo de
+Vigilantes de Recursos Naturales y Ambientales y el Departamento de Corrección y
+Rehabilitación.
 
 Este programa se desarrollará e implementará en todas las regiones que conforman el
 Departamento de Seguridad Pública y será confeccionado de forma tal que no interrumpa o
@@ -1111,14 +1096,18 @@ Como parte del Programa Experience, el Secretario diseñará e implementará los
 educativos, así como requisitos de servicio comunitario para los participantes. El participante que
 haya completado los módulos educativos y las horas de servicio comunitario requeridos obtendrá
 el privilegio de estar en una lista especial como participante del programa. Al surgir alguna
-convocatoria para un puesto en algún Negociado, el participante del Programa Experience que se
-incluya en la lista, obtendrá una bonificación especial que serán sumadas a la puntuación total
-obtenida en su evaluación para ingreso a cualquiera de los Negociados.
+convocatoria para un puesto en algún Negociado, la Policía de Puerto Rico, el Cuerpo de Vigilantes
+de Recursos Naturales y Ambientales y/o el Departamento de Corrección y Rehabilitación, el
+participante del Programa Experience que se incluya en la lista, obtendrá una bonificación especial
+que será sumada a la puntuación total obtenida en su evaluación para ingreso a cualquiera de los
+Negociados.
 
 Todos los Comisionados de los respectivos Negociados del Departamento de Seguridad
-Pública tienen el deber y la responsabilidad de fomentar la colaboración y brindar las herramientas
-necesarias para promover la implementación del Programa Experience en todas las regiones que
-conformarán el Departamento de Seguridad Pública.
+Pública, el Superintendente de la Policía de Puerto Rico, el Secretario del Departamento de
+Recursos Naturales y Ambientales y el Secretario del Departamento de Corrección y
+Rehabilitación, tienen el deber y la responsabilidad de fomentar la colaboración y brindar las
+herramientas necesarias para promover la implementación del Programa Experience en todas las
+regiones que conformarán el Departamento de Seguridad Pública.
 
 Artículo 1.22. — Tarjeta de Identificación (25 L.P.R.A. § 3519a) [Nota: El Art. 1 de la Ley 79-2018
 
@@ -1127,6 +1116,7 @@ añadió este Artículo como Art. 1.21, la Ley 9-2026 lo renumeró como Art. 1.2
 Con el propósito de viabilizar el ofrecimiento de los servicios médicos gratuitos otorgados
 en el Artículo 1.19 de la presente Ley, se autoriza al Secretario a emitir tarjetas de identificación
 válidas para los cónyuges, hijos menores de edad, hijos menores de veintiún (21) años que estén
+
 cursando estudios post secundarios o dependientes incapacitados de los miembros Negociado del
 Cuerpo de Bomberos de Puerto Rico. Además del nombre, la fecha de nacimiento y una fotografía
 del destinatario, la tarjeta de identificación deberá incluir el nombre del miembro del Negociado
@@ -1145,8 +1135,8 @@ con el funcionamiento interno y administrativo de la agencia, deberán cumplir c
 de la Ley Núm. 170 del 12 de agosto de 1988, según enmendada, conocida como “Ley de
 Procedimiento Administrativo Uniforme” [Nota: Derogada y sustituida por la Ley 38-2017].
 
-* [Nota: La Ley 83-2025, “Ley de la Policía de Puerto Rico”, derogó el original Capítulo 2: “Negociado de la
-Policía de Puerto Rico”, y renumeró los Capítulos subsiguientes]
+* [Nota: La Ley 83-2025, “Ley de la Policía de Puerto Rico”, derogó el original Capítulo 2: “Negociado de la Policía de Puerto
+Rico”, y renumeró los Capítulos subsiguientes]
 
 CAPÍTULO 2. — NEGOCIADO DEL CUERPO DE BOMBEROS DE PUERTO RICO
 
@@ -1164,14 +1154,15 @@ Artículo 2.02. — Negociado del Cuerpo de Bomberos; Autoridad. (25 L.P.R.A. §
 
 La autoridad suprema en cuanto a la dirección del Negociado del Cuerpo de Bomberos será
 ejercida por el Gobernador de Puerto Rico, pero la administración y supervisión inmediata estará
-delegada en el Secretario del Departamento de Seguridad Pública del Gobierno de Puerto Rico.
-Se crea el cargo de Comisionado del Negociado del Cuerpo de Bomberos quien estará a cargo de
-las operaciones diarias del Negociado de Bomberos.
+delegada en el Secretario del Departamento de Seguridad Pública del Gobierno de Puerto Rico. Se
+crea el cargo de Comisionado del Negociado del Cuerpo de Bomberos quien estará a cargo de las
+operaciones diarias del Negociado de Bomberos.
 
 El Comisionado del Negociado del Cuerpo de Bomberos será nombrado por el Gobernador
 con el consentimiento del Senado. La posición de Comisionado del Negociado será clasificada
 bajo el servicio de confianza y la persona nombrada ocupará el cargo a discreción del Gobernador.
-La persona que oc upe este cargo deberá tener el grado académico universitario de Bachillerato o
+La persona que ocupe este cargo deberá tener el grado académico universitario de Bachillerato o
+
 al menos seis (6) años de experiencia en las áreas que maneja el Negociado, así como
 conocimientos y destrezas en administración y supervisión.
 
@@ -1189,46 +1180,57 @@ Artículo 2.03. — Definiciones. (25 L.P.R.A. § 3563)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
-(a) “Equipos o aparatos de seguridad, protección o extinción de incendios” — Significa
 
-mangueras, extintores, hidrantes, detectores de humo, alarmas, pisteros de mangueras, rótulos,
-luces y puertas de emergencia, así como válvulas y tubos de sistemas de rociadores contra
-fuegos.
-(b) “Establecimiento comercial” — Significa cualquier edificio, estructura o solar cuyo uso sea
-para el expendio o venta de mercancía, para realizar transacciones de negocios o rendir
+(a) “Equipos o aparatos de seguridad, protección o extinción de incendios” —
+Significa mangueras, extintores, hidrantes, detectores de humo, alarmas, pisteros de
+mangueras, rótulos, luces y puertas de emergencia, así como válvulas y tubos de
+sistemas de rociadores contra fuegos.
 
-servicios profesionales. Entre éstos se incluyen, pero no se limitan a, restaurantes, estaciones
-de gasolina, tiendas, bancos, barberías, estaciones de radio, estaciones de televisión,
-supermercados, ferreterías, farmacias, consultorios médicos y oficinas de abogados.
+(b) “Establecimiento comercial” — Significa cualquier edificio, estructura o solar cuyo
+uso sea para el expendio o venta de mercancía, para realizar transacciones de negocios
+o rendir servicios profesionales. Entre éstos se incluyen, pero no se limitan a,
+restaurantes, estaciones de gasolina, tiendas, bancos, barberías, estaciones de radio,
+estaciones de televisión, supermercados, ferreterías, farmacias, consultorios médicos y
+oficinas de abogados.
+
 (c) “Negociado” o “Negociado del Cuerpo de Bomberos” — Significa el organismo
-gubernamental cuya obligación será, entre otras dispuestas en esta Ley, prevenir y combatir
-fuegos, salvar vidas, garantizar a los ciudadanos en general una protección adecuada contra
-incendios, así como determinar, una vez ocurrido el siniestro, el origen y las causas del
-incendio.
+gubernamental cuya obligación será, entre otras dispuestas en esta Ley, prevenir y
+combatir fuegos, salvar vidas, garantizar a los ciudadanos en general una protección
+adecuada contra incendios, así como determinar, una vez ocurrido el siniestro, el origen
+y las causas del incendio.
+
 (d) “Comisionado” o “Comisionado del Cuerpo de Bomberos” — Significa la persona
-encargada de la dirección del Negociado del Cuerpo de Bomberos del Departamento de
-Seguridad Pública.
-(e) “Personal del Negociado del Cuerpo de Bomberos” — Significa todos los integrantes del
-Negociado del Cuerpo de Bomberos ya sean clasificados por puestos o por rango.
+encargada de la dirección del Negociado del Cuerpo de Bomberos del Departamento
+de Seguridad Pública.
+
+(e) “Personal del Negociado del Cuerpo de Bomberos” — Significa todos los
+integrantes del Negociado del Cuerpo de Bomberos ya sean clasificados por puestos o
+por rango.
+
 (f) “Industria” — Significa cualquier edificio, estructura o solar que sea utilizado para
-operaciones de montaje, fabricación, manufactura, almacenaje, empaque o distribución de
-productos o en que se realice cualquier otro proceso industrial. Entre éstos se incluyen, sin que
-constituya una limitación, fábricas, laboratorios, imprentas, instalaciones farmacéuticas,
-refinerías de petróleo, plantas petroquímicas, molinos de cereales, destilerías, almacenes de
-adeudo, centrales termo-eléctricas, reactores nucleares e instalaciones donde se disponga, se
-procesen o se almacenen desperdicios tóxicos o peligrosos. La definición de “Industria”
-incluirá a cualquier agencia o instrumentalidad corporativa del Gobierno de Puerto Rico.
-(g) “Inspector” — significa aquel bombero que está debidamente adiestrado y que directamente
-desempeña tareas encaminadas a la prevención de incendios.
-(h) “Material peligroso” — Significa cualquier sustancia o material que haya sido identificado
-como tal por el Departamento de Transportación Federal e incluido en la Sección 172.101 de
-la Subparte B de la Parte 172 del Título 49 del Código de Reglamentación Federal, (49 CFR
-172.101) que exceda la cantidad máxima neta por sustancia permitida a ser transportada en una
-nave de carga aérea en un solo paquete, según lo dispuesto por esta reglamentación y que
-cumpla con los requerimientos de clase de peligro según se establecen en las Subpartes C a la
-J de la Parte 173 del Título 49 del Código de Reglamentación Federal. También será parte de
-esta definición cualquier químico peligroso según descrito en la Subparte A de la Parte 370 del
-Título 40 del Código de Reglamentación Federal, (40 CFR 370).
+operaciones de montaje, fabricación, manufactura, almacenaje, empaque o distribución
+de productos o en que se realice cualquier otro proceso industrial. Entre éstos se
+
+incluyen, sin que constituya una limitación, fábricas, laboratorios, imprentas,
+instalaciones farmacéuticas, refinerías de petróleo, plantas petroquímicas, molinos de
+cereales, destilerías, almacenes de adeudo, centrales termo-eléctricas, reactores
+nucleares e instalaciones donde se disponga, se procesen o se almacenen desperdicios
+tóxicos o peligrosos. La definición de “Industria” incluirá a cualquier agencia o
+instrumentalidad corporativa del Gobierno de Puerto Rico.
+
+(g) “Inspector” — significa aquel bombero que está debidamente adiestrado y que
+directamente desempeña tareas encaminadas a la prevención de incendios.
+
+(h) “Material peligroso” — Significa cualquier sustancia o material que haya sido
+identificado como tal por el Departamento de Transportación Federal e incluido en la
+Sección 172.101 de la Subparte B de la Parte 172 del Título 49 del Código de
+Reglamentación Federal, (49 CFR 172.101) que exceda la cantidad máxima neta por
+sustancia permitida a ser transportada en una nave de carga aérea en un solo paquete,
+según lo dispuesto por esta reglamentación y que cumpla con los requerimientos de
+clase de peligro según se establecen en las Subpartes C a la J de la Parte 173 del Título
+49 del Código de Reglamentación Federal. También será parte de esta definición
+cualquier químico peligroso según descrito en la Subparte A de la Parte 370 del Título
+40 del Código de Reglamentación Federal, (40 CFR 370).
 
 Artículo 2.04. — Comisionado del Cuerpo de Bomberos; Deberes y Poderes. (25 L.P.R.A. §
 3564)
@@ -1242,7 +1244,6 @@ Bomberos y el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 
 pertinente para los miembros del Negociado, según sea necesario por las necesidades del
 servicio. No obstante, estas modificaciones no alterarán los derechos, rangos, compensación y
-
 beneficios que los miembros del Negociado del Cuerpo de Bomberos ostentaban previo a la
 vigencia de esta Ley.
 (c) Adoptar mediante reglamento interno, previa aprobación del Secretario, el uniforme que sus
@@ -1255,10 +1256,12 @@ los mismos, incluyendo estadísticas sobre la extensión de dichos incendios y e
 por ellos, si las pérdidas estaban aseguradas y, en caso afirmativo, hasta qué límite. Dicho
 registro se llevará diariamente por los informes que rindan los encargados de cada distrito. Los
 informes antes mencionados serán documentos públicos.
+
 (f) Rendir al Secretario del Departamento de Seguridad Pública, no más tarde de la segunda
 semana del mes de enero de cada año, un informe que contendrá un resumen de todas las
 actividades llevadas a cabo por el Negociado durante el año, con aquellas estadísticas que
 corresponda.
+
 (g) Realizar las investigaciones necesarias para determinar la causa y origen de los incendios, así
 como preparar los informes correspondientes sobre estos casos, sin menoscabo a las facultades
 que ostentan el Negociado de la Policía de Puerto Rico y el Departamento de Justicia en la
@@ -1266,32 +1269,38 @@ investigación y procesamiento en casos de incendios de naturaleza criminal. En 
 la investigación del Negociado de Bomberos revele indicios de conducta delictiva en un
 incendio, notificará de inmediato al Negociado de la Policía de Puerto Rico y al Departamento
 de Justicia.
+
 (h) Tener comando y dominio absolutos en los casos de incendio y alarmas de incendio en toda la
 isla, mientras dure el evento o la alarma de incendio, sobre todos los aparatos, equipo y
 personal encomendados. Podrá expedir de tiempo en tiempo las órdenes de emergencia que
 considere necesarias para el gobierno de los encargados de distrito, los bomberos a sueldo y
 los bomberos voluntarios.
+
 (i) Solicitar y recibir donativos de dinero y bienes muebles e inmuebles del gobierno federal o de
 cualquier persona natural, entidad pública o privada, ya sea en fideicomiso o en propiedad, o
 en cualquiera otra forma. Disponiéndose, que las donaciones se utilizarán exclusivamente para
 cumplir los objetivos de esta Ley.
+
 (j) Colaborar y asesorar a aquellas personas que así lo soliciten en la preparación de los planes de
 evacuación de edificios y estructuras en situaciones de incendio o emergencia y en la ejecución
 de los ejercicios de simulacro de estos planes.
+
 (k) Adoptar reglas y reglamentos para la observancia de las debidas condiciones de seguridad,
 medios de egreso y para evitar incendios en sitios de recreo y deportes, en las industrias,
 establecimientos comerciales, escuelas, hoteles, hospitales, en los edificios destinados a
 exhibiciones, asambleas o espectáculos públicos, edificios multipisos de uso comercial, así
 como áreas comunes de edificios multipisos de uso residencial, vías públicas, así como en
 cualquier otro edificio, estructura o solar que no sea de uso residencial.
+
 (l) Adoptar reglas y reglamentos para establecer la cabida máxima de personas permitida en
 aquellos edificios o estructuras destinados a exhibiciones, asambleas, espectáculos públicos o
-
 de uso comercial con el propósito de brindar las debidas condiciones de seguridad para un
 rápido desalojo de sus ocupantes.
+
 (m) Cobrar, conforme los reglamentos que se establezcan a dichos fines, por las inspecciones de
 edificaciones, apartamentos, locales, terrenos o cualquier estructura privada o cuasi pública
 que se realicen.
+
 (n) Solicitar y obtener de cualquier industria o establecimiento comercial que utilice, almacene o
 produzca materiales peligrosos, una notificación por escrito de la presencia de dichos
 materiales peligrosos en su solar, edificio o estructura. La notificación solicitada deberá
@@ -1300,28 +1309,24 @@ siguientes, de cada material peligroso, así como el lugar dentro de las instala
 industria o establecimiento comercial donde comúnmente se ubican estos materiales. La
 industria o establecimiento deberá informar, además, los lugares precisos a donde se envían o
 donde se eliminan sus desechos peligrosos. La información solicitada deberá ser
+
 periódicamente evaluada y analizada por el personal que designe el encargado del Negociado
 de Prevención de Incendios y los resultados de esa evaluación y análisis serán referidos
 inmediatamente a la estación de bomberos que da servicio al lugar donde ubica la industria o
 el establecimiento en cuestión.
-
 (o) Inspeccionar el funcionamiento de los hidrantes (bocas de incendio), informar sus hallazgos a
 la Autoridad de Acueductos y Alcantarillados para que esta última proceda a repararlos, según
 lo dispuesto en el inciso (p) de la Sección 4 de la Ley Núm. 40 de 1 de mayo de 1945, según
 enmendada, e identificar las comunidades que sean vulnerables a incendios.
-
 (p) Coordinar con la Autoridad de Acueductos y Alcantarillados la elaboración de un plan de
 trabajo para la evaluación, revisión, y actualización constante de la información y los
 procedimientos de inspección, operación y mantenimiento de los hidrantes (bocas de incendio).
 Este plan de trabajo garantizará un adecuado mantenimiento preventivo y la inmediata
 reparación de cualquier hidratante que así lo requiera.
-
 (q) Desarrollar un plan de orientación a la ciudadanía sobre la importancia de prevenir incendios
 y proteger los hidrantes.
-
 (r) Realizar Inspecciones según dispuesto en el Artículo 2.06 de esta Ley.
 (s) Imponer multas hasta un máximo de diez mil (10,000) dólares por la violación de las leyes o
-
 reglamentos de seguridad o el incumplimiento a las órdenes, resoluciones o decisiones que
 emita al amparo de éstos.
 (t) Ordenar el desalojo temporero de cualquier solar, edificio o estructura que no sea de uso
@@ -1336,7 +1341,6 @@ o contratar con talleres privados el mantenimiento y reparación de las unidades
 todas aquellas que se adquieran en el futuro. El Comisionado de Bomberos podrá adoptar la
 reglamentación que para estos propósitos ha establecido la Administración de Servicios
 Generales del Gobierno de Puerto Rico y se regirá estrictamente por las normas fiscales del
-
 Departamento de Hacienda. En la manera que estén disponibles fondos, sean estatales,
 federales, asignaciones especiales u otros, se incluirá en los camiones de extinción el equipo
 de rescate, incluyendo el equipo de extricación.
@@ -1404,6 +1408,7 @@ Cuerpo de Bomberos de Puerto Rico.
 
 (g) El tiempo que los bomberos invierten en los tribunales de justicia en calidad de testigos, citados
 mediante orden para comparecer oficialmente ante cualquier funcionario, organismo o
+
 comisión gubernamental o municipal, se considerará como de naturaleza oficial y será
 computado a los efectos de la jornada legal de trabajo.
 
@@ -1437,7 +1442,6 @@ uso residencial, con el propósito de obtener información o verificar investiga
 a la seguridad de las personas y velar por el estricto cumplimiento de aquellas reglas y reglamentos
 de seguridad que hubieren sido establecidos por el Negociado o de aquellos reglamentos adoptados
 por otra Agencia relacionados con el número de personas que pueden ocupar un lugar o área, la
-
 capacidad de las salidas, medios de egreso u otras disposiciones sobre la seguridad contra
 incendios en las edificaciones.
 
@@ -1452,6 +1456,7 @@ un término razonable para corregir la deficiencia señalada, tomando en conside
 de la violación y el riesgo que ello representa para la seguridad de las personas y la propiedad. La
 orden emitida prescribirá las prácticas, medios o métodos que la persona deberá adoptar para
 cumplir con las leyes y reglamentos en vigor y, además, apercibirá a la persona que de no tomar
+
 la acción correctiva o cumplir con la orden dentro del término señalado, el Negociado podrá
 imponer las sanciones que correspondan por tal incumplimiento.
 
@@ -1500,6 +1505,7 @@ y prevención de incendios constituye un grave riesgo a la seguridad de las pers
 propiedad. La orden de desalojo emitida bajo este Artículo será notificada personalmente al dueño,
 administrador, encargado u ocupante de la propiedad afectada, o su representante. El desalojo
 temporero ordenado por el Negociado no excederá de un término de veinticuatro (24) horas.
+
 Disponiéndose, que el Negociado, previa celebración de vista administrativa, estará facultado para
 extender el término de una orden de desalojo temporero cuando persista el grave riesgo a la
 seguridad de las personas o a la propiedad. Dicha orden se mantendrá en vigor hasta que se corrijan
@@ -1529,7 +1535,6 @@ cumplan, respectivamente, los señalamientos prescritos en esta Ley, sus reglame
 Cualquier persona natural o jurídica que rehusare permitir la entrada a los sitios indicados en
 esta Ley, o que de cualquier otra manera interviniera con algún miembro del Negociado del Cuerpo
 de Bomberos de Puerto Rico, autorizado para hacer inspecciones e investigaciones, estorbando su
-
 entrada a cualquiera de los mismos, será culpable de un delito menos grave y convicto que fuere
 por la primera infracción será castigado con una multa no mayor de cinco mil (5,000) dólares o
 reclusión por un período no mayor de seis (6) meses, o ambas penas a discreción del tribunal.
@@ -1567,8 +1572,8 @@ instancia, para sufragar el aumento de salario concedido mediante la “Ley de A
 los miembros del Negociado del Cuerpo de Bomberos de Puerto Rico”. Cualquier sobrante
 ingresará al Fondo General.
 
-* [Nota: La Ley 135-2020, “Ley del Instituto de Ciencias Forenses de Puerto Rico”, derogó el original Capítulo 4:
-“Negociado de Ciencias Forenses”, y renumeró los Capítulos subsiguientes]
+* [Nota: La Ley 135-2020, “Ley del Instituto de Ciencias Forenses de Puerto Rico”, derogó el original Capítulo 4: “Negociado
+de Ciencias Forenses”, y renumeró los Capítulos subsiguientes]
 
 CAPÍTULO 3. — NEGOCIADO DE SISTEMAS DE EMERGENCIAS 9-1-1
 
@@ -1586,6 +1591,7 @@ Artículo 3.02 — Negociado de Sistemas de Emergencias 9-1-1; Autoridad. (25 L.
 
 La autoridad suprema en cuanto a la dirección del Negociado de Sistemas de Emergencia 9-1-
 1 será ejercida por el Gobernador de Puerto Rico, pero la administración y supervisión inmediata
+
 estará delegada en el Secretario del Departamento de Seguridad Pública del Gobierno de Puerto
 Rico.
 
@@ -1606,30 +1612,38 @@ Artículo 3.03 — Definiciones. (25 L.P.R.A. § 3623)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
-(a) “Agencias de seguridad pública”. — Significa aquellas agencias o instrumentalidades cuyos
 
-servicios se ofrecen mediante el uso del número telefónico de emergencias 9-1-1, incluyendo
-particularmente a los Negociados del Departamento de Seguridad Pública, el Departamento de
-la Familia y cualquier programa de emergencias médicas municipales que opte por serlo y que
-cumpla con las leyes y reglamentos aplicables.
-(b) “Agente de seguridad pública”. — Significa un oficial perteneciente a cualesquiera de las
-agencias de seguridad pública o negociados adscritos al Departamento, cuyos servicios se
-ofrecen mediante el uso del número telefónico de emergencias 9-1-1.
-(c) “Centro de recepción de llamadas”. — Significa el lugar o lugares en donde se ubica el
-personal y equipo telefónico y de información al cual se dirigen las llamadas 9-1-1 para
+(a) “Agencias de seguridad pública”. — Significa aquellas agencias o
+instrumentalidades cuyos servicios se ofrecen mediante el uso del número telefónico
+de emergencias 9-1-1, incluyendo particularmente a los Negociados del Departamento
+de Seguridad Pública, el Departamento de la Familia y cualquier programa de
+emergencias médicas municipales que opte por serlo y que cumpla con las leyes y
+reglamentos aplicables.
 
-respuesta en primera instancia y para el análisis de la naturaleza de la emergencia, antes de
-referir dicha llamada para ser atendida por un Negociado de seguridad pública para despacho
-de las unidades de servicio.
+(b) “Agente de seguridad pública”. — Significa un oficial perteneciente a cualesquiera
+de las agencias de seguridad pública o negociados adscritos al Departamento, cuyos
+servicios se ofrecen mediante el uso del número telefónico de emergencias 9-1-1.
+
+(c) “Centro de recepción de llamadas”. — Significa el lugar o lugares en donde se ubica
+el personal y equipo telefónico y de información al cual se dirigen las llamadas 9-1-1
+para respuesta en primera instancia y para el análisis de la naturaleza de la emergencia,
+antes de referir dicha llamada para ser atendida por un Negociado de seguridad pública
+para despacho de las unidades de servicio.
+
 (d) “Centro de atención de llamadas”. — Significa el lugar dentro de la jurisdicción del
-Departamento de Seguridad Pública al cual el centro de recepción de llamadas transfiere la
-llamada al 9-1-1 y la información pertinente sobre el número del teléfono que la origina y la
-localización del mismo, una vez se determina la naturaleza de la emergencia y las agencias que
-deberán asumir el control de la llamada para su atención y respuesta.
-(e) “Comisionado” o “Comisionado de Sistemas de Emergencia”. — Significa el Comisionado
-del Sistemas de Emergencia 9-1-1 del Departamento de Seguridad Pública de Puerto Rico.
-(f) “Negociado” o “Negociado de Sistemas de Emergencia” — Significa el Negociado de
-Sistemas de Emergencia 9-1-1 del Departamento de Seguridad Pública de Puerto Rico.
+Departamento de Seguridad Pública al cual el centro de recepción de llamadas
+transfiere la llamada al 9-1-1 y la información pertinente sobre el número del teléfono
+que la origina y la localización del mismo, una vez se determina la naturaleza de la
+emergencia y las agencias que deberán asumir el control de la llamada para su atención
+y respuesta.
+
+(e) “Comisionado” o “Comisionado de Sistemas de Emergencia”. — Significa el
+Comisionado del Sistemas de Emergencia 9-1-1 del Departamento de Seguridad
+Pública de Puerto Rico.
+
+(f) “Negociado” o “Negociado de Sistemas de Emergencia” — Significa el Negociado
+de Sistemas de Emergencia 9-1-1 del Departamento de Seguridad Pública de Puerto
+Rico.
 
 Artículo 3.04 — Funciones del Comisionado de Sistemas de Emergencia 9-1-1. (25 L.P.R.A.
 § 3624)
@@ -1664,18 +1678,18 @@ El Negociado, a través del Secretario, podrá contratar con compañías telefó
 que provean servicios relacionados con los Servicios 9-1-1 de modo que se pueda, garantizar
 la disponibilidad de estos a los usuarios telefónicos y llevar a cabo el cobro de los cargos a
 usuarios que se establezcan mediante Reglamento.
-
 (h) Adoptar aquellos reglamentos que sean necesarios para su funcionamiento interno y la
 eficiente prestación de servicios mediante la coordinación interagencial. Esto incluirá los
 cargos a los usuarios finales de servicios de telecomunicaciones para viabilizar las operaciones
 9-1-1, 3-1-1 y las tecnologías necesarias en cada agencia para brindar un servicio de respuesta
+
 y atención adecuada y sufragar los gastos de operación y mantenimiento del servicio de dichas
 agencias.
+
 El Negociado, a través del Secretario, podrá contratar con compañías telefónicas para
 que provean servicios relacionados con los Servicios 9-1-1 y 3-1-1 de modo que se pueda,
 garantizar la disponibilidad de estos a los usuarios telefónicos y llevar a cabo el cobro de los
 cargos a usuarios que se establezcan mediante Reglamento.
-
 (i) Evaluará periódicamente la implantación de esta Ley y medirá su efectividad para cumplir con
 su objetivo. Hará las recomendaciones que considere pertinentes al Secretario del
 Departamento de Seguridad Pública sobre medidas, disposiciones, normas y reglamentos que
@@ -1719,6 +1733,7 @@ telefónicas.
 sus usuarios y, dentro de un período no mayor de treinta (30) días luego de efectuarse el pago
 por el abonado, los depositará en la cuenta que determine el Departamento. Disponiéndose que
 dichos recaudos serán contabilizados y depositados en una cuenta especial que estará separada
+
 del resto de los fondos operacionales del Departamento y del Fondo General, de forma tal que
 se garantice la permanencia de fondos federales y otros fondos especiales. Queda expresamente
 prohibido por ley, el transferir, mover, relocalizar, reasignar o depositar cualquier fondo o
@@ -1761,19 +1776,21 @@ Artículo 3.07 — Centros de recepción de llamadas. (25 L.P.R.A. § 3627)
 (a) Los centros de recepción de llamadas al Servicio 9-1-1 se establecerán y operarán de acuerdo
 a las determinaciones tomadas por el Comisionado, con la aprobación del Secretario de
 Seguridad Pública, luego del análisis de las necesidades del público en relación a los recursos
-
 disponibles a las agencias de seguridad pública. Los centros de recepción de llamadas serán el
 primer punto de contacto del público con el Servicio 9-1-1 y ofrecerán por igual sus servicios
 a todos los Negociados de seguridad pública, refiriéndoles para su atención individual o
 conjunta las llamadas allí recibidas.
+
 (b) Los centros de recepción de llamadas serán operados por personal del Departamento y/o sus
 negociados. El Departamento podrá contratar servicios privados para tal fin si lo estima
 beneficioso al amparo de los propósitos de esta Ley.
+
 (c) Las compañías telefónicas suplirán, al Centro de Recepción de Llamadas, los números de
 teléfonos y las direcciones de ubicación de los suscriptores que llamen al 9-1-1 para cada
 llamada recibida en dicho Centro. La información de identificación del número y localización
 se ofrecerá en forma computarizada compatible para su transmisión a los Centros de Atención
 de Llamadas y de Despacho de unidades de servicio.
+
 (d) El centro de recepción de llamadas filtrará, analizará y distribuirá las llamadas recibidas por el
 9-1-1 a las agencias o instrumentalidades concernidas , municipios y sus dependencias
 municipales, siempre y cuando, estos municipios ostente un convenio o acuerdo por labor
@@ -1785,24 +1802,27 @@ coordinación con la Oficina de Manejo de Información de Seguridad del Departam
 modo que se logre transmitir la mayor cantidad posible de datos sobre dichos incidentes a los
 centros de atención de llamadas y a los Negociados correspondientes, a la vez que transfieren
 la comunicación telefónica.
-
 Los municipios deberán cumplir con el Programa de Integración de Municipios (PIM)
 para lo cual, en la actualidad, el Negociado cuenta con una guía conocida como “Procedimiento
 P NSE Integración Certificación de Incidentes y Distribución de Fondos a las Agencias de
 Respuesta y Programas Municipales Adscritos al Sistema 9-1-1” que deben cumplir los
 municipios que interesen integrarse al sistema.
+
 (e) El centro de recepción de llamadas coordinará con la Oficina de Manejo de Información de
 Seguridad del Departamento para la creación, actualización y conservación de la Guía Maestra
 de Calles y Direcciones (MSAG por sus siglas en inglés), la cual será un sistema
 computadorizado de información geográfica que incluirá en un archivo electrónico la lista de
 los nombres de las calles y otras vías públicas, sectores geográficos y puntos de referencia, con
 los datos y funciones necesarias para los trabajos de despacho de agentes de seguridad pública.
+
 (f) El centro de recepción de llamadas tendrá a su cargo el mantener el récord de llamadas
 recibidas y su disposición final, incluyendo la preparación de informes, estadísticas y
 documentos pertinentes.
+
 (g) El Departamento dotará a los centros de recepción de llamadas del personal, facilidades,
 equipos y sistemas de comunicación e información requeridos para la más eficiente ejecución
 de sus funciones.
+
 (h) El Negociado y las compañías telefónicas, determinarán el número de líneas telefónicas y
 equipos necesarios para proveer un nivel de acceso adecuado al Servicio 9-1-1 en todas las
 regiones. Estas líneas y equipo podrán ser facturadas al Negociado por las compañías
@@ -1898,8 +1918,8 @@ Seguridad Pública del Gobierno de Puerto Rico.
 Se crea el cargo de Comisionado de Manejo de Emergencias y Administración de Desastres
 quien estará a cargo de las operaciones diarias del Negociado. El Comisionado del Negociado de
 Manejo de Emergencias y Administración de Desastres será nombrado por el Gobernador, con el
-
 consejo y consentimiento del Senado de Puerto Rico. La posición de Comisionado del Negociado
+
 será clasificada bajo el servicio de confianza y la persona nombrada ocupará el cargo a discreción
 del Gobernador. La persona que ocupe este cargo deberá tener el grado académico universitario
 de Bachillerato o al menos seis (6) años de experiencia en las áreas que maneja el Negociado, así
@@ -1928,78 +1948,88 @@ Artículo 4.03 — Definiciones. (25 L.P.R.A. § 3643)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
-(a) “Ayuda federal” (federal disaster assistance) — Significa la ayuda federal a víctimas de un
 
-desastre, a los gobiernos municipales, al gobierno estatal, o sus instrumentalidades, bajo las
-provisiones de la Ley Federal Robert T. Stafford, Pub. Law 93-288, según enmendada,
-(antiguamente conocida como la “Ley Federal de Ayuda (Disaster Relief Act) de 1974”) y/o
-cualquier ley que le sustituya.
+(a) “Ayuda federal” (federal disaster assistance) — Significa la ayuda federal a víctimas
+de un desastre, a los gobiernos municipales, al gobierno estatal, o sus
+instrumentalidades, bajo las provisiones de la Ley Federal Robert T. Stafford, Pub. Law
+93-288, según enmendada, (antiguamente conocida como la “Ley Federal de Ayuda
+(Disaster Relief Act) de 1974”) y/o cualquier ley que le sustituya.
+
 (b) “Comisionado” y “Comisionado de Manejo de Emergencias y Administración de
-Desastres” — Significan el Comisionado del Negociado para el Manejo de Emergencias y
-Administración de Desastres.
+Desastres” — Significan el Comisionado del Negociado para el Manejo de
+Emergencias y Administración de Desastres.
+
 (c) “Desastre” — Significa la ocurrencia de un evento que resulte en daños a la propiedad,
 muertos y/o lesionados en una o más comunidades.
-(d) “Desalojo” — Significa el movimiento organizado, controlado por fase y supervisado, de la
-población civil de zonas de peligro o potencialmente peligrosas y su recepción y ubicación en
-áreas seguras.
-(e) “Emergencia” — Significa cualquier situación o circunstancia para la cual sean necesarios
-los esfuerzos estatales y municipales encaminados a salvar vidas y proteger propiedades, la
-salud y seguridad pública, o para minimizar o evitar el riesgo de que ocurra un desastre en
-cualquier parte de Puerto Rico.
 
-(f) “Función de Apoyo” — Significa el término conocido en inglés como “Emergency Support
-Function” (ESF). Se refiere a un área funcional dentro de las cuatro (4) fases del manejo de
-emergencias encaminado a facilitar el envió de ayuda o asistencia de forma coordinada cuando
-tal ayuda sea solicitada durante emergencias o desastres. Esta ayuda estará encaminada a salvar
-vidas, proteger propiedades, así como también la salud y seguridad pública. Las Funciones de
-Apoyo a Emergencias (ESF) representan aquellos tipos de ayuda, tanto federal como estatal,
-los cuales los municipios o estados y territorios estarán más propensos a necesitar como
-resultado del impacto que crearía un desastre en cuanto a los recursos internos disponibles. Las
-Funciones de Apoyo a Emergencias (ESF) están descritas y forman parte tanto del Plan de
-Respuesta Federal y del Plan Estatal para Manejo de Emergencias.
+(d) “Desalojo” — Significa el movimiento organizado, controlado por fase y supervisado,
+de la población civil de zonas de peligro o potencialmente peligrosas y su recepción y
+ubicación en áreas seguras.
 
-(g) “Manejo de emergencias” — Se refiere al concepto que integra todas las acciones y medidas
-que se toman antes, durante y después de una emergencia o desastre a través de las cuatro (4)
-fases de manejo de emergencia: mitigación, preparación, respuesta y recuperación.
+(e) “Emergencia” — Significa cualquier situación o circunstancia para la cual sean
+necesarios los esfuerzos estatales y municipales encaminados a salvar vidas y proteger
+propiedades, la salud y seguridad pública, o para minimizar o evitar el riesgo de que
+ocurra un desastre en cualquier parte de Puerto Rico.
 
-(h) “Mitigación” — Significa todas aquellas actividades encaminadas a eliminar o reducir el
-impacto y la posibilidad de que ocurra una emergencia o desastre.
+(f) “Función de Apoyo” — Significa el término conocido en inglés como “Emergency
+Support Function” (ESF). Se refiere a un área funcional dentro de las cuatro (4) fases
+del manejo de emergencias encaminado a facilitar el envió de ayuda o asistencia de
+forma coordinada cuando tal ayuda sea solicitada durante emergencias o desastres. Esta
+ayuda estará encaminada a salvar vidas, proteger propiedades, así como también la
+salud y seguridad pública. Las Funciones de Apoyo a Emergencias (ESF) representan
+aquellos tipos de ayuda, tanto federal como estatal, los cuales los municipios o estados
+y territorios estarán más propensos a necesitar como resultado del impacto que crearía
+un desastre en cuanto a los recursos internos disponibles. Las Funciones de Apoyo a
+Emergencias (ESF) están descritas y forman parte tanto del Plan de Respuesta Federal
+y del Plan Estatal para Manejo de Emergencias.
 
-(i) “Negociado” — Significa Negociado para el Manejo de Emergencias y Administración de
-Desastres.
+(g) “Manejo de emergencias” — Se refiere al concepto que integra todas las acciones y
+medidas que se toman antes, durante y después de una emergencia o desastre a través
+de las cuatro (4) fases de manejo de emergencia: mitigación, preparación, respuesta y
+recuperación.
 
-(j) “Oficial Coordinador Estatal” (State Coordinating Officer (SCO)) — Significa la persona
-designada por el Gobernador de Puerto Rico para coordinar la ayuda federal a las peticiones
-generadas por los municipios o por el gobierno estatal cuando estos sean afectados por una
-emergencia o desastre y medie una declaración presidencial de desastre o de emergencia.
+(h) “Mitigación” — Significa todas aquellas actividades encaminadas a eliminar o reducir
+el impacto y la posibilidad de que ocurra una emergencia o desastre.
 
-(k) “Preparación” — Significa el proceso de planificación de respuesta efectiva a emergencias o
-desastres por medio de la coordinación y utilización de los recursos disponibles.
+(i) “Negociado” — Significa Negociado para el Manejo de Emergencias y
+Administración de Desastres.
 
-(l) “Recuperación” — Significa el proceso utilizado para volver a las condiciones normales en
-que se encontraba el área antes del desastre.
+(j) “Oficial Coordinador Estatal” (State Coordinating Officer (SCO)) — Significa la
+persona designada por el Gobernador de Puerto Rico para coordinar la ayuda federal a
+las peticiones generadas por los municipios o por el gobierno estatal cuando estos sean
+afectados por una emergencia o desastre y medie una declaración presidencial de
+desastre o de emergencia.
 
-(m) “Representante Autorizado del Gobernador” (Governor's Authorized Representative
-(GAR)) — Significa la persona designada por el Gobernador de Puerto Rico en los acuerdos
-entre el gobierno federal y el gobierno estatal para ejecutar, en representación del Gobierno de
-Puerto Rico, todos los documentos relacionados a la ayuda federal; y evaluar y tramitar
-peticiones de ayuda federal provenientes de los gobiernos municipales o entidades elegibles
-para solicitar tal ayuda, ya sean organizaciones privadas o públicas del propio gobierno federal
-o sus instrumentalidades luego de la declaración de un estado de emergencia o desastre.
+(k) “Preparación” — Significa el proceso de planificación de respuesta efectiva a
+emergencias o desastres por medio de la coordinación y utilización de los recursos
+disponibles.
 
-(n) “Respuesta” — Significa aquellas actividades dirigidas a atenuar los efectos inmediatos y de
-corta duración que se creen como consecuencia de una situación de emergencia o desastre. Las
-acciones de respuesta incluyen aquellas dirigidas a salvar y proteger vidas, propiedades y
-atender las necesidades básicas del ser humano. Basados en las circunstancias y requerimientos
-de cada situación, el Negociado proveerá asistencia a los gobiernos municipales de acuerdo a
-lo establecido en el Plan Estatal de Manejo de Emergencia, utilizando la activación parcial o
-total de las agencias encargadas de las Funciones de Apoyo a Emergencias (ESF) que sean
-necesarias.
+(l) “Recuperación” — Significa el proceso utilizado para volver a las condiciones
+normales en que se encontraba el área antes del desastre.
 
-(o) “Técnicos especializados voluntarios” — Significan aquellas personas con conocimientos
-técnicos en refrigeración, plomería, electricidad y construcción, entre otros, que
-voluntariamente se agrupen según lo disponga el Plan de Respuesta Estatal en cada municipio
-para laborar como voluntarios en el manejo de emergencias.
+(m) “Representante Autorizado del Gobernador” (Governor's Authorized
+Representative (GAR)) — Significa la persona designada por el Gobernador de Puerto
+Rico en los acuerdos entre el gobierno federal y el gobierno estatal para ejecutar, en
+
+representación del Gobierno de Puerto Rico, todos los documentos relacionados a la
+ayuda federal; y evaluar y tramitar peticiones de ayuda federal provenientes de los
+gobiernos municipales o entidades elegibles para solicitar tal ayuda, ya sean
+organizaciones privadas o públicas del propio gobierno federal o sus
+instrumentalidades luego de la declaración de un estado de emergencia o desastre.
+
+(n) “Respuesta” — Significa aquellas actividades dirigidas a atenuar los efectos
+inmediatos y de corta duración que se creen como consecuencia de una situación de
+emergencia o desastre. Las acciones de respuesta incluyen aquellas dirigidas a salvar y
+proteger vidas, propiedades y atender las necesidades básicas del ser humano. Basados
+en las circunstancias y requerimientos de cada situación, el Negociado proveerá
+asistencia a los gobiernos municipales de acuerdo a lo establecido en el Plan Estatal de
+Manejo de Emergencia, utilizando la activación parcial o total de las agencias
+encargadas de las Funciones de Apoyo a Emergencias (ESF) que sean necesarias.
+
+(o) “Técnicos especializados voluntarios” — Significan aquellas personas con
+conocimientos técnicos en refrigeración, plomería, electricidad y construcción, entre
+otros, que voluntariamente se agrupen según lo disponga el Plan de Respuesta Estatal
+en cada municipio para laborar como voluntarios en el manejo de emergencias.
 
 Artículo 4.04. — Funciones del Negociado de Manejo de Emergencias y Desastres. (25
 L.P.R.A. § 3644)
@@ -2026,16 +2056,20 @@ impedimento mental que le limita seriamente en su capacidad para obrar por sí.
 (g) Coordinar las labores de búsqueda, reconstrucción o evaluación e investigación de daños de
 agencias federales, estatales o municipales, mientras esté vigente un estado de emergencia
 promulgado por el Gobernador de Puerto Rico mediante una Orden Ejecutiva.
+
 (h) Coordinar con el Departamento de la Vivienda la administración y mantenimiento de viviendas
 provisionales de cualquier naturaleza para víctimas de emergencias o desastres que han sido
 trasladadas de sus casas a refugios temporeros. La responsabilidad primordial de administrar
 y operar dichas viviendas recaerá en el Secretario de la Vivienda.
+
 (i) Coordinar los esfuerzos del Gobierno de Puerto Rico en relación con las operaciones de
 búsqueda y rescate. También coordinará sus esfuerzos con los organismos federales o de
 cualquier otra índole que tengan funciones de búsqueda y rescate.
+
 (j) Establecer un plan de desalojo de edificios públicos dirigido específicamente a satisfacer las
 necesidades especiales de las personas con impedimentos en cuanto a lo que a ese proceso se
 refiere el cual deberá revisarse anualmente.
+
 (k) Establecer un programa educativo de prevención de desastres y manejo de emergencias, donde
 participen tanto entidades públicas como privadas y los medios de comunicación, e implantar
 gratuita y obligatoriamente tal programa en las escuelas, universidades e instituciones de
@@ -2074,22 +2108,28 @@ para llevar a cabo las obligaciones impuestas por este Capítulo.
 Gobernador, acuerdos de trabajo o convenios de reciprocidad con otras jurisdicciones estatales
 a través de los mecanismos provistos por las leyes federales y estatales, para lograr los
 propósitos de este Capítulo.
+
 (c) Nombrar un Coordinador de Búsqueda y Rescate para Puerto Rico, quien desarrollará tales
 programas, incluyendo el denominado Grupo de Tareas de Búsqueda y Rescate.
+
 (d) Formalizar, con autorización del Secretario del Departamento, contratos y cualquier otro
 instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo mismo que
 contratar los servicios profesionales necesarios con individuos, grupos, corporaciones,
 agencias federales, el Gobierno de los Estados Unidos de América y Puerto Rico, sus agencias
 o subdivisiones políticas.
+
 (e) Adoptar los reglamentos internos y procedimientos necesarios para llevar a cabo los propósitos
 de este Capítulo.
+
 (f) Cobrar por seminarios, adiestramientos, conferencias, talleres o cursos sobre el manejo de
 emergencias y desastres. Disponiéndose, no obstante, que toda Organización Comunitaria cuya
 misión sea la promoción del principio de la autogestión y el apoderamiento comunitario, según
 definido por la Ley 1-2001, según enmendada, estará exenta del pago de los cargos que aquí
 se imponen.
+
 (g) Atender asuntos relacionados con la administración y con el funcionamiento interno del
 Negociado.
+
 (h) Establecer, consolidar, y/o eliminar, con la autorización del Secretario, aquellas oficinas
 regionales que considere convenientes o necesarias para llevar a cabo los propósitos de este
 Capítulo.
@@ -2131,33 +2171,31 @@ en este Artículo.
 siempre que no esté en conflicto con las disposiciones de esta Ley.
 
 (s) Establecer los Planes de Continuidad de Operaciones, por sus siglas en inglés, (COOP).
+
 (t) Establecer el Sistema de Credencialización, el cual validará las capacidades del personal y
-
 voluntarios que responden y atienden situaciones de emergencias.
-(u) Establecer el Centro de Operaciones de Emergencias (COE).
 
+(u) Establecer el Centro de Operaciones de Emergencias (COE).
 Excepto por la autoridad para reglamentar, las facultades aquí concedidas podrán ser delegadas
+
 en cualquier miembro del Negociado que el Comisionado determine.
 
 Artículo 4.06. — Coordinación de Esfuerzos entre el Gobierno de Puerto Rico y el Gobierno
 de los Estados Unidos de América. (25 L.P.R.A. § 3646)
 
 (a) Situación donde exista una declaración presidencial de emergencia o desastre:
-Hasta donde sea viable, los planes y programas de manejo de emergencias y desastres
-
-del Gobierno de Puerto Rico deberán coordinarse con los del Gobierno de los Estados Unidos
-de América. El Comisionado, será responsable por la coordinación y la implantación de dichos
+Hasta donde sea viable, los planes y programas de manejo de emergencias y desastres del
+Gobierno de Puerto Rico deberán coordinarse con los del Gobierno de los Estados Unidos de
+América. El Comisionado, será responsable por la coordinación y la implantación de dichos
 planes y programas, y actuará como enlace entre el Gobierno de Puerto Rico y el Gobierno de
 los Estados Unidos de América a este fin.
+
 (b) Situación donde exista una declaración de estado de emergencia o desastre por el Gobernador
 de Puerto Rico:
-
 En situaciones donde la intervención del Negociado sea pertinente, el Gobernador de
 Puerto Rico decretará, mediante Orden Ejecutiva, una declaración de estado de emergencia o
-
 desastre y el Comisionado será responsable por la coordinación, implantación y administración
 de los planes y programas de manejo de emergencias y desastres.
-
 El Gobernador de Puerto Rico designará a la persona que será responsable de la
 administración del desastre y actuará como Representante Autorizado del Gobernador
 (Governor's Authorized Representative (GAR)) en todos los desastres, tanto bajo declaración
@@ -2183,6 +2221,7 @@ coordinación con otras agencias.
 (c) Nombrar un Coordinador Interagencial, a tiempo completo, con el propósito de manejar toda
 fase de manejo de emergencia. La función principal será actuar como enlace del Negociado
 dentro del Plan Estatal de Emergencia para coordinar toda acción requerida bajo este Plan y el
+
 Negociado. Al Coordinador se le proveerán los recursos necesarios para ejecutar sus funciones.
 Tendrá la autorización del Jefe de Agencia para tomar decisiones, comprometer recursos y
 fondos dentro del marco operacional de las agencias. El Coordinador Interagencial será
@@ -2202,7 +2241,6 @@ mismo estará compuesto por las siguientes agencias; Departamento de Educación,
 de Recursos Naturales y Ambientales, Departamento de Salud, Autoridad de Acueductos y
 Alcantarillados, Negociado para el Manejo de Emergencias y Administración de Desastres, y
 cualquier otra agencia del Gobierno, que el Comisionado del Negociado de Manejo de
-
 Emergencias y Administración de Desastres, entienda pertinente incluir en el referido Comité. Este
 Comité será responsable de:
 
@@ -2231,6 +2269,7 @@ Desastres. (25 L.P.R.A. § 3649)
 Se ordena a todos los municipios de Puerto Rico a establecer una Oficina Municipal para el
 Manejo de Emergencias y Administración de Desastres, conforme a las normas que el
 Comisionado establezca a ese fin. Cada oficina municipal estará dirigida por un Director
+
 Municipal nombrado por el Alcalde quien deberá poseer, como mínimo, un grado asociado en una
 disciplina relacionada con la seguridad pública y/o gestiones de emergencia. El nombramiento del
 Director Municipal deberá ser aprobado por la Legislatura Municipal. El Director Municipal será
@@ -2282,6 +2321,7 @@ Voluntarios Municipales, sujeto a la supervisión y asesoramiento del Comisionad
 Voluntarios sean activados por el Comisionado, los miembros de dichos cuerpos, luego de
 estar activos por espacio de cuarenta y ocho (48) horas o más, podrán recibir compensación
 del Fondo de Emergencia, al tipo que determine el Secretario de Hacienda. Esto no será de
+
 aplicación a aquellos voluntarios que sean empleados de entidades gubernamentales de Puerto
 Rico. A solicitud del Departamento, la Corporación del Fondo del Seguro del Estado extenderá
 la cubierta del seguro a los miembros de los Cuerpos de Voluntarios, sujeto a las condiciones
@@ -2299,26 +2339,21 @@ mediante proclama, que existe un estado de emergencia o desastre, según sea el 
 territorio de Puerto Rico o en parte del mismo. El Gobernador, mientras dure dicho estado de
 emergencia o desastre, tendrá, además de cualesquiera otros poderes conferidos por otras leyes,
 los siguientes:
-
 (a) Podrá solicitar del Presidente de los Estados Unidos de América todo tipo de ayuda federal que
+
 conceda la legislación federal vigente, aceptar dicha ayuda y utilizarla a su discreción y sujeto
 únicamente a las condiciones establecidas en la legislación federal bajo la cual se concede.
-
 (b) Podrá dictar, enmendar y revocar aquellos reglamentos y emitir, enmendar y rescindir aquellas
 órdenes que estime convenientes para regir durante el estado de emergencia o desastre. Los
 reglamentos dictados u órdenes emitidas durante un estado de emergencia o desastre tendrán
 fuerza de ley mientras dure dicho estado de emergencia o desastre.
-
 (c) Podrá darle vigencia a aquellos reglamentos, órdenes, planes o medidas estatales para
 situaciones de emergencia o desastre o variar los mismos a su juicio.
-
 (d) Podrá ordenar la remoción de ruinas o escombros que surjan como consecuencia de una
 situación de emergencia o desastre, sujeto a las condiciones que se estipulan más adelante.
-
 (e) Podrá adquirir por compra o donación cualesquiera bienes muebles o inmuebles, o cualquier
 derecho sobre los mismos, que a su juicio considere útiles, convenientes o necesarios durante
 un estado de emergencia o desastre.
-
 (f) Podrá adquirir mediante el procedimiento de expropiación forzosa aquellos bienes muebles o
 inmuebles, o cualquier derecho sobre los mismos, que a su juicio considere útiles, convenientes
 o necesarios durante un estado de emergencia o desastre, conforme a las disposiciones de la
@@ -2332,6 +2367,7 @@ desastre, podrá ordenar la remoción de ruinas o escombros que surjan como cons
 estado. A esos efectos, el Gobernador podrá utilizar los recursos disponibles en el Gobierno de
 Puerto Rico para limpiar y remover aquellas ruinas, escombros o despojos que puedan afectar la
 salud o la seguridad pública, de los terrenos o cuerpos de agua públicos o privados. La labor de
+
 limpieza o remoción podrá ser encomendada a aquellas personas naturales o jurídicas que, a juicio
 del Gobernador, estén capacitadas para llevar a cabo la misma.
 
@@ -2351,7 +2387,6 @@ o Desastre. (25 L.P.R.A. § 3652)
 
 El Gobernador de Puerto Rico, habiendo decretado que existe un estado de emergencia o
 desastre, podrá adquirir mediante el procedimiento de expropiación forzosa aquellos bienes
-
 muebles o inmuebles, o cualquier derecho sobre los mismos, que a su juicio considere útiles,
 convenientes o necesarios para llevar a cabo los propósitos de este Capítulo.
 
@@ -2383,6 +2418,7 @@ albergue durante cualesquiera de las ocasiones antes mencionadas, o por pérdida
 propiedad de dichas personas aun cuando esos daños y perjuicios sean causados por la
 negligencia del propietario o la persona que disfrute del dominio útil del inmueble. Tampoco
 responderá por daños y perjuicios el propietario o persona natural o jurídica que tenga el
+
 dominio útil de dicho inmueble, cuando su alegada negligencia resulte en muerte o lesión a
 cualquier empleado u oficial del Negociado que se encuentre en dicho lugar en cumplimiento
 de gestiones oficiales, ni responderá por daños y perjuicios cuando su negligencia resultare en
@@ -2449,7 +2485,6 @@ Para propósitos de este Artículo, se define “toque de queda” como una orde
 mediante Orden Ejecutiva del Gobernador de Puerto Rico, dirigida a los residentes o personas que
 se encuentren en Puerto Rico, para que permanezcan en sus hogares. En la Orden Ejecutiva se
 establecerá expresamente el horario durante el cual se deberá permanecer en el hogar, cualquier
-
 restricción adicional de aplicación general, las excepciones al toque de queda y el tiempo de
 vigencia de la orden.
 
@@ -2494,7 +2529,6 @@ inmediata estará delegada en el Secretario del Departamento de Seguridad Públi
 Se crea el cargo de Comisionado del Cuerpo de Emergencias Médicas quien estará a cargo de las
 operaciones diarias del Negociado. El Comisionado del Negociado del Cuerpo de Emergencias
 Médicas será nombrado por el Gobernador, con el consejo y consentimiento del Senado de Puerto
-
 Rico. La posición de Comisionado del Negociado será clasificada bajo el servicio de confianza y
 la persona nombrada ocupará el cargo a discreción del Gobernador de Puerto Rico.
 
@@ -2510,28 +2544,35 @@ Artículo 5.03. — Definiciones. (25 L.P.R.A. § 3673)
 
 Para fines de este Capítulo, los siguientes términos tendrán el significado que a continuación
 se expresa, a menos que del contexto surja claramente otro significado:
-(a) “Comisionado” — Significa el Comisionado del Negociado del Cuerpo de Emergencias
 
-Médicas de Puerto Rico.
-(b) “Emergencia médica” — Significa aquella condición de la salud en que de una forma no
+(a) “Comisionado” — Significa el Comisionado del Negociado del Cuerpo de
+Emergencias Médicas de Puerto Rico.
 
-prevista se hace necesaria la asistencia médica o cuidado médico prehospitalario y transporte
-a una facilidad médica hospitalaria adecuada o primeros auxilios para preservar su salud o
-disminuir un daño o incapacidad permanente que pueda surgir como consecuencia de una
-enfermedad o accidente.
-(c) “Facilidades de salud” — Significa aquellas facilidades identificadas y definidas como tales
-en la Ley Número 101 de 26 de junio de 1965, según enmendada, conocida como “Ley de
-Facilidades de Puerto Rico”, o lo dispuesto en cualquier legislación futura sobre dicha materia.
-(d) “Negociado” o “Negociado de Emergencias Médicas” — Significa el Negociado del Cuerpo
-de Emergencias Médicas de Puerto Rico.
+(b) “Emergencia médica” — Significa aquella condición de la salud en que de una forma
+no prevista se hace necesaria la asistencia médica o cuidado médico prehospitalario y
+transporte a una facilidad médica hospitalaria adecuada o primeros auxilios para
+preservar su salud o disminuir un daño o incapacidad permanente que pueda surgir
+como consecuencia de una enfermedad o accidente.
+
+(c) “Facilidades de salud” — Significa aquellas facilidades identificadas y definidas
+como tales en la Ley Número 101 de 26 de junio de 1965, según enmendada, conocida
+como “Ley de Facilidades de Puerto Rico”, o lo dispuesto en cualquier legislación
+futura sobre dicha materia.
+
+(d) “Negociado” o “Negociado de Emergencias Médicas” — Significa el Negociado del
+Cuerpo de Emergencias Médicas de Puerto Rico.
+
 (e) “Policía” — Significa un miembro del Negociado de la Policía de Puerto Rico.
-(f) “Profesional de la salud” — Significa cualquier practicante debidamente admitido a ejercer
-en Puerto Rico, de conformidad con las leyes y reglamentos aplicables, cualquiera de las
-profesiones del campo de la salud y el cuidado médico, tales como, pero sin limitarse a,
-médicos cirujanos, dentistas, farmacéuticos, enfermeras y tecnólogos médicos, según
-autorización de las correspondientes leyes de Puerto Rico.
-(g) “Proveedor” — Significa cualquier persona o entidad autorizada por las leyes de Puerto Rico
-a prestar o proveer servicios de cuidado de salud médico-hospitalarios en Puerto Rico.
+
+(f) “Profesional de la salud” — Significa cualquier practicante debidamente admitido a
+ejercer en Puerto Rico, de conformidad con las leyes y reglamentos aplicables,
+cualquiera de las profesiones del campo de la salud y el cuidado médico, tales como,
+pero sin limitarse a, médicos cirujanos, dentistas, farmacéuticos, enfermeras y
+tecnólogos médicos, según autorización de las correspondientes leyes de Puerto Rico.
+
+(g) “Proveedor” — Significa cualquier persona o entidad autorizada por las leyes de
+Puerto Rico a prestar o proveer servicios de cuidado de salud médico-hospitalarios en
+Puerto Rico.
 
 Artículo 5.04. — Facultades y responsabilidades del Negociado del Cuerpo de Emergencias
 Médicas. (25 L.P.R.A. § 3674)
@@ -2543,23 +2584,21 @@ a) Adoptar, alterar y usar un sello oficial.
 b) A través del Secretario, arrendar o subarrendar bienes muebles e inmuebles para su propia
 
 utilización.
-
 c) Concertar convenios y acuerdos con departamentos, agencias, corporaciones, organismos y
+
 municipios de Puerto Rico, de los Estados de la Unión y del Gobierno de los Estados Unidos
 de América, y con instituciones privadas, con o sin fines de lucro, cuando se determine que los
 mismos son necesarios para alcanzar los objetivos de este Capítulo.
-
 d) Gestionar, aceptar y recibir de cualquier fuente, donaciones o ayuda, en dinero, bienes o
 servicios conforme a las leyes y reglamentos aplicables.
-
 e) El Negociado del Cuerpo de Emergencias Médicas tendrá facultad para generar recursos
 propios y para cobrar a terceros por los servicios prestados. Los fondos recaudados bajo esta
 disposición serán utilizados de acuerdo a las prioridades que establezcan el Secretario y el
 Comisionado.
-
 f) Con autorización del Secretario, podrá formalizar contratos, acuerdos colaborativos y
 cualquier otro instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo
 mismo que contratar los servicios profesionales necesarios con individuos, grupos,
+
 corporaciones, agencias federales, el Gobierno de los Estados Unidos de América y Puerto
 Rico, sus agencias o subdivisiones políticas.
 
@@ -2594,7 +2633,6 @@ cualquier otro asunto necesario para el funcionamiento del Negociado.
 relacionados con las mismas, incluyendo estadísticas sobre la extensión de dichas emergencias.
 Dicho registro se nutrirá de los informes que rindan los encargados de cada región. Los
 informes antes mencionados serán documentos públicos, salvo aquellos regulados por la Ley
-
 “Health Insurance Portability and Accountability Act (HIPPA) of 1996”, (Public Law 104-
 191).
 (d) Realizará las investigaciones necesarias para determinar la causa de origen de las emergencias,
@@ -2608,34 +2646,43 @@ con el Director de Emergencias Médicas de dicho Municipio el manejo de la emerg
 (f) Rendirá al Gobernador de Puerto Rico, al Secretario de Seguridad Pública y a la Asamblea
 Legislativa un informe anual que contendrá todas las actividades llevadas a cabo por el Cuerpo
 durante el año natural anterior, con aquellas estadísticas que correspondan.
+
 (g) Podrá solicitar y recibir donativos de dinero y bienes muebles del gobierno federal o de
 cualquiera persona natural, entidad pública o privada, ya sea en fideicomiso o en propiedad, o
 en cualquier otra forma, en coordinación con el Secretario de Seguridad Pública.
 Disponiéndose, que las donaciones se utilizarán exclusivamente para cumplir los objetivos de
 esta Ley.
+
 (h) Solicitar y obtener los servicios técnicos de cualesquiera de los funcionarios y empleados del
 Gobierno de Puerto Rico que a su juicio fueren necesarios para llevar a cabo los propósitos de
 esta Ley, previa autorización del jefe de la agencia concernida, fuera de las horas laborables
 del empleado y sin sujeción a lo dispuesto en el Artículo 177 del Código Político de 1902.
 Podrá, además, solicitar a las agencias gubernamentales, y éstas autorizar, el destaque de
 empleados públicos en dicha agencia para llevar a cabo los propósitos de esta Ley.
+
 (i) Colaborará y asesorará a aquellas personas que así lo soliciten en la preparación de los planes
 de emergencia en la ejecución de los ejercicios de simulacro de estos planes.
+
 (j) Adoptará reglas y procedimientos para garantizar las debidas condiciones de seguridad, medios
 de egreso y para evitar emergencias médicas en sitios de recreo y deportes, en las industrias,
 establecimientos comerciales, escuelas, hoteles, hospitales, en los edificios destinados a
 exhibiciones, asambleas o espectáculos públicos, edificios multipisos de uso comercial, así
 como áreas comunes de edificios multipisos de uso residencial, vías públicas, así como
 cualquier otro edificio, estructura o solar que no sea de uso residencial.
+
 (k) Garantizará la facturación a los planes de seguros por el servicio de emergencias médicas
 dentro del territorio de Puerto Rico y sus posesiones.
+
 (l) Adoptará reglas y procedimientos necesarios para la implantación del inciso (k) anterior.
-(m) Determinará mediante reglamento interno el uniforme oficial del Negociado del Cuerpo de
+(m)Determinará mediante reglamento interno el uniforme oficial del Negociado del Cuerpo de
+
 Emergencias Médicas de Puerto Rico.
 (n) Delegará a sus subalternos aquellas facultades, poderes, deberes y responsabilidades que
+
 entienda convenientes para agilizar la prestación de servicios.
 (o) Recopilar, procesar los datos estadísticos y rendir los informes que le requiera el Secretario.
 (p) En la medida que los recursos económicos del Departamento y el Negociado lo permitan,
+
 incorporará un sistema de localización por satélite para identificar la ubicación de las unidades
 de emergencias médicas, a fin de responder con mayor eficiencia.
 
@@ -2702,17 +2749,17 @@ Artículo 6.03. — Definiciones. (25 L.P.R.A. § 3693)
 
 (a) “Agente del Negociado” — significa servidor público adscrito al Negociado de
 Investigaciones Especiales, quien tendrá facultad para investigar, denunciar, arrestar,
-diligenciar órdenes de los tribunales, poseer y portar armas de fuego y tomar juramento a
-testigos potenciales en casos bajo investigación del Servicio, según se describe en esta Ley.
-Los agentes del Negociado de Investigaciones Especiales serán considerados agentes del orden
-público para todos los fines pertinentes.
+diligenciar órdenes de los tribunales, poseer y portar armas de fuego y tomar juramento
+a testigos potenciales en casos bajo investigación del Servicio, según se describe en
+esta Ley. Los agentes del Negociado de Investigaciones Especiales serán considerados
+agentes del orden público para todos los fines pertinentes.
 
-(b) “Comisionado” o “Comisionado de Investigaciones Especiales” — significa la persona
-nombrada por el Gobernador, para auxiliar al Secretario en la administración y dirección del
-Negociado de Investigaciones Especiales.
+(b) “Comisionado” o “Comisionado de Investigaciones Especiales” — significa la
+persona nombrada por el Gobernador, para auxiliar al Secretario en la administración
+y dirección del Negociado de Investigaciones Especiales.
 
-(c) “Negociado” o “Negociado de Investigaciones Especiales” — significa el Negociado de
-Investigaciones Especiales del Departamento de Seguridad Pública de Puerto Rico.
+(c) “Negociado” o “Negociado de Investigaciones Especiales” — significa el Negociado
+de Investigaciones Especiales del Departamento de Seguridad Pública de Puerto Rico.
 
 Artículo 6.04. — Negociado de Investigaciones Especiales; Jurisdicción. (25 L.P.R.A. § 3694)
 
@@ -2731,25 +2778,23 @@ de odio y asesinato;
 información privilegiada relacionada con la economía, biotecnología, marcas de
 fábrica y demás actividades sujetas a dicha práctica;
 9. Violaciones a la Ley antimonopolística;
-
 10. Violaciones de comunicación privada y divulgación o publicación de comunicaciones
 privadas;
-
 11. Delitos contra la integridad pública o función pública; o que puedan afectar el buen
 funcionamiento del Gobierno, incluyendo la omisión o negligencia de funcionarios
 públicos en el cumplimiento del deber cuando dicha omisión o negligencia esté
 tipificada como delito;
-
 12. Actos de corrupción gubernamental;
 13. Amenazas, agresiones, secuestros o muertes de un funcionario o empleado público,
-
 exempleado o ex funcionario público, cuando el delito se relacione razonablemente con
 sus funciones, deberes y obligaciones como tal;
 14. Soborno de empleados o funcionarios públicos;
 15. Cualquier delito contra la propiedad pública;
+
 16. Cuando surja como parte de una investigación en proceso, el Negociado podrá
 investigar a personas naturales y/o jurídicas contratantes con el Gobierno de Puerto
 Rico o haciendo negocios con éste;
+
 17. Cuando se impute mal uso o abuso de la autoridad a un exmiembro del Negociado de
 la Policía o de la Policía Municipal. El Negociado de Investigaciones Especiales
 adoptará mediante reglamento el procedimiento interno para la investigación de estos
@@ -2757,9 +2802,11 @@ casos. Disponiéndose que iniciada la investigación, se le notificará por escr
 Secretario del Departamento de Seguridad Pública, al Comisionado de la Policía o al
 Comisionado de la Policía Municipal, según corresponda, que se ha asumido
 jurisdicción del asunto;
+
 18. Sabotaje de servicios públicos esenciales; y
 19. Crimen organizado.
 20. Casos de explotación financiera de adultos mayores en los que estén involucrados
+
 personal de un establecimiento residencial, hogar sustituto, o instituciones dedicadas al
 cuido de adultos mayores durante las veinticuatro (24) horas del día o parte de éstas.
 (b) El Negociado de Investigaciones Especiales tendrá jurisdicción exclusiva para investigar los
@@ -2779,7 +2826,6 @@ delegados por ley al Negociado de la Policía de Puerto Rico o a cualquier otro 
 estatal o municipal cuya función sea la de velar por el cumplimiento de las leyes. No obstante,
 cuando un caso recaiga bajo la jurisdicción exclusiva del Negociado, éste tendrá potestad para
 asumir el liderato de la investigación.
-
 (d) El Negociado de Investigaciones Especiales deberá mantener una comunicación, cooperación
 y coordinación estrecha con los demás Negociados bajo el Departamento, con la Oficina del
 Panel del Fiscal Especial Independiente y con todas las agencias encargadas de la
@@ -2790,16 +2836,20 @@ Artículo 6.05. — Comisionado del Negociado de Investigaciones Especiales; Fac
 L.P.R.A. § 3695)
 
 El Comisionado del Negociado de Investigaciones Especiales tendrá las siguientes facultades:
-(a) Con el consentimiento del Secretario, determinará por reglamento la organización y estructura
 
+(a) Con el consentimiento del Secretario, determinará por reglamento la organización y estructura
 básica del Negociado de Investigaciones Especiales, y creará secciones de investigación,
 conforme lo entienda prudente para cumplir debidamente con las disposiciones de esta Ley.
+
 (b) Establecerá por reglamento el orden de sucesión en caso de su ausencia, incapacidad o muerte.
 (c) Ordenará la comparecencia y declaración de testigos y la presentación de papeles, libros,
+
 documentos u otra evidencia mediante subpoena.
 (d) Podrá portar armas de fuego para su protección personal y la de su familia, aún después de
+
 haber cesado en dicha posición y mientras demuestre estar mental y moralmente capacitado.
 (e) Con autorización del Secretario, podrá formalizar contratos, acuerdos colaborativos y
+
 cualquier otro instrumento que fuere necesario o conveniente en el ejercicio de sus poderes, lo
 mismo que contratar los servicios profesionales necesarios con individuos, grupos,
 corporaciones, agencias federales, el Gobierno de Estados Unidos de América y Puerto Rico,
@@ -2825,17 +2875,14 @@ combatir el crimen, o asistir en las realizaciones de éstas;
 (e) Actuar como organismo investigativo de enlace entre el Gobierno de Puerto Rico, la
 Organización Internacional de Policía Criminal (Interpol) y otros organismos de investigación
 internacionales;
-
 (f) Referir, cuando se entienda prudente o necesario, información obtenida de investigaciones a
 agencias dedicadas a combatir crímenes federales o de otras jurisdicciones de los Estados
 Unidos de América;
-
 (g) Mejorar la capacidad de investigación y la acción gubernamental del Estado contra el crimen,
 el conocimiento y la comprensión sobre la actividad criminal; reunir, cotejar información,
 estadísticas, realizar estudios sobre la actividad criminal; y desarrollar programas educativos,
 seminarios y conferencias, entre otros, en torno a la actividad criminal y sobre la forma de
 lograr la más efectiva cooperación entre todas las entidades gubernamentales;
-
 (h) En materia de crimen organizado, el Negociado de Investigaciones Especiales evaluará las
 ganancias calculadas como resultado de la infiltración y el aumento previsto de la actividad
 criminal;
@@ -2857,7 +2904,7 @@ agencias del Gobierno de Puerto Rico;
 relacionados con las actividades de seguridad de las diferentes agencias del Gobierno de Puerto
 Rico;
 
-(m) Llevar a cabo todos los servicios adicionales que sean necesarios y que el Secretario determine
+(m)Llevar a cabo todos los servicios adicionales que sean necesarios y que el Secretario determine
 que pueden llevarse a cabo más efectivamente de forma centralizada, para el beneficio de los
 organismos de seguridad existentes;
 
@@ -2879,20 +2926,16 @@ Departamento y con otras agencias públicas, estatales, federales e internaciona
 desarrollar estrategias para la prevención y erradicación de la explotación sexual comercial de
 niños, niñas y adolescentes. Los objetivos específicos de estas alianzas (task force), serán los
 siguientes:
-
 (i) Tener conocimiento de las características y dimensiones del fenómeno, que
 contribuya a identificarlo y a generar estrategias para su intervención a nivel
 estatal;
-
 (ii) Contar con normas que regulen la protección integral de los derechos de la
 población afectada o en riesgo, así como con herramientas normativas
 específicas, armónicas entre si, en materia penal, administrativa y policial, que
 respondan a las características actuales de la problemática;
-
 (iii) Garantizar atención integral, de calidad, eficaz y oportuna, que permita la
 restitución y reparación de los derechos vulnerados a las víctimas de la
 explotación sexual y comercial en todas sus formas;
-
 (iv) Prevenir el problema, aumentando y fortaleciendo los factores de protección y
 disminuyendo los factores de riesgo tanto en la población en condiciones de
 mayor vulnerabilidad, como en la sociedad en general;
@@ -2975,7 +3018,6 @@ constitucional del pueblo y la prensa a tener acceso a la información pública.
 (b) Toda persona que utilice u ordene el uso de cualquiera de los poderes, facultades o funciones
 conferidos en esta Ley al Negociado de Investigaciones Especiales para violentar los derechos
 civiles de un ciudadano o ciudadana, para fines político partidistas, para intereses particulares
-
 o familiares de cualquier índole o para cualquier otro propósito ajeno a los de esta Ley,
 incurrirá en delito grave.
 
@@ -2990,6 +3032,7 @@ Negociado de Investigaciones Especiales del Departamento de Justicia y al Direct
 de Investigaciones Especiales, queda enmendada a los efectos de ser sustituidas por el Negociado
 de Investigaciones Especiales del Departamento de Seguridad Pública de Puerto Rico, y el
 Comisionado del Negociado de Investigaciones Especiales respectivamente conforme a las
+
 disposiciones de esta Ley y siempre que sus disposiciones no estén en conflicto con las
 disposiciones o fines del mismo.
 
@@ -3019,7 +3062,6 @@ listo para asumir las funciones que se le delegan mediante esta Ley.
 No se comenzará con la consolidación de las agencias, entidades o instrumentalidades
 incluidas bajo el Departamento de Seguridad Pública hasta tanto la Oficina de Gerencia y
 Presupuesto certifique las economías estimadas mediante esta consolidación y el Comité Ejecutivo
-
 certifique que el Departamento está listo para asumir las funciones que se le delegan mediante esta
 Ley y se garantice la continuidad en el flujo y el recibo de los fondos federales de cada agencia.
 El Secretario de Seguridad Pública certificará al Gobernador cuando estos requisitos hayan sido
@@ -3068,7 +3110,6 @@ esta Ley.
 
 Nada de lo dispuesto en esta Ley, limita o modifica las facultades de la Oficina de Gerencia y
 Presupuesto, así como cualquier agencia del Gobierno de Puerto Rico con facultades de supervisar
-
 las finanzas públicas, para evaluar y autorizar todas aquellas transacciones que sean requeridas por
 cualquier Ley, Reglamento, Orden Ejecutiva, Carta Circular u Orden Administrativa.
 
@@ -3082,6 +3123,7 @@ párrafo, subpárrafo, oración, palabra, letra, artículo, disposición, secci�
 capítulo, subcapítulo, acápite o parte de la misma que así hubiere sido anulada o declarada
 inconstitucional. Si la aplicación a una persona o a una circunstancia de cualquier cláusula, párrafo,
 subpárrafo, oración, palabra, letra, artículo, disposición, sección, subsección, título, capítulo,
+
 subcapítulo, acápite o parte de esta Ley fuera invalidada o declarada inconstitucional, la
 resolución, dictamen o sentencia a tal efecto dictada no afectará ni invalidará la aplicación del
 remanente de esta Ley a aquellas personas o circunstancias en que se pueda aplicar válidamente.
@@ -3107,12 +3149,12 @@ TABLA DE CONTENIDO
 Página
 Exposición de Motivos............................................................................................................ 2
 Capítulo 1. — Departamento de Seguridad Pública................................................................ 9
-Capítulo 2. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 22
-Capítulo 3. — Negociado de Sistemas de Emergencias 9-1-1................................................ 31
-Capítulo 4. — Negociado de Manejo de Emergencias y Administración de Desastres......... 37
-Capítulo 5. — Negociado del Cuerpo de Emergencias Médicas............................................. 49
-Capítulo 6. — Negociado de Investigaciones Especiales......................................................... 53
-Capítulo 7. — Disposiciones Finales......................................................................................... 60
+Capítulo 2. — Negociado del Cuerpo de Bomberos de Puerto Rico...................................... 23
+Capítulo 3. — Negociado de Sistemas de Emergencias 9-1-1................................................ 32
+Capítulo 4. — Negociado de Manejo de Emergencias y Administración de Desastres......... 39
+Capítulo 5. — Negociado del Cuerpo de Emergencias Médicas............................................. 52
+Capítulo 6. — Negociado de Investigaciones Especiales......................................................... 56
+Capítulo 7. — Disposiciones Finales......................................................................................... 63
 
 Nota: Esta Tabla de Contenido no forma parte de la “Ley del Departamento de Seguridad Pública de Puerto
 Rico”, se incluye aquí para la facilidad de los usuarios de este documento.
@@ -3122,18 +3164,16 @@ Puerto Rico, como un medio de alertar a los usuarios de nuestra Biblioteca de la
 
 para esta Ley. Aunque hemos puesto todo nuestro esfuerzo en la preparación del mismo, este no es una
 compilación oficial y podría no estar completamente libre de errores inadvertidos; los cuales al ser tomados en
-conocimiento son corregidos de inmediato (email: biblioteca OGP). En el mismo se han incorporado todas las
-enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase a los textos originales
-de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A. Las anotaciones en letra cursiva y entre
-corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el caso en que alguna ley
+conocimiento son corregidos de inmediato (mail: biblioteca OGP, 787-725-9420 Ext. 2139). En el mismo se han
+incorporado todas las enmiendas hechas a la Ley a fin de facilitar su consulta. Para exactitud y precisión, refiérase
+a los textos originales de dicha ley y a la colección de Leyes de Puerto Rico Anotadas L.P.R.A.. Las anotaciones en
+letra cursiva y entre corchetes añadidas al texto, no forman parte de la Ley; las mismas solo se incluyen para el
+caso en que alguna ley fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se
+dirigen a fuentes gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina
+de Servicios Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a
+la página web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a
+los Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado
 
-fue derogada y ha sido sustituida por otra que está vigente. Los enlaces al Internet solo se dirigen a fuentes
-gubernamentales. Los enlaces a las leyes enmendatorias pertenecen a la página web de la Oficina de Servicios
-Legislativos de la Asamblea Legislativa de Puerto Rico. Los enlaces a las leyes federales pertenecen a la página
-
-web de la US Government Publishing Office GPO de los Estados Unidos de Norteamérica. Los enlaces a los
-Reglamentos y Ordenes Ejecutivas del Gobernador, pertenecen a la página web del Departamento de Estado del
-
-Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
+del Gobierno de Puerto Rico. Compilado por la Biblioteca de la Oficina de Gerencia y Presupuesto.
 
 Véase además la Versión Original de esta Ley, tal como fue aprobada por la Legislatura de Puerto Rico.
