@@ -4,10 +4,13 @@
 
 Ley Núm. 219 de 31 de agosto de 2012, según enmendada
 
+{Ir a Tabla de Contenido}
+
 (Contiene enmiendas incorporadas por las siguientes leyes:
 Ley Núm. 9 de 8 de febrero de 2017
 
-Ley Núm. 102 de 17 de agosto de 2017)
+Ley Núm. 102 de 17 de agosto de 2017
+Ley Núm. 153 de 30 de julio de 2026)
 
 Para adoptar la nueva Ley de Fideicomisos; derogar los artículos 834 a 874 del Código Civil
 de 1930, inclusive; y para otros fines.
@@ -48,7 +51,6 @@ Sucesiones.
 En el derecho comparado podemos ver que cada país ha encontrado la manera de reglamentar
 el fideicomiso: unos por medio del Código Civil, otros mediante el Código Mercantil, otros
 mediante leyes especiales, incluyendo bancarias y de vivienda; otros lo han regulado a través de
-
 códigos de fideicomisos o legislaciones estatales y otros meramente siguiendo la doctrina y la
 jurisprudencia. Las dos alternativas que parecían más razonables en nuestro caso particular fueron
 dos de las mencionadas. Podía decidirse que permaneciera en el Código civil, reubicado dentro
