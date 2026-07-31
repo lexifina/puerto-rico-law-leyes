@@ -14,7 +14,9 @@ Ley Núm. 154 de 18 de Septiembre de 2015
 Ley Núm. 95 de 30 de Julio de 2016
 Ley Núm. 143 de 8 de Agosto de 2016
 Ley Núm. 162 de 9 de Agosto de 2016
-Ley Núm. 142 de 11 de Julio de 2018)
+Ley Núm. 142 de 11 de Julio de 2018
+Ley Núm. 148 de 29 de Julio de 2026
+Ley Núm. 156 de 31 de Julio de 2026)
 
 Para establecer el Instituto de Estadísticas de Puerto Rico a los fines de promover cambios en los
 sistemas de recopilación y análisis de la información que se genera para que sean completos,
@@ -46,7 +48,6 @@ credibilidad en la información que suple el Gobierno.
 Por otro lado, los índices tradicionales de medición económica y social son los mismos que
 fueron desarrollados hace muchos años. Los acelerados cambios económicos no sólo han traído
 como consecuencia productos distintos sino cada vez más intangibles o abstractos. Aun aquellos
-
 sectores más reglamentados pueden escapar a la medición porque los nuevos productos y los
 mercados informales no pueden medirse ni describirse con los índices tradicionales.
 
