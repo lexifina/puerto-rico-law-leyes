@@ -52,7 +52,9 @@ Ley Núm. 86 de 29 de julio de 2013
 Ley Núm. 51 de 27 de julio de 2017
 Ley Núm. 52 de 27 de julio de 2017
 Ley Núm. 52 de 30 de junio de 2022
-Ley Núm. 63 de 18 de julio de 2022)
+Ley Núm. 63 de 18 de julio de 2022
+
+Ley Núm. 168 de 4 de agosto de 2026)
 
 Para reglamentar el ejercicio de la profesión notarial en Puerto Rico; para derogar la Ley Núm.
 99 aprobada el 27 de junio de 1956, conocida como Ley Notarial de Puerto Rico de 1957,
