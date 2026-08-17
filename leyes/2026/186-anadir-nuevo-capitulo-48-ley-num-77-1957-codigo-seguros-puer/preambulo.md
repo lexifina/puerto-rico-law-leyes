@@ -1,0 +1,25 @@
+# Título y exposición de motivos
+
+Ley Núm. 186 de 17 de agosto de 2026
+
+Para añadir un nuevo Capítulo 48 a la Ley Núm. 77 de 19 de junio de 1957, según enmendada, conocida como “Código de Seguros de Puerto Rico”, a los fines de regular el ofrecimiento y la venta de pólizas de seguros para mascotas, establecer divulgaciones mínimas y uniformes al consumidor, definir términos aplicables, disponer requisitos básicos de póliza y prácticas de mercadeo, facultar al Comisionado de Seguros para su implantación y fiscalización; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La relación entre las familias puertorriqueñas y sus mascotas ha evolucionado de forma acelerada en los pasados años. Actualmente, los animales de compañía ocupan un lugar central y significativo en gran parte de los hogares. Con ello, surge una necesidad real de contar con herramientas modernas que faciliten el acceso a servicios veterinarios y, a su vez, que permitan a los consumidores y dueños de mascotas, manejar el impacto económico derivado de enfermedades y accidentes que estas pueden padecer.
+
+Según datos divulgados por el estudio de Radiografía del Consumidor que elaboró la Cámara de Mercadeo, Industria y Distribución de Alimentos en Puerto Rico (MIDA), para el 2023, aproximadamente el 48% de los hogares en Puerto Rico tiene mascotas, lo cual equivale a cerca de 643,000 hogares. Este fenómeno tiene un efecto directo en la economía familiar. El mismo análisis señala que los hogares con mascotas reportan una canasta mensual promedio mayor a la de los hogares sin mascotas, y que el gasto mensual en alimentos para mascotas ronda en aproximadamente $92 por hogar, además de un crecimiento significativo en esa categoría.
+
+En otras palabras, se trata de un mercado consolidado y en constante crecimiento, con consecuencias tangibles para el presupuesto de las familias puertorriqueñas y para la protección del consumidor.
+
+A la luz de ese contexto, esta Asamblea Legislativa entiende meritorio establecer un marco jurídico específico y claro aplicable a los seguros para mascotas, un producto que, aunque actualmente se ofrece en nuestro mercado, carece de una estructura normativa uniforme que garantice divulgaciones claras, prácticas comerciales transparentes y reglas mínimas consistentes sobre términos, exclusiones y beneficios. Esta situación puede colocar al consumidor en una posición desventajosa al comparar productos, interpretar cubiertas o evaluar restricciones de pólizas que suelen contener lenguaje técnico y variaciones significativas entre aseguradores.
+
+De otra parte, también es política pública de esta Asamblea Legislativa promover un ambiente reglamentario que, sin sacrificar la fiscalización responsable del Comisionado de Seguros, incentive la entrada y competencia de nuevos aseguradores, locales, nacionales e internacionales, en el renglón de seguros para mascotas. La competencia responsable tiende a ampliar ofertas, estimular innovación y mejorar condiciones para los consumidores, particularmente cuando el mercado se desarrolla con reglas claras y uniformes.
+
+A tales fines, en aras de adelantar protecciones necesarias a nuestros consumidores y dueños de mascotas, y a su vez promover la entrada al mercado de un mayor número de compañías que ofrezcan cubiertas de seguros para mascotas, esta legislación establece un proceso sencillo y ágil mediante el cual la Oficina del Comisionado de Seguros podrá expedir, con prontitud y conforme a criterios uniformes, las certificaciones y autorizaciones necesarias a las compañías aseguradoras que deseen ofrecer este tipo de cubierta en Puerto Rico. Lo anterior, sin menoscabar la facultad fiscalizadora del Comisionado ni las protecciones mínimas establecidas en el Código de Seguros.
+
+Cónsono con lo antes expuesto, esta Ley adopta e incorpora en nuestro ordenamiento las disposiciones de la ley modelo de la National Association of Insurance Commissioners (NAIC), conocida como el Pet Insurance Model Act. La adopción de una ley modelo que provee un andamiaje reglamentario probado y que facilita que los productos y divulgaciones se estandaricen conforme a las mejores prácticas en las jurisdicciones hermanas en los Estados Unidos de América. Además, esta Ley se atempera con una tendencia creciente a nivel nacional: múltiples jurisdicciones ya han adoptado legislación basada en dicho modelo, incluyendo, entre otras, California, Delaware, Louisiana, Maine, Maryland, Nebraska, New Hampshire, Ohio, Pennsylvania, Vermont, Washington y recientemente, el estado de Florida, donde entró en vigor el 1ro. de enero de 2026.
+
+Conscientes de la realidad de la sociedad puertorriqueña, comprometidos con el bienestar de los animales y con la protección del consumidor, esta Asamblea Legislativa establece las bases uniformes necesarias para que el seguro de mascotas se ofrezca en nuestra jurisdicción de manera clara y transparente, fomentando un mercado más competitivo que amplíe la disponibilidad de productos de seguro de mascotas y, por ende, mayores alternativas a la ciudadanía.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
