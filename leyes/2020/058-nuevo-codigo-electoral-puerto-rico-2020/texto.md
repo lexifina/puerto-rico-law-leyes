@@ -10,7 +10,9 @@ Ley Núm. 58 de 20 de junio de 2020, según enmendada
 Ley Núm. 25 de 16 de enero de 2024
 Ley Núm. 39 de 10 de marzo de 2026
 Ley Núm. 96 de 1 de junio de 2026
-Ley Núm. 105 de 10 de junio de 2026)
+Ley Núm. 105 de 10 de junio de 2026
+
+Ley Núm. 202 de 9 de octubre de 2026)
 
 Para adoptar el “Código Electoral de Puerto Rico de 2020”; derogar la Ley 78-2011, según
 enmendada, conocida como “Código Electoral de Puerto Rico para el Siglo XXI”; derogar
@@ -98,7 +100,6 @@ ejercicio de este derecho fundamental.
 A pesar de la amplitud constitucional y democrática del derecho al voto en Puerto Rico, desde
 el punto de vista procesal y operacional, tenemos un sistema electoral diseñado para el pasado
 siglo XX. Durante décadas, varias disposiciones legales y reglamentos electorales han impuesto
-
 laberintos procesales y condiciones que tienden a limitar y complicar el ejercicio del voto. Esas
 condiciones procesales se adoptaron debido a la ausencia de sistemas tecnológicos y la tradicional
 desconfianza excesiva entre los partidos políticos.
@@ -144,13 +145,13 @@ el ejercicio del voto presidencial en cada elección general. Con la Ley 78-2011
 ampliamos derechos a los electores y redujimos al mínimo la intervención de elementos ajenos al
 proceso electoral. Los asuntos de mayor relevancia en esa legislación fueron: establecer el tres (3)
 por ciento del voto al cargo de Gobernador en las Elecciones Generales precedentes como único
+
 requisito para un partido mantener su franquicia electoral; que una papeleta mixta deberá tener al
 menos un voto válido para un candidato de la columna del partido político por el cual votó el
 elector y se redujo el tiempo y los gastos de campaña y propaganda política al establecer la fecha
-
 de radicación de candidaturas y la presentación de formularios de peticiones de endosos de los
-aspirantes en una fecha más cercana a las primarias. Además, eliminó la posibilidad de inscribir
-o reinscribir un partido político con fondos públicos al establecer que el período de inscripción de
+aspirantes en una fecha más cercana a las primarias. Además, eliminó la posibilidad de inscribir o
+reinscribir un partido político con fondos públicos al establecer que el período de inscripción de
 los partidos se inicia el año siguiente a unas Elecciones Generales. De igual manera, atemperó la
 ley a las disposiciones de leyes federales aplicables como la “Help America Vote Act” (HAVA) y
 la “Uniformed Overseas Citizens Absentee Voters Act” (UOCAVA) que crearon unos estándares
@@ -195,7 +196,6 @@ coordinar un evento electoral.
 
 Esta Ley garantiza la continuidad operacional de la CEE adoptando nuevas condiciones para
 modernizar a esta agencia, hacerla menos costosa y más eficiente sin sacrificar el derecho del
-
 pueblo soberano a ser convocado en cualquier momento para ejercer su derecho al voto cuando
 fuese necesario, según se desprende de nuestra Constitución.
 
@@ -239,9 +239,10 @@ discrecional y unilateral de la CEE se podrá ejercer dentro de los términos de
 Electorales” definidos en esta Ley para cada tipo de evento. En circunstancias distintas a los
 “Ciclos Electorales”, los destaques en la Comisión solo se realizarán a solicitud de la CEE y
 con el consentimiento de la agencia que aportaría el personal.
-9) También se establecen restricciones éticas para evitar conflictos de intereses por nepotismo.
 
+9) También se establecen restricciones éticas para evitar conflictos de intereses por nepotismo.
 10) Se ordena una nueva metodología administrativa y electoral en la Comisión con la
+
 digitalización de todo tipo de documento o formulario administrativo y electoral; incluyendo
 su tramitación electrónica o flujos de trabajo (workflow) bajo el concepto de oficina sin papel
 (paperless) al máximo posible. Se establece un precedente histórico en esta Ley al ordenar que
@@ -286,14 +287,13 @@ dificulte su transportación o acceso a un centro de votación.
 4) No más tarde de 30 de junio de 2021, y en la misma fecha en cada año siguiente al de cada
 Elección General, la CEE deberá presentar un informe al Gobernador y a la Asamblea
 Legislativa, relacionado con los avances de la tecnología utilizada a nivel global con los
+
 procesos electorales y las iniciativas tecnológicas que puedan ser instrumentadas en Puerto
 Rico.
-
 5) Ordenar que, no más tarde de la Elección General de 2024, la identificación y el registro de los
 electores asistentes a los colegios de votación se realice electrónicamente con un sistema
 “Electronic Poll Book”, reduciendo sustancialmente los costos de impresión de listas
 electorales.
-
 6) Reconocer la validez para votar y realizar transacciones electorales de algunos documentos o
 tarjetas oficiales con fotos y vigentes expedidas por el Gobierno de Puerto Rico y el federal
 como toda identificación expedida bajo el Real Id Act of 2005, el US Passport, el US Global
@@ -304,16 +304,13 @@ expidiendo y reconociendo la Tarjeta de Identificación Electoral expedida por l
 solamente a aquellos electores que no posean otro tipo de identificación válida bajo esta Ley.
 Con el paso del tiempo, la CEE queda autorizada para incluir otras identificaciones cuya
 certeza y contenido sean aceptables.
-
 7) Reiterar el procedimiento vigente de recusación de electores que se realiza el día de cualquier
 votación.
-
 8) Transferir de la Comisión a la Oficina del Contralor Electoral la evaluación y la adjudicación
 de las solicitudes relacionadas con los gastos de difusión pública del Gobierno de Puerto Rico
 durante cada año de elecciones generales. Por ende, se elimina la Junta Examinadora de
 Anuncios adscrita a la Comisión y se transfieren sus funciones y deberes a la Oficina del
 Contralor Electoral.
-
 9) Se dispone una nueva metodología más práctica, justa y, sobre todo, realista para la
 certificación de la tasa porcentual de participación de electores en todo evento electoral,
 resultando en ahorros económicos sustanciales para la Comisión y los contribuyentes en
@@ -382,11 +379,10 @@ Electores.
 2) Sistema de Endosos (SIEN o Sistema SIEN)
 Con excepción de las medidas transitorias adoptadas en esta Ley para el Ciclo de la
 Elección General de 2020, toda petición de endoso para Partidos Políticos por Petición,
+
 Aspirantes en Primarias, Candidatos y Candidatos Independientes se realizará con
 métodos electrónicos a través del Sistema de Endosos (SIEN) de la Comisión.
-
 3) “Lista de Electores” o “Electronic Poll Book”
-
 Para la identificación y el registro de asistencia de los electores en los colegios de
 votación de manera electrónica.
 
@@ -413,9 +409,8 @@ autoridad del gobierno debe ser ejercida con el consentimiento del voto de los g
 Guiado por esos principios democráticos en Wesberry v. Sanders 376 U.S. 1, 17-18 (1964), el
 Tribunal Supremo de Estados Unidos expresó que: “No hay derecho más preciado en un país libre
 que el de tener una voz en la elección de aquellos que hacen las leyes bajo las cuales, como buenos
-ciudadanos, debemos vivir. Otros derechos, aún los más básicos, son ilusorios si el derecho al
-voto es socavado. La Constitución no permite clasificar la gente en maneras que afecten este
-derecho”.
+ciudadanos, debemos vivir. Otros derechos, aún los más básicos, son ilusorios si el derecho al voto
+es socavado. La Constitución no permite clasificar la gente en maneras que afecten este derecho”.
 
 La Primera Enmienda de la Constitución de Estados Unidos de América protege “el derecho
 del pueblo para reunirse pacíficamente y para exigir al gobierno la reparación de agravios”. El
@@ -437,7 +432,6 @@ consentimiento, este quedó contundentemente revocado en las urnas a partir del 
 La política del Gobierno federal ha sido reconocer la autodeterminación de Puerto Rico cuando
 le conviene a sus intereses coloniales unilaterales, como ocurrió en 1952, para así sostener la
 privación de derechos civiles y humanos a los ciudadanos americanos de la isla.
-
 Contradictoriamente, el Gobierno federal ignora esa misma autodeterminación electoral cuando
 60 años después, en los Plebiscitos de 2012 y 2017, el pueblo de Puerto Rico votó rechazando la
 condición colonial y reclamando la igualdad de derechos y obligaciones con la estadidad. Esa
@@ -483,12 +477,12 @@ y Vicepresidente de Estados Unidos de América; y también exigir que su voto se
 elección presidencial. La autorización del uso de propiedad y fondos públicos que aquí se hace
 para estos propósitos se fundamenta en el mandato electoral vigente -nunca revocado- que expresó
 el pueblo soberano y elector en los plebiscitos de 6 de noviembre de 2012 y 11 de junio de 2017 y
+
 en los que, por abrumadora mayoría, rechazó el estatus colonial y manifestó su preferencia por la
 admisión de Puerto Rico como un estado de la Unión.
 
 A la altura del siglo XXI, con una tradición electoral desarrollada y arraigada en un pueblo que
 conoce sus derechos electorales, con amplia tradición participativa y con acceso a sistemas
-
 tecnológicos seguros que pueden facilitar esos derechos con certeza y transparencia y
 corroboración, se impone la obligación de esta Asamblea Legislativa para fortalecer y modernizar
 nuestro sistema electoral.
@@ -525,11 +519,11 @@ Artículo 3.1 Comisión Estatal de Elecciones de Puerto Rico………………�
 Artículo 3.2 Funciones, Deberes y Facultades de la Comisión………………….. 41
 Artículo 3.3 Reuniones de la Comisión………………………………………….. 44
 Artículo 3.4 Decisiones del Pleno de la Comisión………………………………. 45
+
 Artículo 3.5 Jurisdicción y Procedimientos……………………………………… 46
 Artículo 3.6 Documentos de la Comisión……………………………………….. 47
 Artículo 3.7 Presidente y Presidente Alterno de la Comisión…………………… 48
 Artículo 3.8 Facultades y Deberes del Presidente………………………………. 50
-
 Artículo 3.9 Destitución del Presidente y del Presidente Alterno………………. 52
 Artículo 3.10 Comisionados Electorales…………………………………………. 53
 Artículo 3.11 Secretario de la Comisión………………………………………….. 55
@@ -569,11 +563,11 @@ Artículo 5.9 Transacción Electoral para Solicitud de Inscripción…………�
 Artículo 5.10 Transacciones Electorales para Reactivación, Transferencia y
 Reubicaciones en el Registro Electoral………………………….… 85
 Artículo 5.11 Fechas Límites para Transacciones Electorales…………………… 85
+
 Artículo 5.12 Continuidad de Servicios y Transacciones Electorales……………. 85
 Artículo 5.13 Tarjeta de Identificación Electoral………………………………… 86
 Artículo 5.14 Evaluación de las Transacciones Electorales……………………… 87
 Artículo 5.15 Errores en Transacciones Electorales……………………………… 88
-
 Artículo 5.16 Recusación de Electores…………………………………………… 88
 Artículo 5.17 Periodo para la Recusación de Electores…………………………... 89
 Artículo 5.18 Prueba de Recusación por Edad…………………………………… 89
@@ -613,11 +607,11 @@ Artículo 7.11 Métodos Alternos de Nominación……………………………
 Artículo 7.12 Fecha para la Realización de Primarias…………………………… 110
 Artículo 7.13 Convocatoria a Primarias…………………………………………. 110
 Artículo 7.14 Fecha para Abrir Candidaturas y Fechas Límites………………… 110
+
 Artículo 7.15 Peticiones de Endosos a Aspirantes Primaristas y Candidatos
 Independientes……………………………………………………. 111
 Artículo 7.16 Formulario Electrónico de Peticiones de Endosos en sistema SIEN 114
 Artículo 7.17 Diseño de Papeletas de Primarias………………………………….. 115
-
 Artículo 7.18 Prohibiciones Respecto a Emblemas ………………………………. 115
 Artículo 7.19 Electores y Categorías de Primarias……………………………….. 115
 Artículo 7.20 Escrutinio de Precinto……………………………………………… 116
@@ -658,11 +652,11 @@ Artículo 9.5 Vacantes y Elección Especial………………………………�
 Artículo 9.6 Distribución Electoral………………………………………………. 129
 Artículo 9.7 Nombre e Insignia de los Partidos Políticos en la Papeleta………… 129
 Artículo 9.8 Preparación y Distribución de Papeletas Oficiales y Modelos…….. 129
+
 Artículo 9.9 Tipos de Papeletas en una Elección General……………………… 130
 Artículo 9.10 Instrucciones al Elector en Papeletas en una Elección General…… 131
 Artículo 9.11 Configuración y Diseño de Papeletas……………………………… 138
 Artículo 9.12 Orden de Posiciones en la Papeleta………………………………… 142
-
 Artículo 9.13 Listas de Electores………………………………………………….. 143
 Artículo 9.14 Colegios de Votación………………………………………………. 143
 Artículo 9.15 Colegio Especial para Electores Añadidos a Mano………………… 144
@@ -702,11 +696,11 @@ Artículo 10.1 Escrutinio………………………………………………�
 Artículo 10.2 En Caso de Escrutinio Manual por la Junta de Colegio…………… 163
 Artículo 10.3 Acta de Colegio de Votación………………………………………. 164
 Artículo 10.4 Devolución de Material Electoral………………………………….. 164
+
 Artículo 10.5 Planificación de Gastos y Divulgación de Resultados……………... 165
 Artículo 10.6 Notificación de Resultados Parciales y Preliminares ……….…….. 166
 Artículo 10.7 Escrutinio General………………………………………………….. 167
 Artículo 10.8 Recuento…………………………………………………………… 168
-
 Artículo 10.9 Empate de la Votación…………………………………………….. 169
 Artículo 10.10 Intención del Elector………………………………………………. 169
 Artículo 10.11 Resultado Final y Oficial de la Elección………………………….. 169
@@ -746,30 +740,30 @@ Artículo 12.3 Penalidad por Obstruir……………………………………�
 Artículo 12.4 Coartar el Derecho a Inscribirse y Votar…………………………... 179
 Artículo 12.5 Delito de Inscripción o de Transferencia………………………….. 180
 Artículo 12.6 Alteración de Documentos Electorales……………………………. 180
+
 Artículo 12.7 Falsedad de Datos o Imágenes en Sistemas Electrónicos…………. 180
 Artículo 12.8 Interferencia, Manipulación, Alteración, Acceso No Autorizado
-o Ataque a Sistemas Electrónicos………………………………….. 180
+o Ataque a Sistemas Electrónicos………………………………….. 181
 Artículo 12.9 Uso Ilegal de Información del Registro Electoral…………………. 181
-
 Artículo 12.10 Voto Ilegal y Doble Votación……………………………………… 181
 Artículo 12.11 Instalación de Mecanismos…………………………………………. 181
-Artículo 12.12 Uso Indebido de la Tarjeta de Identificación Electoral…………….. 181
+Artículo 12.12 Uso Indebido de la Tarjeta de Identificación Electoral…………….. 182
 Artículo 12.13 Uso Indebido de Fondos Públicos…………………………………... 182
 Artículo 12.14 Distancia entre Locales de Propaganda y JIP………………………. 182
 Artículo 12.15 Apertura de Locales de Propaganda………………………………… 182
 Artículo 12.16 Intrusión en Local…………………………………………………… 183
-Artículo 12.17 Utilización de Material y Equipo de Comunicaciones……………… 183
-Artículo 12.18 Ofrecimiento de Puestos……………………………………………. 183
+Artículo 12.17 Utilización de Material y Equipo de Comunicaciones……………… 184
+Artículo 12.18 Ofrecimiento de Puestos……………………………………………. 184
 Artículo 12.19 Convicción de Aspirante o Candidato……………………………… 184
 Artículo 12.20 Arrancar o Dañar Documentos o la Propaganda de Candidatos
 o Partidos Políticos………………………………………………….. 184
-Artículo 12.21 Obligación de Remoción de Propaganda…………………………… 184
+Artículo 12.21 Obligación de Remoción de Propaganda…………………………… 185
 Artículo 12.22 Operación de Establecimientos de Bebidas Alcohólicas…………… 185
 Artículo 12.23 Día de una Elección………………………………………………… 185
 Artículo 12.24 Competencia del Tribunal de Primera Instancia, Designación de
 Fiscal Especial y Reglas de Procedimiento Aplicables……………. 186
 Artículo 12.25 Despido o Suspensión de Empleo por Servir como Integrante de
-una Comisión Local ………………………………………………. 186
+una Comisión Local ………………………………………………. 187
 Artículo 12.26 Prescripción………………………………………………………... 187
 
 CAPÍTULO XIII REVISIÓN JUDICIAL
@@ -790,12 +784,14 @@ Artículo 14.4 Reglamentos………………………………………………
 Artículo 14.5 Disposiciones Transitorias………………………………………… 192
 Artículo 14.6 Enmienda al Artículo 3.003 de la Ley 222- 2011………………… 192
 Artículo 14.7 Enmienda al Artículo 10.006 de la Ley 222-2011……………….. 192
+
 Artículo 14.8 Enmiendas al Artículo 2.004 de la Ley 222-2011 ………………... 192
 Artículo 14.9 Vigencia…………………………………………………………… 193
 
 [Enmiendas: Ley 39-2026]
 
 CAPÍTULO II
+
 DISPOSICIONES GENERALES
 
 Artículo 2.1. —Título. — (16 L.P.R.A. § 4501)
@@ -923,20 +919,23 @@ Electores o a través del Sistema de Registro Electoral Electrónico (eRE).
 (a) En una Elección General, desde el día 1ro. de junio del año anterior al de una
 Elección General y hasta treinta (30) días después de emitirse por la Comisión
 la certificación final del Escrutinio General o Recuento.
+
 (b) En un Plebiscito, Referéndum o una Elección Especial General en todo Puerto
 Rico, desde los doce (12) meses previos al día de la votación; o a partir de la
 aprobación de la ley habilitadora o Resolución Concurrente de la Asamblea
 Legislativa ordenando alguno de estos eventos electorales; o lo que ocurra
-
 primero; y hasta treinta (30) días después de emitida por la Comisión la
 certificación final del Escrutinio General o Recuento.
+
 (c) En una Primaria Interna de Partido Político, desde el día 1ro. de junio del año
 anterior al de una Elección General y hasta treinta (30) días después de emitida
 por la Comisión la certificación final del Escrutinio General o Recuento.
+
 (d) En una Primaria Presidencial de Partido Nacional, Elección Especial municipal,
 de distrito representativo o senatorial, desde los seis (6) meses previos al día de
 la votación y hasta treinta (30) días después de emitida por la Comisión la
 certificación final del Escrutinio General o Recuento.
+
 (e) En cualquier otro tipo de votación no contemplada en esta definición, se
 dispondrán por legislación los términos de cada Ciclo Electoral.
 
@@ -984,8 +983,8 @@ presentado en un Plebiscito o Referéndum.
 (30) “Comité de Campaña” — Grupo de ciudadanos dedicados a dirigir, promover,
 fomentar, ayudar o asesorar en la campaña de cualquier Partido Político, Candidato,
 Candidato Independiente, Aspirante, nominación directa, opción o alternativa con la
-anuencia del propio Partido Político, Aspirante o Candidato. Podrá recibir donativos
-e incurrir en gastos. Los donativos que reciba se entenderán hechos al Aspirante,
+anuencia del propio Partido Político, Aspirante o Candidato. Podrá recibir donativos e
+incurrir en gastos. Los donativos que reciba se entenderán hechos al Aspirante,
 Candidato, Partido Político u opción o alternativa correspondiente, y las actividades
 que planifique, organice o lleve a cabo, así como los gastos en que incurra, se
 entenderán coordinados con aquellos. La mera presencia de Aspirantes o Candidatos
@@ -1008,6 +1007,7 @@ Estados Unidos de América.
 
 (32) “Contralor Electoral” — Principal Oficial Ejecutivo y la Autoridad Nominadora de
 la Oficina del Contralor Electoral de Puerto Rico, de conformidad con la Ley 222-2011,
+
 según enmendada, conocida como “Ley para la Fiscalización del Financiamiento de
 Campañas Políticas en Puerto Rico”.
 
@@ -1050,6 +1050,7 @@ papel.
 (41) “Formulario” — Podrá ser en versión impresa en papel o material análogo o en
 versión electrónica o digital y que está diseñado para ser completado o transmitido
 manualmente o a través de un dispositivo electrónico y una red telemática. Cuando su
+
 versión es electrónica (eForm) su programación permite formatear, calcular, buscar,
 transmitir y validar información de su contenido automáticamente.
 
@@ -1057,7 +1058,6 @@ transmitir y validar información de su contenido automáticamente.
 Comisión le reconocen a un Partido Político por su demostrado apoyo electoral en la
 más reciente Elección General dentro de las cantidades mínimas de votos obtenidos y
 según sus respetivas categorías como Partidos Políticos. La franquicia queda sin efecto
-
 cuando, durante la más reciente Elección General, el Partido Político incumple con los
 niveles porcentuales de apoyo electoral requeridos en esta Ley.
 
@@ -1101,7 +1101,6 @@ observadores que autorice la Comisión por reglamento.
 
 (51) “Lista de Votación” — Documento impreso en papel o material análogo o electrónico
 (Electronic Poll Book) preparado por la Comisión Estatal de Elecciones que incluye
-
 los datos de los electores calificados asignados para votar en un colegio o Centro de
 Votación.
 
@@ -1137,6 +1136,7 @@ sea reconocido tendrá que cumplir con los requisitos y las especificaciones de 
 válida. En los casos de nominación directa, se reconocerá como voto aquella
 nominación directa hecha por el Elector que contenga el nombre completo del
 Candidato o alternativa, según corresponda al tipo de Votación, y una marca válida en
+
 el área de reconocimiento de marca dentro de la columna de nominación directa en la
 Papeleta.
 
@@ -1180,13 +1180,13 @@ acudan a sus correspondientes Colegios de Votación.
 con la planificación, coordinación y ejecución de acciones necesarias cuyo fin
 específico es viabilizar el derecho al voto de los Electores y la realización de una
 Votación; la atención y los servicios directos a los Electores en asuntos Electorales, sea
+
 de manera física, el sistema postal, a través de sistemas electrónicos o informáticos; la
 preparación, custodia, operación y distribución de materiales y equipos electorales; el
 desarrollo de reglamentos y guías electorales de la Comisión, campañas de publicidad
 o educación a los electores; el diseño, la operación, el mantenimiento y la seguridad de
 todo sistema informático electoral o documentos relacionados con el Registro General
 de Electores; escrutinios o recuentos, entre otras con igual naturaleza electoral. Excluye
-
 asuntos de naturaleza gerencial o administrativa en la Comisión que no estén
 directamente relacionados con lo antes expuesto.
 
@@ -1230,7 +1230,6 @@ considera como papeleta votada ni adjudicada.
 
 (75) “Papeleta Íntegra” — Aquella en la que el Elector hace una sola Marca Válida dentro
 del rectángulo en blanco bajo la insignia del partido político de su preferencia, y no
-
 hace más marcas en la papeleta. Con esa única marca todos los candidatos dentro de la
 misma columna de la insignia recibirán su voto.
 
@@ -1310,6 +1309,7 @@ Rico”.
 electorado una o más alternativas para resolver el estatus político de Puerto Rico o
 sobre asuntos de ordenamiento constitucional, público, jurídico o político. Ambos
 términos se utilizarán de manera indistinta. El diseño de su papeleta y la contabilización
+
 de sus resultados se realizarán conforme a lo resuelto en Suárez Cáceres v. Comisión
 Estatal de Elecciones 176 D.P.R. 31, (2009).
 
@@ -1329,7 +1329,13 @@ y el organismo directivo del Partido Político concernido.
 (94) “Procesos electorales” — Actividades y operaciones de índole electoral que realice la
 Comisión.
 
-(95) “Recusación” — Procedimiento para impugnar el estatus de un Elector en el Registro
+(95) “Propaganda Política” — Cualquier letrero, rótulo, pegatina, audio, visual, pantalla
+electrónica, o cualquier medio similar colocado o exhibido en lugares públicos
+mediante el cual se promueva, apoye, favorezca, rechace, se oponga o procure influir
+en la elección o derrota de un partido político, ideología política, aspirante, candidato,
+comité o asunto electoral.
+
+(96) “Recusación” — Procedimiento para impugnar el estatus de un Elector en el Registro
 General de Electores. La Recusación tiene el propósito de anular una petición de
 inscripción, excluir o inactivar a un Elector del Registro General de Electores. También
 significará el acto de objetar el voto de un Elector durante una Votación cuando
@@ -1337,7 +1343,7 @@ mediaran las condiciones y se presente la evidencia dispuesta en esta Ley. Para 
 presentada, evaluada y adjudicada, toda Recusación deberá cumplir con los requisitos
 de esta Ley.
 
-(96) “Registro Electrónico de Electores”, “eRE” o “Sistema eRE” — Sistema
+(97) “Registro Electrónico de Electores”, “eRE” o “Sistema eRE” — Sistema
 informático y cibernético de la Comisión que permitirá el acceso electrónico de los
 Electores a sus respectivos récords electorales a distancia y en tiempo real con el
 propósito de abrir una inscripción, solicitar servicios o realizar transacciones para
@@ -1345,8 +1351,9 @@ actualizar o desactivar su estatus electoral. Los datos de este sistema de acces
 y las transacciones realizadas por los Electores, una vez validadas por la Comisión,
 actualizarán la base de datos del Registro General de Electores.
 
-(97) “Registro General de Electores” — Base de datos electrónica de la Comisión que
+(98) “Registro General de Electores” — Base de datos electrónica de la Comisión que
 constituye la fuente primaria y oficial de la información de todos los Electores en sus
+
 distintas clasificaciones. Está ordenada en un medio electrónico y puede ser impresa o
 manejada a través de dispositivos electrónicos y redes telemáticas agrupando a los
 Electores por Precinto Electoral, Unidades Electorales u otras condiciones que
@@ -1360,29 +1367,28 @@ federales aplicables. Siguiendo las guías aquí dispuestas, la Comisión reglam
 diseño y la configuración de esta base de datos electrónica y la configuración de sus
 listas electrónicas e impresas. La Comisión también reglamentará aquellos datos del
 Registro que podrán ser divulgados en listas para propósitos electorales y mantener
-
 confidenciales otros que pueden ser utilizados para la corroboración de la identidad de
 Electores, incluso por medios electrónicos.
 
-(98) “Registro de Electores Afiliados” — Registro impreso o electrónico bajo la custodia
+(99) “Registro de Electores Afiliados” — Registro impreso o electrónico bajo la custodia
 individual y confidencial de cada Partido Político que, según sus normas y reglamentos,
 lo actualizará e incluirá a los Electores miembros de dicho Partido Político que han
 cumplido con el método establecido por el Partido para esos propósitos.
 
-(99) “Reubicación” — Proceso mediante el cual un Elector solicita que, en el Registro
+(100) “Reubicación” — Proceso mediante el cual un Elector solicita que, en el Registro
 Electrónico de Electores, se le asigne otra Unidad Electoral dentro del mismo Precinto,
 por razón de haber cambiado su domicilio o por estar mal ubicado.
 
-(100) “Secretario” o “Secretaria” — Secretario de la Comisión Estatal de Elecciones con
+(101) “Secretario” o “Secretaria” — Secretario de la Comisión Estatal de Elecciones con
 las facultades, deberes y prerrogativas dispuestas en esta Ley.
 
-(101) “Sistemas o Métodos Convencionales de Votación” — Los dispuestos en los
+(102) “Sistemas o Métodos Convencionales de Votación” — Los dispuestos en los
 reglamentos, normas y procedimientos aprobados e implementados por la Comisión
 para instrumentar los distintos tipos de Votación: en Colegios de Votación, Colegios
 de Fácil Acceso, Voto Ausente, Voto Adelantado, Voto por Teléfono (Vote by Phone)
 y Añadidos a Mano.
 
-(102) “Sistema de Escrutinio Electrónico” (SEE) u “Optical Scanning Vote Counting
+(103) “Sistema de Escrutinio Electrónico” (SEE) u “Optical Scanning Vote Counting
 System (OpScan)” — Toda máquina, programación, dispositivo mecánico,
 informático, sistema electrónico o cibernético utilizado por la Comisión, y bajo su
 supervisión, para contabilizar votos emitidos durante cualquier evento electoral, así
@@ -1391,6 +1397,7 @@ limitación, cables, conexiones eléctricas, conexiones para transmitir data por
 alámbrica, inalámbrica o red telemática, sistemas de baterías, urnas para depositar
 papeletas y cualquier otro componente que sea necesario para que la máquina o sistema
 puedan contar los votos y transmitir la tabulación y resultados de esas votaciones. Este
+
 sistema o la combinación de algunos de los anteriores elementos tecnológicos tendrá la
 o las certificaciones de cumplimiento con los estándares federales de sistemas de
 votación, según apliquen. Cualesquiera de los métodos de Escrutinio Electrónico
@@ -1398,30 +1405,29 @@ utilizado por la Comisión deberán contar con sistemas de seguridad en su utili
 transmisión e incluirá el mecanismo de aviso para confirmar que el voto fue emitido
 conforme a la intención del Elector.
 
-(103) “Transferencia” — Cuando un Elector solicita que, en su Registro Electrónico
+(104) “Transferencia” — Cuando un Elector solicita que, en su Registro Electrónico
 Electoral, se le asigne en otro Precinto Electoral por haber cambiado su domicilio.
 
-(104) “Transferencia Administrativa” — Cuando la Comisión recibe información de otra
+(105) “Transferencia Administrativa” — Cuando la Comisión recibe información de otra
 agencia de gobierno u organización sobre un cambio de domicilio del Elector, y
-
 habiendo la Comisión notificado al Elector, se actualiza su inscripción de un Precinto
 a otro por haber cambiado su domicilio.
 
-(105) “Transmisión Electrónica” — Transmisión de información, datos, Papeletas de
+(106) “Transmisión Electrónica” — Transmisión de información, datos, Papeletas de
 votación, resultados electorales o documentos que consiste en el movimiento de
 información codificada de un punto a uno o más puntos autorizados, mediante redes
 telemáticas con señales eléctricas, ópticas, electrópticas o electromagnéticas y que se
 realiza con los sistemas de seguridad que adopte la Comisión para garantizar la
 integridad y la certeza de la información transmitida.
 
-(106) “Tribunal” — Cualesquiera salas y jueces del Tribunal General de Justicia de Puerto
+(107) “Tribunal” — Cualesquiera salas y jueces del Tribunal General de Justicia de Puerto
 Rico designados por el Tribunal Supremo de Puerto Rico, de conformidad con las
 reglas de administración que adopte a esos fines, para atender los casos electorales de
 conformidad con esta Ley y con la Ley 222-2011, según enmendada, conocida como
 la “Ley para la Fiscalización del Financiamiento de Campañas Políticas en Puerto
 Rico”.
 
-(107) “Unanimidad” o “Unánime” — La aceptación o rechazo por la totalidad de los
+(108) “Unanimidad” o “Unánime” — La aceptación o rechazo por la totalidad de los
 miembros con derecho a voto en cualquier organismo electoral creado por esta Ley,
 que estén presentes al momento de tomarse la decisión. En el caso de la Comisión
 Estatal de Elecciones y las Comisiones Locales de Elecciones, este concepto aplicará a
@@ -1429,35 +1435,34 @@ las votaciones de los Comisionados Electores presentes y, en ausencia de unanimi
 entre estos, prevalecerá la decisión del Presidente de cada uno de esos organismos a
 menos que otra cosa se disponga en esta Ley.
 
-(108) “United States Postal Service”, “USPS”, “Correo” o “Servicio Postal” — Se refiere
+(109) “United States Postal Service”, “USPS”, “Correo” o “Servicio Postal” — Se refiere
 al sistema postal o correo de Estados Unidos de América.
 
-(109) “Unidad Electoral” — Demarcación geográfica o geoelectoral más pequeña en que
+(110) “Unidad Electoral” — Demarcación geográfica o geoelectoral más pequeña en que
 se dividen los Precintos para propósitos electorales.
 
-(110) “Votación” — Incluye todo evento electoral dispuesto por la Constitución, la ley o
+(111) “Votación” — Incluye todo evento electoral dispuesto por la Constitución, la ley o
 mediante Resolución Concurrente de la Asamblea Legislativa, como las Elecciones
 Generales, Elecciones Presidenciales, Elecciones Especiales, Primarias de Partidos
 estatales, primarias presidenciales de partidos nacionales, Referéndums, Plebiscitos y
 consultas al electorado.
 
-(111) “Voto Adelantado” — Método especial de Votación para garantizar el ejercicio del
+(112) “Voto Adelantado” — Método especial de Votación para garantizar el ejercicio del
 derecho al voto a los Electores elegibles, activos y domiciliados en Puerto Rico, cuando
 el día determinado para realizar una Votación confronten barreras o dificultades para
 asistir a su Centro de Votación. Esta Ley establece las categorías mínimas de los
 Electores que son elegibles para este tipo de Votación y la Comisión puede incluir
 categorías adicionales. Como mínimo, debe realizarse en Centros de Votación
-
 adelantada habilitados por la Comisión para los confinados en instituciones penales,
 los pacientes encamados en sus hogares y hospitales; y los envejecientes que pernoctan
 en casas de alojamiento.
 
-(112) “Voto Ausente” — Es el método especial para garantizar el ejercicio del derecho al
+(113) “Voto Ausente” — Es el método especial para garantizar el ejercicio del derecho al
 voto a los electores domiciliados en Puerto Rico y activos en el Registro General de
 Electores que el día determinado para realizar una Votación anticipan que estarán
 físicamente fuera de Puerto Rico.
 
-(113) “Voto por Nominación Directa” — Método de Votación que solo se utilizará en
+(114) “Voto por Nominación Directa” — Método de Votación que solo se utilizará en
 Primarias, Elecciones Especiales y Elecciones Generales en las que se ejerce el voto
 por Candidaturas o Candidatos. Su validez consistirá en que el Elector escriba el
 nombre de la persona de su preferencia dentro del encasillado impreso en la Papeleta
@@ -1467,16 +1472,16 @@ utilizará en otro tipo de Votación que no sea por Candidaturas o Candidatos, e
 Plebiscitos o Referéndums. En estas consultas electorales se aplicará lo resuelto en
 Suárez Cáceres v. Comisión Estatal de Elecciones 176 D.P.R. 31, (2009).
 
-(114) “Voto Inválido” — Se refiere a las Papeletas Mal Votadas, No Votadas, Papeleta Nula,
+(115) “Voto Inválido” — Se refiere a las Papeletas Mal Votadas, No Votadas, Papeleta Nula,
 Papeleta en Blanco y la Papeleta Protestada. Estas, votados en blanco y protestados no
 formarán parte del cómputo ni la contabilización de los votos emitidos en ninguna
 votación.
 
-(115) “Voto Válido” — Se refiere a los votados correctamente conforme a las disposiciones
+(116) “Voto Válido” — Se refiere a los votados correctamente conforme a las disposiciones
 de esta Ley y adjudicados a algún Partido Político, Candidato, Candidato
 Independiente, Aspirante, nominación directa, opción o alternativa.
 
-[Enmiendas: Ley 39-2026]
+[Enmiendas: Ley 39-2026; Ley 202-2026]
 
 Artículo 2.4. —Términos. — (16 L.P.R.A. § 4504)
 
@@ -1522,6 +1527,7 @@ su ausencia estará representada por su correspondiente Comisionado Alterno.
 
 (c) Cuando luego de la Certificación final del Escrutinio General de los resultados de una
 Elección General haya menos de tres (3) Partidos Estatales Principales con franquicia
+
 electoral, según definidos en el Artículo 6.1 de esta Ley, se procederá a aumentar la
 composición de la Comisión hasta completar el máximo de tres (3) Comisionados
 Electorales propietarios. Este mecanismo de adición se realizará, según fuese necesario,
@@ -1530,13 +1536,11 @@ en la elección general más reciente la segunda, y hasta la tercera mayor canti
 votos íntegros obtuvo bajo su insignia en la Papeleta Estatal del total de votos válidos
 emitidos en esa papeleta. Este o estos Comisionados Electorales se reconocerán como
 miembros propietarios de la Comisión.
-
 (d) Cuando luego de la Certificación final del Escrutinio General o Recuento de los
 resultados de una Elección General haya menos de tres (3) Partidos Estatales
 Principales y Partidos Estatales con franquicia electoral elegibles para aumentar la
 composición de la Comisión mediante el mecanismo de adición conforme al apartado
 (c) de este Artículo, entonces prevalecerá la composición mínima de dos (2)
-
 Comisionados Electorales propietarios en la Comisión con los dos (2) Partidos
 Estatales elegibles conforme a los requisitos de apoyo electoral y a las candidaturas
 postuladas según se dispone en el Artículo 3.1, inciso (2), apartado (a) de esta Ley.
@@ -1566,6 +1570,7 @@ Balance Institucional.
 (g) Cualquier situación de empate en los votos obtenidos por Partidos Políticos al
 determinarse la composición máxima de la Comisión, se resolverá en sorteo público
 dirigido por el Presidente de la Comisión.
+
 (3) Presupuesto
 (a) El Director Ejecutivo de la Oficina de Gerencia y Presupuesto, el Secretario de
 Hacienda y el Director Ejecutivo de la Autoridad de Asesoría Financiera y Agencia
@@ -1580,17 +1585,14 @@ Comisión pueda cumplir con los propósitos de esta Ley. Los desembolsos de las
 transferencias presupuestarias y de las asignaciones económicas para que la Comisión
 pueda cumplir con los propósitos de esta Ley, nunca excederán de los treinta (30) días
 naturales a partir de la petición presentada por su Presidente.
-
 (c) El presupuesto de la Comisión se contabilizará y desembolsará prioritariamente, según
 se dispone en esta Ley o por solicitud de su Presidente. Ningún funcionario o empleado
 del Gobierno de Puerto Rico podrá congelar las partidas o cuentas del presupuesto de
 la Comisión y tampoco podrá posponer gastos o desembolsos de este en contraposición
 a las fechas y el calendario dispuestos en esta Ley.
-
 (d) La petición presupuestaria anual de la Comisión se diseñará y presentará con la
 metodología de base cero, según corresponda a la magnitud de los procesos, servicios,
 sistemas tecnológicos y eventos electorales para cada año del ciclo cuatrienal.
-
 (e) Se considerarán como Fondos Ordinarios y Recurrentes aquellos relacionados con el
 funcionamiento administrativo y electoral de la Comisión, incluyendo el
 mantenimiento, actualización y la certificación de los sistemas y equipos tecnológicos
@@ -1600,7 +1602,6 @@ los Comisionados Electorales y los directores de cada oficina o dependencia deta
 sus respectivas necesidades y la productividad de los trabajos de cada uno de sus
 empleados y personal en destaque; y la costo efectividad por el consumo de materiales,
 sistemas informáticos y equipos en las oficinas.
-
 (f) Se considerarán como Fondos para Eventos Electorales aquellos relacionados con la
 planificación, organización y realización de cualquier tipo de votación dispuesta por
 ley, que la Comisión pueda anticipar previo a la presentación de su petición
@@ -1610,10 +1611,10 @@ no poder anticiparse algunos de estos eventos electorales al momento de la petic
 presupuestaria de cada año fiscal, el Gobernador y la Asamblea Legislativa proveerán
 los recursos adicionales a solicitud de la Comisión. Estos recursos adicionales no se
 considerarán parte de los Fondos Ordinarios y Recurrentes de la Comisión.
-
 (g) Se considerará como Fondo para la Innovación Tecnológica aquellos recursos
 asignados a la Comisión para la evaluación, planificación, contratación, modificación,
 adquisición, diseño, desarrollo, implementación, actualización, educación y
+
 mantenimiento de todo sistema y equipo tecnológico, informático o cibernético que
 deba adquirir para cumplir con los propósitos de esta Ley. No se considerarán parte de
 los Fondos Ordinarios y Recurrentes y tampoco de los Fondos para Eventos Electorales
@@ -1622,15 +1623,12 @@ también se ingresarán a éste cualesquiera asignaciones recibidas por la Comis
 sean consideradas como sobrantes al cierre de cada año fiscal. No se utilizará ningún
 recurso asignado o transferido a este Fondo para otros propósitos que no sean los aquí
 dispuestos.
-
 (h) La Comisión queda autorizada a solicitar y recibir donativos de fundaciones y otras
 entidades públicas y privadas para el fortalecimiento del Fondo para la Innovación
 Tecnológica, siempre que estos no representen conflicto de interés, violaciones éticas
 o la transgresión de alguna ley.
-
 (i) A los fines de cuantificar los recursos necesarios para el Fondo para la Innovación
 Tecnológica y los sistemas tecnológicos dispuestos en esta Ley, incluso aquellos que
-
 no serán utilizados hasta después de la Elección General de 2020, el Presidente de la
 Comisión tendrá que:
 i. Presentar, no más tarde de sesenta (60) días a partir de la aprobación de esta
@@ -1660,6 +1658,7 @@ OSIPE, pero la adjudicación corresponderá al pleno de la Comisión. No habiend
 unanimidad entre los votos de los Comisionados, será el Presidente quien deberá
 decidir la adjudicación. El pleno de la Comisión adoptará el reglamento para las
 adquisiciones de equipos tecnológicos y sistemas informáticos electorales.
+
 (c) A los fines de evitar que controversias o litigios relacionados con adquisiciones o
 contrataciones de bienes y servicios que sean necesarios para una Votación, que puedan
 menoscabar el cumplimiento de su planificación, coordinación, calendario y
@@ -1672,10 +1671,10 @@ considerará una adjudicación final y firme a nivel administrativo. Ninguna dem
 recurso legal presentado en un Tribunal de Justicia sobre esta adjudicación o
 contratación podrá paralizar la misma, a menos que la Orden, Decisión o Sentencia
 advenga final y firme.
+
 (d) El Presidente tendrá discreción para la adquisición de bienes sin subasta hasta la
 cantidad de setenta y cinco mil dólares ($75,000) por compra; y hasta ciento cincuenta
 mil dólares ($150,000) para la contratación de servicios no profesionales por contrato.
-
 Cuando el importe de cada una de las adquisiciones de bienes o las contrataciones de
 servicios no profesionales sean de carácter electoral y excedan las cantidades
 mencionadas, el Presidente deberá canalizar la adquisición de dichos bienes a través
@@ -1685,6 +1684,7 @@ consentimiento. Dentro del método de compra sin subasta se contempla la categor
 micro compra. Esta constituirá un método de adquisición simplificado que no excederá
 la cantidad de cinco mil dólares ($5,000). Para las micro compras no será necesario
 solicitar cotizaciones.
+
 (5) Estructura Institucional
 (a) Será una institución de operación continua, compacta al máximo posible en sus
 recursos humanos, oficinas y dependencias, sin sacrificar la eficiencia y la pureza de
@@ -1703,6 +1703,7 @@ Presidente. El Director de cada Oficina Administrativa será nombrado por la con
 del Presidente de la Comisión, y será de su libre remoción.
 (d) Solamente las Oficinas Electorales de la Comisión tendrán personal de los Partidos
 Políticos utilizando el concepto de una junta con Balance Institucional.
+
 (6) Recursos Humanos de la Comisión
 (a) La Comisión será un Administrador Individual y su personal estará excluido de las
 disposiciones de la Ley 8-2017, según enmendada, conocida como “Ley para la
@@ -1719,7 +1720,6 @@ seleccionar algún método de retiro privado.
 todos sus empleados y que se ajuste a la reestructuración institucional de Oficinas
 Administrativas y de Oficinas Electorales aquí ordenada. Ese plan, deberá
 instrumentarse tomando en consideración las necesidades del sistema electoral a través
-
 de la automatización de los procesos electorales y la eliminación de toda burocracia
 innecesaria.
 (d) En el caso de los empleados cuyas funciones no sean necesarias de manera continua o
@@ -1728,15 +1728,14 @@ Presidente viabilizará que estos empleados ingresen al programa del Empleador �
 conforme a la Ley 8-2017, según enmendada, conocida como “Ley para la
 Administración y Transformación de los Recursos Humanos en el Gobierno de Puerto
 Rico.”
+
 (7) Prohibiciones generales, conflictos de interés y nepotismo
 (a) No podrá ser designado, contratado, nombrado, ni ocupar cargo como miembro de la
 Comisión, aquella persona que:
 i. Tenga convicción por delito grave.
 ii. Tenga convicción por delito menos grave que implique depravación moral o de
-
 naturaleza electoral.
 iii. No presente evidencia oficial, al momento de su nombramiento o contratación
-
 y al cierre de cada año fiscal, del cumplimiento de sus obligaciones
 contributivas o económicas con el Departamento de Hacienda, la
 Administración para el Sustento de Menores, el Centro de Recaudación e
@@ -1749,16 +1748,19 @@ Ejecutiva, Legislativa o Judicial, incluyendo municipios y corporaciones públic
 excluyen de esta prohibición los contratos o servicios para tareas docentes en
 instituciones universitarias, vocacionales o servicios de salud en una entidad pública;
 los beneficios marginales o los ingresos por planes de retiro.
+
 (c) Ninguna persona será reclutada como empleado regular, transitorio, irregular,
 contratista o en destaque cuando tenga lazos familiares con algún miembro propietario,
 ex officio, funcionario o jefe de división de la Comisión hasta el segundo grado de
 consanguinidad y hasta el tercer grado de afinidad. Se excluyen de esta prohibición
 aquellos que hayan sido reclutados, contratados o en destaque previo a la vigencia de
 esta Ley.
+
 (d) A los empleados de la Comisión les aplicarán las prohibiciones dispuestas en la Ley de
 Ética Gubernamental de Puerto Rico, Ley 1-2012, según enmendada o aquella que esté
 vigente, específicamente en lo relacionado contra el nepotismo o los conflictos de
 intereses e influencias indebidas por parientes.
+
 (e) Cuando el Presidente de la Comisión, por aparente o evidente conflicto de interés, no
 deba firmar algún nombramiento, contrato, documento o certificación, lo hará el
 Secretario de la Comisión y, en estos casos, su firma tendrá el alcance del poder
@@ -1794,6 +1796,7 @@ naturaleza específicamente electoral. Distinto a los sistemas tecnológicos
 electorales, ninguna aplicación informática (software) adquirido por la
 Comisión para propósitos administrativos o gerenciales podrá ser de plataforma
 o programación cerrada. Toda solución adquirida para estos propósitos deberá
+
 ser abierta y compatible con las aplicaciones de uso general que pueda
 implementar el Gobierno Central de Puerto Rico.
 iv. Evaluar ofertas relacionadas con la adquisición de equipos, sistemas
@@ -1807,7 +1810,6 @@ unánime de la Junta de OSIPE y sin el consentimiento unánime de los Comisionad
 Electorales propietarios, excepto cuando esta Ley requiera establecer un programa de
 automatización, accesibilidad o votación electrónica como los requeridos bajo el
 Artículo 3.13. En este caso, no habiendo unanimidad en la Comisión, será el Presidente
-
 de la Comisión quien deberá implementar los cambios necesarios para dar
 cumplimiento a la Ley.
 (d) Mantendrá al tanto a la Comisión de todos sus procedimientos y operaciones
@@ -1906,13 +1908,14 @@ obligaciones legales y electorales.
 (9) Estudiar los problemas de naturaleza electoral y diseñar un plan integral dirigido a una mayor
 eficiencia, rapidez y resolución de los asuntos y procedimientos electorales a través de la
 reestructuración institucional y la adopción de sistemas tecnológicos seguros y automatizados
-
 que faciliten los procesos y los servicios administrativos y electorales con mayor accesibilidad
 a los electores a distancia y en tiempo real.
+
 (10) Cumplir rigurosamente con las fechas dispuestas en esta Ley, para su reestructuración
 institucional y la adopción de los nuevos procedimientos y sistemas informáticos, incluyendo
 aquellos que serán transitoriamente utilizados en la Elección General de 2020 y los que deberán
 adoptarse para los eventos electorales posteriores a esta.
+
 (11) Requerir la cesión gratuita y temporera de toda estructura pública, construida u operada con
 auspicio de fondos públicos -aunque sea administrada por una entidad privada- para el uso
 estrictamente electoral de la Comisión. En los casos que en que se utilice una estructura
@@ -1920,6 +1923,7 @@ administrada por el sector privado, la Comisión deberá tener una póliza globa
 responsabilidad pública. En los casos de estructuras administradas por el gobierno, se aplicará
 de manera automática a la Comisión la póliza de responsabilidad pública de la agencia u
 organismo público que administra la estructura.
+
 (12) Reclamar, a su única discreción y durante los Ciclos Electorales definidos en esta Ley, a
 personal en destaque de otras entidades públicas de las ramas Ejecutiva, Legislativa y Judicial,
 incluyendo municipios y corporaciones públicas. Ese personal podrá ser de todo tipo, rango o
@@ -1930,13 +1934,16 @@ Electorales y los destaques en las oficinas propias de los Comisionados Electora
 en esta Ley, los demás destaques de personal solo se realizarán por virtud de legislación o por
 solicitud de la Comisión y con el consentimiento discrecional de la agencia que aportaría cada
 destaque.
+
 (13) Desarrollar una campaña masiva para el acopio de datos adicionales de los Electores que son
 necesarios para que puedan utilizar los sistemas tecnológicos ordenados en esta Ley. La
 Comisión velará porque toda inscripción, solicitud o transacción electoral a partir de la
 vigencia de esta Ley, cumpla con el acopio de los datos adicionales tales como, pero sin
 limitarse a, la dirección de correo electrónico, números de teléfono y celular, número de
 licencia de conducir y los cuatro (4) últimos dígitos del número de seguro social.
+
 (14) Deberá realizar la reducción y la consolidación de las Juntas de Inscripción Permanente (JIP).
+
 (15) A partir de la vigencia de esta Ley, deberá hacer las gestiones necesarias, directamente con
 los Electores, durante el ofrecimiento de servicios, eventos electorales u otros medios, y entrar
 en convenios con entidades públicas municipales, estatales, federales y privadas para comenzar
@@ -1944,28 +1951,35 @@ a recopilar, y así continuar de manera ininterrumpida, los datos personales adi
 electores que viabilicen la corroboración de sus identidades a través de los sistemas
 electrónicos y cibernéticos que deberá adoptar la Comisión para interactuar con estos de
 manera electrónica, a distancia y en tiempo real.
+
 (16) Toda corroboración electrónica de la identidad de un Elector siempre deberá incluir, como
 mínimo, los últimos cuatro (4) dígitos de su Seguro Social personal, independientemente de
 que la Comisión utilice otros datos o campos de información para realizar esa corroboración.
+
 (17) Custodiar y velar por la conservación, en su forma original o digital, de todos los expedientes,
 registros y documentos de naturaleza electoral y administrativa que obren en su poder;
-
 incluyendo aquellos con valor histórico o que las leyes y los reglamentos requieran su
 conservación.
+
 (18) Desarrollar un plan de acción afirmativa y aprobar los reglamentos para el cumplimiento de
 las leyes y las guías estatales y federales que garanticen el acceso al ejercicio del derecho al
 voto de las personas con impedimentos, encamadas, población envejeciente y otros electores
 con barreras.
+
 (19) Atender, investigar y resolver los asuntos o controversias bajo su jurisdicción por virtud de
 esta Ley y que se presenten a su consideración por cualquier parte interesada.
+
 (20) Citar personas o testigos y requerir documentos, datos o información sobre asuntos de
 naturaleza específicamente electoral.
+
 (21) Cuando se trate de asuntos de naturaleza específicamente electoral, la Comisión podrá
 designar mediante acuerdo unánime Oficiales Examinadores cuyas funciones y
 procedimientos serán establecidas por reglamento. Los Oficiales Examinadores presentarán
 sus informes y recomendaciones a la Comisión.
+
 (22) Interponer cualesquiera remedios y recursos legales que estime necesarios para hacer cumplir
 los propósitos de esta Ley y, principalmente, proteger los derechos de los electores.
+
 (23) Definir por reglamento la distribución equitativa de los materiales electorales, así como fijar
 el precio de venta de estos, tomando en consideración los costos de producción, manejo
 electrónico o impresión. Nada de lo antes dispuesto, limita la discreción de la Comisión para
@@ -1975,6 +1989,7 @@ organizaciones cívicas sin fines de lucro. Igualmente, en tales casos podrán a
 de materiales a ser distribuidos gratuitamente, pero en todo caso, cada Partido Político o
 Candidato Independiente certificado por la Comisión que participe en una Votación, tendrá
 derecho a una cantidad mínima razonable de los materiales sin costo alguno.
+
 (24) Conforme a la realidad presupuestaria, determinará los emolumentos, los medios de
 transportación, de comunicación, los equipos, materiales y recursos humanos de las oficinas
 que se asignarán a los Comisionados Electorales propietarios. En el caso del Presidente
@@ -1994,7 +2009,6 @@ desempeño de sus funciones, previa convocatoria al efecto, y por acuerdo de la 
 Comisionados Electorales propietarios o por determinación del Presidente.
 (4) La Comisión se constituirá en sesión permanente y podrá recesar de tiempo en tiempo, según
 acuerdo de sus miembros propietarios durante los seis (6) meses anteriores a cualquier Elección
-
 General, y durante los dos (2) meses anteriores a una Elección Especial, Referéndum,
 Plebiscito u otro tipo de Votación.
 (5) Las reuniones de la Comisión serán privadas con excepción de las sesiones de adjudicación
@@ -2030,20 +2044,18 @@ Comisionados Electorales deberá ser considerada de inmediato para discusión y 
 la próxima reunión de la Comisión, sin necesidad de que la misma sea secundada. Además, las
 mociones podrán ser presentadas por escrito ante el Secretario y notificadas a los
 Comisionados Electorales y el Presidente, en cuyo caso será considerada para discusión y
+
 votación, sin necesidad de que las mismas sean secundadas, en la próxima reunión de la
 Comisión. No podrán ser consideradas mociones cuyo término entre la notificación y la
 reunión sea menor de cuarenta y ocho (48) horas. La falta de notificación, según requerida en
 esta Ley, impedirá que la moción sea considerada hasta tanto cumpla con este requisito.
-
 (4) En ausencia de la unanimidad de los Comisionados Electorales presentes, el Presidente deberá
 decidir a favor o en contra no más tarde de los diez (10) días a partir de la ausencia de
 unanimidad. En estos casos, la determinación del Presidente se considerará como la decisión
 de la Comisión y podrá solicitarse su revisión judicial conforme a lo dispuesto en esta Ley.
-
 (5) Toda enmienda al reglamento para una Votación y su escrutinio general, que no sean Primarias
 internas de los Partidos Políticos estatales o nacionales ni Elecciones Especiales de Afiliados
 que se proponga dentro de los noventa (90) días antes de la correspondiente Votación, requerirá
-
 el voto unánime de los Comisionados Electorales presentes. La ausencia de unanimidad en este
 caso constituye la no aprobación de la enmienda propuesta y no podrá ser votada ni resuelta
 por el Presidente.
@@ -2081,6 +2093,7 @@ electoral, excepto que otra cosa se disponga en esta Ley.
 (1) La Comisión tendrá la facultad para realizar una investigación en relación con una queja o
 
 querella juramentada con naturaleza específicamente electoral presentada en la Secretaría.
+
 Además, podrá realizar audiencias públicas sobre el asunto objeto de investigación. La
 Comisión podrá delegar la evaluación de la querella a un Comité Examinador integrado por
 personal de la Comisión o por una persona recomendada por cada uno de los Comisionados
@@ -2131,9 +2144,9 @@ metodología deberá completarse en o antes de 30 de junio de 2023.
 
 (2) No más tarde de 30 de junio de 2023, la Comisión deberá completar la digitalización de los
 expedientes de los electores y los documentos de sus transacciones electorales a partir de 1ro.
+
 de enero de 2020. En la misma fecha, la Comisión deberá completar la digitalización de las
 Tarjetas de Identificación Electoral de cada Elector.
-
 (3) Los registros, escritos, documentos, archivos y materiales de la Comisión en papel o versiones
 electrónicas y digitales serán documentos públicos y podrán ser examinados por cualquier
 Comisionado Electoral o persona interesada, excepto que otra cosa se disponga en esta Ley.
@@ -2141,30 +2154,25 @@ No obstante, la Comisión no proveerá a persona alguna copia del Registro Gener
 y sus versiones electrónicas, y tampoco de las tarjetas de identificación electoral, papeletas,
 actas de escrutinio o las hojas de cotejo oficiales que hayan de utilizarse en una votación,
 excepto lo que en esta Ley se dispone para las papeletas modelo o de muestra.
-
 (4) Los documentos de inscripción serán considerados privados, confidenciales y solamente
 podrán solicitar copias de estos el Elector inscrito, los Comisionados Electorales, la Comisión
 y sus organismos oficiales o cualquier tribunal con competencia en el desempeño de sus
 funciones, cuando se trate de asuntos de naturaleza específicamente electoral o la
 configuración de listas de candidatos a miembros de jurado en procesos judiciales.
-
 (5) Los Comisionados Electorales tendrán derecho a solicitar copia de los documentos de la
 Comisión y estos se expedirán libres de costo, dentro de los diez (10) días siguientes a la
 solicitud. Estas entregas solo se realizarán en copias de papel cuando no estén disponibles en
 versiones electrónicas o digitales.
-
 (6) No se considerarán documentos públicos el Registro de Electores Afiliados de cada Partido ni
 las listas de votación en Primarias de los Partidos Políticos. Solo tendrá acceso a dichos
 documentos el Comisionado Electoral del Partido Político concernido. Los tribunales de
 justicia siempre reconocerán que estas listas de afiliados son documentos confidenciales para
 el uso exclusivo del partido correspondiente.
-
 (7) Ningún documento, imagen, dato o información de la Comisión, sea en papel o en versión
 electrónica, será considerado documento público, documento oficial, propiedad pública o parte
 de la función pública a menos que obre en los archivos físicos o electrónicos que sean
 propiedad de la Comisión; o sean expedidos por esta en una o ambas de las anteriores versiones
 para fines administrativos, judiciales o públicos.
-
 (8) No se considerará como información o documento público cualquier dato o documento en
 poder de la Comisión que pueda identificar la afiliación de un elector o empleado.
 
@@ -2192,17 +2200,18 @@ en el cargo de Presidente y/o del Alterno del Presidente no se logrará la unani
 comisionados electorales propietarios para cubrir la vacante, entonces el Gobernador deberá
 hacer el nombramiento del o los candidatos para cubrir el o los cargos vacantes. El Gobernador
 deberá hacer estos nombramientos no más tarde de los quince (15) días naturales a partir del
-
 vencimiento del término anterior. Tales nombramientos requerirán el consejo y consentimiento
 de dos terceras partes (2/3) del total de los miembros de ambas Cámaras en la Asamblea
 Legislativa, no más tarde de los quince (15) días naturales a partir del recibo del o los
 nombramientos otorgados por el Gobernador, según corresponda. Dentro de los ciento veinte
 (120) días previos a una Elección General, plebiscito, referéndum o primaria, todos los
 anteriores términos se reducirán a la mitad.
+
 (4) Tanto el Presidente como el Alterno al Presidente deberán ser mayores de edad, jueces del
 Tribunal General de Justicia, domiciliados en Puerto Rico a la fecha de su nombramiento,
 electores calificados, de reconocida capacidad profesional, tener probidad moral y
 conocimiento en los asuntos de naturaleza electoral.
+
 (5) Los nombramientos de Presidente y Alterno al Presidente conllevará un relevo total y absoluto
 y un impedimento en la realización de cualesquiera funciones judiciales o de otra índole
 correspondiente al cargo de juez o jueza. Durante el período que fuera nombrado Presidente
@@ -2214,19 +2223,24 @@ recibirán aquel salario que, de haber continuado ininterrumpidamente en dicho c
 hubieren correspondido. Su designación como Presidente o como Alterno del Presidente, no
 tendrá el efecto de interrumpir el transcurso del término de nombramiento correspondiente al
 cargo de juez o jueza.
+
 (6) Completados sus términos en la Comisión o por renuncia, y a discreción del Gobernador, serán
 elegibles para la compensación final dispuesta en el Artículo 3 de la Ley Núm. 125 de 10 de
 junio de 1967, según enmendada.
+
 (7) El Presidente devengará una remuneración anual y cualquier diferencial asignado por ley
 equivalente a la de un Juez Asociado del Tribunal Supremo de Puerto Rico.
+
 (8) El Presidente Alterno devengará una remuneración anual y cualquier diferencial asignado por
 ley equivalente a la de un Juez del Tribunal de Apelaciones de Puerto Rico.
+
 (9) Cuando el Presidente Alterno deba actuar como Presidente debido a la ausencia temporera de
 este, ejercerá todas las facultades y deberes que esta Ley le otorga al Presidente y ocupará la
 presidencia hasta la reinstalación del Presidente. En caso de ausencia temporera del Presidente,
 esta no excederá el término de treinta (30) días calendarios consecutivos; excepto que el exceso
 de la ausencia se deba a enfermedad temporera del Presidente con la expectativa de su regreso
 a las funciones no más tarde de sesenta (60) días calendario consecutivos. De excederse de los
+
 términos mencionados, se activará el procedimiento dispuesto en esta Ley para cubrir la
 vacante del Presidente y el Presidente Alterno continuará ocupando la presidencia de la
 Comisión hasta que su sucesor sea nombrado y tome posesión de su cargo. Durante los cientos
@@ -2236,7 +2250,6 @@ nombramiento de un sustituto para un Presidente o Presidente Alterno que no haya
 completado sus términos se hará para completar el término del antecesor.
 (10) El Presidente y el Presidente Alterno, una vez cesen en sus cargos en la Comisión, no podrán
 ocupar el cargo de Comisionado Electoral ni Comisionado Alterno de ningún Partido Político
-
 durante un periodo de cuatro (4) años contados a partir de la fecha de haber cesado su cargo
 electoral.
 
@@ -2272,12 +2285,14 @@ garantizar que cada voto será contabilizado conforme a la intención de cada El
 (6) Seleccionar, reclutar y nombrar el personal que fuese necesario para llevar a cabo los
 propósitos de esta Ley, así como fijarle la correspondiente remuneración conforme los recursos
 económicos de la Comisión y sujeto al Plan de Clasificación y Retribución que adopte.
+
 (7) Reclamar, a su única discreción, empleados públicos por destaque de otras entidades públicas
 de las Ramas Ejecutiva, Legislativa y Judicial, incluyendo los municipios y corporaciones
 públicas, para rendir labores estrictamente administrativas. Esta facultad unilateral de reclamo
 discrecional del Presidente será legalmente obligatorio para todo funcionario que se le requiera
 un destaque, exceptuando aquellos funcionarios que ocupen posiciones que, por su naturaleza,
 puedan afectar servicios prioritarios o esenciales a la ciudadanía.
+
 (8) Todo nombramiento requerirá, como mínimo, que la persona sea un Elector activo domiciliado
 en Puerto Rico, cumpla con los requisitos de experiencia, preparación académica o profesional
 y que no haya sido convicta de delito que implique depravación moral o delito electoral.
@@ -2377,6 +2392,7 @@ El Presidente y el Presidente Alterno podrán ser destituidos por las siguientes
 
 Independiente, Aspirante, comité o Agrupación de Ciudadanos;
 (2) condena por delito grave;
+
 (3) condena por delito menos grave que implique depravación moral o de naturaleza electoral;
 (4) negligencia crasa en el desempeño de sus funciones;
 (5) incapacidad total y permanente para el desempeño de su cargo;
@@ -2386,7 +2402,6 @@ Independiente, Aspirante, comité o Agrupación de Ciudadanos;
 Rico.
 Las querellas por las causas de destitución mencionadas serán presentadas en la Secretaría de
 la Comisión y serán referidas y atendidas por un panel de tres (3) jueces del Tribunal de
-
 Apelaciones, designados por el pleno del Tribunal Supremo de Puerto Rico. Cualquier
 determinación final realizada por el panel de jueces podrá ser revisada conforme al proceso
 establecido en el Capítulo XIII de esta Ley.
@@ -2425,6 +2440,7 @@ servicios por contrato. Devengarán una remuneración anual y cualquier diferenc
 por ley equivalente al salario de un juez del Tribunal de Apelaciones de Puerto Rico.
 Completado su término o por renuncia, será elegible para la compensación final dispuesta en
 el Artículo 3 de la Ley Núm. 125 de 10 de junio de 1967, según enmendada.
+
 (5) Los Comisionados Alternos de los Comisionados Electorales propietarios no serán
 considerados funcionarios ni empleados públicos y devengarán -por nombramiento o contrato
 de servicios profesionales otorgado por el Presidente de la Comisión- una remuneración anual
@@ -2433,18 +2449,16 @@ propietarios. Los Comisionados Alternos al igual que los Comisionados Electorale
 propietarios podrán optar ofrecer sus servicios mediante nombramiento o contrato de servicios
 profesionales otorgado por el Presidente de la Comisión. Sus cargos en la Comisión solo
 estarán sujetos a la designación y la confianza del Comisionado Electoral y el consentimiento
-
 del Presidente de sus respectivos Partidos Políticos. Sus términos en este cargo tendrán
 condiciones iguales a las descritas para los Comisionados Electorales.
+
 (6) La designación y el nombramiento de los Comisionados Electorales y sus Alternos,
 propietarios y adicionales, se hará de la manera siguiente:
-
 (a) El Presidente del Partido comunicará por escrito la designación al Presidente de la
 Comisión, quien oficializará el nombramiento no más tarde de los diez (10) días a partir
 del recibo de la designación. No más tarde de los cinco (5) días posteriores al
 nombramiento lo referirá al Secretario de la Comisión para la juramentación y los
 trámites pertinentes.
-
 (b) El Presidente de la Comisión, de manera inmediata, informará el nombramiento a la
 Comisión y procederá con los trámites legales y administrativos que correspondan a
 los fines de que el Comisionado Electoral o su Alterno puedan comenzar a ejercer todas
@@ -2474,15 +2488,14 @@ respectivos Partidos. Dichas personas en destaque, o nombradas en el servicio de
 prestarán sus servicios bajo la supervisión del Comisionado Electoral concernido,
 desempeñarán las labores que este les encomiende y percibirán el salario y los beneficios que
 por ley y reglamento se fijen para el personal de la Comisión. Estos empleados deberán ser
+
 personas de reconocida probidad moral, electores calificados, activos, domiciliados en Puerto
 Rico y con conocimiento en asuntos electorales.
-
 (10) Los Comisionados Electorales propietarios podrán solicitar al Presidente que designe una
 partida en el presupuesto para contratar asesores electorales. Esta designación solo se podrá
 hacer por necesidad de servicio en el año de Elecciones Generales o durante un Ciclo Electoral
 de cualquier otra Votación. De ser asignada la partida presupuestaria, esta será igual para cada
 Comisionado Electoral y la cantidad de asesores a contratar la determinará cada Comisionado
-
 Electoral, pero la suma de los montos de los contratos no excederá la partida presupuestaria
 asignada a esos fines.
 
@@ -2522,6 +2535,7 @@ siguientes:
 (1) Coordinar diariamente con OSIPE la implementación, la operación, la actualización y los
 
 contenidos de los portales cibernéticos y redes sociales de la Comisión.
+
 (2) Redactar y preparar las actas o minutas de las reuniones de la Comisión, así como certificarlas.
 (3) Certificar, compilar, notificar y publicar las resoluciones, órdenes, opiniones y
 
@@ -2529,27 +2543,20 @@ determinaciones de la Comisión. Firmará las anteriores en sustitución del Pre
 fuese necesario.
 (4) Recibir los escritos, documentos, notificaciones y otros que puedan presentarse ante la
 consideración y resolución de la Comisión.
-
 (5) Notificar a la Comisión, no más tarde de la sesión inmediatamente siguiente a su recibo, los
 documentos, escritos, apelaciones, notificaciones y otros presentados en la Secretaría.
-
 (6) Notificar a las partes interesadas de las citaciones, la realización de vistas o audiencias,
 resoluciones, órdenes, determinaciones y actuaciones de la Comisión a través de los medios
 correspondientes.
-
 (7) Expedir certificaciones y constancias de los documentos, opiniones y otras determinaciones de
 la Comisión.
-
 (8) Custodiar y mantener ordenados todos los expedientes y documentos de naturaleza electoral,
 incluyendo aquellos que la Comisión considere documentos con valor histórico.
-
 (9) Presentar y mostrar los expedientes y documentos de naturaleza electoral a toda persona que
 así lo solicite, observando en todo momento que no se alteren, mutilen o destruyan y sin
 permitir que se saquen de su oficina.
-
 (10) Tomar juramentos relacionados con asuntos de naturaleza específicamente electoral.
 (11) Administrar un Centro de Estudios Electorales encargado de recopilar, evaluar y publicar
-
 informes sobre los procedimientos electorales a la luz del desarrollo tecnológico, procesal y
 legislativo de Puerto Rico y otras jurisdicciones de Estados Unidos, para el beneficio de la
 Comisión y de los Electores.
@@ -2575,13 +2582,13 @@ resolver y adjudicar el asunto para garantizar el cumplimiento de la Ley, la int
 ejecución de los procesos electorales. La combinación del número de identificación electoral
 asignado por la Comisión a cada Elector en combinación con los últimos cuatro (4) dígitos del
 número de seguro social federal del Elector, constituye un elemento indispensable que, como
+
 mínimo, la Comisión deberá utilizar para la validación de la identidad de los electores en los
 procesos y las transacciones electrónicas de este con la Comisión como institución y viceversa. La
 Comisión podrá adoptar por reglamento otros requisitos adicionales para estas validaciones que
 no excluyan la combinación del número de identificación electoral con los últimos cuatro (4)
 dígitos del número de seguro social individual. El número de seguro social federal de cada elector
 y sus últimos cuatro (4) dígitos se consideran como datos confidenciales de este y la Comisión
-
 como institución. Estos datos confidenciales solamente figurarán en las bases de datos electrónicos
 del Registro General de Electores y bajo la custodia del personal de OSIPE asignado y autorizado
 para estos propósitos específicos relacionados con los números de seguro social federal; y bajo los
@@ -2621,17 +2628,16 @@ relacionados.
 and Web Center) para orientarlos sobre sus transacciones electorales electrónicas y la
 utilización de estos sistemas con distintos métodos de comunicación escrita y oral. Por
 razones de control de calidad de los servicios y de mantener un récord, este Centro
+
 deberá tener la capacidad para grabar las conversaciones orales o escritas entre el
 representante de servicios de la Comisión y el Elector, cuando este último exprese su
 consentimiento y así se evidencie en la grabación de la llamada telefónica o la
 conversación escrita.
 (f) Expedir recibos electrónicos o digitalizados con códigos de confirmación de la
 transacción realizada por el Elector y permitiendo la impresión de estos.
-
 (g) Guías interactivas o instrucciones al Elector sobre cada paso operativo que deba
 realizar para completar su voto o transacción electoral, incluyendo notificaciones del
 recibo y la aceptación o rechazo de cada una de sus transacciones.
-
 (h) Facilitar, a través de buzones electrónicos de mensajes, la comunicación directa e
 individual de los Electores con la Comisión, y de esta con los Electores, para
 mantenerlos orientados e informados sobre cualquier asunto importante que deban
@@ -2640,12 +2646,10 @@ transacciones en los sistemas; instrucciones para votar, entre otras. Toda comun
 deberá ser dirigida en español o inglés según la preferencia expresada por el Elector, si
 alguna. Cuando no se haya expresado esa preferencia, las comunicaciones se realizarán
 en el idioma español.
-
 (i) Tener la capacidad para enviar y recibir imágenes digitalizadas y de otro tipo.
 Los nuevos sistemas tecnológicos electorales para uso de los Electores que, como mínimo,
 deberá implementar la Comisión son:
 (2) Registro Electrónico de Electores (eRE o Sistema eRE).
-
 (a) Este sistema eRE deberá empoderar a los Electores convirtiendo su récord electoral en
 su propiedad, enmendable o corregido por el mismo Elector cuando sea necesario
 conforme a la ley y los reglamentos; y haciendo al Elector continuamente conocedor y
@@ -2655,7 +2659,6 @@ en las actualizaciones del Registro General de Electores. Al igual que las trans
 electorales realizadas en la JIP, toda transacción realizada por un Elector en este
 sistema se hará en el carácter y con el alcance de un juramento y sujeta a penalidades
 por información falsa.
-
 (b) Todo Elector que interese realizar sus transacciones electorales a través del sistema
 eRE deberá cumplir con todos los requisitos de solicitud de inscripción dispuestos en
 el Artículo 5.9 de esta Ley, incluyendo el proveer a la Comisión los datos adicionales
@@ -2666,27 +2669,26 @@ identificación electoral asignado por la Comisión a cada Elector con los últi
 (4) dígitos del número de seguro social del Elector serán aceptables, como mínimo,
 para la validación de la identidad de cada Elector. No se validarán transacciones
 electorales electrónicas sin el cumplimiento de este requisito mínimo.
-
 (c) Cada registro electrónico de Elector en este sistema consolidará todas las posibles
 transacciones que deba realizar a distancia y en tiempo real con la Comisión. Facilitará
 toda transacción que el Elector deba realizar como inscripción, transferencia,
+
 reubicación, reactivación, solicitudes de servicios y hasta desactivaciones voluntarias
 de su inscripción, entre otras.
-
 (d) Tendrá en sus interfaces los métodos operativos necesarios para:
 i. que el elector pueda transmitir a la Comisión su fotografía o documentos en
+
 versión electrónica, según fuesen necesarios.
-
 ii. buzones electrónicos de mensajes de todo tipo posible para facilitar la
+
 comunicación individual o masiva de la Comisión con los Electores y viceversa;
-
 iii. y chats interactivos para facilitar la comunicación entre los Electores y el
-personal del Centro Estatal de Servicios Integrados al Elector (CESI).
 
+personal del Centro Estatal de Servicios Integrados al Elector (CESI).
 (e) Previo a la utilización del sistema eRE, la Comisión podrá utilizar todos los medios y
+
 oportunidades posibles para recopilar los datos adicionales que deberá proveer cada
 Elector.
-
 (f) La función de la Comisión y los Partidos Políticos se limitará a diseñar, operar y
 proveer este sistema de manera continua y eficiente, para que esté disponible
 veinticuatro horas diarias y los siete días de la semana (24/7), con el fin de proveer la
@@ -2694,13 +2696,11 @@ orientación a los Electores para su correcta utilización a través del Centro 
 Servicios Integrados al Elector (CESI); a la revisión de la corrección de los datos
 provistos por los Electores y a las acciones que procedan conforme a esta Ley y los
 reglamentos.
-
 (g) El Elector que opte por no ofrecer los datos adicionales que le solicite la Comisión para
 completar su registro electoral en el sistema eRE, no podrá realizar transacciones
 electorales en este. Para completar sus solicitudes de servicios y ejercer su derecho al
 voto, estos electores deberán asistir personalmente a las oficinas de servicios o Centros
 de Votación que le indique la Comisión, según corresponda a cada situación.
-
 (h) Toda notificación, citación, resolución, determinación, confirmación o rechazo,
 solicitud de información, servicio o transacción electoral, corroboración; aviso masivo
 o individual o cualquier comunicación que esta Ley y los reglamentos aprobados por
@@ -2713,7 +2713,6 @@ convencionales dispuestos en esta Ley y sus reglamentos. Cualquier evidencia
 electrónica o impresa de las comunicaciones electrónicas entre la Comisión y un
 Elector, y viceversa, tendrá validez legal para todo propósito electoral en la Comisión,
 sus organismos y en los tribunales de justicia.
-
 (3) Sistema de Endosos (SIEN o Sistema SIEN) Es un sistema informático y con acceso cibernético
 para el acopio, presentación, evaluación y validación o rechazo de toda petición de endoso
 requerida por esta Ley. Con excepción de las medidas transitorias aquí dispuestas, se prohíbe
@@ -2721,12 +2720,13 @@ la utilización de papel o material análogo para el acopio, presentación, eval
 o rechazo de las peticiones de endosos que deban presentar los Aspirantes Primaristas de los
 Partidos Políticos, los Candidatos Independientes y los Partidos Políticos por Petición. Toda
 petición de endoso requerida por esta Ley a los Aspirantes Primaristas, Candidatos
+
 Independientes y Partidos Políticos por Petición deberá ser tramitada a través de los medios
 electrónicos de este sistema, según se dispone en el Artículo 7.16 de esta Ley.
+
 La discreción de la Comisión se limitará a definir la configuración de este sistema,
 disponiéndose que será requisito mínimo el uso de los últimos cuatro (4) dígitos del número
 de Seguro Social individual del Elector endosante para validar su identidad al momento de la
-
 captura o acopio del endoso. La Comisión no tendrá discreción para alterar el calendario
 dispuesto para la implementación de este sistema y tampoco las condiciones mínimas aquí
 dispuestas. La combinación del número de identificación electoral asignado por la Comisión a
@@ -2769,20 +2769,18 @@ partidos estatales que obtuvieron, en la más reciente Elección General, la may
 íntegros bajo su insignia en la Papeleta Estatal de todos los votos válidos emitidos en esa papeleta.
 El CESI estará compuesto por un mínimo de tres (3) Juntas de Balance Institucional. Además,
 tendrá un diseño operacional de “Call and Web Center” que provea las máximas posibles opciones
+
 de interacción entre los electores y los representantes de servicios del centro con distintos métodos
 y sistemas de comunicación como llamadas telefónicas, correos electrónicos, “chats”, mensajes
 celulares, entre otros que la Comisión considere necesarios.
 
 La Comisión deberá:
-
 (1) Reglamentar el funcionamiento de este Centro, las labores y los protocolos que deberán
 seguir sus integrantes en acciones internas, sus interacciones con los electores, y el
 procesamiento y la validación de las transacciones electorales, incluyendo los datos y
 las imágenes relacionadas con estas.
-
 (2) Establecer su horario regular de operación y también los horarios especiales extendidos
 y los días feriados dentro de ciento ochenta (180) días previos a cualquier Votación.
-
 (3) Para garantizar la calidad de los servicios y del tracto de estos, deberá contar con un
 sistema de grabación telefónica de los intercambios entre los representantes de
 servicios y los Electores, cuando estos últimos sean advertidos y lo acepten
@@ -2821,15 +2819,13 @@ cumplimiento con los estándares federales vigentes.
 (4) La Comisión establecerá una campaña educativa masiva y de práctica relacionada con
 los sistemas de Votación y escrutinio. La campaña educativa incluirá los detalles
 relevantes de su funcionamiento, los beneficios de estos sistemas, incluyendo sus
+
 garantías de seguridad, la precisión en la contabilización de votos, confiabilidad,
 transparencia y su auditabilidad. La campaña se hará en español e inglés.
-
 (5) Toda Votación que se realice al amparo de esta Ley, y que requiera la presencia física
 del Elector para ejercer su derecho al voto, deberá realizarse en colegio abierto.
-
 (6) La Comisión evaluará los sistemas de Votación y de escrutinio basados en los
 desarrollos tecnológicos y electrónicos más avanzados disponibles a nivel global para
-
 su adopción en Puerto Rico o mejorar los existentes. Presentará sus recomendaciones
 al respecto en la Secretaría de cada Cámara Legislativa, no más tarde del año siguiente
 a cada Elección General.
@@ -2870,14 +2866,13 @@ Mayoría o como Partido Estatal con la segunda mayor cantidad de votos íntegros
 integrantes de las Juntas de Balance Institucional de dichos partidos ocuparán sus
 respectivos cargos hasta el 31 de diciembre del año en que se celebraron dichas
 Elecciones Generales. Las acciones de personal para los sustitutos correspondientes al
+
 Partido Estatal de Mayoría o al Partido Estatal con segunda mayor cantidad de votos
 íntegros, según sea el caso, tendrán efectividad el 1ro de enero del año siguiente a las
 Elecciones Generales en las cuales hubo el cambio de partido.
-
 (3) Los miembros de la Junta tendrán igual acceso a la información y el personal del área
 operacional y tomarán decisiones colegiadas y por unanimidad solo cuando se trate de
 cambios de naturaleza específicamente electoral en su área o de recomendaciones que
-
 sobre estos deban hacer al pleno de la Comisión. Cuando no haya unanimidad entre los
 miembros de la Junta, el asunto será referido a la consideración del pleno de la
 Comisión.
@@ -2922,12 +2917,12 @@ Junta. Solamente los miembros de la Junta tendrán derecho a votar cuando sea
 necesario, según se dispone en el inciso (3) de este Artículo. Conforme al inciso
 (4) de este Artículo, también designarán a un representante de cada uno de
 ambos en los subniveles operacionales de: Base de Datos; Transmisión y
-
 Seguridad de Redes Telemáticas; Sistemas Electrónicos de Interacción con
 Electores; y Portales Cibernéticos y Redes Sociales. Aunque OSIPE tendrá la
 responsabilidad de establecer y administrar los Sistemas Gerenciales de la
 Comisión, este subnivel no será de Balance Institucional. Sus integrantes serán
 nombrados por el Presidente de la Comisión.
+
 (b) Secretaría: Un Secretario equivalente a Director nombrado por el Presidente a
 recomendación del Comisionado Electoral del Partido Estatal de Mayoría.
 Además, un Ayudante Especial del Secretario, quien será nombrado por el
@@ -2941,6 +2936,7 @@ representante de cada uno de ambos en los subniveles operacionales de: Junta
 Especial de Secretaría; Unidad de Control de Calidad y Exclusiones; Unidad de
 Archivo Histórico y de la misma manera en los Proyectos Especiales, solo
 cuando sean necesarios para labores de naturaleza específicamente electoral.
+
 (c) Centro de Operaciones Electorales: Según se dispone en este Artículo, cada
 uno de ambos Comisionados Electorales propietarios designará un miembro de
 Junta. Solamente los miembros de la Junta tendrán derecho a votar cuando sea
@@ -2949,6 +2945,7 @@ necesario, según se dispone en el inciso (3) de este Artículo. Conforme al inc
 ambos en los subniveles operacionales de: Embalaje de Materiales y Equipos
 Electorales; y en la Unidad de Coordinación de Juntas de Inscripción
 Permanente.
+
 (d) Junta Administrativa de Voto Ausente y Adelantado (JAVAA): Un presidente
 equivalente a Director nombrado por el Presidente con la recomendación del
 Comisionado Electoral del Partido Estatal de Mayoría. El presidente de la
@@ -2959,13 +2956,13 @@ de los Comisionados Electorales designará un miembro de la JAVAA.
 Solamente los miembros de esta tendrán derecho a votar cuando sea necesario,
 según se dispone en el inciso (3) de este Artículo. La Comisión podrá crear las
 Juntas de Balance Institucional en los subniveles operacionales de la JAVAA
+
 que entienda necesarias para realizar las tareas administrativas relacionadas al
 trámite de solicitudes de Voto Ausente y Voto Adelantado. Las Juntas de
 Balance Institucional así creadas estarán constituidas solamente por personas
 recomendadas al Presidente por los Comisionados Electorales propietarios de
 los dos (2) partidos estatales representados en la Comisión que obtuvieron, en
 las más recientes Elecciones Generales, la mayor cantidad de votos íntegros
-
 bajo su insignia en la Papeleta Estatal del total de votos válidos emitidos en esta
 papeleta.
 (e) Planificación Geoelectoral: Según se dispone de este Artículo, cada uno de
@@ -3002,6 +2999,7 @@ Adiestramiento.
 (j) Enlace y Trámite Electoral en Planta Física Externa: Según se dispone en el
 inciso (1) de este Artículo, cada uno de ambos Comisionados Electorales
 propietarios designará un miembro de Junta. Solamente los miembros de la
+
 Junta tendrán derecho a votar cuando sea necesario, según se dispone en el
 inciso (2) de este Artículo.
 (8) Siempre que la Comisión acuerde crear un área operacional nueva de naturaleza
@@ -3049,9 +3047,9 @@ Escrutinio General los representantes de todos los Partidos Políticos estatales
 Partidos Estatales por Petición que hayan sido certificados por la Comisión. Los
 Partidos Legislativos y Municipales o estos por petición, y los Candidatos
 Independientes, tendrán derecho a un observador en cada mesa donde se realice
+
 el Escrutinio General relacionado con las candidaturas que correspondan a la
 Certificación que les otorgó la Comisión.
-
 Cuando la Comisión o la Comisión Local determinen la necesidad de crear un sub-organismo
 para funciones de naturaleza específicamente electoral, lo harán tomando como referencia la
 manera en que se disponen en el inciso 3 del Artículo 3.17 de esta Ley.
@@ -3095,13 +3093,13 @@ Comisión. Los Comisionados y Alternos adicionales de los Partidos Estatales o p
 petición que no tengan comisionado propietario solo se integrarán a los trabajos de la
 Comisión Local a partir del comienzo del ciclo electoral de la Votación para la que su
 participación fue certificada por la Comisión y los asuntos a discutir, considerar o
+
 adjudicar se relacionen específicamente con los que correspondan a las categorías y las
 demarcaciones geoelectorales de estos Partidos Políticos, según definidos en esta Ley
 y sus votos solo serán permisibles en esos asuntos.
 (b) Simultáneamente, con el nombramiento del juez que se desempeñará como Presidente
 en cada Comisión Local, se designará a otro juez como Presidente Alterno para cada
 una de estas Comisiones Locales que ejercerá las funciones de Presidente en caso de
-
 su ausencia, incapacidad, muerte, destitución o cuando por cualquier causa quedará
 vacante este cargo.
 (c) Ningún juez podrá ser nombrado Presidente Alterno en más de tres (3) Comisiones
@@ -3140,6 +3138,7 @@ representen.
 del Precinto electoral por el cual sean nombrados, pero si hubiere más de un Precinto
 electoral en un mismo municipio, se cumplirá este requisito con su domicilio en
 cualquier Precinto de este.
+
 (b) No podrán ser Aspirantes o Candidatos a cargos públicos electivos, con excepción de
 la candidatura a Legislador Municipal, ni podrán vestir el uniforme de ningún cuerpo
 armado, militar o paramilitar mientras se encuentren desempeñando las funciones de
@@ -3147,7 +3146,6 @@ Comisionado Local o Comisionado Local Alterno.
 
 (2) A partir de 1ro. de julio del año de Elecciones Generales, y hasta que finalice el Escrutinio
 General o Recuento, cada Partido Político o por petición certificado tendrá derecho a que sus
-
 Comisionados Locales, el Propietario o el Alterno, del Precinto, que sea empleado del
 Gobierno de Puerto Rico, sus agencias, dependencias, corporaciones públicas y municipios,
 pueda ser asignado en destaque a tiempo completo, previa solicitud de la Comisión, para
@@ -3156,28 +3154,27 @@ Mediante la aprobación de una Resolución, la Comisión podrá extender el alca
 disposición a la realización de otros eventos electorales, tales como Elección Especial,
 Primarias, Plebiscitos o Referéndums. Los jefes de agencias, corporaciones públicas y los
 alcaldes no podrán rechazar las solicitudes de destaque.
+
 (3) Asimismo, las agencias del Gobierno de Puerto Rico concederán el tiempo que requieran
 aquellos empleados que sean Comisionados Locales, sin cargo a licencia alguna ni reducción
 de paga, para asistir a las reuniones convocadas por la Comisión Local y que sean notificadas
 previamente por el empleado a su patrono.
+
 (4) Todo empleado del Gobierno de Puerto Rico, sus agencias, dependencias, corporaciones
 públicas y municipios tendrá derecho a disfrutar de una licencia especial con paga de hasta
 cinco (5) días laborables, para realizar funciones en la Comisión Estatal de Elecciones. Los
 jefes de agencias, corporaciones públicas y los alcaldes aprobarán la solicitud en un término
 no mayor de 48 horas después de recibida la solicitud, no le descontarán al empleado la jornada
 de trabajo realizado en la Comisión, siempre que la misma cumpla con lo siguiente:
-
 (a) Se utilice durante horario laboral y a partir de 1ro. de julio del año de la Elección
 General, y hasta que finalice el escrutinio general o recuento.
-
 (b) Se peticione a solicitud de los Comisionados Electorales de cada partido, quienes
 certificarán la jornada de trabajo del empleado.
-
 (c) El empleado presente ante su entidad gubernamental la certificación expedida por la
 Comisión y firmada por el Comisionado Electoral donde se acredite la jornada de
 trabajo.
-
 Será responsabilidad tanto del empleado como de los jefes de agencias, corporaciones públicas
+
 y los alcaldes no excederse de la cantidad de días reclamados y otorgados para efectos de esta
 licencia especial.
 
@@ -3197,10 +3194,8 @@ las Comisiones Locales tendrán las siguientes:
 (c) seleccionar, con la aprobación de la Comisión, los Centros de Votación;
 (d) coordinar la vigilancia, apertura y cierre de los Centros de Votación;
 (e) certificar el escrutinio de Precinto;
-
 (f) supervisar la Junta de Inscripción Permanente;
 (g) tomar acción de estricto cumplimiento en su reunión sobre los asuntos que tengan ante
-
 su consideración y sobre las transacciones electorales de los electores en su Precinto
 que hayan sido procesadas durante el mes precedente; y garantizando que la
 información de esas transacciones sea correcta, precisa y actualizada;
@@ -3210,6 +3205,7 @@ Comisionados Locales Alternos que auxiliarán a la Comisión Local estando dicha
 Subcomisiones Locales facultadas para entender en todos aquellos asuntos que le
 delegue la Comisión Local durante la realización de elecciones y votaciones; y de
 conformidad al reglamento que a esos efectos apruebe la Comisión Estatal.
+
 (3) El Presidente de la Comisión Local, como representante del interés público, tiene el deber de:
 (a) velar que los Comisionados Locales realicen sus funciones para así mantener un
 registro electoral actualizado y confiable;
@@ -3238,6 +3234,7 @@ tanto se resuelva la misma.
 
 (4) Toda apelación a una decisión del Presidente de la Comisión Local, excepto en los casos de
 recusación contra un Elector, deberá notificarse en la misma sesión en que se tome la decisión
+
 apelada y antes de que se levante dicha sesión y deberá hacerse constar en el acta de la reunión
 mediante la expresión de los fundamentos de la apelación. Además, en caso de que la parte
 apelante interese presentar un escrito adicional a la apelación, así como documentos de apoyo,
@@ -3245,15 +3242,12 @@ los mismos deberán ser tramitados al Secretario en un término no mayor de cuar
 (48) horas. Las recusaciones contra Electores solo se presentarán, procesarán, evaluarán y
 adjudicarán siguiendo rigurosamente las reglas y los procedimientos dispuestos en los
 Artículos 5.16, 5.17 y 5.18 de esta Ley.
-
 (5) Toda apelación se hará al Presidente de la Comisión Local, quien inmediatamente la
 transmitirá a la Secretaría de la Comisión Estatal durante el mismo día. Los términos dispuestos
 para el trámite de cada apelación serán contados a partir de la fecha y hora en que se reciba en
 la Secretaría.
-
 (6) El Presidente de la Comisión Estatal la convocará a la brevedad posible para resolver el asunto.
 (7) Dentro de los treinta y cinco (35) días anteriores al día de una Votación, toda apelación de una
-
 decisión del Presidente de la Comisión Local deberá ser presentada por escrito con la firma del
 apelante; y deberá ser resuelta por la Comisión Estatal no más tarde de los treinta (30) días a
 partir de su presentación en la Secretaría.
@@ -3329,15 +3323,14 @@ del Gobierno de Puerto Rico, pero dando prioridad a las instalaciones de los Cen
 Servicios Integrados (CSI) del Gobierno de Puerto Rico. Ninguna entidad pública que aloje
 por convenio a una JIP podrá cobrar a la Comisión arrendamiento, servicios esenciales ni otros
 cargos. En esos convenios, el personal de las JIP podrá ser entrenado y utilizado para ofrecer,
+
 además de servicios electorales, otros servicios públicos a los ciudadanos en las mencionadas
 instalaciones públicas.
-
 (5) La Comisión establecerá cuarenta (40) JIP, las cuales se distribuirán a base de cinco (5) por
 cada Distrito Senatorial. Cada una de las cinco (5) JIP dentro de un Distrito Senatorial se
 ubicará en un precinto, según lo determine la Comisión. La apertura de esta JIP no afectará la
 operación de las JIT durante los períodos electorales, de modo que ambas estructuras puedan
 coexistir cuando las circunstancias así lo ameriten.
-
 (6) La Comisión podrá constituir Juntas de Inscripción Temporeras (JIT) compuestas por sus
 propios empleados o empleados públicos en destaque para ofrecer servicios a los electores en
 aquellas zonas y lugares donde lo considere necesario y con las mismas reglas de
@@ -3377,17 +3370,19 @@ Operará bajo el concepto de Junta de Balance Electoral.
 (1) En toda Votación, la Comisión velará porque se constituya una Junta en cada Unidad Electoral
 
 que estará integrada de la siguiente manera:
+
 (a) En Elecciones Generales: por un coordinador en representación de cada uno de los
 Partidos Políticos y por petición, y Candidatos Independientes certificados que
 participen. La Junta de Unidad Electoral estará presidida por el coordinador del Partido
 Estatal de Mayoría, según definido en esta Ley. Ningún Partido Político o Candidato
 Independiente podrá tener más de un coordinador en esta Junta.
+
 (b) En Elecciones Especiales: por un coordinador en representación de cada uno de los
 Candidatos certificados. La presidencia de la Junta corresponderá al Candidato con la
 primera posición en la papeleta, siempre que se haya asignado por sorteo; y así mismo
-
 sucesivamente en las demás posiciones de coordinadores en la Junta. Ningún Candidato
 podrá tener más de un coordinador en esta Junta.
+
 (c) En Referéndum, Consulta o Plebiscito: por un (1) coordinador en representación de
 cada una de las alternativas incluidas en la papeleta de Votación. Ninguna alternativa
 en la papeleta será representada por más de un (1) coordinador. El derecho a
@@ -3405,33 +3400,40 @@ del Partido Político en la Papeleta Estatal del total de votos válidos emitido
 papeleta durante la más reciente Elección General, pero siempre tomando en
 consideración que postuló ambas candidaturas estatales: Gobernador y Comisionado
 Residente en Washington D.C.
+
 (2) Cuando surja una situación de representatividad en Junta de Unidad Electoral no contemplada
 en esta Ley, se tomará un acuerdo unánime de los Comisionados Electorales en la Comisión
 Estatal y, en su defecto, por el Presidente; a menos que la representatividad en Juntas de Unidad
 sea campo ocupado por la ley habilitadora que instrumente un Referéndum, Consulta o
 Plebiscito.
+
 (3) Los miembros de las Juntas de Unidad Electoral aquí descritas supervisarán a los miembros de
 las sub-juntas y les asignarán funciones.
+
 (4) Todas las Juntas y sub-juntas de Unidad Electoral estarán adscritas y bajo la autoridad
 inmediata de su respectiva Comisión Local de Elecciones.
+
 (5) La Comisión Estatal reglamentará las normas de funcionamiento de las Juntas y sub-juntas de
 Unidad Electoral.
+
 (6) Además de cualesquiera otras funciones y deberes dispuestos en esta Ley o sus reglamentos,
 cada Junta de Unidad Electoral deberá:
 (a) Supervisar el recibo, la distribución, la utilización y la devolución a la Comisión Local
 de todo material electoral de la Junta de Unidad Electoral y sus Colegios de Votación.
 (b) Preparar, inspeccionar y supervisar los Colegios de Votación de la Unidad Electoral.
+
 (c) Seleccionar y habilitar un Colegio de Fácil Acceso en la Unidad Electoral.
 (d) Establecer una sub-junta de Unidad Electoral que proveerá información a los Electores
+
 el día de una Votación y que estará compuesta por los subcoordinadores.
 (e) Designar y tomar el juramento a los funcionarios de Colegios de Votación sustitutos
+
 que designen los Partidos Políticos el día de una votación.
 (f) Mantener el orden en la Unidad Electoral y sus colegios de votación.
-
 (g) Resolver querellas o controversias en la Unidad Electoral o en los Colegios de Votación
+
 mediante acuerdos unánimes. De no haber unanimidad, la Junta de Unidad Electoral
 referirá dichas querellas o controversias a la Comisión Local para su solución.
-
 (h) Certificar las incidencias y el resultado del escrutinio de la Unidad Electoral.
 (i) Cualesquiera otras funciones que le asigne la Comisión Local.
 
@@ -3466,16 +3468,14 @@ certificado para representar una alternativa. Los rangos de las demás posicione
 Junta se determinarán de mayor a menor, tomando en consideración la mayor cantidad
 de votos íntegros bajo la insignia del Partido Político en la Papeleta Estatal del total de
 votos válidos emitidos en esa papeleta durante la más reciente Elección General, pero
+
 siempre tomando en consideración que postuló ambas candidaturas estatales:
 Gobernador y Comisionado Residente en Washington, D.C.
-
 (2) La Comisión, por unanimidad de los comisionados electorales propietarios y presentes, podrá
 reglamentar cualquier cambio que sea necesario en las juntas de colegios de votación. No
 habiendo ese acuerdo entre los comisionados electorales, el Presidente no podrá votar.
-
 (3) Cuando surja una situación de representatividad en Junta de Colegio no contemplada en esta
 Ley, se tomará un acuerdo unánime de los Comisionados Electorales en la Comisión Estatal y,
-
 en su defecto, por el Presidente, a menos que la representatividad en Juntas de Colegio sea
 campo ocupado por la ley habilitadora que instrumente un Referéndum, Consulta o Plebiscito.
 (4) Todas la Juntas de Colegio estarán bajo la supervisión inmediata de su respectiva Junta de
@@ -4398,11 +4398,11 @@ viii.Cuando postule candidaturas municipales en un segundo o más municipios,
 deberá cumplir con los requisitos del anterior apartado (ii).
 ix. Conservará su franquicia electoral cuando haya obtenido en la más reciente
 elección más del tres por ciento (3%) de los votos íntegros bajo su insignia en
-la Papeleta Municipal en todos los municipios en los que se inscribió y
-certificó, del total de votos válidos emitidos en esa papeleta para todos los
-partidos políticos en el mismo municipio; o haber obtenido en la candidatura de
-alcalde por lo menos el cinco por ciento (5%) del total de votos emitidos para
-todos los candidatos de esa candidatura en el mismo municipio.
+la Papeleta Municipal en todos los municipios en los que se inscribió y certificó,
+del total de votos válidos emitidos en esa papeleta para todos los partidos
+políticos en el mismo municipio; o haber obtenido en la candidatura de alcalde
+por lo menos el cinco por ciento (5%) del total de votos emitidos para todos los
+candidatos de esa candidatura en el mismo municipio.
 
 Artículo 6.2. — Prerrogativas de los Partidos Políticos. — (16 L.P.R.A. § 4592)
 
@@ -5165,10 +5165,10 @@ Washington D.C. la cantidad de peticiones de endosos será el tres por ciento (3
 total de papeletas íntegras votadas válidamente por el candidato de su partido a ese
 cargo en la anterior Elección General. En estos casos de aspirantes de partidos políticos
 con demostrado apoyo electoral, esa cantidad nunca será mayor de ocho mil (8,000)
-peticiones. En los casos de los candidatos independientes a uno de esos cargos
-electivos estatales la cantidad de peticiones de endosos será el tres por ciento (3%) del
-total de papeletas íntegras votadas válidamente por el candidato que más votos obtuvo
-para ese cargo en la anterior Elección General.
+peticiones. En los casos de los candidatos independientes a uno de esos cargos electivos
+estatales la cantidad de peticiones de endosos será el tres por ciento (3%) del total de
+papeletas íntegras votadas válidamente por el candidato que más votos obtuvo para ese
+cargo en la anterior Elección General.
 
 (b) En los casos de aspirantes primaristas y candidatos independientes a los cargos
 electivos de senador y representante por acumulación o distrito; alcalde con candidatura
@@ -5284,8 +5284,8 @@ siguiente manera:
 tener la información siguiente de los electores endosantes:
 (a) Número de identificación electoral.
 (b) Últimos cuatro (4) dígitos de su Seguro Social individual.
-(c) Primer nombre, segundo nombre, apellido paterno y apellido materno, según figuran en
-el Registro Electoral.
+(c) Primer nombre, segundo nombre, apellido paterno y apellido materno, según figuran
+en el Registro Electoral.
 (d) Primer nombre del padre y el primer nombre de la madre, según figuran en el Registro
 Electoral.
 (e) Género
@@ -5509,9 +5509,9 @@ Estados Unidos de América.
 Partido Nacional como su afiliado y representante local.
 
 (7) “Primarias Presidenciales” — Proceso en el que los Electores emiten su voto para
-expresar su preferencia en cuanto a los Aspirantes Presidenciales de Estados Unidos
-de América por el Partido Nacional de su afiliación y cuyo resultado servirá de base
-para la selección de los delegados, delegados alternos o ambos a las convenciones
+expresar su preferencia en cuanto a los Aspirantes Presidenciales de Estados Unidos de
+América por el Partido Nacional de su afiliación y cuyo resultado servirá de base para
+la selección de los delegados, delegados alternos o ambos a las convenciones
 nacionales nominadoras de los Partidos Nacionales, conforme lo establecido en los
 reglamentos o normas de selección de delegados de cada Partido Nacional o Partido
 Nacional Estatal. El proceso de las Primarias Presidenciales es administrado por la
@@ -5955,8 +5955,8 @@ Generales.
 Antes de esta fecha, todo candidato a Gobernador, Comisionado Residente, legislador, Alcalde
 y Legislador Municipal podrá presentar a la Comisión cambios al nombre que habrá de utilizar en
 la papeleta; y que siempre deberá incluir, al menos, uno de sus nombres de pila y uno de sus
-apellidos legales. Además, podrá presentar una foto o emblema sencillo y distinguible para que
-se coloque al lado de su nombre en la papeleta, excepto los candidatos a legislador municipal que
+apellidos legales. Además, podrá presentar una foto o emblema sencillo y distinguible para que se
+coloque al lado de su nombre en la papeleta, excepto los candidatos a legislador municipal que
 comparecerán solamente con su nombre en la papeleta.
 
 El nombre, foto o emblema no podrá contener identificaciones o referencias a títulos o cargos,
@@ -6729,8 +6729,8 @@ propiedad a las listas impresas o electrónicas (Electronic Poll Book), según c
 el registro y el control de asistencia de los electores. Proveerá, además, a cada Junta de Unidad
 Electoral, los materiales y los equipos de reemplazos que se utilizarían en caso de que hicieran
 falta en algún colegio, según disponga por reglamento. En ambos casos, se dará recibo escrito
-por los materiales y los equipos recibidos. La Comisión adoptará por reglamento el método
-de entrega y disposición de los materiales y los equipos necesarios para la votación.
+por los materiales y los equipos recibidos. La Comisión adoptará por reglamento el método de
+entrega y disposición de los materiales y los equipos necesarios para la votación.
 
 (3) La Comisión Local será responsable de la custodia y la conservación de todos los materiales y
 equipos hasta que los hubieren entregado a las correspondientes juntas de unidad, y se
@@ -7573,11 +7573,11 @@ candidatos correctamente seleccionados para los demás cargos en la papeleta.
 Artículo 10.3. — Acta de Colegio de Votación. — (16 L.P.R.A. § 4753)
 
 En cada Colegio de Votación surgirán Actas de Escrutinio producidas por los equipos de
-votación o escrutinio electrónicos. Cada folio de estas actas tendrá copias suficientes, una por
-cada Partido Político y Candidato Independiente que hayan participado en la elección. Los
-inspectores y los representantes de Partidos Políticos y Candidatos Independientes presentes en el
-Colegio de Votación, serán responsables de completar todas las partes de cada acta y retendrán
-una copia de esta para cada uno.
+votación o escrutinio electrónicos. Cada folio de estas actas tendrá copias suficientes, una por cada
+Partido Político y Candidato Independiente que hayan participado en la elección. Los inspectores
+y los representantes de Partidos Políticos y Candidatos Independientes presentes en el Colegio de
+Votación, serán responsables de completar todas las partes de cada acta y retendrán una copia de
+esta para cada uno.
 
 Artículo 10.4. — Devolución de Material Electoral. — (16 L.P.R.A. § 4754)
 
@@ -7827,9 +7827,9 @@ intención del Elector al emitir su voto con marcas válidas que se evaluarán c
 adjudicación objetivas y uniformes utilizadas por los sistemas electrónicos de votación o escrutinio
 utilizados por la Comisión.
 Esta intención es directamente manifestada por el Elector cuando el sistema electrónico evalúa la
-papeleta marcada en la pantalla de un dispositivo o introducida en el OpScan y avisa al Elector
-de cualquier condición de papeleta mal votada, papeleta con cargos mal votados, cargos votados
-de menos o papeleta en blanco y el propio Elector confirma su intención de que la papeleta sea
+papeleta marcada en la pantalla de un dispositivo o introducida en el OpScan y avisa al Elector de
+cualquier condición de papeleta mal votada, papeleta con cargos mal votados, cargos votados de
+menos o papeleta en blanco y el propio Elector confirma su intención de que la papeleta sea
 contabilizada tal y como está o, si por el contrario, desea volver a marcar la papeleta para hacer
 las correcciones que considere necesarias a su única discreción. Esta intención manifestada por el
 Elector, al momento de transmitir o procesar su papeleta, regirá cualquier determinación sobre la
@@ -7923,8 +7923,7 @@ Puerto Rico durante alguno de los años cubiertos en el período de los últimos
 o diez (10) años, según corresponda al tipo de candidatura, la persona vendrá obligada,
 además, a presentar una declaración jurada ante notario público que haga constar tales
 circunstancias.
-(5) Requisitos relacionados con el Centro de Recaudación de Ingresos
-Municipales (CRIM):
+(5) Requisitos relacionados con el Centro de Recaudación de Ingresos Municipales (CRIM):
 Una certificación del CRIM que refleje que la persona electa no tiene deuda de contribuciones
 sobre la propiedad mueble e inmueble. En caso de que tenga deuda, la certificación informará
 sobre la existencia de un plan de pago y que se está cumpliendo con el mismo.
@@ -8355,9 +8354,9 @@ Artículo 12.9. — Uso Ilegal de Información del Registro Electoral. — (16 L
 Toda persona que, por su función o por accidente, tenga acceso a la información contenida en
 el Registro General de Electores y en el Registro Electrónico de Electores (Sistema eRE) en sus
 versiones impresas o electrónicas y haga uso total o parcial de esta para propósitos ajenos a los
-dispuestos en esta Ley, incurrirá en delito grave y convicta que fuere, será sancionado con pena
-de reclusión que no será menor de un (1) año ni mayor de tres (3) años y multa que no excederá
-de veinte mil dólares ($20,000) ni será menor de diez mil dólares ($10,000) .
+dispuestos en esta Ley, incurrirá en delito grave y convicta que fuere, será sancionado con pena de
+reclusión que no será menor de un (1) año ni mayor de tres (3) años y multa que no excederá de
+veinte mil dólares ($20,000) ni será menor de diez mil dólares ($10,000) .
 
 Artículo 12.10. — Voto Ilegal y Doble Votación. — (16 L.P.R.A. § 4810)
 
