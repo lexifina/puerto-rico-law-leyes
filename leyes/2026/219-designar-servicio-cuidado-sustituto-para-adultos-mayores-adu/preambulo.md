@@ -1,0 +1,37 @@
+# Título y exposición de motivos
+
+Ley Núm. 219 de 30 de octubre de 2026
+
+Para designar el servicio de cuidado sustituto para adultos mayores y adultos con diversidad funcional como servicios esenciales; establecer la prioridad en la tramitación de pagos por servicios subvencionados prestados a dicha población durante declaraciones de estado de emergencia; disponer que los establecimientos elegibles puedan ser considerados para programas de asistencia, exenciones o incentivos previamente autorizados y financiados; establecer los deberes de las agencias concernidas; y para otros fines relacionados.
+
+EXPOSICIÓN DE MOTIVOS
+
+La lectura del Censo Decenal 2020 y sus resultados presentan datos censales que exponen el claro y acelerado aumento en la población de personas adultas mayores y vincula estos cambios en las variables demográficas de natalidad, mortalidad y migración. Igualmente determina que los avances de la medicina, las modificaciones en los hábitos alimentarios y los cambios en los estilos de vida han ayudado, igualmente, a que el puertorriqueño de hoy tenga una expectativa de vida de 80 años o más.
+
+La visión como pueblo en cuanto al derecho de las personas adultas mayores y adultas con diversidad funcional debe partir desde la inclusión de este sector como parte integral de la comunidad puertorriqueña, exponiendo su derecho a disfrutar, desde la dignidad, los entornos sociales de vivienda, alimentación, vestimenta, cuidado de la salud y acceso a los servicios sociales necesarios.
+
+Sin embargo, día a día son evidentes las situaciones de desventaja social que enfrentan estos ciudadanos en Puerto Rico, principalmente aquellos en estado de fragilidad, quienes requieren de servicios que no necesariamente se pueden acceder fácilmente.
+
+Los movimientos migratorios entre Puerto Rico y el exterior, particularmente de personas jóvenes emigrando al extranjero, así como de personas adultas que regresan a Puerto Rico a pasar su etapa de vejez, han trazado cambios en la estructura de edad de la población. Por esto, la realidad actual es que el porcentaje de envejecidos viviendo solos, carentes de atención y cuidados adecuados ha aumentado de forma exponencial. Este aspecto debe ser de gran preocupación para todos ante la coyuntura socioeconómica actual.
+
+En el Resumen Económico de la Junta de Planificación de Puerto Rico, de diciembre de 2013, se informó que durante los años 1950 a 2010 se experimentó un incremento en la proporción de la población de sesenta (60) años o más. Durante este periodo la población de personas adultas mayores aumentó en 625,391 personas, esto correspondiente a un 46 por ciento. La década donde se observó mayor crecimiento de esta población fue entre el 1960 a 1970, en la cual se registró un aumento de 43.5 por ciento o 78,384 personas. De los datos del Censo 2020, en comparación con el Censo Decenal 2010, se encontró lo siguiente:
+
+· La mediana de edad de la población total en Puerto Rico incrementó en alrededor de ocho (8) años, pasando de 36.9 (2010) a 45.2 (2020) en la década.
+
+· La mediana de edad por sexo en Puerto Rico cambió de 35.1 a 43.5 años en los hombres y de 38.6 a 46.6 años en las mujeres.
+
+· Entre el total de hogares de Puerto Rico, el por ciento de hogares que tienen una o más personas con la edad de sesenta y cinco (65) años o mayor, aumentó de 35.1% a 40.6%, siendo este cambio estadísticamente significativo.
+
+· A nivel municipal, los 78 municipios mostraron un incremento en este rasgo de hogares que cuentan con una o más personas con la edad de 65 años o más.
+
+Este aumento sostenido en el sector poblacional de personas adultas mayores es una realidad reconocida igualmente a nivel mundial. Un reciente estudio llevado a cabo por la Pontificia Universidad Católica de Puerto Rico refleja un crecimiento de la población de personas adultas mayores a nivel mundial. La cifra de 300 millones en 1969, hoy alcanza los 810 millones y estos, en su mayoría, son mujeres. En el caso de Puerto Rico, según datos del año 2012, 574,817 envejecientes están fuera de la fuerza laboral. Aproximadamente un 40% de ellos tiene ingresos que los colocan en la pobreza, según el Negociado del Censo de los Estados Unidos de América. El referido estudio poblacional demuestra cifras poco prometedoras en el renglón de la salud, y si sumamos los recortes presupuestarios en MEDICARE y MEDICAID, veremos un cuadro más complejo en cuanto al mantenimiento de la salud y la capacidad de la persona adulta mayor en estado de fragilidad de poder atender de forma adecuada sus condiciones de salud y estado de bienestar. Según exponen los datos del Censo 2010 las personas mayores de cincuenta (50) años en Puerto Rico reflejaron tener un nivel porcentual de enfermedades y condiciones perniciosas más alto que el de los Estados Unidos de América.
+
+Según datos compartidos en el Foro Merma Poblacional en Puerto Rico: Un reto multisectorial (presentación del Dr. Joaquín Villamil, 12 de junio de 2024), el crédito tributario por trabajo más la pérdida de poder adquisitivo influyeron en la reincorporación de 74 mil personas a la fuerza laboral, siendo la población de adultos mayores una de las más que se han reincorporado. Ante estos datos, no cabe duda de que Puerto Rico experimenta una realidad demográfica en la que el crecimiento acelerado en el segmento de sesenta (60) años o más es un hecho que hemos evidenciado en los últimos diez (10) años. Ante esta realidad, se hace necesario trabajar con la transformación en la estructura de servicios, configurando una política pública adecuada que se perfile como la base de una nueva visión de cuidado prolongado. Por eso, resulta imperante trabajar en el fortalecimiento y desarrollo de la industria de cuidado prolongado, así como en la calidad de los servicios que se ofrecen.
+
+El reto demográfico que enfrenta Puerto Rico ante el cambio social de un envejecimiento poblacional acelerado obliga a trabajar la estructura y clasificación de servicios necesaria para atender prioritariamente las necesidades de las personas adultas mayores y adultas con diversidad funcional en estado de fragilidad y vulnerabilidad con actuaciones protectoras dirigidas a que puedan alcanzar su estado de bienestar.
+
+En este marco, consideramos que los servicios de cuido de larga duración en Puerto Rico para personas adultas mayores y adultas con diversidad funcional que requieran de cuido y asistencia centrados en sus necesidades se catalogarán como servicios esenciales para los efectos de ciudadanos que reciban aportación económica para pagar por los servicios.
+
+El gran reto económico que afrontamos requiere de grandes esfuerzos para la financiación de empresas de venta de bienes y servicios. Así mismo, la industria de cuidado de larga duración enfrenta retos económicos para que el servicio cada día sea de calidad. A estos fines, esta Asamblea Legislativa, reconociendo la importancia de contar con servicios de cuido de larga duración institucionalizado para ciudadanos en estado de fragilidad y requiriendo una estructura de cuido, asistencia y supervisión que atienda sus necesidades más apremiantes, establece como Política Pública que estos servicios serán catalogados como esenciales y deberán ser considerados prioritariamente en la planificación gubernamental y en los procesos de respuesta y recuperación durante situaciones de emergencia, sujeto a las asignaciones presupuestarias aprobadas y a la disponibilidad de fondos legalmente autorizados.
+
+DECRÉTASE POR LA ASAMBLEA LEGISLATIVA DE PUERTO RICO:
