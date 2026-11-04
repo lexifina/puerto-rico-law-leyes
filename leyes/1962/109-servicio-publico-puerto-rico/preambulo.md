@@ -64,7 +64,8 @@ Ley Núm. 149 de 5 de Septiembre de 2014
 Ley Núm. 75 de 6 de Agosto de 2017
 Ley Núm. 211 de 28 de Agosto de 2018
 Ley Núm. 290 de 29 de Diciembre de 2018
-Ley Núm. 104 de 13 de Agosto de 2020)
+Ley Núm. 104 de 13 de Agosto de 2020
+Ley Núm. 224 de 4 de Noviembre de 2026)
 
 Proveyendo para la reglamentación de las compañías de servicio público y porteadores por
 contrato y para la concesión de autorizaciones de carácter público o cuasi público y
