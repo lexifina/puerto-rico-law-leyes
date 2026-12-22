@@ -1,0 +1,14 @@
+{
+ "corpus": "pr/national/leyes",
+ "path": "puerto-rico/national/leyes",
+ "name": "Puerto Rico: leyes y resoluciones conjuntas",
+ "code": "PR",
+ "language": "es",
+ "publisher": "Asamblea Legislativa de Puerto Rico",
+ "history": "in-force",
+ "in_force_trailer": "In-force",
+ "coverage": "laws and joint resolutions by approval date, 13,947 dated texts from 1902-02-27 to 2026-11-17, from LexJuris, the OGP Biblioteca Virtual and SUTRA",
+ "history_from": "1902-02-27",
+ "record_to": "2026-11-17",
+ "record_note": "Companion of puerto-rico-law, which holds the consolidated codes. Each law as approved; 1,423 texts are the consolidated versions the OGP Biblioteca Virtual gives (Kind: consolidation)."
+}
